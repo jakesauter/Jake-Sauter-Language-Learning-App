@@ -1,0 +1,54 @@
+@ Soft Rice | Can you tell the difference?
+g: you (plural) / tell apart or not / can tell
+y: 你哋/nei5 dei6/0 ; 分唔分/fan1 m4 fan1/1 ; 得出/dak1 ceot1/2
+m: 你们/nǐ men/0 ; 分得出来/fēn de chū lái/2 ; 吗/ma/-
+t: 偌/niak21/0 ; 分唔分/fun33 m22 fun33/1 ; 得出/ak55 tsut55/2?
+s: ¿Notas la diferencia?/0,1,2
+f: Tu entends la différence ?/0,1,2
+d: Hörst du den Unterschied?/0,1,2
+n: From a tone reel: 食完飯 sik6 jyun4 faan6 "finished eating" and 食軟飯 sik6 jyun5 faan6 "eat soft rice" differ only in tone 4 (low falling) vs tone 5 (low rising). Cantonese asks "can or can't" by doubling: 分唔分得出 "tell-not-tell apart".
+nt: 偌 niak21 "you (plural)", 分 fun33, 唔 m22 and 出 tsut55 are in Stephen Li's dictionary; 得 ak55 here is a guess.
+
+@ Soft Rice | Bro, have you eaten yet?
+g: big brother (bro) / eat / finish / rice (meal) / yet?
+y: 大佬/daai6 lou2/0 ; 食/sik6/1 ; 完/jyun4/2 ; 飯/faan6/3 ; 未/mei6/4
+m: 大哥/dà gē/0 ; 吃/chī/1 ; 完/wán/2 ; 饭/fàn/3 ; 了吗/le ma/4
+t: 大佬/ai32 lɔu55/0? ; 吃/hiak33/1 ; 完/yɔn22/2? ; 饭/fan32/3 ; 唔曾/miaŋ21/4
+s: Oye, ¿ya comiste?/0,1,2,3
+f: Alors, t'as fini de manger ?/0,1,2,3
+d: Na, schon fertig gegessen?/0,1,2,3
+n: 完 jyun4 (low falling tone) = "finish". 大佬 daai6 lou2 is literally "big brother", used for any guy like "bro". 食飯未? "eaten yet?" is also a classic hello. Ending a question with 未 mei6 asks "yet?".
+nt: Stephen Li's dictionary has the whole greeting: 你吃啊饭唔曾? ni33 hiak33 ə33 fan32 miaŋ21 "Have you eaten?". Taishanese ends with 唔曾 miaŋ21 where Cantonese says 未. 完 yɔn22 and 大佬 are guesses.
+
+@ Soft Rice | Bro, found a sugar mommy yet?
+g: big brother (bro) / eat / soft / rice / yet?
+y: 大佬/daai6 lou2/0 ; 食/sik6/1 ; 軟/jyun5/2 ; 飯/faan6/3 ; 未/mei6/4
+m: 大哥/dà gē/0 ; 吃/chī/1 ; 软/ruǎn/2 ; 饭/fàn/3 ; 了吗/le ma/4
+t: 大佬/ai32 lɔu55/0? ; 吃/hiak33/1 ; 軟/ŋun33/2 ; 饭/fan32/3 ; 唔曾/miaŋ21/4
+s: Oye, ¿ya encontraste quien te mantenga?/0,1,2,3
+f: Alors, t'as trouvé quelqu'un pour t'entretenir ?/0,1,2,3
+d: Na, schon jemanden gefunden, der dich aushält?/0,1,2,3
+n: Same sentence, one tone off: 軟 jyun5 (low rising) = "soft". 食軟飯 "eat soft rice" means a man living off his partner's money. Mandarin uses the same joke: 吃软饭 chī ruǎn fàn.
+nt: 軟 ŋun33 and 饭 fan32 are in Stephen Li's dictionary. In Taishanese 完 and 軟 don't sound alike, so the pun only works in Cantonese.
+
+@ Soft Rice | So be careful, everyone.
+g: so / everyone / should / careful / a bit
+y: 所以/so2 ji5/0 ; 大家/daai6 gaa1/1 ; 要/jiu3/2 ; 小心/siu2 sam1/3 ; 啲/di1/4
+m: 所以/suǒ yǐ/0 ; 大家/dà jiā/1 ; 要/yào/2 ; 小心/xiǎo xīn/3 ; 点/diǎn/4
+t: 所以/sɔ55 yi21/0 ; 仲家/jəŋ32 ga215/1 ; 要/yiau33/2 ; 小心/ɬiau55 ɬim335/3 ; 滴/nit55/4
+s: Así que cuidado, todos./0,1,2,3
+f: Alors faites attention, tout le monde./0,1,2,3
+d: Also passt alle auf./0,1,2,3
+n: 小心啲 siu2 sam1 di1 "be a bit careful": Cantonese often softens advice with 啲 "a bit".
+nt: 所以, 仲家 jəŋ32 ga215 "all of us", 小心 and 滴 nit55 "a little" are in Stephen Li's dictionary.
+
+@ Soft Rice | Or you might just become a soft rice king!
+g: any minute now / become / soft rice / king
+y: 分分鐘/fan1 fan1 zung1/0 ; 變咗/bin3 zo2/1 ; 軟飯/jyun5 faan6/2 ; 王/wong4/3
+m: 分分钟/fēn fēn zhōng/0 ; 变成/biàn chéng/1 ; 软饭/ruǎn fàn/2 ; 王/wáng/3
+t: 分分鐘/fun33 fun33 dziəŋ33/0? ; 变敢/bein33 gam55/1 ; 软饭/ŋun33 fan32/2 ; 王/vɔŋ22/3
+s: ¡O te vuelves el rey de los mantenidos!/0,1,2,3
+f: Sinon tu deviens vite le roi des entretenus !/0,1,2,3
+d: Sonst wirst du ruck, zuck zum König der Ausgehaltenen!/0,1,2,3
+n: 分分鐘 fan1 fan1 zung1 "minute by minute" = "any minute now, easily". 軟飯王 "soft rice king" is a well-known Hong Kong meme: 我要成為軟飯王 "I want to become the soft rice king".
+nt: 变 bein33, 敢 gam55 (done, like 咗), 软 ŋun33, 饭 fan32 and 王 vɔŋ22 are in Stephen Li's dictionary; 分分鐘 is a guess.

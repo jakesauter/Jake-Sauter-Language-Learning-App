@@ -115,9 +115,10 @@ data += parse("batches/countryside.txt")   # "Countryside Trip" (郊野 tone ree
 data += parse("batches/coincidence.txt")   # "What a Coincidence!" (好巧啊 reel)
 data += parse("batches/notime.txt")   # "No Time!" (唔夠時間 reel)
 data += parse("batches/hkslang.txt")   # "Hong Kong Slang" (slang quiz reel)
-data += parse("batches/loseweight.txt")   # "Losing Weight" (減肥 kid reel), last topic
+data += parse("batches/loseweight.txt")   # "Losing Weight" (減肥 kid reel)
+data += parse("batches/softrice.txt")   # "Soft Rice" (食完飯 vs 食軟飯 tone reel), last topic
 
-order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not", "Who Did This?", "Pronouns", "Chinese Medicine Doctor", "Trust the Process", "Big Boss", "Hot Pot", "Countryside Trip", "What a Coincidence!", "No Time!", "Hong Kong Slang", "Losing Weight"]
+order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not", "Who Did This?", "Pronouns", "Chinese Medicine Doctor", "Trust the Process", "Big Boss", "Hot Pot", "Countryside Trip", "What a Coincidence!", "No Time!", "Hong Kong Slang", "Losing Weight", "Soft Rice"]
 data.sort(key = lambda p: order.index(p["cat"]))
 
 for p in data:
