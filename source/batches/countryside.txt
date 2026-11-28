@@ -1,0 +1,54 @@
+@ Countryside Trip | I'm in the Korean countryside.
+g: I / am in / Korea / countryside
+y: 我/ngo5/0 ; 喺/hai2/1 ; 韓國/hon4 gwok3/2 ; 郊野/gaau1 je5/3
+m: 我/wǒ/0 ; 在/zài/1 ; 韩国/hán guó/2 ; 郊外/jiāo wài/3
+t: 我/ŋɔi33/0 ; 到/ɔu33/1 ; 韓國/hɔn22 kɔk33/2? ; 鄉下/hiaŋ33 ha325/3
+s: Estoy en el campo coreano./0,1,2,3
+f: Je suis à la campagne en Corée./0,1,2,3
+d: Ich bin auf dem Land in Korea./0,1,2,3
+n: From a reel about a tone slip. Say 郊 gaau1 HIGH and flat: with a rising tone (gaau2) the phrase becomes rude slang. A good reminder that tones change meaning.
+nt: Taishanese 鄉下 hiaŋ33 ha325 "countryside" is in Stephen Li's dictionary; 韓國 is a guess.
+
+@ Countryside Trip | Let's go hiking.
+g: we / go / hiking
+y: 我哋/ngo5 dei6/0 ; 去/heoi3/1 ; 行山/haang4 saan1/2 ; 啦/laa1/-
+m: 我们/wǒ men/0 ; 去/qù/1 ; 爬山/pá shān/2 ; 吧/ba/-
+t: 我/ŋɔi21/0 ; 去/hui33/1 ; 行山/haŋ22 san33/2? ; 啦/la33/-
+s: Vamos de excursión./0,1,2
+f: Allons faire une randonnée./0,1,2
+d: Lass uns wandern gehen./0,1,2
+n: Cantonese 行山 haang4 saan1 "walk the hills"; Mandarin 爬山 pá shān "climb the mountain".
+nt: 山 san33 is in Stephen Li's dictionary; 行 is a guess.
+
+@ Countryside Trip | The scenery is so beautiful.
+g: the scenery / so / beautiful
+y: 啲風景/di1 fung1 ging2/0 ; 好/hou2/1 ; 靚/leng3/2
+m: 风景/fēng jǐng/0 ; 好/hǎo/1 ; 美/měi/2
+t: 風景/fəŋ33 gein55/0 ; 好/hɔu55/1 ; 靚/liaŋ33/2?
+s: El paisaje es precioso./0,1,2
+f: Le paysage est magnifique./0,1,2
+d: Die Landschaft ist so schön./0,1,2
+n: 靚 leng3 "pretty, nice-looking" works for people, clothes and views alike.
+nt: 風景 fəŋ33 gein55 is in Stephen Li's dictionary; 靚 is a guess.
+
+@ Countryside Trip | Take a photo of me, please.
+g: help me / take a photo
+y: 幫我/bong1 ngo5/0 ; 影張相/jing2 zoeng1 soeng2/1 ; 吖/aa1/-
+m: 帮我/bāng wǒ/0 ; 拍张照/pāi zhāng zhào/1 ; 吧/ba/-
+t: 幫我/bɔŋ33 ŋɔi33/0 ; 影相/yein55 ɬiaŋ335/1 ; 啊/a33/-
+s: Hazme una foto, por favor./0,1
+f: Prends-moi en photo, s'il te plaît./0,1
+d: Mach bitte ein Foto von mir./0,1
+n: 影相 jing2 soeng2 "take a photo" (literally "shadow a picture"). 張 zoeng1 counts flat things like photos.
+nt: 幫 bɔŋ33 and 影相 yein55 ɬiaŋ335 are in Stephen Li's dictionary.
+
+@ Countryside Trip | The air is so fresh.
+g: the air / so / fresh
+y: 空氣/hung1 hei3/0 ; 好/hou2/1 ; 清新/cing1 san1/2
+m: 空气/kōng qì/0 ; 好/hǎo/1 ; 清新/qīng xīn/2
+t: 空氣/həŋ33 hi33/0 ; 好/hɔu55/1 ; 清新/tein33 ɬin33/2?
+s: El aire es muy fresco./0,1,2
+f: L'air est tellement frais./0,1,2
+d: Die Luft ist so frisch./0,1,2
+n: Said the moment you step out of the city.
+nt: 空氣 həŋ33 hi33 is in Stephen Li's dictionary; 清新 is a guess.
