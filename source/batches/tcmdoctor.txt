@@ -1,0 +1,98 @@
+@ Chinese Medicine Doctor | I'd like to see a Chinese medicine doctor.
+g: I / would like / to see / a Chinese medicine doctor
+y: 我/ngo5/0 ; 想/soeng2/1 ; 睇/tai2/2 ; 中醫/zung1 ji1/3
+m: 我/wǒ/0 ; 想/xiǎng/1 ; 看/kàn/2 ; 中医/zhōng yī/3
+t: 我/ŋɔi33/0 ; 想/ɬiaŋ55/1 ; 睇/hai55/2 ; 中醫/dzəŋ33 yi33/3
+s: Quiero ver a un médico de medicina china./0,1,2,3
+f: Je voudrais voir un médecin chinois./0,1,2,3
+d: Ich möchte zu einem TCM-Arzt./0,1,2,3
+n: From a reel: a first visit to a Hong Kong 中醫 zung1 ji1. 睇 tai2 "see" is also how you say "see a doctor": 睇醫生 tai2 ji1 sang1.
+nt: 睇 hai55 and 中醫 dzəŋ33 yi33 are in Stephen Li's dictionary.
+
+@ Chinese Medicine Doctor | What brings you in?
+g: (you) have / what / to see about
+y: 有/jau5/0 ; 咩/me1/1 ; 睇/tai2/2 ; 呀/aa3/-
+m: 有/yǒu/0 ; 什么/shén me/1 ; 要看/yào kàn/2 ; 呀/ya/-
+t: 有/yiu33/0 ; 乜/mɔt55/1 ; 睇/hai55/2 ; 啊/a33/-
+s: ¿Qué le trae por aquí?/0,1,2
+f: Qu'est-ce qui vous amène ?/0,1,2
+d: Was führt Sie zu mir?/0,1,2
+n: The doctor's opener, literally "have what to see?". In the reel he answers "nothing", and the doctor jokes 冇病睇嚟做咩 "no illness, so why come?".
+nt: 乜 mɔt55 "what" is in Stephen Li's dictionary.
+
+@ Chinese Medicine Doctor | Am I going to die?
+g: I / will or won't / die
+y: 我/ngo5/0 ; 會唔會/wui5 m4 wui5/1 ; 死/sei2/2 ; 呀/aa3/-
+m: 我/wǒ/0 ; 会不会/huì bu huì/1 ; 死/sǐ/2 ; 啊/a/-
+t: 我/ŋɔi33/0 ; 會唔會/vɔi21 m22 vɔi21/1 ; 死/ɬi55/2 ; 啊/a33/-
+s: ¿Me voy a morir?/0,1,2
+f: Je vais mourir ?/0,1,2
+d: Muss ich sterben?/0,1,2
+n: The reel's joke question. 會唔會 "will or won't" is the A-not-A question again (like 係唔係).
+nt: 會 vɔi21 "will" and 死 ɬi55 are in Stephen Li's dictionary.
+
+@ Chinese Medicine Doctor | What time do you go to sleep?
+g: you / what time / sleep
+y: 你/nei5/0 ; 幾點/gei2 dim2/1 ; 瞓/fan3/2 ; 呀/aa3/-
+m: 你/nǐ/0 ; 几点/jǐ diǎn/1 ; 睡/shuì/2 ; 啊/a/-
+t: 你/ni33/0 ; 幾點/ŋi55 iam55/1 ; 瞓/fun33/2 ; 啊/a33/-
+s: ¿A qué hora te duermes?/0,1,2
+f: Tu te couches à quelle heure ?/0,1,2
+d: Wann gehst du schlafen?/0,1,2
+n: The doctor read late nights from his pulse. 幾點 gei2 dim2 "what time".
+nt: 幾點 ŋi55 iam55 is from Stephen Li's 幾點表 "what time is it?".
+
+@ Chinese Medicine Doctor | You should be asleep by eleven.
+g: you / at eleven / should / sleep
+y: 你/nei5/0 ; 十一點/sap6 jat1 dim2/1 ; 就/zau6/- ; 應該/jing1 goi1/2 ; 瞓/fan3/3
+m: 你/nǐ/0 ; 十一点/shí yī diǎn/1 ; 就/jiù/- ; 应该/yīng gāi/2 ; 睡/shuì/3
+t: 你/ni33/0 ; 十一點/sip32 yit55 iam55/1? ; 應該/yein33 gɔi335/2 ; 瞓/fun33/3
+s: Deberías dormirte a las once./0,1,2,3
+f: Tu devrais dormir à onze heures./0,1,2,3
+d: Du solltest um elf schlafen./0,1,2,3
+n: In Chinese medicine 11 pm starts the "gallbladder hour", so doctors love this advice. 就 zau6 here means "already, by then".
+nt: 應該 yein33 gɔi335 "should" is in Stephen Li's dictionary; the number reading is a guess.
+
+@ Chinese Medicine Doctor | My muscles feel a bit sore.
+g: a bit / sore
+y: 有啲/jau5 di1/0 ; 酸酸地/syun1 syun1 dei2/1
+m: 有点/yǒu diǎn/0 ; 酸酸的/suān suān de/1
+t: 有尼/yiu33 nai55/0? ; 酸/ɬɔn33/1
+s: Tengo los músculos un poco adoloridos./0,1
+f: J'ai les muscles un peu courbaturés./0,1
+d: Meine Muskeln sind etwas verspannt./0,1
+n: 酸 syun1 is "sour", but for muscles it means that dull, achy soreness. Doubling it + 地 dei2 softens it: "sort of sore".
+nt: 酸 ɬɔn33 is in Stephen Li's dictionary.
+
+@ Chinese Medicine Doctor | No need for medicine, just sleep more.
+g: no need / take medicine / sleep more / and that's enough
+y: 唔使/m4 sai2/0 ; 食藥/sik6 joek6/1 ; 瞓多啲/fan3 do1 di1/2 ; 就得/zau6 dak1/3 ; 㗎啦/gaa3 laa1/-
+m: 不用/bú yòng/0 ; 吃药/chī yào/1 ; 多睡点/duō shuì diǎn/2 ; 就行/jiù xíng/3 ; 了/le/-
+t: 唔使/m22 sɔi55/0 ; 吃藥/hiak33 yiak21/1 ; 瞓多尼/fun33 ɔ33 nai55/2 ; 就得/dziu32 ak55/3? ; 啦/la33/-
+s: No hace falta medicina, solo duerme más./0,1,2,3
+f: Pas besoin de médicaments, dors plus./0,1,2,3
+d: Keine Medizin nötig, schlaf einfach mehr./0,1,2,3
+n: The verdict in the reel. Cantonese "eats" medicine: 食藥 sik6 joek6. 瞓多啲 "sleep a bit more".
+nt: 唔使 m22 sɔi55, 吃藥 hiak33 yiak21 and 多尼 ɔ33 nai55 are in Stephen Li's dictionary.
+
+@ Chinese Medicine Doctor | How much is the consultation?
+g: consultation fee / how much
+y: 診金/can2 gam1/0 ; 幾多錢/gei2 do1 cin2/1 ; 呀/aa3/-
+m: 诊金/zhěn jīn/0 ; 多少钱/duō shao qián/1 ; 呀/ya/-
+t: 診金/tsin55 gim33/0? ; 幾多錢/gi55 ɔ33 tein225/1 ; 啊/a33/-
+s: ¿Cuánto cuesta la consulta?/0,1
+f: Combien coûte la consultation ?/0,1
+d: Was kostet die Konsultation?/0,1
+n: The sign in the reel says 診金壹佰圓正 "consultation $100". With herbs it was about $400 a visit.
+nt: 幾多錢 gi55 ɔ33 tein225 is in Stephen Li's dictionary; 診金 is a guess.
+
+@ Chinese Medicine Doctor | Do you have some medicine I could try?
+g: is there / some medicine / that can / give me / to try
+y: 有冇/jau5 mou5/0 ; 啲藥/di1 joek6/1 ; 可以/ho2 ji5/2 ; 俾我/bei2 ngo5/3 ; 試吓/si3 haa5/4
+m: 有没有/yǒu méi yǒu/0 ; 药/yào/1 ; 可以/kě yǐ/2 ; 给我/gěi wǒ/3 ; 试试/shì shi/4
+t: 有冇/yiu33 mɔu33/0 ; 藥/yiak21/1 ; 可以/hɔ55 yi21/2 ; 畀我/i55 ŋɔi33/3 ; 試下/si33 ha21/4
+s: ¿Tiene alguna medicina que pueda probar?/0,1,2,3,4
+f: Vous avez un remède que je pourrais essayer ?/0,1,2,3,4
+d: Haben Sie ein Mittel, das ich probieren kann?/0,1,2,3,4
+n: He asks anyway, and the doctor still says no. 試吓 si3 haa5 "give it a try".
+nt: 藥 yiak21 and 試下 si33 ha21 are in Stephen Li's dictionary.

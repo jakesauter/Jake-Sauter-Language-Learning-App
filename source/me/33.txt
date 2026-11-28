@@ -1,0 +1,81 @@
+= 741 I'd like to see a Chinese medicine doctor.
+pt: Quero ir a um médico de medicina chinesa./0,1,2,3
+fa: می‌خواهم پیش یک پزشک طب چینی بروم.{mikhāham pish-e yek pezeshk-e tebb-e chini beravam.}/0,1,2,3
+fw: می‌خوام برم پیش دکتر طب چینی. || mikhām beram pish-e doktor-e tebb-e chini.
+la: بدي شوف حكيم طب صيني.{baddi shūf ḥakīm ṭebb ṣīni.}/0,1,2,3
+eg: عايز أروح لدكتور طب صيني. || 'āyez arūḥ le-doktōr ṭebb ṣīni.
+ms: أريد أن أرى طبيب طب صيني. || urīdu an arā ṭabība ṭibbin ṣīnī.
+he: אני רוצה ללכת לרופא סיני.{ani rotse lalechet le-rofe sini.}/0,1,2,3
+tr: Bir Çin tıbbı doktoruna görünmek istiyorum./0,1,2,3
+= 742 What brings you in?
+pt: O que te traz aqui?/0,1,2
+fa: برای چه آمده‌اید؟{barāye che āmade-id?}/0,1,2
+fw: برای چی اومدی؟ || barāye chi umadi?
+la: شو جابك لهون؟{shu jābak la-hōn?}/0,1,2
+eg: إيه اللي جابك؟ || ēh elli gābak?
+ms: ما الذي أتى بك؟ || mā alladhī atā bik?
+he: מה מביא אותך?{ma mevi otcha?}/0,1,2
+tr: Sizi buraya ne getirdi?/0,1,2
+= 743 Am I going to die?
+pt: Eu vou morrer?/0,1,2
+fa: می‌میرم؟{mimiram?}/0,1,2
+fw: می‌میرم؟ || mimiram?
+la: رح موت؟{raḥ mūt?}/0,1,2
+eg: هموت؟ || hamūt?
+ms: هل سأموت؟ || hal sa-amūt?
+he: אני הולך למות?{ani holech lamut?}/0,1,2
+tr: Ölecek miyim?/0,1,2
+= 744 What time do you go to sleep?
+pt: Que horas você dorme?/0,1,2
+fa: ساعت چند می‌خوابی؟{sā'at chand mikhābi?}/0,1,2
+fw: ساعت چند می‌خوابی؟ || sā'at chand mikhābi?
+la: أيمتى بتنام؟{aymta btnām?}/0,1,2
+eg: بتنام الساعة كام؟ || betnām es-sā'a kām?
+ms: متى تنام؟ || matā tanām?
+he: באיזו שעה אתה הולך לישון?{be-eizo sha'a ata holech lishon?}/0,1,2
+tr: Saat kaçta yatıyorsun?/0,1,2
+= 745 You should be asleep by eleven.
+pt: Você devia dormir às onze./0,1,2,3
+fa: باید ساعت یازده بخوابی.{bāyad sā'at yāzdah bekhābi.}/0,1,2,3
+fw: باید ساعت یازده بخوابی. || bāyad sā'at yāzdah bekhābi.
+la: لازم تنام عالحدعش.{lāzem tnām 'al-ḥda'sh.}/0,1,2,3
+eg: لازم تنام الساعة حداشر. || lāzem tenām es-sā'a ḥdāshar.
+ms: يجب أن تنام في الحادية عشرة. || yajibu an tanāma fī al-ḥādiyata 'ashra.
+he: אתה צריך לישון באחת עשרה.{ata tsarich lishon be-aḥat esre.}/0,1,2,3
+tr: On birde uyuman lazım./0,1,2,3
+= 746 My muscles feel a bit sore.
+pt: Meus músculos estão um pouco doloridos./0,1
+fa: عضله‌هایم کمی درد می‌کند.{azole-hāyam kami dard mikonad.}/0,1
+fw: عضله‌هام یه کم درد می‌کنه. || azole-hām ye kam dard mikone.
+la: عضلاتي شوي موجوعة.{'aḍalāti shway mawjū'a.}/0,1
+eg: عضلاتي بتوجعني شوية. || 'aḍalāti betewga'ni shwayya.
+ms: عضلاتي تؤلمني قليلاً. || 'aḍalātī tu'limunī qalīlan.
+he: השרירים שלי קצת כואבים.{ha-shririm sheli ktsat ko'avim.}/0,1
+tr: Kaslarım biraz ağrıyor./0,1
+= 747 No need for medicine, just sleep more.
+pt: Não precisa de remédio, é só dormir mais./0,1,2,3
+fa: دارو لازم نیست، فقط بیشتر بخواب.{dāru lāzem nist, faghat bishtar bekhāb.}/0,1,2,3
+fw: دارو نمی‌خواد، فقط بیشتر بخواب. || dāru nemikhād, faghat bishtar bekhāb.
+la: ما بدك دوا، بس نام أكتر.{ma baddak dawa, bass nām aktar.}/0,1,2,3
+eg: مش محتاج دوا، نام أكتر بس. || mesh meḥtāg dawa, nām aktar bass.
+ms: لا حاجة للدواء، فقط نم أكثر. || lā ḥājata lid-dawā', faqaṭ nam akthar.
+he: לא צריך תרופות, רק לישון יותר.{lo tsarich trufot, rak lishon yoter.}/0,1,2,3
+tr: İlaca gerek yok, sadece daha çok uyu./0,1,2,3
+= 748 How much is the consultation?
+pt: Quanto custa a consulta?/0,1
+fa: ویزیت چقدر است؟{vizit cheghadr ast?}/0,1
+fw: ویزیت چنده؟ || vizit chande?
+la: قديش الكشفية؟{ʔaddēsh el-kashfiyye?}/0,1
+eg: الكشف بكام؟ || el-kashf bikām?
+ms: كم سعر الاستشارة؟ || kam si'ru al-istishāra?
+he: כמה עולה הביקור?{kama ole ha-bikur?}/0,1
+tr: Muayene ne kadar?/0,1
+= 749 Do you have some medicine I could try?
+pt: Tem algum remédio que eu possa experimentar?/0,1,2,3,4
+fa: دارویی دارید که امتحان کنم؟{dāru-i dārid ke emtehān konam?}/0,1,2,3,4
+fw: دارویی دارین امتحان کنم؟ || dāru-i dārin emtehān konam?
+la: في شي دوا فيني جرّبه؟{fī shi dawa fīni jarrbo?}/0,1,2,3,4
+eg: فيه دوا أجربه؟ || fī dawa agarrabo?
+ms: هل عندك دواء أجربه؟ || hal 'indaka dawā' ujarribuh?
+he: יש לך תרופה שאני יכול לנסות?{yesh lecha trufa she-ani yachol lenasot?}/0,1,2,3,4
+tr: Deneyebileceğim bir ilacınız var mı?/0,1,2,3,4
