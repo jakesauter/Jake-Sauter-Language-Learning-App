@@ -1,0 +1,54 @@
+@ Tone Pair 2-2 | usually
+g: usually
+y: 平時/ping4 si4/0
+m: 平时/píng shí/0
+t: 平時/pein22 si22/0
+s: normalmente/0
+f: d'habitude/0
+d: normalerweise/0
+n: From a tone-practice reel: Mandarin tone 2 + tone 2, both rising. In Cantonese the same word is two low-falling tone-4 syllables (ping4 si4), so the shape flips.
+nt: 平 pein22 and 時 si22 are in Stephen Li's dictionary (as in 平常, 天時).
+
+@ Tone Pair 2-2 | to study
+g: to study
+y: 學習/hok6 zaap6/0
+m: 学习/xué xí/0
+t: 學習/hɔk32 dip32/0
+s: estudiar/0
+f: étudier/0
+d: lernen/0
+n: Mandarin 2-2 again. Everyday Cantonese often just says 讀書 duk6 syu1 ("study at school") or 學 hok6 ("learn").
+nt: 學習 hɔk32 dip32 is in Stephen Li's dictionary.
+
+@ Tone Pair 2-2 | never
+g: never
+y: 從來冇/cung4 loi4 mou5/0
+m: 从没/cóng méi/0
+t: 從來冇/təŋ22 lɔi22 mɔu33/0
+s: nunca/0
+f: jamais/0
+d: nie/0
+n: Mandarin 从没 cóng méi = "from-ever not". Cantonese says 從來冇 "from-always haven't": 我從來冇去過 "I've never been".
+nt: 從來 təŋ22 lɔi22 and 冇 mɔu33 are in Stephen Li's dictionary.
+
+@ Tone Pair 2-2 | actually
+g: actually
+y: 其實/kei4 sat6/0
+m: 其实/qí shí/0
+t: 其實/ki22 sit32/0
+s: en realidad/0
+f: en fait/0
+d: eigentlich/0
+n: 其實 is used exactly like English "actually…" to start a correction.
+nt: 其 ki22 and 實 sit32 are in Stephen Li's dictionary (as in 其他, 老實).
+
+@ Tone Pair 2-2 | often
+g: often
+y: 成日/seng4 jat6/0
+m: 常常/cháng cháng/0
+t: 時時/si22 si22/0
+s: a menudo/0
+f: souvent/0
+d: oft/0
+n: Mandarin 常常 cháng cháng is the reel's word. Spoken Cantonese prefers 成日 seng4 jat6, literally "all day".
+nt: Taishanese 時時 si22 si22 "often" is in Stephen Li's dictionary (also 長時 tsiaŋ22 si225).

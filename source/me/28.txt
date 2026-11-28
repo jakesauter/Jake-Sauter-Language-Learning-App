@@ -1,0 +1,45 @@
+= 711 usually
+pt: normalmente/0
+fa: معمولاً{ma'mulan}/0
+fw: معمولاً || ma'mulan
+la: عادةً{'ādatan}/0
+eg: عادةً || 'ādatan
+ms: عادةً || 'ādatan
+he: בדרך כלל{be-derech klal}/0
+tr: genellikle/0
+= 712 to study
+pt: estudar/0
+fa: درس خواندن{dars khāndan}/0
+fw: درس خوندن || dars khundan
+la: يدرس{yedros}/0
+eg: يذاكر || yizākir
+ms: يدرس || yadrus
+he: ללמוד{lilmod}/0
+tr: çalışmak/0
+= 713 never
+pt: nunca/0
+fa: هرگز{hargez}/0
+fw: هیچ‌وقت || hichvaght
+la: أبداً{abadan}/0
+eg: عمري ما || 'omri ma
+ms: أبداً || abadan
+he: אף פעם{af pa'am}/0
+tr: asla/0
+= 714 actually
+pt: na verdade/0
+fa: در واقع{dar vāghe'}/0
+fw: راستش || rāstesh
+la: بالحقيقة{bil-ḥaʔīʔa}/0
+eg: في الحقيقة || fel-ḥaʔīʔa
+ms: في الواقع || fī al-wāqi'
+he: בעצם{be-etsem}/0
+tr: aslında/0
+= 715 often
+pt: muitas vezes/0
+fa: اغلب{aghlab}/0
+fw: خیلی وقتا || kheyli vaghtā
+la: كتير مرّات{ktīr marrāt}/0
+eg: كتير || ktīr
+ms: غالباً || ghāliban
+he: לעתים קרובות{le-itim krovot}/0
+tr: sık sık/0
