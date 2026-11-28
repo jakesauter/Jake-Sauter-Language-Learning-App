@@ -1,0 +1,65 @@
+@ Losing Weight | Starting today, I'm going to lose weight.
+g: from / today / start / I / am going to / lose weight
+y: 由/jau4/0 ; 今日/gam1 jat6/1 ; 開始/hoi1 ci2/2 ; 我/ngo5/3 ; 要/jiu3/4 ; 減肥/gaam2 fei4/5
+m: 从/cóng/0 ; 今天/jīn tiān/1 ; 开始/kāi shǐ/2 ; 我/wǒ/3 ; 要/yào/4 ; 减肥/jiǎn féi/5
+t: 由/yiu22/0? ; 今日/gim33 ŋit21/1 ; 開始/hɔi33 tsi55/2 ; 我/ŋɔi33/3 ; 要/yiau33/4 ; 減肥/gam55 fi22/5
+s: A partir de hoy, voy a bajar de peso./0,1,2,3,4,5
+f: À partir d'aujourd'hui, je vais maigrir./0,1,2,3,4,5
+d: Ab heute nehme ich ab./0,1,2,3,4,5
+n: From a joke reel: a kid vows to get fit. 減肥 gaam2 fei4 is literally "reduce fat".
+nt: 今日, 開始 and 減肥 gam55 fi22 are in Stephen Li's dictionary.
+
+@ Losing Weight | I'll go running every day.
+g: I / will / every day / stick with / running
+y: 我/ngo5/0 ; 要/jiu3/1 ; 日日/jat6 jat6/2 ; 堅持/gin1 ci4/3 ; 跑步/paau2 bou6/4
+m: 我/wǒ/0 ; 要/yào/1 ; 每天/měi tiān/2 ; 坚持/jiān chí/3 ; 跑步/pǎo bù/4
+t: 我/ŋɔi33/0 ; 要/yiau33/1 ; 日日/ŋit33 ŋit21/2 ; 堅持/gin33 tsi22/3? ; 跑步/pɔu55 bu325/4
+s: Voy a correr todos los días./0,1,2,3,4
+f: Je vais courir tous les jours./0,1,2,3,4
+d: Ich gehe jeden Tag laufen./0,1,2,3,4
+n: Cantonese doubles 日 for "every day": 日日 jat6 jat6. 堅持 gin1 ci4 "stick with it".
+nt: 日日 and 跑步 pɔu55 bu325 are in Stephen Li's dictionary; 堅持 is a guess.
+
+@ Losing Weight | You can do it!
+g: add oil (go for it)
+y: 加油/gaa1 jau2/0 ; 呀/aa3/-
+m: 加油/jiā yóu/0 ; 啊/a/-
+t: 加油/ga33 yiu22/0? ; 啊/a33/-
+s: ¡Tú puedes!/0
+f: Allez, courage !/0
+d: Du schaffst das!/0
+n: 加油 "add oil" is THE cheer for anyone trying hard, from runners to students.
+nt: The Taishanese reading is a guess.
+
+@ Losing Weight | But I think...
+g: but / I / think
+y: 但係/daan6 hai6/0 ; 我/ngo5/1 ; 覺得/gok3 dak1/2
+m: 但是/dàn shì/0 ; 我/wǒ/1 ; 觉得/jué de/2
+t: 但系/an32 hai32/0 ; 我/ŋɔi33/1 ; 感覺/gam55 gɔk55/2
+s: Pero creo que.../0,1,2
+f: Mais je pense que.../0,1,2
+d: Aber ich finde.../0,1,2
+n: 覺得 gok3 dak1 "feel / think (in my opinion)": the start of every excuse.
+nt: 但系 an32 hai32 and 感覺 gam55 gɔk55 are in Stephen Li's dictionary.
+
+@ Losing Weight | Drinking hot milk tea in summer beats running.
+g: summer / drink / hot milk tea / better than / running
+y: 夏天/haa6 tin1/0 ; 飲/jam2/1 ; 熱奶茶/jit6 naai5 caa4/2 ; 好過/hou2 gwo3/3 ; 跑步/paau2 bou6/4
+m: 夏天/xià tiān/0 ; 喝/hē/1 ; 热奶茶/rè nǎi chá/2 ; 比/bǐ/3 ; 跑步/pǎo bù/4 ; 更管用/gèng guǎn yòng/3
+t: 夏天/ha32 hein33/0? ; 飲/ŋim55/1 ; 熱奶茶/ŋɛt32 nai33 ta22/2? ; 好過/hɔu55 gɔ33/3? ; 跑步/pɔu55 bu325/4
+s: Tomar té con leche caliente en verano es mejor que correr./0,1,2,3,4
+f: Boire du thé au lait chaud en été, c'est mieux que courir./0,1,2,3,4
+d: Im Sommer heißen Milchtee trinken ist besser als Laufen./0,1,2,3,4
+n: The punchline: you sweat anyway. Cantonese compares with 好過 hou2 gwo3 "better than" after the thing; Mandarin uses 比 bǐ before it.
+nt: 熱 ŋɛt32 and 飲 ŋim55 are in Stephen Li's dictionary; the rest is a guess.
+
+@ Losing Weight | Look at all this sweat!
+g: look at / all this / sweat
+y: 睇吓/tai2 haa5/0 ; 啲/di1/1 ; 汗/hon6/2
+m: 看看/kàn kan/0 ; 这些/zhè xiē/1 ; 汗水/hàn shuǐ/2
+t: 睇下/hai55 ha21/0 ; 尼/nai55/1? ; 汗/hɔn32/2
+s: ¡Mira cuánto sudor!/0,1,2
+f: Regarde toute cette sueur !/0,1,2
+d: Schau dir den ganzen Schweiß an!/0,1,2
+n: 汗 hon6 "sweat". In the reel he licks it and says 好喝 "tasty!".
+nt: 汗 hɔn32 "sweat" is in Stephen Li's dictionary.
