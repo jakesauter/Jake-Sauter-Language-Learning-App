@@ -104,9 +104,10 @@ data += parse("batches/songs.txt")   # "Songs" (今生缘 cover reel)
 data += parse("batches/cat.txt")   # "Cat Cuddles" (我抱猫 reel)
 data += parse("batches/tonepair22.txt")   # "Tone Pair 2-2" (tone practice reel)
 data += parse("batches/findway.txt")   # "Finding the Way" (问路 reel)
-data += parse("batches/notpairs.txt")   # "Yes or Not" (不 pairs reel), last topic
+data += parse("batches/notpairs.txt")   # "Yes or Not" (不 pairs reel)
+data += parse("batches/whodid.txt")   # "Who Did This?" (golden retriever reel), last topic
 
-order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not"]
+order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not", "Who Did This?"]
 data.sort(key = lambda p: order.index(p["cat"]))
 
 for p in data:

@@ -1,0 +1,54 @@
+@ Who Did This? | Who did this?
+g: who / did (it)
+y: 邊個/bin1 go3/0 ; 搞/gaau2/1 ; 嘅/ge3/-
+m: 这/zhè/- ; 谁/shéi/0 ; 搞的/gǎo de/1
+t: 谁/sui55/0 ; 搞/gɔu55/1 ; 個/gɔi33/-
+s: ¿Quién hizo esto?/0,1
+f: Qui a fait ça ?/0,1
+d: Wer war das?/0,1
+n: From a reel: a golden retriever, a chewed-up wall, and 这谁搞的 zhè shéi gǎo de. 搞 gaau2 "do / mess with" works in all three languages.
+nt: 谁 sui55 "who", 搞 gɔu55 and 個 gɔi33 (for Cantonese 嘅) are in Stephen Li's dictionary.
+
+@ Who Did This? | Did you do this?
+g: this / you / did
+y: 呢個/ni1 go3/0 ; 係/hai6/- ; 咪/mai6/- ; 你/nei5/1 ; 搞/gaau2/2 ; 嘅/ge3/- ; 呀/aa4/-
+m: 这/zhè/0 ; 是/shì/- ; 你/nǐ/1 ; 搞的/gǎo de/2 ; 不/bù/-
+t: 該個/kɔi21 gɔi33/0 ; 系唔系/hai32 mai32/- ; 你/ni33/1 ; 搞/gɔu55/2 ; 個/gɔi33/-
+s: ¿Esto lo hiciste tú?/0,1,2
+f: C'est toi qui as fait ça ?/0,1,2
+d: Hast du das gemacht?/0,1,2
+n: The Mandarin ends in a northern-style tag 不 bù ("…or not?"). Cantonese uses 係咪 hai6 mai6, short for 係唔係.
+nt: 該個 kɔi21 gɔi33 "this one" is in Stephen Li's dictionary.
+
+@ Who Did This? | Was it you who did this?
+g: is it or isn't it / you / did (it)
+y: 係唔係/hai6 m4 hai6/0 ; 你/nei5/1 ; 搞/gaau2/2 ; 嘅/ge3/-
+m: 是不是/shì bu shì/0 ; 你/nǐ/1 ; 搞的/gǎo de/2
+t: 系唔系/hai32 mai32/0 ; 你/ni33/1 ; 搞/gɔu55/2 ; 個/gɔi33/-
+s: ¿Fuiste tú?/0,1,2
+f: C'est toi, oui ou non ?/0,1,2
+d: Warst du das, ja oder nein?/0,1,2
+n: "Is it or isn't it": the A-not-A question from the Yes or Not topic, used for interrogations.
+nt: Taishanese 系唔系 hai32 mai32 is in Stephen Li's dictionary.
+
+@ Who Did This? | Don't do it again!
+g: don't / again / do (it)
+y: 唔好/m4 hou2/0 ; 再/zoi3/1 ; 搞/gaau2/2 ; 喇/laa3/-
+m: 别/bié/0 ; 再/zài/1 ; 搞/gǎo/2 ; 了/le/-
+t: 唔好/m22 hɔu55/0 ; 再/dɔi33/1 ; 搞/gɔu55/2 ; 啊/a33/-
+s: ¡No lo vuelvas a hacer!/0,1,2
+f: Ne recommence pas !/0,1,2
+d: Mach das nie wieder!/0,1,2
+n: 唔好 + verb = "don't!" Mandarin says 别 bié.
+nt: 再 dɔi33 "again" is in Stephen Li's dictionary.
+
+@ Who Did This? | Don't pretend to be asleep!
+g: don't / pretend / sleep
+y: 唔好/m4 hou2/0 ; 扮/baan6/1 ; 瞓覺/fan3 gaau3/2 ; 呀/aa3/-
+m: 别/bié/0 ; 装/zhuāng/1 ; 睡/shuì/2 ; 了/le/-
+t: 唔好/m22 hɔu55/0 ; 扮/ban32/1 ; 瞓/fun33/2 ; 啊/a33/-
+s: ¡No te hagas el dormido!/0,1,2
+f: Ne fais pas semblant de dormir !/0,1,2
+d: Tu nicht so, als ob du schläfst!/0,1,2
+n: How the reel ends: the dog "falls asleep" against the wall. 扮 baan6 "pretend / dress up as".
+nt: 扮 ban32 and 瞓 fun33 "sleep" are in Stephen Li's dictionary.
