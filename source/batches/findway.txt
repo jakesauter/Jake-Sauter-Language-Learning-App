@@ -1,0 +1,65 @@
+@ Finding the Way | Where is it?
+g: is at / where
+y: 喺/hai2/0 ; 邊度/bin1 dou6/1 ; 呀/aa3/-
+m: 在/zài/0 ; 哪里/nǎ lǐ/1 ; 呀/ya/-
+t: 到/ɔu33/0 ; 哪/nai215/1 ; 啊/a33/-
+s: ¿Dónde está?/0,1
+f: C'est où ?/0,1
+d: Wo ist das?/0,1
+n: From a reel: 在哪里 zài nǎ lǐ. Cantonese 喺邊度 hai2 bin1 dou6, same "at where" order.
+nt: Taishanese 到 ɔu33 "be at" and 哪 nai215 "where", per Stephen Li's dictionary.
+
+@ Finding the Way | I don't know.
+g: don't / know
+y: 唔/m4/0 ; 知道/zi1 dou3/1
+m: 不/bù/0 ; 知道/zhī dao/1
+t: 唔/m22/0 ; 知𡃴/i33 tui22/1
+s: No sé./0,1
+f: Je ne sais pas./0,1
+d: Ich weiß nicht./0,1
+n: Cantonese often shortens it to 唔知 m4 zi1.
+nt: Taishanese 知𡃴 i33 tui22 "know (about something)" is in Stephen Li's dictionary.
+
+@ Finding the Way | How do we get there?
+g: how / go
+y: 點/dim2/0 ; 去/heoi3/1 ; 呀/aa3/-
+m: 怎么/zěn me/0 ; 走/zǒu/1 ; 呀/ya/-
+t: 幾何/gi55 hɔu215/0 ; 去/hui33/1 ; 啊/a33/-
+s: ¿Cómo llegamos?/0,1
+f: On y va comment ?/0,1
+d: Wie kommen wir dahin?/0,1
+n: Careful: Mandarin 走 zǒu is "go / walk", but Cantonese 走 zau2 means "leave / run away". So Cantonese asks 點去 "how go".
+nt: Taishanese 幾何 gi55 hɔu215 "how" and 去 hui33 are in Stephen Li's dictionary.
+
+@ Finding the Way | I don't know the way.
+g: I / don't / know the way
+y: 我/ngo5/0 ; 唔/m4/1 ; 識路/sik1 lou6/2
+m: 我/wǒ/0 ; 不/bú/1 ; 认识路/rèn shi lù/2
+t: 我/ŋɔi33/0 ; 唔/m22/1 ; 識路/sɛt55 lu32/2
+s: No conozco el camino./0,1,2
+f: Je ne connais pas le chemin./0,1,2
+d: Ich kenne den Weg nicht./0,1,2
+n: 識路 sik1 lou6 "know the road". Mandarin uses the longer 认识 rèn shi.
+nt: 識 sɛt55 "know how" and 路 lu32 "road" are in Stephen Li's dictionary.
+
+@ Finding the Way | What should we do?
+g: how / (to) handle it
+y: 點/dim2/0 ; 算/syun3/1 ; 好/hou2/-
+m: 怎么/zěn me/0 ; 办/bàn/1 ; 呀/ya/-
+t: 幾何/gi55 hɔu215/0 ; 算/ɬɔn33/1? ; 好/hɔu55/-
+s: ¿Qué hacemos?/0,1
+f: On fait quoi ?/0,1
+d: Was sollen wir machen?/0,1
+n: Mandarin 怎么办 zěn me bàn. Cantonese 點算好 dim2 syun3 hou2, literally "how count good". Said with a worried face.
+nt: The Taishanese version is a guess built from 幾何 "how" + 算.
+
+@ Finding the Way | I'm lost.
+g: I / lost the way
+y: 我/ngo5/0 ; 蕩失路/dong6 sat1 lou6/1 ; 喇/laa3/-
+m: 我/wǒ/0 ; 迷路/mí lù/1 ; 了/le/-
+t: 我/ŋɔi33/0 ; 蕩失路/ɔŋ32 sit55 lu32/1 ; 啊/a33/-
+s: Me he perdido./0,1
+f: Je suis perdu./0,1
+d: Ich habe mich verlaufen./0,1
+n: The reel's title word is Mandarin 迷路 mí lù. Cantonese says 蕩失路 dong6 sat1 lou6 "wander and lose the road".
+nt: 蕩失路 ɔŋ32 sit55 lu32 is in Stephen Li's dictionary.
