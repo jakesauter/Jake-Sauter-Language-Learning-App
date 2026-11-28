@@ -1,0 +1,76 @@
+@ What a Coincidence! | What a coincidence!
+g: so / coincidental
+y: 咁/gam3/0 ; 啱/aam1/1 ; 嘅/ge2/-
+m: 好/hǎo/0 ; 巧/qiǎo/1 ; 啊/a/-
+t: 咁/gam33/0? ; 啱/ŋam55/1 ; 啊/a33/-
+s: ¡Qué casualidad!/0,1
+f: Quelle coïncidence !/0,1
+d: Was für ein Zufall!/0,1
+n: From a reel where every answer matches. Mandarin 好巧啊 hǎo qiǎo a; Cantonese 咁啱嘅 gam3 aam1 ge2, from 啱 "right, just so".
+nt: 啱 ŋam55 "by chance" is in Stephen Li's dictionary; 咁 is a guess.
+
+@ What a Coincidence! | Are you Chinese?
+g: you / are or aren't / Chinese
+y: 你/nei5/0 ; 係唔係/hai6 m4 hai6/1 ; 中國人/zung1 gwok3 jan4/2 ; 呀/aa3/-
+m: 你/nǐ/0 ; 是/shì/1 ; 中国人/zhōng guó rén/2 ; 吗/ma/-
+t: 你/ni33/0 ; 系唔系/hai32 mai32/1 ; 中國人/dzəŋ33 gɔk55 ŋin22/2 ; 啊/a33/-
+s: ¿Eres chino?/0,1,2
+f: Tu es chinois ?/0,1,2
+d: Bist du Chinese?/0,1,2
+n: Mandarin adds 吗 ma at the end; Cantonese prefers the "is-not-is" 係唔係 question.
+nt: 中國 dzəŋ33 gɔk55 is in Stephen Li's dictionary.
+
+@ What a Coincidence! | I'm Chinese too.
+g: I / also / am / Chinese
+y: 我/ngo5/0 ; 都/dou1/1 ; 係/hai6/2 ; 中國人/zung1 gwok3 jan4/3
+m: 我/wǒ/0 ; 也/yě/1 ; 是/shì/2 ; 中国人/zhōng guó rén/3
+t: 我/ŋɔi33/0 ; 都/du55/1 ; 系/hai32/2 ; 中國人/dzəŋ33 gɔk55 ŋin22/3
+s: Yo también soy chino./0,1,2,3
+f: Moi aussi, je suis chinois./0,1,2,3
+d: Ich bin auch Chinese./0,1,2,3
+n: "Too" goes BEFORE the verb: Mandarin 也 yě, Cantonese 都 dou1.
+nt: 都 du55 "also" is in Stephen Li's dictionary.
+
+@ What a Coincidence! | Do you like kittens?
+g: you / like or don't like / kittens
+y: 你/nei5/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 貓仔/maau1 zai2/2 ; 呀/aa3/-
+m: 你/nǐ/0 ; 喜欢/xǐ huan/1 ; 小猫/xiǎo māo/2 ; 吗/ma/-
+t: 你/ni33/0 ; 鍾唔鍾意/dzəŋ33 m22 dzəŋ33 yi33/1 ; 貓仔/miu55 dɔi55/2? ; 啊/a33/-
+s: ¿Te gustan los gatitos?/0,1,2
+f: Tu aimes les chatons ?/0,1,2
+d: Magst du Kätzchen?/0,1,2
+n: Cantonese splits the two-syllable verb: 鍾意 becomes 鍾唔鍾意 "li-not-like?". 仔 zai2 makes things little: 貓仔 "kitty".
+nt: 鍾意 dzəŋ33 yi33 is in Stephen Li's dictionary; 貓仔 is built from 貓 miu55 + 仔.
+
+@ What a Coincidence! | I like kittens too.
+g: I / also / like / kittens
+y: 我/ngo5/0 ; 都/dou1/1 ; 鍾意/zung1 ji3/2 ; 貓仔/maau1 zai2/3
+m: 我/wǒ/0 ; 也/yě/1 ; 喜欢/xǐ huan/2 ; 小猫/xiǎo māo/3
+t: 我/ŋɔi33/0 ; 都/du55/1 ; 鍾意/dzəŋ33 yi33/2 ; 貓仔/miu55 dɔi55/3?
+s: A mí también me gustan los gatitos./0,1,2,3
+f: Moi aussi, j'aime les chatons./0,1,2,3
+d: Ich mag Kätzchen auch./0,1,2,3
+n: Same "too" pattern as "I'm Chinese too".
+nt: See "Do you like kittens?".
+
+@ What a Coincidence! | Do you like Americanos?
+g: you / like or don't like / drinking / Americano
+y: 你/nei5/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 飲/jam2/2 ; 美式咖啡/mei5 sik1 gaa3 fe1/3 ; 呀/aa3/-
+m: 你/nǐ/0 ; 喜欢/xǐ huan/1 ; 喝/hē/2 ; 美式咖啡/měi shì kā fēi/3 ; 吗/ma/-
+t: 你/ni33/0 ; 鍾唔鍾意/dzəŋ33 m22 dzəŋ33 yi33/1 ; 飲/ŋim55/2 ; 美式咖啡/mi55 sek55 ga33 fia55/3? ; 啊/a33/-
+s: ¿Te gusta el café americano?/0,1,2,3
+f: Tu aimes l'americano ?/0,1,2,3
+d: Magst du Americano?/0,1,2,3
+n: 美式 "American-style". Cantonese reads 咖啡 as gaa3 fe1, close to English "coffee".
+nt: 咖啡 ga33 fia55 is in Stephen Li's dictionary; 美式 is a guess.
+
+@ What a Coincidence! | Yes, I like it.
+g: yes / I / like / drinking (it)
+y: 係呀/hai6 aa3/0 ; 我/ngo5/1 ; 鍾意/zung1 ji3/2 ; 飲/jam2/3
+m: 对的/duì de/0 ; 我/wǒ/1 ; 喜欢/xǐ huan/2 ; 喝/hē/3
+t: 系啊/hai32 a33/0 ; 我/ŋɔi33/1 ; 鍾意/dzəŋ33 yi33/2 ; 飲/ŋim55/3
+s: Sí, me gusta./0,1,2,3
+f: Oui, j'aime bien./0,1,2,3
+d: Ja, mag ich./0,1,2,3
+n: Mandarin 对的 duì de "that's right" works as "yes". Cantonese answers with 係呀 hai6 aa3.
+nt: 飲 ŋim55 "drink" is in Stephen Li's dictionary.
