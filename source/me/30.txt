@@ -1,0 +1,45 @@
+= 722 want / don't want
+pt: quero / não quero/0,1
+fa: می‌خواهم / نمی‌خواهم{mikhāham / nemikhāham}/0,1
+fw: می‌خوام / نمی‌خوام || mikhām / nemikhām
+la: بدي / ما بدي{baddi / ma baddi}/0,1
+eg: عايز / مش عايز || 'āyez / mesh 'āyez
+ms: أريد / لا أريد || urīd / lā urīd
+he: רוצה / לא רוצה{rotse / lo rotse}/0,1
+tr: istiyorum / istemiyorum/0,1
+= 723 good / not good
+pt: bom / não é bom/0,1
+fa: خوب / خوب نیست{khub / khub nist}/0,1
+fw: خوبه / خوب نیست || khube / khub nist
+la: منيح / مش منيح{mnīḥ / mish mnīḥ}/0,1
+eg: كويس / مش كويس || kwayyes / mesh kwayyes
+ms: جيد / ليس جيداً || jayyid / laysa jayyidan
+he: טוב / לא טוב{tov / lo tov}/0,1
+tr: iyi / iyi değil/0,1
+= 724 it is / it isn't
+pt: é / não é/0,1
+fa: هست / نیست{hast / nist}/0,1
+fw: آره / نه || āre / na
+la: إيه / لأ{ēh / laʔ}/0,1
+eg: أيوه / لأ || aywa / laʔ
+ms: نعم / لا || na'am / lā
+he: כן / לא{ken / lo}/0,1
+tr: evet / hayır/0,1
+= 725 know / don't know
+pt: sei / não sei/0,1
+fa: می‌دانم / نمی‌دانم{midānam / nemidānam}/0,1
+fw: می‌دونم / نمی‌دونم || midunam / nemidunam
+la: بعرف / ما بعرف{ba'ref / ma ba'ref}/0,1
+eg: عارف / مش عارف || 'āref / mesh 'āref
+ms: أعرف / لا أعرف || a'rif / lā a'rif
+he: יודע / לא יודע{yode'a / lo yode'a}/0,1
+tr: biliyorum / bilmiyorum/0,1
+= 726 can / can't
+pt: pode / não pode/0,1
+fa: می‌شود / نمی‌شود{mishavad / nemishavad}/0,1
+fw: می‌شه / نمی‌شه || mishe / nemishe
+la: فيك / ما فيك{fīk / ma fīk}/0,1
+eg: ينفع / ما ينفعش || yenfa' / ma yenfa'sh
+ms: يمكن / لا يمكن || yumkin / lā yumkin
+he: אפשר / אי אפשר{efshar / i efshar}/0,1
+tr: olur / olmaz/0,1

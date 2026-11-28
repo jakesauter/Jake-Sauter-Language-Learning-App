@@ -1,0 +1,54 @@
+@ Yes or Not | want / don't want
+g: want / don't want
+y: 要/jiu3/0 ; 唔要/m4 jiu3/1
+m: 要/yào/0 ; 不要/bú yào/1
+t: 要/yiau33/0 ; 唔要/m22 yiau33/1
+s: quiero / no quiero/0,1
+f: je veux / je ne veux pas/0,1
+d: will / will nicht/0,1
+n: From a reel on 不 pairs. Mandarin adds 不 bù; Cantonese adds 唔 m4. Note 不 becomes bú before a 4th tone (bú yào).
+nt: 要 yiau33 is in Stephen Li's dictionary; Taishanese negates with 唔 m22.
+
+@ Yes or Not | good / not good
+g: good / not good
+y: 好/hou2/0 ; 唔好/m4 hou2/1
+m: 好/hǎo/0 ; 不好/bù hǎo/1
+t: 好/hɔu55/0 ; 唔好/m22 hɔu55/1
+s: bueno / no es bueno/0,1
+f: bien / pas bien/0,1
+d: gut / nicht gut/0,1
+n: Watch out: Cantonese 唔好 before a verb also means "don't!": 唔好走 "don't go!".
+nt: 好 hɔu55 and 唔 m22 are in Stephen Li's dictionary.
+
+@ Yes or Not | it is / it isn't
+g: it is / it isn't
+y: 係/hai6/0 ; 唔係/m4 hai6/1
+m: 是/shì/0 ; 不是/bú shì/1
+t: 系/hai32/0 ; 唔系/mai32/1
+s: sí, es / no, no es/0,1
+f: c'est ça / ce n'est pas ça/0,1
+d: ja, stimmt / nein, stimmt nicht/0,1
+n: Chinese has no single word for "yes" or "no": you repeat the verb. 係 / 唔係 answers "is it…?" questions.
+nt: Taishanese squeezes 唔系 into one syllable, mai32 (Stephen Li lists 系唔系 hai32 mai32).
+
+@ Yes or Not | know / don't know
+g: know / don't know
+y: 知道/zi1 dou3/0 ; 唔知道/m4 zi1 dou3/1
+m: 知道/zhī dào/0 ; 不知道/bù zhī dào/1
+t: 知𡃴/i33 tui22/0 ; 唔知𡃴/m22 i33 tui22/1
+s: sé / no sé/0,1
+f: je sais / je ne sais pas/0,1
+d: weiß ich / weiß ich nicht/0,1
+n: Same 唔 pattern. Day to day Cantonese often shortens to 知 / 唔知.
+nt: 知𡃴 i33 tui22 "know about" is in Stephen Li's dictionary.
+
+@ Yes or Not | can / can't
+g: can / can't
+y: 可以/ho2 ji5/0 ; 唔可以/m4 ho2 ji5/1
+m: 可以/kě yǐ/0 ; 不可以/bù kě yǐ/1
+t: 可以/hɔ55 yi21/0 ; 唔可以/m22 hɔ55 yi21/1
+s: se puede / no se puede/0,1
+f: on peut / on ne peut pas/0,1
+d: darf man / darf man nicht/0,1
+n: 可以 is "allowed to". Answer 可唔可以…? ("can or can't…?") with 可以 or 唔可以.
+nt: 可以 hɔ55 yi21 is in Stephen Li's dictionary.
