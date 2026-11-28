@@ -1,0 +1,54 @@
+= 750 I'm so frustrated.
+pt: Estou tão frustrado./0,1,2
+fa: خیلی کلافه‌ام.{kheyli kalāfe-am.}/0,1,2
+fw: خیلی کلافه‌م. || kheyli kalāfam.
+la: كتير متضايق.{ktīr mitḍāyeʔ.}/0,1,2
+eg: أنا متضايق أوي. || ana metḍāyeʔ awi.
+ms: أنا محبط جداً. || anā muḥbaṭ jiddan.
+he: אני כל כך מתוסכל.{ani kol kach metuskal.}/0,1,2
+tr: Çok sinirliyim./0,1,2
+= 751 Why do I have to think for so long?
+pt: Por que eu tenho que pensar tanto?/0,1,2,3
+fa: چرا باید این‌قدر فکر کنم؟{cherā bāyad inghadr fekr konam?}/0,1,2,3
+fw: چرا باید این‌قدر فکر کنم؟ || cherā bāyad inghadr fekr konam?
+la: ليش لازم فكّر كل هالقد؟{lēsh lāzem fakker kell hal-ʔadd?}/0,1,2,3
+eg: ليه لازم أفكر كل ده؟ || lēh lāzem afakkar koll da?
+ms: لماذا عليّ أن أفكر طويلاً؟ || limādhā 'alayya an ufakkira ṭawīlan?
+he: למה אני צריך לחשוב כל כך הרבה זמן?{lama ani tsarich laḥshov kol kach harbe zman?}/0,1,2,3
+tr: Neden bu kadar uzun düşünmem gerekiyor?/0,1,2,3
+= 752 I want to understand right away.
+pt: Quero entender na hora./0,1,2,3
+fa: می‌خواهم فوراً بفهمم.{mikhāham fowran befahmam.}/0,1,2,3
+fw: می‌خوام فوری بفهمم. || mikhām fori befahmam.
+la: بدي إفهم دغري.{baddi efham dughri.}/0,1,2,3
+eg: عايز أفهم على طول. || 'āyez afham 'ala ṭūl.
+ms: أريد أن أفهم فوراً. || urīdu an afhama fawran.
+he: אני רוצה להבין מיד.{ani rotse lehavin miyad.}/0,1,2,3
+tr: Hemen anlamak istiyorum./0,1,2,3
+= 753 It doesn't happen in a day or two.
+pt: Isso não acontece em um ou dois dias./0,1
+fa: یکی دو روزه نمی‌شود.{yeki do ruze nemishavad.}/0,1
+fw: یکی دو روزه نمی‌شه. || yeki do ruze nemishe.
+la: ما بتصير بيوم ولا يومين.{ma btṣīr b-yōm walla yōmēn.}/0,1
+eg: مش بتحصل في يوم ولا يومين. || mesh betoḥṣal fi yōm walla yomēn.
+ms: لا يحدث هذا في يوم أو يومين. || lā yaḥduthu hādhā fī yawmin aw yawmayn.
+he: זה לא קורה ביום או יומיים.{ze lo kore be-yom o yomayim.}/0,1
+tr: Bir iki günde olmuyor./0,1
+= 754 You're making progress.
+pt: Você está progredindo./0,1
+fa: داری پیشرفت می‌کنی.{dāri pishraft mikoni.}/0,1
+fw: داری پیشرفت می‌کنی. || dāri pishraft mikoni.
+la: عم تتحسّن.{'am titḥassan.}/0,1
+eg: إنت بتتحسن. || enta betetḥassen.
+ms: أنت تتقدم. || anta tataqaddam.
+he: אתה מתקדם.{ata mitkadem.}/0,1
+tr: İlerliyorsun./0,1
+= 755 You have to trust the process.
+pt: Você tem que confiar no processo./0,1,2,3
+fa: باید به این روند اعتماد کنی.{bāyad be in ravand e'temād koni.}/0,1,2,3
+fw: باید به این روند اعتماد کنی. || bāyad be in ravand e'temād koni.
+la: لازم تثق بالمسار.{lāzem tithaʔ bel-masār.}/0,1,2,3
+eg: لازم تثق في الطريقة. || lāzem tethaʔ fet-ṭarīʔa.
+ms: عليك أن تثق بالعملية. || 'alayka an tathiqa bil-'amaliyya.
+he: אתה צריך לסמוך על התהליך.{ata tsarich lismoch al ha-tahalich.}/0,1,2,3
+tr: Sürece güvenmen lazım./0,1,2,3

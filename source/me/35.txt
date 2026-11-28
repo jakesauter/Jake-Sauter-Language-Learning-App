@@ -1,0 +1,45 @@
+= 756 I'm your boss.
+pt: Eu sou seu chefe./0,1,2,3
+fa: من رئیس تو هستم.{man ra'is-e to hastam.}/0,1,2,3
+fw: من رئیستم. || man ra'isetam.
+la: أنا مديرك.{ana mudīrak.}/0,1,2,3
+eg: أنا مديرك. || ana modīrak.
+ms: أنا مديرك. || anā mudīruk.
+he: אני הבוס שלך.{ani ha-bos shelcha.}/0,1,2,3
+tr: Ben senin patronunum./0,1,2,3
+= 757 The boss drinks first.
+pt: O chefe bebe primeiro./0,1,2
+fa: اول رئیس می‌نوشد.{avval ra'is minushad.}/0,1,2
+fw: اول رئیس می‌خوره. || avval ra'is mikhore.
+la: المدير بيشرب أول.{el-mudīr byishrab awwal.}/0,1,2
+eg: المدير يشرب الأول. || el-modīr yeshrab el-awwel.
+ms: المدير يشرب أولاً. || al-mudīr yashrabu awwalan.
+he: הבוס שותה ראשון.{ha-bos shote rishon.}/0,1,2
+tr: Önce patron içer./0,1,2
+= 758 This tastes so good!
+pt: Que delícia!/0,1
+fa: خیلی خوشمزه است!{kheyli khoshmaze ast!}/0,1
+fw: خیلی خوشمزه‌ست! || kheyli khoshmazast!
+la: كتير طيّب!{ktīr ṭayyeb!}/0,1
+eg: حلو أوي! || ḥelw awi!
+ms: لذيذ جداً! || ladhīdh jiddan!
+he: זה כל כך טעים!{ze kol kach ta'im!}/0,1
+tr: Çok lezzetli!/0,1
+= 759 I told you it's good.
+pt: Eu te disse que era bom./0,1,2
+fa: بهت گفتم خوبه.{behet goftam khube.}/0,1,2
+fw: بهت گفتم خوبه. || behet goftam khube.
+la: قلتلك طيّب.{ʔeltellak ṭayyeb.}/0,1,2
+eg: قلتلك حلو. || ʔoltelak ḥelw.
+ms: قلت لك إنه جيد. || qultu laka innahu jayyid.
+he: אמרתי לך שזה טוב.{amarti lecha she-ze tov.}/0,1,2
+tr: Sana iyi olduğunu söylemiştim./0,1,2
+= 760 It's not blue, it's green.
+pt: Não é azul, é verde./0,1,2,3
+fa: آبی نیست، سبز است.{ābi nist, sabz ast.}/0,1,2,3
+fw: آبی نیست، سبزه. || ābi nist, sabze.
+la: مش أزرق، أخضر.{mish azraʔ, akhḍar.}/0,1,2,3
+eg: مش أزرق، ده أخضر. || mesh azraʔ, da akhḍar.
+ms: ليس أزرق، إنه أخضر. || laysa azraq, innahu akhḍar.
+he: זה לא כחול, זה ירוק.{ze lo kaḥol, ze yarok.}/0,1,2,3
+tr: Mavi değil, yeşil./0,1,2,3

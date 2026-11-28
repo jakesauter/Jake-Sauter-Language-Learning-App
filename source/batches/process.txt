@@ -1,0 +1,65 @@
+@ Trust the Process | I'm so frustrated.
+g: I / so / frustrated
+y: 我/ngo5/0 ; 好/hou2/1 ; 煩/faan4/2
+m: 我/wǒ/0 ; 好/hǎo/1 ; 烦/fán/2
+t: 我/ŋɔi33/0 ; 好/hɔu55/1 ; 煩/fan22/2
+s: Estoy muy frustrado./0,1,2
+f: Je suis tellement frustré./0,1,2
+d: Ich bin so frustriert./0,1,2
+n: From a Mandarin pep-talk reel about learning to listen. 煩 faan4 is "annoyed / fed up", the same word in all three.
+nt: 煩 fan22 "to annoy" is in Stephen Li's dictionary.
+
+@ Trust the Process | Why do I have to think for so long?
+g: why / have to / think / so long
+y: 點解/dim2 gaai2/0 ; 要/jiu3/1 ; 諗/nam2/2 ; 咁耐/gam3 noi6/3
+m: 为什么/wèi shén me/0 ; 要/yào/1 ; 想/xiǎng/2 ; 很久/hěn jiǔ/3
+t: 幾解/gi55 gai55/0 ; 要/yiau33/1 ; 想/ɬiaŋ55/2 ; 咁耐/gam33 nɔi32/3?
+s: ¿Por qué tengo que pensar tanto?/0,1,2,3
+f: Pourquoi je dois réfléchir si longtemps ?/0,1,2,3
+d: Warum muss ich so lange nachdenken?/0,1,2,3
+n: Cantonese "think" is 諗 nam2 (Mandarin 想). 咁耐 gam3 noi6 "so long".
+nt: Taishanese 幾解 gi55 gai55 "why" is in Stephen Li's dictionary; 咁耐 is a guess.
+
+@ Trust the Process | I want to understand right away.
+g: I / want to / right away / understand (what I hear)
+y: 我/ngo5/0 ; 想/soeng2/1 ; 即刻/zik1 hak1/2 ; 聽得明/teng1 dak1 ming4/3
+m: 我/wǒ/0 ; 想/xiǎng/1 ; 马上/mǎ shàng/2 ; 就能听懂/jiù néng tīng dǒng/3
+t: 我/ŋɔi33/0 ; 想/ɬiaŋ55/1 ; 即刻/dɛt55 hak55/2 ; 聽得明/hiaŋ33 ak55 mein22/3?
+s: Quiero entenderlo enseguida./0,1,2,3
+f: Je veux comprendre tout de suite./0,1,2,3
+d: Ich will es sofort verstehen./0,1,2,3
+n: 聽得明 teng1 dak1 ming4 "able to understand by listening". Mandarin says 听懂 tīng dǒng.
+nt: 即刻 dɛt55 hak55 and 明 mein22 "understand" are in Stephen Li's dictionary.
+
+@ Trust the Process | It doesn't happen in a day or two.
+g: it's not / one day, two days
+y: 唔係/m4 hai6/0 ; 一日兩日/jat1 jat6 loeng5 jat6/1
+m: 不是/bú shì/0 ; 一天两天/yì tiān liǎng tiān/1
+t: 唔系/mai32/0 ; 一日兩日/yit55 ŋit32 liaŋ55 ŋit32/1?
+s: No pasa en uno o dos días./0,1
+f: Ça ne se fait pas en un jour ou deux./0,1
+d: Das geht nicht in ein, zwei Tagen./0,1
+n: "Not one day, two days": a set phrase for anything that takes a long time.
+nt: The day readings are guesses built from 日日 ŋit "day by day".
+
+@ Trust the Process | You're making progress.
+g: you / are making progress
+y: 你/nei5/0 ; 進步緊/zeon3 bou6 gan2/1
+m: 你/nǐ/0 ; 在进步/zài jìn bù/1
+t: 你/ni33/0 ; 進步緊/din33 bu32 gin55/1?
+s: Estás progresando./0,1
+f: Tu progresses./0,1
+d: Du machst Fortschritte./0,1
+n: Cantonese puts 緊 gan2 after a verb for "-ing"; Mandarin puts 在 zài before it.
+nt: 進步 din33 bu32 is in Stephen Li's dictionary; the -ing ending is a guess.
+
+@ Trust the Process | You have to trust the process.
+g: you / have to / trust / this process
+y: 你/nei5/0 ; 要/jiu3/1 ; 相信/soeng1 seon3/2 ; 呢個過程/ni1 go3 gwo3 cing4/3
+m: 你/nǐ/0 ; 要/yào/1 ; 相信/xiāng xìn/2 ; 这个过程/zhè ge guò chéng/3
+t: 你/ni33/0 ; 要/yiau33/1 ; 相信/ɬiaŋ33 ɬin33/2 ; 該個過程/kɔi21 gɔi33 gɔ33 tsein22/3?
+s: Tienes que confiar en el proceso./0,1,2,3
+f: Il faut faire confiance au processus./0,1,2,3
+d: Du musst dem Prozess vertrauen./0,1,2,3
+n: The reel's message: you may not feel it, but you're improving.
+nt: 相信 ɬiaŋ33 ɬin33 is in Stephen Li's dictionary; 過程 is a guess.

@@ -1,0 +1,54 @@
+@ Big Boss | I'm your boss.
+g: I / am / your / boss
+y: 我/ngo5/0 ; 係/hai6/1 ; 你個/nei5 go3/2 ; 老細/lou5 sai3/3
+m: 我/wǒ/0 ; 是/shì/1 ; 你的/nǐ de/2 ; 老板/lǎo bǎn/3
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 你個/ni33 gɔi33/2 ; 老細/lɔu55 ɬai21/3
+s: Soy tu jefe./0,1,2,3
+f: Je suis ton patron./0,1,2,3
+d: Ich bin dein Boss./0,1,2,3
+n: From a reel: teaching a girlfriend Cantonese over bubble tea. 老細 lou5 sai3 "boss", literally "old small". 你個 nei5 go3 "your (one)": Cantonese uses the counting word as "my / your".
+nt: 老細 lɔu55 ɬai21 is in Stephen Li's dictionary.
+
+@ Big Boss | The boss drinks first.
+g: the boss / drinks / first
+y: 老細/lou5 sai3/0 ; 飲/jam2/1 ; 先/sin1/2
+m: 老板/lǎo bǎn/0 ; 先/xiān/2 ; 喝/hē/1
+t: 老細/lɔu55 ɬai21/0 ; 飲/ŋim55/1 ; 先/ɬein33/2
+s: El jefe bebe primero./0,1,2
+f: Le patron boit en premier./0,1,2
+d: Der Chef trinkt zuerst./0,1,2
+n: Cantonese puts 先 sin1 "first" at the END; Mandarin puts it before the verb. The reel says 大佬 daai6 lou2 "big boss / big brother".
+nt: 飲 ŋim55 "drink" is in Stephen Li's dictionary.
+
+@ Big Boss | This tastes so good!
+g: so / tasty (to drink)
+y: 好/hou2/0 ; 好飲/hou2 jam2/1 ; 呀/aa3/-
+m: 好/hǎo/0 ; 好喝/hǎo hē/1 ; 啊/a/-
+t: 好/hɔu55/0 ; 好飲/hɔu55 ŋim55/1 ; 啊/a33/-
+s: ¡Qué rico está!/0,1
+f: C'est trop bon !/0,1
+d: Das schmeckt so gut!/0,1
+n: 好飲 hou2 jam2 "good to drink" is for drinks and soup; for food it's 好食 hou2 sik6. 好好飲 = "so tasty".
+nt: 好飲 hɔu55 ŋim55 is in Stephen Li's dictionary.
+
+@ Big Boss | I told you it's good.
+g: I / (already) said / it's tasty
+y: 我/ngo5/0 ; 都話/dou1 waa6/1 ; 好飲/hou2 jam2/2 ; 㗎啦/gaa3 laa1/-
+m: 我/wǒ/0 ; 都说/dōu shuō/1 ; 好喝/hǎo hē/2 ; 了吧/le ba/-
+t: 我/ŋɔi33/0 ; 都話/u33 va32/1? ; 好飲/hɔu55 ŋim55/2 ; 啦/la33/-
+s: Te dije que estaba bueno./0,1,2
+f: Je t'avais dit que c'était bon./0,1,2
+d: Ich hab dir doch gesagt, es ist gut./0,1,2
+n: 都話 dou1 waa6 "I did say": the "told you so" phrase.
+nt: 話 va32 "said" is in Stephen Li's dictionary; 都 is a guess.
+
+@ Big Boss | It's not blue, it's green.
+g: not / blue / it's / green
+y: 唔係/m4 hai6/0 ; 藍色/laam4 sik1/1 ; 係/hai6/2 ; 綠色/luk6 sik1/3
+m: 不是/bú shì/0 ; 蓝色/lán sè/1 ; 是/shì/2 ; 绿色/lǜ sè/3
+t: 唔系/mai32/0 ; 藍色/lam22 sek55/1? ; 系/hai32/2 ; 綠色/lək32 sek55/3?
+s: No es azul, es verde./0,1,2,3
+f: Ce n'est pas bleu, c'est vert./0,1,2,3
+d: Das ist nicht blau, das ist grün./0,1,2,3
+n: In the reel she calls the matcha 藍色 "blue" and gets corrected: 綠色 luk6 sik1 is green.
+nt: 藍 lam22 and 綠 lək32 are in Stephen Li's dictionary; 色 is a guess.
