@@ -1,0 +1,43 @@
+@ Hong Kong Slang | She got rejected.
+g: she / got rejected ("ate a lemon")
+y: 佢/keoi5/0 ; 食咗/sik6 zo2/1 ; 檸檬/ning4 mung1/1
+m: 她/tā/0 ; 被拒绝了/bèi jù jué le/1
+t: 佢/kui33/0 ; 吃敢/hiak33 gam55/1? ; 檸檬/nein22 məŋ55/1
+s: La rechazaron./0,1
+f: Elle s'est pris un râteau./0,1
+d: Sie hat einen Korb bekommen./0,1
+n: From a Hong Kong slang quiz. 食檸檬 sik6 ning4 mung1 "eat a lemon" = be turned down (sour!). Not food poisoning.
+nt: 檸檬 nein22 məŋ55 and the past marker 敢 gam55 are in Stephen Li's dictionary; the slang itself is Hong Kong Cantonese.
+
+@ Hong Kong Slang | He stood me up.
+g: he / stood me up ("released my plane")
+y: 佢/keoi5/0 ; 放我飛機/fong3 ngo5 fei1 gei1/1
+m: 他/tā/0 ; 放我鸽子/fàng wǒ gē zi/1
+t: 佢/kui33/0 ; 放我飛機/fɔŋ33 ŋɔi33 fi33 gi33/1?
+s: Me dejó plantado./0,1
+f: Il m'a posé un lapin./0,1
+d: Er hat mich versetzt./0,1
+n: 放飛機 fong3 fei1 gei1 "release a plane" = not show up. Mandarin has its own bird version: 放鸽子 fàng gē zi "release the pigeons".
+nt: 放 fɔŋ33 and 飛機 fi33 gi33 are in Stephen Li's dictionary; the slang is Hong Kong Cantonese.
+
+@ Hong Kong Slang | This job is really draining.
+g: this job / is really intense
+y: 呢份工/ni1 fan6 gung1/0 ; 好chur/hou2 ceo4/1
+m: 这份工作/zhè fèn gōng zuò/0 ; 好累/hǎo lèi/1
+t: 該份工/kɔi21 fun32 gəŋ33/0? ; 好辛苦/hɔu55 ɬin33 fu55/1
+s: Este trabajo es agotador./0,1
+f: Ce boulot est épuisant./0,1
+d: Dieser Job ist echt anstrengend./0,1
+n: "Chur" is usually written in English letters: non-stop, intense, wears you out. 份 fan6 counts jobs.
+nt: Taishanese has no "chur"; 辛苦 ɬin33 fu55 "exhausting" is in Stephen Li's dictionary.
+
+@ Hong Kong Slang | I can't bear to watch.
+g: I / can't bear to watch ("have no eyes to see")
+y: 我/ngo5/0 ; 冇眼睇/mou5 ngaan5 tai2/1
+m: 我/wǒ/0 ; 看不下去/kàn bu xià qù/1
+t: 我/ŋɔi33/0 ; 冇眼睇/mɔu33 ŋan55 hai55/1?
+s: No puedo ni mirar./0,1
+f: Je ne peux pas regarder ça./0,1
+d: Ich kann nicht hinsehen./0,1
+n: 冇眼睇 mou5 ngaan5 tai2 "no eyes to look" = it's too painful/embarrassing to watch. The quiz's example: watching you try a tone.
+nt: 冇 mɔu33, 眼 ŋan55 and 睇 hai55 are in Stephen Li's dictionary.
