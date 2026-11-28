@@ -1,0 +1,45 @@
+= 780 What do I do?!
+pt: E agora, o que eu faço?!/0,1
+fa: حالا چکار کنم؟!{hālā chekār konam?!}/0,1
+fw: حالا چی‌کار کنم؟! || hālā chikār konam?!
+la: شو بعمل؟!{shu ba'mel?!}/0,1
+eg: أعمل إيه؟! || a'mel ēh?!
+ms: ماذا أفعل؟! || mādhā af'al?!
+he: מה אני עושה?!{ma ani ose?!}/0,1
+tr: Ne yapacağım?!/0,1
+= 781 There's not enough time!
+pt: Não dá tempo!/0,1,2
+fa: وقت کافی نیست!{vaght kāfi nist!}/0,1,2
+fw: وقت نمی‌رسه! || vaght nemirese!
+la: ما في وقت كافي!{ma fī waʔt kāfi!}/0,1,2
+eg: الوقت مش كفاية! || el-waʔt mesh kefāya!
+ms: الوقت لا يكفي! || al-waqt lā yakfī!
+he: אין מספיק זמן!{ein maspik zman!}/0,1,2
+tr: Zaman yetmiyor!/0,1,2
+= 782 There's no time!
+pt: Não tem tempo!/0,1
+fa: وقت نیست!{vaght nist!}/0,1
+fw: وقت نداریم! || vaght nadārim!
+la: ما في وقت!{ma fī waʔt!}/0,1
+eg: مفيش وقت! || mafīsh waʔt!
+ms: لا يوجد وقت! || lā yūjad waqt!
+he: אין זמן!{ein zman!}/0,1
+tr: Hiç zaman yok!/0,1
+= 783 What happened, Uncle Chan?
+pt: O que aconteceu, tio Chan?/0,1
+fa: چی شده، عمو چان؟{chi shode, amu chān?}/0,1
+fw: چی شده عمو چان؟ || chi shode amu chān?
+la: شو صار يا عمّو تشان؟{shu ṣār yā 'ammo chan?}/0,1
+eg: إيه اللي حصل يا عمو تشان؟ || ēh elli ḥaṣal yā 'ammo chan?
+ms: ماذا حدث يا عم تشان؟ || mādhā ḥadatha yā 'amm chan?
+he: מה קרה, דוד צ'אן?{ma kara, dod chan?}/0,1
+tr: Ne oldu Chan amca?/0,1
+= 784 Hurry up!
+pt: Anda logo!/0
+fa: عجله کن!{ajale kon!}/0
+fw: زود باش! || zud bāsh!
+la: يلا بسرعة!{yalla b-sur'a!}/0
+eg: يلا بسرعة! || yalla b-sor'a!
+ms: أسرع! || asri'!
+he: תמהר!{temaher!}/0
+tr: Acele et!/0

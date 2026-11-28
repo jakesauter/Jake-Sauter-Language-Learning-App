@@ -1,0 +1,54 @@
+@ No Time! | What do I do?!
+g: how / (to) handle it
+y: 點/dim2/0 ; 算/syun3/1 ; 呀/aa3/-
+m: 怎么/zěn me/0 ; 办/bàn/1 ; 啊/a/-
+t: 幾何/gi55 hɔu215/0 ; 算/ɬɔn33/1? ; 啊/a33/-
+s: ¡¿Qué hago?!/0,1
+f: Qu'est-ce que je fais ?!/0,1
+d: Was mach ich jetzt?!/0,1
+n: From a Cantonese reel (an old man in a panic). 點算呀 dim2 syun3 aa3 is the short, panicked form of 點算好 "what should we do?".
+nt: 幾何 gi55 hɔu215 "how" is in Stephen Li's dictionary; 算 is a guess.
+
+@ No Time! | There's not enough time!
+g: not / enough / time
+y: 唔/m4/0 ; 夠/gau3/1 ; 時間/si4 gaan3/2 ; 啦/laa3/-
+m: 时间/shí jiān/2 ; 不/bú/0 ; 够/gòu/1 ; 了/le/-
+t: 唔/m22/0 ; 夠/gəu33/1 ; 時間/si22 gan33/2 ; 啦/la33/-
+s: ¡No hay tiempo suficiente!/0,1,2
+f: Il n'y a pas assez de temps !/0,1,2
+d: Die Zeit reicht nicht!/0,1,2
+n: Cantonese puts 唔夠 "not enough" BEFORE the noun; Mandarin says "time not enough" (时间不够).
+nt: 唔夠 m22 gəu33 and 時間 si22 gan33 are in Stephen Li's dictionary.
+
+@ No Time! | There's no time!
+g: there's no / time
+y: 冇/mou5/0 ; 時間/si4 gaan3/1 ; 啦/laa3/-
+m: 没/méi/0 ; 时间/shí jiān/1 ; 了/le/-
+t: 冇/mɔu33/0 ; 時間/si22 gan33/1 ; 啦/la33/-
+s: ¡No hay tiempo!/0,1
+f: On n'a pas le temps !/0,1
+d: Keine Zeit!/0,1
+n: 冇 mou5 "there isn't". Stronger than "not enough time".
+nt: 冇 mɔu33 is in Stephen Li's dictionary.
+
+@ No Time! | What happened, Uncle Chan?
+g: what's the matter / Uncle Chan
+y: 做咩事/zou6 me1 si6/0 ; 呀/aa3/- ; 陳伯/can4 baak3/1
+m: 怎么了/zěn me le/0 ; 陈伯/chén bó/1
+t: 做乜事/du33 mɔt55 si32/0? ; 啊/a33/- ; 陳伯/tsin22 bak21/1?
+s: ¿Qué pasa, tío Chan?/0,1
+f: Qu'est-ce qui se passe, oncle Chan ?/0,1
+d: Was ist los, Onkel Chan?/0,1
+n: 伯 baak3 "uncle" is polite for any older man: surname + 伯. 做咩事 zou6 me1 si6 "what's going on?".
+nt: 做乜 du33 mɔt55 and 伯 bak21 are in Stephen Li's dictionary.
+
+@ No Time! | Hurry up!
+g: faster
+y: 快啲/faai3 di1/0 ; 啦/laa1/-
+m: 快点/kuài diǎn/0 ; 吧/ba/-
+t: 快快/fai33 fai335/0 ; 啦/la33/-
+s: ¡Date prisa!/0
+f: Dépêche-toi !/0
+d: Beeil dich!/0
+n: 快啲 faai3 di1 "a bit faster". Taishanese doubles it instead: 快快.
+nt: Taishanese 快快 fai33 fai335 "quickly" is in Stephen Li's dictionary.
