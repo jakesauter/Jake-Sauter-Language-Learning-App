@@ -1,0 +1,63 @@
+= 761 My friend and I went out for hot pot.
+pt: Eu e meu amigo saímos para comer hot pot./0,1,2,3,4
+fa: من و دوستم رفتیم هات‌پات بخوریم.{man o dustam raftim hātpāt bokhorim.}/0,1,2,3,4
+fw: من و دوستم رفتیم هات‌پات بخوریم. || man o dustam raftim hātpāt bokhorim.
+la: أنا ورفيقي طلعنا ناكل هوت بوت.{ana w rfīʔi ṭle'na nākol hot pot.}/0,1,2,3,4
+eg: أنا وصاحبي خرجنا ناكل هوت بوت. || ana w ṣāḥbi kharagna nākol hot pot.
+ms: خرجت أنا وصديقي لتناول الهوت بوت. || kharajtu anā wa-ṣadīqī li-tanāwul al-hot pot.
+he: אני וחבר שלי יצאנו לאכול הוט פוט.{ani ve-ḥaver sheli yatsanu le'echol hot pot.}/0,1,2,3,4
+tr: Arkadaşımla hot pot yemeye çıktık./0,1,2,3,4
+= 762 This is my dipping sauce.
+pt: Esse é o meu molho./0,1,2,3
+fa: این سس من است.{in sos-e man ast.}/0,1,2,3
+fw: این سس منه. || in sos-e mane.
+la: هيدي صلصتي.{hayde ṣalṣti.}/0,1,2,3
+eg: دي الصوص بتاعي. || di eṣ-ṣoṣ betā'i.
+ms: هذه صلصتي. || hādhihi ṣalṣatī.
+he: זה הרוטב שלי.{ze ha-rotev sheli.}/0,1,2,3
+tr: Bu benim sosum./0,1,2,3
+= 763 My friend is cooking the food.
+pt: Meu amigo está cozinhando a comida./0,1
+fa: دوستم دارد غذا را می‌پزد.{dustam dārad ghazā rā mipazad.}/0,1
+fw: دوستم داره غذا رو می‌پزه. || dustam dāre ghazā ro mipaze.
+la: رفيقي عم يطبخ الأكل.{rfīʔi 'am yuṭbokh el-akl.}/0,1
+eg: صاحبي بيطبخ الأكل. || ṣāḥbi biyoṭbokh el-akl.
+ms: صديقي يطبخ الطعام. || ṣadīqī yaṭbukhu aṭ-ṭa'ām.
+he: החבר שלי מבשל את האוכל.{ha-ḥaver sheli mevashel et ha-ochel.}/0,1
+tr: Arkadaşım yemeği pişiriyor./0,1
+= 764 It's so delicious!
+pt: Que delícia!/0,1
+fa: خیلی خوشمزه است!{kheyli khoshmaze ast!}/0,1
+fw: خیلی خوشمزه‌ست! || kheyli khoshmazast!
+la: كتير طيّب!{ktīr ṭayyeb!}/0,1
+eg: طعمه حلو أوي! || ṭa'mo ḥelw awi!
+ms: لذيذ جداً! || ladhīdh jiddan!
+he: זה כל כך טעים!{ze kol kach ta'im!}/0,1
+tr: Çok lezzetli!/0,1
+= 765 I need to blow on it first.
+pt: Preciso assoprar primeiro./0,1,2,3
+fa: اول باید فوتش کنم.{avval bāyad futesh konam.}/0,1,2,3
+fw: اول باید فوتش کنم. || avval bāyad futesh konam.
+la: لازم نفّخ عليه أول.{lāzem naffekh 'alē awwal.}/0,1,2,3
+eg: لازم أنفخ فيه الأول. || lāzem anfokh fīh el-awwel.
+ms: يجب أن أنفخ عليه أولاً. || yajibu an anfukha 'alayhi awwalan.
+he: אני צריך לנשוף עליו קודם.{ani tsarich linshof alav kodem.}/0,1,2,3
+tr: Önce üflemem lazım./0,1,2,3
+= 766 We're almost done eating.
+pt: Estamos quase terminando de comer./0,1,2
+fa: تقریباً غذامان تمام شده.{taghriban ghazāmān tamām shode.}/0,1,2
+fw: تقریباً غذامون تموم شد. || taghriban ghazāmun tamum shod.
+la: قرّبنا نخلّص أكل.{ʔarrabna nkhalleṣ akl.}/0,1,2
+eg: خلاص قربنا نخلص أكل. || khalāṣ ʔarrabna nkhallaṣ akl.
+ms: كدنا ننتهي من الأكل. || kidnā nantahī min al-akl.
+he: כמעט סיימנו לאכול.{kim'at siyamnu le'echol.}/0,1,2
+tr: Yemeği bitirmek üzereyiz./0,1,2
+= 767 I hope to come back next time.
+pt: Espero voltar da próxima vez./0,1,2
+fa: امیدوارم دفعه‌ی بعد دوباره بیایم.{omidvāram daf'e-ye ba'd dobāre biyāyam.}/0,1,2
+fw: امیدوارم دفعه بعد دوباره بیام. || omidvāram daf'e ba'd dobāre biyām.
+la: بتمنى إرجع المرة الجاية.{batmanna erja' el-marra ej-jāye.}/0,1,2
+eg: نفسي أرجع تاني المرة الجاية. || nefsi arga' tāni el-marra eg-gaya.
+ms: آمل أن أعود في المرة القادمة. || āmulu an a'ūda fī al-marra al-qādima.
+he: אני מקווה לחזור בפעם הבאה.{ani mekave laḥzor ba-pa'am ha-ba'a.}/0,1,2
+tr: Umarım bir dahaki sefere yine gelirim./0,1,2

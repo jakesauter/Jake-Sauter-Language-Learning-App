@@ -1,0 +1,76 @@
+@ Hot Pot | My friend and I went out for hot pot.
+g: I / and / friend / went out / to eat hot pot
+y: 我/ngo5/0 ; 同/tung4/1 ; 朋友/pang4 jau5/2 ; 出嚟/ceot1 lai4/3 ; 打邊爐/daa2 bin1 lou4/4
+m: 我/wǒ/0 ; 和/hé/1 ; 朋友/péng yǒu/2 ; 出来/chū lái/3 ; 吃火锅/chī huǒ guō/4
+t: 我/ŋɔi33/0 ; 同/həŋ22/1? ; 朋友/paŋ22 yiu21/2 ; 出來/tsut55 lɔi22/3? ; 打邊爐/a55 bein33 lu22/4
+s: Mi amigo y yo salimos a comer hot pot./0,1,2,3,4
+f: Mon ami et moi sommes sortis manger une fondue chinoise./0,1,2,3,4
+d: Mein Freund und ich waren Hot Pot essen./0,1,2,3,4
+n: From a slow Mandarin vlog at a beef hot-pot buffet. Mandarin 吃火锅 "eat fire-pot"; Cantonese says 打邊爐 daa2 bin1 lou4 "hit the side of the stove".
+nt: 打邊爐 a55 bein33 lu22 "hot pot" is in Stephen Li's dictionary.
+
+@ Hot Pot | This is my dipping sauce.
+g: this / is / my / dipping sauce
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 我嘅/ngo5 ge3/2 ; 醬料/zoeng3 liu2/3
+m: 这/zhè/0 ; 是/shì/1 ; 我的/wǒ de/2 ; 蘸料/zhàn liào/3
+t: 該個/kɔi21 gɔi33/0 ; 系/hai32/1 ; 我個/ŋɔi33 gɔi33/2 ; 醬料/diaŋ33 liau32/3?
+s: Esta es mi salsa./0,1,2,3
+f: C'est ma sauce./0,1,2,3
+d: Das ist meine Dip-Soße./0,1,2,3
+n: Everyone mixes their own sauce bowl at hot pot. Cantonese 醬料 zoeng3 liu2; Mandarin 蘸料 zhàn liào "dip stuff".
+nt: 醬 diaŋ33 is from Stephen Li's 海鮮醬; 料 is a guess.
+
+@ Hot Pot | My friend is cooking the food.
+g: my friend / is cooking (it)
+y: 我朋友/ngo5 pang4 jau5/0 ; 煮緊/zyu2 gan2/1
+m: 我的朋友/wǒ de péng yǒu/0 ; 正在烫/zhèng zài tàng/1
+t: 我朋友/ŋɔi33 paŋ22 yiu21/0 ; 煮緊/dzi55 gin55/1?
+s: Mi amigo está cocinando la comida./0,1
+f: Mon ami fait cuire la nourriture./0,1
+d: Mein Freund gart das Essen./0,1
+n: Mandarin 烫 tàng "scald" = dipping meat in the boiling broth. Cantonese just says 煮緊 zyu2 gan2 "cooking" (緊 = -ing).
+nt: 煮 dzi55 "cook" is in Stephen Li's dictionary.
+
+@ Hot Pot | It's so delicious!
+g: so / delicious (to eat)
+y: 好/hou2/0 ; 好食/hou2 sik6/1 ; 呀/aa3/-
+m: 很/hěn/0 ; 好吃/hǎo chī/1 ; 啊/a/-
+t: 好/hɔu55/0 ; 好吃/hɔu55 hiak33/1 ; 啊/a33/-
+s: ¡Está riquísimo!/0,1
+f: C'est trop bon !/0,1
+d: Das ist so lecker!/0,1
+n: For food it's 好食 hou2 sik6 ("good to eat"); for drinks, 好飲 hou2 jam2 (see the Big Boss topic).
+nt: Taishanese 好吃 hɔu55 hiak33 is in Stephen Li's dictionary.
+
+@ Hot Pot | I need to blow on it first.
+g: I / need to / blow on it a bit / first
+y: 我/ngo5/0 ; 要/jiu3/1 ; 吹吓/ceoi1 haa5/2 ; 先/sin1/3
+m: 我/wǒ/0 ; 要/yào/1 ; 吹一下/chuī yí xià/2
+t: 我/ŋɔi33/0 ; 要/yiau33/1 ; 吹下/tsui33 ha21/2 ; 先/ɬein33/3
+s: Primero tengo que soplarle./0,1,2,3
+f: Je dois d'abord souffler dessus./0,1,2,3
+d: Ich muss erst mal pusten./0,1,2,3
+n: Hot pot food comes out boiling. Cantonese adds 先 sin1 "first" at the end.
+nt: 吹 tsui33 "blow" is in Stephen Li's dictionary.
+
+@ Hot Pot | We're almost done eating.
+g: we / soon / finish eating
+y: 我哋/ngo5 dei6/0 ; 就快/zau6 faai3/1 ; 食完/sik6 jyun4/2 ; 喇/laa3/-
+m: 我们/wǒ men/0 ; 快/kuài/1 ; 吃完/chī wán/2 ; 了/le/-
+t: 我/ŋɔi21/0 ; 貪晌/ham33 hiaŋ55/1 ; 吃完/hiak33 jɔn22/2? ; 啊/a33/-
+s: Ya casi terminamos de comer./0,1,2
+f: On a presque fini de manger./0,1,2
+d: Wir sind fast fertig mit Essen./0,1,2
+n: 就快 zau6 faai3 "about to". 完 jyun4 after a verb means "finished".
+nt: Taishanese 貪晌 ham33 hiaŋ55 "soon" is in Stephen Li's dictionary; 完 is a guess.
+
+@ Hot Pot | I hope to come back next time.
+g: hope / next time / come again
+y: 希望/hei1 mong6/0 ; 下次/haa6 ci3/1 ; 再嚟/zoi3 lai4/2
+m: 希望/xī wàng/0 ; 下次/xià cì/1 ; 再来/zài lái/2
+t: 希望/hi33 mɔŋ32/0? ; 下次/ha32 ɬu33/1 ; 再來/dɔi33 lɔi22/2
+s: Espero volver la próxima vez./0,1,2
+f: J'espère revenir la prochaine fois./0,1,2
+d: Ich hoffe, ich komme wieder./0,1,2
+n: The vlog's goodbye. 再嚟 zoi3 lai4 "come again".
+nt: 下次 ha32 ɬu33 and 再 dɔi33 are in Stephen Li's dictionary; 希望 is a guess.
