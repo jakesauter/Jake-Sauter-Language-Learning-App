@@ -1,0 +1,81 @@
+= 732 I
+pt: eu/0
+fa: من{man}/0
+fw: من || man
+la: أنا{ana}/0
+eg: أنا || ana
+ms: أنا || anā
+he: אני{ani}/0
+tr: ben/0
+= 733 you
+pt: você/0
+fa: تو{to}/0
+fw: تو || to
+la: إنت{inta}/0
+eg: إنت || enta
+ms: أنت || anta
+he: אתה{ata}/0
+tr: sen/0
+= 734 we
+pt: nós/0
+fa: ما{mā}/0
+fw: ما || mā
+la: نحنا{naḥna}/0
+eg: إحنا || eḥna
+ms: نحن || naḥnu
+he: אנחנו{anaḥnu}/0
+tr: biz/0
+= 735 he
+pt: ele/0
+fa: او{u}/0
+fw: اون || un
+la: هو{huwwe}/0
+eg: هو || huwwa
+ms: هو || huwa
+he: הוא{hu}/0
+tr: o/0
+= 736 she
+pt: ela/0
+fa: او{u}/0
+fw: اون || un
+la: هي{hiyye}/0
+eg: هي || hiyya
+ms: هي || hiya
+he: היא{hi}/0
+tr: o/0
+= 737 they (all men)
+pt: eles/0
+fa: آن‌ها{ānhā}/0
+fw: اونا || unā
+la: هني{henne}/0
+eg: هم || humma
+ms: هم || hum
+he: הם{hem}/0
+tr: onlar/0
+= 738 they (all women)
+pt: elas/0
+fa: آن‌ها{ānhā}/0
+fw: اونا || unā
+la: هني{henne}/0
+eg: هم || humma
+ms: هنّ || hunna
+he: הן{hen}/0
+tr: onlar/0
+= 739 it
+pt: isso/0
+fa: آن{ān}/0
+fw: اون || un
+la: هو / هي{huwwe / hiyye}/0
+eg: ده / دي || da / di
+ms: هو / هي || huwa / hiya
+he: זה{ze}/0
+tr: o/0
+= 740 It's a dog.
+pt: Isso é um cachorro./0,1,2
+fa: این یک سگ است.{in yek sag ast.}/0,1,2
+fw: این یه سگه. || in ye sage.
+la: هيدا كلب.{hayda kalb.}/0,1,2
+eg: ده كلب. || da kalb.
+ms: إنه كلب. || innahu kalb.
+he: זה כלב.{ze kelev.}/0,1,2
+tr: Bu bir köpek./0,1,2

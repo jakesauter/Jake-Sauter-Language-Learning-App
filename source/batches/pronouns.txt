@@ -1,0 +1,98 @@
+@ Pronouns | I
+g: I
+y: 我/ngo5/0
+m: 我/wǒ/0
+t: 我/ŋɔi33/0
+s: yo/0
+f: je/0
+d: ich/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese eu. The reel's Cantonese sound-alike: 妖 jiu1.
+nt: 我 ŋɔi33 is in Stephen Li's dictionary.
+
+@ Pronouns | you
+g: you
+y: 你/nei5/0
+m: 你/nǐ/0
+t: 你/ni33/0
+s: tú/0
+f: tu/0
+d: du/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese você (sounds like 課些 fo3 se1 in the reel). 你 is one person; add 哋 dei6 for "you all".
+nt: 你 ni33 is in Stephen Li's dictionary.
+
+@ Pronouns | we
+g: we
+y: 我哋/ngo5 dei6/0
+m: 我们/wǒ men/0
+t: 我/ŋɔi21/0
+s: nosotros/0
+f: nous/0
+d: wir/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese nós. Cantonese adds 哋 dei6 to make plurals; Mandarin adds 们 men.
+nt: Taishanese makes "we" by changing the tone: ŋɔi33 "I" becomes ŋɔi21 "we".
+
+@ Pronouns | he
+g: he
+y: 佢/keoi5/0
+m: 他/tā/0
+t: 佢/kui33/0
+s: él/0
+f: il/0
+d: er/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese ele. Cantonese 佢 keoi5 is he, she AND it. Mandarin writes 他/她/它 but says them all tā.
+nt: 佢 kui33 "he, she" is in Stephen Li's dictionary.
+
+@ Pronouns | she
+g: she
+y: 佢/keoi5/0
+m: 她/tā/0
+t: 佢/kui33/0
+s: ella/0
+f: elle/0
+d: sie/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese ela. Spoken Chinese doesn't mark he vs she at all: same word, same sound.
+nt: Same 佢 kui33 as "he".
+
+@ Pronouns | they (all men)
+g: they (all men)
+y: 佢哋/keoi5 dei6/0
+m: 他们/tā men/0
+t: 㑢/kiak21/0
+s: ellos/0
+f: ils/0
+d: sie (Männer)/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese eles. Chinese only splits men/women in Mandarin writing (他们 vs 她们); speech is the same.
+nt: Taishanese 㑢 kiak21 "they" comes from Stephen Li's dictionary; check it with family.
+
+@ Pronouns | they (all women)
+g: they (all women)
+y: 佢哋/keoi5 dei6/0
+m: 她们/tā men/0
+t: 㑢/kiak21/0
+s: ellas/0
+f: elles/0
+d: sie (Frauen)/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese elas. Mixed groups are eles in Portuguese, 他们 in Mandarin writing.
+nt: Same 㑢 kiak21 as above.
+
+@ Pronouns | it
+g: it
+y: 佢/keoi5/0
+m: 它/tā/0
+t: 佢/kui33/0
+s: eso/0
+f: ça/0
+d: es/0
+n: From a reel teaching Portuguese pronouns in Cantonese. Portuguese has no true "it": you say isso / aquilo ("that") or ele / ela by the noun's gender. Cantonese just uses 佢 again.
+nt: Same 佢 kui33.
+
+@ Pronouns | It's a dog.
+g: it / is / a dog
+y: 佢/keoi5/0 ; 係/hai6/1 ; 隻/zek3/- ; 狗/gau2/2
+m: 它/tā/0 ; 是/shì/1 ; 一只狗/yì zhī gǒu/2
+t: 佢/kui33/0 ; 系/hai32/1 ; 狗/gəu55/2
+s: Es un perro./1,2
+f: C'est un chien./0,1,2
+d: Es ist ein Hund./0,1,2
+n: The reel's puzzle: Portuguese drops "it" (É um cachorro), and a Brazilian just calls the dog by name: "Lucky, vem cá!". Cantonese says 佢係隻狗 "it is a dog".
+nt: 佢 kui33 and 狗 gəu55 are in Stephen Li's dictionary.
