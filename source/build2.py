@@ -100,9 +100,10 @@ data += parse("batches/welcome.txt")   # "You're Welcome" (answering thanks reel
 data += parse("batches/tenses.txt")   # "Tense Formulas" (grammar reel)
 data += parse("batches/bathroom.txt")   # "Bathroom Break" (急屎 reel)
 data += parse("batches/noway.txt")   # "No Way!" (有冇搞錯 reel)
-data += parse("batches/songs.txt")   # "Songs" (今生缘 cover reel), last topic
+data += parse("batches/songs.txt")   # "Songs" (今生缘 cover reel)
+data += parse("batches/cat.txt")   # "Cat Cuddles" (我抱猫 reel), last topic
 
-order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs"]
+order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles"]
 data.sort(key = lambda p: order.index(p["cat"]))
 
 for p in data:

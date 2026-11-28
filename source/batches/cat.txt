@@ -1,0 +1,65 @@
+@ Cat Cuddles | I hug the cat.
+g: I / hug / the cat
+y: 我/ngo5/0 ; 攬/laam2/1 ; 隻/zek3/- ; 貓/maau1/2
+m: 我/wǒ/0 ; 抱/bào/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 攬/lam55/1 ; 貓/miu55/2
+s: Abrazo al gato./0,1,2
+f: Je fais un câlin au chat./0,1,2
+d: Ich knuddle die Katze./0,1,2
+n: Cantonese 攬 laam2 is the everyday "hug"; Mandarin 抱 bào is "hold in your arms". From a reel: 我抱猫 wǒ bào māo. Cantonese adds the classifier 隻 zek3 before 貓.
+nt: 攬 lam55 "to hug" is in Stephen Li's dictionary.
+
+@ Cat Cuddles | I kiss the cat.
+g: I / kiss / the cat
+y: 我/ngo5/0 ; 錫/sek3/1 ; 隻/zek3/- ; 貓/maau1/2
+m: 我/wǒ/0 ; 亲/qīn/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 錫/ɬiak33/1? ; 貓/miu55/2
+s: Le doy un beso al gato./0,1,2
+f: J'embrasse le chat./0,1,2
+d: Ich küsse die Katze./0,1,2
+n: Cantonese uses 錫 sek3 (literally "tin") for a kiss on the cheek; Mandarin says 亲 qīn. Cantonese adds the classifier 隻 zek3 before 貓.
+nt: The Taishanese reading of 錫 as "kiss" is a guess from its "tin" reading.
+
+@ Cat Cuddles | I pet the cat.
+g: I / pet / the cat
+y: 我/ngo5/0 ; 摸/mo2/1 ; 隻/zek3/- ; 貓/maau1/2
+m: 我/wǒ/0 ; 摸/mō/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 摸/mɔ55/1 ; 貓/miu55/2
+s: Acaricio al gato./0,1,2
+f: Je caresse le chat./0,1,2
+d: Ich streichle die Katze./0,1,2
+n: 摸 means "touch / stroke" in all three. Cantonese adds the classifier 隻 zek3 before 貓.
+nt: 摸 mɔ55 is in Stephen Li's dictionary.
+
+@ Cat Cuddles | I pat the cat.
+g: I / pat / the cat
+y: 我/ngo5/0 ; 拍/paak3/1 ; 隻/zek3/- ; 貓/maau1/2
+m: 我/wǒ/0 ; 拍/pāi/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 拍/pak33/1 ; 貓/miu55/2
+s: Le doy palmaditas al gato./0,1,2
+f: Je tapote le chat./0,1,2
+d: Ich tätschle die Katze./0,1,2
+n: 拍 is a light pat (also "clap", "knock"). Cantonese adds the classifier 隻 zek3 before 貓.
+nt: 拍 pak33 "to pat" is in Stephen Li's dictionary.
+
+@ Cat Cuddles | I play with my cat.
+g: I / play with / my cat
+y: 我/ngo5/0 ; 同/tung4/- ; 隻/zek3/- ; 貓/maau1/2 ; 玩/waan2/1
+m: 我/wǒ/0 ; 逗/dòu/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 同/həŋ22/-? ; 貓/miu55/2 ; 戀/lun55/1
+s: Juego con mi gato./0,1,2
+f: Je joue avec mon chat./0,1,2
+d: Ich spiele mit meiner Katze./0,1,2
+n: Mandarin 逗 dòu is "tease / play with" (with a toy). Cantonese says "with the cat play": 同隻貓玩.
+nt: Taishanese 戀 lun55 "to play" is in Stephen Li's dictionary (written 恋 there); 同 is a guess.
+
+@ Cat Cuddles | I feed the cat.
+g: I / feed / the cat
+y: 我/ngo5/0 ; 餵/wai3/1 ; 隻/zek3/- ; 貓/maau1/2
+m: 我/wǒ/0 ; 喂/wèi/1 ; 猫/māo/2
+t: 我/ŋɔi33/0 ; 餵/vi33/1 ; 貓/miu55/2
+s: Le doy de comer al gato./0,1,2
+f: Je nourris le chat./0,1,2
+d: Ich füttere die Katze./0,1,2
+n: 餵 wai3 "feed". Mandarin writes it 喂. Cantonese adds the classifier 隻 zek3 before 貓.
+nt: 喂 vi33 "to feed" is in Stephen Li's dictionary.
