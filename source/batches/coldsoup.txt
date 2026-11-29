@@ -1,0 +1,120 @@
+@ Soup for a Cold | I caught a cold.
+g: I / catch a cold / (now)
+y: 我/ngo5/0 ; 感冒/gam2 mou6/1 ; 咗/zo2/2
+m: 我/wǒ/0 ; 感冒/gǎn mào/1 ; 了/le/2
+t: 我/ŋɔi33/0 ; 感冒/gam55 mɔu32/1 ; 敢/gam55/2?
+s: Me resfrié./0,1,2
+f: J'ai attrapé un rhume./0,1,2
+d: Ich habe mich erkältet./0,1,2
+n: From a reel where a girl's boyfriend teaches her to make Cantonese soup to beat her cold. 咗 zo2 / 了 le marks that it has already happened.
+nt: 感冒 gam55 mɔu32 is in Stephen Li's dictionary; 敢 for "already" is a guess.
+
+@ Soup for a Cold | I'm the head chef.
+g: I / am / head chef
+y: 我/ngo5/0 ; 係/hai6/1 ; 大廚/daai6 cyu4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 大厨/dà chú/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 大厨/ai32 tsui22/2?
+s: Yo soy la jefa de cocina./0,1,2
+f: C'est moi la cheffe./0,1,2
+d: Ich bin die Chefköchin./0,1,2
+n: 大廚 "big cook" = head chef. In the reel she says it so she can just stand there while he does the work.
+nt: 厨 tsui335 "a cook" and 大 ai32 are in Stephen Li's dictionary; 大厨 together is a guess.
+
+@ Soup for a Cold | Let's make soup.
+g: we / slow-boil / soup
+y: 我哋/ngo5 dei6/0 ; 煲/bou1/1 ; 湯/tong1/2
+m: 我们/wǒ men/0 ; 煲/bāo/1 ; 汤/tāng/2
+t: 偔/ŋɔi21/0 ; 煲/bɔu33/1 ; 汤/hɔŋ33/2
+s: Vamos a hacer sopa./0,1,2
+f: On fait de la soupe./0,1,2
+d: Lass uns Suppe kochen./0,1,2
+n: 煲湯 bou1 tong1 "pot-boil soup" = slow-boiled soup, the classic Cantonese home remedy. Mandarin speakers know 煲汤 bāo tāng from Cantonese; the everyday Mandarin word is 炖汤 dùn tāng.
+nt: 煲 bɔu33 and 汤水 hɔŋ33 sui55 "soup" are in Stephen Li's dictionary. Cantonese t- often becomes h- in Taishanese: tong1 → hɔŋ33.
+
+@ Soup for a Cold | How much water?
+g: how much / water
+y: 幾多/gei2 do1/0 ; 水/seoi2/1 ; 呀/aa3/-
+m: 多少/duō shao/0 ; 水/shuǐ/1 ; 呀/ya/-
+t: 几多/gi55 ɔ335/0 ; 水/sui55/1 ; 啊/a33/-
+s: ¿Cuánta agua?/0,1
+f: Combien d'eau ?/0,1
+d: Wie viel Wasser?/0,1
+n: Cantonese 幾多 gei2 do1 "how many/much" where Mandarin says 多少 duō shao.
+nt: 几多 gi55 ɔ335 and 水 sui55 are in Stephen Li's dictionary.
+
+@ Soup for a Cold | One and a half liters of water.
+g: one point five / liters / water
+y: 一點五/jat1 dim2 ng5/0 ; 升/sing1/1 ; 水/seoi2/2
+m: 一点五/yī diǎn wǔ/0 ; 升/shēng/1 ; 水/shuǐ/2
+t: 一點五/yit55 iam55 m55/0? ; 升/sein33/1 ; 水/sui55/2
+s: Litro y medio de agua./0,1,2
+f: Un litre et demi d'eau./0,1,2
+d: Anderthalb Liter Wasser./0,1,2
+n: Decimals read like English: 一點五 "one point five". 升 sing1 = liter, and it goes right before the thing measured.
+nt: 一 yit55, 五 m55, 升 sein33 and 水 sui55 are in Stephen Li's dictionary; 點 iam55 is a guess (Taishanese often drops Cantonese d-, like 多 ɔ335).
+
+@ Soup for a Cold | The pork bones are already blanched.
+g: pork bones / blanched / already
+y: 啲/di1/- ; 豬骨/zyu1 gwat1/0 ; 過咗水/gwo3 zo2 seoi2/1 ; 喇/laa3/2
+m: 猪骨/zhū gǔ/0 ; 焯过水/chāo guo shuǐ/1 ; 了/le/2
+t: 猪骨/dzi33 gut55/0 ; 過敢水/gɔ33 gam55 sui55/1? ; 啦/la33/2?
+s: Los huesos de cerdo ya están escaldados./0,1,2
+f: Les os de porc sont déjà blanchis./0,1,2
+d: Die Schweineknochen sind schon blanchiert./0,1,2
+n: 過水 gwo3 seoi2 "pass through water" = blanch: boil the meat briefly to clean it before the real soup. Mandarin says 焯水 chāo shuǐ. In the reel she calls them 水排骨 "water ribs" before he corrects her.
+nt: 猪 dzi33 (猪肉 "pork") and 骨 gut55 "bone" are in Stephen Li's dictionary; 過水 for "blanch" is a guess.
+
+@ Soup for a Cold | Put in the mushrooms.
+g: put in / mushrooms
+y: 落/lok6/0 ; 蘑菇/mo4 gu1/1
+m: 放/fàng/0 ; 蘑菇/mó gu/1
+t: 下/ha33/0 ; 蘑菇/mɔ22 gu33/1
+s: Echa las setas./0,1
+f: Mets les champignons./0,1
+d: Gib die Pilze rein./0,1
+n: Cantonese 落 lok6 "drop" is the word for adding things to a pot: 落鹽 "add salt". The dried ones in the reel are shiitake, 冬菇 dung1 gu1.
+nt: 下 ha33 "put in (seasoning)" and 蘑菇 mɔ22 gu33 are in Stephen Li's dictionary.
+
+@ Soup for a Cold | Goji berries and red dates.
+g: goji berries / and / red dates
+y: 杞子/gei2 zi2/0 ; 同/tung4/1 ; 紅棗/hung4 zou2/2
+m: 枸杞/gǒu qǐ/0 ; 和/hé/1 ; 红枣/hóng zǎo/2
+t: 杞子/gi55 du55/0 ; 同/həŋ22/1? ; 红枣/həŋ22 dɔu55/2
+s: Bayas de goji y dátiles rojos./0,1,2
+f: Des baies de goji et des jujubes./0,1,2
+d: Gojibeeren und rote Datteln./0,1,2
+n: Both are sweet dried fruits that go into almost every Cantonese soup. 紅棗 "red date" is the jujube. In the reel she gets stuck at 紅... before landing on 紅棗.
+nt: 杞子 gi55 du55 and 红枣 həŋ22 dɔu55 are in Stephen Li's dictionary; 同 as "and" is a guess.
+
+@ Soup for a Cold | And carrots too.
+g: also have / carrots
+y: 仲有/zung6 jau5/0 ; 紅蘿蔔/hung4 lo4 baak6/1
+m: 还有/hái yǒu/0 ; 红萝卜/hóng luó bo/1
+t: 仲有/jəŋ32 yiu33/0? ; 红萝卜/həŋ22 lɔ22 bak32/1
+s: Y también zanahorias./0,1
+f: Et des carottes aussi./0,1
+d: Und auch Karotten./0,1
+n: 紅蘿蔔 "red radish" = carrot; 白蘿蔔 "white radish" = daikon. Mandarin also says 胡萝卜 hú luó bo.
+nt: 红萝卜 həŋ22 lɔ22 bak32 is in Stephen Li's dictionary; 仲有 is a guess.
+
+@ Soup for a Cold | This is called ginger.
+g: this / is called / ginger
+y: 呢個/ni1 go3/0 ; 叫做/giu3 zou6/1 ; 薑/goeng1/2
+m: 这个/zhè ge/0 ; 叫做/jiào zuò/1 ; 姜/jiāng/2
+t: 该个/kɔi21 gɔi33/0 ; 叫做/diu33 du32/1? ; 薑/giaŋ335/2
+s: Esto se llama jengibre./0,1,2
+f: Ça, ça s'appelle du gingembre./0,1,2
+d: Das heißt Ingwer./0,1,2
+n: Use 叫做 giu3 zou6 to ask for or give the name of a thing: 呢個叫做乜嘢? "What is this called?". She blanks ("gok... umm") and lands on 薑 goeng1.
+nt: 该个 kɔi21 gɔi33 "this" and 薑 giaŋ335 are in Stephen Li's dictionary; 叫做 is a guess.
+
+@ Soup for a Cold | This soup cured my cold.
+g: this / soup / cured / my / cold
+y: 呢個/ni1 go3/0 ; 湯/tong1/1 ; 醫好咗/ji1 hou2 zo2/2 ; 我嘅/ngo5 ge3/3 ; 感冒/gam2 mou6/4
+m: 这个/zhè ge/0 ; 汤/tāng/1 ; 治好了/zhì hǎo le/2 ; 我的/wǒ de/3 ; 感冒/gǎn mào/4
+t: 该个/kɔi21 gɔi33/0 ; 汤/hɔŋ33/1 ; 医好敢/yi33 hɔu55 gam55/2? ; 我个/ŋɔi33 gɔi33/3 ; 感冒/gam55 mɔu32/4
+s: Esta sopa me curó el resfriado./0,1,2,3,4
+f: Cette soupe a guéri mon rhume./0,1,2,3,4
+d: Diese Suppe hat meine Erkältung geheilt./0,1,2,3,4
+n: 醫 ji1 "heal" + 好 "well" = cure. Mandarin uses 治好 zhì hǎo here.
+nt: 医 yi33 "to heal", 汤 hɔŋ33 and 感冒 gam55 mɔu32 are in Stephen Li's dictionary; 医好敢 together is a guess.
