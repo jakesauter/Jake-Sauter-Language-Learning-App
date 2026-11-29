@@ -1,0 +1,164 @@
+@ Noodle Lunch | Beef noodles.
+g: beef / noodles
+y: 牛肉/ngau4 juk6/0 ; 麵/min6/1
+m: 牛肉/niú ròu/0 ; 面/miàn/1
+t: 牛肉/ŋəu22 ŋək32/0 ; 面/mein32/1
+s: Fideos con ternera./0,1
+f: Des nouilles au bœuf./0,1
+d: Rindfleischnudeln./0,1
+n: From a reel where a husband teaches his British wife Cantonese over lunch. 牛 ngau4 = cow, 肉 juk6 = meat. Add 湯 tong1 for the soup version: 牛肉湯麵.
+nt: 牛肉 ŋəu22 ŋək32 and 面 mein32 (in 云吞面) are in Stephen Li's dictionary.
+
+@ Noodle Lunch | Is it spicy?
+g: is it or not / spicy
+y: 係咪/hai6 mai6/0 ; 辣/laat6/1 ; 㗎/gaa3/-
+m: 是不是/shì bu shì/0 ; 辣/là/1 ; 的/de/-
+t: 系唔系/hai32 m22 hai32/0 ; 辣/lat32/1
+s: ¿Pica?/0,1
+f: C'est épicé ?/0,1
+d: Ist es scharf?/0,1
+n: 係咪 hai6 mai6 is a squeezed 係唔係 "is or isn't": the easiest way to turn anything into a yes/no question.
+nt: 辣 lat32 "(spice) hot" is in Stephen Li's dictionary.
+
+@ Noodle Lunch | A little spicy.
+g: a little / spicy
+y: 少少/siu2 siu2/0 ; 辣/laat6/1
+m: 有点/yǒu diǎn/0 ; 辣/là/1
+t: 一尼/yit55 nai55/0 ; 辣/lat32/1
+s: Un poco picante./0,1
+f: Un peu épicé./0,1
+d: Ein bisschen scharf./0,1
+n: Doubling 少 siu2 "few" gives 少少 "a little bit". Mandarin says 有点 yǒu diǎn instead.
+nt: 一尼 yit55 nai55 "a little bit" and 辣 lat32 are in Stephen Li's dictionary.
+
+@ Noodle Lunch | Delicious!
+g: good / to eat
+y: 好/hou2/0 ; 食/sik6/1
+m: 好/hǎo/0 ; 吃/chī/1
+t: 好/hɔu55/0 ; 吃/hiak33/1
+s: ¡Qué rico!/0,1
+f: C'est délicieux !/0,1
+d: Lecker!/0,1
+n: "Good to eat" = tasty. For drinks and soup, swap the verb: 好飲 hou2 jam2 "good to drink".
+nt: 好吃 hɔu55 hiak33 and 好饮 hɔu55 ŋim55 are both in Stephen Li's dictionary.
+
+@ Noodle Lunch | These are chopsticks.
+g: this / is / chopsticks
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 筷子/faai3 zi2/2
+m: 这个/zhè ge/0 ; 是/shì/1 ; 筷子/kuài zi/2
+t: 该个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 筷子/fai33 du55/2
+s: Estos son palillos./0,1,2
+f: Ce sont des baguettes./0,1,2
+d: Das sind Stäbchen./0,1,2
+n: Said while pointing, the way the reel does it. For "a pair of chopsticks" use 一對筷子 jat1 deoi3 faai3 zi2.
+nt: 筷子 fai33 du55 is in Stephen Li's dictionary.
+
+@ Noodle Lunch | This is seaweed.
+g: this / is / seaweed
+y: 呢啲/ni1 di1/0 ; 係/hai6/1 ; 海草/hoi2 cou2/2
+m: 这/zhè/0 ; 是/shì/1 ; 海草/hǎi cǎo/2
+t: 该尼/kɔi21 nai55/0 ; 系/hai32/1 ; 紫菜/du55 tɔi21/2?
+s: Esto es alga./0,1,2
+f: Ce sont des algues./0,1,2
+d: Das ist Seetang./0,1,2
+n: 海草 hoi2 cou2 = 海 "sea" + 草 "grass". She tries 菜 coi3 "vegetable", 錯 co3 "wrong" and 坐 co5 "sit" before she gets 草 cou2. For seaweed salad in Mandarin, 海藻 hǎi zǎo or 海带 hǎi dài is more common.
+nt: Stephen Li's dictionary gives 紫菜 du55 tɔi21 for "seaweed" (the dried sheets); a Taishanese word for seaweed salad is a guess.
+
+@ Noodle Lunch | Well done, but that's not what I mean.
+g: well done / but / what I want to say / isn't this
+y: 做得好/zou6 dak1 hou2/0 ; 但係/daan6 hai6/1 ; 我想講嘅/ngo5 soeng2 gong2 ge3/2 ; 唔係呢個/m4 hai6 ni1 go3/3
+m: 做得好/zuò de hǎo/0 ; 但是/dàn shì/1 ; 我想说的/wǒ xiǎng shuō de/2 ; 不是这个/bú shì zhè ge/3
+t: 做得好/du33 ak55 hɔu55/0? ; 但系/an32 hai32/1 ; 我想讲个/ŋɔi33 ɬiaŋ55 gɔŋ55 gɔi33/2? ; 唔系该个/m22 hai32 kɔi21 gɔi33/3
+s: Muy bien, pero no es lo que quiero decir./0,1,2,3
+f: Bien joué, mais ce n'est pas ce que je veux dire./0,1,2,3
+d: Gut gemacht, aber das meine ich nicht./0,1,2,3
+n: What he keeps saying as she guesses the wrong word for seaweed. 我想講嘅 "what I want to say" works like English "what I mean".
+nt: 但系 an32 hai32, 想 ɬiaŋ55 and 该个 kɔi21 gɔi33 are in Stephen Li's dictionary; 做得好 and 讲 gɔŋ55 here are guesses.
+
+@ Noodle Lunch | You're so clever!
+g: you / so / clever
+y: 你/nei5/0 ; 好/hou2/1 ; 叻/lek1/2
+m: 你/nǐ/0 ; 好/hǎo/1 ; 聪明/cōng míng/2
+t: 你/ni33/0 ; 好/hɔu55/1 ; 叻/liak55/2
+s: ¡Qué lista eres!/0,1,2
+f: T'es trop forte !/0,1,2
+d: Du bist so schlau!/0,1,2
+n: 叻 lek1 "smart, capable" is pure Cantonese praise. In the reel: 好叻女! hou2 lek1 neoi5 "clever girl!".
+nt: 叻 liak55 "smart" and 聪明 təŋ33 mein22 are in Stephen Li's dictionary.
+
+@ Noodle Lunch | This is cucumber.
+g: this / is / cucumber
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 青瓜/ceng1 gwaa1/2
+m: 这个/zhè ge/0 ; 是/shì/1 ; 黄瓜/huáng guā/2
+t: 该个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 黄瓜/vɔŋ22 ga215/2
+s: Esto es pepino./0,1,2
+f: C'est du concombre./0,1,2
+d: Das ist Gurke./0,1,2
+n: Cantonese calls it 青瓜 "green melon"; Mandarin calls the same thing 黄瓜 "yellow melon".
+nt: Taishanese sides with Mandarin here: 黄瓜 vɔŋ22 ga215 is in Stephen Li's dictionary.
+
+@ Noodle Lunch | What's a wonton again?
+g: wonton / is what again
+y: 雲吞/wan4 tan1/0 ; 係咩嚟話/hai6 me1 lai4 waa6/1
+m: 馄饨/hún tun/0 ; 是什么来着/shì shén me lái zhe/1
+t: 云吞/vun22 hun33/0 ; 系乜嘢/hai32 mɔt55 yia33/1?
+s: ¿Qué era un wonton?/0,1
+f: C'est quoi déjà, un wonton ?/0,1
+d: Was war noch mal ein Wonton?/0,1
+n: Add 嚟話 lai4 waa6 to a question to mean "...again?" when you've forgotten. Mandarin uses 来着 lái zhe the same way. English "wonton" comes from Cantonese 雲吞 wan4 tan1.
+nt: 云吞 vun22 hun33 (in 云吞面) is in Stephen Li's dictionary; the "again?" ending is a guess.
+
+@ Noodle Lunch | It's like a dumpling.
+g: like / dumpling
+y: 好似/hou2 ci5/0 ; 餃子/gaau2 zi2/1 ; 咁/gam2/-
+m: 好像/hǎo xiàng/0 ; 饺子/jiǎo zi/1 ; 一样/yí yàng/-
+t: 似/ti21/0 ; 饺子/gau55 du55/1? ; 咁/gam55/-
+s: Es como un dumpling./0,1
+f: C'est comme un ravioli chinois./0,1
+d: Das ist wie eine Teigtasche./0,1
+n: 好似 X 咁 = "like X". She then calls it a 雲吞餃子 "wonton dumpling", and he laughs: just say 雲吞.
+nt: 似 ti21 "like, similar" is in Stephen Li's dictionary; 饺子 and 咁 are guesses.
+
+@ Noodle Lunch | Iced lemon tea.
+g: iced / lemon tea
+y: 凍/dung3/0 ; 檸茶/ning4 caa4/1
+m: 冰/bīng/0 ; 柠檬茶/níng méng chá/1
+t: 冻/əŋ33/0? ; 柠檬茶/nein22 məŋ55 tsa22/1
+s: Té de limón frío./0,1
+f: Thé glacé au citron./0,1
+d: Eistee mit Zitrone./0,1
+n: Hong Kong's classic café drink. 凍 dung3 "cold" also means "iced" on a menu; hot is 熱 jit6. Cantonese shortens 檸檬茶 to 檸茶.
+nt: 柠檬 nein22 məŋ55 "lemon" is in Stephen Li's dictionary; 冻 əŋ33 is a guess.
+
+@ Noodle Lunch | All you drink is water.
+g: you / only / drink / water
+y: 你/nei5/0 ; 淨係/zing6 hai6/1 ; 飲/jam2/2 ; 水/seoi2/3
+m: 你/nǐ/0 ; 只/zhǐ/1 ; 喝/hē/2 ; 水/shuǐ/3
+t: 你/ni33/0 ; 讲系/gɔŋ55 hai32/1? ; 饮/ŋim55/2 ; 水/sui55/3
+s: Solo bebes agua./0,1,2,3
+f: Tu ne bois que de l'eau./0,1,2,3
+d: Du trinkst nur Wasser./0,1,2,3
+n: 淨係 zing6 hai6 "purely is" = only, just. Cantonese "drink" is 飲 jam2; Mandarin 喝 hē.
+nt: 饮 ŋim55 and 水 sui55 are in Stephen Li's dictionary; 讲系 "it's only" is listed there, but using it for "only drink" is a guess.
+
+@ Noodle Lunch | Because I'm very healthy.
+g: because / I / very / healthy
+y: 因為/jan1 wai6/0 ; 我/ngo5/1 ; 好/hou2/2 ; 健康/gin6 hong1/3
+m: 因为/yīn wèi/0 ; 我/wǒ/1 ; 很/hěn/2 ; 健康/jiàn kāng/3
+t: 因为/yin33 vi32/0 ; 我/ŋɔi33/1 ; 好/hɔu55/2 ; 健康/gein32 hɔŋ33/3
+s: Porque estoy muy sana./0,1,2,3
+f: Parce que je suis très en forme./0,1,2,3
+d: Weil ich sehr gesund bin./0,1,2,3
+n: Cantonese uses 好 hou2 for "very"; Mandarin uses 很 hěn.
+nt: 因为 yin33 vi32 and 健康 gein32 hɔŋ33 are in Stephen Li's dictionary.
+
+@ Noodle Lunch | Let's eat!
+g: eat / rice (meal) / (let's)
+y: 食/sik6/0 ; 飯/faan6/1 ; 啦/laa1/2
+m: 吃/chī/0 ; 饭/fàn/1 ; 啦/la/2
+t: 吃/hiak33/0 ; 饭/fan32/1 ; 啦/la33/2?
+s: ¡A comer!/0,1,2
+f: À table !/0,1,2
+d: Lass uns essen!/0,1,2
+n: 食飯 "eat rice" means any meal, even noodles. 啦 laa1 at the end makes it a cheerful "let's".
+nt: 吃 hiak33 and 饭 fan32 are in Stephen Li's dictionary.

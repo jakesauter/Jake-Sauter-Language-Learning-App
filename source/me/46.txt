@@ -1,0 +1,135 @@
+= 834 Beef noodles.
+pt: Macarrão com carne./0,1
+fa: نودل گوشت گاو.{nudel-e gusht-e gāv.}/0,1
+fw: نودل گوشت. || nudel-e gusht.
+la: نودلز باللحمة.{nūdelz bel-laḥme.}/0,1
+eg: نودلز باللحمة. || nudelz bel-laḥma.
+ms: نودلز باللحم البقري. || nūdelz bi-l-laḥm al-baqarī.
+he: נודלס בקר.{nudels bakar.}/0,1
+tr: Dana etli erişte./0,1
+= 835 Is it spicy?
+pt: É picante?/0,1
+fa: تند است؟{tond ast?}/0,1
+fw: تنده؟ || tonde?
+la: حرّ؟{ḥarr?}/0,1
+eg: حرّاق؟ || ḥarrā'?
+ms: هل هو حار؟ || hal huwa ḥārr?
+he: זה חריף?{ze kharif?}/0,1
+tr: Acı mı?/0,1
+= 836 A little spicy.
+pt: Um pouco picante./0,1
+fa: کمی تند.{kami tond.}/0,1
+fw: یه کم تنده. || ye kam tonde.
+la: شوي حرّ.{shwayy ḥarr.}/0,1
+eg: حرّاق شوية. || ḥarrā' shwayya.
+ms: حار قليلًا. || ḥārr qalīlan.
+he: קצת חריף.{ktsat kharif.}/0,1
+tr: Biraz acı./0,1
+= 837 Delicious!
+pt: Que delícia!/0,1
+fa: خوشمزه است!{khoshmaze ast!}/0,1
+fw: خوشمزه‌ست! || khoshmazast!
+la: طيّب كتير!{ṭayyeb ktīr!}/0,1
+eg: حلو أوي! || ḥelw awi!
+ms: لذيذ! || ladhīdh!
+he: טעים!{ta'im!}/0,1
+tr: Çok lezzetli!/0,1
+= 838 These are chopsticks.
+pt: Estes são hashis./0,1,2
+fa: این‌ها چوب غذاخوری‌اند.{in-hā chub-e ghazākhori-and.}/0,1,2
+fw: اینا چوب غذاخوری‌ان. || inā chub-e ghazākhori-an.
+la: هيدول عيدان أكل.{haydōl ʿīdān akl.}/0,1,2
+eg: دول عصيان الأكل. || dōl ʿeṣyān el-akl.
+ms: هذه عيدان الطعام. || hādhihi ʿīdān aṭ-ṭaʿām.
+he: אלה מקלות אכילה.{ele maklot akhila.}/0,1,2
+tr: Bunlar yemek çubukları./0,1,2
+= 839 This is seaweed.
+pt: Isto é alga./0,1,2
+fa: این جلبک دریایی است.{in jolbak-e daryāyi ast.}/0,1,2
+fw: این جلبک دریاییه. || in jolbak-e daryāyie.
+la: هيدا طحلب بحري.{hayda ṭoḥlob baḥri.}/0,1,2
+eg: ده طحلب بحري. || da ṭaḥlab baḥri.
+ms: هذه أعشاب بحرية. || hādhihi aʿshāb baḥriyya.
+he: זו אצה.{zo atsa.}/0,1,2
+tr: Bu deniz yosunu./0,1,2
+= 840 Well done, but that's not what I mean.
+pt: Muito bem, mas não é isso que eu quero dizer./0,1,2,3
+fa: آفرین، ولی منظورم این نیست.{āfarin, vali manzuram in nist.}/0,1,2,3
+fw: آفرین، ولی منظورم این نیست. || āfarin, vali manzuram in nist.
+la: برافو، بس مش هيدا قصدي.{brāvo, bass mish hayda ʾaṣdi.}/0,1,2,3
+eg: برافو، بس مش ده قصدي. || brāvo, bass mish da ʾaṣdi.
+ms: أحسنت، لكن هذا ليس ما أقصده. || aḥsanti, lākin hādhā laysa mā aqṣiduh.
+he: כל הכבוד, אבל לא לזה התכוונתי.{kol ha-kavod, aval lo le-ze hitkavanti.}/0,1,2,3
+tr: Aferin, ama demek istediğim bu değil./0,1,2,3
+= 841 You're so clever!
+pt: Você é muito esperta!/0,1,2
+fa: چقدر باهوشی!{cheqadr bāhushi!}/0,1,2
+fw: چه باهوشی! || che bāhushi!
+la: شو شاطرة!{shu shāṭra!}/0,1,2
+eg: إنتي شاطرة أوي! || enti shaṭra awi!
+ms: أنتِ ذكية جدًا! || anti dhakiyya jiddan!
+he: את כל כך חכמה!{at kol kakh khakhama!}/0,1,2
+tr: Çok akıllısın!/0,1,2
+= 842 This is cucumber.
+pt: Isto é pepino./0,1,2
+fa: این خیار است.{in khiyār ast.}/0,1,2
+fw: این خیاره. || in khiyāre.
+la: هيدا خيار.{hayda khyār.}/0,1,2
+eg: ده خيار. || da khiyār.
+ms: هذا خيار. || hādhā khiyār.
+he: זה מלפפון.{ze melafefon.}/0,1,2
+tr: Bu salatalık./0,1,2
+= 843 What's a wonton again?
+pt: O que é wonton mesmo?/0,1
+fa: وانتون چی بود؟{vonton chi bud?}/0,1
+fw: وانتون چی بود؟ || vonton chi bud?
+la: شو كان الوونتون؟{shu kān el-wonton?}/0,1
+eg: الوونتون كان إيه؟ || el-wonton kān ēh?
+ms: ما هو الوونتون مرة أخرى؟ || mā huwa al-wonton marra ukhrā?
+he: מה זה וונטון שוב?{ma ze wonton shuv?}/0,1
+tr: Wonton neydi?/0,1
+= 844 It's like a dumpling.
+pt: É tipo um pastelzinho./0,1
+fa: شبیه دامپلینگ است.{shabih-e dāmpling ast.}/0,1
+fw: مثل دامپلینگه. || mesl-e dāmplinge.
+la: متل الدامبلنغ.{metl ed-dāmpling.}/0,1
+eg: زي الدامبلنج. || zayy ed-dāmpling.
+ms: إنه مثل الزلابية. || innahu mithl az-zalābiya.
+he: זה כמו כיסון.{ze kmo kisan.}/0,1
+tr: Mantı gibi bir şey./0,1
+= 845 Iced lemon tea.
+pt: Chá gelado de limão./0,1
+fa: چای لیموی سرد.{chāy-e limu-ye sard.}/0,1
+fw: چای لیموی سرد. || chāy-e limu-ye sard.
+la: شاي بالليمون بارد.{shāy bel-laymūn bāred.}/0,1
+eg: شاي بالليمون ساقع. || shāy bel-lamūn sāʾeʿ.
+ms: شاي مثلج بالليمون. || shāy muthallaj bi-l-laymūn.
+he: תה לימון קר.{te limon kar.}/0,1
+tr: Soğuk limonlu çay./0,1
+= 846 All you drink is water.
+pt: Você só bebe água./0,1,2,3
+fa: تو فقط آب می‌نوشی.{to faqat āb minushi.}/0,1,2,3
+fw: تو فقط آب می‌خوری. || to faqat āb mikhori.
+la: إنتِ بس بتشربي مي.{enti bass btishrabi mayy.}/0,1,2,3
+eg: إنتي بتشربي مية بس. || enti betishrabi mayya bass.
+ms: أنتِ لا تشربين إلا الماء. || anti lā tashrabīna illā al-mā'.
+he: את שותה רק מים.{at shota rak mayim.}/0,1,2,3
+tr: Sadece su içiyorsun./0,1,2,3
+= 847 Because I'm very healthy.
+pt: Porque eu sou muito saudável./0,1,2,3
+fa: چون خیلی سالمم.{chun kheyli sālemam.}/0,1,2,3
+fw: چون خیلی سالمم. || chun kheyli sālemam.
+la: لأنّي كتير صحّية.{laʾanni ktīr ṣiḥḥiyye.}/0,1,2,3
+eg: عشان أنا صحية أوي. || ʿashān ana ṣeḥḥeyya awi.
+ms: لأنني صحية جدًا. || li-annanī ṣiḥḥiyya jiddan.
+he: כי אני מאוד בריאה.{ki ani me'od bri'a.}/0,1,2,3
+tr: Çünkü çok sağlıklıyım./0,1,2,3
+= 848 Let's eat!
+pt: Vamos comer!/0,1,2
+fa: بیا غذا بخوریم!{biyā ghazā bokhorim!}/0,1,2
+fw: بیا بخوریم! || biyā bokhorim!
+la: يلّا ناكل!{yalla nākol!}/0,1,2
+eg: يلا ناكل! || yalla nākol!
+ms: هيا نأكل! || hayyā na'kul!
+he: בואו נאכל!{bo'u nokhal!}/0,1,2
+tr: Hadi yiyelim!/0,1,2
