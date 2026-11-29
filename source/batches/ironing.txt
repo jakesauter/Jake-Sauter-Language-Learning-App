@@ -1,0 +1,65 @@
+@ Ironing or Soup? | I'm ironing three shirts.
+g: I / am ironing / three (pieces of) / clothes
+y: 我/ngo5/0 ; 熨緊/tong3 gan2/1 ; 三件/saam1 gin6/2 ; 衫/saam1/3
+m: 我/wǒ/0 ; 在熨/zài yùn/1 ; 三件/sān jiàn/2 ; 衣服/yī fu/3
+t: 我/ŋɔi33/0 ; 烫紧/hɔŋ33 gin55/1? ; 三件/ɬam33 gein32/2 ; 衫/sam21/3
+s: Estoy planchando tres camisas./0,1,2,3
+f: Je repasse trois chemises./0,1,2,3
+d: Ich bügle drei Hemden./0,1,2,3
+n: From a reel where a boyfriend makes his girlfriend say this tongue twister: 三 saam1 "three" and 衫 saam1 "clothes" sound exactly alike. 緊 gan2 after a verb = "-ing, right now". 件 gin6 is the counter for clothes. 熨 is read tong3 in Cantonese (also written 燙).
+nt: 烫衫 hɔŋ33 sam21 "iron clothes", 件 gein32 and 三 ɬam33 are in Stephen Li's dictionary; 紧 gin55 for "-ing" is a guess.
+
+@ Ironing or Soup? | I need to iron my clothes.
+g: I / need to / iron clothes
+y: 我/ngo5/0 ; 要/jiu3/1 ; 熨衫/tong3 saam1/2
+m: 我/wǒ/0 ; 要/yào/1 ; 熨衣服/yùn yī fu/2
+t: 我/ŋɔi33/0 ; 要/yiau33/1 ; 烫衫/hɔŋ33 sam21/2
+s: Tengo que planchar la ropa./0,1,2
+f: Je dois repasser mes vêtements./0,1,2
+d: Ich muss meine Kleidung bügeln./0,1,2
+n: 熨衫 tong3 saam1 "iron clothes" is one set phrase in Cantonese. Mandarin reads 熨 as yùn.
+nt: 烫衫 hɔŋ33 sam21 is in Stephen Li's dictionary.
+
+@ Ironing or Soup? | It's not "pain"!
+g: is not / pain
+y: 唔係/m4 hai6/0 ; 痛/tung3/1
+m: 不是/bú shì/0 ; 痛/tòng/1
+t: 唔系/m22 hai32/0 ; 赤/tiak33/1
+s: ¡No es "dolor"!/0,1
+f: Ce n'est pas « douleur » !/0,1
+d: Nicht „Schmerz“!/0,1
+n: She says 痛 tung3 "pain" instead of 熨 tong3 "iron": same tone, only the vowel differs (u vs o).
+nt: 赤 tiak33 "painful" is in Stephen Li's dictionary: Taishanese uses a different word from Cantonese 痛.
+
+@ Ironing or Soup? | "Three" and "clothes" sound the same.
+g: three / and / clothes / pronunciation / same
+y: 三/saam1/0 ; 同/tung4/1 ; 衫/saam1/2 ; 讀音/duk6 jam1/3 ; 一樣/jat1 joeng6/4
+m: 三/sān/0 ; 和/hé/1 ; 衫/shān/2 ; 读音/dú yīn/3 ; 一样/yí yàng/4
+t: 三/ɬam33/0 ; 同/həŋ22/1? ; 衫/sam21/2 ; 读音/ək32 yim33/3? ; 一样/yit55 yaŋ32/4
+s: "Tres" y "ropa" suenan igual./0,1,2,3,4
+f: « Trois » et « vêtements » se prononcent pareil./0,1,2,3,4
+d: „Drei“ und „Kleidung“ klingen gleich./0,1,2,3,4
+n: True in Cantonese (both saam1), but not in Mandarin: sān vs shān.
+nt: Not true in Taishanese either: 三 ɬam33 vs 衫 sam21. 一样 yit55 yaŋ32 "same" is in Stephen Li's dictionary.
+
+@ Ironing or Soup? | I'm not making soup!
+g: I / am not / making / soup
+y: 我/ngo5/0 ; 唔係/m4 hai6/1 ; 煲緊/bou1 gan2/2 ; 湯/tong1/3
+m: 我/wǒ/0 ; 不是/bú shì/1 ; 在煲/zài bāo/2 ; 汤/tāng/3
+t: 我/ŋɔi33/0 ; 唔系/m22 hai32/1 ; 煲紧/bɔu33 gin55/2? ; 汤/hɔŋ33/3
+s: ¡No estoy haciendo sopa!/0,1,2,3
+f: Je ne fais pas de la soupe !/0,1,2,3
+d: Ich koche doch keine Suppe!/0,1,2,3
+n: The caption's joke: 湯 tong1 "soup" (high tone) vs 熨 tong3 "iron" (mid tone). Get the tone wrong and you're "ironing soup".
+nt: Funnier in Taishanese: 烫 "iron" and 汤 "soup" are both hɔŋ33 in Stephen Li's dictionary.
+
+@ Ironing or Soup? | This hurts my heart.
+g: I / so / heartache
+y: 我/ngo5/0 ; 好/hou2/1 ; 心痛/sam1 tung3/2
+m: 我/wǒ/0 ; 好/hǎo/1 ; 心痛/xīn tòng/2
+t: 我/ŋɔi33/0 ; 好/hɔu55/1 ; 心赤/ɬim33 tiak33/2?
+s: Me duele el corazón./0,1,2
+f: Ça me fend le cœur./0,1,2
+d: Das tut mir in der Seele weh./0,1,2
+n: 心痛 sam1 tung3 "heart-pain" = it pains me to see this. The teacher's reaction when 熨 keeps coming out as 痛.
+nt: 心痛 as 心赤 is a guess built from 赤 tiak33 "painful".

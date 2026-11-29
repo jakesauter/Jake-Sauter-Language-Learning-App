@@ -1,0 +1,54 @@
+= 828 I'm ironing three shirts.
+pt: Estou passando três camisas./0,1,2,3
+fa: دارم سه تا پیراهن اتو می‌کنم.{dāram se tā pirāhan otu mikonam.}/0,1,2,3
+fw: دارم سه تا پیرهن اتو می‌کنم. || dāram se tā pirhan otu mikonam.
+la: عم كوي تلات قمصان.{ʿam kawwi tlēt ʾumṣān.}/0,1,2,3
+eg: بكوي تلات قمصان. || bakwi talat ʾomṣān.
+ms: أكوي ثلاثة قمصان. || akwī thalāthat qumṣān.
+he: אני מגהצת שלוש חולצות.{ani megahetset shalosh khultsot.}/0,1,2,3
+tr: Üç gömlek ütülüyorum./0,1,2,3
+= 829 I need to iron my clothes.
+pt: Preciso passar minhas roupas./0,1,2
+fa: باید لباس‌هایم را اتو کنم.{bāyad lebās-hāyam rā otu konam.}/0,1,2
+fw: باید لباسامو اتو کنم. || bāyad lebāsāmo otu konam.
+la: لازم كوي تيابي.{lēzim kawwi tyēbi.}/0,1,2
+eg: لازم أكوي هدومي. || lāzim akwi hdūmi.
+ms: يجب أن أكوي ملابسي. || yajibu an akwiya malābisī.
+he: אני צריכה לגהץ את הבגדים.{ani tsrikha legahets et ha-bgadim.}/0,1,2
+tr: Kıyafetlerimi ütülemem lazım./0,1,2
+= 830 It's not "pain"!
+pt: Não é "dor"!/0,1
+fa: «درد» نیست!{«dard» nist!}/0,1
+fw: «درد» نیست! || «dard» nist!
+la: مش «وجع»!{mish «wajaʿ»!}/0,1
+eg: مش «وجع»! || mish «wagaʿ»!
+ms: ليس «ألمًا»! || laysa «alaman»!
+he: זה לא "כאב"!{ze lo "ke'ev"!}/0,1
+tr: "Acı" değil!/0,1
+= 831 "Three" and "clothes" sound the same.
+pt: "Três" e "roupa" soam igual./0,1,2,3,4
+fa: «سه» و «لباس» یک‌جور تلفظ می‌شوند.{«se» va «lebās» yekjur talaffoz mishavand.}/0,1,2,3,4
+fw: «سه» و «لباس» یه‌جور تلفظ می‌شن. || «se» o «lebās» yejur talaffoz mishan.
+la: «تلاتة» و«تياب» بيتلفّظوا متل بعض.{«tlēte» w-«tyēb» byitlaffazu metl baʿḍ.}/0,1,2,3,4
+eg: «تلاتة» و«هدوم» بيتنطقوا زي بعض. || «talāta» we «hdūm» byetneṭʾu zayy baʿḍ.
+ms: «ثلاثة» و«ملابس» تُلفظان بالطريقة نفسها. || «thalātha» wa-«malābis» tulfaẓān bi-ṭ-ṭarīqa nafsihā.
+he: "שלוש" ו"בגדים" נשמעים אותו דבר.{"shalosh" ve-"bgadim" nishma'im oto davar.}/0,1,2,3,4
+tr: "Üç" ve "giysi" aynı okunuyor./0,1,2,3,4
+= 832 I'm not making soup!
+pt: Não estou fazendo sopa!/0,1,2,3
+fa: من سوپ درست نمی‌کنم!{man sup dorost nemikonam!}/0,1,2,3
+fw: من سوپ درست نمی‌کنم! || man sup dorost nemikonam!
+la: أنا مش عم أعمل شوربة!{ana mish ʿam aʿmel shōrba!}/0,1,2,3
+eg: أنا مش بعمل شوربة! || ana mish baʿmel shorba!
+ms: أنا لا أطبخ حساءً! || anā lā aṭbukhu ḥasā'an!
+he: אני לא מכינה מרק!{ani lo mekhina marak!}/0,1,2,3
+tr: Çorba yapmıyorum!/0,1,2,3
+= 833 This hurts my heart.
+pt: Isso me parte o coração./0,1,2
+fa: دلم درد می‌گیرد.{delam dard migirad.}/0,1,2
+fw: دلم درد می‌گیره. || delam dard migire.
+la: قلبي عم يوجعني.{ʾalbi ʿam yawjaʿni.}/0,1,2
+eg: قلبي واجعني. || ʾalbi wagaʿni.
+ms: هذا يؤلم قلبي. || hādhā yu'limu qalbī.
+he: זה כואב לי בלב.{ze ko'ev li ba-lev.}/0,1,2
+tr: Bu kalbimi acıtıyor./0,1,2
