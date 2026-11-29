@@ -1,4 +1,4 @@
-= 773 What a coincidence!
+= 779 What a coincidence!
 pt: Que coincidência!/0,1
 fa: چه تصادفی!{che tasādofi!}/0,1
 fw: چه جالب، منم همین‌طور! || che jāleb, manam hamintor!
@@ -7,7 +7,7 @@ eg: يا سلام على الصدفة! || yā salām 'aṣ-ṣodfa!
 ms: يا لها من صدفة! || yā lahā min ṣudfa!
 he: איזה צירוף מקרים!{eize tseruf mikrim!}/0,1
 tr: Ne tesadüf!/0,1
-= 774 Are you Chinese?
+= 780 Are you Chinese?
 pt: Você é chinês?/0,1,2
 fa: چینی هستی؟{chini hasti?}/0,1,2
 fw: چینی هستی؟ || chini hasti?
@@ -16,7 +16,7 @@ eg: إنت صيني؟ || enta ṣīni?
 ms: هل أنت صيني؟ || hal anta ṣīnī?
 he: אתה סיני?{ata sini?}/0,1,2
 tr: Çinli misin?/0,1,2
-= 775 I'm Chinese too.
+= 781 I'm Chinese too.
 pt: Eu também sou chinês./0,1,2,3
 fa: من هم چینی هستم.{man ham chini hastam.}/0,1,2,3
 fw: منم چینی‌ام. || manam chiniam.
@@ -25,7 +25,7 @@ eg: أنا كمان صيني. || ana kamān ṣīni.
 ms: أنا صيني أيضاً. || anā ṣīnī ayḍan.
 he: גם אני סיני.{gam ani sini.}/0,1,2,3
 tr: Ben de Çinliyim./0,1,2,3
-= 776 Do you like kittens?
+= 782 Do you like kittens?
 pt: Você gosta de gatinhos?/0,1,2
 fa: بچه‌گربه دوست داری؟{bachche-gorbe dust dāri?}/0,1,2
 fw: بچه‌گربه دوست داری؟ || bachche-gorbe dust dāri?
@@ -34,7 +34,7 @@ eg: بتحب القطط الصغيرة؟ || betḥebb el-oṭaṭ eṣ-ṣoghayy
 ms: هل تحب القطط الصغيرة؟ || hal tuḥibbu al-qiṭaṭa aṣ-ṣaghīra?
 he: אתה אוהב חתלתולים?{ata ohev ḥataltulim?}/0,1,2
 tr: Yavru kedileri sever misin?/0,1,2
-= 777 I like kittens too.
+= 783 I like kittens too.
 pt: Eu também gosto de gatinhos./0,1,2,3
 fa: من هم بچه‌گربه دوست دارم.{man ham bachche-gorbe dust dāram.}/0,1,2,3
 fw: منم بچه‌گربه دوست دارم. || manam bachche-gorbe dust dāram.
@@ -43,7 +43,7 @@ eg: أنا كمان بحب القطط الصغيرة. || ana kamān baḥebb el-
 ms: أنا أيضاً أحب القطط الصغيرة. || anā ayḍan uḥibbu al-qiṭaṭa aṣ-ṣaghīra.
 he: גם אני אוהב חתלתולים.{gam ani ohev ḥataltulim.}/0,1,2,3
 tr: Ben de yavru kedileri severim./0,1,2,3
-= 778 Do you like Americanos?
+= 784 Do you like Americanos?
 pt: Você gosta de café americano?/0,1,2,3
 fa: آمریکانو دوست داری؟{āmrikāno dust dāri?}/0,1,2,3
 fw: آمریکانو دوست داری؟ || āmrikāno dust dāri?
@@ -52,7 +52,7 @@ eg: بتحب الأمريكانو؟ || betḥebb el-amrikāno?
 ms: هل تحب القهوة الأمريكية؟ || hal tuḥibbu al-qahwa al-amrīkiyya?
 he: אתה אוהב אמריקנו?{ata ohev amerikano?}/0,1,2,3
 tr: Americano sever misin?/0,1,2,3
-= 779 Yes, I like it.
+= 785 Yes, I like it.
 pt: Sim, eu gosto./0,1,2,3
 fa: آره، دوست دارم.{āre, dust dāram.}/0,1,2,3
 fw: آره، دوست دارم. || āre, dust dāram.

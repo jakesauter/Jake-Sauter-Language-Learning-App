@@ -1,4 +1,4 @@
-= 795 Can you tell the difference?
+= 801 Can you tell the difference?
 pt: Dá para perceber a diferença?/0,1,2
 fa: می‌توانید فرقش را تشخیص بدهید؟{mitavānid farghash rā tashkhis bedahid?}/0,1,2
 fw: فرقشو می‌فهمید؟ || farghesho mifahmid?
@@ -7,7 +7,7 @@ eg: تقدروا تفرّقوا؟ || te'daru tfarra'u?
 ms: هل يمكنكم ملاحظة الفرق؟ || hal yumkinukum mulāḥaẓat al-farq?
 he: אתם שומעים את ההבדל?{atem shom'im et ha-hevdel?}/0,1,2
 tr: Farkı anlayabiliyor musunuz?/0,1,2
-= 796 Bro, have you eaten yet?
+= 802 Bro, have you eaten yet?
 pt: E aí, mano, já comeu?/0,1,2,3,4
 fa: داداش، غذاتو خوردی؟{dādāsh, ghazāto khordi?}/0,1,2,3,4
 fw: داداش، غذاتو خوردی؟ || dādāsh, ghazāto khordi?
@@ -16,7 +16,7 @@ eg: يا عم، خلّصت أكل؟ || ya 'amm, khallaṣt akl?
 ms: يا أخي، هل انتهيت من الأكل؟ || yā akhī, hal intahayta min al-akl?
 he: אחי, סיימת לאכול?{aḥi, siyamta le'ekhol?}/0,1,2,3,4
 tr: Kardeşim, yemeğini bitirdin mi?/0,1,2,3,4
-= 797 Bro, found a sugar mommy yet?
+= 803 Bro, found a sugar mommy yet?
 pt: E aí, mano, já arrumou alguém pra te bancar?/0,1,2,3,4
 fa: داداش، هنوز یکی رو پیدا نکردی خرجتو بده؟{dādāsh, hanuz yeki ro peydā nakardi kharjeto bede?}/0,1,2,3,4
 fw: داداش، هنوز یکی رو پیدا نکردی خرجتو بده؟ || dādāsh, hanuz yeki ro peydā nakardi kharjeto bede?
@@ -25,7 +25,7 @@ eg: يا عم، لقيت حد يصرف عليك؟ || ya 'amm, laʔēt ḥadd ye�
 ms: يا أخي، هل وجدت من ينفق عليك؟ || yā akhī, hal wajadta man yunfiqu 'alayk?
 he: אחי, מצאת כבר מישהי שתממן אותך?{aḥi, matsata kvar mishehi she-tmamen otkha?}/0,1,2,3,4
 tr: Kardeşim, seni geçindirecek birini buldun mu?/0,1,2,3,4
-= 798 So be careful, everyone.
+= 804 So be careful, everyone.
 pt: Então cuidado, pessoal./0,1,2,3,4
 fa: پس همه مراقب باشید.{pas hame morāgheb bāshid.}/0,1,2,3,4
 fw: پس همه حواستون باشه. || pas hame havāsetun bāshe.
@@ -34,7 +34,7 @@ eg: فخلّوا بالكم كلكم. || fa-khallu bālkom kollokom.
 ms: لذا انتبهوا جميعاً. || li-dhā intabihū jamī'an.
 he: אז תיזהרו, כולם.{az tizaharu, kulam.}/0,1,2,3,4
 tr: O yüzden herkes dikkatli olsun./0,1,2,3,4
-= 799 Or you might just become a soft rice king!
+= 805 Or you might just become a soft rice king!
 pt: Senão você vira rapidinho o rei dos bancados!/0,1,2,3
 fa: وگرنه یهو می‌شی پادشاه مفت‌خورها!{vagarna yohu mishi pādeshāh-e moft-khorhā!}/0,1,2,3
 fw: وگرنه یهو می‌شی پادشاه مفت‌خورها! || vagarna yohu mishi pādeshāh-e moft-khorhā!

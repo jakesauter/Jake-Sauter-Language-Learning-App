@@ -1,4 +1,4 @@
-= 727 Who did this?
+= 733 Who did this?
 pt: Quem fez isso?/0,1
 fa: کی این کار را کرده؟{ki in kār rā karde?}/0,1
 fw: کی این کارو کرده؟ || ki in kāro karde?
@@ -7,7 +7,7 @@ eg: مين عمل كده؟ || mīn 'amal keda?
 ms: من فعل هذا؟ || man fa'ala hādhā?
 he: מי עשה את זה?{mi asa et ze?}/0,1
 tr: Bunu kim yaptı?/0,1
-= 728 Did you do this?
+= 734 Did you do this?
 pt: Foi você que fez isso?/0,1,2
 fa: این کار تو بود؟{in kār-e to bud?}/0,1,2
 fw: این کار تو بود؟ || in kār-e to bud?
@@ -16,7 +16,7 @@ eg: إنت اللي عملت كده؟ || enta elli 'amalt keda?
 ms: هل فعلت هذا؟ || hal fa'alta hādhā?
 he: אתה עשית את זה?{ata asita et ze?}/0,1,2
 tr: Bunu sen mi yaptın?/0,1,2
-= 729 Was it you who did this?
+= 735 Was it you who did this?
 pt: Foi você ou não foi?/0,1,2
 fa: تو بودی یا نه؟{to budi yā na?}/0,1,2
 fw: تو بودی یا نه؟ || to budi yā na?
@@ -25,7 +25,7 @@ eg: إنت ولا مش إنت؟ || enta walla mesh enta?
 ms: أأنت من فعل هذا؟ || a-anta man fa'ala hādhā?
 he: זה היית אתה או לא?{ze hayita ata o lo?}/0,1,2
 tr: Sen miydin, değil miydin?/0,1,2
-= 730 Don't do it again!
+= 736 Don't do it again!
 pt: Não faça isso de novo!/0,1,2
 fa: دیگه این کار رو نکن!{dige in kār ro nakon!}/0,1,2
 fw: دیگه این کارو نکن! || dige in kāro nakon!
@@ -34,7 +34,7 @@ eg: ما تعملش كده تاني! || ma te'melsh keda tāni!
 ms: لا تفعلها مرة أخرى! || lā taf'alhā marratan ukhrā!
 he: אל תעשה את זה שוב!{al ta'ase et ze shuv!}/0,1,2
 tr: Bir daha yapma!/0,1,2
-= 731 Don't pretend to be asleep!
+= 737 Don't pretend to be asleep!
 pt: Não finja que está dormindo!/0,1,2
 fa: خودت را به خواب نزن!{khodat rā be khāb nazan!}/0,1,2
 fw: خودتو به خواب نزن! || khodeto be khāb nazan!

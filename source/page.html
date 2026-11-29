@@ -300,7 +300,7 @@
   .group-title h3 { margin: 0; font-size: var(--t-lg); line-height: 1.2; }
   .group-title .n { color: var(--muted); font-size: var(--t-sm); font-weight: 400; margin-left: var(--s-2); font-variant-numeric: tabular-nums; }
   .group-title .link { font-weight: 400; color: var(--muted); }
-  .topic-video { color: inherit; display: inline-flex; align-items: center; gap: var(--s-1); margin: 0 0 var(--s-2); min-height: 44px; font-size: var(--t-sm); }
+  .topic-video { color: inherit; display: inline-flex; align-items: center; gap: var(--s-1); margin: 0 var(--s-3) var(--s-2) 0; min-height: 44px; font-size: var(--t-sm); }
 
   .toc { padding-block: var(--s-5) var(--s-2); scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 88px); }
   .toc h2 { margin: 0 0 var(--s-2); font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
@@ -1607,7 +1607,7 @@
     "Tense Formulas": "https://www.instagram.com/reel/DcyTVe4qU4W/",
     "Bathroom Break": "https://www.instagram.com/reel/DfmsbEEShDg/",
     "No Way!": "https://www.instagram.com/reel/DfCypfuqplc/",
-    "Songs": "https://www.instagram.com/reel/DgPcZT1RYIo/",
+    "Songs": ["https://www.instagram.com/reel/DgPcZT1RYIo/", "https://www.instagram.com/reel/DgRoTLnxRh_/"],
     "Cat Cuddles": "https://www.instagram.com/reel/DdxKORvstTu/",
     "Tone Pair 2-2": "https://www.instagram.com/reel/DgSY1Zny_xT/",
     "Finding the Way": "https://www.instagram.com/reel/DgRIgJbK2v0/",
@@ -3853,11 +3853,14 @@
       up.addEventListener("click", () => { topic = ""; if (filter) { $("q").value = ""; filter = ""; clearResult(); } renderList(); renderChips(); window.scrollTo({ top: 0 }); });
       head.appendChild(up);
       main.appendChild(head);
-      if (TOPIC_VIDEO[c]) {
-        const watch = el("a", "link topic-video", `${icon("video")}<span>${esc(tr("r_video_watch"))}</span>`);
-        Object.assign(watch, { href: TOPIC_VIDEO[c], target: "_blank", rel: "noopener noreferrer" });
+      // A topic can have one video link or a list of them (one per reel).
+      const videos = [].concat(TOPIC_VIDEO[c] || []);
+      videos.forEach((href, i) => {
+        const label = tr("r_video_watch") + (videos.length > 1 ? ` ${i + 1}` : "");
+        const watch = el("a", "link topic-video", `${icon("video")}<span>${esc(label)}</span>`);
+        Object.assign(watch, { href, target: "_blank", rel: "noopener noreferrer" });
         main.appendChild(watch);
-      }
+      });
       const ul = el("ul", "list");
       group.forEach(p => ul.appendChild(rowItem(p)));
       main.appendChild(ul);

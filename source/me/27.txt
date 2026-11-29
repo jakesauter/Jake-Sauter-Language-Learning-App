@@ -1,4 +1,4 @@
-= 705 I hug the cat.
+= 711 I hug the cat.
 pt: Eu abraço o gato./0,1,2
 fa: گربه را بغل می‌کنم.{gorbe rā baghal mikonam.}/0,1,2
 fw: گربه رو بغل می‌کنم. || gorbe ro baghal mikonam.
@@ -7,7 +7,7 @@ eg: بحضن القطة. || baḥḍon el-oṭṭa.
 ms: أعانق القطة. || u'āniqu al-qiṭṭa.
 he: אני מחבק את החתול.{ani meḥabek et ha-ḥatul.}/0,1,2
 tr: Kediye sarılıyorum./0,1,2
-= 706 I kiss the cat.
+= 712 I kiss the cat.
 pt: Eu beijo o gato./0,1,2
 fa: گربه را می‌بوسم.{gorbe rā mibusam.}/0,1,2
 fw: گربه رو می‌بوسم. || gorbe ro mibusam.
@@ -16,7 +16,7 @@ eg: ببوس القطة. || babūs el-oṭṭa.
 ms: أقبّل القطة. || uqabbilu al-qiṭṭa.
 he: אני מנשק את החתול.{ani menashek et ha-ḥatul.}/0,1,2
 tr: Kediyi öpüyorum./0,1,2
-= 707 I pet the cat.
+= 713 I pet the cat.
 pt: Eu faço carinho no gato./0,1,2
 fa: گربه را نوازش می‌کنم.{gorbe rā navāzesh mikonam.}/0,1,2
 fw: گربه رو ناز می‌کنم. || gorbe ro nāz mikonam.
@@ -25,7 +25,7 @@ eg: بطبطب على القطة. || baṭabṭab 'ala el-oṭṭa.
 ms: أداعب القطة. || udā'ibu al-qiṭṭa.
 he: אני מלטף את החתול.{ani melatef et ha-ḥatul.}/0,1,2
 tr: Kediyi okşuyorum./0,1,2
-= 708 I pat the cat.
+= 714 I pat the cat.
 pt: Eu dou tapinhas no gato./0,1,2
 fa: آروم به گربه ضربه می‌زنم.{ārum be gorbe zarbe mizanam.}/0,1,2
 fw: آروم به گربه می‌زنم. || ārum be gorbe mizanam.
@@ -34,7 +34,7 @@ eg: بطبطب على القطة بالراحة. || baṭabṭab 'ala el-oṭṭ
 ms: أربّت على القطة. || urabbitu 'alā al-qiṭṭa.
 he: אני טופח על החתול.{ani tofe'aḥ al ha-ḥatul.}/0,1,2
 tr: Kediyi hafifçe pışpışlıyorum./0,1,2
-= 709 I play with my cat.
+= 715 I play with my cat.
 pt: Eu brinco com meu gato./0,1,2
 fa: با گربه‌ام بازی می‌کنم.{bā gorbe-am bāzi mikonam.}/0,1,2
 fw: با گربه‌م بازی می‌کنم. || bā gorbam bāzi mikonam.
@@ -43,7 +43,7 @@ eg: بلعب مع قطتي. || bal'ab ma'a oṭṭeti.
 ms: ألعب مع قطتي. || al'abu ma'a qiṭṭatī.
 he: אני משחק עם החתול שלי.{ani mesaḥek im ha-ḥatul sheli.}/0,1,2
 tr: Kedimle oynuyorum./0,1,2
-= 710 I feed the cat.
+= 716 I feed the cat.
 pt: Eu dou comida pro gato./0,1,2
 fa: به گربه غذا می‌دهم.{be gorbe ghazā midaham.}/0,1,2
 fw: به گربه غذا می‌دم. || be gorbe ghazā midam.

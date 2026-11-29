@@ -1,4 +1,4 @@
-= 768 I'm in the Korean countryside.
+= 774 I'm in the Korean countryside.
 pt: Estou no interior da Coreia./0,1,2,3
 fa: در روستاهای کره هستم.{dar rustāhā-ye kore hastam.}/0,1,2,3
 fw: تو روستاهای کره‌م. || tu rustāhā-ye koream.
@@ -7,7 +7,7 @@ eg: أنا في الريف الكوري. || ana fer-rīf el-kūri.
 ms: أنا في الريف الكوري. || anā fī ar-rīf al-kūrī.
 he: אני בכפר בקוריאה.{ani ba-kfar be-korea.}/0,1,2,3
 tr: Kore'de kırsaldayım./0,1,2,3
-= 769 Let's go hiking.
+= 775 Let's go hiking.
 pt: Vamos fazer trilha./0,1,2
 fa: بیایید برویم کوه‌پیمایی.{biyāyid beravim kuhpeymāyi.}/0,1,2
 fw: بریم کوه. || berim kuh.
@@ -16,7 +16,7 @@ eg: يلا نطلع الجبل. || yalla neṭla' eg-gabal.
 ms: هيا نذهب للمشي في الجبال. || hayyā nadhhab lil-mashy fī al-jibāl.
 he: בואו נצא לטיול.{bo'u netse le-tiyul.}/0,1,2
 tr: Hadi yürüyüşe çıkalım./0,1,2
-= 770 The scenery is so beautiful.
+= 776 The scenery is so beautiful.
 pt: A paisagem é linda./0,1,2
 fa: منظره خیلی زیباست.{manzare kheyli zibāst.}/0,1,2
 fw: منظره خیلی قشنگه. || manzare kheyli ghashange.
@@ -25,7 +25,7 @@ eg: المنظر جميل أوي. || el-manẓar gamīl awi.
 ms: المنظر جميل جداً. || al-manẓar jamīl jiddan.
 he: הנוף כל כך יפה.{ha-nof kol kach yafe.}/0,1,2
 tr: Manzara çok güzel./0,1,2
-= 771 Take a photo of me, please.
+= 777 Take a photo of me, please.
 pt: Tira uma foto minha, por favor./0,1
 fa: لطفاً یک عکس از من بگیر.{lotfan yek aks az man begir.}/0,1
 fw: یه عکس ازم بگیر لطفاً. || ye aks azam begir lotfan.
@@ -34,7 +34,7 @@ eg: صوّرني لو سمحت. || ṣawwarni law samaḥt.
 ms: صوّرني من فضلك. || ṣawwirnī min faḍlik.
 he: תצלם אותי, בבקשה.{titsalem oti, bevakasha.}/0,1
 tr: Fotoğrafımı çeker misin lütfen?/0,1
-= 772 The air is so fresh.
+= 778 The air is so fresh.
 pt: O ar é tão fresco./0,1,2
 fa: هوا خیلی تازه است.{havā kheyli tāze ast.}/0,1,2
 fw: هوا خیلی تمیزه. || havā kheyli tamize.

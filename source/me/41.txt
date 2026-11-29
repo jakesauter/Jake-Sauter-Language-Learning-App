@@ -1,4 +1,4 @@
-= 789 Starting today, I'm going to lose weight.
+= 795 Starting today, I'm going to lose weight.
 pt: A partir de hoje, vou emagrecer./0,1,2,3,4,5
 fa: از امروز می‌خواهم لاغر شوم.{az emruz mikhāham lāghar shavam.}/0,1,2,3,4,5
 fw: از امروز می‌خوام لاغر کنم. || az emruz mikhām lāghar konam.
@@ -7,7 +7,7 @@ eg: من النهارده هخس. || men en-naharda hakhess.
 ms: ابتداءً من اليوم سأخسر الوزن. || ibtidā'an min al-yawm sa-akhsaru al-wazn.
 he: מהיום אני מתחיל לרזות.{me-ha-yom ani matḥil lirzot.}/0,1,2,3,4,5
 tr: Bugünden itibaren kilo vereceğim./0,1,2,3,4,5
-= 790 I'll go running every day.
+= 796 I'll go running every day.
 pt: Vou correr todos os dias./0,1,2,3,4
 fa: هر روز می‌دوم.{har ruz mi-davam.}/0,1,2,3,4
 fw: هر روز می‌رم دویدن. || har ruz miram davidan.
@@ -16,7 +16,7 @@ eg: هجري كل يوم. || hagri koll yōm.
 ms: سأركض كل يوم. || sa-arkuḍu kulla yawm.
 he: אני ארוץ כל יום.{ani aruts kol yom.}/0,1,2,3,4
 tr: Her gün koşacağım./0,1,2,3,4
-= 791 You can do it!
+= 797 You can do it!
 pt: Você consegue!/0
 fa: تو می‌توانی!{to mitavāni!}/0
 fw: تو می‌تونی! || to mituni!
@@ -25,7 +25,7 @@ eg: تقدر تعملها! || teʔdar te'melha!
 ms: تستطيع فعلها! || tastaṭī'u fi'lahā!
 he: אתה יכול!{ata yachol!}/0
 tr: Yapabilirsin!/0
-= 792 But I think...
+= 798 But I think...
 pt: Mas eu acho que.../0,1,2
 fa: ولی به نظرم...{vali be nazaram...}/0,1,2
 fw: ولی به نظرم... || vali be nazaram...
@@ -34,7 +34,7 @@ eg: بس أنا شايف إن... || bass ana shāyef en...
 ms: لكنني أعتقد... || lākinnanī a'taqid...
 he: אבל אני חושב ש...{aval ani ḥoshev she...}/0,1,2
 tr: Ama bence.../0,1,2
-= 793 Drinking hot milk tea in summer beats running.
+= 799 Drinking hot milk tea in summer beats running.
 pt: Tomar chá com leite quente no verão é melhor que correr./0,1,2,3,4
 fa: تابستان چای شیر داغ خوردن بهتر از دویدن است.{tābestān chāy-e shir-e dāgh khordan behtar az davidan ast.}/0,1,2,3,4
 fw: تابستون چای شیر داغ خوردن بهتر از دویدنه. || tābestun chāy shir-e dāgh khordan behtar az davidane.
@@ -43,7 +43,7 @@ eg: شرب شاي بلبن سخن في الصيف أحسن من الجري. || s
 ms: شرب الشاي بالحليب الساخن في الصيف أفضل من الركض. || shurbu ash-shāy bil-ḥalīb as-sākhin fī aṣ-ṣayf afḍalu min ar-rakḍ.
 he: לשתות תה חלב חם בקיץ עדיף על ריצה.{lishtot te ḥalav ḥam ba-kayits adif al ritsa.}/0,1,2,3,4
 tr: Yazın sıcak sütlü çay içmek koşmaktan iyidir./0,1,2,3,4
-= 794 Look at all this sweat!
+= 800 Look at all this sweat!
 pt: Olha quanto suor!/0,1,2
 fa: این‌همه عرق را ببین!{in-hame aragh rā bebin!}/0,1,2
 fw: این‌همه عرقو ببین! || in-hame araghe bebin!

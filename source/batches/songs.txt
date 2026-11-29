@@ -52,3 +52,69 @@ f: Je t'aime./0,1,2
 d: Ich liebe dich./0,1,2
 n: The reel ends with 我爱你 and a finger heart. Cantonese families say it less than English speakers do; showing it is more common.
 nt: The Taishanese 愛 reading is a guess.
+
+@ Songs | May your grand plans come true!
+g: greatly / unfold / grand plans
+y: 大/daai6/0 ; 展/zin2/1 ; 鴻圖/hung4 tou4/2
+m: 大/dà/0 ; 展/zhǎn/1 ; 宏图/hóng tú/2
+t: 大/ai32/0 ; 展/dzin55/1 ; 鴻圖/həŋ22 hu22/2?
+s: ¡Que tus grandes planes se hagan realidad!/0,1,2
+f: Que tes grands projets se réalisent !/0,1,2
+d: Mögen deine großen Pläne aufgehen!/0,1,2
+n: Song: 大展鴻圖 "Da Zhan Hong Tu", a Mandarin rap, from a cover reel. The title is a classic four-character blessing: framed calligraphy of it is a gift for a new business, and Cantonese speakers say it at shop openings. It's written both 鴻圖 and 宏圖.
+nt: 大 ai32 and 展 dzin55 (from 發展) are in Stephen Li's dictionary; 鴻圖 is a guess.
+
+@ Songs | Singing karaoke in the villa.
+g: in / villa / inside / sing karaoke
+y: 喺/hai2/0 ; 別墅/bit6 seoi5/1 ; 入面/jap6 min6/2 ; 唱K/coeng3 kei1/3
+m: 在/zài/0 ; 别墅/bié shù/1 ; 里面/lǐ miàn/2 ; 唱K/chàng K/3
+t: 喺/hai55/0? ; 別墅/bɛt32 ɬui21/1 ; 入面/yip32 mein32/2 ; 唱K/tsiaŋ33 kei33/3?
+s: Cantando karaoke en la villa./0,1,2,3
+f: Karaoké dans la villa./0,1,2,3
+d: Karaoke in der Villa./0,1,2,3
+n: 唱K "sing K" = karaoke, said the same way in Mandarin and Cantonese. The song opens by showing off: a villa, karaoke, a fish pond.
+nt: 別墅 bɛt32 ɬui21, 入面 yip32 mein32 and 唱 tsiaŋ33 are in Stephen Li's dictionary.
+
+@ Songs | There's a silver arowana in the pond.
+g: pond / inside / (there is) / silver arowana
+y: 水池/seoi2 ci4/0 ; 入面/jap6 min6/1 ; 有/jau5/2 ; 銀龍魚/ngan4 lung4 jyu2/3
+m: 水池/shuǐ chí/0 ; 里面/lǐ miàn/1 ; 有/yǒu/2 ; 银龙鱼/yín lóng yú/3
+t: 水池/sui55 tsi22/0 ; 入面/yip32 mein32/1 ; 有/yiu33/2 ; 銀龍魚/ŋan22 ləŋ22 ŋui22/3
+s: Hay una arowana plateada en el estanque./0,1,2,3
+f: Il y a un arowana argenté dans le bassin./0,1,2,3
+d: Im Teich schwimmt ein Silberner Arowana./0,1,2,3
+n: 銀龍魚 "silver dragon fish" is the arowana, kept by business owners for luck and wealth. The song skips 有 "there is"; spoken Chinese usually keeps it.
+nt: 水 sui55, 池 tsi22, 銀 ŋan22, 龍 ləŋ22 and 魚 ŋui22 are all in Stephen Li's dictionary.
+
+@ Songs | Even Guan Gong nods: you've got real skill.
+g: Guan Gong / even / nods / has real skill
+y: 關公/gwaan1 gung1/0 ; 都/dou1/1 ; 點頭/dim2 tau4/2 ; 話你/waa6 nei5/- ; 有料/jau5 liu2/3
+m: 关公/Guān Gōng/0 ; 都/dōu/1 ; 点头/diǎn tóu/2 ; 有料/yǒu liào/3
+t: 關公/gan33 gəŋ33/0? ; 都/u33/1? ; 磕頭/ŋəp32 həu225/2 ; 有料/yiu33 liau325/3
+s: Hasta Guan Gong asiente: tienes talento de verdad./0,1,2,3
+f: Même Guan Gong approuve : tu as du vrai talent./0,1,2,3
+d: Sogar Guan Gong nickt: Du hast echt was drauf./0,1,2,3
+n: Guan Gong (關公) is the red-faced god of loyalty whose statue sits in many Hong Kong shops and police stations. 有料 jau5 liu2 "has material" is Cantonese slang for "knows their stuff", now used in Mandarin too.
+nt: 有料 yiu33 liau325 "competent" and 磕頭 ŋəp32 həu225 "nod" are in Stephen Li's dictionary.
+
+@ Songs | Good luck won't always be on your side.
+g: good luck / can't / always / shine on you
+y: 好運/hou2 wan6/0 ; 唔會/m4 wui5/1 ; 成日/seng4 jat6/2 ; 當頭/dong1 tau4/3
+m: 鸿运/hóng yùn/0 ; 不能/bù néng/1 ; 总是/zǒng shì/2 ; 当头/dāng tóu/3
+t: 好運/hɔu55 vun32/0? ; 唔會/m22 vɔi33/1? ; 成日/siaŋ22 ŋi215/2 ; 當頭/ɔŋ33 həu22/3?
+s: La suerte no siempre estará de tu lado./0,1,2,3
+f: La chance ne te sourira pas toujours./0,1,2,3
+d: Das Glück ist nicht immer auf deiner Seite./0,1,2,3
+n: 鴻運當頭 "great luck overhead" is a New Year blessing; the song turns it around. Cantonese says 成日 seng4 jat6 "all day" for "always".
+nt: 運 vun32 (from 運氣) and 成日 siaŋ22 ŋi215 are in Stephen Li's dictionary; the rest is a guess.
+
+@ Songs | If you're going to play, play big.
+g: if you play / then you must / play / big
+y: 要玩/jiu3 waan2/0 ; 就要/zau6 jiu3/1 ; 玩得/waan2 dak1/2 ; 大/daai6/3
+m: 要玩/yào wán/0 ; 就要/jiù yào/1 ; 玩得/wán de/2 ; 大/dà/3
+t: 要玩/yiau33 vai55/0? ; 就要/tiu32 yiau33/1? ; 玩得/vai55 ak55/2? ; 大/ai32/3
+s: Si vas a jugar, juega en grande./0,1,2,3
+f: Si tu joues, joue gros./0,1,2,3
+d: Wenn schon spielen, dann richtig groß./0,1,2,3
+n: The pattern 要 X 就要 X 得 Y = "if you're going to X, X it Y-ly". Try it: 要做就要做得好 "if you do it, do it well".
+nt: 大 ai32 and 要 yiau33 are in Stephen Li's dictionary; 玩 and 就 here are guesses.

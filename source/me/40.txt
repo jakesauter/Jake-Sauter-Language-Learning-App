@@ -1,4 +1,4 @@
-= 785 She got rejected.
+= 791 She got rejected.
 pt: Ela levou um fora./0,1
 fa: جواب رد گرفت.{javāb-e rad gereft.}/0,1
 fw: بهش نه گفتن. || behesh na goftan.
@@ -7,7 +7,7 @@ eg: اترفضت. || etrafaḍet.
 ms: لقد رُفضت. || laqad rufiḍat.
 he: היא קיבלה סירוב.{hi kibla seruv.}/0,1
 tr: Reddedildi./0,1
-= 786 He stood me up.
+= 792 He stood me up.
 pt: Ele me deu um bolo./0,1
 fa: سر قرار نیامد.{sar-e gharār nayāmad.}/0,1
 fw: منو کاشت. || mano kāsht.
@@ -16,7 +16,7 @@ eg: ادّاني ميعاد وما جاش. || eddāni mī'ād w ma gāsh.
 ms: لم يأتِ إلى الموعد. || lam ya'ti ilā al-maw'id.
 he: הוא הבריז לי.{hu hivriz li.}/0,1
 tr: Beni ekti./0,1
-= 787 This job is really draining.
+= 793 This job is really draining.
 pt: Esse trabalho é muito puxado./0,1
 fa: این کار خیلی طاقت‌فرساست.{in kār kheyli tāghat-farsāst.}/0,1
 fw: این کار خیلی خسته‌کننده‌ست. || in kār kheyli khaste-konandast.
@@ -25,7 +25,7 @@ eg: الشغلانة دي مرهقة أوي. || esh-shoghlāna di morheʔa awi.
 ms: هذا العمل مرهق جداً. || hādhā al-'amal murhiq jiddan.
 he: העבודה הזאת ממש שוחקת.{ha-avoda ha-zot mamash shoḥeket.}/0,1
 tr: Bu iş çok yıpratıcı./0,1
-= 788 I can't bear to watch.
+= 794 I can't bear to watch.
 pt: Não consigo nem olhar./0,1
 fa: نمی‌توانم نگاه کنم.{nemitavānam negāh konam.}/0,1
 fw: نمی‌تونم نگاه کنم. || nemitunam negāh konam.

@@ -43,3 +43,57 @@ eg: بحبك. || baḥebbak.
 ms: أحبك. || uḥibbuk.
 he: אני אוהב אותך.{ani ohev otach.}/0,1,2
 tr: Seni seviyorum./0,1,2
+= 705 May your grand plans come true!
+pt: Que seus grandes planos se realizem!/0,1,2
+fa: امیدوارم نقشه‌های بزرگت محقق شوند!{omidvāram naqshe-hā-ye bozorgat mohaqqaq shavand!}/0,1,2
+fw: ایشالا نقشه‌های بزرگت جور شه! || ishallā naqshe-hā-ye bozorgat jur she!
+la: إن شاء الله مشاريعك الكبيرة بتزبط!{inshalla mashārī'ak el-kbīre btizbaṭ!}/0,1,2
+eg: ربنا يحقّق أحلامك الكبيرة! || rabbena yḥa''a' aḥlāmak el-kbīra!
+ms: أتمنى أن تتحقّق خططك الكبيرة! || atamannā an tataḥaqqaqa khuṭaṭuka al-kabīra!
+he: שהתוכניות הגדולות שלך יתגשמו!{she-ha-tokhniyot ha-gdolot shelkha yitgashmu!}/0,1,2
+tr: Büyük planların gerçek olsun!/0,1,2
+= 706 Singing karaoke in the villa.
+pt: Cantando karaokê na mansão./0,1,2,3
+fa: کارائوکه خواندن توی ویلا.{kārāoke khāndan tu-ye vilā.}/0,1,2,3
+fw: کارائوکه خوندن تو ویلا. || kārāoke khundan tu vilā.
+la: عم نغنّي كاريوكي بالفيلا.{'am nghanni karaoke bil-villa.}/0,1,2,3
+eg: بنغنّي كاريوكي في الفيلا. || bin-ghanni karaoke fil-villa.
+ms: نغنّي الكاريوكي في الفيلا. || nughannī al-kārīyūkī fī al-fīlā.
+he: שרים קריוקי בווילה.{sharim karioki ba-vila.}/0,1,2,3
+tr: Villada karaoke yapıyoruz./0,1,2,3
+= 707 There's a silver arowana in the pond.
+pt: Tem um aruanã prateado no lago./0,1,2,3
+fa: توی حوض یک ماهی آروانای نقره‌ای هست.{tu-ye howz yek māhi-ye ārovānā-ye noqre'i hast.}/0,1,2,3
+fw: تو حوض یه ماهی آروانای نقره‌ای هست. || tu howz ye māhi-ye ārovānā-ye noqre'i hast.
+la: في سمكة أروانا فضّية بالبركة.{fī samake arowana fiḍḍiyye bil-birke.}/0,1,2,3
+eg: فيه سمكة أروانا فضّي في الحوض. || fīh samaka arowana faḍḍi fil-ḥōḍ.
+ms: هناك سمكة أروانا فضية في البركة. || hunāka samakat arūwānā fiḍḍiyya fī al-birka.
+he: יש דג ארוואנה כסוף בבריכה.{yesh dag arowana kasuf ba-breikha.}/0,1,2,3
+tr: Havuzda gümüş bir arowana var./0,1,2,3
+= 708 Even Guan Gong nods: you've got real skill.
+pt: Até Guan Gong concorda: você manda bem de verdade./0,1,2,3
+fa: حتی گوان گونگ هم سر تکان می‌دهد: واقعاً کاربلدی.{hattā Guān Gong ham sar tekān midahad: vāqe'an kārbaladi.}/0,1,2,3
+fw: حتی گوان گونگ هم سر تکون می‌ده: واقعاً کاربلدی. || hattā Guān Gong ham sar tekun mide: vāqe'an kārbaladi.
+la: حتى غوان غونغ بيهزّ راسه: إنت فعلاً شاطر.{ḥatta Guan Gong byhezz rāso: inte fe'lan shāṭer.}/0,1,2,3
+eg: حتى جوان جونج بيهزّ راسه: إنت جامد بجد. || ḥatta Guan Gong biyhezz rāso: enta gāmed bgad.
+ms: حتى غوان غونغ يومئ برأسه: أنت ماهر حقاً. || ḥattā Guān Gūng yūmi'u bi-ra'sih: anta māhirun ḥaqqan.
+he: אפילו גואן גונג מהנהן: יש לך כישרון אמיתי.{afilu Guan Gong mehanhen: yesh lekha kishron amiti.}/0,1,2,3
+tr: Guan Gong bile başını sallıyor: gerçekten yeteneklisin./0,1,2,3
+= 709 Good luck won't always be on your side.
+pt: A sorte nem sempre vai estar do seu lado./0,1,2,3
+fa: بخت همیشه با تو یار نیست.{bakht hamishe bā to yār nist.}/0,1,2,3
+fw: شانس همیشه باهات یار نیست. || shāns hamishe bāhāt yār nist.
+la: الحظ مش دايماً معك.{el-ḥaẓẓ mish dāyman ma'ak.}/0,1,2,3
+eg: الحظ مش دايماً معاك. || el-ḥaẓẓ mesh dayman ma'āk.
+ms: الحظ لن يكون دائماً في صفّك. || al-ḥaẓẓ lan yakūna dā'iman fī ṣaffik.
+he: המזל לא תמיד יהיה לצידך.{ha-mazal lo tamid yihye le-tsidkha.}/0,1,2,3
+tr: Şans her zaman senden yana olmaz./0,1,2,3
+= 710 If you're going to play, play big.
+pt: Se é para jogar, jogue alto./0,1,2,3
+fa: اگر قرار است بازی کنی، بزرگ بازی کن.{agar qarār ast bāzi koni, bozorg bāzi kon.}/0,1,2,3
+fw: اگه قراره بازی کنی، بزرگ بازی کن. || age qarāre bāzi koni, bozorg bāzi kon.
+la: إذا بدّك تلعب، إلعب عالكبير.{iza baddak tel'ab, il'ab 'al-kbīr.}/0,1,2,3
+eg: لو هتلعب، العب على الكبير. || law hatel'ab, el'ab 'ala el-kbīr.
+ms: إن كنت ستلعب، فالعب بشكل كبير. || in kunta sa-tal'ab, fal'ab bi-shaklin kabīr.
+he: אם כבר לשחק, אז בגדול.{im kvar lesaḥek, az ba-gadol.}/0,1,2,3
+tr: Oynayacaksan büyük oyna./0,1,2,3

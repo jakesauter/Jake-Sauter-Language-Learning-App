@@ -1,4 +1,4 @@
-= 716 Where is it?
+= 722 Where is it?
 pt: Onde fica?/0,1
 fa: کجاست؟{kojāst?}/0,1
 fw: کجاست؟ || kojāst?
@@ -7,7 +7,7 @@ eg: فين؟ || fēn?
 ms: أين هو؟ || ayna huwa?
 he: איפה זה?{eifo ze?}/0,1
 tr: Nerede?/0,1
-= 717 I don't know.
+= 723 I don't know.
 pt: Não sei./0,1
 fa: نمی‌دانم.{nemidānam.}/0,1
 fw: نمی‌دونم. || nemidunam.
@@ -16,7 +16,7 @@ eg: مش عارف. || mesh 'āref.
 ms: لا أعرف. || lā a'rif.
 he: אני לא יודע.{ani lo yode'a.}/0,1
 tr: Bilmiyorum./0,1
-= 718 How do we get there?
+= 724 How do we get there?
 pt: Como a gente chega lá?/0,1
 fa: چطور به آنجا برویم؟{chetor be ānjā beravim?}/0,1
 fw: چطوری بریم اونجا؟ || chetori berim unjā?
@@ -25,7 +25,7 @@ eg: نروح هناك إزاي؟ || nerūḥ henāk ezzāy?
 ms: كيف نصل إلى هناك؟ || kayfa naṣilu ilā hunāk?
 he: איך מגיעים לשם?{eich magi'im le-sham?}/0,1
 tr: Oraya nasıl gideriz?/0,1
-= 719 I don't know the way.
+= 725 I don't know the way.
 pt: Não conheço o caminho./0,1,2
 fa: راه را بلد نیستم.{rāh rā balad nistam.}/0,1,2
 fw: راه رو بلد نیستم. || rāh ro balad nistam.
@@ -34,7 +34,7 @@ eg: مش عارف السكة. || mesh 'āref es-sekka.
 ms: لا أعرف الطريق. || lā a'rifu aṭ-ṭarīq.
 he: אני לא מכיר את הדרך.{ani lo makir et ha-derech.}/0,1,2
 tr: Yolu bilmiyorum./0,1,2
-= 720 What should we do?
+= 726 What should we do?
 pt: O que a gente faz?/0,1
 fa: چه کار کنیم؟{che kār konim?}/0,1
 fw: چی‌کار کنیم؟ || chikār konim?
@@ -43,7 +43,7 @@ eg: نعمل إيه؟ || ne'mel ēh?
 ms: ماذا نفعل؟ || mādhā naf'al?
 he: מה עושים?{ma osim?}/0,1
 tr: Ne yapacağız?/0,1
-= 721 I'm lost.
+= 727 I'm lost.
 pt: Estou perdido./0,1
 fa: گم شده‌ام.{gom shode-am.}/0,1
 fw: گم شدم. || gom shodam.
