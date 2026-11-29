@@ -1,0 +1,120 @@
+@ Dark House | What is that?
+g: that / is / what
+y: 嗰個/go2 go3/0 ; 係/hai6/1 ; 咩/me1/2 ; 嚟㗎/lai4 gaa3/-
+m: 那/nà/0 ; 是/shì/1 ; 什么/shén me/2
+t: 𠴛个/kəŋ21 gɔi33/0 ; 系/hai32/1 ; 乜嘢/mɔt55 yia33/2
+s: ¿Qué es eso?/0,1,2
+f: C'est quoi, ça ?/0,1,2
+d: Was ist das?/0,1,2
+n: From a Mandarin reel where a teacher narrates a spooky video game. Cantonese adds 嚟㗎 lai4 gaa3 to a "what is it" question, like "what is that thing, anyway?".
+nt: 𠴛个 kəŋ21 gɔi33 "that (other) one" and 乜 mɔt55 are in Stephen Li's dictionary.
+
+@ Dark House | Let's go over and take a look.
+g: we / go over / take a look
+y: 我哋/ngo5 dei6/0 ; 過去/gwo3 heoi3/1 ; 睇吓/tai2 haa5/2
+m: 我们/wǒ men/0 ; 过去/guò qu/1 ; 看看/kàn kan/2
+t: 偔/ŋɔi21/0 ; 過去/gɔ33 hui33/1 ; 睇下/hai55 ha21/2
+s: Vamos a ver./0,1,2
+f: Allons voir./0,1,2
+d: Gehen wir hin und schauen mal./0,1,2
+n: Doubling a verb softens it to "have a quick ___": Mandarin 看看 kàn kan. Cantonese says 睇吓 tai2 haa5 instead.
+nt: 偔 ŋɔi21 "we", 過 gɔ33, 去 hui33 and 睇 hai55 are in Stephen Li's dictionary.
+
+@ Dark House | My shoes are wet.
+g: my / shoes / wet / (now)
+y: 我/ngo5/0 ; 對/deoi3/- ; 鞋/haai4/1 ; 濕/sap1/2 ; 咗/zo2/3
+m: 我的/wǒ de/0 ; 鞋/xié/1 ; 湿/shī/2 ; 了/le/3
+t: 我个/ŋɔi33 gɔi33/0 ; 鞋/hai22/1 ; 濕/siak33/2 ; 敢/gam55/3
+s: Tengo los zapatos mojados./0,1,2
+f: Mes chaussures sont mouillées./0,1,2
+d: Meine Schuhe sind nass./0,1,2
+n: 了 le / 咗 zo2 here means "it has become (wet)". Cantonese counts shoes in pairs: 對鞋 deoi3 haai4 "pair of shoes" also works as "my shoes".
+nt: 鞋 hai22 and 濕 siak33 are in Stephen Li's dictionary.
+
+@ Dark House | There's a ladder here.
+g: here / there is / a / ladder
+y: 呢度/nei1 dou6/0 ; 有/jau5/1 ; 把/baa2/2 ; 梯/tai1/3
+m: 这里/zhè lǐ/0 ; 有/yǒu/1 ; 个/ge/2 ; 梯子/tī zi/3
+t: 該埞/kɔi21 tiaŋ215/0 ; 有/yiu33/1 ; 凭企/baŋ32 ki215/3
+s: Aquí hay una escalera./0,1,2,3
+f: Il y a une échelle ici./0,1,2,3
+d: Hier ist eine Leiter./0,1,2,3
+n: Chinese says "here has a ladder": the place comes first, then 有 "have". Cantonese counts a ladder with 把 baa2 (like a tool).
+nt: 該埞 kɔi21 tiaŋ215 "here" and 凭企 baŋ32 ki215 "ladder" are in Stephen Li's dictionary: Taishanese uses a different word from Cantonese 梯.
+
+@ Dark House | Let's climb up.
+g: we / climb up
+y: 我哋/ngo5 dei6/0 ; 爬上去/paa4 soeng5 heoi3/1
+m: 我们/wǒ men/0 ; 爬上去/pá shàng qu/1
+t: 偔/ŋɔi21/0 ; 爬上去/na22 siaŋ33 hui33/1?
+s: Subamos./0,1
+f: On grimpe./0,1
+d: Klettern wir hoch./0,1
+n: Direction words stack after the verb: 爬 "climb" + 上 "up" + 去 "away from me".
+nt: 爬 na22 "climb" is in Stephen Li's dictionary; 上 siaŋ33 is a guess.
+
+@ Dark House | We need to jump across.
+g: we / need to / jump across
+y: 我哋/ngo5 dei6/0 ; 要/jiu3/1 ; 跳過去/tiu3 gwo3 heoi3/2
+m: 我们/wǒ men/0 ; 要/yào/1 ; 跳过去/tiào guò qu/2
+t: 偔/ŋɔi21/0 ; 要/yiau33/1 ; 跳過去/hiau33 gɔ33 hui33/2
+s: Tenemos que saltar al otro lado./0,1,2
+f: Il faut sauter de l'autre côté./0,1,2
+d: Wir müssen rüberspringen./0,1,2
+n: Same pattern: 跳 "jump" + 過 "across" + 去 "away". Swap the verb for 走 to get "walk across".
+nt: 跳 hiau33 and 過 gɔ33 are in Stephen Li's dictionary.
+
+@ Dark House | I don't want to fall down.
+g: I / don't want / fall down
+y: 我/ngo5/0 ; 唔想/m4 soeng2/1 ; 跌落去/dit3 lok6 heoi3/2
+m: 我/wǒ/0 ; 不想/bù xiǎng/1 ; 掉下去/diào xià qu/2
+t: 我/ŋɔi33/0 ; 唔想/m22 ɬiaŋ55/1 ; 跌落去/ɛt33 lɔk32 hui33/2
+s: No me quiero caer./0,1,2
+f: Je ne veux pas tomber./0,1,2
+d: Ich will nicht runterfallen./0,1,2
+n: Cantonese 落 lok6 "down" where Mandarin says 下 xià: 跌落去 vs 掉下去.
+nt: 跌 ɛt33, 落去 lɔk32 hui33 and 想 ɬiaŋ55 are in Stephen Li's dictionary.
+
+@ Dark House | It's so dark! The light is broken.
+g: so / dark / the light / broken
+y: 好/hou2/0 ; 黑/hak1/1 ; 呀/aa3/- ; 盞燈/zaan2 dang1/2 ; 壞咗/waai6 zo2/3
+m: 好/hǎo/0 ; 黑/hēi/1 ; 呀/ya/- ; 灯/dēng/2 ; 坏了/huài le/3
+t: 好/hɔu55/0 ; 黑/hak55/1 ; 啊/a33/- ; 燈/aŋ335/2 ; 壞敢/vai32 gam55/3?
+s: ¡Qué oscuro! La luz está rota./0,1,2,3
+f: Il fait tout noir ! La lumière est cassée./0,1,2,3
+d: So dunkel! Das Licht ist kaputt./0,1,2,3
+n: 黑 "black" also means "dark". Cantonese puts the counter 盞 zaan2 before 燈 to say "the light".
+nt: 黑 hak55, 燈 aŋ335 and 壞 vai32 are in Stephen Li's dictionary; 壞敢 for "broke" is a guess.
+
+@ Dark House | I can't see anything at all.
+g: I / anything / at all / can't see
+y: 我/ngo5/0 ; 乜嘢/mat1 je5/1 ; 都/dou1/2 ; 睇唔到/tai2 m4 dou2/3
+m: 我/wǒ/0 ; 什么/shén me/1 ; 都/dōu/2 ; 看不见/kàn bu jiàn/3
+t: 我/ŋɔi33/0 ; 乜嘢/mɔt55 yia33/1 ; 都/u33/2? ; 睇唔見/hai33 m22 gein33/3
+s: No veo nada de nada./0,1,2,3
+f: Je ne vois rien du tout./0,1,2,3
+d: Ich sehe überhaupt nichts./0,1,2,3
+n: "What + 都 + not" = "nothing at all". 看不见 kàn bu jiàn = "look but not perceive": can't see.
+nt: 睇唔見 hai33 m22 gein33 "cannot see" is in Stephen Li's dictionary.
+
+@ Dark House | Now I can see!
+g: now / I / can see / (now)
+y: 而家/ji4 gaa1/0 ; 我/ngo5/1 ; 睇到/tai2 dou2/2 ; 喇/laa3/3
+m: 现在/xiàn zài/0 ; 我/wǒ/1 ; 能看见/néng kàn jiàn/2 ; 了/le/3
+t: 時下/si22 ha215/0 ; 我/ŋɔi33/1 ; 睇見/hai55 gein33/2? ; 囉/lɔ55/3?
+s: ¡Ahora sí veo!/0,1,2
+f: Maintenant je vois !/0,1,2
+d: Jetzt sehe ich was!/0,1,2
+n: In the game he turns on the camera's night vision. The 了 / 喇 at the end marks a change: "now I can (and before I couldn't)".
+nt: 時下 si22 ha215 "now" is in Stephen Li's dictionary; the rest is a guess.
+
+@ Dark House | But I can't see clearly.
+g: but / I / can't see clearly
+y: 但係/daan6 hai6/0 ; 我/ngo5/1 ; 睇唔清楚/tai2 m4 cing1 co2/2
+m: 但是/dàn shì/0 ; 我/wǒ/1 ; 看不清/kàn bu qīng/2
+t: 但系/an32 hai32/0 ; 我/ŋɔi33/1 ; 睇唔清楚/hai55 m22 tein33 tsɔ55/2
+s: Pero no veo bien./0,1,2
+f: Mais je ne vois pas bien./0,1,2
+d: Aber ich sehe nicht deutlich./0,1,2
+n: Put 不 / 唔 between a verb and its result to say "can't manage it": 看不清 "look-not-clear".
+nt: 但系 an32 hai32, 睇 hai55 and 清楚 tein33 tsɔ55 are in Stephen Li's dictionary.

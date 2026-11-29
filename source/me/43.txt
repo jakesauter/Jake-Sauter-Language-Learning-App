@@ -1,0 +1,99 @@
+= 800 What is that?
+pt: O que é aquilo?/0,1,2
+fa: آن چیست؟{ān chist?}/0,1,2
+fw: اون چیه؟ || un chie?
+la: شو هيدا؟{shū hayda?}/0,1,2
+eg: إيه ده؟ || ēh da?
+ms: ما ذلك؟ || mā dhālika?
+he: מה זה?{ma ze?}/0,1,2
+tr: O ne?/0,1,2
+= 801 Let's go over and take a look.
+pt: Vamos lá dar uma olhada./0,1,2
+fa: برویم آنجا نگاهی بیندازیم.{beravim ānjā negāhi bendāzim.}/0,1,2
+fw: بریم اونجا یه نگاه بندازیم. || berim unjā ye negāh bendāzim.
+la: يلّا نروح نشوف.{yalla nrūḥ nshūf.}/0,1,2
+eg: يلا نروح نشوف. || yalla nrūḥ nshūf.
+ms: لنذهب ونلقِ نظرة. || li-nadhhab wa-nulqi naẓra.
+he: בואו נלך להסתכל.{bo'u nelekh lehistakel.}/0,1,2
+tr: Gidip bir bakalım./0,1,2
+= 802 My shoes are wet.
+pt: Meus sapatos estão molhados./0,1,2,3
+fa: کفش‌هایم خیس شده.{kafsh-hāyam khis shode.}/0,1,2,3
+fw: کفشام خیس شده. || kafshām khis shode.
+la: صبابيطي تبلّلوا.{ṣbābīṭi tballalu.}/0,1,2,3
+eg: الجزمة بتاعتي اتبلّت. || eg-gazma bta'ti itballet.
+ms: حذائي مبتل. || ḥidhā'ī mubtall.
+he: הנעליים שלי רטובות.{ha-na'alayim sheli retuvot.}/0,1,2,3
+tr: Ayakkabılarım ıslandı./0,1,2,3
+= 803 There's a ladder here.
+pt: Tem uma escada aqui./0,1,2,3
+fa: اینجا یک نردبان هست.{injā yek nardebān hast.}/0,1,2,3
+fw: اینجا یه نردبون هست. || injā ye nardebun hast.
+la: في سلّم هون.{fī sellom hōn.}/0,1,2,3
+eg: فيه سلّم هنا. || fīh sellem hena.
+ms: هناك سلّم هنا. || hunāka sullam hunā.
+he: יש פה סולם.{yesh po sulam.}/0,1,2,3
+tr: Burada bir merdiven var./0,1,2,3
+= 804 Let's climb up.
+pt: Vamos subir./0,1
+fa: برویم بالا.{beravim bālā.}/0,1
+fw: بریم بالا. || berim bālā.
+la: يلّا نطلع.{yalla neṭla'.}/0,1
+eg: يلا نطلع. || yalla neṭla'.
+ms: لنتسلّق. || li-natasallaq.
+he: בואו נטפס.{bo'u netapes.}/0,1
+tr: Hadi tırmanalım./0,1
+= 805 We need to jump across.
+pt: Precisamos pular para o outro lado./0,1,2
+fa: باید بپریم آن طرف.{bāyad beparim ān taraf.}/0,1,2
+fw: باید بپریم اونور. || bāyad beparim unvar.
+la: لازم ننطّ عالصوب التاني.{lāzem nnoṭṭ 'aṣ-ṣōb et-tēne.}/0,1,2
+eg: لازم ننط للناحية التانية. || lāzem nnoṭṭ lin-nāḥya et-tanya.
+ms: يجب أن نقفز إلى الجهة الأخرى. || yajibu an naqfiza ilā al-jiha al-ukhrā.
+he: אנחנו צריכים לקפוץ לצד השני.{anaḥnu tsrikhim likpots la-tsad ha-sheni.}/0,1,2
+tr: Karşıya atlamamız lazım./0,1,2
+= 806 I don't want to fall down.
+pt: Não quero cair./0,1,2
+fa: نمی‌خواهم بیفتم.{nemikhāham biyoftam.}/0,1,2
+fw: نمی‌خوام بیفتم. || nemikhām biyoftam.
+la: ما بدّي إوقع.{ma baddi ʔū'a'.}/0,1,2
+eg: مش عايز أقع. || mesh 'āyez aʔa'.
+ms: لا أريد أن أسقط. || lā urīdu an asquṭ.
+he: אני לא רוצה ליפול.{ani lo rotse lipol.}/0,1,2
+tr: Düşmek istemiyorum./0,1,2
+= 807 It's so dark! The light is broken.
+pt: Que escuro! A luz está quebrada./0,1,2,3
+fa: چقدر تاریک است! چراغ خراب است.{cheqadr tārik ast! cherāgh kharāb ast.}/0,1,2,3
+fw: چقدر تاریکه! چراغ خرابه. || cheqadr tārike! cherāgh kharābe.
+la: شو عتمة! الضو خربان.{shū 'atme! eḍ-ḍaww kharbān.}/0,1,2,3
+eg: ضلمة أوي! النور بايظ. || ḍalma awi! en-nūr bāyeẓ.
+ms: ما أشدّ الظلام! الضوء معطّل. || mā ashadda aẓ-ẓalām! aḍ-ḍaw' mu'aṭṭal.
+he: כמה חושך! האור מקולקל.{kama ḥoshekh! ha-or mekulkal.}/0,1,2,3
+tr: Çok karanlık! Işık bozuk./0,1,2,3
+= 808 I can't see anything at all.
+pt: Não estou vendo nada./0,1,2,3
+fa: هیچ چیزی نمی‌بینم.{hich chizi nemibinam.}/0,1,2,3
+fw: هیچی نمی‌بینم. || hichi nemibinam.
+la: ما عم شوف شي أبداً.{ma 'am shūf shī abadan.}/0,1,2,3
+eg: مش شايف حاجة خالص. || mesh shāyef ḥāga khāleṣ.
+ms: لا أرى شيئاً على الإطلاق. || lā arā shay'an 'alā al-iṭlāq.
+he: אני לא רואה כלום.{ani lo ro'e klum.}/0,1,2,3
+tr: Hiçbir şey göremiyorum./0,1,2,3
+= 809 Now I can see!
+pt: Agora eu consigo ver!/0,1,2,3
+fa: حالا می‌توانم ببینم!{hālā mitavānam bebinam!}/0,1,2,3
+fw: حالا می‌تونم ببینم! || hālā mitunam bebinam!
+la: هلّق عم شوف!{halla' 'am shūf!}/0,1,2,3
+eg: دلوقتي شايف! || dilwa'ti shāyef!
+ms: الآن أستطيع أن أرى! || al-āna astaṭī'u an arā!
+he: עכשיו אני רואה!{akhshav ani ro'e!}/0,1,2,3
+tr: Şimdi görebiliyorum!/0,1,2,3
+= 810 But I can't see clearly.
+pt: Mas não consigo ver direito./0,1,2
+fa: ولی واضح نمی‌بینم.{vali vāzeh nemibinam.}/0,1,2
+fw: ولی خوب نمی‌بینم. || vali khub nemibinam.
+la: بس مش عم شوف منيح.{bass mish 'am shūf mnīḥ.}/0,1,2
+eg: بس مش شايف كويس. || bass mesh shāyef kwayyes.
+ms: لكنني لا أرى بوضوح. || lākinnanī lā arā bi-wuḍūḥ.
+he: אבל אני לא רואה טוב.{aval ani lo ro'e tov.}/0,1,2
+tr: Ama net göremiyorum./0,1,2
