@@ -1,0 +1,87 @@
+@ This or That? | Apples or grapes?
+g: apples / or / grapes
+y: 蘋果/ping4 gwo2/0 ; 定係/ding6 hai6/1 ; 提子/tai4 zi2/2 ; 呀/aa3/-
+m: 苹果/píng guǒ/0 ; 还是/hái shi/1 ; 葡萄/pú tao/2
+t: 苹果/pein22 gɔ55/0 ; 定/ein32/1? ; 菩提子/pu22 hai22 du55/2
+s: ¿Manzanas o uvas?/0,1,2
+f: Des pommes ou du raisin ?/0,1,2
+d: Äpfel oder Trauben?/0,1,2
+n: From a Mandarin reel on 还是 hái shi "or". Put it between two choices and the sentence becomes a question by itself, so no 吗 ma is needed. Cantonese says 定係 ding6 hai6 (or just 定 ding6). Hong Kong calls grapes 提子 tai4 zi2 instead of 葡萄.
+nt: 苹果 pein22 gɔ55 and 菩提子 pu22 hai22 du55 "grape" are in Stephen Li's dictionary. 定 ein32 for "or" follows the Cantonese pattern and is not confirmed.
+
+@ This or That? | A phone or a computer?
+g: phone / or / computer
+y: 手機/sau2 gei1/0 ; 定係/ding6 hai6/1 ; 電腦/din6 nou5/2
+m: 手机/shǒu jī/0 ; 还是/hái shi/1 ; 电脑/diàn nǎo/2
+t: 手机/siu55 gi33/0 ; 定/ein32/1? ; 电脑/ein32 nɔu55/2
+s: ¿El móvil o la computadora?/0,1,2
+f: Le téléphone ou l'ordinateur ?/0,1,2
+d: Handy oder Computer?/0,1,2
+n: 手机 "hand machine" = phone. 电脑 "electric brain" = computer.
+nt: 手机 siu55 gi33 and 电脑 ein32 nɔu55 are in Stephen Li's dictionary.
+
+@ This or That? | Blue or purple?
+g: blue / or / purple
+y: 藍色/laam4 sik1/0 ; 定係/ding6 hai6/1 ; 紫色/zi2 sik1/2
+m: 蓝色/lán sè/0 ; 还是/hái shi/1 ; 紫色/zǐ sè/2
+t: 蓝色/lam22 sɛt55/0 ; 定/ein32/1? ; 紫色/du55 sɛt55/2
+s: ¿Azul o morado?/0,1,2
+f: Bleu ou violet ?/0,1,2
+d: Blau oder Lila?/0,1,2
+n: Colors end in 色 "color": Mandarin sè, Cantonese sik1.
+nt: 蓝 lam22 and 紫色 du55 sɛt55 are in Stephen Li's dictionary.
+
+@ This or That? | Do you want it or not?
+g: want / or / don't want
+y: 要/jiu3/0 ; 定/ding6/1 ; 唔要/m4 jiu3/2 ; 呀/aa3/-
+m: 要/yào/0 ; 还是/hái shi/1 ; 不要/bú yào/2
+t: 要/yiau33/0 ; 定/ein32/1? ; 唔要/m22 yiau33/2
+s: ¿Lo quieres o no?/0,1,2
+f: Tu le veux ou pas ?/0,1,2
+d: Willst du es oder nicht?/0,1,2
+n: "Want or don't want" works, but it sounds pushy. Day to day, both languages drop the "or": Mandarin 要不要 yào bu yào, Cantonese 要唔要 jiu3 m4 jiu3.
+nt: 要 yiau33 is in Stephen Li's dictionary; Taishanese negates with 唔 m22.
+
+@ This or That? | Do you like it or not?
+g: like / or / don't like
+y: 鍾意/zung1 ji3/0 ; 定/ding6/1 ; 唔鍾意/m4 zung1 ji3/2 ; 呀/aa3/-
+m: 喜欢/xǐ huan/0 ; 还是/hái shi/1 ; 不喜欢/bù xǐ huan/2
+t: 中意/dzəŋ33 yi33/0 ; 定/ein32/1? ; 唔中意/m22 dzəŋ33 yi33/2
+s: ¿Te gusta o no?/0,1,2
+f: Tu aimes ou pas ?/0,1,2
+d: Magst du es oder nicht?/0,1,2
+n: Mandarin "like" is 喜欢 xǐ huan; Cantonese and Taishanese say 鍾意 zung1 ji3 instead.
+nt: 中意 dzəŋ33 yi33 "to like" is in Stephen Li's dictionary.
+
+@ This or That? | Coffee or tea?
+g: coffee / or / tea
+y: 咖啡/gaa3 fe1/0 ; 定係/ding6 hai6/1 ; 茶/caa4/2
+m: 咖啡/kā fēi/0 ; 还是/hái shi/1 ; 茶/chá/2
+t: 咖啡/ga33 fia55/0 ; 定/ein32/1? ; 茶/tsa22/2
+s: ¿Café o té?/0,1,2
+f: Café ou thé ?/0,1,2
+d: Kaffee oder Tee?/0,1,2
+n: 咖啡 is borrowed from "coffee". 茶 chá / caa4 is where the English word "chai" comes from.
+nt: 咖啡 ga33 fia55 and 茶 tsa22 are in Stephen Li's dictionary.
+
+@ This or That? | Do you want coffee or tea?
+g: you / want / coffee / or / tea
+y: 你/nei5/0 ; 要/jiu3/1 ; 咖啡/gaa3 fe1/2 ; 定係/ding6 hai6/3 ; 茶/caa4/4 ; 呀/aa3/-
+m: 你/nǐ/0 ; 要/yào/1 ; 咖啡/kā fēi/2 ; 还是/hái shi/3 ; 茶/chá/4
+t: 你/ni33/0 ; 要/yiau33/1 ; 咖啡/ga33 fia55/2 ; 定/ein32/3? ; 茶/tsa22/4
+s: ¿Quieres café o té?/0,1,2,3,4
+f: Tu veux du café ou du thé ?/0,1,2,3,4
+d: Willst du Kaffee oder Tee?/0,1,2,3,4
+n: Put the "or" question after the verb, just like English.
+nt: 咖啡 ga33 fia55 and 茶 tsa22 are in Stephen Li's dictionary.
+
+@ This or That? | Coffee or tea, either is fine.
+g: coffee / or / tea / both / fine
+y: 咖啡/gaa3 fe1/0 ; 或者/waak6 ze2/1 ; 茶/caa4/2 ; 都/dou1/3 ; 得/dak1/4
+m: 咖啡/kā fēi/0 ; 或者/huò zhě/1 ; 茶/chá/2 ; 都/dōu/3 ; 可以/kě yǐ/4
+t: 咖啡/ga33 fia55/0 ; 或者/vak32 dzɛ55/1? ; 茶/tsa22/2 ; 都/u33/3? ; 得/ak55/4?
+s: Café o té, cualquiera está bien./0,1,2,3,4
+f: Café ou thé, les deux me vont./0,1,2,3,4
+d: Kaffee oder Tee, beides ist okay./0,1,2,3,4
+n: The key trap: 还是 / 定係 "or" is only for questions. In a statement, "or" is 或者 huò zhě / waak6 ze2.
+nt: 咖啡 and 茶 are in Stephen Li's dictionary; 或者 vak32 dzɛ55 and 都 u33 are guesses.

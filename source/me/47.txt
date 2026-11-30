@@ -1,0 +1,72 @@
+= 849 Apples or grapes?
+pt: Maçãs ou uvas?/0,1,2
+fa: سیب یا انگور؟{sib yā angur?}/0,1,2
+fw: سیب یا انگور؟ || sib yā angur?
+la: تفاح ولّا عنب؟{tuffāḥ walla 'enab?}/0,1,2
+eg: تفاح ولّا عنب؟ || tuffāḥ walla 'enab?
+ms: تفاح أم عنب؟ || tuffāḥ am 'inab?
+he: תפוחים או ענבים?{tapuchim o anavim?}/0,1,2
+tr: Elma mı, üzüm mü?/0,1,2
+= 850 A phone or a computer?
+pt: Celular ou computador?/0,1,2
+fa: گوشی یا کامپیوتر؟{gushi yā kāmpiyuter?}/0,1,2
+fw: گوشی یا کامپیوتر؟ || gushi yā kāmpiyuter?
+la: تلفون ولّا كمبيوتر؟{telefōn walla kombyūter?}/0,1,2
+eg: موبايل ولّا كمبيوتر؟ || mobāyl walla kombyūter?
+ms: هاتف أم حاسوب؟ || hātif am ḥāsūb?
+he: טלפון או מחשב?{telefon o machshev?}/0,1,2
+tr: Telefon mu, bilgisayar mı?/0,1,2
+= 851 Blue or purple?
+pt: Azul ou roxo?/0,1,2
+fa: آبی یا بنفش؟{ābi yā banafsh?}/0,1,2
+fw: آبی یا بنفش؟ || ābi yā banafsh?
+la: أزرق ولّا بنفسجي؟{azra' walla banafsaje?}/0,1,2
+eg: أزرق ولّا بنفسجي؟ || azra' walla banafsegi?
+ms: أزرق أم بنفسجي؟ || azraq am banafsajī?
+he: כחול או סגול?{kachol o sagol?}/0,1,2
+tr: Mavi mi, mor mu?/0,1,2
+= 852 Do you want it or not?
+pt: Você quer ou não?/0,1,2
+fa: می‌خواهی یا نه؟{mikhāhi yā na?}/0,1,2
+fw: می‌خوای یا نه؟ || mikhāy yā na?
+la: بدّك ولّا لأ؟{baddak walla la'?}/0,1,2
+eg: عايزه ولّا لأ؟ || 'ayzu walla la'?
+ms: هل تريده أم لا؟ || hal turīduhu am lā?
+he: אתה רוצה או לא?{ata rotse o lo?}/0,1,2
+tr: İstiyor musun, istemiyor musun?/0,1,2
+= 853 Do you like it or not?
+pt: Você gosta ou não?/0,1,2
+fa: دوستش داری یا نه؟{dustesh dāri yā na?}/0,1,2
+fw: دوسش داری یا نه؟ || dusesh dāri yā na?
+la: بيعجبك ولّا لأ؟{bi'jbak walla la'?}/0,1,2
+eg: عاجبك ولّا لأ؟ || 'agbak walla la'?
+ms: هل يعجبك أم لا؟ || hal yu'jibuka am lā?
+he: אתה אוהב את זה או לא?{ata ohev et ze o lo?}/0,1,2
+tr: Seviyor musun, sevmiyor musun?/0,1,2
+= 854 Coffee or tea?
+pt: Café ou chá?/0,1,2
+fa: قهوه یا چای؟{ghahve yā chāy?}/0,1,2
+fw: قهوه یا چایی؟ || ghahve yā chāyi?
+la: قهوة ولّا شاي؟{ahwe walla shāy?}/0,1,2
+eg: قهوة ولّا شاي؟ || ahwa walla shāy?
+ms: قهوة أم شاي؟ || qahwa am shāy?
+he: קפה או תה?{kafe o te?}/0,1,2
+tr: Kahve mi, çay mı?/0,1,2
+= 855 Do you want coffee or tea?
+pt: Você quer café ou chá?/0,1,2,3,4
+fa: قهوه می‌خواهی یا چای؟{ghahve mikhāhi yā chāy?}/2,1,3,4,0
+fw: قهوه می‌خوای یا چایی؟ || ghahve mikhāy yā chāyi?
+la: بدّك قهوة ولّا شاي؟{baddak ahwe walla shāy?}/1,0,2,3,4
+eg: عايز قهوة ولّا شاي؟ || 'āyez ahwa walla shāy?
+ms: هل تريد قهوة أم شايًا؟ || hal turīd qahwa am shāyan?
+he: אתה רוצה קפה או תה?{ata rotse kafe o te?}/0,1,2,3,4
+tr: Kahve mi istersin, çay mı?/2,1,3,4,0
+= 856 Coffee or tea, either is fine.
+pt: Café ou chá, tanto faz./0,1,2,3,4
+fa: قهوه یا چای، هر دو خوب است.{ghahve yā chāy, har do khub ast.}/0,1,2,3,4
+fw: قهوه یا چایی، فرقی نمی‌کنه. || ghahve yā chāyi, farghi nemikone.
+la: قهوة أو شاي، متل ما بدّك.{ahwe aw shāy, metl ma baddak.}/0,1,2,3,4
+eg: قهوة أو شاي، أي حاجة. || ahwa aw shāy, ayy ḥāga.
+ms: قهوة أو شاي، كلاهما مناسب. || qahwa aw shāy, kilāhumā munāsib.
+he: קפה או תה, שניהם בסדר.{kafe o te, shneyhem beseder.}/0,1,2,3,4
+tr: Kahve ya da çay, ikisi de olur./0,1,2,3,4
