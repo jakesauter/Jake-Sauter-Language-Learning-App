@@ -1,0 +1,45 @@
+= 873 How do you say this in Cantonese?
+pt: Como se diz isso em cantonês?/0,0,0,1,2,2
+fa: اینو به کانتونی چی می‌گن؟{ino be kāntoni chi migan?}/1,2,2,0,0
+fw: اینو به کانتونی چی می‌گن؟ || ino be kāntoni chi migan?
+la: كيف بتقول هيدا بالكانتونية؟{kīf bt'ūl hayda bil-kantōniyye?}/0,0,1,2
+eg: إزاي تقول دي بالكانتوني؟ || izzāy t'ūl di bil-kantōni?
+ms: كيف تقول هذا بالكانتونية؟ || kayfa taqūl hādhā bil-kantūniyya?
+he: איך אומרים את זה בקנטונזית?{eich omrim et ze bekantonezit?}/0,0,1,1,2
+tr: Bunu Kantonca nasıl söylersin?/1,2,0,0
+= 874 Pressure cooker.
+pt: Panela de pressão./1,0,0
+fa: زودپز.{zudpaz.}/0
+fw: زودپز. || zudpaz.
+la: طنجرة ضغط.{ṭanjret ḍaghṭ.}/1,0
+eg: حلة ضغط. || ḥallit ḍaghṭ.
+ms: قدر الضغط. || qidr aḍ-ḍaghṭ.
+he: סיר לחץ.{sir lachats.}/1,0
+tr: Düdüklü tencere./0,1
+= 875 Pressure-cook this.
+pt: Cozinha isso na panela de pressão./0,1,0,0,0,0
+fa: اینو تو زودپز بپز.{ino tu zudpaz bepaz.}/1,0,0,0
+fw: اینو تو زودپز بپز. || ino tu zudpaz bepaz.
+la: اطبخ هيدا بطنجرة الضغط.{oṭbokh hayda b-ṭanjret iḍ-ḍaghṭ.}/0,1,0,0
+eg: اطبخ دي في حلة الضغط. || uṭbukh di fi ḥallit iḍ-ḍaghṭ.
+ms: اطبخ هذا في قدر الضغط. || uṭbukh hādhā fī qidr aḍ-ḍaghṭ.
+he: תבשל את זה בסיר לחץ.{tevashel et ze besir lachats.}/0,1,1,0,0
+tr: Bunu düdüklüde pişir./1,0,0
+= 876 How long?
+pt: Quanto tempo?/1,1
+fa: چقدر طول می‌کشه؟{cheqadr tul mikeshe?}/1,1,0
+fw: چقدر طول می‌کشه؟ || cheqadr tul mikeshe?
+la: قدّيش بدّو؟{addēsh baddo?}/1,0
+eg: ياخد قد إيه؟ || yākhud add ē?
+ms: كم من الوقت؟ || kam min al-waqt?
+he: כמה זמן?{kama zman?}/1,1
+tr: Ne kadar sürer?/1,1,0
+= 877 Half an hour.
+pt: Meia hora./0,1
+fa: نیم ساعت.{nim sā'at.}/0,1
+fw: نیم ساعت. || nim sā'at.
+la: نص ساعة.{noṣṣ sā'a.}/0,1
+eg: نص ساعة. || nuṣṣ sā'a.
+ms: نصف ساعة. || niṣf sā'a.
+he: חצי שעה.{chatsi sha'a.}/0,1
+tr: Yarım saat./0,1

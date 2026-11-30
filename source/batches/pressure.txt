@@ -1,0 +1,54 @@
+@ Pressure Cooker | How do you say this in Cantonese?
+g: how do you say / this / in Cantonese
+y: 呢個/ni1 go3/1 ; 廣東話/gwong2 dung1 waa2/2 ; 點講/dim2 gong2/0 ; 呀/aa3/-
+m: 这个/zhè ge/1 ; 广东话/guǎng dōng huà/2 ; 怎么说/zěn me shuō/0
+t: 个个/kɔi21 gɔi33/1 ; 广东话/gɔŋ55 əŋ33 va325/2 ; 点讲/iam55 gɔŋ55/0 ; 啊/a33/-
+s: ¿Cómo se dice esto en cantonés?/0,0,0,1,2,2
+f: Comment on dit ça en cantonais ?/0,0,0,1,2,2
+d: Wie sagt man das auf Kantonesisch?/0,0,0,1,2,2
+n: From a reel where a girlfriend points at the pressure cooker and asks this. Chinese puts the thing first: "this, Cantonese, how say?" 點講 dim2 gong2 is "how say".
+nt: 个个 kɔi21 gɔi33 "this" and 点讲 iam55 gɔŋ55 follow other cards; 广东话 is used in other cards too.
+
+@ Pressure Cooker | Pressure cooker.
+g: pressure / pot
+y: 壓力/aat3 lik6/0 ; 煲/bou1/1
+m: 压力/yā lì/0 ; 锅/guō/1
+t: 压力/at55 lɛt32/0 ; 煲/bɔu335/1?
+s: Olla a presión./1,0,0
+f: Cocotte-minute./1
+d: Schnellkochtopf./1
+n: She hoped for a fun breakdown to remember it by, but it's literal: 壓 aat3 "press" + 力 lik6 "force" = pressure, + 煲 bou1 "pot". 煲 is the Cantonese word for a pot and also "to boil or simmer", as in 煲湯 bou1 tong1 "make soup". Mandarin says 锅 guō for pot; 高压锅 gāo yā guō "high-pressure pot" is also common.
+nt: 压力 at55 lɛt32 "pressure" and 煲 bɔu335 "pot, kettle" are in Stephen Li's dictionary; the compound 压力煲 is not confirmed.
+
+@ Pressure Cooker | Pressure-cook this.
+g: pressure-cook / this
+y: 壓力煲/aat3 lik6 bou1/0 ; 呢個/ni1 go3/1
+m: 用/yòng/0 ; 压力锅/yā lì guō/0 ; 煮/zhǔ/0 ; 这个/zhè ge/1
+t: 压力煲/at55 lɛt32 bɔu335/0? ; 个个/kɔi21 gɔi33/1
+s: Cocina esto a presión./0,1,0,0
+f: Fais cuire ça à la cocotte-minute./0,0,1,0,0
+d: Koch das im Schnellkochtopf./0,1,0,0
+n: In the reel she uses the machine's name as a verb: "pressure-cooker this". Mandarin spells it out: 用压力锅煮 yòng yā lì guō zhǔ "use pressure cooker to cook".
+nt: Built from 压力 and 煲 in Stephen Li's dictionary; not confirmed as a verb.
+
+@ Pressure Cooker | How long?
+g: takes / how long
+y: 要/jiu3/0 ; 幾耐/gei2 noi6/1 ; 呀/aa3/-
+m: 要/yào/0 ; 多久/duō jiǔ/1
+t: 要/yiau33/0 ; 几久/gi55 giu55/1 ; 啊/a33/-
+s: ¿Cuánto tiempo?/1,1
+f: Combien de temps ?/1,1,1
+d: Wie lange?/1,1
+n: 幾耐 gei2 noi6 is "how long (in time)": 幾 "how much" + 耐 "long-lasting". Taishanese says 几久 gi55 giu55, like Mandarin 多久.
+nt: 几久 gi55 giu55 "how long" is in Stephen Li's dictionary.
+
+@ Pressure Cooker | Half an hour.
+g: half / an hour
+y: 半/bun3/0 ; 個鐘/go3 zung1/1
+m: 半个/bàn ge/0 ; 小时/xiǎo shí/1
+t: 半/bɔn33/0 ; 个钟头/gɔi33 dzəŋ33 həu22/1
+s: Media hora./0,1
+f: Une demi-heure./1,0
+d: Eine halbe Stunde./1,0,1
+n: Cantonese counts hours with 鐘 zung1 "clock": 一個鐘 jat1 go3 zung1 is one hour, 半個鐘 bun3 go3 zung1 half an hour. Mandarin says 小时 xiǎo shí "small time-period".
+nt: 半 bɔn33 (as in 半夜) and 钟头 dzəŋ33 həu22 "hour" are in Stephen Li's dictionary.
