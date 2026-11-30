@@ -1,0 +1,90 @@
+= 863 I get up.
+pt: Eu me levanto./0,0,1
+fa: من پا می‌شم.{man pā misham.}/0,1,1
+fw: من پا می‌شم. || man pā misham.
+la: أنا بفيق.{ana bfī'.}/0,1
+eg: أنا بصحى. || ana baṣḥa.
+ms: أنا أستيقظ. || anā astayqiẓ.
+he: אני קם.{ani kam.}/0,1
+tr: Kalkıyorum./1
+= 864 I brush my teeth.
+pt: Eu escovo os dentes./0,1,2,2
+fa: من مسواک می‌زنم.{man mesvāk mizanam.}/0,2,1
+fw: من مسواک می‌زنم. || man mesvāk mizanam.
+la: أنا بفرشي سناني.{ana bfarshi snāne.}/0,1,2
+eg: أنا بغسل سناني. || ana baghsil snāni.
+ms: أنا أنظف أسناني. || anā unaẓẓif asnānī.
+he: אני מצחצח שיניים.{ani metsachtse'ach shinayim.}/0,1,2
+tr: Dişlerimi fırçalıyorum./2,1
+= 865 I wash my face.
+pt: Eu lavo o rosto./0,1,2,2
+fa: من صورتمو می‌شورم.{man suratamo mishuram.}/0,2,1
+fw: من صورتمو می‌شورم. || man suratamo mishuram.
+la: أنا بغسل وجّي.{ana bighsel wejje.}/0,1,2
+eg: أنا بغسل وشي. || ana baghsil wishshi.
+ms: أنا أغسل وجهي. || anā aghsil wajhī.
+he: אני שוטף פנים.{ani shotef panim.}/0,1,2
+tr: Yüzümü yıkıyorum./2,1
+= 866 I brush my hair.
+pt: Eu penteio o cabelo./0,1,2,2
+fa: من موهامو شونه می‌کنم.{man muhāmo shune mikonam.}/0,2,1,1
+fw: من موهامو شونه می‌کنم. || man muhāmo shune mikonam.
+la: أنا بمشّط شعري.{ana bmashshet sha'ri.}/0,1,2
+eg: أنا بسرّح شعري. || ana basarraḥ sha'ri.
+ms: أنا أمشط شعري. || anā umashshiṭ sha'rī.
+he: אני מסרק את השיער.{ani mesarek et hase'ar.}/0,1,2,2
+tr: Saçımı tarıyorum./2,1
+= 867 I eat breakfast.
+pt: Eu tomo café da manhã./0,1,2,2,2
+fa: من صبحونه می‌خورم.{man sobhune mikhoram.}/0,2,1
+fw: من صبحونه می‌خورم. || man sobhune mikhoram.
+la: أنا بفطر.{ana bifṭor.}/0,2
+eg: أنا بفطر. || ana bafṭar.
+ms: أنا أتناول الفطور. || anā atanāwal al-fuṭūr.
+he: אני אוכל ארוחת בוקר.{ani ochel aruchat boker.}/0,1,2,2
+tr: Kahvaltı yapıyorum./2,1
+= 868 I go to school.
+pt: Eu vou para a escola./0,1,1,2,2
+fa: من می‌رم مدرسه.{man miram madrese.}/0,1,2
+fw: من می‌رم مدرسه. || man miram madrese.
+la: أنا بروح عالمدرسة.{ana brūḥ 'al-madrase.}/0,1,2
+eg: أنا بروح المدرسة. || ana barūḥ il-madrasa.
+ms: أنا أذهب إلى المدرسة. || anā adh-hab ilā al-madrasa.
+he: אני הולך לבית הספר.{ani holech leveit hasefer.}/0,1,2,2
+tr: Okula gidiyorum./2,1
+= 869 I come back home.
+pt: Eu volto para casa./0,1,2,2
+fa: من برمی‌گردم خونه.{man barmigardam khune.}/0,1,2
+fw: من برمی‌گردم خونه. || man barmigardam khune.
+la: أنا برجع عالبيت.{ana berja' 'al-bēt.}/0,1,2
+eg: أنا برجع البيت. || ana barga' il-bēt.
+ms: أنا أعود إلى البيت. || anā a'ūd ilā al-bayt.
+he: אני חוזר הביתה.{ani chozer habayta.}/0,1,2
+tr: Eve dönüyorum./2,1
+= 870 I take a bath.
+pt: Eu tomo banho./0,1,1
+fa: من حموم می‌کنم.{man hamum mikonam.}/0,1,1
+fw: من حموم می‌کنم. || man hamum mikonam.
+la: أنا بتحمّم.{ana bitḥammam.}/0,1
+eg: أنا بستحمى. || ana bastaḥamma.
+ms: أنا أستحم. || anā astaḥimm.
+he: אני מתקלח.{ani mitkale'ach.}/0,1
+tr: Banyo yapıyorum./1,1
+= 871 I have dinner.
+pt: Eu janto./0,2
+fa: من شام می‌خورم.{man shām mikhoram.}/0,2,1
+fw: من شام می‌خورم. || man shām mikhoram.
+la: أنا بتعشّى.{ana bit'ashsha.}/0,2
+eg: أنا بتعشى. || ana bat'ashsha.
+ms: أنا أتناول العشاء. || anā atanāwal al-'ashā'.
+he: אני אוכל ארוחת ערב.{ani ochel aruchat erev.}/0,1,2,2
+tr: Akşam yemeği yiyorum./2,2,1
+= 872 I go to bed.
+pt: Eu vou dormir./0,1,1
+fa: من می‌رم بخوابم.{man miram bekhābam.}/0,1,1
+fw: من می‌رم بخوابم. || man miram bekhābam.
+la: أنا بنام.{ana bnām.}/0,1
+eg: أنا بنام. || ana banām.
+ms: أنا أنام. || anā anām.
+he: אני הולך לישון.{ani holech lishon.}/0,1,1
+tr: Yatıyorum./1

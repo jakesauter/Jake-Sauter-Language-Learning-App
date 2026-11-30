@@ -1,0 +1,109 @@
+@ Daily Routine | I get up.
+g: I / get up
+y: 我/ngo5/0 ; 起身/hei2 san1/1
+m: 我/wǒ/0 ; 起床/qǐ chuáng/1
+t: 我/ŋɔi33/0 ; 起身/hi55 sin33/1
+s: Me levanto./0,1
+f: Je me lève./0,0,1
+d: Ich stehe auf./0,1,1
+n: From a Mandarin sing-along reel on the daily routine. Mandarin 起床 qǐ chuáng is "rise (from) bed". Cantonese and Taishanese say 起身 "raise body".
+nt: 起身 hi55 sin33 "to get up" is in Stephen Li's dictionary (起床 hi55 tsɔŋ22 is too).
+
+@ Daily Routine | I brush my teeth.
+g: I / brush / teeth
+y: 我/ngo5/0 ; 刷牙/caat3 ngaa4/1,2
+m: 我/wǒ/0 ; 刷牙/shuā yá/1,2
+t: 我/ŋɔi33/0 ; 刷牙/tsat33 ŋa22/1,2
+s: Me cepillo los dientes./0,1,2,2
+f: Je me brosse les dents./0,0,1,2,2
+d: Ich putze mir die Zähne./0,1,0,2,2
+n: 刷 shuā / caat3 "brush" + 牙 yá / ngaa4 "teeth". Chinese doesn't need "my" for your own body.
+nt: 刷牙 tsat33 ŋa22 is in Stephen Li's dictionary.
+
+@ Daily Routine | I wash my face.
+g: I / wash / face
+y: 我/ngo5/0 ; 洗面/sai2 min6/1,2
+m: 我/wǒ/0 ; 洗脸/xǐ liǎn/1,2
+t: 我/ŋɔi33/0 ; 洗面/ɬai55 mein32/1,2
+s: Me lavo la cara./0,1,2,2
+f: Je me lave le visage./0,0,1,2,2
+d: Ich wasche mir das Gesicht./0,1,0,2,2
+n: Mandarin's "face" is 脸 liǎn; Cantonese and Taishanese keep the older word 面 min6 / mein32 ("face", also "surface").
+nt: 洗面 ɬai55 mein32 is in Stephen Li's dictionary.
+
+@ Daily Routine | I brush my hair.
+g: I / comb / hair (head)
+y: 我/ngo5/0 ; 梳頭/so1 tau4/1,2
+m: 我/wǒ/0 ; 梳头/shū tóu/1,2
+t: 我/ŋɔi33/0 ; 梳头/sɔ33 həu22/1,2
+s: Me peino el pelo./0,1,2,2
+f: Je me coiffe./0,0,1
+d: Ich kämme mir die Haare./0,1,0,2,2
+n: Literally "comb head": 梳 shū / so1 is a comb, or to comb.
+nt: 梳头 sɔ33 həu22 is in Stephen Li's dictionary.
+
+@ Daily Routine | I eat breakfast.
+g: I / eat / breakfast
+y: 我/ngo5/0 ; 食/sik6/1 ; 早餐/zou2 caan1/2
+m: 我/wǒ/0 ; 吃/chī/1 ; 早餐/zǎo cān/2
+t: 我/ŋɔi33/0 ; 吃/hiak33/1 ; 早餐/dɔu55 tan335/2
+s: Desayuno./2
+f: Je prends le petit déjeuner./0,1,2,2,2
+d: Ich frühstücke./0,2
+n: 早餐 zǎo cān is "early meal". Cantonese "eat" is 食 sik6; Mandarin and Taishanese use 吃.
+nt: 吃 hiak33 and 早餐 dɔu55 tan335 are in Stephen Li's dictionary.
+
+@ Daily Routine | I go to school.
+g: I / go to / school
+y: 我/ngo5/0 ; 返學/faan1 hok6/1,2
+m: 我/wǒ/0 ; 上学/shàng xué/1,2
+t: 我/ŋɔi33/0 ; 返馆/fan33 gɔn55/1,2
+s: Voy a la escuela./1,1,2,2
+f: Je vais à l'école./0,1,1,2
+d: Ich gehe zur Schule./0,1,1,2
+n: Mandarin 上学 "go up (to) study". Cantonese 返學 faan1 hok6 "return (to) study": 返 is also used for work, 返工. Taishanese says 返馆, from 书馆, an old word for school.
+nt: 返馆 fan33 gɔn55 "to go to school" is in Stephen Li's dictionary.
+
+@ Daily Routine | I come back home.
+g: I / come back / home
+y: 我/ngo5/0 ; 返屋企/faan1 uk1 kei2/1,2
+m: 我/wǒ/0 ; 回家/huí jiā/1,2
+t: 我/ŋɔi33/0 ; 返归/fan33 gi33/1,2
+s: Vuelvo a casa./1,2,2
+f: Je rentre à la maison./0,1,2,2,2
+d: Ich komme nach Hause./0,1,2,2
+n: Mandarin 回家 huí jiā "return home". Cantonese 返屋企 faan1 uk1 kei2 "return (to) house". Taishanese 返归 fan33 gi33 "return home".
+nt: 返归 fan33 gi33 "to go home" is in Stephen Li's dictionary.
+
+@ Daily Routine | I take a bath.
+g: I / bathe
+y: 我/ngo5/0 ; 沖涼/cung1 loeng4/1
+m: 我/wǒ/0 ; 洗澡/xǐ zǎo/1
+t: 我/ŋɔi33/0 ; 冲凉/tsəŋ33 liaŋ22/1
+s: Me baño./0,1
+f: Je prends un bain./0,1,1,1
+d: Ich bade./0,1
+n: Cantonese and Taishanese 沖涼 cung1 loeng4 means "pour (on something) cool", for a bath or a shower, even a hot one.
+nt: 冲凉 tsəŋ33 liaŋ22 is in Stephen Li's dictionary.
+
+@ Daily Routine | I have dinner.
+g: I / eat / dinner
+y: 我/ngo5/0 ; 食/sik6/1 ; 晚飯/maan5 faan6/2
+m: 我/wǒ/0 ; 吃/chī/1 ; 晚餐/wǎn cān/2
+t: 我/ŋɔi33/0 ; 吃/hiak33/1 ; 夜/yia215/2?
+s: Ceno./2
+f: Je dîne./0,2
+d: Ich esse zu Abend./0,1,2,2
+n: The reel says 晚餐 wǎn cān "evening meal"; Mandarin speakers also say 晚饭 wǎn fàn. Cantonese says 晚飯 maan5 faan6 "evening rice". Taishanese simply calls dinner 夜 yia215 "night".
+nt: 夜 yia215 "supper, dinner" is in Stephen Li's dictionary; the phrase 吃夜 is not confirmed.
+
+@ Daily Routine | I go to bed.
+g: I / sleep
+y: 我/ngo5/0 ; 瞓覺/fan3 gaau3/1
+m: 我/wǒ/0 ; 睡觉/shuì jiào/1
+t: 我/ŋɔi33/0 ; 瞓觉/fun33 gɔu33/1
+s: Me acuesto./0,1
+f: Je vais me coucher./0,1,1,1
+d: Ich gehe ins Bett./0,1,1,1
+n: Mandarin 睡觉 shuì jiào and Cantonese 瞓覺 fan3 gaau3 both mean "sleep"; Chinese says "I sleep" for "I go to bed".
+nt: 瞓觉 fun33 gɔu33 is in Stephen Li's dictionary.
