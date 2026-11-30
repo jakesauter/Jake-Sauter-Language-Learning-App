@@ -1,0 +1,54 @@
+= 878 I'm hungry.
+pt: Estou com fome./0,1,1
+fa: من گشنمه.{man gosneme.}/0,1
+fw: من گشنمه. || man gosneme.
+la: أنا جوعان.{ana jū'ān.}/0,1
+eg: أنا جعان. || ana ga'ān.
+ms: أنا جائع. || anā jā'i'.
+he: אני רעב.{ani ra'ev.}/0,1
+tr: Acıktım./1
+= 879 Say it again.
+pt: Fala de novo./1,0,0
+fa: دوباره بگو.{dobāre begu.}/0,1
+fw: دوباره بگو. || dobāre begu.
+la: قولها كمان مرة.{'ūla kamān marra.}/1,0,2
+eg: قولها تاني. || 'ulha tāni.
+ms: قلها مرة أخرى. || qul-hā marratan ukhrā.
+he: תגיד את זה שוב.{tagid et ze shuv.}/1,1,1,0
+tr: Tekrar söyle./0,1
+= 880 Yes, good!
+pt: Sim, ótimo!/0,1
+fa: آره، خوبه!{āre, khube!}/0,1
+fw: آره، خوبه! || āre, khube!
+la: إيه، منيح!{ē, mnīḥ!}/0,1
+eg: أيوه، كويس! || aywa, kwayyis!
+ms: نعم، جيد! || na'am, jayyid!
+he: כן, יופי!{ken, yofi!}/0,1
+tr: Evet, güzel!/0,1
+= 881 That means I'm hungry.
+pt: Quer dizer que estou com fome./0,0,0,1,2,2
+fa: یعنی من گشنمه.{ya'ni man gosneme.}/0,1,2
+fw: یعنی من گشنمه. || ya'ni man gosneme.
+la: يعني أنا جوعان.{ya'ni ana jū'ān.}/0,1,2
+eg: يعني أنا جعان. || ya'ni ana ga'ān.
+ms: هذا يعني أنني جائع. || hādhā ya'nī annanī jā'i'.
+he: זה אומר שאני רעב.{ze omer she'ani ra'ev.}/0,0,1,2
+tr: Bu acıktım demek./0,2,0
+= 882 But I'm not!
+pt: Mas eu não estou!/0,1,2,2
+fa: ولی من گشنم نیست!{vali man gosnam nist!}/0,1,2,2
+fw: ولی من گشنم نیست! || vali man gosnam nist!
+la: بس أنا مش جوعان!{bass ana mish jū'ān!}/0,1,2,2
+eg: بس أنا مش جعان! || bass ana mish ga'ān!
+ms: لكنني لست جائعًا! || lākinnanī lastu jā'i'an!
+he: אבל אני לא!{aval ani lo!}/0,1,2
+tr: Ama değilim!/0,2
+= 883 I just had breakfast.
+pt: Eu acabei de tomar café da manhã./0,1,1,2,3,3,3
+fa: من تازه صبحونه خوردم.{man tāze sobhune khordam.}/0,1,3,2
+fw: من تازه صبحونه خوردم. || man tāze sobhune khordam.
+la: أنا هلّق فطرت.{ana halla' fṭart.}/0,1,2
+eg: أنا لسه فاطر. || ana lissa fāṭir.
+ms: لقد تناولت الفطور للتو. || laqad tanāwaltu al-fuṭūr lit-tawwi.
+he: הרגע אכלתי ארוחת בוקר.{harega akhalti aruchat boker.}/1,2,3,3
+tr: Az önce kahvaltı yaptım./1,1,3,2

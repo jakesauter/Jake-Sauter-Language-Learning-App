@@ -1,0 +1,65 @@
+@ Teaching Dad Cantonese | I'm hungry.
+g: I / hungry
+y: 我/ngo5/0 ; 肚餓/tou5 ngo6/1
+m: 我/wǒ/0 ; 肚子饿了/dù zi è le/1
+t: 我/ŋɔi33/0 ; 肚饥/u55 gi33/1
+s: Tengo hambre./0,1
+f: J'ai faim./0,1
+d: Ich habe Hunger./0,0,1
+n: From a reel of a daughter teaching her British dad Cantonese. 肚餓 tou5 ngo6 is "belly hungry". The hard part for him was ngo6: the ng- sound at the back of the throat, like the end of "sing", put at the start of a word. Taishanese says 肚饥 u55 gi33 "belly starving".
+nt: 肚饥 u55 gi33 "hungry" is in Stephen Li's dictionary.
+
+@ Teaching Dad Cantonese | Say it again.
+g: again / say / one time
+y: 再/zoi3/0 ; 講/gong2/1 ; 一次/jat1 ci3/2
+m: 再/zài/0 ; 说/shuō/1 ; 一次/yí cì/2
+t: 再/dɔi33/0 ; 讲/gɔŋ55/1 ; 一次/yit55 ɬu33/2
+s: Dilo otra vez./1,0,0
+f: Redis-le encore une fois./1,0,2,2
+d: Sag es noch einmal./1,1,0,2
+n: Word for word "again say one time". 再 zoi3 "again" goes before the verb.
+nt: 再 dɔi33 and 一次 yit55 ɬu33 are in Stephen Li's dictionary.
+
+@ Teaching Dad Cantonese | Yes, good!
+g: yes / good (stuff)
+y: 係啊/hai6 aa3/0 ; 好嘢/hou2 je5/1
+m: 对/duì/0 ; 很好/hěn hǎo/1
+t: 系啊/hai32 a33/0 ; 好嘢/hɔu55 yia33/1
+s: ¡Sí, bien!/0,1
+f: Oui, bien !/0,1
+d: Ja, gut!/0,1
+n: 好嘢 hou2 je5 is literally "good thing", the everyday Cantonese cheer: "yay!", "nice!".
+nt: 好嘢 hɔu55 yia33 is in Stephen Li's dictionary.
+
+@ Teaching Dad Cantonese | That means I'm hungry.
+g: that means / I / hungry
+y: 意思係/ji3 si1 hai6/0 ; 我/ngo5/1 ; 肚餓/tou5 ngo6/2
+m: 意思是/yì si shì/0 ; 我/wǒ/1 ; 肚子饿/dù zi è/2
+t: 意思系/yi33 ɬu33 hai32/0 ; 我/ŋɔi33/1 ; 肚饥/u55 gi33/2
+s: Significa que tengo hambre./0,0,1,2
+f: Ça veut dire que j'ai faim./0,0,0,0,1,2
+d: Das heißt, ich habe Hunger./0,0,1,1,2
+n: 意思係 ji3 si1 hai6 is "the meaning is". It's handy for explaining any word.
+nt: 意思 yi33 ɬu33 and 肚饥 u55 gi33 are in Stephen Li's dictionary.
+
+@ Teaching Dad Cantonese | But I'm not!
+g: but / I / am not
+y: 但/daan6/0 ; 我/ngo5/1 ; 唔係/m4 hai6/2 ; 喎/wo3/-
+m: 但是/dàn shì/0 ; 我/wǒ/1 ; 不饿/bú è/2 ; 啊/a/-
+t: 但系/an32 hai32/0 ; 我/ŋɔi33/1 ; 唔系/m22 hai32/2 ; 啊/a33/-
+s: ¡Pero no tengo!/0,2,1
+f: Mais je n'ai pas faim !/0,1,2,1,2,2
+d: Aber ich habe keinen!/0,1,2,2
+n: The dad's punchline. 喎 wo3 at the end adds "though, actually" to correct what was just said. Mandarin can't say just "not" here: it says 不饿 bú è "not hungry".
+nt: 但系 an32 hai32 and 唔系 m22 hai32 follow other cards; Taishanese has no 喎, so 啊 a33 stands in.
+
+@ Teaching Dad Cantonese | I just had breakfast.
+g: I / just / finished eating / breakfast
+y: 我/ngo5/0 ; 啱啱先/ngaam1 ngaam1 sin1/1 ; 食完/sik6 jyun4/2 ; 早餐/zou2 caan1/3
+m: 我/wǒ/0 ; 刚刚/gāng gāng/1 ; 吃完/chī wán/2 ; 早餐/zǎo cān/3
+t: 我/ŋɔi33/0 ; 啱先/ŋam55 ɬein335/1 ; 吃完/hiak33 yɔn22/2 ; 早餐/dɔu55 tan335/3
+s: Acabo de desayunar./1,1,2
+f: Je viens de prendre le petit déjeuner./0,1,1,2,3,3,3
+d: Ich habe gerade gefrühstückt./0,2,1,2
+n: 啱啱 ngaam1 ngaam1 "just now"; adding 先 sin1 makes it "only just". 食完 sik6 jyun4 "eat-finish" = finished eating.
+nt: 啱先 ŋam55 ɬein335 "just now", 吃 hiak33 and 早餐 dɔu55 tan335 are in Stephen Li's dictionary; 完 yɔn22 follows other cards.
