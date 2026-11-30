@@ -1,0 +1,65 @@
+@ Three Ways to Say Can | I can swim.
+g: I / can (know how to) / swim
+y: 我/ngo5/0 ; 識/sik1/1 ; 游水/jau4 seoi2/2
+m: 我/wǒ/0 ; 会/huì/1 ; 游泳/yóu yǒng/2
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 游水/yiu22 sui55/2
+s: Sé nadar./1,0,2
+f: Je sais nager./0,1,2
+d: Ich kann schwimmen./0,1,2
+n: From a Mandarin reel on three ways to say "can". 会 huì is for a skill you learned: "I know how to swim." Cantonese says 識 sik1 "know (how)" here; Cantonese 會 wui5 usually means "will". Cantonese and Taishanese "swim" is 游水 "travel (in) water".
+nt: 识 sɛt55 "know how to" and 游水 yiu22 sui55 are in Stephen Li's dictionary.
+
+@ Three Ways to Say Can | I can't swim today.
+g: I / today / can't / swim
+y: 我/ngo5/0 ; 今日/gam1 jat6/1 ; 游唔到水/jau4 m4 dou2 seoi2/2,3
+m: 我/wǒ/0 ; 今天/jīn tiān/1 ; 不能/bù néng/2 ; 游泳/yóu yǒng/3
+t: 我/ŋɔi33/0 ; 今日/gim33 ŋit21/1 ; 游唔到水/yiu22 m22 ɔu55 sui55/2,3?
+s: Hoy no puedo nadar./1,2,3
+f: Je ne peux pas nager aujourd'hui./0,2,3,1
+d: Ich kann heute nicht schwimmen./0,2,1,3
+n: 能 néng is "able to" because of the situation: you know how, but you're busy or the pool is closed. Cantonese puts 唔到 m4 dou2 "not manage" inside the verb: 游唔到水 "swim-can't-water".
+nt: 今日 gim33 ŋit21 and 游水 are in Stephen Li's dictionary. 唔到 m22 ɔu55 follows 搵唔到 in other cards; the split 游唔到水 is not confirmed.
+
+@ Three Ways to Say Can | Can I swim here?
+g: can / I / swim / here
+y: 我/ngo5/1 ; 可唔可以/ho2 m4 ho2 ji5/0 ; 喺度/hai2 dou6/3 ; 游水/jau4 seoi2/2 ; 呀/aa3/-
+m: 我/wǒ/1 ; 可以/kě yǐ/0 ; 在这里/zài zhè lǐ/3 ; 游泳/yóu yǒng/2 ; 吗/ma/-
+t: 我/ŋɔi33/1 ; 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 喺该处/hai55 kɔi21 tsui55/3? ; 游水/yiu22 sui55/2 ; 啊/a33/-
+s: ¿Puedo nadar aquí?/0,1,2,3
+f: Je peux nager ici ?/1,0,2,3
+d: Darf ich hier schwimmen?/0,1,3,2
+n: 可以 kě yǐ asks for permission: "am I allowed?" Mandarin adds 吗 ma. Cantonese and Taishanese ask "can-not-can" 可唔可以 instead.
+nt: 可以 hɔ55 yi21 and 该处 kɔi21 tsui55 "here" are in Stephen Li's dictionary. 喺 hai55 "at" is not confirmed.
+
+@ Three Ways to Say Can | I can speak Chinese.
+g: I / can (know how to) / speak / Chinese
+y: 我/ngo5/0 ; 識/sik1/1 ; 講/gong2/2 ; 中文/zung1 man4/3
+m: 我/wǒ/0 ; 会/huì/1 ; 讲/jiǎng/2 ; 中文/zhōng wén/3
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 讲/gɔŋ55/2 ; 唐话/hɔŋ22 va325/3
+s: Sé hablar chino./1,0,2,3
+f: Je sais parler chinois./0,1,2,3
+d: Ich kann Chinesisch sprechen./0,1,3,2
+n: A language is a learned skill, so it takes 会 huì / 識 sik1. Taishanese calls Chinese 唐话 "Tang speech", from the Tang dynasty.
+nt: 识 sɛt55, 讲 gɔŋ55 and 唐话 hɔŋ22 va325 are in Stephen Li's dictionary.
+
+@ Three Ways to Say Can | I can't drive.
+g: I / can't (never learned) / drive
+y: 我/ngo5/0 ; 唔識/m4 sik1/1 ; 揸車/zaa1 ce1/2
+m: 我/wǒ/0 ; 不会/bú huì/1 ; 开车/kāi chē/2
+t: 我/ŋɔi33/0 ; 唔识/m22 sɛt55/1 ; 揸车/dza33 tsia33/2
+s: No sé manejar./1,2
+f: Je ne sais pas conduire./0,1,2
+d: Ich kann nicht Auto fahren./0,1,2
+n: 不会 bú huì: you never learned. Compare 不能 bù néng: you know how but can't right now. Cantonese 揸車 "grab the car" = drive.
+nt: 揸车 dza33 tsia33 "to drive" is in Stephen Li's dictionary; Taishanese negates with 唔 m22.
+
+@ Three Ways to Say Can | Yes, you can.
+g: yes, you can
+y: 得/dak1/0
+m: 可以/kě yǐ/0
+t: 可以/hɔ55 yi21/0
+s: Sí, puedes./0
+f: Oui, tu peux./0
+d: Ja, du darfst./0
+n: The answer to a 可以 question is just 可以 kě yǐ in Mandarin. Cantonese usually says 得 dak1 "OK", and 唔得 m4 dak1 for "no, you can't".
+nt: 可以 hɔ55 yi21 is in Stephen Li's dictionary.
