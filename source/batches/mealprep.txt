@@ -1,0 +1,76 @@
+@ Meal Prep | This week I'll cook lunch and dinner.
+g: I / this week / will / cook / lunch / and / dinner
+y: 我/ngo5/0 ; 今個星期/gam1 go3 sing1 kei4/1 ; 會/wui5/2 ; 煮/zyu2/3 ; 午餐/ng5 caan1/4 ; 同埋/tung4 maai4/5 ; 晚飯/maan5 faan6/6
+m: 我/wǒ/0 ; 这个星期/zhè ge xīng qī/1 ; 会/huì/2 ; 做/zuò/3 ; 午饭/wǔ fàn/4 ; 和/hé/5 ; 晚饭/wǎn fàn/6
+t: 我/ŋɔi33/0 ; 今个星期/gim33 gɔi33 ɬein33 ki22/1 ; 会/vɔi21/2 ; 煮/dzi55/3 ; 晏昼/an33 tsiu215/4 ; 同/həŋ22/5 ; 夜/yia215/6
+s: Esta semana voy a cocinar el almuerzo y la cena./1,1,2,2,3,4,4,5,6,6
+f: Cette semaine, je vais préparer le déjeuner et le dîner./1,1,0,2,3,4,4,5,6,6
+d: Diese Woche koche ich Mittag- und Abendessen./1,1,3,0,4,5,6
+n: From a learner's weekly meal-prep reel (his own captions had a few slips: 會煮 is wui5 zyu2, not wui2 jyu2). 今個星期 gam1 go3 sing1 kei4 "this week" goes right after "I". 同埋 tung4 maai4 is "and" for joining nouns.
+nt: 星期 ɬein33 ki22, 晏昼 an33 tsiu215 "lunch" and 夜 yia215 "dinner" are in Stephen Li's dictionary; 今个 gim33 gɔi33 follows 今個週末 in other cards.
+
+@ Meal Prep | For lunch, I'll cook ground turkey, green beans and sweet potatoes.
+g: lunch / I / will cook / ground turkey / green beans / and / sweet potatoes
+y: 午餐/ng5 caan1/0 ; 我/ngo5/1 ; 會煮/wui5 zyu2/2 ; 火雞肉碎/fo2 gai1 juk6 seoi3/3 ; 四季豆/sei3 gwai3 dau2/4 ; 同/tung4/5 ; 番薯/faan1 syu4/6
+m: 午饭/wǔ fàn/0 ; 我/wǒ/1 ; 会做/huì zuò/2 ; 火鸡肉末/huǒ jī ròu mò/3 ; 四季豆/sì jì dòu/4 ; 和/hé/5 ; 红薯/hóng shǔ/6
+t: 晏昼/an33 tsiu215/0 ; 我/ŋɔi33/1 ; 会煮/vɔi21 dzi55/2 ; 火鸡肉碎/fɔ55 gai33 ŋək32 ɬui33/3? ; 豆角/əu32 gɔk215/4 ; 同/həŋ22/5 ; 番薯/fan33 si225/6
+s: Para el almuerzo voy a cocinar pavo molido, ejotes y camote./0,0,0,2,2,2,3,3,4,5,6
+f: Pour le déjeuner, je vais cuisiner de la dinde hachée, des haricots verts et des patates douces./0,0,0,1,2,2,3,3,3,3,4,4,4,5,6,6,6
+d: Zum Mittagessen koche ich Putenhack, grüne Bohnen und Süßkartoffeln./0,0,2,1,3,4,4,5,6
+n: Chinese says the meal first: "lunch, I'll cook...". 肉碎 juk6 seoi3 "meat crumbs" is ground meat: 火雞 fo2 gai1 "fire chicken" is turkey. 四季豆 sei3 gwai3 dau2 "four-seasons bean" is green beans. 番薯 faan1 syu4 "foreign potato" is sweet potato (often said faan1 syu2).
+nt: 番薯 fan33 si225 and 豆角 əu32 gɔk215 "string bean" are in Stephen Li's dictionary; 火鸡肉碎 is built from Cantonese and not confirmed.
+
+@ Meal Prep | For dinner, I'll make easy bibimbap.
+g: dinner / I / will make / easy / bibimbap
+y: 晚飯/maan5 faan6/0 ; 我/ngo5/1 ; 會整/wui5 zing2/2 ; 簡單嘅/gaan2 daan1 ge3/3 ; 韓式拌飯/hon4 sik1 bun6 faan6/4
+m: 晚饭/wǎn fàn/0 ; 我/wǒ/1 ; 会做/huì zuò/2 ; 简单的/jiǎn dān de/3 ; 韩式拌饭/hán shì bàn fàn/4
+t: 夜/yia215/0 ; 我/ŋɔi33/1 ; 会整/vɔi21 dzein55/2 ; 简单嘅/gan55 an33 kɛ33/3? ; 韩式拌饭/hɔn22 sɛk55 bɔn32 fan32/4?
+s: Para la cena voy a hacer un bibimbap fácil./0,0,0,2,2,2,4,4,3
+f: Pour le dîner, je vais faire un bibimbap facile./0,0,0,1,2,2,4,4,3
+d: Zum Abendessen mache ich ein einfaches Bibimbap./0,0,2,1,4,3,4
+n: Bibimbap is 韓式拌飯 hon4 sik1 bun6 faan6 "Korean-style mixed rice". He said 容易 jung4 ji6 "easy (to do)"; for describing a dish, 簡單 gaan2 daan1 "simple" sounds more natural.
+nt: 简单 gan55 an33 "simple" and 整 dzein55 are in Stephen Li's dictionary; 韩式拌饭 is not confirmed.
+
+@ Meal Prep | It has ground beef, carrots and spinach.
+g: has / ground beef / carrots / and / spinach
+y: 有/jau5/0 ; 牛肉碎/ngau4 juk6 seoi3/1 ; 紅蘿蔔/hung4 lo4 baak6/2 ; 同/tung4/3 ; 菠菜/bo1 coi3/4
+m: 有/yǒu/0 ; 牛肉末/niú ròu mò/1 ; 胡萝卜/hú luó bo/2 ; 和/hé/3 ; 菠菜/bō cài/4
+t: 有/yiu33/0 ; 牛肉碎/ŋəu22 ŋək32 ɬui33/1? ; 红萝卜/həŋ22 lɔ22 bak32/2 ; 同/həŋ22/3 ; 菠菜/bɔ33 tɔi33/4
+s: Lleva carne molida, zanahorias y espinacas./0,1,1,2,3,4
+f: Il y a du bœuf haché, des carottes et des épinards./0,0,0,1,1,1,2,2,3,4,4
+d: Es hat Hackfleisch, Karotten und Spinat./0,0,1,2,3,4
+n: 紅蘿蔔 hung4 lo4 baak6 "red radish" is carrot. 菠菜 bo1 coi3 is spinach: he used the wrong tone in the reel, and tones change the word.
+nt: 牛肉 ŋəu22 ŋək32, 红萝卜 həŋ22 lɔ22 bak32 and 菠菜 bɔ33 tɔi33 are in Stephen Li's dictionary; 碎 ɬui33 is not confirmed.
+
+@ Meal Prep | We bought a yellow watermelon.
+g: we / bought / yellow / watermelon
+y: 我哋/ngo5 dei6/0 ; 買咗/maai5 zo2/1 ; 黃/wong4/2 ; 西瓜/sai1 gwaa1/3
+m: 我们/wǒ men/0 ; 买了/mǎi le/1 ; 黄/huáng/2 ; 西瓜/xī guā/3
+t: 我/ŋɔi21/0 ; 买咗/mai33 dɔ55/1? ; 黄/vɔŋ22/2 ; 西瓜/ɬai33 ga33/3
+s: Compramos una sandía amarilla./1,3,3,2
+f: On a acheté une pastèque jaune./0,1,1,3,3,2
+d: Wir haben eine gelbe Wassermelone gekauft./0,1,3,2,3,1
+n: 西瓜 sai1 gwaa1 is "western melon". 咗 zo2 after a verb marks it as done: 買咗 maai5 zo2 "bought". Taishanese makes "I" plural with a tone change: ŋɔi33 "I", ŋɔi21 "we".
+nt: 买 mai33, 黄 vɔŋ22 and 西瓜 ɬai33 ga33 are in Stephen Li's dictionary; 咗 dɔ55 is not confirmed.
+
+@ Meal Prep | We wanted to try this.
+g: we / wanted / try / this
+y: 我哋/ngo5 dei6/0 ; 想/soeng2/1 ; 試吓/si3 haa5/2 ; 呢個/ni1 go3/3
+m: 我们/wǒ men/0 ; 想/xiǎng/1 ; 试试/shì shi/2 ; 这个/zhè ge/3
+t: 我/ŋɔi21/0 ; 想/ɬiaŋ55/1 ; 试下/si33 ha21/2 ; 个个/kɔi21 gɔi33/3
+s: Queríamos probar esto./1,2,3
+f: On voulait essayer ça./0,1,2,3
+d: Wir wollten das probieren./0,1,3,2
+n: 試吓 si3 haa5 is "give it a try": 吓 haa5 after a verb softens it to "a bit". Mandarin doubles the verb instead: 试试 shì shi.
+nt: 试(下) si33 ha21 "to try" is in Stephen Li's dictionary.
+
+@ Meal Prep | But it didn't taste like anything.
+g: but / this / has no / much / taste
+y: 但係/daan6 hai6/0 ; 呢個/ni1 go3/1 ; 冇/mou5/2 ; 乜/mat1/3 ; 味道/mei6 dou6/4
+m: 但是/dàn shì/0 ; 这个/zhè ge/1 ; 没/méi/2 ; 什么/shén me/3 ; 味道/wèi dào/4
+t: 但系/an32 hai32/0 ; 个个/kɔi21 gɔi33/1 ; 冇/mɔu33/2 ; 乜/mɔt55/3 ; 味/mi32/4
+s: Pero no sabía a nada./0,2,4,2,3
+f: Mais ça n'avait aucun goût./0,1,2,3,4
+d: Aber es schmeckte nach nichts./0,1,4,2,3
+n: 冇乜味道 mou5 mat1 mei6 dou6 is "has hardly any taste". He wrote tung4 "and" at the start; 但係 daan6 hai6 "but" fits better here.
+nt: 冇乜 mɔu33 mɔt55 follows 冇乜索 in other cards; 味 mi32 is in Stephen Li's dictionary (调味 "to season").

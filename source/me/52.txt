@@ -1,0 +1,63 @@
+= 884 This week I'll cook lunch and dinner.
+pt: Esta semana vou cozinhar o almoço e o jantar./1,1,2,3,4,4,5,6,6
+fa: من این هفته ناهار و شام می‌پزم.{man in hafte nāhār o shām mipazam.}/0,1,1,4,5,6,3
+fw: من این هفته ناهار و شام می‌پزم. || man in hafte nāhār o shām mipazam.
+la: هالجمعة رح أطبخ غدا وعشا.{hal-jum'a raḥ oṭbokh ghada w-'asha.}/1,2,3,4,6
+eg: الأسبوع ده هطبخ الغدا والعشا. || il-usbū' da haṭbukh il-ghada wil-'asha.
+ms: هذا الأسبوع سأطبخ الغداء والعشاء. || hādhā al-usbū' sa-aṭbukh al-ghadā' wal-'ashā'.
+he: השבוע אני אבשל צהריים וערב.{hashavua ani avashel tsohorayim ve'erev.}/1,0,3,4,6
+tr: Bu hafta öğle ve akşam yemeği yapacağım./1,1,4,5,6,6,3
+= 885 For lunch, I'll cook ground turkey, green beans and sweet potatoes.
+pt: No almoço vou fazer peru moído, vagem e batata-doce./0,0,2,2,3,3,4,5,6
+fa: برای ناهار گوشت چرخ‌کرده‌ی بوقلمون، لوبیا سبز و سیب‌زمینی شیرین می‌پزم.{barāye nāhār gusht charkh-karde-ye buqalamun, lubiyā sabz o sibzamini shirin mipazam.}/0,0,3,3,3,4,4,5,6,6,2
+fw: برای ناهار گوشت چرخ‌کرده‌ی بوقلمون، لوبیا سبز و سیب‌زمینی شیرین می‌پزم. || barāye nāhār gusht charkh-karde-ye buqalamun, lubiyā sabz o sibzamini shirin mipazam.
+la: عالغدا رح أطبخ لحمة حبش مفرومة، لوبية خضرا وبطاطا حلوة.{'al-ghada raḥ oṭbokh laḥmet ḥabash mafrūme, lūbye khaḍra w-baṭāṭa ḥilwe.}/0,2,2,3,3,3,4,4,6,6
+eg: على الغدا هطبخ ديك رومي مفروم، فاصوليا خضرا وبطاطا. || 'ala l-ghada haṭbukh dīk rūmi mafrūm, faṣulya khaḍra w-baṭāṭa.
+ms: للغداء سأطبخ لحم ديك رومي مفروم وفاصوليا خضراء وبطاطا حلوة. || lil-ghadā' sa-aṭbukh laḥm dīk rūmī mafrūm wa-fāṣūliyā khaḍrā' wa-baṭāṭā ḥulwa.
+he: לצהריים אבשל הודו טחון, שעועית ירוקה ובטטה.{latsohorayim avashel hodu tachun, she'u'it yeruka uvatata.}/0,2,3,3,4,4,6
+tr: Öğle yemeği için hindi kıyma, taze fasulye ve tatlı patates yapacağım./0,0,0,3,3,4,4,5,6,6,2
+= 886 For dinner, I'll make easy bibimbap.
+pt: No jantar vou fazer um bibimbap fácil./0,0,2,2,4,4,3
+fa: برای شام یه بی‌بیم‌باپ ساده درست می‌کنم.{barāye shām ye bibimbāp sāde dorost mikonam.}/0,0,4,4,3,2,2
+fw: برای شام یه بی‌بیم‌باپ ساده درست می‌کنم. || barāye shām ye bibimbāp sāde dorost mikonam.
+la: عالعشا رح أعمل بيبيمباب سهل.{'al-'asha raḥ a'mel bibimbap sahl.}/0,2,2,4,3
+eg: على العشا هعمل بيبيمباب سهل. || 'ala l-'asha ha'mil bibimbap sahl.
+ms: للعشاء سأحضر بيبيمباب سهلاً. || lil-'ashā' sa-uḥaḍḍir bībīmbāb sahlan.
+he: לערב אכין ביבימבאפ פשוט.{la'erev achin bibimbap pashut.}/0,2,4,3
+tr: Akşam yemeği için kolay bir bibimbap yapacağım./0,0,0,3,4,4,2
+= 887 It has ground beef, carrots and spinach.
+pt: Leva carne moída, cenoura e espinafre./0,1,1,2,3,4
+fa: توش گوشت چرخ‌کرده، هویج و اسفناج داره.{push gusht charkh-karde, havij o esfenāj dāre.}/0,1,1,2,3,4,0
+fw: توش گوشت چرخ‌کرده، هویج و اسفناج داره. || tush gusht charkh-karde, havij o esfenāj dāre.
+la: فيه لحمة مفرومة، جزر وسبانخ.{fī laḥme mafrūme, jazar w-sbānekh.}/0,1,1,2,4
+eg: فيه لحمة مفرومة وجزر وسبانخ. || fī laḥma mafrūma w-gazar w-sabānikh.
+ms: فيه لحم بقري مفروم وجزر وسبانخ. || fīhi laḥm baqarī mafrūm wa-jazar wa-sabānikh.
+he: יש בו בשר טחון, גזר ותרד.{yesh bo basar tachun, gezer vetered.}/0,0,1,1,2,4
+tr: İçinde kıyma, havuç ve ıspanak var./0,1,2,3,4,0
+= 888 We bought a yellow watermelon.
+pt: Compramos uma melancia amarela./1,3,3,2
+fa: ما یه هندونه‌ی زرد خریدیم.{mā ye hendune-ye zard kharidim.}/0,3,3,2,1
+fw: ما یه هندونه‌ی زرد خریدیم. || mā ye hendune-ye zard kharidim.
+la: نحنا اشترينا بطيخة صفرا.{neḥna shtarēna baṭṭīkha ṣafra.}/0,1,3,2
+eg: إحنا اشترينا بطيخة صفرا. || iḥna ishtarēna baṭṭīkha ṣafra.
+ms: اشترينا بطيخة صفراء. || ishtaraynā baṭṭīkha ṣafrā'.
+he: קנינו אבטיח צהוב.{kaninu avati'ach tsahov.}/1,3,2
+tr: Sarı bir karpuz aldık./2,3,3,1
+= 889 We wanted to try this.
+pt: A gente queria experimentar isso./0,0,1,2,3
+fa: می‌خواستیم اینو امتحان کنیم.{mikhāstim ino emtehān konim.}/1,3,2,2
+fw: می‌خواستیم اینو امتحان کنیم. || mikhāstim ino emtehān konim.
+la: كنّا بدنا نجرّب هيدا.{kenna badna njarreb hayda.}/0,1,2,3
+eg: كنا عايزين نجرب دي. || kunna 'ayzīn nigarrab di.
+ms: أردنا أن نجرب هذا. || aradnā an nujarrib hādhā.
+he: רצינו לנסות את זה.{ratsinu lenasot et ze.}/1,2,3,3
+tr: Bunu denemek istedik./3,2,1
+= 890 But it didn't taste like anything.
+pt: Mas não tinha gosto de nada./0,2,2,4,3,3
+fa: ولی هیچ مزه‌ای نداشت.{vali hich maze'i nadāsht.}/0,3,4,2
+fw: ولی هیچ مزه‌ای نداشت. || vali hich maze'i nadāsht.
+la: بس ما كان إلو طعمة.{bass ma kān ilo ṭa'me.}/0,2,2,2,4
+eg: بس ماكانش ليها طعم. || bass makansh līha ṭa'm.
+ms: لكن لم يكن له أي طعم. || lākin lam yakun lahu ayy ṭa'm.
+he: אבל לא היה לו שום טעם.{aval lo haya lo shum ta'am.}/0,2,2,2,3,4
+tr: Ama hiç tadı yoktu./0,3,4,2
