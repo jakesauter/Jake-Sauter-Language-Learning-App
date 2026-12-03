@@ -1,0 +1,98 @@
+@ Pricey Tea | This is rose cherry tea.
+g: this / is / rose / cherry / tea
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 玫瑰/mui4 gwai3/2 ; 車厘子/ce1 lei4 zi2/3 ; 茶/caa4/4
+m: 这/zhè/0 ; 是/shì/1 ; 玫瑰/méi gui/2 ; 车厘子/chē lí zi/3 ; 茶/chá/4
+t: 个个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 玫瑰/mui22 kui33/2? ; 车厘子/tsia33 li22 du55/3 ; 茶/tsa22/4
+s: Esto/0 ; es/1 ; té/4 ; de rosa/2 ; y cereza/3
+f: C'est/0,1 ; du thé/4 ; rose/2 ; cerise/3
+d: Das/0 ; ist/1 ; Rosen-Kirsch-Tee/2,3,4
+n: From The Bearded Cowboy's reel about a pricey bag of tea from Beijing. 車厘子 ce1 lei4 zi2 is "cherry", a sound loan from English; Mandarin elsewhere says 樱桃 yīng táo. 呢個係 ni1 go3 hai6 "this is" is a handy opener for showing anything.
+nt: 车厘子 tsia33 li22 du55, 茶 tsa22, 个个 kɔi21 gɔi33 and 系 hai32 are in Stephen Li's dictionary; 玫瑰 "rose" is not confirmed.
+
+@ Pricey Tea | I bought a very expensive bag of fruit tea.
+g: I / bought / a bag / very expensive / fruit tea
+y: 我/ngo5/0 ; 買咗/maai5 zo2/1 ; 一包/jat1 baau1/2 ; 好貴嘅/hou2 gwai3 ge3/3 ; 果茶/gwo2 caa4/4
+m: 我/wǒ/0 ; 买了/mǎi le/1 ; 一包/yì bāo/2 ; 很贵的/hěn guì de/3 ; 果茶/guǒ chá/4
+t: 我/ŋɔi33/0 ; 买咗/mai33 dɔ55/1? ; 一包/yit55 bɔu21/2 ; 好贵嘅/hɔu55 gi33 kɛ33/3? ; 果茶/gɔ55 tsa22/4?
+s: Compré/0,1 ; una bolsa/2 ; de té de frutas/4 ; muy cara/3
+f: J'ai acheté/0,1 ; un sachet/2 ; de thé aux fruits/4 ; très cher/3
+d: Ich/0 ; habe/1 ; eine/2 ; sehr teure/3 ; Tüte/2 ; Früchtetee/4 ; gekauft/1
+n: 372 yuan, about $56. 包 baau1 "packet" counts bags of tea. 好貴嘅 "very expensive" + 嘅 ge3 hooks the description onto the noun, like Mandarin 的.
+nt: 买 mai33, 包 bɔu21 "sack of", 贵 gi33 and 茶 tsa22 are in Stephen Li's dictionary. 咗 dɔ55, 嘅 kɛ33 and 果 gɔ55 (from 生果 "fruit") are not confirmed here.
+
+@ Pricey Tea | So expensive!
+g: expensive / to death
+y: 貴/gwai3/0 ; 死/sei2/1 ; 喇/laa3/-
+m: 贵/guì/0 ; 死了/sǐ le/1
+t: 贵/gi33/0 ; 死/ɬi55/1? ; 啦/la55/-
+s: ¡Carísimo!/0,1
+f: Hors de prix !/0,1
+d: Sauteuer!/0,1
+n: "Expensive to death": 死 sei2 after an adjective means "extremely" in casual talk, like 熱死 "boiling hot". For a calmer version, say 好貴 hou2 gwai3.
+nt: 贵 gi33 and 死 ɬi55 "to die" are in Stephen Li's dictionary; using 死 as "extremely" is not confirmed for Taishanese.
+
+@ Pricey Tea | Add some rock sugar.
+g: add / some / rock sugar
+y: 加/gaa1/0 ; 啲/di1/1 ; 冰糖/bing1 tong4/2
+m: 加/jiā/0 ; 点/diǎn/1 ; 冰糖/bīng táng/2
+t: 加/ga33/0 ; 啲/nit55/1? ; 冰糖/bein33 hɔŋ22/2
+s: Añade/0 ; un poco de/1 ; azúcar piedra/2
+f: Ajoute/0 ; un peu de/1 ; sucre candi/2
+d: Gib/0 ; etwas/1 ; Kandiszucker/2 ; dazu/0
+n: 冰糖 bing1 tong4 "ice sugar" is rock sugar, the usual sweetener for fruit and flower teas (his bag cost 3 yuan, 45 cents).
+nt: 加 ga33 and 冰糖 bein33 hɔŋ22 are in Stephen Li's dictionary; 啲 nit55 "a little" is written 滴 there.
+
+@ Pricey Tea | I added too much.
+g: I / added / too much
+y: 我/ngo5/0 ; 加咗/gaa1 zo2/1 ; 太多/taai3 do1/2
+m: 我/wǒ/0 ; 加了/jiā le/1 ; 太多/tài duō/2
+t: 我/ŋɔi33/0 ; 加咗/ga33 dɔ55/1? ; 太多/hai33 ɔ33/2?
+s: Puse/0,1 ; demasiado/2
+f: J'en/0 ; ai mis/1 ; trop/2
+d: Ich/0 ; habe/1 ; zu viel/2 ; reingetan/1
+n: In the reel: "Of course I added too much. I'm American after all." 太 taai3 is "too"; 咗 zo2 marks it as done.
+nt: 加 ga33 and 多 ɔ33 are in Stephen Li's dictionary; 太 hai33 follows other cards and is not confirmed.
+
+@ Pricey Tea | Let it steep for a bit.
+g: let / it / soak / a little while
+y: 等/dang2/0 ; 佢/keoi5/1 ; 浸/zam3/2 ; 一陣/jat1 zan6/3
+m: 让/ràng/0 ; 它/tā/1 ; 泡/pào/2 ; 一下/yí xià/3
+t: 等/aŋ55/0 ; 佢/kui33/1 ; 浸/dim33/2 ; 一阵/yit55 jin215/3
+s: Déjalo/0,1 ; reposar/2 ; un rato/3
+f: Laisse-le/0,1 ; infuser/2 ; un moment/3
+d: Lass/0 ; ihn/1 ; kurz/3 ; ziehen/2
+n: 等 dang2 "wait" also means "let". 浸 zam3 is "soak"; Mandarin says 泡 pào for steeping tea. 一陣 jat1 zan6 "a moment".
+nt: 等 aŋ55 "to let", 佢 kui33, 浸 dim33 "to soak" and 一阵 yit55 jin215 are all in Stephen Li's dictionary.
+
+@ Pricey Tea | The tea smells really good.
+g: the tea / really / fragrant
+y: 啲茶/di1 caa4/0 ; 好/hou2/1 ; 香/hoeng1/2
+m: 茶/chá/0 ; 真的很/zhēn de hěn/1 ; 香/xiāng/2
+t: 茶/tsa22/0 ; 好/hɔu55/1 ; 香/hiaŋ33/2
+s: El té/0 ; huele/2 ; muy/1 ; bien/2
+f: Le thé/0 ; sent/2 ; vraiment/1 ; bon/2
+d: Der Tee/0 ; riecht/2 ; richtig/1 ; gut/2
+n: Chinese just says "the tea is fragrant" 香 hoeng1, the same 香 as in 香港 Hoeng1 Gong2 "Fragrant Harbour". 啲 di1 before a noun means "the (stuff)".
+nt: 茶 tsa22, 好 hɔu55 "very" and 香 hiaŋ33 "fragrant" are in Stephen Li's dictionary.
+
+@ Pricey Tea | It tastes really good.
+g: really / good to drink
+y: 好/hou2/0 ; 好飲/hou2 jam2/1
+m: 很/hěn/0 ; 好喝/hǎo hē/1
+t: 好/hɔu55/0 ; 好饮/hɔu55 ŋim55/1
+s: Está/1 ; muy/0 ; rico/1
+f: C'est/1 ; vraiment/0 ; bon/1
+d: Schmeckt/1 ; richtig/0 ; gut/1
+n: 好飲 hou2 jam2 "good to drink" is for drinks and soup; for food say 好食 hou2 sik6. The first 好 means "very".
+nt: 好饮 hɔu55 ŋim55 "(drinks, soup, tea) tasty" is in Stephen Li's dictionary.
+
+@ Pricey Tea | Where is my money?
+g: my / money / is at / where
+y: 我啲/ngo5 di1/0 ; 錢/cin2/1 ; 喺/hai2/2 ; 邊度/bin1 dou6/3 ; 呀/aa3/-
+m: 我的/wǒ de/0 ; 钱/qián/1 ; 在/zài/2 ; 哪里/nǎ lǐ/3 ; 呀/ya/-
+t: 我个/ŋɔi33 gɔi33/0 ; 钱/tein225/1 ; 到/ɔu33/2 ; 哪/nai215/3 ; 啊/a33/-
+s: ¿Dónde/3 ; está/2 ; mi/0 ; dinero?/1
+f: Où/3 ; est/2 ; mon/0 ; argent ?/1
+d: Wo/3 ; ist/2 ; mein/0 ; Geld?/1
+n: He pours hot water on his elephant tea pet: "Start talking! Where is my money?" Same pattern as 我嘅靚女喺邊度呀. Money takes 啲 di1 "my (stuff)" instead of 嘅.
+nt: 钱 tein225 "money" and 我个 ŋɔi33 gɔi33 "mine" are in Stephen Li's dictionary; 到 ɔu33 + 哪 nai215 "where" follows other cards.
