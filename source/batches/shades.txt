@@ -1,0 +1,76 @@
+@ Light and Dark | Color
+g: color
+y: 顏色/ngaan4 sik1/0
+m: 颜色/yán sè/0
+t: 颜色/ŋan22 sɛt55/0?
+s: Color/0
+f: Couleur/0
+d: Farbe/0
+n: From a "Colors!" reel. 顏 ngaan4 is "face", so color is "face color", the look on the surface. Cantonese says 橙色 caang2 sik1 for orange, and some Mandarin speakers say 橘色 jú sè instead of 橙色 chéng sè.
+nt: 色 sɛt55 "color" is in Stephen Li's dictionary; 颜 ŋan22 is not confirmed.
+
+@ Light and Dark | What color do you like?
+g: you / like / what / color
+y: 你/nei5/0 ; 鍾意/zung1 ji3/1 ; 咩/me1/2 ; 顏色/ngaan4 sik1/3 ; 呀/aa3/-
+m: 你/nǐ/0 ; 喜欢/xǐ huan/1 ; 什么/shén me/2 ; 颜色/yán sè/3
+t: 你/ni33/0 ; 钟意/dzəŋ33 yi33/1 ; 乜嘢/mɔt55 yia33/2 ; 颜色/ŋan22 sɛt55/3? ; 啊/a33/-
+s: ¿Qué/2 ; color/3 ; te gusta?/0,1
+f: Tu/0 ; aimes/1 ; quelle/2 ; couleur ?/3
+d: Welche/2 ; Farbe/3 ; magst/1 ; du?/0
+n: Same word order as English with the question word left in place: "you like what color?" 咩 me1 is Cantonese "what"; Taishanese says 乜嘢 mɔt55 yia33.
+nt: 钟意 dzəŋ33 yi33 "to like" and 乜 mɔt55 "what" are in Stephen Li's dictionary; 颜 ŋan22 is not confirmed.
+
+@ Light and Dark | Dark color
+g: deep / color
+y: 深/sam1/0 ; 色/sik1/1
+m: 深/shēn/0 ; 色/sè/1
+t: 深/sim33/0 ; 色/sɛt55/1
+s: Color oscuro/1,0
+f: Couleur foncée/1,0
+d: Dunkle Farbe/0,1
+n: Dark colors are "deep" 深 sam1, the same word as deep water.
+nt: 深色 sim33 sɛt55 "dark color" is in Stephen Li's dictionary.
+
+@ Light and Dark | Light color
+g: shallow / color
+y: 淺/cin2/0 ; 色/sik1/1
+m: 浅/qiǎn/0 ; 色/sè/1
+t: 浅/tein55/0 ; 色/sɛt55/1
+s: Color claro/1,0
+f: Couleur claire/1,0
+d: Helle Farbe/0,1
+n: Light colors are "shallow" 淺 cin2, the opposite of 深 sam1 "deep".
+nt: 浅色 tein55 sɛt55 "light color" is in Stephen Li's dictionary.
+
+@ Light and Dark | Dark gray
+g: deep / ash / color
+y: 深/sam1/0 ; 灰/fui1/1 ; 色/sik1/2
+m: 深/shēn/0 ; 灰/huī/1 ; 色/sè/2
+t: 深/sim33/0 ; 灰/fɔi33/1 ; 色/sɛt55/2
+s: Gris oscuro/1,0
+f: Gris foncé/1,0
+d: Dunkelgrau/0,1
+n: Put 深 sam1 "deep" in front of any color: 深藍色 sam1 laam4 sik1 is dark blue.
+nt: 深 sim33, 灰 fɔi33 "ash" and 色 sɛt55 are in Stephen Li's dictionary; the three together are put together here.
+
+@ Light and Dark | Light gray
+g: shallow / ash / color
+y: 淺/cin2/0 ; 灰/fui1/1 ; 色/sik1/2
+m: 浅/qiǎn/0 ; 灰/huī/1 ; 色/sè/2
+t: 浅/tein55/0 ; 灰/fɔi33/1 ; 色/sɛt55/2
+s: Gris claro/1,0
+f: Gris clair/1,0
+d: Hellgrau/0,1
+n: 淺 cin2 "shallow" works the same way: 淺藍色 cin2 laam4 sik1 is light blue.
+nt: 浅 tein55, 灰 fɔi33 and 色 sɛt55 are in Stephen Li's dictionary; the three together are put together here.
+
+@ Light and Dark | Bright red
+g: big / red / color
+y: 大/daai6/0 ; 紅/hung4/1 ; 色/sik1/2
+m: 大/dà/0 ; 红/hóng/1 ; 色/sè/2
+t: 大/ai32/0 ; 红/həŋ22/1 ; 色/sɛt55/2
+s: Rojo vivo/1,0
+f: Rouge vif/1,0
+d: Knallrot/0,1
+n: "Big red" 大紅 daai6 hung4 is the bold red of lanterns and wedding banners.
+nt: 大 ai32 "big", 红 həŋ22 and 色 sɛt55 are in Stephen Li's dictionary; 大红 as "bright red" is not confirmed for Taishanese.
