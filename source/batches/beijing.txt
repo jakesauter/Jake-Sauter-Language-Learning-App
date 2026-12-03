@@ -1,0 +1,87 @@
+@ Old Beijing | Bro
+g: bro
+y: 兄弟/hing1 dai6/0
+m: 哥们儿/gē menr/0
+t: 兄弟/hein33 ai32/0
+s: Hermano/0
+f: Mon frère/0
+d: Kumpel/0
+n: From a "Bro is fluent in Beijing" reel. 哥们儿 gē menr is Beijing slang for a buddy; the r sound on the end (儿) is the Beijing accent. Cantonese says 兄弟 hing1 dai6 "brothers" with the same feel.
+nt: 兄弟 hein33 ai32 "brothers" is in Stephen Li's dictionary; using it for "bro" is not confirmed.
+
+@ Old Beijing | Of course!
+g: of course
+y: 梗係/gang2 hai6/0 ; 啦/laa1/-
+m: 肯定的/kěn dìng de/0 ; 呀/ya/-
+t: 梗系/gaŋ55 hai32/0 ; 啦/la55/-
+s: ¡Claro!/0
+f: Bien sûr !/0
+d: Na klar!/0
+n: 肯定 kěn dìng is "for sure", and 的呀 de ya makes it a cheerful "of course!". Cantonese says 梗係 gang2 hai6.
+nt: 梗 gaŋ55 "for sure" and 梗系 gaŋ55 hai32 are in Stephen Li's dictionary (listed with a "must have" sense); as a plain "of course" it is not confirmed.
+
+@ Old Beijing | What's that supposed to mean?
+g: this / what / meaning
+y: 呢個/ni1 go3/0 ; 咩/me1/1 ; 意思/ji3 si1/2 ; 呀/aa3/-
+m: 这/zhè/0 ; 啥/shá/1 ; 意思/yì si/2
+t: 该个/kɔi21 gɔi33/0 ; 乜嘢/mɔt55 yia33/1 ; 意思/yi33 ɬu33/2 ; 啊/a33/-
+s: ¿Qué/1 ; significa/2 ; eso?/0
+f: Ça/0 ; veut dire/2 ; quoi ?/1
+d: Was/1 ; soll das/0 ; heißen?/2
+n: 啥 shá is northern slang for 什么 shén me "what"; the guys in the reel say it after every line. Compare the plainer "What does this mean?" card in Learning.
+nt: 意思 yi33 ɬu33 and 乜 mɔt55 "what" are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Old Beijing | Do you get it or not?
+g: you / understand / not / understand
+y: 你/nei5/0 ; 明/ming4/1 ; 唔/m4/2 ; 明/ming4/3 ; 呀/aa3/-
+m: 你/nǐ/0 ; 懂/dǒng/1 ; 不/bu/2 ; 懂/dǒng/3 ; 啊/a/-
+t: 你/ni33/0 ; 明/mein22/1 ; 唔/m22/2 ; 明/mein22/3 ; 啊/a33/-
+s: ¿Lo entiendes/0,1 ; o no?/2,3
+f: Tu comprends/0,1 ; ou pas ?/2,3
+d: Verstehst du/1,0 ; oder nicht?/2,3
+n: Yes-or-no questions say the verb, then "not", then the verb again: "understand not understand". Mandarin uses 懂 dǒng; Cantonese uses 明 ming4.
+nt: 明 mein22 "to understand" and 唔 m22 "not" are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Old Beijing | Dongzhimen is definitely Beijing
+g: Dongzhimen / definitely / is / Beijing
+y: 東直門/dung1 zik6 mun4/0 ; 一定/jat1 ding6/1 ; 係/hai6/2 ; 北京/bak1 ging1/3 ; 啦/laa1/-
+m: 东直门/dōng zhí mén/0 ; 肯定/kěn dìng/1 ; 是/shì/2 ; 北京/běi jīng/3
+t: 东直门/əŋ33 dzɛk32 mɔn22/0? ; 一定/yit55 ein32/1 ; 系/hai32/2 ; 北京/bak55 gein33/3 ; 啦/la55/-
+s: Dongzhimen/0 ; es/2 ; Pekín/3 ; seguro/1
+f: Dongzhimen,/0 ; c'est/2 ; Pékin/3 ; à coup sûr/1
+d: Dongzhimen/0 ; ist/2 ; definitiv/1 ; Peking/3
+n: 东直门 Dōngzhímén "East Straight Gate" was a gate in Beijing's old city wall; today it's a neighborhood and subway stop. Many Beijing places are named after the old gates (门 mén "gate").
+nt: 东 əŋ33, 门 mɔn22, 一定 yit55 ein32 and 北京 bak55 gein33 are in Stephen Li's dictionary; 直 dzɛk32 is not confirmed.
+
+@ Old Beijing | We're old Beijingers
+g: we / are / old / Beijing
+y: 我哋/ngo5 dei6/0 ; 係/hai6/1 ; 老/lou5/2 ; 北京/bak1 ging1/3
+m: 我们/wǒ men/0 ; 是/shì/1 ; 老/lǎo/2 ; 北京/běi jīng/3
+t: 我/ŋɔi21/0 ; 系/hai32/1 ; 老/lɔu55/2 ; 北京/bak55 gein33/3
+s: Somos/0,1 ; de Pekín/3 ; de toda la vida/2
+f: Nous sommes/0,1 ; de vrais Pékinois/2,3
+d: Wir sind/0,1 ; Ur-Pekinger/2,3
+n: 老北京 lǎo Běijīng "old Beijing" means a born-and-raised Beijinger. In the reel he drops 是 shì: 我们老北京啊.
+nt: 我 ŋɔi21 "we", 老 lɔu55 "old" and 北京 bak55 gein33 are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Old Beijing | Eat lamb skewers
+g: eat / lamb / skewer
+y: 食/sik6/0 ; 羊肉/joeng4 juk6/1 ; 串/cyun3/2
+m: 吃/chī/0 ; 羊肉/yáng ròu/1 ; 串/chuàn/2
+t: 吃/hiak33/0 ; 羊肉/yiaŋ22 ŋək21/1? ; 串/tsun33/2?
+s: Comer/0 ; brochetas/2 ; de cordero/1
+f: Manger/0 ; des brochettes/2 ; d'agneau/1
+d: Lammspieße/1,2 ; essen/0
+n: 羊肉串 yáng ròu chuàn, cumin lamb skewers, are classic Beijing street food. Mandarin "eats" with 吃 chī, Cantonese with 食 sik6.
+nt: 吃 hiak33 "eat", 羊 yiaŋ22 (from 羊咩 "sheep") and 肉 ŋək21 are in Stephen Li's dictionary; 羊肉 and 串 tsun33 "skewer" as said here are not confirmed.
+
+@ Old Beijing | Drink douzhi
+g: drink / bean / juice
+y: 飲/jam2/0 ; 豆/dau6/1 ; 汁/zap1/2
+m: 喝/hē/0 ; 豆/dòu/1 ; 汁/zhī/2
+t: 饮/ŋim55/0 ; 豆/əu32/1 ; 汁/dzip55/2
+s: Beber/0 ; douzhi/1,2
+f: Boire/0 ; du douzhi/1,2
+d: Douzhi/1,2 ; trinken/0
+n: 豆汁 dòuzhī is fermented mung bean milk: sour, gray and a famous Beijing taste test. Locals love it; most visitors don't. Mandarin "drinks" with 喝 hē, Cantonese with 飲 jam2.
+nt: 饮 ŋim55 "drink", 豆 əu32 and 汁 dzip55 are in Stephen Li's dictionary; 豆汁 as the drink is not confirmed.
