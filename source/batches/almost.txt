@@ -1,0 +1,43 @@
+@ Almost There | I'm almost there
+g: I / about to / arrive
+y: 我/ngo5/0 ; 就快/zau6 faai3/1 ; 到/dou3/2 ; 喇/laa3/-
+m: 我/wǒ/0 ; 快/kuài/1 ; 到/dào/2 ; 了/le/-
+t: 我/ŋɔi33/0 ; 就/diu32/1 ; 到/au33/2 ; 啦/la55/-
+s: Ya casi/1 ; llego/0,2
+f: J'arrive/0,2 ; bientôt/1
+d: Ich bin/0 ; gleich/1 ; da/2
+n: 快…了 kuài … le means "about to …": the verb goes in the middle. Cantonese says 就快…喇 zau6 faai3 … laa3. Handy on the phone when you're running late.
+nt: 就 diu32 "soon, about to" and 到 au33 "reach" are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Almost There | I'm about to fall asleep
+g: I / about to / fall asleep
+y: 我/ngo5/0 ; 就快/zau6 faai3/1 ; 瞓著/fan3 zoek6/2 ; 喇/laa3/-
+m: 我/wǒ/0 ; 快/kuài/1 ; 睡着/shuì zháo/2 ; 了/le/-
+t: 我/ŋɔi33/0 ; 就/diu32/1 ; 瞓着/fun33 dziak32/2? ; 啦/la55/-
+s: Casi/1 ; me duermo/0,2
+f: Je suis/0 ; sur le point de/1 ; m'endormir/2
+d: Ich/0 ; schlafe/2 ; gleich/1 ; ein/2
+n: 睡着 shuì zháo is "fall asleep": 着 zháo says the sleeping actually happens. Plain 睡 shuì is just "sleep". Cantonese: 瞓著 fan3 zoek6.
+nt: 就 diu32 and 瞓 fun33 "sleep" are in Stephen Li's dictionary; 着 dziak32 for "fall (asleep)" is not confirmed.
+
+@ Almost There | I'm going crazy
+g: I / about to / crazy
+y: 我/ngo5/0 ; 就快/zau6 faai3/1 ; 癲/din1/2 ; 喇/laa3/-
+m: 我/wǒ/0 ; 快/kuài/1 ; 疯/fēng/2 ; 了/le/-
+t: 我/ŋɔi33/0 ; 就/diu32/1 ; 傻/sɔ21/2 ; 啦/la55/-
+s: Me voy a/0,1 ; volver loco/2
+f: Je vais/0,1 ; devenir fou/2
+d: Ich werde/0,1 ; noch verrückt/2
+n: 疯 fēng is "crazy". 我快疯了 is what you say when work or the kids are too much: the reel's "I'm about to lose my mind". Cantonese 癲 din1 has the same feel.
+nt: 傻 sɔ21 "to go crazy" and 就 diu32 are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Almost There | It's about to rain
+g: about to / rain
+y: 就快/zau6 faai3/0 ; 落雨/lok6 jyu5/1 ; 喇/laa3/-
+m: 快/kuài/0 ; 下雨/xià yǔ/1 ; 了/le/-
+t: 就/diu32/0 ; 落水/lɔk32 sui55/1 ; 啦/la55/-
+s: Va a/0 ; llover/1
+f: Il va/0 ; pleuvoir/1
+d: Es regnet/1 ; gleich/0
+n: Same pattern with no "I" (not in the reel): 快下雨了 "it's about to rain". Taishanese says 落水 lɔk32 sui55, "water falling", for rain.
+nt: 就 diu32 and 落水 lɔk32 sui55 "rain" are in Stephen Li's dictionary.
