@@ -1,0 +1,45 @@
+= 959 Do you speak Cantonese?
+pt: Você fala cantonês?/0,1,2,3
+fa: کانتونی بلدی حرف بزنی؟{kāntoni baladi harf bezani?}/3,1,2,0
+fw: کانتونی بلدی حرف بزنی؟ || kāntoni baladi harf bezani?
+la: بتحكي كانتوني؟{btiḥki kāntōni?}/0,1,2,3
+eg: بتتكلم كانتوني؟ || bititkallim kantōni?
+ms: هل تتحدث الكانتونية؟ || hal tataḥaddathu l-kantūniyya?
+he: אתה מדבר קנטונזית?{ata medaber kantonezit?}/0,1,2,3
+tr: Kantonca konuşuyor musun?/3,2,1,0
+= 960 I understand it, but I can't speak it.
+pt: Eu entendo, mas não sei falar./0,1,2,3,4
+fa: می‌فهمم، ولی بلد نیستم حرف بزنم.{mifahmam, vali balad nistam harf bezanam.}/0,1,2,3,4
+fw: می‌فهمم، ولی بلد نیستم حرف بزنم. || mifahmam, vali balad nistam harf bezanam.
+la: بفهم، بس ما بعرف احكي.{bifham, bass ma ba'ref eḥki.}/0,1,2,3,4
+eg: بفهم، بس مش بعرف أتكلم. || bafham, bass mish ba'raf atkallim.
+ms: أفهمها، لكن لا أستطيع التحدث بها. || afhamuhā, lākin lā astaṭī'u t-taḥadduth bihā.
+he: אני מבין, אבל לא יודע לדבר.{ani mevin, aval lo yode'a ledaber.}/0,1,2,3,4
+tr: Anlıyorum ama konuşamıyorum./1,2,4,3
+= 961 Knowing Cantonese makes life in Guangzhou easier.
+pt: Saber cantonês facilita a vida em Cantão./0,3,4,2,1
+fa: بلد بودن کانتونی زندگی در گوانگجو رو راحت‌تر می‌کنه.{balad budan-e kāntoni zendegi dar guāngjo ro rāhat-tar mikone.}/0,2,1,4,3
+fw: بلد بودن کانتونی زندگی در گوانگجو رو راحت‌تر می‌کنه. || balad budan-e kāntoni zendegi dar guāngjo ro rāhat-tar mikone.
+la: إذا بتعرف كانتوني، الحياة بقوانغجو بتصير أسهل.{iza bta'ref kāntōni, el-ḥayāt b-guangzhou bitṣīr ashal.}/0,2,1,3,4
+eg: لو بتعرف كانتوني، الحياة في جوانجتشو بتبقى أسهل. || law bti'raf kantōni, il-ḥayā fi guangzhou bitib'a ashal.
+ms: معرفة الكانتونية تجعل الحياة في قوانغتشو أسهل. || ma'rifat al-kantūniyya taj'al al-ḥayāh fī guangzhou ashal.
+he: כשיודעים קנטונזית, החיים בגואנגג'ואו קלים יותר.{kshe'yod'im kantonezit, hachayim be'guangzhou kalim yoter.}/0,2,1,4
+tr: Kantonca bilmek Guangzhou'da hayatı kolaylaştırır./0,1,2,4,3
+= 962 I listened to a lot of Cantonese songs.
+pt: Eu ouvi muitas músicas em cantonês./0,1,2,3
+fa: خیلی آهنگ کانتونی گوش دادم.{kheyli āhang-e kāntoni gush dādam.}/2,3,1,0
+fw: خیلی آهنگ کانتونی گوش دادم. || kheyli āhang-e kāntoni gush dādam.
+la: سمعت كتير أغاني كانتونية.{sme't ktīr aghāni kāntōniyye.}/0,1,2,3
+eg: سمعت أغاني كانتوني كتير. || simi't aghāni kantōni ktīr.
+ms: استمعت إلى الكثير من الأغاني الكانتونية. || istama'tu ilā l-kathīr min al-aghānī l-kantūniyya.
+he: הקשבתי להרבה שירים בקנטונזית.{hikshavti leharbe shirim be'kantonezit.}/0,1,2,3
+tr: Bir sürü Kantonca şarkı dinledim./2,3,1,0
+= 963 Where I'm from, we speak Baakwaa.
+pt: Lá na minha terra, a gente fala baakwaa./0,1,2
+fa: ما اون‌ور بایکوا حرف می‌زنیم.{mā un-var bāykvā harf mizanim.}/0,2,1
+fw: ما اون‌ور بایکوا حرف می‌زنیم. || mā un-var bāykvā harf mizanim.
+la: عنا منحكي باكوا.{'enna mnaḥki bākwa.}/0,1,2
+eg: عندنا بنتكلم باكوا. || 'andina binitkallim bākwa.
+ms: في منطقتي نتحدث الباكوا. || fī manṭiqatī nataḥaddathu l-bākwā.
+he: אצלנו מדברים באקווה.{etslenu medabrim bakwa.}/0,1,2
+tr: Bizim oralarda Baakwaa konuşulur./0,2,1

@@ -1,0 +1,54 @@
+@ Cantonese in Guangzhou | Do you speak Cantonese?
+g: you / know or not / speak / Cantonese
+y: 你/nei5/0 ; 識唔識/sik1 m4 sik1/1 ; 講/gong2/2 ; 廣東話/gwong2 dung1 waa2/3
+m: 你/nǐ/0 ; 会不会/huì bu huì/1 ; 说/shuō/2 ; 广东话/guǎng dōng huà/3
+t: 你/ni33/0 ; 识唔识/sɛt55 m22 sɛt55/1 ; 讲/gɔŋ55/2 ; 广州话/gɔŋ55 dziu33 va325/3
+s: ¿Hablas/0,1,2 ; cantonés?/3
+f: Tu parles/0,1,2 ; cantonais ?/3
+d: Sprichst du/0,1,2 ; Kantonesisch?/3
+n: From a reel of street interviews in Guangzhou asking if young people still speak Cantonese. 識 sik1 is "know how to"; Mandarin uses 会 huì.
+nt: 识 sɛt55, 讲 gɔŋ55 and 广州话 gɔŋ55 dziu33 va325 "Cantonese" are in Stephen Li's dictionary.
+
+@ Cantonese in Guangzhou | I understand it, but I can't speak it.
+g: I / understand / but / can't / speak
+y: 我/ngo5/0 ; 聽得明/teng1 dak1 ming4/1 ; 但係/daan6 hai6/2 ; 唔識/m4 sik1/3 ; 講/gong2/4
+m: 我/wǒ/0 ; 听得懂/tīng de dǒng/1 ; 但是/dàn shì/2 ; 不会/bú huì/3 ; 说/shuō/4
+t: 我/ŋɔi33/0 ; 听得明/hɛŋ33 ak55 mein22/1? ; 但系/an32 hai32/2 ; 唔识/m22 sɛt55/3 ; 讲/gɔŋ55/4
+s: Lo entiendo,/0,1 ; pero/2 ; no sé/3 ; hablarlo./4
+f: Je le comprends,/0,1 ; mais/2 ; je ne sais pas/3 ; le parler./4
+d: Ich verstehe es,/0,1 ; aber/2 ; ich kann es nicht/3 ; sprechen./4
+n: Several people in the reel say this. 聽得明 "hear and get it" is Cantonese; Mandarin says 听得懂.
+nt: 明 mein22 "understand", 但系 an32 hai32, 唔 m22, 识 sɛt55 and 讲 gɔŋ55 are in Stephen Li's dictionary; 听得 "hear-able" is not confirmed.
+
+@ Cantonese in Guangzhou | Knowing Cantonese makes life in Guangzhou easier.
+g: know Cantonese / in Guangzhou / life / will be / easier
+y: 識廣東話/sik1 gwong2 dung1 waa2/0 ; 喺廣州/hai2 gwong2 zau1/1 ; 生活/sang1 wut6/2 ; 會/wui5/3 ; 方便啲/fong1 bin6 di1/4
+m: 会广东话/huì guǎng dōng huà/0 ; 在广州/zài guǎng zhōu/1 ; 生活/shēng huó/2 ; 会/huì/3 ; 方便一点/fāng biàn yì diǎn/4
+t: 识广州话/sɛt55 gɔŋ55 dziu33 va325/0 ; 在广州/dɔi32 gɔŋ55 dziu33/1? ; 生活/saŋ33 vɔt32/2 ; 会/vɔi32/3 ; 方便滴/fɔŋ33 bein32 nit55/4
+s: Saber cantonés/0 ; hace/3 ; la vida/2 ; en Cantón/1 ; más fácil./4
+f: Parler cantonais/0 ; rend/3 ; la vie/2 ; à Canton/1 ; plus facile./4
+d: Mit Kantonesisch/0 ; ist/3 ; das Leben/2 ; in Kanton/1 ; einfacher./4
+n: Adding 啲 di1 (Mandarin 一点) after an adjective makes it "a bit more": 方便啲 "more convenient".
+nt: 广州 gɔŋ55 dziu33, 生活 saŋ33 vɔt32, 会 vɔi32, 方便 fɔŋ33 bein32 and 滴 nit55 "a bit" are in Stephen Li's dictionary; 在 is not confirmed.
+
+@ Cantonese in Guangzhou | I listened to a lot of Cantonese songs.
+g: I / listened to / a lot of / Cantonese songs
+y: 我/ngo5/0 ; 聽咗/teng1 zo2/1 ; 好多/hou2 do1/2 ; 廣東歌/gwong2 dung1 go1/3
+m: 我/wǒ/0 ; 听了/tīng le/1 ; 很多/hěn duō/2 ; 广东歌/guǎng dōng gē/3
+t: 我/ŋɔi33/0 ; 听咗/hɛŋ33 dzɔ55/1? ; 好多/hɔu55 ɔ335/2 ; 广州话歌/gɔŋ55 dziu33 va325 gɔ215/3
+s: Escuché/0,1 ; muchas/2 ; canciones en cantonés./3
+f: J'ai écouté/0,1 ; beaucoup de/2 ; chansons en cantonais./3
+d: Ich habe/0 ; viele/2 ; kantonesische Lieder/3 ; gehört./1
+n: One man in the reel learned Cantonese this way, and one day found he could speak it. Cantonese pop is 廣東歌 gwong2 dung1 go1.
+nt: 好多 hɔu55 ɔ335, 歌 gɔ215 "song" and 广州话 are in Stephen Li's dictionary; 听咗 "listened" is not confirmed.
+
+@ Cantonese in Guangzhou | Where I'm from, we speak Baakwaa.
+g: my side / speak / Baakwaa
+y: 我嗰邊/ngo5 go2 bin1/0 ; 講/gong2/1 ; 白話嘅/baak6 waa2 ge3/2
+m: 我那边/wǒ nà biān/0 ; 讲/jiǎng/1 ; 白话的/bái huà de/2
+t: 我咛侧/ŋɔi33 nein21 sak55/0 ; 讲/gɔŋ55/1 ; 白话/bak32 va325/2
+s: En mi tierra/0 ; hablamos/1 ; baakwaa./2
+f: Chez moi,/0 ; on parle/1 ; le baakwaa./2
+d: Bei mir zu Hause/0 ; spricht man/1 ; Baakwaa./2
+n: 白話 "plain speech" is what many people in Guangdong call Cantonese. Mandarin here uses 讲 jiǎng "speak", mirroring Cantonese 講.
+nt: 咛侧 nein21 sak55 "that side" and 白话 bak32 va325 "Cantonese" are in Stephen Li's dictionary.
