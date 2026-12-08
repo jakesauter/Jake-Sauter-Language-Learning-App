@@ -1,0 +1,65 @@
+@ Thank-You Gifts | I brought you a gift.
+g: I / brought / a gift / for you
+y: 我/ngo5/0 ; 帶咗/daai3 zo2/1 ; 份禮物/fan6 lai5 mat6/2 ; 俾你/bei2 nei5/3
+m: 我/wǒ/0 ; 带了/dài le/1 ; 一份礼物/yí fèn lǐ wù/2 ; 给你/gěi nǐ/3
+t: 我/ŋɔi33/0 ; 带咗/ai33 dɔ55/1? ; 份礼物/fun32 lai21 mat32/2? ; 畀你/i55 ni33/3
+s: Te/3 ; traje/0,1 ; un regalo./2
+f: Je t'ai/0,3 ; apporté/1 ; un cadeau./2
+d: Ich habe/0 ; dir/3 ; ein Geschenk/2 ; mitgebracht./1
+n: From a reel where a runner goes back with gifts for a Vietnamese family who fed him mid-run and wouldn't take money. In Vietnamese: "Em có mang theo một món quà."
+nt: 畀 i55 "give, to" and 份 fun32 are in Stephen Li's dictionary; 带 and 礼物 are not confirmed.
+
+@ Thank-You Gifts | Mooncakes for the Mid-Autumn Festival.
+g: Mid-Autumn Festival / 's / mooncakes
+y: 中秋節/zung1 cau1 zit3/0 ; 嘅/ge3/1 ; 月餅/jyut6 beng2/2
+m: 中秋节/zhōng qiū jié/0 ; 的/de/1 ; 月饼/yuè bing/2
+t: 中秋/dzəŋ33 tiu33/0 ; 个/gɔi33/1 ; 月饼/ŋut21 biaŋ55/2
+s: Pasteles de luna/2 ; para/1 ; el Festival de Medio Otoño./0
+f: Des gâteaux de lune/2 ; pour/1 ; la fête de la mi-automne./0
+d: Mondkuchen/2 ; zum/1 ; Mondfest./0
+n: His first gift. Mooncakes are what everyone gives around the Mid-Autumn Festival in Vietnam and China.
+nt: 中秋 dzəŋ33 tiu33 and 月饼 ŋut21 biaŋ55 "mooncake" are in Stephen Li's dictionary; Taishanese also calls the festival 八月十五 "8th month, 15th day".
+
+@ Thank-You Gifts | Oh my heavens!
+g: oh my heavens
+y: 天呀/tin1 aa3/0
+m: 天哪/tiān na/0
+t: 天呀/hein33 a33/0?
+s: ¡Ay, Dios mío!/0
+f: Oh mon Dieu !/0
+d: Ach du meine Güte!/0
+n: Her reaction when she realized what he'd brought: "Trời ơi!", literally "oh sky!". Chinese says the same, "oh heaven".
+nt: 天呀 is not confirmed in Stephen Li's dictionary.
+
+@ Thank-You Gifts | You didn't have to buy this!
+g: no need / buy / these
+y: 唔使/m4 sai2/0 ; 買/maai5/1 ; 啲嘢/di1 je5/2
+m: 不用/bú yòng/0 ; 买/mǎi/1 ; 这些/zhè xiē/2
+t: 唔使/m22 sɔi55/0 ; 买/mai33/1 ; 滴嘢/nit55 ŋɛ33/2?
+s: ¡No tenías que/0 ; comprar/1 ; esto!/2
+f: Il ne fallait pas/0 ; acheter/1 ; tout ça !/2
+d: Das hättest du/2 ; nicht kaufen/1 ; müssen!/0
+n: The polite protest every gift gets. 唔使 m4 sai2 / 不用 bú yòng "no need".
+nt: 唔使 m22 sɔi55 "need not" and 买 mai33 "buy" are in Stephen Li's dictionary.
+
+@ Thank-You Gifts | Come in and hang out!
+g: come in / sit / (go on)
+y: 入嚟/jap6 lai4/0 ; 坐吓/co5 haa5/1 ; 啦/laa1/2
+m: 进来/jìn lái/0 ; 坐坐/zuò zuo/1 ; 吧/ba/2
+t: 入来/yip32 lɔi22/0 ; 坐下/tɔ33 ha21/1 ; 啦/la33/2?
+s: ¡Pasa/0 ; y siéntate/1 ; un rato!/2
+f: Entre/0 ; t'asseoir/1 ; un peu !/2
+d: Komm rein/0 ; und setz dich/1 ; ein bisschen!/2
+n: Vietnamese: "Vào nhà chơi đi!" "come into the house and play". Chinese invites you to "sit a bit".
+nt: 入来 yip32 lɔi22 "come in" and 坐 tɔ33 are in Stephen Li's dictionary.
+
+@ Thank-You Gifts | Can you leave my mom your phone number?
+g: can you / leave / your phone number / for my mom
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 留低/lau4 dai1/1 ; 你個電話/nei5 go3 din6 waa2/2 ; 俾我媽媽/bei2 ngo5 maa4 maa1/3
+m: 可不可以/kě bu kě yǐ/0 ; 留/liú/1 ; 你的电话/nǐ de diàn huà/2 ; 给我妈妈/gěi wǒ mā ma/3
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 留/liu22/1 ; 你个电话/ni33 gɔi33 ein32 va325/2 ; 畀我阿妈/i55 ŋɔi33 a33 ma55/3?
+s: ¿Puedes/0 ; dejarle/1 ; tu número/2 ; a mi mamá?/3
+f: Tu peux/0 ; laisser/1 ; ton numéro/2 ; à ma mère ?/3
+d: Kannst du/0 ; meiner Mama/3 ; deine Nummer/2 ; dalassen?/1
+n: Her daughter asked this, so the family could invite him for dinner.
+nt: 留 liu22, 电话 ein32 va325 "telephone" and 畀 i55 are in Stephen Li's dictionary; 阿妈 is not confirmed here.

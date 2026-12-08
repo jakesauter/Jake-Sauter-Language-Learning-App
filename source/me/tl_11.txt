@@ -1,0 +1,44 @@
+= 1036 You speak Mandarin?
+tl: Marunong/1 ; ka/0 ; mag-Mandarin?/2
+= 1037 Just a little.
+tl: Kaunti lang/0
+= 1038 I'm American.
+tl: Amerikano/2 ; ako/0,1
+= 1039 There's a Ganzhou Market nearby, right?
+tl: May/1 ; Ganzhou Market/2 ; malapit dito/0 ; di ba?/3
+= 1040 I don't want the new part, I want the traditional one.
+tl: Ayaw/1 ; ko/0 ; ng bago/2 ; gusto ko/3 ; ang tradisyonal/4
+= 1041 Can I get breakfast there?
+tl: Pwede/1 ; bang/1 ; mag-almusal/2,3 ; doon?/0
+= 1042 Do you have any barbacoa?
+tl: May/1 ; barbacoa/2 ; ba kayo?/0
+= 1043 Can I get this noodle bowl, but with fajita?
+tl: Pwede/0 ; ba itong/- ; noodle bowl/1 ; pero/2 ; may fajita?/3
+= 1044 We don't have fajita.
+tl: Wala/1 ; kaming/0 ; fajita/2
+= 1045 Pho is like a Vietnamese broth with noodles and meat.
+tl: Ang pho/0 ; ay parang/1 ; sabaw na Vietnamese/2 ; na may noodles/3 ; at karne/4
+= 1046 Egg rolls are like Vietnamese flautas.
+tl: Ang egg rolls/0 ; ay parang/1 ; flautas/3 ; na Vietnamese/2
+= 1047 Do you have tamales?
+tl: May/1 ; tamales/2 ; ba kayo?/0
+= 1048 Waiter!
+tl: Waiter!/0
+= 1049 Can you handle this kind of chili?
+tl: Kaya/1 ; mo/0 ; ba ang ganitong/2 ; sili?/3
+= 1050 Can you add some more chili for us?
+tl: Pakidagdagan/0,1 ; pa ng/2 ; sili/3
+= 1051 Sure, sure!
+tl: Sige, sige!/0
+= 1052 I brought you a gift.
+tl: May/1 ; dala/1 ; akong/0 ; regalo/2 ; para sa iyo/3
+= 1053 Mooncakes for the Mid-Autumn Festival.
+tl: Mooncake/2 ; para sa/1 ; Mid-Autumn Festival/0
+= 1054 Oh my heavens!
+tl: Diyos ko!/0
+= 1055 You didn't have to buy this!
+tl: Hindi/0 ; mo na/0 ; kailangang bilhin/1 ; ito!/2
+= 1056 Come in and hang out!
+tl: Pasok/0 ; kayo/- ; upo muna/1 ; kayo!/2
+= 1057 Can you leave my mom your phone number?
+tl: Pwede/0 ; mo bang/- ; iwan/1 ; ang number mo/2 ; kay Mama?/3

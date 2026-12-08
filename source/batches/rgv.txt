@@ -1,0 +1,65 @@
+@ Vietnamese Food in Texas | Do you have any barbacoa?
+g: you (plural) / have or not / barbacoa
+y: 你哋/nei5 dei6/0 ; 有冇/jau5 mou5/1 ; 墨西哥燉牛肉/mak6 sai1 go1 dan6 ngau4 juk6/2
+m: 你们/nǐ men/0 ; 有没有/yǒu méi yǒu/1 ; 墨西哥炖牛肉/mò xī gē dùn niú ròu/2
+t: 偌/niak21/0 ; 有冇/yiu33 mɔu55/1 ; 墨西哥牛肉/mak32 ɬai33 gɔ33 ŋəu22 ŋək32/2?
+s: ¿Tienen/0,1 ; barbacoa?/2
+f: Vous avez/0,1 ; de la barbacoa ?/2
+d: Habt ihr/0,1 ; Barbacoa?/2
+n: From a skit about running a Vietnamese restaurant in the Rio Grande Valley, Texas, where customers keep asking for Mexican food. Barbacoa is slow-cooked Mexican beef.
+nt: 偌 niak21 "you (plural)", 有冇 yiu33 mɔu55 and 牛肉 ŋəu22 ŋək32 "beef" are in Stephen Li's dictionary.
+
+@ Vietnamese Food in Texas | Can I get this noodle bowl, but with fajita?
+g: can I / this noodle bowl / but / add fajita
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 要呢碗粉/jiu3 ni1 wun2 fan2/1 ; 不過/bat1 gwo3/2 ; 加法士達/gaa1 faat3 si6 daat6/3
+m: 可不可以/kě bu kě yǐ/0 ; 要这碗粉/yào zhè wǎn fěn/1 ; 不过/bú guò/2 ; 加法吉塔/jiā fǎ jí tǎ/3
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 要该碗粉/yiau33 kɔi21 vɔn55 fun55/1? ; 但系/an32 hai32/2 ; 加fajita/ga33 fajita/3
+s: ¿Me da/0 ; este tazón de fideos,/1 ; pero/2 ; con fajita?/3
+f: Je peux avoir/0 ; ce bol de nouilles,/1 ; mais/2 ; avec de la fajita ?/3
+d: Kann ich/0 ; diese Nudelschüssel/1 ; haben, aber/2 ; mit Fajita?/3
+n: Fajita has no Chinese name; sound loans like 法士達 are used on menus.
+nt: 碗 vɔn55 "bowl", 粉 fun55 "rice noodles", 但系 an32 hai32 and 加 ga33 are in Stephen Li's dictionary.
+
+@ Vietnamese Food in Texas | We don't have fajita.
+g: we / don't have / fajita
+y: 我哋/ngo5 dei6/0 ; 冇/mou5/1 ; 法士達/faat3 si6 daat6/2
+m: 我们/wǒ men/0 ; 没有/méi yǒu/1 ; 法吉塔/fǎ jí tǎ/2
+t: 我/ŋɔi21/0 ; 冇/mɔu33/1 ; fajita/fajita/2
+s: No tenemos/0,1 ; fajita./2
+f: On n'a pas/0,1 ; de fajita./2
+d: Wir haben/0 ; keine/1 ; Fajita./2
+n: 冇 mou5 is Cantonese "don't have"; Mandarin says 没有 méi yǒu.
+nt: 我 ŋɔi21 "we" and 冇 mɔu33 are in Stephen Li's dictionary.
+
+@ Vietnamese Food in Texas | Pho is like a Vietnamese broth with noodles and meat.
+g: pho / is like / Vietnamese broth / with noodles / and meat
+y: 河粉/ho4 fan2/0 ; 好似/hou2 ci5/1 ; 越南湯/jyut6 naam4 tong1/2 ; 加粉/gaa1 fan2/3 ; 同肉/tung4 juk6/4
+m: 河粉/hé fěn/0 ; 就像/jiù xiàng/1 ; 越南汤/yuè nán tāng/2 ; 加粉/jiā fěn/3 ; 和肉/hé ròu/4
+t: 河粉/hɔ22 fun55/0? ; 好似/hɔu55 ti215/1 ; 越南汤/yɔt32 nam22 hɔŋ33/2? ; 加粉/ga33 fun55/3 ; 同肉/həŋ22 ŋək21/4
+s: El pho es/0 ; como/1 ; un caldo vietnamita/2 ; con fideos/3 ; y carne./4
+f: Le pho, c'est/0 ; comme/1 ; un bouillon vietnamien/2 ; avec des nouilles/3 ; et de la viande./4
+d: Pho ist/0 ; wie/1 ; eine vietnamesische Brühe/2 ; mit Nudeln/3 ; und Fleisch./4
+n: The waiter's Spanish: "Pho es como caldo vietnamita con fideos y carne." Pho noodles are 河粉 ho4 fan2, the same flat rice noodles as Cantonese beef chow fun.
+nt: 好似 hɔu55 ti215 "like", 粉 fun55, 同 həŋ22 and 肉 ŋək21 are in Stephen Li's dictionary.
+
+@ Vietnamese Food in Texas | Egg rolls are like Vietnamese flautas.
+g: egg rolls / are like / Vietnamese / flautas
+y: 春卷/ceon1 gyun2/0 ; 好似/hou2 ci5/1 ; 越南版嘅/jyut6 naam4 baan2 ge3/2 ; 墨西哥炸卷/mak6 sai1 go1 zaa3 gyun2/3
+m: 春卷/chūn juǎn/0 ; 就像/jiù xiàng/1 ; 越南版的/yuè nán bǎn de/2 ; 墨西哥炸卷/mò xī gē zhá juǎn/3
+t: 春卷/tsun33 gun55/0 ; 好似/hɔu55 ti215/1 ; 越南/yɔt32 nam22/2? ; 墨西哥卷/mak32 ɬai33 gɔ33 gun55/3?
+s: Los egg rolls son/0 ; como/1 ; flautas/3 ; vietnamitas./2
+f: Les nems, c'est/0 ; comme/1 ; des flautas/3 ; vietnamiennes./2
+d: Frühlingsrollen sind/0 ; wie/1 ; vietnamesische/2 ; Flautas./3
+n: Flautas are rolled, fried Mexican tortillas, a good match for fried spring rolls.
+nt: 春卷 tsun33 gun55 "egg roll" and 好似 hɔu55 ti215 are in Stephen Li's dictionary.
+
+@ Vietnamese Food in Texas | Do you have tamales?
+g: you (plural) / have or not / tamales
+y: 你哋/nei5 dei6/0 ; 有冇/jau5 mou5/1 ; 粟米粽/suk1 mai5 zung2/2
+m: 你们/nǐ men/0 ; 有没有/yǒu méi yǒu/1 ; 玉米粽/yù mǐ zòng/2
+t: 偌/niak21/0 ; 有冇/yiu33 mɔu55/1 ; 粟米粽/ɬuk55 mai55 dzəŋ33/2?
+s: ¿Tienen/0,1 ; tamales?/2
+f: Vous avez/0,1 ; des tamales ?/2
+d: Habt ihr/0,1 ; Tamales?/2
+n: The skit's punchline. Tamales are corn dough steamed in a husk, so Chinese calls them "corn zongzi" 粟米粽 / 玉米粽.
+nt: 偌 niak21 and 有冇 yiu33 mɔu55 are in Stephen Li's dictionary; 粟米粽 is not confirmed.

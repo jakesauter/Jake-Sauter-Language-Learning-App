@@ -1,0 +1,43 @@
+@ Chongqing Chili | Waiter!
+g: waiter
+y: 唔該/m4 goi1/0
+m: 服务员/fú wù yuán/0
+t: 唔该/m22 gɔi33/0
+s: ¡Mesero!/0
+f: Monsieur !/0
+d: Entschuldigung!/0
+n: From a reel at a Chongqing hot pot place. Mandarin calls staff 服务员 "service person"; in Cantonese you just say 唔該 m4 goi1 "excuse me" to get their attention.
+nt: 唔该 m22 gɔi33 is in Stephen Li's dictionary.
+
+@ Chongqing Chili | Can you handle this kind of chili?
+g: you / can eat / this kind of / chili
+y: 你/nei5/0 ; 食唔食得/sik6 m4 sik6 dak1/1 ; 呢種/ni1 zung2/2 ; 辣椒/laat6 ziu1/3
+m: 你/nǐ/0 ; 吃得了/chī de liǎo/1 ; 这种/zhè zhǒng/2 ; 辣椒吗/là jiāo ma/3
+t: 你/ni33/0 ; 吃唔吃得/hiak33 m22 hiak33 ak55/1? ; 该种/kɔi21 dzəŋ55/2? ; 辣椒/lat32 diau33/3
+s: ¿Puedes/0,1 ; con este tipo de/2 ; chile?/3
+f: Tu supportes/0,1 ; ce genre de/2 ; piment ?/3
+d: Verträgst du/0,1 ; diese Art/2 ; Chili?/3
+n: The server doubts the foreigner can take the heat. 食得 / 吃得了 "can eat (it)" is how Chinese asks if you can handle food.
+nt: 吃 hiak33 and 辣椒 lat32 diau33 are in Stephen Li's dictionary; 食得 and 该种 are not confirmed.
+
+@ Chongqing Chili | Can you add some more chili for us?
+g: help us / add / some / chili
+y: 幫我哋/bong1 ngo5 dei6/0 ; 加/gaa1/1 ; 啲/di1/2 ; 辣椒/laat6 ziu1/3
+m: 帮我们/bāng wǒ men/0 ; 加/jiā/1 ; 一下/yí xià/2 ; 海椒/hǎi jiāo/3
+t: 帮我/bɔŋ33 ŋɔi21/0 ; 加/ga33/1 ; 滴/nit55/2 ; 辣椒/lat32 diau33/3
+s: ¿Nos pone/0 ; un poco más de/1,2 ; chile?/3
+f: Vous pouvez nous/0 ; rajouter un peu de/1,2 ; piment ?/3
+d: Können Sie uns/0 ; noch etwas/1,2 ; Chili bringen?/3
+n: Chongqing and Sichuan call chili 海椒 hǎi jiāo instead of standard 辣椒 là jiāo. Ordering extra chili there wins respect.
+nt: 加 ga33, 滴 nit55 "some" and 辣椒 lat32 diau33 and 帮 bɔŋ33 "help" are in Stephen Li's dictionary.
+
+@ Chongqing Chili | Sure, sure!
+g: sure
+y: 得得得/dak1 dak1 dak1/0
+m: 要得要得/yào de yào de/0
+t: 得得/ak55 ak55/0?
+s: ¡Claro, claro!/0
+f: D'accord, d'accord !/0
+d: Klar, klar!/0
+n: The server answered in Chongqing dialect: 要得 yào de means "okay, will do". Cantonese says 得 dak1.
+nt: 得 "okay" is not confirmed in Stephen Li's dictionary.

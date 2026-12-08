@@ -1,0 +1,65 @@
+@ Old Market in Zhangye | You speak Mandarin?
+g: you / speak / Mandarin
+y: 你/nei5/0 ; 識講/sik1 gong2/1 ; 普通話呀/pou2 tung1 waa2 aa3/2
+m: 你/nǐ/0 ; 会说/huì shuō/1 ; 普通话啊/pǔ tōng huà a/2
+t: 你/ni33/0 ; 识讲/sɛt55 gɔŋ55/1 ; 普通话/pu55 həŋ33 va325/2
+s: ¿Hablas/0,1 ; mandarín?/2
+f: Tu parles/0,1 ; mandarin ?/2
+d: Sprichst du/0,1 ; Mandarin?/2
+n: From a reel where an American walks through Zhangye in Gansu asking locals for the old market. 普通話 "common speech" is Mandarin.
+nt: 识 sɛt55, 讲 gɔŋ55 and 普通话 pu55 həŋ33 va325 "Mandarin" are in Stephen Li's dictionary.
+
+@ Old Market in Zhangye | Just a little.
+g: a little
+y: 識少少/sik1 siu2 siu2/0
+m: 会一点点/huì yì diǎn diǎn/0
+t: 识一尼/sɛt55 yit55 nai55/0
+s: Solo un poco./0
+f: Juste un peu./0
+d: Nur ein bisschen./0
+n: The modest answer every learner gives.
+nt: 识 sɛt55 and 一尼 yit55 nai55 "a little" are in Stephen Li's dictionary.
+
+@ Old Market in Zhangye | I'm American.
+g: I / am / American
+y: 我/ngo5/0 ; 係/hai6/1 ; 美國人/mei5 gwok3 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 美国人/měi guó rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 美国人/mi21 gɔk55 ŋin22/2
+s: Soy/0,1 ; estadounidense./2
+f: Je suis/0,1 ; américain./2
+d: Ich bin/0,1 ; Amerikaner./2
+n: Country + 人 "person" gives the nationality: 美國人 "beautiful-country person".
+nt: 美国 mi21 gɔk55 "United States" is in Stephen Li's dictionary.
+
+@ Old Market in Zhangye | There's a Ganzhou Market nearby, right?
+g: nearby / there's / a Ganzhou Market / right
+y: 附近/fu6 gan6/0 ; 有個/jau5 go3/1 ; 甘州市場/gam1 zau1 si5 coeng4/2 ; 係咪/hai6 mai6/3
+m: 附近/fù jìn/0 ; 有一个/yǒu yí ge/1 ; 甘州市场/gān zhōu shì chǎng/2 ; 是吧/shì ba/3
+t: 附近/fu32 gin32/0 ; 有个/yiu33 gɔi33/1 ; 甘州市场/gam33 dziu33 si21 tsiaŋ22/2 ; 系唔系/hai32 m22 hai32/3
+s: Hay/1 ; un mercado Ganzhou/2 ; cerca,/0 ; ¿verdad?/3
+f: Il y a/1 ; un marché Ganzhou/2 ; près d'ici,/0 ; non ?/3
+d: Hier in der Nähe/0 ; gibt es/1 ; einen Ganzhou-Markt,/2 ; oder?/3
+n: Ganzhou is the old name of Zhangye. 是吧 / 係咪 at the end asks for confirmation.
+nt: 附近 fu32 gin32 "nearby" and 市场 si21 tsiaŋ22 "market" are in Stephen Li's dictionary.
+
+@ Old Market in Zhangye | I don't want the new part, I want the traditional one.
+g: I / don't want / the new one / want / the traditional one
+y: 我/ngo5/0 ; 唔要/m4 jiu3/1 ; 新嗰啲/san1 go2 di1/2 ; 要/jiu3/3 ; 傳統嗰啲/cyun4 tung2 go2 di1/4
+m: 我/wǒ/0 ; 不要/bú yào/1 ; 新的/xīn de/2 ; 要/yào/3 ; 传统的那种/chuán tǒng de nà zhǒng/4
+t: 我/ŋɔi33/0 ; 唔要/m22 yiau33/1? ; 新个/ɬin33 gɔi33/2 ; 要/yiau33/3? ; 传统个/tsun22 həŋ55 gɔi33/4
+s: No quiero/0,1 ; la parte nueva,/2 ; quiero/3 ; la tradicional./4
+f: Je ne veux pas/0,1 ; la partie neuve,/2 ; je veux/3 ; la traditionnelle./4
+d: Ich will nicht/0,1 ; den neuen Teil,/2 ; ich will/3 ; den traditionellen./4
+n: He wanted the old street-breakfast market, not the new air-conditioned hall.
+nt: 新 ɬin33 "new" and 传统 tsun22 həŋ55 "tradition" are in Stephen Li's dictionary; 要 is not confirmed.
+
+@ Old Market in Zhangye | Can I get breakfast there?
+g: there / can / eat / breakfast
+y: 嗰度/go2 dou6/0 ; 有冇/jau5 mou5/1 ; 早餐/zou2 caan1/3 ; 食呀/sik6 aa3/2
+m: 那边/nà biān/0 ; 可以/kě yǐ/1 ; 吃点/chī diǎn/2 ; 早餐吧/zǎo cān ba/3
+t: 咛埞/nein21 tiaŋ215/0 ; 有冇/yiu33 mɔu55/1 ; 早餐/dɔu55 tan335/3 ; 吃/hiak33/2
+s: ¿Allí/0 ; puedo/1 ; desayunar/2,3 ; algo?/-
+f: Là-bas,/0 ; je peux/1 ; prendre un petit-déjeuner ?/2,3
+d: Kann ich/1 ; dort/0 ; frühstücken?/2,3
+n: Cantonese asks "is there breakfast to eat?" 有冇早餐食, a very common pattern.
+nt: 咛埞 nein21 tiaŋ215 "there", 有冇 yiu33 mɔu55, 早餐 dɔu55 tan335 "breakfast" and 吃 hiak33 are in Stephen Li's dictionary.

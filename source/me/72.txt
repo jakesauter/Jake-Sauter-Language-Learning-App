@@ -1,0 +1,198 @@
+= 1036 You speak Mandarin?
+pt: Você fala mandarim?/0,1,2
+fa: ماندارین بلدی؟{māndārin baladi?}/2,0,1
+fw: ماندارین بلدی؟ || māndārin baladi?
+la: بتحكي صيني ماندرين؟{btiḥki ṣīni mandarin?}/0,1,2
+eg: بتتكلم ماندرين؟ || bititkallim mandarin?
+ms: هل تتحدث الماندرين؟ || hal tataḥaddathu l-māndarīn?
+he: אתה מדבר מנדרינית?{ata medaber mandarinit?}/0,1,2
+tr: Mandarin konuşuyor musun?/2,0,1
+= 1037 Just a little.
+pt: Só um pouco./0
+fa: فقط یه کم.{faqat ye kam.}/0
+fw: فقط یه کم. || faqat ye kam.
+la: شوي بس.{shway bass.}/0
+eg: شوية بس. || shwayya bass.
+ms: قليلاً فقط. || qalīlan faqaṭ.
+he: רק קצת.{rak ktsat.}/0
+tr: Sadece biraz./0
+= 1038 I'm American.
+pt: Sou americano./0,1,2
+fa: من آمریکایی‌ام.{man āmrikāyi-am.}/0,2,1
+fw: من آمریکایی‌ام. || man āmrikāyi-am.
+la: أنا أميركي.{ana amērki.}/0,2
+eg: أنا أمريكاني. || ana amrikāni.
+ms: أنا أمريكي. || anā amrīkī.
+he: אני אמריקאי.{ani amerika'i.}/0,2
+tr: Amerikalıyım./2,1
+= 1039 There's a Ganzhou Market nearby, right?
+pt: Tem um mercado Ganzhou aqui perto, né?/1,2,0,3
+fa: این نزدیکی یه بازار گانژو هست، نه؟{in nazdiki ye bāzār-e Gānzhou hast, na?}/0,2,1,3
+fw: این نزدیکی یه بازار گانژو هست، نه؟ || in nazdiki ye bāzār-e Gānzhou hast, na?
+la: في سوق غانتشو قريب، صح؟{fī sū' Ganzhou 'arīb, ṣaḥḥ?}/1,2,0,3
+eg: فيه سوق جانتشو قريب، صح؟ || fīh sū' Ganzhou 'urayyib, ṣaḥḥ?
+ms: يوجد سوق قانتشو قريب، أليس كذلك؟ || yūjad sūq Ganzhou qarīb, alaysa kadhālik?
+he: יש פה קרוב שוק גאנג'ואו, נכון?{yesh po karov shuk Ganzhou, nakhon?}/1,0,2,3
+tr: Yakında bir Ganzhou Pazarı var, değil mi?/0,2,1,3
+= 1040 I don't want the new part, I want the traditional one.
+pt: Não quero a parte nova, quero a tradicional./0,1,2,3,4
+fa: قسمت جدید رو نمی‌خوام، قدیمی رو می‌خوام.{qesmat-e jadid ro nemikhām, qadimi ro mikhām.}/2,0,1,4,3
+fw: قسمت جدید رو نمی‌خوام، قدیمی رو می‌خوام. || qesmat-e jadid ro nemikhām, qadimi ro mikhām.
+la: ما بدي الجديد، بدي التقليدي.{ma baddi ij-jdīd, baddi it-taqlīdi.}/1,0,2,3,4
+eg: مش عايز الجديد، عايز القديم. || mish 'āyiz ig-gidīd, 'āyiz il-'adīm.
+ms: لا أريد الجزء الجديد، أريد التقليدي. || lā urīdu l-juz' al-jadīd, urīdu t-taqlīdī.
+he: אני לא רוצה את החלק החדש, אני רוצה את המסורתי.{ani lo rotse et hachelek hechadash, ani rotse et hamasorti.}/0,1,2,3,4
+tr: Yeni kısmı istemiyorum, geleneksel olanı istiyorum./2,1,4,3
+= 1041 Can I get breakfast there?
+pt: Dá pra tomar café da manhã lá?/1,2,3,0
+fa: اونجا می‌شه صبحونه خورد؟{unjā mishe sobhune khord?}/0,1,3,2
+fw: اونجا می‌شه صبحونه خورد؟ || unjā mishe sobhune khord?
+la: فيني آكل ترويقة هونيك؟{fīni ākol trwī'a hōnīk?}/1,2,3,0
+eg: ممكن أفطر هناك؟ || mumkin afṭar hināk?
+ms: هل يمكنني تناول الفطور هناك؟ || hal yumkinunī tanāwul al-fuṭūr hunāk?
+he: אפשר לאכול שם ארוחת בוקר?{efshar le'ekhol sham aruchat boker?}/1,2,0,3
+tr: Orada kahvaltı edebilir miyim?/0,3,2,1
+= 1042 Do you have any barbacoa?
+pt: Vocês têm barbacoa?/0,1,2
+fa: بارباکوآ دارین؟{bārbākoā dārin?}/2,0,1
+fw: بارباکوآ دارین؟ || bārbākoā dārin?
+la: عندكن بارباكوا؟{'endkon barbacoa?}/0,1,2
+eg: عندكم بارباكوا؟ || 'andukum barbacoa?
+ms: هل لديكم بارباكوا؟ || hal ladaykum bārbākuwā?
+he: יש לכם ברבקואה?{yesh lakhem barbakoa?}/1,0,2
+tr: Barbacoa'nız var mı?/2,0,1
+= 1043 Can I get this noodle bowl, but with fajita?
+pt: Pode ser essa tigela de macarrão, mas com fajita?/0,1,2,3
+fa: می‌شه این کاسه نودل رو ولی با فاهیتا بدین؟{mishe in kāse nudel ro vali bā fāhitā bedin?}/0,1,2,3
+fw: می‌شه این کاسه نودل رو ولی با فاهیتا بدین؟ || mishe in kāse nudel ro vali bā fāhitā bedin?
+la: فيني آخد هالصحن نودلز، بس مع فاهيتا؟{fīni ākhod haṣ-ṣaḥn noodles, bass ma' fajita?}/0,1,2,3
+eg: ممكن طبق النودلز ده بس بالفاهيتا؟ || mumkin ṭaba' in-noodles da bass bil-fajita?
+ms: هل يمكنني الحصول على وعاء النودلز هذا لكن مع الفاهيتا؟ || hal yumkinunī l-ḥuṣūl 'alā wi'ā' an-nūdilz hādhā lākin ma'a l-fāhītā?
+he: אפשר את קערת האטריות הזאת, אבל עם פאחיטה?{efshar et ke'arat ha'itriyot hazot, aval im fajita?}/0,1,2,3
+tr: Bu erişte kasesini fajitalı alabilir miyim?/1,3,0
+= 1044 We don't have fajita.
+pt: A gente não tem fajita./0,1,2
+fa: فاهیتا نداریم.{fāhitā nadārim.}/2,0,1
+fw: فاهیتا نداریم. || fāhitā nadārim.
+la: ما عنا فاهيتا.{ma 'enna fajita.}/1,0,2
+eg: معندناش فاهيتا. || ma'andināsh fajita.
+ms: ليس لدينا فاهيتا. || laysa ladaynā fāhītā.
+he: אין לנו פאחיטה.{ein lanu fajita.}/1,0,2
+tr: Fajitamız yok./2,1
+= 1045 Pho is like a Vietnamese broth with noodles and meat.
+pt: Pho é tipo um caldo vietnamita com macarrão e carne./0,1,2,3,4
+fa: فو مثل یه آبگوشت ویتنامی با نودل و گوشته.{fo mesl-e ye ābgusht-e vietnāmi bā nudel o gushte.}/0,1,2,3,4
+fw: فو مثل یه آبگوشت ویتنامی با نودل و گوشته. || fo mesl-e ye ābgusht-e vietnāmi bā nudel o gushte.
+la: الفو متل شوربة فيتنامية مع نودلز ولحمة.{il-fo metl shorba vietnāmiyye ma' noodles w laḥme.}/0,1,2,3,4
+eg: الفو زي شوربة فيتنامي بالنودلز واللحمة. || il-fo zayy shorba vietnāmi bin-noodles wil-laḥma.
+ms: الفو مثل مرق فيتنامي مع النودلز واللحم. || al-fō mithla maraq fiyitnāmī ma'a n-nūdilz wal-laḥm.
+he: פו זה כמו מרק וייטנאמי עם אטריות ובשר.{fo ze kmo marak vietnami im itriyot uvasar.}/0,1,2,3,4
+tr: Pho, erişteli ve etli bir Vietnam çorbası gibi./0,3,4,2,1
+= 1046 Egg rolls are like Vietnamese flautas.
+pt: Rolinhos primavera são tipo flautas vietnamitas./0,1,3,2
+fa: اگ‌رول مثل فلاوتای ویتنامیه.{eg-rol mesl-e flāutā-ye vietnāmiye.}/0,1,3,2
+fw: اگ‌رول مثل فلاوتای ویتنامیه. || eg-rol mesl-e flāutā-ye vietnāmiye.
+la: السبرينغ رول متل فلاوتاس فيتنامية.{is-spring rol metl flautas vietnāmiyye.}/0,1,3,2
+eg: السبرينج رول زي الفلاوتاس الفيتنامي. || is-spring rol zayy il-flautas il-vietnāmi.
+ms: لفائف البيض مثل الفلاوتاس الفيتنامية. || lafā'if al-bayḍ mithla l-flāwtās al-fiyitnāmiyya.
+he: אגרולים הם כמו פלאוטס וייטנאמיות.{egrolim hem kmo flautas vietnamiyot.}/0,1,3,2
+tr: Egg roll'lar Vietnam usulü flautalar gibi./0,2,3,1
+= 1047 Do you have tamales?
+pt: Vocês têm tamales?/0,1,2
+fa: تامالی دارین؟{tāmāli dārin?}/2,0,1
+fw: تامالی دارین؟ || tāmāli dārin?
+la: عندكن تماليس؟{'endkon tamales?}/0,1,2
+eg: عندكم تماليس؟ || 'andukum tamales?
+ms: هل لديكم تماليس؟ || hal ladaykum tamālīs?
+he: יש לכם טמאלס?{yesh lakhem tamales?}/1,0,2
+tr: Tamale'niz var mı?/2,0,1
+= 1048 Waiter!
+pt: Garçom!/0
+fa: آقا ببخشید!{āqā bebakhshid!}/0
+fw: آقا ببخشید! || āqā bebakhshid!
+la: لو سمحت!{law samaḥt!}/0
+eg: يا أسطى! || ya usṭa!
+ms: يا نادل! || yā nādil!
+he: מלצר!{meltsar!}/0
+tr: Garson!/0
+= 1049 Can you handle this kind of chili?
+pt: Você aguenta esse tipo de pimenta?/0,1,2,3
+fa: این نوع فلفل رو می‌تونی بخوری؟{in no' felfel ro mituni bokhori?}/2,3,0,1
+fw: این نوع فلفل رو می‌تونی بخوری؟ || in no' felfel ro mituni bokhori?
+la: فيك تاكل هالنوع من الفليفلة الحرة؟{fīk tākol han-nō' min il-flēfle l-ḥarra?}/0,1,2,3
+eg: تقدر تاكل النوع ده من الشطة؟ || ti'dar tākul in-nō' da min ish-shaṭṭa?
+ms: هل تتحمل هذا النوع من الفلفل الحار؟ || hal tataḥammalu hādhā n-naw' min al-filfil al-ḥārr?
+he: אתה עומד בסוג כזה של צ'ילי?{ata omed besug kaze shel chili?}/0,1,2,3
+tr: Bu tür biberi kaldırabilir misin?/2,3,0,1
+= 1050 Can you add some more chili for us?
+pt: Pode colocar mais pimenta pra gente?/0,1,2,3
+fa: می‌شه برامون یه کم فلفل بیشتر بریزین؟{mishe barāmun ye kam felfel bishtar berizin?}/0,2,3,1
+fw: می‌شه برامون یه کم فلفل بیشتر بریزین؟ || mishe barāmun ye kam felfel bishtar berizin?
+la: فيك تزيدلنا شوي حر؟{fīk tzīdlna shway ḥarr?}/0,1,2,3
+eg: ممكن تزودلنا شطة؟ || mumkin tizawwidlina shaṭṭa?
+ms: هل يمكنك إضافة المزيد من الفلفل لنا؟ || hal yumkinuka iḍāfat al-mazīd min al-filfil lanā?
+he: אפשר להוסיף לנו עוד צ'ילי?{efshar lehosif lanu od chili?}/0,1,2,3
+tr: Bize biraz daha biber ekler misiniz?/0,2,3,1
+= 1051 Sure, sure!
+pt: Claro, claro!/0
+fa: باشه، باشه!{bāshe, bāshe!}/0
+fw: باشه، باشه! || bāshe, bāshe!
+la: أكيد، أكيد!{akīd, akīd!}/0
+eg: حاضر، حاضر! || ḥāḍir, ḥāḍir!
+ms: بالتأكيد، بالتأكيد! || bit-ta'kīd, bit-ta'kīd!
+he: בטח, בטח!{betach, betach!}/0
+tr: Tabii, tabii!/0
+= 1052 I brought you a gift.
+pt: Eu te trouxe um presente./0,3,1,2
+fa: برات یه هدیه آوردم.{barāt ye hediye āvordam.}/3,2,0,1
+fw: برات یه هدیه آوردم. || barāt ye hediye āvordam.
+la: جبتلك هدية.{jibtillik hdiyye.}/0,1,3,2
+eg: جبتلك هدية. || gibtilik hidiyya.
+ms: أحضرت لك هدية. || aḥḍartu laki hadiyya.
+he: הבאתי לך מתנה.{heveti lakh matana.}/0,1,3,2
+tr: Sana bir hediye getirdim./3,2,0,1
+= 1053 Mooncakes for the Mid-Autumn Festival.
+pt: Bolos lunares para o Festival do Meio do Outono./2,1,0
+fa: کیک ماه برای جشن نیمه‌ی پاییز.{keyk-e māh barāye jashn-e nime-ye pāyiz.}/2,1,0
+fw: کیک ماه برای جشن نیمه‌ی پاییز. || keyk-e māh barāye jashn-e nime-ye pāyiz.
+la: كعك القمر لعيد منتصف الخريف.{ka'k il-'amar la-'īd muntaṣaf il-kharīf.}/2,1,0
+eg: كحك القمر لعيد نص الخريف. || kaḥk il-'amar li-'īd noṣṣ il-kharīf.
+ms: كعك القمر لمهرجان منتصف الخريف. || ka'k al-qamar li-mahrajān muntaṣaf al-kharīf.
+he: עוגות ירח לחג אמצע הסתיו.{ugot yare'ach lechag emtsa hastav.}/2,1,0
+tr: Sonbahar Ortası Bayramı için ay kekleri./0,1,2
+= 1054 Oh my heavens!
+pt: Meu Deus do céu!/0
+fa: وای خدای من!{vāy khodā-ye man!}/0
+fw: وای خدای من! || vāy khodā-ye man!
+la: يا الله!{ya alla!}/0
+eg: يا نهار أبيض! || ya nhār abyaḍ!
+ms: يا إلهي! || yā ilāhī!
+he: אוי שמיים!{oy shamayim!}/0
+tr: Aman Tanrım!/0
+= 1055 You didn't have to buy this!
+pt: Não precisava comprar isso!/0,1,2
+fa: لازم نبود اینا رو بخری!{lāzem nabud inā ro bekhari!}/0,2,1
+fw: لازم نبود اینا رو بخری! || lāzem nabud inā ro bekhari!
+la: ما كان لازم تشتري هيك!{ma kān lāzem tishtri hēk!}/0,1,2
+eg: ما كانش لازم تشتري ده! || ma kansh lāzim tishtiri da!
+ms: لم يكن عليك شراء هذا! || lam yakun 'alayka shirā' hādhā!
+he: לא היית צריך לקנות את זה!{lo hayita tsarikh liknot et ze!}/0,1,2
+tr: Bunları almana gerek yoktu!/2,1,0
+= 1056 Come in and hang out!
+pt: Entra e fica um pouco!/0,1,2
+fa: بیا تو بشین!{biyā tu beshin!}/0,1
+fw: بیا تو بشین! || biyā tu beshin!
+la: فوت اقعد شوي!{fūt o'od shway!}/0,1,2
+eg: ادخل اقعد شوية! || udkhul o'od shwayya!
+ms: ادخل واجلس! || udkhul wa-jlis!
+he: תיכנס, שב קצת!{tikanes, shev ktsat!}/0,1,2
+tr: İçeri gel, biraz otur!/0,2,1
+= 1057 Can you leave my mom your phone number?
+pt: Pode deixar seu número pra minha mãe?/0,1,2,3
+fa: می‌تونی شماره‌ت رو برای مامانم بذاری؟{mituni shomārat ro barāye māmānam bezāri?}/0,2,3,1
+fw: می‌تونی شماره‌ت رو برای مامانم بذاری؟ || mituni shomārat ro barāye māmānam bezāri?
+la: فيك تترك رقمك لإمي؟{fīk titrok ra'mak la-immi?}/0,1,2,3
+eg: ممكن تسيب رقمك لماما؟ || mumkin tsīb ra'amak li-māma?
+ms: هل يمكنك أن تترك رقمك لأمي؟ || hal yumkinuka an tatruka raqmaka li-ummī?
+he: אתה יכול להשאיר לאמא שלי את המספר שלך?{ata yakhol lehash'ir le'ima sheli et hamispar shelkha?}/0,1,3,2
+tr: Anneme numaranı bırakabilir misin?/3,2,1,0

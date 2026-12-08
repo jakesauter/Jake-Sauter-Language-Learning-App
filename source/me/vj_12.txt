@@ -1,0 +1,66 @@
+= 1036 You speak Mandarin?
+vi: Anh/0 ; biết nói/1 ; tiếng Phổ thông à?/2
+ja: 中国語{Chūgokugo}/2 ; 話せるの？{hanaseru no?}/1
+= 1037 Just a little.
+vi: Một chút thôi/0
+ja: 少しだけ{sukoshi dake}/0
+= 1038 I'm American.
+vi: Tôi/0 ; là/1 ; người Mỹ/2
+ja: アメリカ人{Amerikajin}/2 ; です{desu}/1
+= 1039 There's a Ganzhou Market nearby, right?
+vi: Gần đây/0 ; có/1 ; chợ Cam Châu/2 ; phải không?/3
+ja: 近くに{chikaku ni}/0 ; 甘州市場が{Kanshū ichiba ga}/2 ; ありますよね？{arimasu yo ne?}/1,3
+= 1040 I don't want the new part, I want the traditional one.
+vi: Tôi/0 ; không muốn/1 ; khu mới/2 ; tôi muốn/3 ; khu truyền thống/4
+ja: 新しい方{atarashii hō}/2 ; じゃなくて{ja nakute}/1 ; 伝統的な方が{dentōteki na hō ga}/4 ; いい{ii}/3
+= 1041 Can I get breakfast there?
+vi: Ở đó/0 ; có thể/1 ; ăn/2 ; sáng không?/3
+ja: そこで{soko de}/0 ; 朝ご飯{asagohan}/3 ; 食べられる？{taberareru?}/2,1
+= 1042 Do you have any barbacoa?
+vi: Ở đây/0 ; có/1 ; barbacoa/2 ; không?/1
+ja: バルバコア{barubakoa}/2 ; ありますか？{arimasu ka?}/1
+= 1043 Can I get this noodle bowl, but with fajita?
+vi: Cho tôi/0 ; tô bún này/1 ; nhưng/2 ; thêm fajita/3 ; được không?/0
+ja: この麺を{kono men o}/1 ; ファヒータで{fahīta de}/3 ; お願いできますか？{onegai dekimasu ka?}/0
+= 1044 We don't have fajita.
+vi: Chúng tôi/0 ; không có/1 ; fajita/2
+ja: ファヒータは{fahīta wa}/2 ; ありません{arimasen}/1
+= 1045 Pho is like a Vietnamese broth with noodles and meat.
+vi: Phở/0 ; giống như/1 ; nước dùng Việt Nam/2 ; có bánh phở/3 ; và thịt/4
+ja: フォーは{fō wa}/0 ; 麺と{men to}/3 ; 肉が入った{niku ga haitta}/4 ; ベトナムのスープ{Betonamu no sūpu}/2 ; みたいなもの{mitai na mono}/1
+= 1046 Egg rolls are like Vietnamese flautas.
+vi: Chả giò/0 ; giống như/1 ; flautas/3 ; kiểu Việt/2
+ja: 揚げ春巻きは{ageharumaki wa}/0 ; ベトナム版の{Betonamu ban no}/2 ; フラウタ{furauta}/3 ; みたいなもの{mitai na mono}/1
+= 1047 Do you have tamales?
+vi: Có/1 ; tamales/2 ; không?/1
+ja: タマレス{tamaresu}/2 ; ありますか？{arimasu ka?}/1
+= 1048 Waiter!
+vi: Em ơi!/0
+ja: すみません！{sumimasen!}/0
+= 1049 Can you handle this kind of chili?
+vi: Bạn/0 ; ăn được/1 ; loại/2 ; ớt này không?/3
+ja: この{kono}/2 ; 唐辛子{tōgarashi}/3 ; 食べられる？{taberareru?}/1
+= 1050 Can you add some more chili for us?
+vi: Thêm/1 ; ít/2 ; ớt/3 ; giúp chúng tôi/0 ; nhé?/-
+ja: 唐辛子を{tōgarashi o}/3 ; もう少し{mō sukoshi}/2 ; 足して{tashite}/1 ; もらえますか？{moraemasu ka?}/0
+= 1051 Sure, sure!
+vi: Được, được!/0
+ja: はいはい！{hai hai!}/0
+= 1052 I brought you a gift.
+vi: Em/0 ; có mang theo/1 ; một món quà/2 ; cho chị/3
+ja: プレゼントを{purezento o}/2 ; 持ってきました{motte kimashita}/1
+= 1053 Mooncakes for the Mid-Autumn Festival.
+vi: Bánh trung thu/2 ; cho/1 ; Tết Trung Thu/0
+ja: 中秋節の{Chūshūsetsu no}/0,1 ; 月餅{geppei}/2
+= 1054 Oh my heavens!
+vi: Trời ơi!/0
+ja: まあ！{mā!}/0
+= 1055 You didn't have to buy this!
+vi: Không cần/0 ; mua/1 ; mấy cái này đâu!/2
+ja: こんなの{konna no}/2 ; 買わなくて{kawanakute}/1 ; よかったのに！{yokatta noni!}/0
+= 1056 Come in and hang out!
+vi: Vào nhà/0 ; chơi/1 ; đi!/2
+ja: 上がって{agatte}/0 ; ゆっくりしていって！{yukkuri shite itte!}/1,2
+= 1057 Can you leave my mom your phone number?
+vi: Anh/- ; để lại/1 ; số điện thoại/2 ; cho mẹ em/3 ; được không?/0
+ja: 母に{haha ni}/3 ; 電話番号を{denwa bangō o}/2 ; 教えて{oshiete}/1 ; もらえますか？{moraemasu ka?}/0
