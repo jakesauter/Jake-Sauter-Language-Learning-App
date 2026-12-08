@@ -1,4 +1,4 @@
-= 891 This is rose cherry tea.
+= 895 This is rose cherry tea.
 pt: Este é um chá de rosa e cereja./0,1,4,4,2,2,3
 fa: این چای گل رز و گیلاس است.{in chāy-e gol-e roz o gilās ast.}/0,4,2,2,2,3,1
 fw: این چای گل رز و گیلاسه. || in chāy-e gol-e roz o gilāse.
@@ -7,7 +7,7 @@ eg: ده شاي ورد وكريز. || da shāy ward wi-krēz.
 ms: هذا شاي الورد والكرز. || hādhā shāy al-ward wal-karaz.
 he: זה תה ורדים ודובדבנים.{ze te vradim veduvdevanim.}/0,4,2,3
 tr: Bu gül vişne çayı./0,2,3,4
-= 892 I bought a very expensive bag of fruit tea.
+= 896 I bought a very expensive bag of fruit tea.
 pt: Comprei um saco de chá de frutas muito caro./1,2,2,4,4,4,4,3,3
 fa: یه بسته چای میوه‌ای خیلی گرون خریدم.{ye baste chāy-e mive'i kheyli gerun kharidam.}/2,2,4,4,3,3,1
 fw: یه بسته چای میوه‌ای خیلی گرون خریدم. || ye baste chāy-e mive'i kheyli gerun kharidam.
@@ -16,7 +16,7 @@ eg: اشتريت كيس شاي فواكه غالي أوي. || ishtarēt kīs sh�
 ms: اشتريت كيس شاي فواكه غالي جداً. || ishtaraytu kīs shāy fawākih ghālī jiddan.
 he: קניתי שקית תה פירות יקרה מאוד.{kaniti sakit te perot yekara me'od.}/1,2,4,4,3,3
 tr: Çok pahalı bir paket meyve çayı aldım./3,3,2,2,4,4,1
-= 893 So expensive!
+= 897 So expensive!
 pt: Caríssimo!/0
 fa: خیلی گرونه!{kheyli gerune!}/1,0
 fw: خیلی گرونه! || kheyli gerune!
@@ -25,7 +25,7 @@ eg: غالي موت! || ghāli mōt!
 ms: غالٍ جداً! || ghālin jiddan!
 he: יקר מאוד!{yakar me'od!}/0,1
 tr: Çok pahalı!/1,0
-= 894 Add some rock sugar.
+= 898 Add some rock sugar.
 pt: Coloque um pouco de açúcar cristal./0,1,1,1,2,2
 fa: یه کم نبات اضافه کن.{ye kam nabāt ezāfe kon.}/1,1,2,0,0
 fw: یه کم نبات اضافه کن. || ye kam nabāt ezāfe kon.
@@ -34,7 +34,7 @@ eg: زوّد شوية سكر نبات. || zawwid shwayya sukkar nabāt.
 ms: أضف قليلاً من سكر النبات. || aḍif qalīlan min sukkar an-nabāt.
 he: תוסיף קצת סוכר גבישי.{tosif ktsat sukar gvishi.}/0,1,2,2
 tr: Biraz kaya şekeri ekle./1,2,2,0
-= 895 I added too much.
+= 899 I added too much.
 pt: Eu coloquei demais./0,1,2
 fa: زیادی ریختم.{ziyādi rikhtam.}/2,1
 fw: زیادی ریختم. || ziyādi rikhtam.
@@ -43,7 +43,7 @@ eg: حطّيت كتير أوي. || ḥaṭṭēt ktīr awi.
 ms: أضفت أكثر من اللازم. || aḍaftu akthar min al-lāzim.
 he: שמתי יותר מדי.{samti yoter miday.}/1,2,2
 tr: Çok fazla koydum./2,2,1
-= 896 Let it steep for a bit.
+= 900 Let it steep for a bit.
 pt: Deixe em infusão um pouco./0,2,2,3,3
 fa: بذار یه کم دم بکشه.{bezār ye kam dam bekeshe.}/0,3,3,2,2
 fw: بذار یه کم دم بکشه. || bezār ye kam dam bekeshe.
@@ -52,7 +52,7 @@ eg: سيبه يتنقع شوية. || sību yetna'a' shwayya.
 ms: اتركه ينقع قليلاً. || utrukhu yanqa' qalīlan.
 he: תן לו לחלוט קצת.{ten lo lachlot ktsat.}/0,1,2,3
 tr: Biraz demlensin./3,2
-= 897 The tea smells really good.
+= 901 The tea smells really good.
 pt: O chá cheira muito bem./0,0,2,1,2
 fa: چای خیلی خوشبوئه.{chāy kheyli khoshbu'e.}/0,1,2
 fw: چای خیلی خوشبوئه. || chāy kheyli khoshbu'e.
@@ -61,7 +61,7 @@ eg: الشاي ريحته حلوة أوي. || ish-shāy rīḥtu ḥilwa awi.
 ms: رائحة الشاي طيبة جداً. || rā'iḥat ash-shāy ṭayyiba jiddan.
 he: התה מריח ממש טוב.{hate meri'ach mamash tov.}/0,2,1,2
 tr: Çayın kokusu çok güzel./0,2,1,2
-= 898 It tastes really good.
+= 902 It tastes really good.
 pt: Está muito gostoso./1,0,1
 fa: خیلی خوشمزه‌ست.{kheyli khoshmaze-st.}/0,1
 fw: خیلی خوشمزه‌ست. || kheyli khoshmaze-st.
@@ -70,7 +70,7 @@ eg: طعمه حلو أوي. || ṭa'mu ḥilw awi.
 ms: طعمه لذيذ جداً. || ṭa'muhu ladhīdh jiddan.
 he: זה ממש טעים.{ze mamash ta'im.}/1,0,1
 tr: Tadı çok güzel./1,0,1
-= 899 Where is my money?
+= 903 Where is my money?
 pt: Cadê o meu dinheiro?/3,0,0,1
 fa: پولم کجاست؟{pulam kojāst?}/1,3
 fw: پولم کجاست؟ || pulam kojāst?

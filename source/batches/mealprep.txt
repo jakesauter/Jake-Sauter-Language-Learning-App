@@ -74,3 +74,47 @@ f: Mais ça n'avait aucun goût./0,1,2,3,4
 d: Aber es schmeckte nach nichts./0,1,4,2,3
 n: 冇乜味道 mou5 mat1 mei6 dou6 is "has hardly any taste". He wrote tung4 "and" at the start; 但係 daan6 hai6 "but" fits better here.
 nt: 冇乜 mɔu33 mɔt55 follows 冇乜索 in other cards; 味 mi32 is in Stephen Li's dictionary (调味 "to season").
+
+@ Meal Prep | This week I'll cook turkey chili.
+g: I / will / cook / turkey / chili
+y: 我/ngo5/0 ; 會/wui5/1 ; 煮/zyu2/2 ; 火雞/fo2 gai1/3 ; 辣肉醬/laat6 juk6 zoeng3/4
+m: 我/wǒ/0 ; 会/huì/1 ; 煮/zhǔ/2 ; 火鸡/huǒ jī/3 ; 辣肉酱/là ròu jiàng/4
+t: 我/ŋɔi33/0 ; 会/vɔi21/1 ; 煮/dzi55/2 ; 火鸡/fɔ55 gai33/3? ; 辣肉酱/lat32 ŋək32 diaŋ33/4?
+s: Voy a/0,1 ; cocinar/2 ; chili/4 ; de pavo/3
+f: Je vais/0,1 ; cuisiner/2 ; un chili/4 ; à la dinde/3
+d: Ich/0 ; koche/1,2 ; Truthahn-/3 ; Chili/4
+n: From the same learner's next meal-prep video (week of Oct 26). He just said "chili" in English, and a commenter said that's fine. 辣肉醬 laat6 juk6 zoeng3 "spicy meat sauce" is the Chinese name.
+nt: 煮 dzi55 "cook" and 辣 lat32 "hot" are in Stephen Li's dictionary; 火鸡 (used in the earlier 火鸡肉碎 card) and 辣肉酱 are not confirmed.
+
+@ Meal Prep | It has tomato sauce, kidney beans, chicken broth and onions.
+g: inside has / tomato sauce / kidney beans / chicken broth / and / onions
+y: 入面有/jap6 min6 jau5/0 ; 番茄醬/faan1 ke2 zoeng3/1 ; 紅腰豆/hung4 jiu1 dau2/2 ; 雞湯/gai1 tong1/3 ; 同/tung4/4 ; 洋蔥/joeng4 cung1/5
+m: 里面有/lǐ miàn yǒu/0 ; 番茄酱/fān qié jiàng/1 ; 红腰豆/hóng yāo dòu/2 ; 鸡汤/jī tāng/3 ; 和/hé/4 ; 洋葱/yáng cōng/5
+t: 入面有/yip32 mein32 yiu33/0 ; 茄汁/kia21 dzip55/1 ; 红腰豆/həŋ22 yiau33 əu325/2? ; 鸡汤/gai33 hɔŋ33/3? ; 同埋/həŋ22 mɔi22/4 ; 洋葱/yiaŋ22 təŋ21/5
+s: Lleva/0 ; salsa de tomate,/1 ; frijoles rojos,/2 ; caldo de pollo/3 ; y/4 ; cebolla/5
+f: Il y a/0 ; de la sauce tomate,/1 ; des haricots rouges,/2 ; du bouillon de poulet/3 ; et/4 ; des oignons/5
+d: Drin sind/0 ; Tomatensoße,/1 ; Kidneybohnen,/2 ; Hühnerbrühe/3 ; und/4 ; Zwiebeln/5
+n: 紅腰豆 hung4 jiu1 dau2 is literally "red kidney bean" (腰 jiu1 = kidney). He guessed at it in the video. Chicken broth is 雞湯 gai1 tong1, the word a commenter suggested.
+nt: 入面 yip32 mein32, 有 yiu33, 茄汁 kia21 dzip55 "tomato sauce", 同埋 həŋ22 mɔi22 and 洋葱 yiaŋ22 təŋ21 are in Stephen Li's dictionary. 红腰豆 and 鸡汤 are put together from 红豆/豆 and 汤 and are not confirmed.
+
+@ Meal Prep | For snacks, I'll eat carrots and brownies.
+g: I / snacks / will eat / carrots / and / brownies
+y: 我/ngo5/0 ; 零食/ling4 sik6/1 ; 會食/wui5 sik6/2 ; 紅蘿蔔/hung4 lo4 baak6/3 ; 同埋/tung4 maai4/4 ; 布朗尼/bou3 long5 nei4/5
+m: 我/wǒ/0 ; 零食/líng shí/1 ; 会吃/huì chī/2 ; 胡萝卜/hú luó bo/3 ; 和/hé/4 ; 布朗尼/bù lǎng ní/5
+t: 我/ŋɔi33/0 ; 圾口/ɬəp55 həu55/1 ; 会吃/vɔi21 hiak33/2 ; 红萝卜/həŋ22 lɔ22 bak32/3 ; 同埋/həŋ22 mɔi22/4 ; 布朗尼/bu33 lɔŋ33 ni22/5?
+s: De merienda/1 ; voy a comer/0,2 ; zanahorias/3 ; y/4 ; brownies/5
+f: En snack,/1 ; je vais manger/0,2 ; des carottes/3 ; et/4 ; des brownies/5
+d: Als Snack/1 ; esse ich/0,2 ; Karotten/3 ; und/4 ; Brownies/5
+n: He said it just like this: 我零食會食紅蘿蔔同埋 brownies. Saying "brownies" in English is normal in Hong Kong; 布朗尼 bou3 long5 nei4 is the written loanword. Mandarin calls carrots 胡萝卜 hú luó bo.
+nt: 圾口 ɬəp55 həu55 "snack", 吃 hiak33, 红萝卜 həŋ22 lɔ22 bak32 and 同埋 həŋ22 mɔi22 are in Stephen Li's dictionary; 布朗尼 is not.
+
+@ Meal Prep | Lots of brownies!
+g: lots of / brownies
+y: 好多/hou2 do1/0 ; 布朗尼/bou3 long5 nei4/1 ; 呀/aa3/-
+m: 好多/hǎo duō/0 ; 布朗尼/bù lǎng ní/1 ; 啊/a/-
+t: 好多/hɔu55 ɔ335/0 ; 布朗尼/bu33 lɔŋ33 ni22/1? ; 啊/a33/-
+s: ¡Muchos/0 ; brownies!/1
+f: Plein de/0 ; brownies !/1
+d: Jede Menge/0 ; Brownies!/1
+n: His happy ending to the video. 好多 hou2 do1 "very many" works for any pile of anything.
+nt: 好多 hɔu55 ɔ335 "a lot" is in Stephen Li's dictionary; 布朗尼 is not.

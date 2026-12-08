@@ -1,4 +1,4 @@
-= 919 She accidentally called me
+= 923 She accidentally called me
 pt: Ela me ligou sem querer/0,4,5,2,3,1
 fa: اشتباهی بهم زنگ زد{eshtebāhi beham zang zad}/1,4,5,2,3
 fw: اشتباهی بهم زنگ زد || eshtebāhi beham zang zad
@@ -7,7 +7,7 @@ eg: اتصلت بيا بالغلط || ittaṣalit biyya bil-ghalaṭ
 ms: اتصلت بي عن طريق الخطأ || ittaṣalat bī 'an ṭarīq al-khaṭa'
 he: היא התקשרה אליי בטעות{hi hitkashra elay bat'ut}/0,2,3,4,5,1
 tr: Beni yanlışlıkla aradı/4,5,1,2,3
-= 920 Call me
+= 924 Call me
 pt: Me liga/1,2,0
 fa: بهم زنگ بزن{beham zang bezan}/1,2,0
 fw: بهم زنگ بزن || beham zang bezan
@@ -16,7 +16,7 @@ eg: كلمني || kallimni
 ms: اتصل بي || ittaṣil bī
 he: תתקשר אליי{titkasher elay}/0,1,2
 tr: Beni ara/1,2,0
-= 921 Sorry, I called you by accident
+= 925 Sorry, I called you by accident
 pt: Desculpa, te liguei sem querer/0,4,5,1,3,2
 fa: ببخشید، اشتباهی بهت زنگ زدم{bebakhshid, eshtebāhi behet zang zadam}/0,2,4,5,1,3
 fw: ببخشید، اشتباهی بهت زنگ زدم || bebakhshid, eshtebāhi behet zang zadam
@@ -25,7 +25,7 @@ eg: آسف، اتصلت بيك بالغلط || āsif, ittaṣalt bīk bil-ghala�
 ms: آسف، اتصلت بك عن طريق الخطأ || āsif, ittaṣaltu bika 'an ṭarīq al-khaṭa'
 he: סליחה, התקשרתי אליך בטעות{slicha, hitkasharti elecha bat'ut}/0,1,3,4,5,2
 tr: Pardon, seni yanlışlıkla aradım/0,4,5,2,1,3
-= 922 Call me back
+= 926 Call me back
 pt: Me liga de volta/2,3,0,1
 fa: بهم زنگ بزن{beham zang bezan}/2,3,0,1
 fw: بهم زنگ بزن || beham zang bezan

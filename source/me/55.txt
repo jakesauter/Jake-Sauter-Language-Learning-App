@@ -1,4 +1,4 @@
-= 907 Bro
+= 911 Bro
 pt: Mano/0
 fa: داداش{dādāsh}/0
 fw: داداش || dādāsh
@@ -7,7 +7,7 @@ eg: يا صاحبي || ya ṣāḥbi
 ms: يا أخي || yā akhī
 he: אחי{akhi}/0
 tr: Kanka/0
-= 908 Of course!
+= 912 Of course!
 pt: Claro!/0
 fa: معلومه!{ma'lume!}/0
 fw: معلومه! || ma'lume!
@@ -16,7 +16,7 @@ eg: أكيد! || akīd!
 ms: بالتأكيد! || bit-ta'kīd!
 he: בטח!{betach!}/0
 tr: Tabii ki!/0
-= 909 What's that supposed to mean?
+= 913 What's that supposed to mean?
 pt: O que isso quer dizer?/1,0,2
 fa: یعنی چی؟{ya'ni chi?}/2,1
 fw: یعنی چی؟ || ya'ni chi?
@@ -25,7 +25,7 @@ eg: يعني إيه ده؟ || ya'ni eh da?
 ms: ماذا يعني هذا؟ || mādhā ya'nī hādhā?
 he: מה זה אמור להגיד?{ma ze amur lehagid?}/1,0,2
 tr: Bu ne demek şimdi?/0,1,2
-= 910 Do you get it or not?
+= 914 Do you get it or not?
 pt: Você entende ou não?/0,1,2,3
 fa: می‌فهمی یا نه؟{mifahmi yā na?}/0,1,2,3
 fw: می‌فهمی یا نه؟ || mifahmi yā na?
@@ -34,7 +34,7 @@ eg: فاهم ولا لأ؟ || fāhim walla la'?
 ms: هل تفهم أم لا؟ || hal tafham am lā?
 he: אתה מבין או לא?{ata mevin o lo?}/0,1,2,3
 tr: Anlıyor musun, anlamıyor musun?/1,0,2,3
-= 911 Dongzhimen is definitely Beijing
+= 915 Dongzhimen is definitely Beijing
 pt: Dongzhimen com certeza é Pequim/0,1,2,3
 fa: دونگ‌جی‌من حتماً پکنه{Dongzhimen hatman pekane}/0,1,3,2
 fw: دونگ‌جی‌من حتماً پکنه || Dongzhimen hatman pekane
@@ -43,7 +43,7 @@ eg: دونغجيمن أكيد بكين || Dongzhimen akīd Bekīn
 ms: دونغجيمن بالتأكيد في بكين || Dongzhimen bit-ta'kīd fī Bikīn
 he: דונגג'ימן זה בטוח בייג'ינג{Dongzhimen ze batuach Beijing}/0,2,1,3
 tr: Dongzhimen kesinlikle Pekin'dir/0,1,3,2
-= 912 We're old Beijingers
+= 916 We're old Beijingers
 pt: Somos pequineses de raiz/0,1,3,2
 fa: ما پکنی اصیلیم{mā pekani-ye asilim}/0,3,2,1
 fw: ما پکنی اصیلیم || mā pekani-ye asilim
@@ -52,7 +52,7 @@ eg: إحنا بكينيين أصليين || eḥna bekiniyyīn aṣliyyīn
 ms: نحن من أهل بكين الأصليين || naḥnu min ahl Bikīn al-aṣliyyīn
 he: אנחנו בייג'ינגים ותיקים{anachnu beijingim vatikim}/0,3,2
 tr: Biz eski Pekinliyiz/0,2,3,1
-= 913 Eat lamb skewers
+= 917 Eat lamb skewers
 pt: Comer espetinho de cordeiro/0,2,1
 fa: کباب بره خوردن{kabāb-e barre khordan}/2,1,0
 fw: کباب بره خوردن || kabāb-e barre khordan
@@ -61,7 +61,7 @@ eg: ناكل شيش كباب ضاني || nākul shīsh kabāb ḍāni
 ms: نأكل أسياخ لحم الضأن || na'kul asyākh laḥm aḍ-ḍa'n
 he: לאכול שיפודי כבש{le'exol shipudei keves}/0,2,1
 tr: Kuzu şiş yemek/1,2,0
-= 914 Drink douzhi
+= 918 Drink douzhi
 pt: Beber douzhi/0,1,2
 fa: دوجی خوردن{douzhi khordan}/1,0
 fw: دوجی خوردن || douzhi khordan

@@ -1,4 +1,4 @@
-= 923 Let me pour you some tea
+= 927 Let me pour you some tea
 pt: Deixa eu te servir chá/1,0,2,3
 fa: بذار برات چای بریزم{bezār barāt chāy berizam}/1,2,3,0
 fw: بذار برات چای بریزم || bezār barāt chāy berizam
@@ -7,7 +7,7 @@ eg: اسمحلي أصبلك شاي || ismaḥli aṣubbalak shāy
 ms: دعني أصبّ لك الشاي || da'nī aṣubbu laka ash-shāy
 he: בוא אמזוג לך תה{bo emzog lecha te}/1,0,3,2
 tr: Sana çay koyayım/2,3,0
-= 924 Tap the table three times
+= 928 Tap the table three times
 pt: Bata na mesa três vezes/0,2,1
 fa: سه بار به میز بزن{se bār be miz bezan}/1,2,0
 fw: سه بار به میز بزن || se bār be miz bezan
@@ -16,7 +16,7 @@ eg: خبّط على الترابيزة تلات مرات || khabbaṭ 'ala it-ta
 ms: انقر على الطاولة ثلاث مرات || unqur 'alā aṭ-ṭāwila thalāth marrāt
 he: תדפוק על השולחן שלוש פעמים{tidfok al hashulchan shalosh pe'amim}/0,2,1
 tr: Masaya üç kez vur/2,1,0
-= 925 That's enough, thanks
+= 929 That's enough, thanks
 pt: Já chega, obrigado/0,1
 fa: بسه، مرسی{base, mersi}/0,1
 fw: بسه، مرسی || base, mersi
@@ -25,7 +25,7 @@ eg: كفاية، شكراً || kifāya, shukran
 ms: يكفي، شكراً || yakfī, shukran
 he: מספיק, תודה{maspik, toda}/0,1
 tr: Yeter, teşekkürler/0,1
-= 926 No words needed
+= 930 No words needed
 pt: Sem precisar de palavras/0,1
 fa: لازم نیست چیزی بگی{lāzem nist chizi begi}/0,1
 fw: لازم نیست چیزی بگی || lāzem nist chizi begi

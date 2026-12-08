@@ -1,4 +1,4 @@
-= 900 Color
+= 904 Color
 pt: Cor/0
 fa: رنگ{rang}/0
 fw: رنگ || rang
@@ -7,7 +7,7 @@ eg: لون || lōn
 ms: لون || lawn
 he: צבע{tseva}/0
 tr: Renk/0
-= 901 What color do you like?
+= 905 What color do you like?
 pt: De que cor você gosta?/2,2,3,0,1
 fa: چه رنگی دوست داری؟{che rangi dust dāri?}/2,3,1,1
 fw: چه رنگی دوست داری؟ || che rangi dust dāri?
@@ -16,7 +16,7 @@ eg: بتحب أنهي لون؟ || bitḥibb anhi lōn?
 ms: ما اللون الذي تحبه؟ || mā al-lawn alladhī tuḥibbuh?
 he: איזה צבע אתה אוהב?{eize tseva ata ohev?}/2,3,0,1
 tr: Hangi rengi seviyorsun?/2,3,1
-= 902 Dark color
+= 906 Dark color
 pt: Cor escura/1,0
 fa: رنگ تیره{rang-e tire}/1,0
 fw: رنگ تیره || rang-e tire
@@ -25,7 +25,7 @@ eg: لون غامق || lōn ghāmi'
 ms: لون غامق || lawn ghāmiq
 he: צבע כהה{tseva kehe}/1,0
 tr: Koyu renk/0,1
-= 903 Light color
+= 907 Light color
 pt: Cor clara/1,0
 fa: رنگ روشن{rang-e roshan}/1,0
 fw: رنگ روشن || rang-e roshan
@@ -34,7 +34,7 @@ eg: لون فاتح || lōn fātiḥ
 ms: لون فاتح || lawn fātiḥ
 he: צבע בהיר{tseva bahir}/1,0
 tr: Açık renk/0,1
-= 904 Dark gray
+= 908 Dark gray
 pt: Cinza-escuro/1,0
 fa: طوسی تیره{tusi-ye tire}/1,0
 fw: طوسی تیره || tusi-ye tire
@@ -43,7 +43,7 @@ eg: رمادي غامق || ramādi ghāmi'
 ms: رمادي غامق || ramādī ghāmiq
 he: אפור כהה{afor kehe}/1,0
 tr: Koyu gri/0,1
-= 905 Light gray
+= 909 Light gray
 pt: Cinza-claro/1,0
 fa: طوسی روشن{tusi-ye roshan}/1,0
 fw: طوسی روشن || tusi-ye roshan
@@ -52,7 +52,7 @@ eg: رمادي فاتح || ramādi fātiḥ
 ms: رمادي فاتح || ramādī fātiḥ
 he: אפור בהיר{afor bahir}/1,0
 tr: Açık gri/0,1
-= 906 Bright red
+= 910 Bright red
 pt: Vermelho vivo/1,0
 fa: قرمز روشن{qermez-e roshan}/1,0
 fw: قرمز روشن || qermez-e roshan

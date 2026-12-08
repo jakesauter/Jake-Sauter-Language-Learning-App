@@ -1,4 +1,4 @@
-= 915 I'm almost there
+= 919 I'm almost there
 pt: Estou quase chegando/0,1,2
 fa: دارم می‌رسم{dāram miresam}/0,1,2
 fw: دارم می‌رسم || dāram miresam
@@ -7,7 +7,7 @@ eg: خلاص قربت أوصل || khalāṣ 'orobt awṣal
 ms: أوشكت على الوصول || awshaktu 'ala al-wuṣūl
 he: אני כמעט שם{ani kim'at sham}/0,1,2
 tr: Neredeyse geldim/1,0,2
-= 916 I'm about to fall asleep
+= 920 I'm about to fall asleep
 pt: Estou quase dormindo/0,1,2
 fa: دارم خوابم می‌بره{dāram khābam mibare}/0,1,2
 fw: دارم خوابم می‌بره || dāram khābam mibare
@@ -16,7 +16,7 @@ eg: هنام خلاص || hanām khalāṣ
 ms: أكاد أنام || akādu anām
 he: אני תכף נרדם{ani tekef nirdam}/0,1,2
 tr: Uyuyakalmak üzereyim/2,0,1
-= 917 I'm going crazy
+= 921 I'm going crazy
 pt: Vou ficar louco/0,1,2
 fa: دارم دیوونه می‌شم{dāram divune misham}/0,1,2
 fw: دارم دیوونه می‌شم || dāram divune misham
@@ -25,7 +25,7 @@ eg: هتجنن || hatgannen
 ms: سأجنّ || sa-ujann
 he: אני משתגע{ani meshtage'a}/0,1,2
 tr: Delireceğim/0,1,2
-= 918 It's about to rain
+= 922 It's about to rain
 pt: Vai chover/0,1
 fa: داره بارون میاد{dāre bārun miyād}/0,1
 fw: داره بارون میاد || dāre bārun miyād
