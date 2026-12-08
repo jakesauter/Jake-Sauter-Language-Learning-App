@@ -1,0 +1,36 @@
+= 964 Seared salmon sushi.
+pt: Sushi de salmão maçaricado./2,1,0
+fa: سوشی سالمون تفت‌داده.{sushi-ye sālmon-e taft-dāde.}/2,1,0
+fw: سوشی سالمون تفت‌داده. || sushi-ye sālmon-e taft-dāde.
+la: سوشي سلمون مشوّح.{sūshi salamon mshawwaḥ.}/2,1,0
+eg: سوشي سالمون مشوّح. || sushi salamon mishawwaḥ.
+ms: سوشي سلمون محمّص. || sūshī salmūn muḥammaṣ.
+he: סושי סלמון צרוב.{sushi salmon tsaruv.}/2,1,0
+tr: Alevlenmiş somon suşi./0,1,2
+= 965 Salmon? What's that?
+pt: Salmão? O que é isso?/0,2,1
+fa: سالمون؟ اون چیه؟{sālmon? un chiye?}/0,2,1
+fw: سالمون؟ اون چیه؟ || sālmon? un chiye?
+la: سلمون؟ شو هيدا؟{salamon? shu hayda?}/0,2,1
+eg: سالمون؟ ده إيه؟ || salamon? da ēh?
+ms: سلمون؟ ما هذا؟ || salmūn? mā hādhā?
+he: סלמון? מה זה?{salmon? ma ze?}/0,2,1
+tr: Somon mu? O ne?/0,2,1
+= 966 What's sushi in Cantonese?
+pt: Como se diz sushi em cantonês?/2,3,0,1
+fa: سوشی به کانتونی چی می‌شه؟{sushi be kāntoni chi mishe?}/0,1,2,3
+fw: سوشی به کانتونی چی می‌شه؟ || sushi be kāntoni chi mishe?
+la: كيف بتقول سوشي بالكانتوني؟{kīf bt'ūl sūshi bil-kāntōni?}/2,3,0,1
+eg: إزاي تقول سوشي بالكانتوني؟ || izzāy t'ūl sushi bil-kantōni?
+ms: كيف تقول سوشي بالكانتونية؟ || kayfa taqūlu sūshī bil-kantūniyya?
+he: איך אומרים סושי בקנטונזית?{ech omrim sushi be'kantonezit?}/2,3,0,1
+tr: Kantonca suşi nasıl denir?/1,0,2,3
+= 967 I love barbecue.
+pt: Eu adoro churrasco./0,1,2
+fa: من عاشق کبابم.{man āsheq-e kabābam.}/0,1,2
+fw: من عاشق کبابم. || man āsheq-e kabābam.
+la: بحب المشاوي كتير.{bḥebb el-mashāwi ktīr.}/0,1,2
+eg: بحب المشويات أوي. || baḥebb il-mashwiyyāt awi.
+ms: أحب المشاوي كثيرًا. || uḥibbu l-mashāwī kathīran.
+he: אני מת על על האש.{ani met al al ha'esh.}/0,1,2
+tr: Mangalı çok severim./2,1,0

@@ -1,0 +1,43 @@
+@ Sushi Night | Seared salmon sushi.
+g: seared / salmon / sushi
+y: 炙燒/zek3 siu1/0 ; 三文魚/saam1 man4 jyu2/1 ; 壽司/sau6 si1/2
+m: 炙烧/zhì shāo/0 ; 三文鱼/sān wén yú/1 ; 寿司/shòu sī/2
+t: 烧/siau33/0 ; 三文鱼/ɬam33 mun22 ŋui215/1? ; 寿司/siu32 ɬu33/2?
+s: Sushi/2 ; de salmón/1 ; flameado./0
+f: Sushi/2 ; au saumon/1 ; flambé./0
+d: Geflämmtes/0 ; Lachs-/1 ; Sushi./2
+n: From a reel where a woman teaches her boyfriend Cantonese over sushi. 三文魚 saam1 man4 jyu2 is a sound loan: "salmon" + 魚 "fish". 炙 "sear" is read zek3 in Cantonese (like 脊), a word many people misread.
+nt: 烧 siau33 "burn, roast" and 鱼 ŋui215 "fish" are in Stephen Li's dictionary; 三文鱼 and 寿司 are not, so those readings are not confirmed.
+
+@ Sushi Night | Salmon? What's that?
+g: salmon / is / what
+y: 三文魚/saam1 man4 jyu2/0 ; 係/hai6/1 ; 乜嘢嚟㗎/mat1 je5 lai4 gaa3/2
+m: 三文鱼/sān wén yú/0 ; 是/shì/1 ; 什么/shén me/2
+t: 三文鱼/ɬam33 mun22 ŋui215/0? ; 系/hai32/1 ; 乜/mɔt55/2
+s: ¿Salmón?/0 ; ¿Qué/2 ; es eso?/1
+f: Du saumon ?/0 ; C'est/1 ; quoi ?/2
+d: Lachs?/0 ; Was/2 ; ist das?/1
+n: He didn't believe she knew the word. 乜嘢嚟㗎 mat1 je5 lai4 gaa3 "what's that thing?" is the everyday Cantonese way to ask what something is.
+nt: 系 hai32 and 乜 mɔt55 "what" are in Stephen Li's dictionary; 三文鱼 is not confirmed.
+
+@ Sushi Night | What's sushi in Cantonese?
+g: sushi / Cantonese / how / say
+y: Sushi/sushi/0 ; 廣東話/gwong2 dung1 waa2/1 ; 點/dim2/2 ; 講/gong2/3
+m: Sushi/sushi/0 ; 广东话/guǎng dōng huà/1 ; 怎么/zěn me/2 ; 说/shuō/3
+t: Sushi/sushi/0 ; 广州话/gɔŋ55 dziu33 va325/1 ; 点/iam55/2? ; 讲/gɔŋ55/3
+s: ¿Cómo se dice/2,3 ; sushi/0 ; en cantonés?/1
+f: Comment on dit/2,3 ; sushi/0 ; en cantonais ?/1
+d: Wie sagt man/2,3 ; Sushi/0 ; auf Kantonesisch?/1
+n: It's 壽司 sau6 si1 — she first heard it as English "saucy". "X 廣東話點講?" is the handiest question for any learner.
+nt: 广州话 and 讲 gɔŋ55 are in Stephen Li's dictionary; 点 "how" is not confirmed.
+
+@ Sushi Night | I love barbecue.
+g: I / really like / barbecue
+y: 我/ngo5/0 ; 好鍾意/hou2 zung1 ji3/1 ; 燒烤/siu1 haau1/2
+m: 我/wǒ/0 ; 很喜欢/hěn xǐ huan/1 ; 烧烤/shāo kǎo/2
+t: 我/ŋɔi33/0 ; 好中意/hɔu55 dzəŋ33 yi33/1 ; 烧烤/siau33 hau55/2?
+s: Me encanta/0,1 ; la barbacoa./2
+f: J'adore/0,1 ; le barbecue./2
+d: Ich liebe/0,1 ; Grillen./2
+n: 燒烤 siu1 haau1 is barbecue, and 烤 haau1 alone is "grill". She remembers 烤 haau1 by "how now brown cow". Mandarin says kǎo with a k.
+nt: 好 hɔu55, 中意 dzəŋ33 yi33 and 烧 siau33 are in Stephen Li's dictionary; 烤 is not confirmed.
