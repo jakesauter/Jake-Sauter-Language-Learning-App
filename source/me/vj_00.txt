@@ -1,0 +1,300 @@
+= 0 I made an app to learn Cantonese and Taishanese.
+vi: Tôi/0 ; đã làm/1 ; một ứng dụng/2 ; để học/3 ; tiếng Quảng Đông/4 ; và/5 ; tiếng Đài Sơn/6
+ja: 広東語{Kantongo}/4 ; と{to}/5 ; 台山語{Taisango}/6 ; を学ぶ{o manabu}/3 ; アプリを{apuri o}/2 ; 作った{tsukutta}/1
+= 1 So I can talk with all of you.
+vi: Để/0 ; tôi/1 ; có thể/2 ; nói chuyện/5 ; với/3 ; mọi người/4
+ja: みんなと{minna to}/4,3 ; 話せる{hanaseru}/5,2 ; ように{yō ni}/0
+= 2 If I say something wrong, please tell me.
+vi: Nếu/0 ; tôi/1 ; nói/2 ; sai/3 ; thì/- ; làm ơn/4 ; nói với/5 ; tôi/6
+ja: 間違って{machigatte}/3 ; 言ったら{ittara}/2,0 ; 教えて{oshiete}/5 ; ください{kudasai}/4
+= 3 I'm home!
+vi: Tôi/0 ; về/1 ; rồi!/2
+ja: ただいま！{tadaima!}/0,1,2
+= 4 What did you do today?
+vi: Hôm nay/1 ; bạn/0 ; đã làm/2 ; gì?/3
+ja: 今日{kyō}/1 ; 何{nani}/3 ; した？{shita?}/2
+= 5 What did you have for lunch?
+vi: Trưa nay/1 ; bạn/0 ; ăn/2 ; gì?/3
+ja: お昼{ohiru}/1 ; 何{nani}/3 ; 食べた？{tabeta?}/2
+= 6 Did anything fun happen today?
+vi: Hôm nay/0 ; có/1 ; chuyện gì/2 ; vui/3 ; không?/1
+ja: 今日{kyō}/0 ; 何か{nanika}/2 ; 楽しいこと{tanoshii koto}/3 ; あった？{atta?}/1
+= 7 Work was so busy today.
+vi: Hôm nay/0 ; công việc/1 ; bận/3 ; quá/2
+ja: 今日は{kyō wa}/0 ; 仕事が{shigoto ga}/1 ; すごく{sugoku}/2 ; 忙しかった{isogashikatta}/3
+= 8 What's for dinner tonight?
+vi: Tối nay/0 ; ăn/1 ; gì?/2
+ja: 今夜の{kon'ya no}/0 ; ご飯は{gohan wa}/1 ; 何？{nani?}/2
+= 9 Did you go out today?
+vi: Hôm nay/1 ; bạn/0 ; có đi ra ngoài/2 ; không?/3
+ja: 今日{kyō}/1 ; 出かけた？{dekaketa?}/2,3
+= 10 What time did you get home?
+vi: Bạn/0 ; về/2 ; nhà/3 ; lúc mấy giờ?/1
+ja: 何時に{nanji ni}/1 ; 家に{ie ni}/3 ; 帰った？{kaetta?}/2
+= 11 What are you watching?
+vi: Bạn/0 ; đang xem/1 ; gì vậy?/2
+ja: 何{nani}/2 ; 見てるの？{miteru no?}/1
+= 12 Let's watch something together tonight.
+vi: Tối nay/0 ; mình/- ; cùng/1 ; xem/2 ; gì đó/3 ; đi/4
+ja: 今夜{kon'ya}/0 ; 一緒に{issho ni}/1 ; 何か{nanika}/3 ; 見よう{miyō}/2,4
+= 13 I'm going to the store. Do you need anything?
+vi: Tôi/0 ; đi/1 ; cửa hàng/2 ; bạn/3 ; có cần/4 ; gì không?/5
+ja: お店に{omise ni}/2 ; 行くけど{iku kedo}/1 ; 何か{nanika}/5 ; いる？{iru?}/4
+= 14 Did you call grandma?
+vi: Bạn/0 ; đã gọi/1 ; cho bà/2 ; chưa?/3
+ja: おばあちゃんに{obāchan ni}/2 ; もう{mō}/3 ; 電話した？{denwa shita?}/1
+= 15 How are you feeling today?
+vi: Hôm nay/1 ; bạn/0 ; thấy/2 ; thế nào?/3
+ja: 今日は{kyō wa}/1 ; 気分{kibun}/2 ; どう？{dō?}/3
+= 16 Today was a good day.
+vi: Hôm nay/0 ; rất/1 ; vui/2
+ja: 今日は{kyō wa}/0 ; とても{totemo}/1 ; いい日だった{ii hi datta}/2
+= 17 Good morning, did you sleep okay?
+vi: Chào buổi sáng/0 ; bạn/1 ; ngủ/2 ; ngon không?/3
+ja: おはよう{ohayō}/0 ; よく{yoku}/3 ; 眠れた？{nemureta?}/2
+= 18 What do you want for breakfast?
+vi: Bữa sáng/3 ; bạn/0 ; muốn ăn/1 ; gì?/2
+ja: 朝ご飯{asagohan}/3 ; 何{nani}/2 ; 食べたい？{tabetai?}/1
+= 19 Did you eat yet? I saved you some.
+vi: Bạn/0 ; ăn/1 ; chưa?/2 ; Tôi/3 ; để dành/4 ; một ít/5 ; cho bạn/6
+ja: もう{mō}/2 ; 食べた？{tabeta?}/1 ; 少し{sukoshi}/5 ; 取っておいたよ{totte oita yo}/4
+= 20 I'm heading out now.
+vi: Tôi/0 ; đi/2 ; đây/1,3
+ja: 行ってきます{ittekimasu}/0,1,2,3
+= 21 Drive safe, text me when you get there.
+vi: Lái xe/0 ; cẩn thận/1 ; tới nơi/2 ; thì nhắn tin/3 ; cho tôi/4
+ja: 気をつけて{ki o tsukete}/1 ; 運転してね{unten shite ne}/0 ; 着いたら{tsuitara}/2 ; メッセージ{messēji}/3 ; ちょうだい{chōdai}/4
+= 22 What time will you be home?
+vi: Bạn/0 ; mấy giờ/1 ; về/2 ; nhà?/3
+ja: 何時に{nanji ni}/1 ; 帰ってくる？{kaette kuru?}/2,3
+= 23 I'll be home around six.
+vi: Tôi/0 ; sẽ về/2 ; nhà/3 ; khoảng sáu giờ/1
+ja: 六時ごろ{rokuji goro}/1 ; 帰る{kaeru}/2,3 ; よ{yo}/-
+= 24 Do you need me to pick anything up?
+vi: Có cần/0 ; tôi/1 ; mua/2 ; gì/3 ; mang về/4 ; không?/0
+ja: 何か{nanika}/3 ; 買って{katte}/2 ; 帰ろうか？{kaerō ka?}/4,0
+= 25 I'll stop by the store on the way home.
+vi: Trên đường về/1 ; tôi/0 ; sẽ ghé/2 ; cửa hàng/3
+ja: 帰りに{kaeri ni}/1 ; お店に{omise ni}/3 ; 寄るね{yoru ne}/2
+= 26 Did grandma call today?
+vi: Hôm nay/1 ; bà/0 ; có gọi/2 ; chưa?/3
+ja: 今日{kyō}/1 ; おばあちゃんから{obāchan kara}/0 ; 電話あった？{denwa atta?}/2,3
+= 27 Tell her I said hi.
+vi: Cho tôi/0 ; gửi lời chào/1 ; bà nhé/2
+ja: よろしく{yoroshiku}/1 ; 伝えて{tsutaete}/0,2
+= 28 I want to eat.
+vi: Tôi/0 ; muốn/1 ; ăn/2
+ja: 食べ{tabe}/2 ; たい{tai}/1
+= 29 Do you want to eat?
+vi: Bạn/0 ; muốn/1 ; ăn/2 ; không?/3
+ja: 食べ{tabe}/2 ; たい{tai}/1 ; ？{?}/3
+= 30 I don't want to eat.
+vi: Tôi/0 ; không/1 ; muốn/2 ; ăn/3
+ja: 食べ{tabe}/3 ; たく{taku}/2 ; ない{nai}/1
+= 31 Did you eat?
+vi: Bạn/0 ; ăn/1 ; chưa?/2
+ja: 食べた{tabeta}/1 ; ？{?}/2
+= 32 I didn't eat.
+vi: Tôi/0 ; chưa/1 ; ăn/2
+ja: 食べ{tabe}/2 ; なかった{nakatta}/1
+= 33 I'm eating.
+vi: Tôi/0 ; đang ăn/1
+ja: 食べてる{tabeteru}/1
+= 34 I'm going to eat later.
+vi: Tôi/0 ; sẽ/1 ; ăn/2 ; sau/3
+ja: 後で{ato de}/3 ; 食べる{taberu}/2,1
+= 35 Let's eat together.
+vi: Mình/- ; cùng/2 ; ăn/1 ; đi/0
+ja: 一緒に{issho ni}/2 ; 食べよう{tabeyō}/1,0
+= 36 I want to go out.
+vi: Tôi/0 ; muốn/1 ; đi chơi/2
+ja: 出かけ{dekake}/2 ; たい{tai}/1
+= 37 Do you want to go out?
+vi: Bạn/0 ; muốn/1 ; đi chơi/2 ; không?/3
+ja: 出かけ{dekake}/2 ; たい{tai}/1 ; ？{?}/3
+= 38 I don't want to go out.
+vi: Tôi/0 ; không/1 ; muốn/2 ; ra ngoài/3
+ja: 出かけ{dekake}/3 ; たく{taku}/2 ; ない{nai}/1
+= 39 Did you go out today?
+vi: Hôm nay/2 ; bạn/0 ; có ra ngoài/1 ; không?/3
+ja: 今日{kyō}/2 ; 出かけた{dekaketa}/1 ; ？{?}/3
+= 40 I'm going out now.
+vi: Tôi/0 ; ra ngoài/1 ; bây giờ/2
+ja: 今から{ima kara}/2 ; 出かける{dekakeru}/1
+= 41 Let's go out tonight.
+vi: Tối nay/2 ; mình/- ; đi chơi/1 ; đi/0
+ja: 今夜{kon'ya}/2 ; 出かけよう{dekakeyō}/1,0
+= 42 I want to sleep.
+vi: Tôi/0 ; muốn/1 ; ngủ/2
+ja: 寝{ne}/2 ; たい{tai}/1
+= 43 Did you sleep well?
+vi: Bạn/0 ; ngủ/1 ; ngon không?/2
+ja: よく{yoku}/- ; 眠れた{nemureta}/1 ; ？{?}/2
+= 44 I didn't sleep well.
+vi: Tôi/0 ; ngủ/2 ; không ngon/1
+ja: よく{yoku}/- ; 眠れ{nemure}/2 ; なかった{nakatta}/1
+= 45 I'm going to sleep now.
+vi: Tôi/0 ; đi/1 ; ngủ/2 ; đây/3
+ja: もう{mō}/3 ; 寝る{neru}/2,1 ; ね{ne}/-
+= 46 I can cook.
+vi: Tôi/0 ; biết/1 ; nấu ăn/2
+ja: 料理{ryōri}/2 ; できる{dekiru}/1
+= 47 Can you cook?
+vi: Bạn/0 ; biết/1 ; nấu ăn/2 ; không?/3
+ja: 料理{ryōri}/2 ; できる{dekiru}/1 ; ？{?}/3
+= 48 I can't cook.
+vi: Tôi/0 ; không/1 ; biết/2 ; nấu ăn/3
+ja: 料理{ryōri}/3 ; でき{deki}/2 ; ない{nai}/1
+= 49 Who cooked this?
+vi: Ai/0 ; nấu/1 ; món này?/2
+ja: これ{kore}/2 ; 誰が{dare ga}/0 ; 作ったの？{tsukutta no?}/1
+= 50 I'm cooking dinner.
+vi: Tôi/0 ; đang nấu/1 ; bữa tối/2
+ja: 晩ご飯を{bangohan o}/2 ; 作ってる{tsukutteru}/1
+= 51 Let's cook together.
+vi: Mình/- ; cùng/2 ; nấu ăn/1 ; đi/0
+ja: 一緒に{issho ni}/2 ; 作ろう{tsukurō}/1,0
+= 52 I like it.
+vi: Tôi/0 ; thích/1 ; nó/2
+ja: 好き{suki}/1 ; だよ{da yo}/-
+= 53 Do you like it?
+vi: Bạn/0 ; thích/1 ; nó/2 ; không?/3
+ja: 好き{suki}/1 ; ？{?}/3
+= 54 I don't like it.
+vi: Tôi/0 ; không/1 ; thích/2 ; nó/3
+ja: 好き{suki}/2 ; じゃない{ja nai}/1
+= 55 I really like this.
+vi: Tôi/0 ; thích/1 ; cái này/2 ; lắm/3
+ja: これ{kore}/2 ; 本当に{hontō ni}/3 ; 好き{suki}/1
+= 56 I need help.
+vi: Tôi/0 ; cần/1 ; giúp đỡ/2
+ja: 助けて{tasukete}/2,1 ; ほしい{hoshii}/1
+= 57 Do you need help?
+vi: Bạn/0 ; cần/1 ; giúp/2 ; không?/3
+ja: 手伝おうか{tetsudaō ka}/2,1,3 ; ？{?}/3
+= 58 I don't need anything.
+vi: Tôi/0 ; không/1 ; cần/2 ; gì cả/3
+ja: 何も{nani mo}/3 ; いら{ira}/2 ; ない{nai}/1
+= 59 I know.
+vi: Tôi/0 ; biết/1
+ja: 知ってる{shitteru}/1
+= 60 I don't know.
+vi: Tôi/0 ; không/1 ; biết/2
+ja: 知ら{shira}/2 ; ない{nai}/1
+= 61 Do you know?
+vi: Bạn/0 ; biết/1 ; không?/2
+ja: 知ってる{shitteru}/1 ; ？{?}/2
+= 62 I understand.
+vi: Tôi/0 ; hiểu/1
+ja: わかった{wakatta}/1
+= 63 Do you understand?
+vi: Bạn/0 ; hiểu/1 ; không?/2
+ja: わかる{wakaru}/1 ; ？{?}/2
+= 64 I don't understand.
+vi: Tôi/0 ; không/1 ; hiểu/2
+ja: わから{wakara}/2 ; ない{nai}/1
+= 65 I forgot.
+vi: Tôi/0 ; quên rồi/1
+ja: 忘れた{wasureta}/1
+= 66 Don't forget.
+vi: Đừng/0 ; quên/1
+ja: 忘れ{wasure}/1 ; ないでね{naide ne}/0
+= 67 I remember.
+vi: Tôi/0 ; nhớ/1
+ja: 覚えてる{oboeteru}/1
+= 68 Do you remember?
+vi: Bạn/0 ; nhớ/1 ; không?/2
+ja: 覚えてる{oboeteru}/1 ; ？{?}/2
+= 69 I'm busy.
+vi: Tôi/0 ; bận/1
+ja: 忙しい{isogashii}/1
+= 70 Are you busy?
+vi: Bạn/0 ; bận/1 ; không?/2
+ja: 忙しい{isogashii}/1 ; ？{?}/2
+= 71 I'm not busy.
+vi: Tôi/0 ; không/1 ; bận/2
+ja: 忙しく{isogashiku}/2 ; ない{nai}/1
+= 72 I'm tired.
+vi: Tôi/0 ; mệt/1
+ja: 疲れた{tsukareta}/1
+= 73 Are you tired?
+vi: Bạn/0 ; mệt/1 ; không?/2
+ja: 疲れた{tsukareta}/1 ; ？{?}/2
+= 74 I'm not tired.
+vi: Tôi/0 ; không/1 ; mệt/2
+ja: 疲れて{tsukarete}/2 ; ない{nai}/1
+= 75 It's good.
+vi: Nó/0 ; ngon/1
+ja: いいね{ii ne}/1
+= 76 Is it good?
+vi: Nó/0 ; ngon/1 ; không?/2
+ja: いい{ii}/1 ; ？{?}/2
+= 77 It's not good.
+vi: Nó/0 ; không/1 ; ngon/2
+ja: よく{yoku}/2 ; ない{nai}/1
+= 78 It's ready.
+vi: Xong/1 ; rồi/-
+ja: できた{dekita}/1
+= 79 Is it ready?
+vi: Xong/1 ; chưa?/2
+ja: できた{dekita}/1 ; ？{?}/2
+= 80 It's not ready yet.
+vi: Vẫn/3 ; chưa/2 ; xong/1
+ja: まだ{mada}/3 ; でき{deki}/2 ; てない{tenai}/1
+= 81 I'm coming.
+vi: Tôi/0 ; đến đây/1
+ja: 今行く{ima iku}/1
+= 82 Are you coming?
+vi: Bạn/0 ; có đến/1 ; không?/2
+ja: 来る{kuru}/1 ; ？{?}/2
+= 83 I'm not coming.
+vi: Tôi/0 ; không/1 ; đến/2
+ja: 行か{ika}/2 ; ない{nai}/1
+= 84 Who is coming?
+vi: Ai/0 ; đến?/1
+ja: 誰が{dare ga}/0 ; 来るの？{kuru no?}/1
+= 85 When are you coming?
+vi: Khi nào/0 ; bạn/1 ; đến?/2
+ja: いつ{itsu}/0 ; 来るの？{kuru no?}/2
+= 86 Where are you going?
+vi: Bạn/1 ; đi/2 ; đâu?/0,3
+ja: どこ{doko}/0,3 ; 行くの？{iku no?}/2
+= 87 What are you doing?
+vi: Bạn/1 ; đang làm/2 ; gì?/0
+ja: 何{nani}/0 ; してるの？{shiteru no?}/2
+= 88 What did you do?
+vi: Bạn/1 ; đã làm/2 ; gì?/0
+ja: 何{nani}/0 ; したの？{shita no?}/2
+= 89 What do you want?
+vi: Bạn/1 ; muốn/2 ; gì?/0
+ja: 何が{nani ga}/0 ; ほしいの？{hoshii no?}/2
+= 90 Why not?
+vi: Sao/0 ; không?/1
+ja: なんで{nande}/0 ; だめなの？{dame na no?}/1
+= 91 How much is it?
+vi: Bao nhiêu/0 ; tiền?/1
+ja: いくら{ikura}/0 ; ですか？{desu ka?}/1
+= 92 How many people?
+vi: Mấy/0 ; người?/1
+ja: 何人{nannin}/0,1 ; ですか？{desu ka?}/-
+= 93 Good morning!
+vi: Chào buổi sáng!/0
+ja: おはよう！{ohayō!}/0
+= 94 Good night, sleep well.
+vi: Chúc ngủ ngon/0,1,2
+ja: おやすみ{oyasumi}/0 ; ゆっくり{yukkuri}/2 ; 寝てね{nete ne}/1
+= 95 Nice to meet you.
+vi: Rất/0 ; vui/1 ; được gặp/2 ; bạn/3
+ja: はじめまして{hajimemashite}/2,3 ; よろしくお願いします{yoroshiku onegaishimasu}/0,1
+= 96 How have you been?
+vi: Dạo này/1 ; bạn/0 ; thế nào?/2
+ja: 最近{saikin}/1 ; どう？{dō?}/2
+= 97 How is your health?
+vi: Sức khỏe/1 ; của bạn/0 ; tốt không?/2
+ja: お体の{okarada no}/0,1 ; 具合は{guai wa}/1 ; いかがですか？{ikaga desu ka?}/2
+= 98 Good afternoon.
+vi: Chào buổi chiều/0
+ja: こんにちは{konnichiwa}/0
+= 99 Long time no see!
+vi: Lâu/0 ; lắm rồi/0 ; không gặp!/1,2
+ja: 久しぶり！{hisashiburi!}/0,1,2

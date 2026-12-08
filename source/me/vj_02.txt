@@ -1,0 +1,300 @@
+= 200 That's a good idea.
+vi: Ý kiến/1 ; hay đó/0
+ja: いい{ii}/0 ; 考えだね{kangae da ne}/1
+= 201 I agree.
+vi: Tôi/0 ; đồng ý/1
+ja: 賛成{sansei}/1
+= 202 Really?
+vi: Thật à?/0
+ja: 本当？{hontō?}/0
+= 203 That's so funny.
+vi: Buồn cười/1 ; quá/0
+ja: すごく{sugoku}/0 ; 面白い{omoshiroi}/1
+= 204 I'm so happy for you.
+vi: Tôi/0 ; rất/2 ; mừng/3 ; cho bạn/1
+ja: 本当に{hontō ni}/2 ; よかったね{yokatta ne}/3,1
+= 205 Congratulations!
+vi: Chúc mừng!/0
+ja: おめでとう！{omedetō!}/0
+= 206 It's my turn.
+vi: Đến lượt/1 ; tôi/0
+ja: 私の{watashi no}/0 ; 番だ{ban da}/1
+= 207 Hurry up!
+vi: Nhanh/0 ; lên!/1
+ja: 早く！{hayaku!}/0,1
+= 208 Wait a moment.
+vi: Đợi/0 ; một chút/1
+ja: ちょっと{chotto}/1 ; 待って{matte}/0
+= 209 Slow down.
+vi: Chậm/0 ; lại/1
+ja: ゆっくり{yukkuri}/0 ; して{shite}/1
+= 210 What happened?
+vi: Có chuyện gì/0 ; vậy?/1
+ja: どうしたの？{dō shita no?}/0,1
+= 211 I got some good news today.
+vi: Hôm nay/0 ; tôi/1 ; có/2 ; một/3 ; tin vui/4
+ja: 今日{kyō}/0 ; いい知らせが{ii shirase ga}/4 ; あった{atta}/2
+= 212 What are you doing this weekend?
+vi: Cuối tuần này/1 ; bạn/0 ; làm/2 ; gì?/3
+ja: 今週末{konshūmatsu}/1 ; 何{nani}/3 ; するの？{suru no?}/2
+= 213 Are you free tomorrow?
+vi: Ngày mai/1 ; bạn/0 ; rảnh không?/2
+ja: 明日{ashita}/1 ; 空いてる？{aiteru?}/2
+= 214 Let's meet at six.
+vi: Mình/0 ; gặp nhau/2 ; lúc sáu giờ/1 ; nhé/3
+ja: 六時に{rokuji ni}/1 ; 会おう{aō}/2,3
+= 215 I'll pick you up.
+vi: Tôi/0 ; sẽ đến/1 ; đón/2 ; bạn/3
+ja: 迎えに{mukae ni}/2 ; 行くよ{iku yo}/1
+= 216 I'm on my way.
+vi: Tôi/0 ; đang đến/1 ; đây/2
+ja: 今{ima}/2 ; 向かってる{mukatteru}/1
+= 217 I'll be there in ten minutes.
+vi: Tôi/0 ; mười phút nữa/1 ; tới/2
+ja: 十分で{juppun de}/1 ; 着くよ{tsuku yo}/2
+= 218 Sorry to keep you waiting.
+vi: Xin lỗi/0 ; để bạn/1 ; đợi/2 ; lâu/3
+ja: 長く{nagaku}/3 ; 待たせて{matasete}/2,1 ; ごめん{gomen}/0
+= 219 Let's go home.
+vi: Mình/0 ; về nhà/1 ; thôi/2
+ja: 帰ろう{kaerō}/1,2
+= 220 What time is it?
+vi: Bây giờ/0 ; mấy giờ rồi?/1
+ja: 今{ima}/0 ; 何時？{nanji?}/1
+= 221 It's almost dinner time.
+vi: Sắp/0 ; đến giờ/2 ; ăn tối/1
+ja: もうすぐ{mō sugu}/0 ; 晩ご飯の{bangohan no}/1 ; 時間{jikan}/2
+= 222 I'm running late.
+vi: Tôi/0 ; trễ mất rồi/1
+ja: 遅れそう{okuresō}/1
+= 223 We have plenty of time.
+vi: Mình/0 ; còn/1 ; nhiều/2 ; thời gian/3
+ja: 時間は{jikan wa}/3 ; たっぷり{tappuri}/2 ; ある{aru}/1
+= 224 I'm running a little late.
+vi: Tôi/0 ; sẽ/- ; trễ/2 ; một chút/1
+ja: ちょっと{chotto}/1 ; 遅れる{okureru}/2
+= 225 What are your plans this weekend?
+vi: Cuối tuần này/0 ; bạn/1 ; có/2 ; kế hoạch/4 ; gì?/3
+ja: 今週末{konshūmatsu}/0 ; 何か{nanika}/3 ; 予定{yotei}/4 ; ある？{aru?}/2
+= 226 I'm going to bed.
+vi: Tôi/0 ; đi/1 ; ngủ/2 ; đây/-
+ja: もう{mō}/- ; 寝るね{neru ne}/2,1
+= 227 Did you sleep well?
+vi: Bạn/0 ; ngủ/1 ; ngon không?/2
+ja: よく{yoku}/2 ; 眠れた？{nemureta?}/1
+= 228 Wake up, it's late.
+vi: Dậy/0 ; đi/0 ; muộn/2 ; rồi/1
+ja: 起きて{okite}/0 ; もう{mō}/1 ; 遅いよ{osoi yo}/2
+= 229 I'm going to take a shower.
+vi: Tôi/0 ; đi/1 ; tắm/2
+ja: シャワー{shawā}/2 ; 浴びてくる{abite kuru}/2,1
+= 230 Can I borrow a towel?
+vi: Cho tôi/0 ; mượn/1 ; một/2 ; cái khăn/3 ; được không?/0
+ja: タオル{taoru}/3 ; 借りても{karite mo}/1 ; いい？{ii?}/0
+= 231 Where do you keep the cups?
+vi: Cốc/0 ; để/1 ; ở đâu?/2
+ja: コップは{koppu wa}/0 ; どこに{doko ni}/2 ; ある？{aru?}/1
+= 232 Can I use your charger?
+vi: Cho tôi/0 ; dùng/1 ; sạc/3 ; của bạn/2 ; được không?/0
+ja: 充電器{jūdenki}/3 ; 使っても{tsukatte mo}/1 ; いい？{ii?}/0
+= 233 What's the wifi password?
+vi: Mật khẩu/1 ; wifi/0 ; là/2 ; gì?/3
+ja: Wi-Fiの{waifai no}/0 ; パスワードは{pasuwādo wa}/1 ; 何？{nani?}/3
+= 234 Turn down the TV, please.
+vi: Làm ơn/0 ; vặn nhỏ/1 ; tivi/2
+ja: テレビの{terebi no}/2 ; 音{oto}/- ; 小さくして{chiisaku shite}/1 ; ください{kudasai}/0
+= 235 I'll take out the trash.
+vi: Để/0 ; tôi/1 ; đổ/2 ; rác/3
+ja: ゴミは{gomi wa}/3 ; 私が{watashi ga}/1 ; 出すよ{dasu yo}/2,0
+= 236 Let me help you clean up.
+vi: Để/0 ; tôi/1 ; giúp/2 ; bạn/3 ; dọn dẹp/4
+ja: 片付け{katazuke}/4 ; 手伝うよ{tetsudau yo}/2,0
+= 237 I'll make the coffee.
+vi: Tôi/0 ; pha/1 ; cà phê/2 ; nhé/3
+ja: コーヒーは{kōhī wa}/2 ; 私が{watashi ga}/0 ; いれるね{ireru ne}/1,3
+= 238 We're out of milk.
+vi: Nhà/0 ; hết/1 ; sữa/2 ; rồi/3
+ja: 牛乳が{gyūnyū ga}/2 ; もうない{mō nai}/1,3
+= 239 The kids are already asleep.
+vi: Tụi nhỏ/0 ; ngủ/2 ; rồi/1
+ja: 子供たちは{kodomotachi wa}/0 ; もう{mō}/1 ; 寝てる{neteru}/2
+= 240 What should we watch tonight?
+vi: Tối nay/0 ; mình/1 ; xem/2 ; gì?/3
+ja: 今夜{kon'ya}/0 ; 何{nani}/3 ; 見る？{miru?}/2
+= 241 Pick something, I don't care.
+vi: Bạn/0 ; chọn/1 ; đi/1 ; tôi/2 ; sao cũng được/3
+ja: 選んで{erande}/1 ; 私は{watashi wa}/2 ; 何でもいい{nan demo ii}/3
+= 242 This show is so boring.
+vi: Chương trình/1 ; này/0 ; chán/3 ; quá/2
+ja: この{kono}/0 ; 番組{bangumi}/1 ; すごく{sugoku}/2 ; つまらない{tsumaranai}/3
+= 243 Turn it up, I can't hear.
+vi: Vặn to/0 ; tiếng/1 ; lên/0 ; tôi/2 ; không nghe thấy/3
+ja: 音を{oto o}/1 ; 大きくして{ōkiku shite}/0 ; 聞こえない{kikoenai}/3
+= 244 It's getting late, I'm going to bed.
+vi: Muộn/0 ; rồi/0 ; tôi/1 ; đi/2 ; ngủ/3
+ja: もう遅いから{mō osoi kara}/0 ; 寝るね{neru ne}/3,2
+= 245 Don't stay up too late.
+vi: Đừng/0 ; thức/1 ; khuya quá/2
+ja: あまり{amari}/2 ; 夜更かし{yofukashi}/1 ; しないでね{shinaide ne}/0
+= 246 Lock the door before you go to bed.
+vi: Trước khi ngủ/0 ; nhớ/1 ; khóa/2 ; cửa/3
+ja: 寝る前に{neru mae ni}/0 ; ドアの{doa no}/3 ; 鍵を{kagi o}/2 ; かけてね{kakete ne}/2,1
+= 247 It's freezing in here.
+vi: Ở đây/0 ; lạnh/2 ; quá/1 ; trời ơi/3
+ja: ここ{koko}/0 ; めちゃくちゃ{mechakucha}/1 ; 寒い{samui}/2,3
+= 248 Can you close the window?
+vi: Đóng/1 ; cửa sổ/2 ; giúp tôi/- ; được không?/0
+ja: 窓{mado}/2 ; 閉めて{shimete}/1 ; くれる？{kureru?}/0
+= 249 Where did you put my keys?
+vi: Bạn/0 ; để/1 ; chìa khóa của tôi/2 ; ở đâu?/3
+ja: 私の鍵{watashi no kagi}/2 ; どこに{doko ni}/3 ; 置いた？{oita?}/1
+= 250 I can't find my phone.
+vi: Tôi/0 ; không tìm thấy/1 ; điện thoại/2
+ja: 携帯が{keitai ga}/2 ; 見つからない{mitsukaranai}/1
+= 251 It's on the table.
+vi: Ở/0 ; trên bàn/1 ; kìa/2
+ja: テーブルの{tēburu no}/1 ; 上に{ue ni}/0 ; あるよ{aru yo}/2
+= 252 Dinner's almost ready, wash your hands.
+vi: Sắp/0 ; ăn/1 ; tối/2 ; rồi/- ; đi/3 ; rửa tay/4
+ja: もうすぐ{mō sugu}/0 ; 晩ご飯{bangohan}/2,1 ; 手を洗って{te o aratte}/4 ; きて{kite}/3
+= 253 Can you help me chop the vegetables?
+vi: Giúp tôi/1 ; thái/2 ; rau/3 ; được không?/0
+ja: 野菜{yasai}/3 ; 切るの{kiru no}/2 ; 手伝って{tetsudatte}/1 ; くれる？{kureru?}/0
+= 254 How much salt should I add?
+vi: Nên/0 ; cho/1 ; bao nhiêu/2 ; muối?/3
+ja: 塩{shio}/3 ; どのくらい{dono kurai}/2 ; 入れる？{ireru?}/1,0
+= 255 Taste this, is it good?
+vi: Nếm/0 ; thử cái này/1 ; ngon không?/2
+ja: これ{kore}/1 ; 味見して{ajimi shite}/0 ; おいしい？{oishii?}/2
+= 256 It needs a little more soy sauce.
+vi: Cần/0 ; thêm chút/1 ; nước tương/2
+ja: 醤油を{shōyu o}/2 ; もう少し{mō sukoshi}/1 ; 足さないと{tasanai to}/0
+= 257 Don't burn the rice!
+vi: Đừng/0 ; để khê/1 ; cơm!/2
+ja: ご飯を{gohan o}/2 ; 焦がさないで！{kogasanaide!}/1,0
+= 258 Who's doing the dishes tonight?
+vi: Tối nay/0 ; ai/1 ; rửa/2 ; bát?/3
+ja: 今夜{kon'ya}/0 ; 誰が{dare ga}/1 ; お皿{osara}/3 ; 洗う？{arau?}/2
+= 259 It's your turn to do the dishes.
+vi: Đến lượt bạn/0 ; rửa/1 ; bát/2 ; đó/3
+ja: お皿洗い{osara arai}/1,2 ; あなたの番だよ{anata no ban da yo}/0,3
+= 260 Did you turn off the stove?
+vi: Bạn/0 ; tắt/1 ; bếp/2 ; chưa?/3
+ja: コンロ{konro}/2 ; 消した？{keshita?}/1,3
+= 261 Can you teach me grandma's recipe?
+vi: Dạy tôi/1 ; cách nấu/2 ; món/4 ; của bà/3 ; được không?/0
+ja: おばあちゃんの{obāchan no}/3 ; 料理の{ryōri no}/4 ; 作り方{tsukurikata}/2 ; 教えて{oshiete}/1 ; くれる？{kureru?}/0
+= 262 Let's have a barbecue on Sunday.
+vi: Chủ nhật/0 ; mình/- ; cùng/1 ; nướng BBQ/2 ; đi/3
+ja: 日曜日に{nichiyōbi ni}/0 ; みんなで{minna de}/1 ; バーベキュー{bābekyū}/2 ; しよう{shiyō}/3
+= 263 Should we invite your cousins?
+vi: Có nên/0 ; mời/1 ; anh chị em họ của bạn/2 ; luôn/3 ; không?/0
+ja: いとこたちも{itokotachi mo}/2,3 ; 呼ぶ？{yobu?}/1,0
+= 264 I'll bring dessert.
+vi: Tôi/0 ; mang/1 ; đồ tráng miệng/2 ; nhé/3
+ja: デザートは{dezāto wa}/2 ; 私が{watashi ga}/0 ; 持っていくね{motte iku ne}/1,3
+= 265 The wedding is next month.
+vi: Tháng sau/0 ; cưới/1 ; rồi/2
+ja: 結婚式は{kekkonshiki wa}/1 ; 来月{raigetsu}/0 ; だよ{da yo}/2
+= 266 What should I wear to the wedding?
+vi: Đi/0 ; đám cưới/1 ; tôi/2 ; nên/3 ; mặc/4 ; gì?/5
+ja: 結婚式に{kekkonshiki ni}/1 ; 何を{nani o}/5 ; 着て{kite}/4 ; 行けば{ikeba}/0 ; いい？{ii?}/3
+= 267 Have you bought a gift yet?
+vi: Bạn/0 ; mua/1 ; quà/2 ; chưa?/3
+ja: もう{mō}/3 ; プレゼント{purezento}/2 ; 買った？{katta?}/1
+= 268 Your cousin is having a baby!
+vi: Em họ bạn/0 ; sắp/1 ; có/2 ; em bé!/3
+ja: いとこに{itoko ni}/0 ; 赤ちゃんが{akachan ga}/3 ; 生まれるよ！{umareru yo!}/1,2
+= 269 When is the baby due?
+vi: Em bé/0 ; khi nào/1 ; sinh?/2
+ja: 予定日は{yoteibi wa}/0,2 ; いつ？{itsu?}/1
+= 270 Let's all go to dim sum on Saturday.
+vi: Thứ bảy/0 ; cả nhà/1 ; đi/2 ; ăn dim sum/3 ; nhé/4
+ja: 土曜日{doyōbi}/0 ; みんなで{minna de}/1 ; 飲茶に{yamucha ni}/3 ; 行こう{ikō}/2,4
+= 271 I'll call to book a table.
+vi: Tôi/0 ; gọi/1 ; đặt/2 ; bàn/3
+ja: 電話して{denwa shite}/1 ; 席を{seki o}/3 ; 予約するね{yoyaku suru ne}/2
+= 272 Who's coming to dinner?
+vi: Ai/0 ; đến/1 ; ăn tối?/2
+ja: 晩ご飯に{bangohan ni}/2 ; 誰が{dare ga}/0 ; 来るの？{kuru no?}/1
+= 273 Your aunt is coming to visit next week.
+vi: Dì bạn/0 ; tuần sau/1 ; sẽ đến/2 ; thăm/3
+ja: 来週{raishū}/1 ; おばさんが{obasan ga}/0 ; 遊びに{asobi ni}/3 ; 来るよ{kuru yo}/2
+= 274 She's staying with us for a few days.
+vi: Dì/0 ; ở/2 ; với nhà mình/1 ; vài ngày/3
+ja: 何日か{nannichi ka}/3 ; うちに{uchi ni}/1 ; 泊まるよ{tomaru yo}/2
+= 275 Let's clean the house before she comes.
+vi: Trước khi dì đến/0 ; mình/1 ; dọn/2 ; nhà/3 ; đi/4
+ja: 来る前に{kuru mae ni}/0 ; 家を{ie o}/3 ; 掃除しよう{sōji shiyō}/2,4
+= 276 How much longer until we get there?
+vi: Còn/1 ; bao lâu/0 ; nữa/2 ; mới/3 ; tới/4 ; vậy?/-
+ja: あと{ato}/1,2 ; どのくらいで{dono kurai de}/0 ; 着く？{tsuku?}/4
+= 277 Do we need to stop for a rest?
+vi: Có cần/0 ; dừng/1 ; lại/2 ; nghỉ/3 ; chút/4 ; không?/0
+ja: ちょっと{chotto}/4 ; 止まって{tomatte}/1 ; 休む？{yasumu?}/3,0
+= 278 I'll drive, you can sleep.
+vi: Tôi/0 ; lái/1 ; bạn/2 ; cứ/3 ; ngủ đi/4
+ja: 私が{watashi ga}/0 ; 運転するから{unten suru kara}/1 ; 寝てて{netete}/4 ; いいよ{ii yo}/3
+= 279 Do you need to use the bathroom?
+vi: Bạn/0 ; có cần/1 ; đi/2 ; vệ sinh/3 ; không?/4
+ja: トイレ{toire}/3 ; 行く？{iku?}/2,1,4
+= 280 What time do we leave tomorrow?
+vi: Ngày mai/1 ; mình/0 ; mấy giờ/2 ; đi?/3
+ja: 明日{ashita}/1 ; 何時に{nanji ni}/2 ; 出る？{deru?}/3
+= 281 Do you have everything?
+vi: Đồ đạc/1 ; của bạn/0 ; đủ hết chưa?/2
+ja: 荷物{nimotsu}/1 ; 全部{zenbu}/2 ; ある？{aru?}/2
+= 282 Don't forget your phone.
+vi: Đừng/0 ; quên/1 ; mang/2 ; điện thoại/3
+ja: 携帯{keitai}/3 ; 忘れ{wasure}/1 ; ないでね{naide ne}/0
+= 283 Put on your seatbelt.
+vi: Thắt/0 ; dây an toàn/2 ; vào/1
+ja: シートベルトを{shītoberuto o}/2 ; ちゃんと{chanto}/1 ; 締めて{shimete}/0
+= 284 Is it far from here?
+vi: Từ/0 ; đây/1 ; có xa không?/2
+ja: ここから{koko kara}/0,1 ; 遠い？{tōi?}/2
+= 285 We're almost there.
+vi: Mình/0 ; sắp/1 ; tới/2 ; rồi/3
+ja: もうすぐ{mō sugu}/1 ; 着くよ{tsuku yo}/2
+= 286 Turn left here.
+vi: Ở đây/0 ; rẽ/1 ; trái/2
+ja: ここを{koko o}/0 ; 左に{hidari ni}/2 ; 曲がって{magatte}/1
+= 287 Where should we park?
+vi: Mình/0 ; nên/1 ; đỗ xe/2 ; ở đâu?/3
+ja: どこに{doko ni}/3 ; 停めれば{tomereba}/2 ; いい？{ii?}/1
+= 288 I'm a little tired.
+vi: Tôi/0 ; hơi/1 ; mệt/2
+ja: ちょっと{chotto}/1 ; 疲れた{tsukareta}/2
+= 289 Let's take a photo together.
+vi: Mình/0 ; cùng/1 ; chụp/2 ; ảnh/3 ; đi/4
+ja: 一緒に{issho ni}/1 ; 写真{shashin}/3 ; 撮ろう{torō}/2,4
+= 290 Let's leave early to avoid traffic.
+vi: Đi/0 ; sớm/1 ; để tránh/2 ; kẹt xe/3
+ja: 渋滞を{jūtai o}/3 ; 避けるために{sakeru tame ni}/2 ; 早めに{hayame ni}/1 ; 出よう{deyō}/0
+= 291 The traffic is terrible.
+vi: Kẹt xe/1 ; kinh khủng/0
+ja: すごい{sugoi}/0 ; 渋滞{jūtai}/1
+= 292 There's an accident ahead.
+vi: Phía trước/0 ; có/1 ; tai nạn/2
+ja: この先で{kono saki de}/0 ; 事故が{jiko ga}/2 ; あった{atta}/1
+= 293 We need to get gas.
+vi: Mình/0 ; cần/1 ; đổ/2 ; xăng/3
+ja: ガソリン{gasorin}/3 ; 入れないと{irenai to}/2,1
+= 294 Can you give me directions?
+vi: Chỉ/1 ; đường/2 ; cho tôi/1 ; được không?/0
+ja: 道を{michi o}/2 ; 教えて{oshiete}/1 ; もらえますか？{moraemasu ka?}/0
+= 295 Go straight, then turn right.
+vi: Đi thẳng/0 ; rồi/1 ; rẽ/2 ; phải/3
+ja: まっすぐ行って{massugu itte}/0 ; それから{sore kara}/1 ; 右に{migi ni}/3 ; 曲がって{magatte}/2
+= 296 It's across the street.
+vi: Ở/0 ; bên kia đường/1
+ja: 道の{michi no}/- ; 向かい側に{mukaigawa ni}/1 ; あるよ{aru yo}/0
+= 297 It's just around the corner.
+vi: Chỉ/0 ; ngay góc đường/1 ; thôi/-
+ja: すぐ{sugu}/0 ; そこの角を曲がったところ{soko no kado o magatta tokoro}/1
+= 298 I'm lost.
+vi: Tôi/0 ; bị lạc/1
+ja: 道に迷った{michi ni mayotta}/1
+= 299 Can you send me the address?
+vi: Gửi/1 ; địa chỉ/2 ; cho tôi/3 ; được không?/0
+ja: 住所{jūsho}/2 ; 送って{okutte}/1,3 ; くれる？{kureru?}/0

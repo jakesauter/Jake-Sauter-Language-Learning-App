@@ -17,7 +17,9 @@ start = html.index("const PHRASES = ") + len("const PHRASES = ")
 phrases, _ = json.JSONDecoder().raw_decode(html[start:])
 
 TOKEN_LINES, FULL_LINES = ("pt", "fa", "la", "he", "tr"), ("fw", "eg", "ms")
-NEEDS_TRANSLIT = ("fa", "la", "he")
+NEEDS_TRANSLIT = ("fa", "la", "he", "ja")
+# vj_*.txt files hold only Vietnamese and Japanese
+VJ_LINES = ("vi", "ja")
 errors = warnings = 0
 
 
@@ -30,7 +32,10 @@ def problem(kind, where, text):
     print(f"{kind.upper():7} {where}: {text}")
 
 
+seen_vj = set()
 for path in files:
+    vj = path.split("/")[-1].startswith("vj")
+    tok_lines, full_lines = (VJ_LINES, ()) if vj else (TOKEN_LINES, FULL_LINES)
     blocks, current = [], None
     for number, line in enumerate(open(path, encoding="utf-8"), 1):
         line = line.rstrip("\n")
@@ -46,13 +51,15 @@ for path in files:
             problem("error", where, f"sentence {block['head']!r} doesn't match the phrase list")
             continue
         chunks = len(phrases[int(key)]["gloss"])
-        for tag in TOKEN_LINES + FULL_LINES:
+        if vj:
+            seen_vj.add(int(key))
+        for tag in tok_lines + full_lines:
             if tag not in block["lines"]:
                 problem("error", where, f"missing {tag}: line")
-        for tag in FULL_LINES:
+        for tag in full_lines:
             if tag in block["lines"] and " || " not in block["lines"][tag]:
                 problem("error", where, f"{tag}: needs 'sentence || transliteration'")
-        for tag in TOKEN_LINES:
+        for tag in tok_lines:
             if tag not in block["lines"]:
                 continue
             covered = set()
@@ -74,5 +81,9 @@ for path in files:
             if missing:
                 problem("warning", where, f"{tag}: no token points at English chunk(s) {missing}")
 
+if not sys.argv[2:]:
+    gap = [i for i in range(len(phrases)) if i not in seen_vj]
+    if gap:
+        problem("warning", "vj", f"{len(gap)} sentence(s) without Vietnamese/Japanese, first {gap[:5]}")
 print(f"{len(files)} file(s): {errors} error(s), {warnings} warning(s)")
 sys.exit(1 if errors else 0)

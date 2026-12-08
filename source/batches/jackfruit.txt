@@ -1,0 +1,65 @@
+@ Jackfruit Auntie | My motorbike's turn signals don't work.
+g: my motorbike / turn signals / broken
+y: 我架電單車/ngo5 gaa3 din6 daan1 ce1/0 ; 啲方向燈/di1 fong1 hoeng3 dang1/1 ; 壞咗/waai6 zo2/2
+m: 我摩托车的/wǒ mó tuō chē de/0 ; 转向灯/zhuǎn xiàng dēng/1 ; 坏了/huài le/2
+t: 我架摩托车/ŋɔi33 ga33 mɔ55 hɔk55 tsia335/0 ; 个灯/gɔi33 aŋ335/1 ; 坏/vai32/2
+s: Las direccionales/1 ; de mi moto/0 ; no funcionan./2
+f: Les clignotants/1 ; de ma moto/0 ; ne marchent pas./2
+d: Die Blinker/1 ; an meinem Motorrad/0 ; gehen nicht./2
+n: From a reel where a traveler takes his motorbike to a repair shop in Vietnam and the owner keeps feeding him jackfruit. There's no Chinese in it, so these cards put the lines into Cantonese and Mandarin.
+nt: 摩托车 mɔ55 hɔk55 tsia335, 灯 aŋ335 "light" and 坏 vai32 "broken" are in Stephen Li's dictionary.
+
+@ Jackfruit Auntie | Can I get an oil change here?
+g: here / can or not / change oil
+y: 呢度/ni1 dou6/0 ; 可唔可以/ho2 m4 ho2 ji5/1 ; 換油/wun6 jau4/2
+m: 这里/zhè lǐ/0 ; 可不可以/kě bu kě yǐ/1 ; 换机油/huàn jī yóu/2
+t: 该埞/kɔi21 tiaŋ215/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1 ; 换油/vɔn32 yiu22/2
+s: ¿Aquí/0 ; me pueden/1 ; cambiar el aceite?/2
+f: Ici,/0 ; vous pouvez/1 ; faire la vidange ?/2
+d: Kann ich hier/0,1 ; einen Ölwechsel machen lassen?/2
+n: 換油 "change oil" works for engines; Mandarin adds 机 "machine" to say engine oil.
+nt: 该埞 kɔi21 tiaŋ215 "here", 可以 hɔ55 yi21, 换 vɔn32 and 油 yiu22 are in Stephen Li's dictionary.
+
+@ Jackfruit Auntie | Do you have a girlfriend?
+g: you / have or not / girlfriend
+y: 你/nei5/0 ; 有冇/jau5 mou5/1 ; 女朋友/neoi5 pang4 jau5/2
+m: 你/nǐ/0 ; 有没有/yǒu méi yǒu/1 ; 女朋友/nǚ péng you/2
+t: 你/ni33/0 ; 有冇/yiu33 mɔu55/1 ; 女朋友/nui55 paŋ22 yiu21/2
+s: ¿Tienes/0,1 ; novia?/2
+f: Tu as/0,1 ; une copine ?/2
+d: Hast du/0,1 ; eine Freundin?/2
+n: The shop owner's first question while he waited. Aunties ask this everywhere in Asia.
+nt: 有冇 yiu33 mɔu55 and 女朋友 nui55 paŋ22 yiu21 are in Stephen Li's dictionary.
+
+@ Jackfruit Auntie | Not yet.
+g: not yet
+y: 未呀/mei6 aa3/0
+m: 还没有/hái méi yǒu/0
+t: 未曾/miaŋ21/0
+s: Todavía no./0
+f: Pas encore./0
+d: Noch nicht./0
+n: 未 mei6 is Cantonese "not yet"; Mandarin says 还没 hái méi.
+nt: 未曾 miaŋ21 "not yet" is in Stephen Li's dictionary; Taishanese runs the two syllables together.
+
+@ Jackfruit Auntie | How long have you been selling jackfruit?
+g: you / sell jackfruit / for how long
+y: 你/nei5/0 ; 賣菠蘿蜜/maai6 bo1 lo4 mat6/1 ; 賣咗幾耐/maai6 zo2 gei2 noi6/2
+m: 你/nǐ/0 ; 卖菠萝蜜/mài bō luó mì/1 ; 卖了多久/mài le duō jiǔ/2
+t: 你/ni33/0 ; 卖菠萝蜜/mai32 bɔ33 lɔ22 mat32/1? ; 卖几久/mai32 gi55 giu55/2
+s: ¿Cuánto tiempo/2 ; llevas/0 ; vendiendo yaca?/1
+f: Depuis combien de temps/2 ; tu vends/0 ; du jacquier ?/1
+d: Wie lange/2 ; verkaufst du/0 ; schon Jackfrucht?/1
+n: Her answer: 20 years. Chinese repeats the verb before a duration: "sell jackfruit, sell for how long".
+nt: 卖 mai32 "sell" and 几久 gi55 giu55 "how long" are in Stephen Li's dictionary; 菠萝蜜 is not confirmed.
+
+@ Jackfruit Auntie | Wow, you look so young!
+g: wow / you / look / so young
+y: 嘩/waa3/0 ; 你/nei5/1 ; 睇落/tai2 lok6/2 ; 好後生/hou2 hau6 saang1/3
+m: 哇/wa/0 ; 你/nǐ/1 ; 看起来/kàn qǐ lái/2 ; 好年轻/hǎo nián qīng/3
+t: 哇/va33/0? ; 你/ni33/1 ; 睇落/hai55 lɔk32/2? ; 好后生/hɔu55 həu22 baŋ215/3
+s: ¡Guau,/0 ; te ves/1,2 ; muy joven!/3
+f: Waouh,/0 ; tu as l'air/1,2 ; si jeune !/3
+d: Wow,/0 ; du siehst/1,2 ; so jung aus!/3
+n: She said it when he told her he was 26; her son is 20. 後生 hau6 saang1 is Cantonese "young"; Mandarin says 年轻.
+nt: 后生 həu22 baŋ215 "young" and 睇 hai55 are in Stephen Li's dictionary; 睇落 "looks" is not confirmed.

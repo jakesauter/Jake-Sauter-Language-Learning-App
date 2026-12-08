@@ -1,0 +1,207 @@
+= 981 Thank you!
+pt: Obrigado!/0
+fa: مرسی!{mersi!}/0
+fw: مرسی! || mersi!
+la: شكراً!{shukran!}/0
+eg: شكراً! || shukran!
+ms: شكراً! || shukran!
+he: תודה!{toda!}/0
+tr: Teşekkürler!/0
+= 982 I'm so grateful.
+pt: Sou muito grato./0,1
+fa: خیلی ممنونم.{kheyli mamnunam.}/0,1
+fw: خیلی ممنونم. || kheyli mamnunam.
+la: كتير ممنون.{ktīr mamnūn.}/0,1
+eg: أنا ممتن جداً. || ana mumtann giddan.
+ms: أنا ممتن جداً. || anā mumtann jiddan.
+he: אני כל כך אסיר תודה.{ani kol kakh asir toda.}/0,1
+tr: Çok minnettarım./0,1
+= 983 I can't believe my eyes!
+pt: Não acredito no que estou vendo!/0,1
+fa: باورم نمی‌شه!{bāvaram nemishe!}/0,1
+fw: باورم نمی‌شه! || bāvaram nemishe!
+la: مش مصدق عيوني!{mish mṣadde' 'yūni!}/0,1
+eg: مش مصدق عينيا! || mish miṣadda' 'enayya!
+ms: لا أصدق عينيّ! || lā uṣaddiqu 'aynayya!
+he: אני לא מאמין למראה עיניי!{ani lo ma'amin lemar'e einai!}/0,1
+tr: Gözlerime inanamıyorum!/0,1
+= 984 This road isn't easy to ride.
+pt: Essa estrada não é muito fácil./0,1,2
+fa: این جاده خیلی راحت نیست.{in jādde kheyli rāhat nist.}/0,1,2
+fw: این جاده خیلی راحت نیست. || in jādde kheyli rāhat nist.
+la: هالطريق مش كتير سهلة.{haṭ-ṭarī' mish ktīr sahle.}/0,1,2
+eg: الطريق ده مش سهل أوي. || iṭ-ṭarī' da mish sahl awi.
+ms: هذا الطريق ليس سهلاً. || hādhā ṭ-ṭarīq laysa sahlan.
+he: הדרך הזאת לא כל כך קלה.{haderekh hazot lo kol kakh kala.}/0,1,2
+tr: Bu yol pek kolay değil./0,1,2
+= 985 You came from over there, right?
+pt: Você veio de lá, né?/0,2,1,3
+fa: از اون طرف اومدی، آره؟{az un taraf umadi, āre?}/1,0,2,3
+fw: از اون طرف اومدی، آره؟ || az un taraf umadi, āre?
+la: إجيت من هونيك، صح؟{jīt men hōnīk, ṣaḥḥ?}/0,2,1,3
+eg: إنت جاي من هناك، صح؟ || inta gayy min hināk, ṣaḥḥ?
+ms: أتيت من هناك، أليس كذلك؟ || atayta min hunāk, alaysa kadhālik?
+he: באת משם, נכון?{bata misham, nakhon?}/0,2,1,3
+tr: Oradan geldin, değil mi?/1,0,2,3
+= 986 It's all downhill from here.
+pt: Daqui pra frente é tudo descida./0,1,2,3
+fa: از اینجا به بعد همه‌ش سرازیریه.{az injā be ba'd hamash sarāziriye.}/0,1,2,3
+fw: از اینجا به بعد همه‌ش سرازیریه. || az injā be ba'd hamash sarāziriye.
+la: من هون وطالع كلو نزلة.{men hōn w ṭāle' kello nazle.}/0,1,2,3
+eg: من هنا كله نزلة. || min hina kullu nazla.
+ms: من هنا كله منحدر. || min hunā kulluhu munḥadar.
+he: מכאן הכול ירידה.{mikan hakol yerida.}/0,1,2,3
+tr: Buradan sonrası hep yokuş aşağı./0,1,2,3
+= 987 Where are you going?
+pt: Aonde você vai?/2,0,1
+fa: کجا می‌ری؟{kojā miri?}/2,0,1
+fw: کجا می‌ری؟ || kojā miri?
+la: لوين رايح؟{la-wēn rāyeḥ?}/2,0,1
+eg: رايح فين؟ || rāyiḥ fēn?
+ms: إلى أين أنت ذاهب؟ || ilā ayna anta dhāhib?
+he: לאן אתה נוסע?{le'an ata nose'a?}/2,0,1
+tr: Nereye gidiyorsun?/2,0,1
+= 988 Put your bike on my truck.
+pt: Coloca sua bike na minha caminhonete./1,0,2
+fa: دوچرخه‌ت رو بذار رو ماشینم.{docharkhat ro bezār ru māshinam.}/0,1,2
+fw: دوچرخه‌ت رو بذار رو ماشینم. || docharkhat ro bezār ru māshinam.
+la: حط بسكليتك عسيارتي.{ḥuṭṭ bisiklētak 'a-sayyārti.}/1,0,2
+eg: حط العجلة بتاعتك على عربيتي. || ḥuṭṭ il-'agala btā'tak 'ala 'arabiyyiti.
+ms: ضع دراجتك على شاحنتي. || ḍa' darrājataka 'alā shāḥinatī.
+he: שים את האופניים שלך על הטנדר שלי.{sim et ha'ofanayim shelkha al hatender sheli.}/1,0,2
+tr: Bisikletini kamyonetime koy./0,2,1
+= 989 Do you take protein powder?
+pt: Você toma proteína em pó?/0,1,2
+fa: پودر پروتئین می‌خوری؟{pudr-e prote'in mikhori?}/2,0,1
+fw: پودر پروتئین می‌خوری؟ || pudr-e prote'in mikhori?
+la: بتاخد بروتين باودر؟{btākhod protīn pawder?}/0,1,2
+eg: بتاخد بروتين؟ || bitākhud protīn?
+ms: هل تتناول مسحوق البروتين؟ || hal tatanāwalu masḥūq al-brūtīn?
+he: אתה לוקח אבקת חלבון?{ata loke'ach avkat chelbon?}/0,1,2
+tr: Protein tozu kullanıyor musun?/2,0,1
+= 990 Don't just say "white powder"!
+pt: Não diz só "pó branco"!/0,1,2
+fa: فقط نگو «پودر سفید»!{faqat nagu "pudr-e sefid"!}/0,1,2
+fw: فقط نگو «پودر سفید»! || faqat nagu "pudr-e sefid"!
+la: لا تقول بس «بودرة بيضا»!{la t'ūl bass "budra bēḍa"!}/0,1,2
+eg: ما تقولش «بودرة بيضا» بس! || ma t'ulsh "budra bēḍa" bass!
+ms: لا تقل «مسحوق أبيض» فقط! || lā taqul "masḥūq abyaḍ" faqaṭ!
+he: אל תגיד רק "אבקה לבנה"!{al tagid rak "avka levana"!}/0,1,2
+tr: Sadece "beyaz toz" deme!/2,1,0
+= 991 It's protein powder!
+pt: É proteína em pó!/0,1
+fa: پودر پروتئینه!{pudr-e prote'ine!}/1,0
+fw: پودر پروتئینه! || pudr-e prote'ine!
+la: هاد بروتين!{hāda protīn!}/0,1
+eg: ده بروتين! || da protīn!
+ms: إنه مسحوق بروتين! || innahu masḥūq brūtīn!
+he: זאת אבקת חלבון!{zot avkat chelbon!}/0,1
+tr: Protein tozu bu!/1,0
+= 992 Do you have lamb skewers?
+pt: Vocês têm espetinho de cordeiro?/0,1,2
+fa: سیخ گوشت بره دارین؟{sikh-e gusht-e barre dārin?}/2,0,1
+fw: سیخ گوشت بره دارین؟ || sikh-e gusht-e barre dārin?
+la: عندكن شقف لحمة غنم؟{'endkon sha'af laḥmet ghanam?}/0,1,2
+eg: عندكم كباب ضاني؟ || 'andukum kabāb ḍāni?
+ms: هل لديكم أسياخ لحم ضأن؟ || hal ladaykum asyākh laḥm ḍa'n?
+he: יש לכם שיפודי כבש?{yesh lakhem shipudei keves?}/1,0,2
+tr: Kuzu şişiniz var mı?/2,0,1
+= 993 What's the minimum order?
+pt: Qual é o pedido mínimo?/3,0,1,2
+fa: حداقل چند تا باید سفارش داد؟{hadde-aqal chand tā bāyad sefāresh dād?}/0,3,1,2
+fw: حداقل چند تا باید سفارش داد؟ || hadde-aqal chand tā bāyad sefāresh dād?
+la: قديش لازم نطلب عالأقل؟{'addēsh lāzem noṭlob 'al-a'all?}/3,1,2,0
+eg: لازم نطلب كام على الأقل؟ || lāzim noṭlub kām 'ala l-a'all?
+ms: ما هو الحد الأدنى للطلب؟ || mā huwa l-ḥadd al-adnā liṭ-ṭalab?
+he: מה ההזמנה המינימלית?{ma hahazmana haminimalit?}/3,0,1,2
+tr: En az kaç tane sipariş etmek lazım?/0,3,2,1
+= 994 One order of lamb skewers first.
+pt: Primeiro, uma porção de espetinho de cordeiro./0,1,2,3
+fa: اول یه پرس سیخ بره.{avval ye pors sikh-e barre.}/0,1,2,3
+fw: اول یه پرس سیخ بره. || avval ye pors sikh-e barre.
+la: أول شي صحن شقف غنم.{awwal shi ṣaḥn sha'af ghanam.}/0,1,2,3
+eg: الأول طلب كباب ضاني. || il-awwil ṭalab kabāb ḍāni.
+ms: أولاً، طلب واحد من أسياخ الضأن. || awwalan, ṭalab wāḥid min asyākh aḍ-ḍa'n.
+he: קודם מנה אחת של שיפודי כבש.{kodem mana achat shel shipudei keves.}/0,1,2,3
+tr: Önce bir porsiyon kuzu şiş./0,1,2,3
+= 995 Which country are you from?
+pt: De que país vocês são?/2,3,0,1
+fa: اهل کدوم کشورین؟{ahl-e kodum keshvarin?}/3,2,0,1
+fw: اهل کدوم کشورین؟ || ahl-e kodum keshvarin?
+la: من أي بلد إنتو؟{men ayy balad intu?}/2,3,0,1
+eg: إنتو منين؟ || intu minēn?
+ms: من أي بلد أنتم؟ || min ayyi baladin antum?
+he: מאיזו מדינה אתם?{me'eizo medina atem?}/2,3,0,1
+tr: Hangi ülkedensiniz?/2,3,0,1
+= 996 Guess!
+pt: Adivinha!/0,1
+fa: حدس بزن!{hads bezan!}/0,1
+fw: حدس بزن! || hads bezan!
+la: حزّر!{ḥazzer!}/0,1
+eg: خمّن! || khammin!
+ms: خمّن! || khammin!
+he: נחש!{nachesh!}/0,1
+tr: Tahmin et!/0,1
+= 997 Lots of people think we look Russian.
+pt: Muita gente acha que a gente parece russo./0,1,2,3,4
+fa: خیلی‌ها فکر می‌کنن شبیه روس‌هاییم.{kheyli-hā fekr mikonan shabih-e rus-hāyim.}/0,1,3,4,2
+fw: خیلی‌ها فکر می‌کنن شبیه روس‌هاییم. || kheyli-hā fekr mikonan shabih-e rus-hāyim.
+la: ناس كتير بيفكرونا روس.{nās ktīr bifakkrūna rūs.}/0,1,2,4
+eg: ناس كتير فاكرينا روس. || nās ktīr fakrīna rūs.
+ms: كثير من الناس يظنون أننا نشبه الروس. || kathīr min an-nās yaẓunnūna annanā nushbih ar-rūs.
+he: הרבה אנשים חושבים שאנחנו נראים רוסים.{harbe anashim choshvim she'anachnu nir'im rusim.}/0,1,2,3,4
+tr: Birçok kişi Rus'a benzediğimizi düşünüyor./0,4,3,2,1
+= 998 My motorbike's turn signals don't work.
+pt: O pisca da minha moto não funciona./1,0,2
+fa: راهنمای موتورم کار نمی‌کنه.{rāhnamā-ye motoram kār nemikone.}/1,0,2
+fw: راهنمای موتورم کار نمی‌کنه. || rāhnamā-ye motoram kār nemikone.
+la: غمازات الموتور تبعي ما عم يشتغلو.{ghammāzāt il-motōr taba'i ma 'am yeshteghlu.}/1,0,2
+eg: إشارات الموتوسيكل بتاعي مش شغالة. || ishārāt il-motosikl btā'i mish shaghghāla.
+ms: إشارات دراجتي النارية لا تعمل. || ishārāt darrājatī n-nāriyya lā ta'mal.
+he: הפנסים של האופנוע שלי לא עובדים.{hapanasim shel ha'ofano'a sheli lo ovdim.}/1,0,2
+tr: Motosikletimin sinyalleri çalışmıyor./0,1,2
+= 999 Can I get an oil change here?
+pt: Dá pra trocar o óleo aqui?/1,2,0
+fa: اینجا روغن عوض می‌کنین؟{injā roghan avaz mikonin?}/0,2,1
+fw: اینجا روغن عوض می‌کنین؟ || injā roghan avaz mikonin?
+la: فيكن تغيرولي زيت هون؟{fīkon tghayyrūli zēt hōn?}/1,2,0
+eg: ممكن أغير الزيت هنا؟ || mumkin aghayyar iz-zēt hina?
+ms: هل يمكنني تغيير الزيت هنا؟ || hal yumkinunī taghyīr az-zayt hunā?
+he: אפשר להחליף פה שמן?{efshar lehachlif po shemen?}/1,0,2
+tr: Burada yağ değişimi yapabilir miyim?/0,2,1
+= 1000 Do you have a girlfriend?
+pt: Você tem namorada?/0,1,2
+fa: دوست‌دختر داری؟{dust-dokhtar dāri?}/2,0,1
+fw: دوست‌دختر داری؟ || dust-dokhtar dāri?
+la: عندك حبيبة؟{'endak ḥabībe?}/0,1,2
+eg: عندك صاحبة؟ || 'andak ṣaḥba?
+ms: هل لديك حبيبة؟ || hal ladayka ḥabība?
+he: יש לך חברה?{yesh lekha chavera?}/1,0,2
+tr: Kız arkadaşın var mı?/2,0,1
+= 1001 Not yet.
+pt: Ainda não./0
+fa: هنوز نه.{hanuz na.}/0
+fw: هنوز نه. || hanuz na.
+la: لسّا.{lessa.}/0
+eg: لسّه. || lissa.
+ms: ليس بعد. || laysa ba'd.
+he: עוד לא.{od lo.}/0
+tr: Henüz değil./0
+= 1002 How long have you been selling jackfruit?
+pt: Há quanto tempo você vende jaca?/2,0,1
+fa: چند وقته جک‌فروت می‌فروشی؟{chand vaqte jakfrut miforushi?}/2,1,0
+fw: چند وقته جک‌فروت می‌فروشی؟ || chand vaqte jakfrut miforushi?
+la: من قديش عم تبيعي جاك فروت؟{men 'addēsh 'am tbī'i jāk frūt?}/2,0,1
+eg: بقالك قد إيه بتبيعي جاك فروت؟ || ba'ālik 'add ēh bitbī'i jāk frūt?
+ms: منذ متى تبيعين الجاك فروت؟ || mundhu matā tabī'īna l-jāk frūt?
+he: כמה זמן את מוכרת ג'קפרוט?{kama zman at mokheret jekfrut?}/2,0,1
+tr: Ne zamandır jackfruit satıyorsun?/2,1,0
+= 1003 Wow, you look so young!
+pt: Nossa, você parece tão jovem!/0,1,2,3
+fa: وای، چقدر جوون به نظر میای!{vāy, cheqadr javun be nazar miyāy!}/0,3,2,1
+fw: وای، چقدر جوون به نظر میای! || vāy, cheqadr javun be nazar miyāy!
+la: واو، شكلك كتير صغير!{wāw, shaklak ktīr zghīr!}/0,2,1,3
+eg: واو، شكلك صغير أوي! || wāw, shaklak ṣughayyar awi!
+ms: واو، تبدو شاباً جداً! || wāw, tabdū shābban jiddan!
+he: וואו, אתה נראה כל כך צעיר!{wow, ata nir'e kol kakh tsa'ir!}/0,1,2,3
+tr: Vay, çok genç görünüyorsun!/0,3,2,1

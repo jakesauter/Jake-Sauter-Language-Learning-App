@@ -1,0 +1,54 @@
+@ Bike Ride in Gansu | This road isn't easy to ride.
+g: this road / not very / easy to travel
+y: 呢條路/ni1 tiu4 lou6/0 ; 唔係幾/m4 hai6 gei2/1 ; 好行/hou2 haang4/2
+m: 这条路/zhè tiáo lù/0 ; 不太/bú tài/1 ; 好走/hǎo zǒu/2
+t: 该条路/kɔi21 hiau22 lu32/0? ; 唔系几/m22 hai32 gi55/1 ; 好行/hɔu55 haŋ22/2
+s: Este camino/0 ; no es muy/1 ; fácil./2
+f: Cette route/0 ; n'est pas très/1 ; facile./2
+d: Diese Straße/0 ; ist nicht so/1 ; leicht zu fahren./2
+n: From a reel where a cyclist on a bike trip in Gansu meets a local teacher. 好行 "good to walk" means a road is easy to get along; Mandarin says 好走.
+nt: 路 lu32, 唔 m22, 系 hai32, 几 gi55, 好 hɔu55 and 行 haŋ22 are in Stephen Li's dictionary; 条 is not confirmed.
+
+@ Bike Ride in Gansu | You came from over there, right?
+g: you / from over there / came / right?
+y: 你/nei5/0 ; 由嗰邊/jau4 go2 bin1/1 ; 過嚟/gwo3 lai4/2 ; 係咪/hai6 mai6/3
+m: 你/nǐ/0 ; 从那边/cóng nà biān/1 ; 过来的/guò lái de/2 ; 是不是/shì bu shì/3
+t: 你/ni33/0 ; 由咛侧/yiu22 nein21 sak55/1? ; 过来/gɔ33 lɔi22/2 ; 系唔系/hai32 m22 hai32/3
+s: Vienes/0,2 ; de allá,/1 ; ¿verdad?/3
+f: Tu viens/0,2 ; de là-bas,/1 ; c'est ça ?/3
+d: Du kommst/0,2 ; von dort,/1 ; oder?/3
+n: Ending with 係咪 / 是不是 "is it or not" turns a statement into a check: "…, right?"
+nt: 咛侧 nein21 sak55 "that side", 过 gɔ33 and 来 lɔi22 are in Stephen Li's dictionary; 由 "from" is not confirmed.
+
+@ Bike Ride in Gansu | It's all downhill from here.
+g: below / all / is / downhill
+y: 下面/haa6 min6/0 ; 全部/cyun4 bou6/1 ; 係/hai6/2 ; 落斜/lok6 ce3/3
+m: 下面/xià miàn/0 ; 全部/quán bù/1 ; 是/shì/2 ; 下坡/xià pō/3
+t: 下面/ha32 min32/0? ; 全部/tun22 bu32/1 ; 系/hai32/2 ; 落斜/lɔk32 tia33/3?
+s: De aquí en adelante/0 ; todo/1 ; es/2 ; cuesta abajo./3
+f: À partir d'ici,/0 ; tout/1 ; est/2 ; en descente./3
+d: Ab hier/0 ; geht es/2 ; nur/1 ; bergab./3
+n: The teacher was warning him the road ahead drops steeply. Cantonese "go down the slope" is 落斜 lok6 ce3; Mandarin is 下坡 xià pō.
+nt: 全部 tun22 bu32, 系 hai32 and 斜 tia33 "inclined" are in Stephen Li's dictionary; 下面 and 落斜 as a phrase are not confirmed.
+
+@ Bike Ride in Gansu | Where are you going?
+g: you / go / where
+y: 你/nei5/0 ; 去/heoi3/1 ; 邊度呀/bin1 dou6 aa3/2
+m: 你/nǐ/0 ; 要去/yào qù/1 ; 哪里/nǎ lǐ/2
+t: 你/ni33/0 ; 去/hui33/1 ; 边埞/bein33 tiaŋ215/2?
+s: ¿A dónde/2 ; vas?/0,1
+f: Tu vas/0,1 ; où ?/2
+d: Wohin/2 ; fährst du?/0,1
+n: The most useful question on a road trip. 邊度 bin1 dou6 / 哪里 nǎ lǐ = "where".
+nt: 去 hui33 is in Stephen Li's dictionary; 边埞 "where" is not confirmed.
+
+@ Bike Ride in Gansu | Put your bike on my truck.
+g: your bike / put / on my truck
+y: 將你架單車/zoeng1 nei5 gaa3 daan1 ce1/0 ; 放/fong3/1 ; 上我架車/soeng5 ngo5 gaa3 ce1/2
+m: 把你的自行车/bǎ nǐ de zì xíng chē/0 ; 放/fàng/1 ; 我车上/wǒ chē shàng/2
+t: 你架单车/ni33 ga33 an33 tsia335/0 ; 放/fɔŋ33/1 ; 上我架车/siaŋ33 ŋɔi33 ga33 tsia33/2
+s: Pon tu bici/0,1 ; en mi camioneta./2
+f: Mets ton vélo/0,1 ; sur mon camion./2
+d: Stell dein Rad/0,1 ; auf meinen Wagen./2
+n: The teacher offered to drive him past the dangerous part. 將 zoeng1 / 把 bǎ moves the object before the verb: "take your bike, put it…".
+nt: 单车 an33 tsia335 "bicycle", 放 fɔŋ33, 上 siaŋ33 and 车 tsia33 are in Stephen Li's dictionary.

@@ -1,0 +1,300 @@
+= 100 You look great.
+vi: Trông/1 ; bạn/0 ; đẹp quá/2
+ja: 元気そう{genki sō}/1,2 ; だね{da ne}/-
+= 101 You haven't changed at all.
+vi: Bạn/0 ; không thay đổi/2 ; chút nào/1
+ja: 全然{zenzen}/1 ; 変わってないね{kawatte nai ne}/2
+= 102 Have you lost weight?
+vi: Bạn/0 ; gầy đi/1 ; à?/2
+ja: 痩せた{yaseta}/1 ; ？{?}/2
+= 103 I like your haircut.
+vi: Tóc/1 ; của bạn/0 ; đẹp/3 ; lắm/2
+ja: その髪型{sono kamigata}/0,1 ; すごく{sugoku}/2 ; いいね{ii ne}/3
+= 104 That shirt looks nice on you.
+vi: Bạn/0 ; mặc/1 ; cái áo đó/2 ; đẹp lắm/3
+ja: そのシャツ{sono shatsu}/2 ; よく似合ってる{yoku niatteru}/1,3
+= 105 What is your name?
+vi: Bạn/0 ; tên/3 ; là gì?/1,2
+ja: お名前は{onamae wa}/3 ; 何ですか？{nan desu ka?}/1,2
+= 106 How old is he?
+vi: Anh ấy/0 ; bao nhiêu/1 ; tuổi?/2
+ja: 彼は{kare wa}/0 ; 何歳？{nansai?}/1,2
+= 107 How is everyone doing?
+vi: Mọi người/0 ; thế nào?/1
+ja: みんな{minna}/0 ; 元気？{genki?}/1
+= 108 How is your mom?
+vi: Mẹ/1 ; bạn/0 ; khỏe không?/2
+ja: お母さんは{okāsan wa}/0,1 ; 元気？{genki?}/2
+= 109 Say hi to your parents for me.
+vi: Cho tôi/0 ; gửi lời chào/1 ; bố mẹ/3 ; bạn nhé/2
+ja: ご両親に{goryōshin ni}/2,3 ; よろしく{yoroshiku}/1 ; 伝えて{tsutaete}/0
+= 110 When is your birthday?
+vi: Sinh nhật/2 ; bạn/0 ; khi nào?/1
+ja: 誕生日は{tanjōbi wa}/2 ; いつ？{itsu?}/1
+= 111 How old are your kids now?
+vi: Các con/1 ; của bạn/0 ; giờ/2 ; mấy tuổi rồi?/3
+ja: お子さんは{okosan wa}/0,1 ; 今{ima}/2 ; 何歳？{nansai?}/3
+= 112 Your kids are so cute.
+vi: Con/1 ; của bạn/0 ; dễ thương/3 ; quá/2
+ja: お子さん{okosan}/0,1 ; すごく{sugoku}/2 ; かわいいね{kawaii ne}/3
+= 113 They have grown so much.
+vi: Tụi nhỏ/0 ; lớn/1 ; nhiều quá/2
+ja: すごく{sugoku}/2 ; 大きくなったね{ōkiku natta ne}/0,1
+= 114 Does your brother still live nearby?
+vi: Anh/1 ; của bạn/0 ; vẫn/2 ; sống/3 ; gần đây không?/4
+ja: お兄さんは{onīsan wa}/0,1 ; まだ{mada}/2 ; 近くに{chikaku ni}/4 ; 住んでる？{sunderu?}/3
+= 115 Are you married?
+vi: Bạn/0 ; lập gia đình/1 ; chưa?/2
+ja: 結婚してる？{kekkon shiteru?}/1,2
+= 116 How did you two meet?
+vi: Hai người/0 ; quen nhau/2 ; thế nào?/1
+ja: 二人は{futari wa}/0 ; どうやって{dō yatte}/1 ; 出会ったの？{deatta no?}/2
+= 117 We've been together for two years.
+vi: Chúng tôi/0 ; bên nhau/1 ; hai năm rồi/2
+ja: 付き合って{tsukiatte}/1 ; 二年に{ninen ni}/2 ; なる{naru}/-
+= 118 Where did you grow up?
+vi: Bạn/0 ; lớn lên/2 ; ở đâu?/1
+ja: どこで{doko de}/1 ; 育ったの？{sodatta no?}/2
+= 119 Where are you from?
+vi: Bạn/0 ; là/1 ; người/3 ; ở đâu?/2
+ja: どこの{doko no}/2 ; 出身ですか？{shusshin desu ka?}/1,3
+= 120 How long have you lived here?
+vi: Bạn/0 ; sống/2 ; ở đây/1 ; bao lâu rồi?/3
+ja: ここに{koko ni}/1 ; どのくらい{dono kurai}/3 ; 住んでるの？{sunderu no?}/2
+= 121 Do you have any brothers or sisters?
+vi: Bạn/0 ; có/1 ; anh chị em/2 ; không?/1
+ja: 兄弟は{kyōdai wa}/2 ; いる？{iru?}/1
+= 122 How many people are in your family?
+vi: Gia đình/1 ; bạn/0 ; có/2 ; mấy/3 ; người?/4
+ja: 何人{nannin}/3,4 ; 家族ですか？{kazoku desu ka?}/0,1,2
+= 123 Please sit down.
+vi: Mời/0 ; ngồi/1
+ja: どうぞ{dōzo}/0 ; 座ってください{suwatte kudasai}/1
+= 124 Make yourself at home.
+vi: Cứ/- ; tự nhiên/0 ; như/0 ; ở nhà/2 ; mình/1 ; nhé/3
+ja: 自分の家だと{jibun no ie da to}/1,2,0 ; 思って{omotte}/0 ; くつろいでね{kutsuroide ne}/3
+= 125 Your home is beautiful.
+vi: Nhà/1 ; bạn/0 ; đẹp/3 ; quá/2
+ja: 素敵な{suteki na}/3 ; お家ですね{ouchi desu ne}/0,1
+= 126 Happy birthday!
+vi: Chúc mừng/1 ; sinh nhật!/0
+ja: お誕生日{otanjōbi}/0 ; おめでとう！{omedetō!}/1
+= 127 Happy New Year!
+vi: Chúc mừng/1 ; năm mới!/0
+ja: 明けまして{akemashite}/0 ; おめでとう！{omedetō!}/1
+= 128 I miss you all.
+vi: Tôi/0 ; nhớ/2 ; mọi người/3 ; lắm/1
+ja: みんなに{minna ni}/3 ; すごく{sugoku}/1 ; 会いたい{aitai}/2
+= 129 Thank you for the gift.
+vi: Cảm ơn/0 ; bạn/1 ; vì món quà/2
+ja: プレゼント{purezento}/2 ; ありがとう{arigatō}/0,1
+= 130 Sorry, I'm late.
+vi: Xin lỗi/0 ; tôi/1 ; đến muộn/2
+ja: 遅れて{okurete}/2 ; ごめん{gomen}/0
+= 131 Have you eaten yet?
+vi: Bạn/0 ; ăn/1 ; cơm/2 ; chưa?/3
+ja: もう{mō}/3 ; ご飯{gohan}/2 ; 食べた？{tabeta?}/1
+= 132 This is really delicious!
+vi: Món này/0 ; ngon/2 ; thật đấy!/1
+ja: これ{kore}/0 ; 本当に{hontō ni}/1 ; おいしい！{oishii!}/2
+= 133 I'm full, thank you.
+vi: Tôi/0 ; no/2 ; rồi/1 ; cảm ơn/3
+ja: もう{mō}/1 ; お腹いっぱい{onaka ippai}/2 ; ありがとう{arigatō}/3
+= 134 Please pass me the soy sauce.
+vi: Làm ơn/0 ; đưa/1 ; cho tôi/2 ; nước tương/3
+ja: 醤油{shōyu}/3 ; 取って{totte}/1,2 ; ください{kudasai}/0
+= 135 Everyone, let's eat!
+vi: Mọi người/0 ; ăn/2 ; thôi!/1
+ja: みんな{minna}/0 ; 食べよう！{tabeyō!}/2,1
+= 136 Would you like more tea?
+vi: Bạn/- ; uống thêm/1 ; trà/2 ; không?/0
+ja: お茶{ocha}/2 ; もっと{motto}/1 ; いかが？{ikaga?}/0
+= 137 Are you hungry?
+vi: Bạn/0 ; đói/1 ; không?/1
+ja: お腹{onaka}/- ; すいた？{suita?}/1
+= 138 What would you like to eat?
+vi: Bạn/0 ; muốn/1 ; ăn/2 ; gì?/3
+ja: 何{nani}/3 ; 食べ{tabe}/2 ; たい？{tai?}/1
+= 139 Do you like spicy food?
+vi: Bạn/0 ; thích/1 ; ăn/2 ; cay/3 ; không?/1
+ja: 辛いもの{karai mono}/3 ; 好き？{suki?}/1,2
+= 140 I can't eat spicy food.
+vi: Tôi/0 ; không ăn được/1 ; cay/2
+ja: 辛いものは{karai mono wa}/2 ; 食べられない{taberarenai}/1
+= 141 Can I have some more rice?
+vi: Cho tôi/0 ; thêm/1 ; chút/2 ; cơm/3 ; được không?/0
+ja: ご飯{gohan}/3 ; もう少し{mō sukoshi}/2 ; おかわり{okawari}/1 ; いい？{ii?}/0
+= 142 Let me wash the dishes.
+vi: Để/0 ; tôi/1 ; rửa/2 ; bát/3
+ja: お皿は{osara wa}/3 ; 私が{watashi ga}/1 ; 洗うよ{arau yo}/2,0
+= 143 Who cooked this?
+vi: Món này/0 ; là/1 ; ai/2 ; nấu/3 ; vậy?/4
+ja: これ{kore}/0 ; 誰が{dare ga}/2 ; 作ったの？{tsukutta no?}/3
+= 144 This soup is very good.
+vi: Canh/1 ; này/0 ; ngon/3 ; lắm/2
+ja: この{kono}/0 ; スープ{sūpu}/1 ; すごく{sugoku}/2 ; おいしい{oishii}/3
+= 145 Can you teach me how to make this?
+vi: Bạn/0 ; có thể/1 ; dạy/2 ; tôi/3 ; cách/4 ; làm/5 ; món này/6 ; không?/1
+ja: これの{kore no}/6 ; 作り方{tsukurikata}/4,5 ; 教えて{oshiete}/2 ; くれる？{kureru?}/1,3
+= 146 Let's go out for dim sum.
+vi: Mình/0 ; đi/1 ; ăn dim sum/2 ; đi/3
+ja: 飲茶に{yamucha ni}/2 ; 行こう{ikō}/1,3
+= 147 I'll pay the bill.
+vi: Để/0 ; tôi/1 ; trả tiền/2
+ja: 私が{watashi ga}/1 ; 払うよ{harau yo}/2,0
+= 148 Dinner is ready!
+vi: Ăn/0 ; cơm tối/1 ; thôi!/2
+ja: 晩ご飯{bangohan}/1 ; できたよ！{dekita yo!}/0,2
+= 149 Come eat!
+vi: Ra/0 ; ăn/1 ; cơm đi!/2
+ja: ご飯だよ{gohan da yo}/1 ; 来て！{kite!}/0
+= 150 Wash your hands before eating.
+vi: Rửa tay/2 ; trước/1 ; khi ăn/0
+ja: 食べる{taberu}/0 ; 前に{mae ni}/1 ; 手を洗って{te o aratte}/2
+= 151 Grab some chopsticks.
+vi: Lấy/0 ; một đôi/1 ; đũa/2
+ja: お箸{ohashi}/2 ; 取って{totte}/0
+= 152 Pass me a bowl, please.
+vi: Làm ơn/0 ; đưa/1 ; cho tôi/4 ; một/2 ; cái bát/3
+ja: お椀{owan}/3 ; 一つ{hitotsu}/2 ; 取って{totte}/1,4 ; ください{kudasai}/0
+= 153 Eat more vegetables.
+vi: Ăn/0 ; thêm/1 ; rau/2
+ja: 野菜を{yasai o}/2 ; もっと{motto}/1 ; 食べて{tabete}/0
+= 154 Try some of this.
+vi: Thử/0 ; một chút/1 ; cái này/2
+ja: これ{kore}/2 ; ちょっと{chotto}/1 ; 食べてみて{tabete mite}/0
+= 155 Is there any more soup?
+vi: Còn/0 ; canh/2 ; không?/1
+ja: スープ{sūpu}/2 ; まだ{mada}/0 ; ある？{aru?}/1
+= 156 I'm still hungry.
+vi: Tôi/0 ; vẫn/1 ; đói/2
+ja: まだ{mada}/1 ; お腹すいてる{onaka suiteru}/2
+= 157 I've had enough, thank you.
+vi: Tôi/0 ; ăn đủ rồi/1 ; cảm ơn/2
+ja: もう十分{mō jūbun}/1 ; ありがとう{arigatō}/2
+= 158 This is too salty.
+vi: Món này/0 ; mặn/2 ; quá/1
+ja: これ{kore}/0 ; しょっぱすぎる{shoppasugiru}/2,1
+= 159 It's a little bland.
+vi: Hơi/0 ; nhạt/1
+ja: ちょっと{chotto}/0 ; 味が薄い{aji ga usui}/1
+= 160 This is so fresh.
+vi: Cái này/0 ; tươi/2 ; quá/1
+ja: これ{kore}/0 ; すごく{sugoku}/1 ; 新鮮{shinsen}/2
+= 161 Is this spicy?
+vi: Cái này/0 ; cay không?/1
+ja: これ{kore}/0 ; 辛い？{karai?}/1
+= 162 What's in this dish?
+vi: Món này/0,1 ; có/2 ; gì?/3
+ja: この料理{kono ryōri}/0,1 ; 何が{nani ga}/3 ; 入ってる？{haitteru?}/2
+= 163 I've never tried this before.
+vi: Tôi/0 ; chưa bao giờ/1 ; ăn thử/2 ; món này/3
+ja: これは{kore wa}/3 ; 食べたこと{tabeta koto}/2 ; ない{nai}/1
+= 164 I love your cooking.
+vi: Bạn/0 ; nấu ăn/1 ; ngon/3 ; lắm/2
+ja: あなたの{anata no}/0 ; 料理{ryōri}/1 ; 大好き{daisuki}/2,3
+= 165 Who wants the last piece?
+vi: Ai/0 ; muốn/1 ; miếng/3 ; cuối cùng?/2
+ja: 最後の{saigo no}/2 ; 一個{ikko}/3 ; 誰が{dare ga}/0 ; 食べる？{taberu?}/1
+= 166 Save some for later.
+vi: Để dành/0 ; một ít/1 ; ăn sau/2,3
+ja: 少し{sukoshi}/1 ; 後で{ato de}/2 ; 食べる分{taberu bun}/3 ; 取っておいて{totte oite}/0
+= 167 Put the leftovers in the fridge.
+vi: Cho/0 ; đồ ăn thừa/1 ; vào/2 ; tủ lạnh/3
+ja: 残り物を{nokorimono o}/1 ; 冷蔵庫に{reizōko ni}/3 ; 入れて{irete}/2
+= 168 Let's order takeout tonight.
+vi: Tối nay/0 ; gọi/1 ; đồ ăn mang về/2 ; đi/3
+ja: 今夜は{kon'ya wa}/0 ; 出前を{demae o}/2 ; 頼もう{tanomō}/1,3
+= 169 What do you want for dinner?
+vi: Bữa tối/1 ; bạn/0 ; muốn ăn/2 ; gì?/3
+ja: 晩ご飯{bangohan}/1 ; 何{nani}/3 ; 食べたい？{tabetai?}/2
+= 170 Let's eat out tonight.
+vi: Tối nay/0 ; đi/1 ; ăn ngoài/2 ; đi/3
+ja: 今夜は{kon'ya wa}/0 ; 外で{soto de}/1 ; 食べよう{tabeyō}/2,3
+= 171 I'll make breakfast.
+vi: Để/0 ; tôi/1 ; làm/2 ; bữa sáng/3
+ja: 朝ご飯{asagohan}/3 ; 私が{watashi ga}/1 ; 作るね{tsukuru ne}/2,0
+= 172 Do you want some coffee?
+vi: Bạn/0 ; uống/2 ; cà phê/3 ; không?/1
+ja: コーヒー{kōhī}/3 ; 飲む？{nomu?}/2,1
+= 173 I'm going to make some tea.
+vi: Tôi/0 ; đi/1 ; pha/2 ; trà/3
+ja: お茶{ocha}/3 ; いれて{irete}/2 ; くるね{kuru ne}/1
+= 174 Do you want hot or cold water?
+vi: Bạn/0 ; muốn/1 ; nước nóng/2 ; hay/3 ; nước lạnh?/4
+ja: お湯{oyu}/2 ; と{to}/3 ; 冷たい水{tsumetai mizu}/4 ; どっちがいい？{dotchi ga ii?}/1
+= 175 Cheers!
+vi: Dô!/0
+ja: 乾杯！{kanpai!}/0
+= 176 Let's go grocery shopping.
+vi: Mình/0 ; đi/1 ; chợ/2 ; đi/3
+ja: 買い物に{kaimono ni}/2 ; 行こう{ikō}/1,3
+= 177 We're out of rice.
+vi: Hết/0 ; gạo/1 ; rồi/-
+ja: お米が{okome ga}/1 ; 切れた{kireta}/0
+= 178 The food is getting cold.
+vi: Đồ ăn/0 ; nguội/1 ; rồi/2
+ja: ご飯が{gohan ga}/0 ; 冷めちゃう{samechau}/1,2
+= 179 Can you heat this up?
+vi: Bạn/- ; hâm nóng/1 ; cái này/2 ; được không?/0
+ja: これ{kore}/2 ; 温めて{atatamete}/1 ; くれる？{kureru?}/0
+= 180 Be careful, it's hot.
+vi: Cẩn thận/0 ; nóng/2 ; lắm/1
+ja: 気をつけて{ki o tsukete}/0 ; 熱いよ{atsui yo}/2,1
+= 181 Do you want rice or noodles?
+vi: Bạn/0 ; muốn/1 ; cơm/2 ; hay/3 ; mì?/4
+ja: ご飯{gohan}/2 ; と{to}/3 ; 麺{men}/4 ; どっちがいい？{dotchi ga ii?}/1
+= 182 I don't eat pork.
+vi: Tôi/0 ; không/1 ; ăn/2 ; thịt heo/3
+ja: 豚肉は{butaniku wa}/3 ; 食べ{tabe}/2 ; ません{masen}/1
+= 183 I'm allergic to peanuts.
+vi: Tôi/0 ; bị dị ứng/3 ; với/1 ; đậu phộng/2
+ja: ピーナッツ{pīnattsu}/2 ; アレルギーです{arerugī desu}/3
+= 184 I'm full, I can't eat any more.
+vi: No/0 ; rồi/0 ; không ăn/1 ; nổi nữa/2
+ja: お腹いっぱいで{onaka ippai de}/0 ; もう{mō}/2 ; 食べられない{taberarenai}/1
+= 185 Who wants dessert?
+vi: Ai/0 ; muốn/1 ; ăn tráng miệng?/2
+ja: デザート{dezāto}/2 ; 欲しい人？{hoshii hito?}/1,0
+= 186 This fruit is very sweet.
+vi: Trái cây/1 ; này/0 ; ngọt/3 ; lắm/2
+ja: この{kono}/0 ; 果物{kudamono}/1 ; すごく{sugoku}/2 ; 甘い{amai}/3
+= 187 Let's eat dumplings.
+vi: Mình/0 ; ăn/1 ; sủi cảo/2 ; đi/3
+ja: 餃子{gyōza}/2 ; 食べよう{tabeyō}/1,3
+= 188 How do you make this sauce?
+vi: Nước sốt/1 ; này/0 ; làm/3 ; thế nào?/2
+ja: この{kono}/0 ; ソース{sōsu}/1 ; どうやって{dō yatte}/2 ; 作るの？{tsukuru no?}/3
+= 189 Can I have the recipe?
+vi: Bạn/- ; dạy/1 ; tôi/2 ; cách làm/3 ; được không?/0
+ja: 作り方{tsukurikata}/3 ; 教えて{oshiete}/1 ; くれる？{kureru?}/0,2
+= 190 It smells so good.
+vi: Thơm/0 ; quá/1
+ja: すごく{sugoku}/- ; いい匂い{ii nioi}/0,1
+= 191 Let's set the table.
+vi: Mình/0 ; dọn/1 ; bàn/2 ; đi/3
+ja: テーブルの{tēburu no}/2 ; 準備しよう{junbi shiyō}/1,3
+= 192 Sit next to me.
+vi: Ngồi/0 ; cạnh/1 ; tôi/2
+ja: 隣に{tonari ni}/1 ; 座って{suwatte}/0
+= 193 Is this seat taken?
+vi: Chỗ/1 ; này/0 ; có/2 ; ai/3 ; ngồi chưa?/2
+ja: この席{kono seki}/0,1 ; 空いてますか？{aitemasu ka?}/2,3
+= 194 I'm so full I can't move.
+vi: Tôi/0 ; no/1 ; quá/1 ; không nhúc nhích nổi/2
+ja: お腹いっぱいで{onaka ippai de}/1 ; 動けない{ugokenai}/2
+= 195 Let's go for a walk after dinner.
+vi: Ăn xong/0 ; đi/1 ; dạo/2 ; đi/3
+ja: 食べた後{tabeta ato}/0 ; 散歩に{sanpo ni}/2 ; 行こう{ikō}/1,3
+= 196 I miss home cooking.
+vi: Tôi/0 ; nhớ/1 ; cơm nhà/2,3
+ja: 家庭料理が{katei ryōri ga}/2,3 ; 恋しい{koishii}/1
+= 197 Mom's cooking is the best.
+vi: Mẹ/0 ; nấu/1 ; ăn/2 ; ngon/4 ; nhất/3
+ja: お母さんの{okāsan no}/0 ; 料理が{ryōri ga}/1,2 ; 一番{ichiban}/3 ; おいしい{oishii}/4
+= 198 Don't worry about it.
+vi: Không cần/0 ; lo/1 ; đâu/2
+ja: 気にしないで{ki ni shinaide}/0,1
+= 199 It's no problem.
+vi: Không/0 ; sao đâu/1
+ja: 大丈夫{daijōbu}/0,1 ; だよ{da yo}/-

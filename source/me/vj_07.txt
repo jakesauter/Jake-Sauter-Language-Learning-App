@@ -1,0 +1,300 @@
+= 700 Our lives are destined to be full of ups and downs.
+vi: Đời/1 ; ta/0 ; đã định/2 ; đầy thăng trầm/3
+ja: 僕らの{bokura no}/0 ; 人生は{jinsei wa}/1 ; 浮き沈みばかりの{ukishizumi bakari no}/3 ; 運命{unmei}/2
+= 701 We came crying; we must walk on smiling.
+vi: Khóc/0 ; mà đến/1 ; phải/2 ; cười/3 ; mà đi/4
+ja: 泣いて{naite}/0 ; 生まれてきた{umarete kita}/1 ; 笑って{waratte}/3 ; 歩いて行こう{aruite ikō}/4,2
+= 702 Oh friends, let's always remember this together.
+vi: Bạn bè ơi/0 ; hãy/1 ; cùng/2 ; ghi nhớ/3
+ja: 友よ{tomo yo}/0 ; ともに{tomo ni}/2 ; 心に刻もう{kokoro ni kizamō}/3,1
+= 703 Our brotherhood will last a lifetime.
+vi: Tình anh em/2 ; ta/0 ; trọn đời/1 ; dài lâu/3
+ja: 僕らの{bokura no}/0 ; 友情は{yūjō wa}/2 ; 一生{isshō}/1 ; 続く{tsuzuku}/3
+= 704 I love you.
+vi: Anh/0 ; yêu/1 ; em/2
+ja: 愛してる{aishiteru}/1
+= 705 May your grand plans come true!
+vi: Mọi kế hoạch lớn/2 ; được/0 ; thành công!/1
+ja: 大志が{taishi ga}/2 ; 大いに{ōi ni}/0 ; 実りますように！{minorimasu yō ni!}/1
+= 706 Singing karaoke in the villa.
+vi: Hát karaoke/3 ; trong/2 ; biệt thự/1
+ja: 別荘で{bessō de}/1,0,2 ; カラオケ{karaoke}/3
+= 707 There's a silver arowana in the pond.
+vi: Trong/1 ; ao/0 ; có/2 ; cá rồng bạc/3
+ja: 池には{ike ni wa}/0,1 ; シルバーアロワナが{shirubā arowana ga}/3 ; いる{iru}/2
+= 708 Even Guan Gong nods: you've got real skill.
+vi: Quan Công/0 ; cũng/1 ; gật đầu/2 ; có bản lĩnh thật/3
+ja: 関羽も{Kan'u mo}/0,1 ; うなずく{unazuku}/2 ; 本物の腕前{honmono no udemae}/3
+= 709 Good luck won't always be on your side.
+vi: Vận may/0 ; không thể/1 ; mãi/2 ; mỉm cười với bạn/3
+ja: 幸運は{kōun wa}/0 ; いつまでも{itsumade mo}/2 ; 味方してくれない{mikata shite kurenai}/3,1
+= 710 If you're going to play, play big.
+vi: Đã chơi/0 ; thì phải/1 ; chơi/2 ; lớn/3
+ja: やるなら{yaru nara}/0 ; 大きく{ōkiku}/3 ; やれ{yare}/2,1
+= 711 I hug the cat.
+vi: Tôi/0 ; ôm/1 ; con mèo/2
+ja: 猫を{neko o}/2 ; 抱きしめる{dakishimeru}/1
+= 712 I kiss the cat.
+vi: Tôi/0 ; hôn/1 ; con mèo/2
+ja: 猫に{neko ni}/2 ; キスする{kisu suru}/1
+= 713 I pet the cat.
+vi: Tôi/0 ; vuốt ve/1 ; con mèo/2
+ja: 猫を{neko o}/2 ; なでる{naderu}/1
+= 714 I pat the cat.
+vi: Tôi/0 ; vỗ nhẹ/1 ; con mèo/2
+ja: 猫を{neko o}/2 ; ぽんぽんする{ponpon suru}/1
+= 715 I play with my cat.
+vi: Tôi/0 ; chơi với/1 ; con mèo của tôi/2
+ja: 猫と{neko to}/2 ; 遊ぶ{asobu}/1
+= 716 I feed the cat.
+vi: Tôi/0 ; cho/1 ; mèo/2 ; ăn/1
+ja: 猫に{neko ni}/2 ; ご飯をあげる{gohan o ageru}/1
+= 717 usually
+vi: thường thường/0
+ja: 普段{fudan}/0
+= 718 to study
+vi: học/0
+ja: 勉強する{benkyō suru}/0
+= 719 never
+vi: chưa bao giờ/0
+ja: 一度も{ichido mo}/0
+= 720 actually
+vi: thật ra/0
+ja: 実は{jitsu wa}/0
+= 721 often
+vi: thường xuyên/0
+ja: よく{yoku}/0
+= 722 Where is it?
+vi: Ở/0 ; đâu?/1
+ja: どこ{doko}/1 ; にある？{ni aru?}/0
+= 723 I don't know.
+vi: Không/0 ; biết/1
+ja: わから{wakara}/1 ; ない{nai}/0
+= 724 How do we get there?
+vi: Đi/1 ; thế nào?/0
+ja: どうやって{dō yatte}/0 ; 行くの？{iku no?}/1
+= 725 I don't know the way.
+vi: Tôi/0 ; không/1 ; biết đường/2
+ja: 道が{michi ga}/2 ; わから{wakara}/2 ; ない{nai}/1
+= 726 What should we do?
+vi: Làm/1 ; sao/0 ; đây?/1
+ja: どうしよう？{dō shiyō?}/0,1
+= 727 I'm lost.
+vi: Tôi/0 ; lạc đường/1
+ja: 道に迷った{michi ni mayotta}/1
+= 728 want / don't want
+vi: muốn/0 ; không muốn/1
+ja: ほしい{hoshii}/0 ; ほしくない{hoshikunai}/1
+= 729 good / not good
+vi: tốt/0 ; không tốt/1
+ja: いい{ii}/0 ; よくない{yokunai}/1
+= 730 it is / it isn't
+vi: phải/0 ; không phải/1
+ja: そうだ{sō da}/0 ; 違う{chigau}/1
+= 731 know / don't know
+vi: biết/0 ; không biết/1
+ja: 知ってる{shitteru}/0 ; 知らない{shiranai}/1
+= 732 can / can't
+vi: được/0 ; không được/1
+ja: できる{dekiru}/0 ; できない{dekinai}/1
+= 733 Who did this?
+vi: Ai/0 ; làm/1 ; vậy?/-
+ja: 誰が{dare ga}/0 ; やったの？{yatta no?}/1
+= 734 Did you do this?
+vi: Cái này/0 ; con/1 ; làm/2 ; à?/-
+ja: これ{kore}/0 ; あなたが{anata ga}/1 ; やったの？{yatta no?}/2
+= 735 Was it you who did this?
+vi: Có phải/0 ; con/1 ; làm/2 ; không?/0
+ja: やったのは{yatta no wa}/2 ; あなた{anata}/1 ; でしょ？{desho?}/0
+= 736 Don't do it again!
+vi: Đừng/0 ; làm/2 ; nữa!/1
+ja: 二度と{nido to}/1 ; しないで！{shinaide!}/2,0
+= 737 Don't pretend to be asleep!
+vi: Đừng/0 ; giả vờ/1 ; ngủ!/2
+ja: 寝たふり{neta furi}/2,1 ; しないで！{shinaide!}/0
+= 738 I
+vi: tôi/0
+ja: 私{watashi}/0
+= 739 you
+vi: bạn/0
+ja: あなた{anata}/0
+= 740 we
+vi: chúng tôi/0
+ja: 私たち{watashitachi}/0
+= 741 he
+vi: anh ấy/0
+ja: 彼{kare}/0
+= 742 she
+vi: cô ấy/0
+ja: 彼女{kanojo}/0
+= 743 they (all men)
+vi: họ/0
+ja: 彼ら{karera}/0
+= 744 they (all women)
+vi: họ/0
+ja: 彼女たち{kanojotachi}/0
+= 745 it
+vi: nó/0
+ja: それ{sore}/0
+= 746 It's a dog.
+vi: Nó/0 ; là/1 ; một con chó/2
+ja: それは{sore wa}/0 ; 犬{inu}/2 ; です{desu}/1
+= 747 I'd like to see a Chinese medicine doctor.
+vi: Tôi/0 ; muốn/1 ; khám/2 ; thầy thuốc Đông y/3
+ja: 漢方医に{kanpōi ni}/3 ; 診てもらい{mite morai}/2 ; たいです{tai desu}/1
+= 748 What brings you in?
+vi: Bạn/- ; có/0 ; vấn đề gì/1 ; cần khám?/2
+ja: 今日は{kyō wa}/- ; どうされましたか？{dō saremashita ka?}/0,1,2
+= 749 Am I going to die?
+vi: Tôi/0 ; có/1 ; chết/2 ; không?/1
+ja: 私{watashi}/0 ; 死ぬんですか？{shinu n desu ka?}/2,1
+= 750 What time do you go to sleep?
+vi: Bạn/0 ; mấy giờ/1 ; đi ngủ?/2
+ja: 何時に{nanji ni}/1 ; 寝ますか？{nemasu ka?}/2
+= 751 You should be asleep by eleven.
+vi: Bạn/0 ; nên/2 ; ngủ/3 ; lúc mười một giờ/1
+ja: 十一時には{jūichiji ni wa}/1 ; 寝た方が{neta hō ga}/3 ; いいです{ii desu}/2
+= 752 My muscles feel a bit sore.
+vi: Hơi/0 ; nhức mỏi/1
+ja: 少し{sukoshi}/0 ; 筋肉が痛い{kinniku ga itai}/1
+= 753 No need for medicine, just sleep more.
+vi: Không cần/0 ; uống thuốc/1 ; ngủ nhiều hơn/2 ; là được/3
+ja: 薬は{kusuri wa}/1 ; いりません{irimasen}/0 ; よく寝れば{yoku nereba}/2 ; 大丈夫{daijōbu}/3
+= 754 How much is the consultation?
+vi: Tiền khám/0 ; bao nhiêu?/1
+ja: 診察料は{shinsatsuryō wa}/0 ; いくらですか？{ikura desu ka?}/1
+= 755 Do you have some medicine I could try?
+vi: Có/0 ; thuốc gì/1 ; có thể/2 ; cho tôi/3 ; thử không?/4
+ja: 試せる{tameseru}/4,2 ; 薬は{kusuri wa}/1 ; ありますか？{arimasu ka?}/0
+= 756 I'm so frustrated.
+vi: Tôi/0 ; bực/2 ; quá/1
+ja: すごく{sugoku}/1 ; もどかしい{modokashii}/2
+= 757 Why do I have to think for so long?
+vi: Sao/0 ; tôi/- ; phải/1 ; nghĩ/2 ; lâu thế?/3
+ja: なんで{nande}/0 ; こんなに{konna ni}/3 ; 考えないと{kangaenai to}/2 ; いけないの？{ikenai no?}/1
+= 758 I want to understand right away.
+vi: Tôi/0 ; muốn/1 ; nghe/3 ; hiểu ngay/2,3
+ja: すぐに{sugu ni}/2 ; 聞き取れるように{kikitoreru yō ni}/3 ; なりたい{naritai}/1
+= 759 It doesn't happen in a day or two.
+vi: Không phải/0 ; một hai ngày/1 ; mà được/-
+ja: 一日や二日で{ichinichi ya futsuka de}/1 ; できることじゃない{dekiru koto ja nai}/0
+= 760 You're making progress.
+vi: Bạn/0 ; đang tiến bộ/1
+ja: 上達してるよ{jōtatsu shiteru yo}/1
+= 761 You have to trust the process.
+vi: Bạn/0 ; phải/1 ; tin vào/2 ; quá trình này/3
+ja: この過程を{kono katei o}/3 ; 信じないと{shinjinai to}/2,1
+= 762 I'm your boss.
+vi: Tôi/0 ; là/1 ; sếp/3 ; của bạn/2
+ja: 私は{watashi wa}/0 ; あなたの{anata no}/2 ; ボス{bosu}/3 ; よ{yo}/1
+= 763 The boss drinks first.
+vi: Sếp/0 ; uống/1 ; trước/2
+ja: ボスが{bosu ga}/0 ; 先に{saki ni}/2 ; 飲む{nomu}/1
+= 764 This tastes so good!
+vi: Ngon/1 ; quá!/0
+ja: すごく{sugoku}/0 ; おいしい！{oishii!}/1
+= 765 I told you it's good.
+vi: Tôi/0 ; nói rồi/1 ; ngon mà/2
+ja: おいしいって{oishii tte}/2 ; 言ったでしょ{itta desho}/1
+= 766 It's not blue, it's green.
+vi: Không phải/0 ; xanh dương/1 ; mà là/2 ; xanh lá/3
+ja: 青{ao}/1 ; じゃなくて{ja nakute}/0 ; 緑{midori}/3 ; だよ{da yo}/2
+= 767 My friend and I went out for hot pot.
+vi: Tôi/0 ; và/1 ; bạn/2 ; đi/3 ; ăn lẩu/4
+ja: 友達と{tomodachi to}/2,1 ; 火鍋を食べに{hinabe o tabe ni}/4 ; 行った{itta}/3
+= 768 This is my dipping sauce.
+vi: Đây/0 ; là/1 ; nước chấm/3 ; của tôi/2
+ja: これが{kore ga}/0 ; 私の{watashi no}/2 ; タレ{tare}/3 ; です{desu}/1
+= 769 My friend is cooking the food.
+vi: Bạn tôi/0 ; đang nấu/1
+ja: 友達が{tomodachi ga}/0 ; 具を煮てる{gu o niteru}/1
+= 770 It's so delicious!
+vi: Ngon/1 ; quá!/0
+ja: すごく{sugoku}/0 ; おいしい！{oishii!}/1
+= 771 I need to blow on it first.
+vi: Tôi/0 ; phải/1 ; thổi/2 ; trước/3
+ja: まず{mazu}/3 ; フーフーしないと{fūfū shinai to}/2,1
+= 772 We're almost done eating.
+vi: Chúng tôi/0 ; sắp/1 ; ăn xong/2
+ja: もうすぐ{mō sugu}/1 ; 食べ終わる{tabeowaru}/2
+= 773 I hope to come back next time.
+vi: Hy vọng/0 ; lần sau/1 ; lại đến/2
+ja: また{mata}/2 ; 来たいな{kitai na}/0,2
+= 774 I'm in the Korean countryside.
+vi: Tôi/0 ; đang ở/1 ; vùng quê/3 ; Hàn Quốc/2
+ja: 韓国の{Kankoku no}/2 ; 田舎に{inaka ni}/3 ; いる{iru}/1
+= 775 Let's go hiking.
+vi: Mình/0 ; đi/1 ; leo núi/2
+ja: ハイキングに{haikingu ni}/2 ; 行こう{ikō}/1
+= 776 The scenery is so beautiful.
+vi: Phong cảnh/0 ; đẹp/2 ; quá/1
+ja: 景色が{keshiki ga}/0 ; すごく{sugoku}/1 ; きれい{kirei}/2
+= 777 Take a photo of me, please.
+vi: Chụp ảnh/1 ; giúp tôi/0 ; nhé/-
+ja: 写真を{shashin o}/1 ; 撮ってください{totte kudasai}/0,1
+= 778 The air is so fresh.
+vi: Không khí/0 ; trong lành/2 ; quá/1
+ja: 空気が{kūki ga}/0 ; すごく{sugoku}/1 ; 新鮮{shinsen}/2
+= 779 What a coincidence!
+vi: Trùng hợp/1 ; quá!/0
+ja: すごい{sugoi}/0 ; 偶然！{gūzen!}/1
+= 780 Are you Chinese?
+vi: Bạn/0 ; có phải/1 ; người Trung Quốc/2 ; không?/1
+ja: 中国人{Chūgokujin}/2 ; ですか？{desu ka?}/1
+= 781 I'm Chinese too.
+vi: Tôi/0 ; cũng/1 ; là/2 ; người Trung Quốc/3
+ja: 私も{watashi mo}/0,1 ; 中国人{Chūgokujin}/3 ; です{desu}/2
+= 782 Do you like kittens?
+vi: Bạn/0 ; có thích/1 ; mèo con/2 ; không?/1
+ja: 子猫{koneko}/2 ; 好き？{suki?}/1
+= 783 I like kittens too.
+vi: Tôi/0 ; cũng/1 ; thích/2 ; mèo con/3
+ja: 私も{watashi mo}/0,1 ; 子猫{koneko}/3 ; 好き{suki}/2
+= 784 Do you like Americanos?
+vi: Bạn/0 ; có thích/1 ; uống/2 ; Americano/3 ; không?/1
+ja: アメリカーノ{amerikāno}/3 ; 好き？{suki?}/1,2
+= 785 Yes, I like it.
+vi: Có/0 ; tôi/1 ; thích/2 ; uống/3
+ja: うん{un}/0 ; 好き{suki}/2
+= 786 What do I do?!
+vi: Làm/1 ; sao/0 ; đây?!/1
+ja: どうしよう？！{dō shiyō?!}/0,1
+= 787 There's not enough time!
+vi: Không/0 ; đủ/1 ; thời gian!/2
+ja: 時間が{jikan ga}/2 ; 足りない！{tarinai!}/1,0
+= 788 There's no time!
+vi: Không có/0 ; thời gian!/1
+ja: 時間が{jikan ga}/1 ; ない！{nai!}/0
+= 789 What happened, Uncle Chan?
+vi: Chuyện gì vậy/0 ; chú Trần?/1
+ja: どうしたの{dō shita no}/0 ; 陳おじさん？{Chin ojisan?}/1
+= 790 Hurry up!
+vi: Nhanh lên!/0
+ja: 早く！{hayaku!}/0
+= 791 She got rejected.
+vi: Cô ấy/0 ; bị từ chối/1
+ja: 彼女は{kanojo wa}/0 ; 振られた{furareta}/1
+= 792 He stood me up.
+vi: Anh ta/0 ; cho tôi leo cây/1
+ja: 彼に{kare ni}/0 ; ドタキャンされた{dotakyan sareta}/1
+= 793 This job is really draining.
+vi: Công việc này/0 ; mệt mỏi thật/1
+ja: この仕事は{kono shigoto wa}/0 ; 本当にきつい{hontō ni kitsui}/1
+= 794 I can't bear to watch.
+vi: Tôi/0 ; không nỡ nhìn/1
+ja: 見て{mite}/1 ; られない{rarenai}/1
+= 795 Starting today, I'm going to lose weight.
+vi: Từ/0 ; hôm nay/1 ; tôi/3 ; bắt đầu/2 ; giảm cân/5
+ja: 今日から{kyō kara}/1,0 ; ダイエット{daietto}/5 ; 始める{hajimeru}/2,4
+= 796 I'll go running every day.
+vi: Tôi/0 ; sẽ/1 ; chạy bộ/4 ; mỗi ngày/2 ; đều đặn/3
+ja: 毎日{mainichi}/2 ; 走るのを{hashiru no o}/4 ; 続ける{tsuzukeru}/3,1
+= 797 You can do it!
+vi: Cố lên!/0
+ja: 頑張って！{ganbatte!}/0
+= 798 But I think...
+vi: Nhưng/0 ; tôi/1 ; nghĩ.../2
+ja: でも{demo}/0 ; 思うに...{omou ni...}/2
+= 799 Drinking hot milk tea in summer beats running.
+vi: Mùa hè/0 ; uống/1 ; trà sữa nóng/2 ; còn hơn/3 ; chạy bộ/4
+ja: 夏に{natsu ni}/0 ; ホットミルクティーを{hotto miruku tī o}/2 ; 飲む方が{nomu hō ga}/1,3 ; 走るより{hashiru yori}/4 ; いい{ii}/3

@@ -1,0 +1,300 @@
+= 300 Let's take the subway.
+vi: Mình/0 ; đi/1 ; tàu điện ngầm/2 ; đi/3
+ja: 地下鉄で{chikatetsu de}/2 ; 行こう{ikō}/1,3
+= 301 Where is the bus stop?
+vi: Trạm xe buýt/0 ; ở/1 ; đâu?/2
+ja: バス停は{basutei wa}/0 ; どこ{doko}/2 ; ですか？{desu ka?}/1
+= 302 I'll get a taxi.
+vi: Tôi/0 ; gọi/1 ; taxi/2
+ja: タクシーを{takushī o}/2 ; 呼ぶね{yobu ne}/1
+= 303 Traffic was terrible today.
+vi: Hôm nay/0 ; kẹt xe/1 ; tệ/3 ; lắm/2
+ja: 今日は{kyō wa}/0 ; 渋滞が{jūtai ga}/1 ; ひどかった{hidokatta}/2,3
+= 304 We are going on a cruise.
+vi: Chúng tôi/0 ; sắp/1 ; đi/2 ; du thuyền/3
+ja: クルーズに{kurūzu ni}/3 ; 行くんだ{iku n da}/1,2
+= 305 Have you ever been on a cruise?
+vi: Bạn/0 ; đã từng/1 ; đi/2 ; du thuyền/3 ; chưa?/1
+ja: クルーズに{kurūzu ni}/3 ; 行ったこと{itta koto}/2 ; ある？{aru?}/1
+= 306 I get seasick.
+vi: Tôi/0 ; bị/1 ; say sóng/2
+ja: 船酔い{funayoi}/2 ; するんだ{suru n da}/1
+= 307 The ship is huge.
+vi: Con tàu/0,1 ; to/3 ; quá/2
+ja: 船が{fune ga}/1 ; すごく{sugoku}/2 ; 大きい{ōkii}/3
+= 308 What time do we board?
+vi: Mình/0 ; mấy giờ/1 ; lên tàu?/2
+ja: 何時に{nanji ni}/1 ; 乗船する？{jōsen suru?}/2
+= 309 Let's watch the sunset from the deck.
+vi: Mình/0 ; lên boong/1 ; ngắm/2 ; hoàng hôn/3 ; đi/4
+ja: デッキから{dekki kara}/1 ; 夕日を{yūhi o}/3 ; 見よう{miyō}/2,4
+= 310 Where are you going on vacation?
+vi: Bạn/0 ; đi/1 ; nghỉ/3 ; ở đâu?/2
+ja: 休みは{yasumi wa}/3 ; どこに{doko ni}/2 ; 行くの？{iku no?}/1
+= 311 We're going to Hong Kong.
+vi: Chúng tôi/0 ; sẽ đi/1 ; Hồng Kông/2
+ja: 香港に{Honkon ni}/2 ; 行くよ{iku yo}/1
+= 312 Have you been to China?
+vi: Bạn/0 ; đã từng/1 ; đến/2 ; Trung Quốc/3 ; chưa?/1
+ja: 中国に{Chūgoku ni}/3 ; 行ったこと{itta koto}/2 ; ある？{aru?}/1
+= 313 I want to visit Taishan someday.
+vi: Tôi/0 ; muốn/2 ; một ngày nào đó/1 ; đến/3 ; Đài Sơn/4
+ja: いつか{itsuka}/1 ; 台山に{Taishan ni}/4 ; 行き{iki}/3 ; たい{tai}/2
+= 314 How long is the flight?
+vi: Bay/0 ; mất/1 ; bao lâu?/2
+ja: 飛行時間は{hikō jikan wa}/0 ; どのくらい？{dono kurai?}/2
+= 315 I need to pack my suitcase.
+vi: Tôi/0 ; cần/1 ; xếp/2 ; hành lý/3
+ja: 荷造り{nizukuri}/2,3 ; しないと{shinai to}/1
+= 316 Did you bring your passport?
+vi: Bạn/0 ; mang/1 ; hộ chiếu/2 ; chưa?/3
+ja: パスポート{pasupōto}/2 ; 持った？{motta?}/1,3
+= 317 Our flight is delayed.
+vi: Chuyến bay/1 ; của mình/0 ; bị trễ/2
+ja: 私たちの{watashitachi no}/0 ; 便が{bin ga}/1 ; 遅れてる{okureteru}/2
+= 318 The hotel is very nice.
+vi: Khách sạn/1 ; đẹp/3 ; lắm/2
+ja: ホテルが{hoteru ga}/1 ; すごく{sugoku}/2 ; いい{ii}/3
+= 319 Let's take a lot of photos.
+vi: Mình/0 ; chụp/1 ; thật nhiều/2 ; ảnh/3 ; đi/4
+ja: 写真を{shashin o}/3 ; いっぱい{ippai}/2 ; 撮ろう{torō}/1,4
+= 320 I'll send you the pictures.
+vi: Tôi/0 ; gửi/1 ; ảnh/2 ; cho bạn/3
+ja: 写真{shashin}/2 ; 送るね{okuru ne}/1,3
+= 321 How was your trip?
+vi: Chuyến đi/1 ; của bạn/0 ; thế nào?/2
+ja: 旅行は{ryokō wa}/1 ; どうだった？{dō datta?}/2
+= 322 I had a great time.
+vi: Tôi/0 ; đã/1 ; chơi rất vui/2
+ja: すごく{sugoku}/- ; 楽しかった{tanoshikatta}/1,2
+= 323 I can't wait to come back.
+vi: Tôi/0 ; nóng lòng/1 ; muốn quay lại/2
+ja: また{mata}/- ; 来るのが{kuru no ga}/2 ; 待ちきれない{machikirenai}/1
+= 324 It's so hot today.
+vi: Hôm nay/2 ; nóng/1 ; quá/0
+ja: 今日は{kyō wa}/2 ; すごく{sugoku}/0 ; 暑い{atsui}/1
+= 325 Is it going to rain tomorrow?
+vi: Ngày mai/2 ; có/0 ; mưa/1 ; không?/3
+ja: 明日{ashita}/2 ; 雨{ame}/1 ; 降るかな？{furu ka na?}/0,3
+= 326 It's very cold outside.
+vi: Bên ngoài/2 ; lạnh/1 ; lắm/0
+ja: 外は{soto wa}/2 ; すごく{sugoku}/0 ; 寒い{samui}/1
+= 327 Remember to bring a jacket.
+vi: Nhớ/0 ; mang/1 ; một/2 ; cái áo khoác/3
+ja: 上着を{uwagi o}/3 ; 忘れずに{wasurezu ni}/0 ; 持っていって{motte itte}/1
+= 328 The weather is really nice today.
+vi: Hôm nay/3 ; trời/0 ; đẹp/2 ; thật/1
+ja: 今日は{kyō wa}/3 ; 本当に{hontō ni}/1 ; いい天気{ii tenki}/0,2
+= 329 It's windy today.
+vi: Hôm nay/0 ; gió/2 ; to/1
+ja: 今日は{kyō wa}/0 ; 風が{kaze ga}/2 ; 強い{tsuyoi}/1
+= 330 It's going to be sunny tomorrow.
+vi: Ngày mai/0 ; sẽ/1 ; nắng/2
+ja: 明日は{ashita wa}/0 ; 晴れる{hareru}/2 ; って{tte}/1
+= 331 Bring an umbrella.
+vi: Mang/0 ; theo/0 ; ô/2
+ja: 傘を{kasa o}/2 ; 持っていって{motte itte}/0
+= 332 Are you cold?
+vi: Bạn/0 ; lạnh không?/1
+ja: 寒い？{samui?}/1
+= 333 Turn on the air conditioning.
+vi: Bật/0 ; máy lạnh/1 ; lên/2
+ja: エアコン{eakon}/1 ; つけて{tsukete}/0,2
+= 334 How's work been lately?
+vi: Dạo này/2 ; công việc/1 ; thế nào?/0,3
+ja: 最近{saikin}/2 ; 仕事は{shigoto wa}/1 ; どう？{dō?}/0
+= 335 Are you busy at work?
+vi: Công việc/2 ; có bận/1 ; không?/1
+ja: 仕事{shigoto}/2 ; 忙しい？{isogashii?}/1
+= 336 What do you do for work?
+vi: Bạn/1 ; làm/2 ; nghề/3 ; gì?/0
+ja: お仕事は{oshigoto wa}/3 ; 何を{nani o}/0 ; されてますか？{saretemasu ka?}/2
+= 337 I work with computers.
+vi: Tôi/0 ; làm/2 ; về máy tính/3
+ja: コンピューター{konpyūtā}/3 ; 関係の{kankei no}/2 ; 仕事です{shigoto desu}/2,4
+= 338 Don't work yourself too hard!
+vi: Đừng/0 ; làm/- ; quá sức/1,2 ; nhé!/3
+ja: 無理{muri}/1,2 ; しないでね！{shinaide ne!}/0,3
+= 339 How was your day?
+vi: Hôm nay/1 ; của bạn/0 ; thế nào?/2
+ja: 今日は{kyō wa}/1 ; どうだった？{dō datta?}/2
+= 340 When do you finish work?
+vi: Bạn/0 ; khi nào/1 ; tan làm?/2
+ja: 仕事は{shigoto wa}/2 ; 何時に{nanji ni}/1 ; 終わる？{owaru?}/2
+= 341 Do you work tomorrow?
+vi: Ngày mai/1 ; bạn/0 ; có phải/2 ; đi làm/3 ; không?/2
+ja: 明日{ashita}/1 ; 仕事{shigoto}/3 ; ある？{aru?}/2
+= 342 I'm on vacation this week.
+vi: Tuần này/1 ; tôi/0 ; nghỉ phép/2
+ja: 今週は{konshū wa}/1 ; 休みなんだ{yasumi na n da}/2
+= 343 My work is very busy.
+vi: Công việc/1 ; của tôi/0 ; bận/3 ; lắm/2
+ja: 仕事が{shigoto ga}/1 ; すごく{sugoku}/2 ; 忙しい{isogashii}/3
+= 344 How's your job going?
+vi: Công việc/1 ; của bạn/0 ; thế nào?/2
+ja: 仕事は{shigoto wa}/1 ; 順調？{junchō?}/2
+= 345 I have a meeting tomorrow.
+vi: Ngày mai/1 ; tôi/0 ; có/2 ; cuộc họp/3
+ja: 明日{ashita}/1 ; 会議が{kaigi ga}/3 ; ある{aru}/2
+= 346 I have to work late tonight.
+vi: Tối nay/1 ; tôi/0 ; phải/2 ; làm thêm giờ/3
+ja: 今夜は{kon'ya wa}/1 ; 残業{zangyō}/3 ; しなきゃ{shinakya}/2
+= 347 I work from home.
+vi: Tôi/0 ; làm việc/2 ; ở nhà/1
+ja: 在宅で{zaitaku de}/1 ; 働いてる{hataraiteru}/2
+= 348 My boss is very nice.
+vi: Sếp/1 ; của tôi/0 ; tốt/3 ; lắm/2
+ja: 上司は{jōshi wa}/1 ; すごく{sugoku}/2 ; いい人{ii hito}/3
+= 349 I got a new job.
+vi: Tôi/0 ; tìm được/1 ; việc mới/2
+ja: 新しい仕事が{atarashii shigoto ga}/2 ; 決まった{kimatta}/1
+= 350 I'm off tomorrow.
+vi: Ngày mai/1 ; tôi/0 ; được nghỉ/2
+ja: 明日は{ashita wa}/1 ; 休み{yasumi}/2
+= 351 I'm so tired after work.
+vi: Tan làm/0 ; mệt/2 ; quá/1
+ja: 仕事の後は{shigoto no ato wa}/0 ; すごく{sugoku}/1 ; 疲れる{tsukareru}/2
+= 352 I'm so tired, work was crazy.
+vi: Tôi/0 ; mệt/2 ; quá/1 ; công việc/3 ; bận điên lên/4
+ja: すごく{sugoku}/1 ; 疲れた{tsukareta}/2 ; 仕事が{shigoto ga}/3 ; めちゃくちゃ忙しくて{mechakucha isogashikute}/4
+= 353 My boss gave me a lot of work.
+vi: Sếp/0 ; giao/1 ; cho tôi/2 ; nhiều/3 ; việc/4
+ja: 上司に{jōshi ni}/0 ; 仕事を{shigoto o}/4 ; たくさん{takusan}/3 ; 頼まれた{tanomareta}/1,2
+= 354 I finally finished my project.
+vi: Cuối cùng/1 ; tôi/0 ; cũng xong/2 ; dự án/3
+ja: やっと{yatto}/1 ; プロジェクトが{purojekuto ga}/3 ; 終わった{owatta}/2
+= 355 What grade are you in?
+vi: Bạn/0 ; học/1 ; lớp mấy?/2
+ja: 何年生？{nannensei?}/2
+= 356 How was school today?
+vi: Hôm nay/0 ; ở trường/1 ; thế nào?/2
+ja: 今日{kyō}/0 ; 学校は{gakkō wa}/1 ; どうだった？{dō datta?}/2
+= 357 Do you have homework?
+vi: Bạn/0 ; có/1 ; bài tập/2 ; không?/1
+ja: 宿題{shukudai}/2 ; ある？{aru?}/1
+= 358 Did you finish your homework?
+vi: Bạn/0 ; làm xong/1 ; bài tập/2 ; chưa?/3
+ja: 宿題{shukudai}/2 ; 終わった？{owatta?}/1,3
+= 359 What's your favorite subject?
+vi: Bạn/0 ; thích/1 ; môn/3 ; nào/2 ; nhất?/1
+ja: 一番{ichiban}/1 ; 好きな{suki na}/1 ; 科目は{kamoku wa}/3 ; 何？{nani?}/2
+= 360 Do you like your teacher?
+vi: Bạn/0 ; có thích/1 ; cô giáo/3 ; của bạn/2 ; không?/1
+ja: 先生の{sensei no}/3 ; こと{koto}/- ; 好き？{suki?}/1
+= 361 When does school start?
+vi: Khi nào/0 ; khai giảng?/1
+ja: 学校は{gakkō wa}/1 ; いつから？{itsu kara?}/0
+= 362 I studied computer science in college.
+vi: Tôi/0 ; học/2 ; khoa học máy tính/3 ; ở đại học/1
+ja: 大学で{daigaku de}/1 ; コンピューターサイエンスを{konpyūtā saiensu o}/3 ; 勉強した{benkyō shita}/2
+= 363 Did you go to university?
+vi: Bạn/0 ; có/1 ; học/2 ; đại học/3 ; không?/1
+ja: 大学に{daigaku ni}/3 ; 行った？{itta?}/2,1
+= 364 What do you do for fun?
+vi: Bạn/0 ; thường/1 ; chơi/2 ; gì?/3
+ja: 普段{fudan}/1 ; 何して{nani shite}/3,2 ; 遊ぶの？{asobu no?}/2
+= 365 What are your hobbies?
+vi: Bạn/0 ; có/1 ; sở thích/3 ; gì?/2
+ja: 趣味は{shumi wa}/3 ; 何？{nani?}/2
+= 366 I like to cook.
+vi: Tôi/0 ; thích/1 ; nấu ăn/2
+ja: 料理が{ryōri ga}/2 ; 好き{suki}/1
+= 367 I like to read.
+vi: Tôi/0 ; thích/1 ; đọc sách/2
+ja: 読書が{dokusho ga}/2 ; 好き{suki}/1
+= 368 Do you like to watch movies?
+vi: Bạn/0 ; có thích/1 ; xem phim/2 ; không?/1
+ja: 映画は{eiga wa}/2 ; 好き？{suki?}/1
+= 369 Have you seen this show?
+vi: Bạn/0 ; xem/1 ; chương trình/3 ; này/2 ; chưa?/4
+ja: この{kono}/2 ; 番組{bangumi}/3 ; 見た？{mita?}/1,4
+= 370 Let's play cards.
+vi: Mình/0 ; đánh bài/1 ; đi/2
+ja: トランプ{toranpu}/1 ; しよう{shiyō}/2
+= 371 Do you want to play a game?
+vi: Bạn/0 ; muốn/1 ; chơi/2 ; trò chơi/3 ; không?/1
+ja: ゲーム{gēmu}/3 ; する？{suru?}/2,1
+= 372 I'm not very good at this.
+vi: Tôi/0 ; không/1 ; giỏi/2 ; cái này/3 ; lắm/1
+ja: これは{kore wa}/3 ; あまり{amari}/1 ; 得意じゃない{tokui ja nai}/2
+= 373 You're really good at that.
+vi: Bạn/0 ; giỏi/2 ; thật đấy/1
+ja: 本当に{hontō ni}/1 ; 上手だね{jōzu da ne}/2
+= 374 Do you play any sports?
+vi: Bạn/0 ; có/1 ; chơi/2 ; môn thể thao nào/3 ; không?/1
+ja: 何か{nanika}/3 ; スポーツ{supōtsu}/3 ; してる？{shiteru?}/2,1
+= 375 Do you want to go swimming?
+vi: Bạn/0 ; muốn/1 ; đi/2 ; bơi/3 ; không?/1
+ja: 泳ぎに{oyogi ni}/3 ; 行く？{iku?}/2,1
+= 376 Is the water cold?
+vi: Nước/2 ; lạnh/3 ; không?/0
+ja: 水{mizu}/2 ; 冷たい？{tsumetai?}/3
+= 377 I forgot to bring my swimsuit.
+vi: Tôi/0 ; quên/1 ; mang/2 ; đồ bơi/3
+ja: 水着を{mizugi o}/3 ; 持ってくるの{motte kuru no}/2 ; 忘れた{wasureta}/1
+= 378 Be careful, the water is deep.
+vi: Cẩn thận/0 ; nước/1 ; sâu/3 ; lắm/2
+ja: 気をつけて{ki o tsukete}/0 ; 水が{mizu ga}/1 ; 深いよ{fukai yo}/3
+= 379 Let's go to the beach.
+vi: Mình/0 ; đi/1 ; biển/2 ; đi/3
+ja: 海に{umi ni}/2 ; 行こう{ikō}/1,3
+= 380 Put on sunscreen.
+vi: Bôi/0 ; kem chống nắng/1
+ja: 日焼け止め{hiyakedome}/1 ; 塗って{nutte}/0
+= 381 Can you swim?
+vi: Bạn/0 ; biết/1 ; bơi/2 ; không?/1
+ja: 泳げる？{oyogeru?}/1,2
+= 382 The water is warm.
+vi: Nước/1 ; ấm/3 ; lắm/2
+ja: 水が{mizu ga}/1 ; 温かい{atatakai}/3
+= 383 I like to swim.
+vi: Tôi/0 ; thích/1 ; bơi/2
+ja: 泳ぐのが{oyogu no ga}/2 ; 好き{suki}/1
+= 384 I swim every morning.
+vi: Tôi/0 ; bơi/2 ; mỗi sáng/1
+ja: 毎朝{maiasa}/1 ; 泳いでる{oyoideru}/2
+= 385 The pool is too crowded.
+vi: Hồ bơi/1 ; đông/3 ; quá/2
+ja: プールが{pūru ga}/1 ; 混みすぎ{komisugi}/2,3
+= 386 Let's go for a swim.
+vi: Mình/0 ; đi/1 ; bơi/2 ; đi/3
+ja: 泳ぎに{oyogi ni}/2 ; 行こう{ikō}/1,3
+= 387 I go running every day.
+vi: Tôi/0 ; chạy bộ/2 ; mỗi ngày/1
+ja: 毎日{mainichi}/1 ; 走ってる{hashitteru}/2
+= 388 Let's go for a run.
+vi: Mình/0 ; đi chạy/1 ; đi/2
+ja: 走りに{hashiri ni}/1 ; 行こう{ikō}/2
+= 389 How far did you run?
+vi: Bạn/0 ; chạy/1 ; bao xa?/2
+ja: どのくらい{dono kurai}/2 ; 走った？{hashitta?}/1
+= 390 I'm training for a marathon.
+vi: Tôi/0 ; đang tập/1 ; chạy marathon/2
+ja: マラソンの{marason no}/2 ; 練習中{renshūchū}/1
+= 391 My legs are sore.
+vi: Chân/1 ; tôi/0 ; đau/3 ; nhức/2
+ja: 足が{ashi ga}/1 ; 痛い{itai}/3
+= 392 I need to drink some water.
+vi: Tôi/0 ; cần/1 ; uống/2 ; chút/3 ; nước/4
+ja: ちょっと{chotto}/3 ; 水を{mizu o}/4 ; 飲まないと{nomanai to}/2,1
+= 393 Do you want to go biking?
+vi: Bạn/0 ; muốn/1 ; đi/2 ; đạp xe/3 ; không?/1
+ja: 自転車に{jitensha ni}/3 ; 乗りに行く？{nori ni iku?}/2,1
+= 394 I ride my bike to work.
+vi: Tôi/0 ; đạp xe/1 ; đi làm/2
+ja: 自転車で{jitensha de}/1 ; 通勤してる{tsūkin shiteru}/2
+= 395 Wear your helmet.
+vi: Đội/0 ; mũ bảo hiểm/2 ; vào/1
+ja: ヘルメットを{herumetto o}/2 ; かぶって{kabutte}/0
+= 396 My bike has a flat tire.
+vi: Xe đạp/1 ; của tôi/0 ; bị/2 ; xẹp lốp/3
+ja: 自転車が{jitensha ga}/1 ; パンクした{panku shita}/3
+= 397 Let's go for a walk.
+vi: Mình/0 ; đi dạo/1 ; đi/2
+ja: 散歩に{sanpo ni}/1 ; 行こう{ikō}/2
+= 398 Let's go hiking this weekend.
+vi: Cuối tuần này/0 ; đi leo núi/1 ; đi/2
+ja: 今週末{konshūmatsu}/0 ; ハイキングに{haikingu ni}/1 ; 行こう{ikō}/2
+= 399 How much is this?
+vi: Cái này/0 ; bao nhiêu tiền?/1
+ja: これ{kore}/0 ; いくら？{ikura?}/1

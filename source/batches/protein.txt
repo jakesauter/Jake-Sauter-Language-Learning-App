@@ -1,0 +1,32 @@
+@ Protein Powder | Do you take protein powder?
+g: you / eat or not / protein powder
+y: 你/nei5/0 ; 食唔食/sik6 m4 sik6/1 ; 蛋白粉/daan6 baak6 fan2/2
+m: 你/nǐ/0 ; 吃不吃/chī bu chī/1 ; 蛋白粉/dàn bái fěn/2
+t: 你/ni33/0 ; 吃唔吃/hiak33 m22 hiak33/1 ; 蛋白粉/an32 pak21 fun55/2
+s: ¿Tomas/0,1 ; proteína en polvo?/2
+f: Tu prends/0,1 ; de la protéine en poudre ?/2
+d: Nimmst du/0,1 ; Proteinpulver?/2
+n: From a reel about a classic learner mistake. Protein powder is 蛋白粉 "egg-white powder"; Chinese "eats" it, it doesn't "drink" it.
+nt: 吃 hiak33, 蛋白 an32 pak21 "egg white" and 粉 fun55 "powder" are in Stephen Li's dictionary.
+
+@ Protein Powder | Don't just say "white powder"!
+g: don't / say / white powder
+y: 唔好/m4 hou2/0 ; 講/gong2/1 ; 「白粉」/baak6 fan2/2
+m: 别/bié/0 ; 说/shuō/1 ; "白粉"/bái fěn/2
+t: 唔好/mɔu55/0 ; 讲/gɔŋ55/1 ; 白粉/bak32 fun55/2?
+s: ¡No digas/0,1 ; "polvo blanco"!/2
+f: Ne dis pas/0,1 ; « poudre blanche » !/2
+d: Sag nicht/0,1 ; „weißes Pulver“!/2
+n: Drop the 蛋 and 白粉 "white powder" is slang for illegal drugs, so the friend in the reel was shocked.
+nt: 唔好 mɔu55, 讲 gɔŋ55 and 粉 fun55 are in Stephen Li's dictionary; 白粉 as a word is not confirmed.
+
+@ Protein Powder | It's protein powder!
+g: it's / protein powder
+y: 係/hai6/0 ; 蛋白粉呀/daan6 baak6 fan2 aa3/1
+m: 是/shì/0 ; 蛋白粉啊/dàn bái fěn a/1
+t: 系/hai32/0 ; 蛋白粉/an32 pak21 fun55/1
+s: ¡Es/0 ; proteína en polvo!/1
+f: C'est/0 ; de la protéine en poudre !/1
+d: Das ist/0 ; Proteinpulver!/1
+n: The fix: always say the full word 蛋白粉.
+nt: 系 hai32 and 蛋白粉 (蛋白 + 粉) are in Stephen Li's dictionary.

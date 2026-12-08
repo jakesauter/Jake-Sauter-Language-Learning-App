@@ -1,0 +1,300 @@
+= 800 Look at all this sweat!
+vi: Nhìn/0 ; mồ hôi/2 ; nhiều chưa!/1
+ja: 見て{mite}/0 ; この{kono}/1 ; 汗！{ase!}/2
+= 801 Can you tell the difference?
+vi: Mọi người/0 ; phân biệt được/1,2 ; không?/1
+ja: みんな{minna}/0 ; 違い{chigai}/1 ; わかる？{wakaru?}/2
+= 802 Bro, have you eaten yet?
+vi: Anh ơi/0 ; ăn/1 ; cơm/3 ; chưa?/2,4
+ja: 兄さん{niisan}/0 ; ご飯{gohan}/3 ; 食べた？{tabeta?}/1,2,4
+= 803 Bro, found a sugar mommy yet?
+vi: Anh ơi/0 ; ăn/1 ; cơm mềm/2,3 ; chưa?/4
+ja: 兄さん{niisan}/0 ; もう{mō}/4 ; ヒモに{himo ni}/1,2,3 ; なった？{natta?}/1
+= 804 So be careful, everyone.
+vi: Vậy nên/0 ; mọi người/1 ; nên/2 ; cẩn thận/3 ; chút/4
+ja: だから{dakara}/0 ; みんな{minna}/1 ; 気をつけてね{ki o tsukete ne}/3,2
+= 805 Or you might just become a soft rice king!
+vi: Không chừng/0 ; thành/1 ; vua/3 ; ăn bám/2
+ja: いつの間にか{itsu no ma ni ka}/0 ; ヒモの{himo no}/2 ; 王様に{ōsama ni}/3 ; なるかも！{naru kamo!}/1
+= 806 What is that?
+vi: Cái kia/0 ; là/1 ; gì?/2
+ja: あれは{are wa}/0 ; 何？{nani?}/2
+= 807 Let's go over and take a look.
+vi: Mình/0 ; qua đó/1 ; xem thử/2
+ja: 行って{itte}/1 ; 見てみよう{mite miyō}/2
+= 808 My shoes are wet.
+vi: Giày/1 ; tôi/0 ; ướt/2 ; rồi/3
+ja: 靴が{kutsu ga}/1 ; 濡れちゃった{nurechatta}/2,3
+= 809 There's a ladder here.
+vi: Ở đây/0 ; có/1 ; một/2 ; cái thang/3
+ja: ここに{koko ni}/0 ; はしごが{hashigo ga}/3 ; ある{aru}/1
+= 810 Let's climb up.
+vi: Mình/0 ; leo lên/1 ; đi/-
+ja: 登ろう{noborō}/1
+= 811 We need to jump across.
+vi: Mình/0 ; phải/1 ; nhảy qua/2
+ja: 飛び越えないと{tobikoenai to}/2,1
+= 812 I don't want to fall down.
+vi: Tôi/0 ; không muốn/1 ; ngã/2
+ja: 落ち{ochi}/2 ; たくない{takunai}/1
+= 813 It's so dark! The light is broken.
+vi: Tối/1 ; quá!/0 ; Đèn/2 ; hư rồi/3
+ja: 真っ暗！{makkura!}/0,1 ; 電気が{denki ga}/2 ; 壊れてる{kowareteru}/3
+= 814 I can't see anything at all.
+vi: Tôi/0 ; không thấy/3 ; gì/1 ; cả/2
+ja: 何も{nani mo}/1,2 ; 見えない{mienai}/3
+= 815 Now I can see!
+vi: Giờ/0 ; tôi/1 ; thấy/2 ; rồi!/3
+ja: 今度は{kondo wa}/0 ; 見える！{mieru!}/2,3
+= 816 But I can't see clearly.
+vi: Nhưng/0 ; tôi/1 ; nhìn không rõ/2
+ja: でも{demo}/0 ; よく見えない{yoku mienai}/2
+= 817 I caught a cold.
+vi: Tôi/0 ; bị cảm/1 ; rồi/2
+ja: 風邪を{kaze o}/1 ; ひいた{hiita}/1,2
+= 818 I'm the head chef.
+vi: Tôi/0 ; là/1 ; bếp trưởng/2
+ja: 私が{watashi ga}/0 ; 料理長{ryōrichō}/2 ; です{desu}/1
+= 819 Let's make soup.
+vi: Mình/0 ; nấu/1 ; canh/2 ; đi/-
+ja: スープを{sūpu o}/2 ; 煮込もう{nikomō}/1
+= 820 How much water?
+vi: Bao nhiêu/0 ; nước?/1
+ja: 水は{mizu wa}/1 ; どのくらい？{dono kurai?}/0
+= 821 One and a half liters of water.
+vi: Một lít rưỡi/0,1 ; nước/2
+ja: 水{mizu}/2 ; 一・五{itten go}/0 ; リットル{rittoru}/1
+= 822 The pork bones are already blanched.
+vi: Xương heo/0 ; chần/1 ; rồi/2
+ja: 豚骨は{tonkotsu wa}/0 ; もう{mō}/2 ; 下茹でした{shitayude shita}/1
+= 823 Put in the mushrooms.
+vi: Cho/0 ; nấm/1 ; vào/0
+ja: きのこを{kinoko o}/1 ; 入れて{irete}/0
+= 824 Goji berries and red dates.
+vi: Kỷ tử/0 ; và/1 ; táo đỏ/2
+ja: クコの実{kuko no mi}/0 ; と{to}/1 ; なつめ{natsume}/2
+= 825 And carrots too.
+vi: Còn có/0 ; cà rốt/1
+ja: にんじんも{ninjin mo}/1 ; ある{aru}/0
+= 826 This is called ginger.
+vi: Cái này/0 ; gọi là/1 ; gừng/2
+ja: これは{kore wa}/0 ; 生姜{shōga}/2 ; って言うの{tte iu no}/1
+= 827 This soup cured my cold.
+vi: Canh/1 ; này/0 ; chữa khỏi/2 ; cảm/4 ; cho tôi/3
+ja: この{kono}/0 ; スープで{sūpu de}/1 ; 風邪が{kaze ga}/4 ; 治った{naotta}/2
+= 828 I'm ironing three shirts.
+vi: Tôi/0 ; đang ủi/1 ; ba/2 ; cái áo/3
+ja: シャツを{shatsu o}/3 ; 三枚{sanmai}/2 ; アイロンがけしてる{airongake shiteru}/1
+= 829 I need to iron my clothes.
+vi: Tôi/0 ; cần/1 ; ủi quần áo/2
+ja: 服に{fuku ni}/2 ; アイロンを{airon o}/2 ; かけないと{kakenai to}/2,1
+= 830 It's not "pain"!
+vi: Không phải/0 ; "đau"!/1
+ja: 「痛い」{"itai"}/1 ; じゃない！{ja nai!}/0
+= 831 "Three" and "clothes" sound the same.
+vi: "Ba"/0 ; và/1 ; "áo"/2 ; phát âm/3 ; giống nhau/4
+ja: 「三」{"san"}/0 ; と{to}/1 ; 「服」は{"fuku" wa}/2 ; 発音が{hatsuon ga}/3 ; 同じ{onaji}/4
+= 832 I'm not making soup!
+vi: Tôi/0 ; không phải/1 ; nấu/2 ; canh!/3
+ja: スープを{sūpu o}/3 ; 作ってるんじゃない！{tsukutteru n ja nai!}/2,1
+= 833 This hurts my heart.
+vi: Tôi/0 ; đau lòng/2 ; quá/1
+ja: 心が{kokoro ga}/2 ; 痛い{itai}/2
+= 834 Beef noodles.
+vi: Mì/1 ; bò/0
+ja: 牛肉{gyūniku}/0 ; 麺{men}/1
+= 835 Is it spicy?
+vi: Có/0 ; cay/1 ; không?/0
+ja: 辛い？{karai?}/1,0
+= 836 A little spicy.
+vi: Hơi/0 ; cay/1
+ja: ちょっと{chotto}/0 ; 辛い{karai}/1
+= 837 Delicious!
+vi: Ngon!/0,1
+ja: おいしい！{oishii!}/0,1
+= 838 These are chopsticks.
+vi: Đây/0 ; là/1 ; đũa/2
+ja: これは{kore wa}/0 ; お箸{ohashi}/2 ; です{desu}/1
+= 839 This is seaweed.
+vi: Đây/0 ; là/1 ; rong biển/2
+ja: これは{kore wa}/0 ; 海苔{nori}/2 ; です{desu}/1
+= 840 Well done, but that's not what I mean.
+vi: Giỏi lắm/0 ; nhưng/1 ; ý tôi/2 ; không phải vậy/3
+ja: よくできました{yoku dekimashita}/0 ; でも{demo}/1 ; 言いたいのは{iitai no wa}/2 ; それじゃない{sore ja nai}/3
+= 841 You're so clever!
+vi: Bạn/0 ; thông minh/2 ; quá!/1
+ja: すごく{sugoku}/1 ; 賢いね！{kashikoi ne!}/2
+= 842 This is cucumber.
+vi: Đây/0 ; là/1 ; dưa leo/2
+ja: これは{kore wa}/0 ; きゅうり{kyūri}/2 ; です{desu}/1
+= 843 What's a wonton again?
+vi: Hoành thánh/0 ; là gì nhỉ?/1
+ja: ワンタンって{wantan tte}/0 ; 何だっけ？{nan dakke?}/1
+= 844 It's like a dumpling.
+vi: Giống/0 ; sủi cảo/1
+ja: 餃子{gyōza}/1 ; みたいなもの{mitai na mono}/0
+= 845 Iced lemon tea.
+vi: Trà chanh/1 ; đá/0
+ja: アイス{aisu}/0 ; レモンティー{remon tī}/1
+= 846 All you drink is water.
+vi: Bạn/0 ; chỉ/1 ; uống/2 ; nước/3
+ja: 水{mizu}/3 ; しか{shika}/1 ; 飲まないね{nomanai ne}/2
+= 847 Because I'm very healthy.
+vi: Vì/0 ; tôi/1 ; rất/2 ; khỏe/3
+ja: だって{datte}/0 ; すごく{sugoku}/2 ; 健康だから{kenkō da kara}/3
+= 848 Let's eat!
+vi: Ăn/0 ; cơm/1 ; thôi!/2
+ja: いただきます！{itadakimasu!}/0,1,2
+= 849 Apples or grapes?
+vi: Táo/0 ; hay/1 ; nho?/2
+ja: りんご{ringo}/0 ; と{to}/1 ; ぶどう？{budō?}/2
+= 850 A phone or a computer?
+vi: Điện thoại/0 ; hay/1 ; máy tính?/2
+ja: スマホ{sumaho}/0 ; と{to}/1 ; パソコン？{pasokon?}/2
+= 851 Blue or purple?
+vi: Xanh dương/0 ; hay/1 ; tím?/2
+ja: 青{ao}/0 ; と{to}/1 ; 紫？{murasaki?}/2
+= 852 Do you want it or not?
+vi: Muốn/0 ; hay/1 ; không muốn?/2
+ja: いる{iru}/0 ; の{no}/1 ; いらないの？{iranai no?}/2
+= 853 Do you like it or not?
+vi: Thích/0 ; hay/1 ; không thích?/2
+ja: 好き{suki}/0 ; なの{na no}/1 ; 嫌いなの？{kirai na no?}/2
+= 854 Coffee or tea?
+vi: Cà phê/0 ; hay/1 ; trà?/2
+ja: コーヒー{kōhī}/0 ; と{to}/1 ; お茶？{ocha?}/2
+= 855 Do you want coffee or tea?
+vi: Bạn/0 ; muốn/1 ; cà phê/2 ; hay/3 ; trà?/4
+ja: コーヒー{kōhī}/2 ; と{to}/3 ; お茶{ocha}/4 ; どっちがいい？{dotchi ga ii?}/1
+= 856 Coffee or tea, either is fine.
+vi: Cà phê/0 ; hay/1 ; trà/2 ; đều/3 ; được/4
+ja: コーヒー{kōhī}/0 ; でも{demo}/1 ; お茶でも{ocha demo}/2 ; どっちでもいい{dotchi demo ii}/3,4
+= 857 I can swim.
+vi: Tôi/0 ; biết/1 ; bơi/2
+ja: 泳げる{oyogeru}/2,1
+= 858 I can't swim today.
+vi: Hôm nay/1 ; tôi/0 ; không bơi được/2,3
+ja: 今日は{kyō wa}/1 ; 泳げない{oyogenai}/3,2
+= 859 Can I swim here?
+vi: Ở đây/3 ; tôi/1 ; bơi/2 ; được không?/0
+ja: ここで{koko de}/3 ; 泳いでも{oyoide mo}/2 ; いいですか？{ii desu ka?}/0
+= 860 I can speak Chinese.
+vi: Tôi/0 ; biết/1 ; nói/2 ; tiếng Trung/3
+ja: 中国語が{Chūgokugo ga}/3 ; 話せる{hanaseru}/2,1
+= 861 I can't drive.
+vi: Tôi/0 ; không biết/1 ; lái xe/2
+ja: 運転{unten}/2 ; できない{dekinai}/1
+= 862 Yes, you can.
+vi: Được chứ/0
+ja: いいですよ{ii desu yo}/0
+= 863 I get up.
+vi: Tôi/0 ; thức dậy/1
+ja: 起きる{okiru}/1
+= 864 I brush my teeth.
+vi: Tôi/0 ; đánh/1 ; răng/2
+ja: 歯を{ha o}/2 ; 磨く{migaku}/1
+= 865 I wash my face.
+vi: Tôi/0 ; rửa/1 ; mặt/2
+ja: 顔を{kao o}/2 ; 洗う{arau}/1
+= 866 I brush my hair.
+vi: Tôi/0 ; chải/1 ; tóc/2
+ja: 髪を{kami o}/2 ; とかす{tokasu}/1
+= 867 I eat breakfast.
+vi: Tôi/0 ; ăn/1 ; sáng/2
+ja: 朝ご飯を{asagohan o}/2 ; 食べる{taberu}/1
+= 868 I go to school.
+vi: Tôi/0 ; đi/1 ; học/2
+ja: 学校に{gakkō ni}/2 ; 行く{iku}/1
+= 869 I come back home.
+vi: Tôi/0 ; về/1 ; nhà/2
+ja: 家に{ie ni}/2 ; 帰る{kaeru}/1
+= 870 I take a bath.
+vi: Tôi/0 ; tắm/1
+ja: お風呂に入る{ofuro ni hairu}/1
+= 871 I have dinner.
+vi: Tôi/0 ; ăn/1 ; tối/2
+ja: 晩ご飯を{bangohan o}/2 ; 食べる{taberu}/1
+= 872 I go to bed.
+vi: Tôi/0 ; đi ngủ/1
+ja: 寝る{neru}/1
+= 873 How do you say this in Cantonese?
+vi: Cái này/1 ; tiếng Quảng Đông/2 ; nói thế nào?/0
+ja: これ{kore}/1 ; 広東語で{Kantongo de}/2 ; 何て言うの？{nante iu no?}/0
+= 874 Pressure cooker.
+vi: Nồi/1 ; áp suất/0
+ja: 圧力{atsuryoku}/0 ; 鍋{nabe}/1
+= 875 Pressure-cook this.
+vi: Hầm áp suất/0 ; cái này/1
+ja: これを{kore o}/1 ; 圧力鍋で煮る{atsuryokunabe de niru}/0
+= 876 How long?
+vi: Mất/0 ; bao lâu?/1
+ja: どのくらい{dono kurai}/1 ; かかる？{kakaru?}/0
+= 877 Half an hour.
+vi: Nửa/0 ; tiếng/1
+ja: 三十分{sanjuppun}/0,1
+= 878 I'm hungry.
+vi: Tôi/0 ; đói/1
+ja: お腹すいた{onaka suita}/1
+= 879 Say it again.
+vi: Nói/1 ; lại/0 ; một lần/2
+ja: もう一回{mō ikkai}/0,2 ; 言って{itte}/1
+= 880 Yes, good!
+vi: Đúng rồi/0 ; giỏi!/1
+ja: そう{sō}/0 ; いいね！{ii ne!}/1
+= 881 That means I'm hungry.
+vi: Nghĩa là/0 ; tôi/1 ; đói/2
+ja: それは{sore wa}/0 ; 「お腹すいた」って{"onaka suita" tte}/2 ; 意味{imi}/0
+= 882 But I'm not!
+vi: Nhưng/0 ; tôi/1 ; không có!/2
+ja: でも{demo}/0 ; すいてない！{suite nai!}/2
+= 883 I just had breakfast.
+vi: Tôi/0 ; vừa/1 ; ăn xong/2 ; bữa sáng/3
+ja: さっき{sakki}/1 ; 朝ご飯を{asagohan o}/3 ; 食べたばかり{tabeta bakari}/2
+= 884 This week I'll cook lunch and dinner.
+vi: Tuần này/1 ; tôi/0 ; sẽ/2 ; nấu/3 ; bữa trưa/4 ; và/5 ; bữa tối/6
+ja: 今週は{konshū wa}/1 ; お昼と{ohiru to}/4,5 ; 晩ご飯を{bangohan o}/6 ; 作る{tsukuru}/3,2
+= 885 For lunch, I'll cook ground turkey, green beans and sweet potatoes.
+vi: Bữa trưa/0 ; tôi/1 ; sẽ nấu/2 ; thịt gà tây xay/3 ; đậu que/4 ; và/5 ; khoai lang/6
+ja: お昼は{ohiru wa}/0 ; ターキーのひき肉{tākī no hikiniku}/3 ; インゲン{ingen}/4 ; と{to}/5 ; さつまいもを{satsumaimo o}/6 ; 作る{tsukuru}/2
+= 886 For dinner, I'll make easy bibimbap.
+vi: Bữa tối/0 ; tôi/1 ; sẽ làm/2 ; cơm trộn Hàn Quốc/4 ; đơn giản/3
+ja: 晩ご飯は{bangohan wa}/0 ; 簡単な{kantan na}/3 ; ビビンバを{bibinba o}/4 ; 作る{tsukuru}/2
+= 887 It has ground beef, carrots and spinach.
+vi: Có/0 ; thịt bò xay/1 ; cà rốt/2 ; và/3 ; rau chân vịt/4
+ja: 牛ひき肉{gyū hikiniku}/1 ; にんじん{ninjin}/2 ; と{to}/3 ; ほうれん草が{hōrensō ga}/4 ; 入ってる{haitteru}/0
+= 888 We bought a yellow watermelon.
+vi: Chúng tôi/0 ; mua/1 ; dưa hấu/3 ; ruột vàng/2
+ja: 黄色い{kiiroi}/2 ; スイカを{suika o}/3 ; 買った{katta}/1
+= 889 We wanted to try this.
+vi: Chúng tôi/0 ; muốn/1 ; thử/2 ; cái này/3
+ja: これを{kore o}/3 ; 試してみ{tameshite mi}/2 ; たかった{takatta}/1
+= 890 But it didn't taste like anything.
+vi: Nhưng/0 ; cái này/1 ; chẳng có/2 ; vị gì mấy/3,4
+ja: でも{demo}/0 ; あまり{amari}/3 ; 味が{aji ga}/4 ; しなかった{shinakatta}/2
+= 891 This week I'll cook turkey chili.
+vi: Tôi/0 ; sẽ/1 ; nấu/2 ; chili/4 ; gà tây/3
+ja: ターキーチリを{tākī chiri o}/3,4 ; 作る{tsukuru}/2,1
+= 892 It has tomato sauce, kidney beans, chicken broth and onions.
+vi: Trong đó có/0 ; sốt cà chua/1 ; đậu đỏ/2 ; nước dùng gà/3 ; và/4 ; hành tây/5
+ja: トマトソース{tomato sōsu}/1 ; キドニービーンズ{kidonī bīnzu}/2 ; チキンスープ{chikin sūpu}/3 ; と{to}/4 ; 玉ねぎが{tamanegi ga}/5 ; 入ってる{haitteru}/0
+= 893 For snacks, I'll eat carrots and brownies.
+vi: Đồ ăn vặt/1 ; tôi/0 ; sẽ ăn/2 ; cà rốt/3 ; và/4 ; bánh brownie/5
+ja: おやつは{oyatsu wa}/1 ; にんじん{ninjin}/3 ; と{to}/4 ; ブラウニーを{buraunī o}/5 ; 食べる{taberu}/2
+= 894 Lots of brownies!
+vi: Thật nhiều/0 ; brownie!/1
+ja: ブラウニー{buraunī}/1 ; いっぱい！{ippai!}/0
+= 895 This is rose cherry tea.
+vi: Đây/0 ; là/1 ; trà/4 ; hoa hồng/2 ; anh đào/3
+ja: これは{kore wa}/0 ; ローズ{rōzu}/2 ; チェリー{cherī}/3 ; ティー{tī}/4 ; です{desu}/1
+= 896 I bought a very expensive bag of fruit tea.
+vi: Tôi/0 ; mua/1 ; một gói/2 ; trà trái cây/4 ; đắt lắm/3
+ja: すごく高い{sugoku takai}/3 ; フルーツティーを{furūtsu tī o}/4 ; 一袋{hitofukuro}/2 ; 買った{katta}/1
+= 897 So expensive!
+vi: Đắt/0 ; kinh khủng!/1
+ja: 高すぎ！{takasugi!}/0,1
+= 898 Add some rock sugar.
+vi: Thêm/0 ; chút/1 ; đường phèn/2
+ja: 氷砂糖を{kōrizatō o}/2 ; 少し{sukoshi}/1 ; 入れて{irete}/0
+= 899 I added too much.
+vi: Tôi/0 ; cho/1 ; nhiều quá/2
+ja: 入れすぎた{iresugita}/1,2

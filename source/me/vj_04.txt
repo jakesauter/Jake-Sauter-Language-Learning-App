@@ -1,0 +1,300 @@
+= 400 That's too expensive.
+vi: Đắt/1 ; quá/0
+ja: 高すぎる{takasugiru}/1,0
+= 401 It's on sale.
+vi: Đang/0 ; giảm giá/0
+ja: セール中{sēruchū}/0
+= 402 Where did you buy that?
+vi: Bạn/0 ; mua/2 ; ở đâu?/1
+ja: それ{sore}/- ; どこで{doko de}/1 ; 買ったの？{katta no?}/2
+= 403 Let's go to the mall.
+vi: Mình/0 ; đi/1 ; trung tâm thương mại/2 ; đi/3
+ja: モールに{mōru ni}/2 ; 行こう{ikō}/1,3
+= 404 I need to buy a gift.
+vi: Tôi/0 ; cần/1 ; mua/2 ; quà/3
+ja: プレゼントを{purezento o}/3 ; 買わないと{kawanai to}/2,1
+= 405 Do you have this in a bigger size?
+vi: Cái này/2 ; có/0 ; size lớn hơn/1 ; không?/0
+ja: これの{kore no}/2 ; 大きいサイズは{ōkii saizu wa}/1 ; ありますか？{arimasu ka?}/0
+= 406 Can I try it on?
+vi: Tôi/- ; thử/1 ; được không?/0
+ja: 試着しても{shichaku shite mo}/1 ; いいですか？{ii desu ka?}/0
+= 407 It doesn't fit.
+vi: Không/0 ; vừa/1
+ja: サイズが{saizu ga}/- ; 合わない{awanai}/1,0
+= 408 I'll take this one.
+vi: Tôi/0 ; lấy/1 ; cái này/2
+ja: これに{kore ni}/2 ; します{shimasu}/1
+= 409 Can I pay by card?
+vi: Tôi/- ; quẹt/1 ; thẻ/2 ; được không?/0
+ja: カードで{kādo de}/2 ; 払えますか？{haraemasu ka?}/1,0
+= 410 Do you need a bag?
+vi: Có cần/0 ; túi/1 ; không?/0
+ja: 袋は{fukuro wa}/1 ; 要りますか？{irimasu ka?}/0
+= 411 Keep the change.
+vi: Không cần/0 ; thối tiền/1
+ja: お釣りは{otsuri wa}/1 ; 結構です{kekkō desu}/0
+= 412 Let's go to the market.
+vi: Mình/0 ; đi/1 ; chợ/2 ; đi/3
+ja: 市場に{ichiba ni}/2 ; 行こう{ikō}/1,3
+= 413 These vegetables look fresh.
+vi: Rau/1 ; này/0 ; trông/2 ; tươi lắm/3
+ja: この{kono}/0 ; 野菜{yasai}/1 ; 新鮮そう{shinsensō}/3,2
+= 414 How much for a pound?
+vi: Một cân/0 ; bao nhiêu tiền?/1
+ja: 一ポンド{ippondo}/0 ; いくら？{ikura?}/1
+= 415 Can you give me a discount?
+vi: Bớt/1 ; chút/2 ; được không?/0
+ja: 少し{sukoshi}/2 ; 安く{yasuku}/1 ; なりませんか？{narimasen ka?}/0
+= 416 I'm just looking.
+vi: Tôi/0 ; chỉ/1 ; xem/2 ; thôi/1
+ja: 見てる{miteru}/2 ; だけです{dake desu}/1
+= 417 Buy
+vi: Mua/0
+ja: 買う{kau}/0
+= 418 Sell
+vi: Bán/0
+ja: 売る{uru}/0
+= 419 This one
+vi: Cái/1 ; này/0
+ja: これ{kore}/0,1
+= 420 That one
+vi: Cái/1 ; kia/0
+ja: あれ{are}/0,1
+= 421 Do you have a dog?
+vi: Bạn/0 ; có/1 ; nuôi/1 ; chó/3 ; không?/1
+ja: 犬{inu}/3 ; 飼ってる？{katteru?}/1
+= 422 What's your dog's name?
+vi: Chó/1 ; của bạn/0 ; tên/2 ; gì?/3
+ja: 犬の{inu no}/1 ; 名前は{namae wa}/2 ; 何？{nani?}/3
+= 423 Can I pet your cat?
+vi: Tôi/- ; vuốt/1 ; con mèo/3 ; của bạn/2 ; được không?/0
+ja: 猫{neko}/3 ; なでても{nadete mo}/1 ; いい？{ii?}/0
+= 424 Take care of yourself.
+vi: Giữ gìn/0 ; sức khỏe/1 ; nhé/-
+ja: 体に{karada ni}/1 ; 気をつけてね{ki o tsukete ne}/0
+= 425 Get well soon.
+vi: Mau/0 ; khỏe/1 ; nhé/-
+ja: 早く{hayaku}/0 ; 良くなってね{yoku natte ne}/1
+= 426 Are you feeling better?
+vi: Bạn/0 ; khỏe hơn/1 ; chưa?/2
+ja: 良くなった？{yoku natta?}/1,2
+= 427 I have a headache.
+vi: Tôi/0 ; bị đau đầu/1
+ja: 頭が痛い{atama ga itai}/1
+= 428 I have a cold.
+vi: Tôi/0 ; bị cảm/1
+ja: 風邪を{kaze o}/1 ; ひいた{hiita}/1
+= 429 Do you need to see a doctor?
+vi: Bạn/0 ; có cần/1 ; đi khám/2 ; không?/1
+ja: 病院に{byōin ni}/2 ; 行ったほうが{itta hō ga}/2 ; いい？{ii?}/1
+= 430 Be careful driving.
+vi: Lái xe/1 ; cẩn thận/0
+ja: 運転{unten}/1 ; 気をつけて{ki o tsukete}/0
+= 431 How was the doctor's appointment?
+vi: Đi/0 ; khám bác sĩ/1 ; thế nào?/2
+ja: 病院は{byōin wa}/0,1 ; どうだった？{dō datta?}/2
+= 432 Do you need anything?
+vi: Bạn/0 ; cần/1 ; gì/2 ; không?/3
+ja: 何か{nanika}/2 ; 要る？{iru?}/1,3
+= 433 Is there anything I can help with?
+vi: Có/0 ; gì/1 ; cần/2 ; tôi/3 ; giúp/4 ; không?/0
+ja: 何か{nanika}/1 ; 手伝えること{tetsudaeru koto}/4,3 ; ある？{aru?}/0,2
+= 434 Would you like some water?
+vi: Bạn/0 ; muốn/1 ; uống/2 ; chút/3 ; nước/4 ; không?/1
+ja: お水{omizu}/4 ; 飲む？{nomu?}/2,1
+= 435 Let me carry that for you.
+vi: Để/0 ; tôi/1 ; xách/2 ; giúp bạn/3
+ja: 私が{watashi ga}/1 ; 持つよ{motsu yo}/2,0
+= 436 Thank you all for having me.
+vi: Cảm ơn/0 ; mọi người/1 ; đã tiếp đãi/2 ; tôi/3
+ja: みなさん{minasan}/1 ; おもてなし{omotenashi}/2 ; ありがとうございます{arigatō gozaimasu}/0
+= 437 I'll watch the kids.
+vi: Để/0 ; tôi/1 ; trông/2 ; tụi nhỏ/3
+ja: 子供たちは{kodomotachi wa}/3 ; 私が{watashi ga}/1 ; 見てるよ{miteru yo}/2,0
+= 438 Can I help you cook?
+vi: Để tôi/0 ; phụ/1 ; bạn/2 ; nấu ăn/3 ; nhé?/0
+ja: 料理{ryōri}/3 ; 手伝おうか？{tetsudaō ka?}/1,0
+= 439 Do you want me to carry that?
+vi: Có cần/0 ; tôi/1 ; xách/2 ; giúp/3 ; không?/0
+ja: それ{sore}/- ; 持とうか？{motō ka?}/2,0
+= 440 Let me get it for you.
+vi: Để/0 ; tôi/1 ; lấy/2 ; cho bạn/4
+ja: 私が{watashi ga}/1 ; 取ってくるよ{totte kuru yo}/2,0
+= 441 Sit down and rest.
+vi: Ngồi xuống/0 ; nghỉ/1 ; chút đi/2
+ja: 座って{suwatte}/0 ; 休んで{yasunde}/1
+= 442 Do you need a ride?
+vi: Có cần/0 ; tôi/1 ; chở/2 ; bạn/3 ; không?/0
+ja: 車で{kuruma de}/2 ; 送ろうか？{okurō ka?}/2,0
+= 443 Call me if you need anything.
+vi: Nếu/0 ; cần/2 ; gì/1 ; thì/3 ; gọi/4 ; cho tôi/5
+ja: 何か{nanika}/1 ; あったら{attara}/0,2 ; 電話してね{denwa shite ne}/4
+= 444 I don't understand.
+vi: Tôi/0 ; không/1 ; hiểu/2
+ja: わかりません{wakarimasen}/2,1
+= 445 Please speak more slowly.
+vi: Làm ơn/0 ; nói/1 ; chậm/2 ; một chút/3
+ja: もう少し{mō sukoshi}/3 ; ゆっくり{yukkuri}/2 ; 話してください{hanashite kudasai}/1,0
+= 446 How do you say this in Cantonese?
+vi: Câu này/0 ; tiếng Quảng Đông/1 ; nói/3 ; thế nào?/2
+ja: これは{kore wa}/0 ; 広東語で{Kantongo de}/1 ; 何て{nante}/2 ; 言うの？{iu no?}/3
+= 447 What did you say?
+vi: Bạn/0 ; nói/1 ; gì?/2
+ja: 何て{nante}/2 ; 言ったの？{itta no?}/1
+= 448 Can you say that again?
+vi: Bạn/- ; nói/1 ; lại/2 ; lần nữa/3 ; được không?/0
+ja: もう一度{mō ichido}/3,2 ; 言って{itte}/1 ; くれる？{kureru?}/0
+= 449 What does this mean?
+vi: Cái này/0 ; nghĩa/3 ; là gì?/1,2
+ja: これは{kore wa}/0 ; どういう{dō iu}/2 ; 意味？{imi?}/3
+= 450 How do you write this?
+vi: Cái này/0 ; viết/2 ; thế nào?/1
+ja: これ{kore}/0 ; どうやって{dō yatte}/1 ; 書くの？{kaku no?}/2
+= 451 Your Cantonese is very good.
+vi: Tiếng Quảng Đông/1 ; của bạn/0 ; giỏi/3 ; lắm/2
+ja: 広東語{Kantongo}/1 ; すごく{sugoku}/2 ; 上手だね{jōzu da ne}/3
+= 452 I'm learning Cantonese.
+vi: Tôi/0 ; đang học/1 ; tiếng Quảng Đông/2
+ja: 広東語を{Kantongo o}/2 ; 勉強してる{benkyō shiteru}/1
+= 453 I'm still learning.
+vi: Tôi/0 ; vẫn/1 ; đang học/2
+ja: まだ{mada}/1 ; 勉強中{benkyōchū}/2
+= 454 Teach me some Taishanese.
+vi: Dạy/0 ; tôi/1 ; chút/2 ; tiếng Đài Sơn/3
+ja: 台山語を{Taisango o}/3 ; 少し{sukoshi}/2 ; 教えて{oshiete}/0
+= 455 Did I say that right?
+vi: Tôi/0 ; nói/1 ; đúng không?/2
+ja: 今の{ima no}/0 ; 言い方{iikata}/1 ; 合ってる？{atteru?}/2
+= 456 Happy Lunar New Year!
+vi: Chúc mừng/0 ; năm mới/0 ; phát tài!/1
+ja: 新年{shinnen}/0 ; おめでとう！{omedetō!}/0 ; 商売繁盛！{shōbai hanjō!}/1
+= 457 Merry Christmas!
+vi: Giáng sinh/0 ; vui vẻ!/1
+ja: メリークリスマス！{merī kurisumasu!}/0,1
+= 458 What are we doing for the holidays?
+vi: Kỳ nghỉ/0 ; mình/1 ; làm/2 ; gì?/3
+ja: 休みは{yasumi wa}/0 ; 何{nani}/3 ; する？{suru?}/2
+= 459 Let's celebrate!
+vi: Mình/0 ; ăn mừng/1 ; đi!/3
+ja: お祝いしよう！{oiwai shiyō!}/1,3
+= 460 I'm so excited!
+vi: Tôi/0 ; háo hức/2 ; quá!/1
+ja: すごく{sugoku}/1 ; ワクワクする！{wakuwaku suru!}/2
+= 461 I'm a little nervous.
+vi: Tôi/0 ; hơi/1 ; hồi hộp/2
+ja: ちょっと{chotto}/1 ; 緊張してる{kinchō shiteru}/2
+= 462 I'm bored.
+vi: Tôi/0 ; chán/2 ; quá/1
+ja: 退屈{taikutsu}/2 ; だな{da na}/-
+= 463 I'm really sorry.
+vi: Tôi/0 ; thật sự/1 ; xin lỗi/2
+ja: 本当に{hontō ni}/1 ; ごめんなさい{gomen nasai}/2
+= 464 I'm so proud of you.
+vi: Tôi/0 ; rất/2 ; tự hào/3 ; về bạn/1
+ja: あなたのこと{anata no koto}/1 ; すごく{sugoku}/2 ; 誇りに思う{hokori ni omou}/3
+= 465 Don't be sad.
+vi: Đừng/0 ; buồn/1
+ja: 悲しまないで{kanashimanaide}/1,0
+= 466 Don't be angry.
+vi: Đừng/0 ; giận/1
+ja: 怒らないで{okoranaide}/1,0
+= 467 Calm down.
+vi: Bình tĩnh/0 ; lại/1
+ja: 落ち着いて{ochitsuite}/0
+= 468 It's okay, don't cry.
+vi: Không sao/0 ; đừng/1 ; khóc/2
+ja: 大丈夫{daijōbu}/0 ; 泣かないで{nakanaide}/2,1
+= 469 I'm sleepy.
+vi: Tôi/0 ; buồn ngủ/2 ; quá/1
+ja: 眠い{nemui}/2
+= 470 That's amazing, I'm so happy for you!
+vi: Tuyệt quá/0 ; tôi/1 ; rất/3 ; mừng/4 ; cho bạn!/2
+ja: すごい{sugoi}/0 ; 本当に{hontō ni}/3 ; よかったね！{yokatta ne!}/4,2
+= 471 You're always so busy.
+vi: Bạn/0 ; lúc nào cũng/1 ; bận/3 ; quá/2
+ja: いつも{itsumo}/1 ; 忙しそう{isogashisō}/3 ; だね{da ne}/-
+= 472 Take a break, you work too hard.
+vi: Nghỉ/0 ; chút đi/1 ; bạn/2 ; làm việc/4 ; nhiều quá/3
+ja: 少し{sukoshi}/1 ; 休んで{yasunde}/0 ; 頑張りすぎだよ{ganbarisugi da yo}/4,3
+= 473 I'm proud of you.
+vi: Tôi/0 ; tự hào/3 ; về bạn/1
+ja: 誇りに思うよ{hokori ni omou yo}/3
+= 474 Don't piss me off.
+vi: Đừng/0 ; chọc tức/1 ; tôi/2
+ja: 怒らせないで{okorasenaide}/1,0
+= 475 I'm just kidding!
+vi: Tôi/0 ; đùa/1 ; thôi!/2
+ja: 冗談{jōdan}/1 ; だよ！{da yo!}/2
+= 476 Are you kidding me?
+vi: Bạn/- ; đùa tôi/0 ; à?/1
+ja: 冗談でしょ？{jōdan desho?}/0,1
+= 477 Very funny.
+vi: Buồn cười/1 ; ghê/0 ; nhỉ/2
+ja: はいはい{hai hai}/2 ; 面白いね{omoshiroi ne}/1
+= 478 You're so annoying.
+vi: Bạn/0 ; phiền/2 ; quá/1
+ja: ほんと{honto}/1 ; うざい{uzai}/2
+= 479 Whatever you say.
+vi: Bạn/0 ; nói/1 ; sao/2 ; thì/3 ; vậy/4
+ja: 言う通りに{iu tōri ni}/1,2 ; するよ{suru yo}/4
+= 480 Don't be silly.
+vi: Đừng/0 ; ngốc/1 ; thế/2
+ja: バカなこと{baka na koto}/1 ; 言わないで{iwanaide}/0
+= 481 You're full of it.
+vi: Bạn/0 ; nói khoác/1 ; quá/2
+ja: 大げさ{ōgesa}/1 ; だよ{da yo}/2
+= 482 Who ate my food?!
+vi: Ai/0 ; ăn/1 ; đồ ăn/3 ; của tôi?!/2
+ja: 誰が{dare ga}/0 ; 私の{watashi no}/2 ; ご飯{gohan}/3 ; 食べたの？！{tabeta no?!}/1
+= 483 You wish!
+vi: Mơ/1 ; đi!/2
+ja: 夢見てろ！{yume mitero!}/1,2
+= 484 I'm the favorite, right?
+vi: Tôi/0 ; là/1 ; được thương/3 ; nhất/2 ; phải không?/4
+ja: 私が{watashi ga}/0 ; 一番{ichiban}/2 ; 好きでしょ？{suki desho?}/3,4
+= 485 Stop showing off.
+vi: Đừng/0 ; khoe/1 ; nữa/2
+ja: 自慢{jiman}/1 ; しないで{shinaide}/0
+= 486 Text me when you get home.
+vi: Về đến nhà/0 ; thì nhắn tin/1 ; cho tôi/2
+ja: 家に着いたら{ie ni tsuitara}/0 ; メッセージ{messēji}/1 ; ちょうだい{chōdai}/2
+= 487 I'll call you later.
+vi: Tôi/0 ; sẽ gọi/2 ; cho bạn/3 ; sau/1
+ja: 後で{ato de}/1 ; 電話するね{denwa suru ne}/2
+= 488 See you tomorrow.
+vi: Mai/0 ; gặp lại/1
+ja: また{mata}/1 ; 明日{ashita}/0
+= 489 See you next time.
+vi: Lần sau/0 ; gặp lại/1
+ja: また{mata}/1 ; 今度{kondo}/0
+= 490 Have a safe trip.
+vi: Thượng lộ/0 ; bình an/0
+ja: 気をつけて{ki o tsukete}/0 ; 行ってらっしゃい{itterasshai}/0
+= 491 We'll miss you.
+vi: Chúng tôi/0 ; sẽ/1 ; nhớ/3 ; bạn/4 ; lắm/2
+ja: 寂しくなるね{sabishiku naru ne}/1,2,3
+= 492 Come visit us again.
+vi: Lại/0 ; đến/1 ; thăm/2 ; chúng tôi/3 ; nhé/-
+ja: また{mata}/0 ; 遊びに{asobi ni}/2 ; 来てね{kite ne}/1
+= 493 Call me anytime.
+vi: Gọi/1 ; cho tôi/2 ; bất cứ lúc nào/0
+ja: いつでも{itsudemo}/0 ; 電話してね{denwa shite ne}/1
+= 494 I love you guys.
+vi: Tôi/0 ; thương/1 ; mọi người/2
+ja: みんな{minna}/2 ; 大好き{daisuki}/1
+= 495 See you this weekend!
+vi: Cuối tuần này/0 ; gặp nhé!/1
+ja: また{mata}/1 ; 週末に！{shūmatsu ni!}/0
+= 496 Forget it.
+vi: Thôi/0 ; bỏ đi/0
+ja: もういいよ{mō ii yo}/0
+= 497 Owl
+vi: Con cú/0,1,2
+ja: フクロウ{fukurō}/0,1,2
+= 498 A stir (a sound or movement)
+vi: Động tĩnh/0,1
+ja: 物音{monooto}/0,1
+= 499 Thing, stuff
+vi: Đồ đạc/0,1
+ja: 物{mono}/0,1

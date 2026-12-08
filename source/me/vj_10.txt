@@ -1,0 +1,69 @@
+= 981 Thank you!
+vi: Cảm ơn!/0
+ja: ありがとう！{arigatō!}/0
+= 982 I'm so grateful.
+vi: Tôi/- ; rất/0 ; biết ơn/1
+ja: 本当に{hontō ni}/0 ; 感謝してます{kansha shitemasu}/1
+= 983 I can't believe my eyes!
+vi: Thấy/0 ; ma/1 ; rồi!/-
+ja: 目を疑う！{me o utagau!}/0,1
+= 984 This road isn't easy to ride.
+vi: Con đường này/0 ; không/1 ; dễ đi/2 ; lắm/1
+ja: この道は{kono michi wa}/0 ; あまり{amari}/1 ; 走りやすくない{hashiriyasukunai}/2
+= 985 You came from over there, right?
+vi: Bạn/0 ; từ bên kia/1 ; qua/2 ; phải không?/3
+ja: あっちから{atchi kara}/1 ; 来たんでしょ？{kita n desho?}/2,3
+= 986 It's all downhill from here.
+vi: Từ đây/0 ; toàn/1 ; là/2 ; dốc xuống/3
+ja: ここから{koko kara}/0 ; ずっと{zutto}/1 ; 下り坂{kudarizaka}/3 ; だよ{da yo}/2
+= 987 Where are you going?
+vi: Bạn/0 ; đi/1 ; đâu?/2
+ja: どこに{doko ni}/2 ; 行くの？{iku no?}/1
+= 988 Put your bike on my truck.
+vi: Để/1 ; xe đạp của bạn/0 ; lên xe tôi/2
+ja: 自転車を{jitensha o}/0 ; 私の車に{watashi no kuruma ni}/2 ; 載せて{nosete}/1
+= 989 Do you take protein powder?
+vi: Bạn/0 ; có uống/1 ; bột protein/2 ; không?/1
+ja: プロテイン{purotein}/2 ; 飲んでる？{nonderu?}/1
+= 990 Don't just say "white powder"!
+vi: Đừng/0 ; nói/1 ; "bột trắng"!/2
+ja: 「白い粉」って{"shiroi kona" tte}/2 ; 言わないで！{iwanaide!}/1,0
+= 991 It's protein powder!
+vi: Là/0 ; bột protein!/1
+ja: プロテインだよ！{purotein da yo!}/1,0
+= 992 Do you have lamb skewers?
+vi: Ở đây/0 ; có/1 ; xiên thịt cừu/2 ; không?/1
+ja: 羊肉の串焼き{yōniku no kushiyaki}/2 ; ありますか？{arimasu ka?}/1
+= 993 What's the minimum order?
+vi: Ít nhất/0 ; phải/1 ; gọi/2 ; bao nhiêu?/3
+ja: 最低{saitei}/0 ; 何本{nanbon}/3 ; 頼まないと{tanomanai to}/2 ; いけませんか？{ikemasen ka?}/1
+= 994 One order of lamb skewers first.
+vi: Trước/0 ; cho/1 ; một phần/2 ; xiên thịt cừu/3
+ja: まず{mazu}/0 ; 羊肉串を{yōnikukushi o}/3 ; 一人前{ichininmae}/2 ; ください{kudasai}/1
+= 995 Which country are you from?
+vi: Các bạn/0 ; là/1 ; người/3 ; nước nào?/2
+ja: どこの国の{doko no kuni no}/2 ; 人ですか？{hito desu ka?}/3,1
+= 996 Guess!
+vi: Đoán/1 ; đi!/0
+ja: 当ててみて！{atete mite!}/1
+= 997 Lots of people think we look Russian.
+vi: Nhiều người/0 ; nghĩ/1 ; chúng tôi/2 ; giống/3 ; người Nga/4
+ja: よく{yoku}/0 ; ロシア人に{Roshiajin ni}/4 ; 似てるって{niteru tte}/3 ; 言われる{iwareru}/1
+= 998 My motorbike's turn signals don't work.
+vi: Đèn xi nhan/1 ; xe tôi/0 ; không hoạt động/2
+ja: バイクの{baiku no}/0 ; ウインカーが{uinkā ga}/1 ; 壊れた{kowareta}/2
+= 999 Can I get an oil change here?
+vi: Ở đây/0 ; thay nhớt/2 ; được không?/1
+ja: ここで{koko de}/0 ; オイル交換{oiru kōkan}/2 ; できますか？{dekimasu ka?}/1
+= 1000 Do you have a girlfriend?
+vi: Em/0 ; có/1 ; người yêu/2 ; không?/1
+ja: 彼女{kanojo}/2 ; いるの？{iru no?}/1
+= 1001 Not yet.
+vi: Chưa/0
+ja: まだ{mada}/0
+= 1002 How long have you been selling jackfruit?
+vi: Chị/0 ; bán mít/1 ; lâu chưa?/2
+ja: ジャックフルーツを{jakkufurūtsu o}/1 ; 売って何年？{utte nannen?}/1,2
+= 1003 Wow, you look so young!
+vi: Trời ơi/0 ; nhìn/2 ; trẻ quá!/3
+ja: わあ{wā}/0 ; すごく{sugoku}/3 ; 若く見える！{wakaku mieru!}/3,2

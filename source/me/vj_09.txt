@@ -1,0 +1,243 @@
+= 900 Let it steep for a bit.
+vi: Để/0 ; trà/1 ; ngâm/2 ; một lát/3
+ja: 少し{sukoshi}/3 ; 蒸らしておいて{murashite oite}/2,0
+= 901 The tea smells really good.
+vi: Trà/0 ; thơm/2 ; thật/1
+ja: お茶が{ocha ga}/0 ; すごく{sugoku}/1 ; いい香り{ii kaori}/2
+= 902 It tastes really good.
+vi: Uống/1 ; ngon/1 ; thật/0
+ja: 本当に{hontō ni}/0 ; おいしい{oishii}/1
+= 903 Where is my money?
+vi: Tiền/1 ; của tôi/0 ; đâu rồi?/2,3
+ja: 私の{watashi no}/0 ; お金{okane}/1 ; どこ？{doko?}/3
+= 904 Color
+vi: Màu sắc/0
+ja: 色{iro}/0
+= 905 What color do you like?
+vi: Bạn/0 ; thích/1 ; màu/3 ; gì?/2
+ja: 何色が{naniiro ga}/2,3 ; 好き？{suki?}/1
+= 906 Dark color
+vi: Màu/1 ; đậm/0
+ja: 濃い{koi}/0 ; 色{iro}/1
+= 907 Light color
+vi: Màu/1 ; nhạt/0
+ja: 薄い{usui}/0 ; 色{iro}/1
+= 908 Dark gray
+vi: Màu/2 ; xám/1 ; đậm/0
+ja: 濃い{koi}/0 ; 灰色{haiiro}/1,2
+= 909 Light gray
+vi: Màu/2 ; xám/1 ; nhạt/0
+ja: 薄い{usui}/0 ; 灰色{haiiro}/1,2
+= 910 Bright red
+vi: Màu/2 ; đỏ/1 ; tươi/0
+ja: 真っ赤{makka}/0,1,2
+= 911 Bro
+vi: Anh bạn/0
+ja: 兄貴{aniki}/0
+= 912 Of course!
+vi: Tất nhiên!/0
+ja: もちろん！{mochiron!}/0
+= 913 What's that supposed to mean?
+vi: Vậy/0 ; là/1 ; ý gì?/2
+ja: それ{sore}/0 ; どういう{dō iu}/1 ; 意味？{imi?}/2
+= 914 Do you get it or not?
+vi: Bạn/0 ; hiểu/1 ; hay/- ; không hiểu?/2,3
+ja: わかる？{wakaru?}/1 ; わからない？{wakaranai?}/2,3
+= 915 Dongzhimen is definitely Beijing
+vi: Đông Trực Môn/0 ; chắc chắn/1 ; là/2 ; Bắc Kinh/3
+ja: 東直門は{Tōchokumon wa}/0 ; 間違いなく{machigai naku}/1 ; 北京{Pekin}/3 ; だ{da}/2
+= 916 We're old Beijingers
+vi: Chúng tôi/0 ; là/1 ; dân/- ; Bắc Kinh/3 ; gốc/2
+ja: 俺たちは{oretachi wa}/0 ; 生粋の{kissui no}/2 ; 北京っ子{Pekinkko}/3 ; だ{da}/1
+= 917 Eat lamb skewers
+vi: Ăn/0 ; xiên/2 ; thịt cừu/1
+ja: 羊肉{yōniku}/1 ; 串を{kushi o}/2 ; 食べる{taberu}/0
+= 918 Drink douzhi
+vi: Uống/0 ; nước đậu lên men/1,2
+ja: 豆汁を{dōjū o}/1,2 ; 飲む{nomu}/0
+= 919 I'm almost there
+vi: Tôi/0 ; sắp/1 ; tới/2
+ja: もうすぐ{mō sugu}/1 ; 着く{tsuku}/2
+= 920 I'm about to fall asleep
+vi: Tôi/0 ; sắp/1 ; ngủ gục/2
+ja: もう{mō}/1 ; 寝ちゃいそう{nechaisō}/2
+= 921 I'm going crazy
+vi: Tôi/0 ; sắp/1 ; phát điên/2
+ja: 気が狂いそう{ki ga kuruisō}/1,2
+= 922 It's about to rain
+vi: Trời/- ; sắp/0 ; mưa/1
+ja: 雨が{ame ga}/1 ; 降りそう{furisō}/1,0
+= 923 She accidentally called me
+vi: Cô ấy/0 ; lỡ tay/1 ; gọi/2,3 ; cho/4 ; tôi/5
+ja: 彼女が{kanojo ga}/0 ; 間違えて{machigaete}/1 ; 私に{watashi ni}/5,4 ; 電話してきた{denwa shite kita}/2,3
+= 924 Call me
+vi: Gọi/0 ; cho/1 ; tôi/2
+ja: 電話して{denwa shite}/0
+= 925 Sorry, I called you by accident
+vi: Xin lỗi/0 ; tôi/1 ; lỡ tay/2 ; gọi/3 ; cho/4 ; bạn/5
+ja: ごめん{gomen}/0 ; 間違えて{machigaete}/2 ; 電話しちゃった{denwa shichatta}/3
+= 926 Call me back
+vi: Gọi/0 ; lại/1 ; cho/2 ; tôi/3
+ja: 折り返し{orikaeshi}/1 ; 電話して{denwa shite}/0
+= 927 Let me pour you some tea
+vi: Để/1 ; tôi/0 ; rót trà/3 ; cho bạn/2
+ja: お茶を{ocha o}/3 ; 注ぐね{tsugu ne}/3,1
+= 928 Tap the table three times
+vi: Gõ/0 ; bàn/2 ; ba lần/1
+ja: テーブルを{tēburu o}/2 ; 三回{sankai}/1 ; たたく{tataku}/0
+= 929 That's enough, thanks
+vi: Đủ rồi/0 ; cảm ơn/1
+ja: もう十分{mō jūbun}/0 ; ありがとう{arigatō}/1
+= 930 No words needed
+vi: Không cần/0 ; nói/1
+ja: 言葉は{kotoba wa}/1 ; いらない{iranai}/0
+= 931 Good morning, grandma!
+vi: Chào buổi sáng/1 ; bà ơi!/0
+ja: おばあちゃん{obāchan}/0 ; おはよう！{ohayō!}/1
+= 932 How old are you?
+vi: Con/0 ; mấy/1 ; tuổi?/2
+ja: いくつ？{ikutsu?}/1,2
+= 933 I'm three years old.
+vi: Con/0 ; ba/1 ; tuổi/2
+ja: 三歳{sansai}/1,2
+= 934 He's your little brother.
+vi: Đây/0 ; là/1 ; em trai/3 ; của con/2
+ja: この子は{kono ko wa}/0 ; あなたの{anata no}/2 ; 弟だよ{otōto da yo}/3,1
+= 935 You're his big brother.
+vi: Con/0 ; là/1 ; anh/3 ; của em/2
+ja: あなたは{anata wa}/0 ; お兄ちゃん{onīchan}/3 ; だよ{da yo}/1
+= 936 Drink some water.
+vi: Uống/0 ; nước/1 ; đi/-
+ja: お水{omizu}/1 ; 飲んで{nonde}/0
+= 937 It snowed in Beijing last night.
+vi: Tối qua/0 ; Bắc Kinh/1 ; có tuyết rơi/2
+ja: 昨夜{sakuya}/0 ; 北京で{Pekin de}/1 ; 雪が降った{yuki ga futta}/2
+= 938 Foreign students suddenly started singing Chinese songs.
+vi: Các du học sinh/0 ; bỗng nhiên/1 ; bắt đầu hát/2 ; bài hát tiếng Trung/3
+ja: 留学生が{ryūgakusei ga}/0 ; 突然{totsuzen}/1 ; 中国語の歌を{Chūgokugo no uta o}/3 ; 歌い出した{utaidashita}/2
+= 939 Everyone was so warm.
+vi: Mọi người/0 ; ai cũng/1 ; ấm áp/3 ; quá/2
+ja: みんな{minna}/0,1 ; すごく{sugoku}/2 ; 温かかった{atatakakatta}/3
+= 940 One plain egg crepe
+vi: Một/0 ; phần/1 ; bánh trứng/3 ; không nhân/2
+ja: プレーン{purēn}/2 ; 蛋餅{danbin}/3 ; 一つ{hitotsu}/0,1
+= 941 Add an egg.
+vi: Thêm/0 ; một/1 ; quả trứng/2
+ja: 卵を{tamago o}/2 ; 一つ{hitotsu}/1 ; 追加で{tsuika de}/0
+= 942 What kind of egg is this?
+vi: Đây/0 ; là/1 ; trứng/3 ; gì?/2
+ja: これは{kore wa}/0 ; 何の{nan no}/2 ; 卵？{tamago?}/3
+= 943 They were kidding you.
+vi: Họ/0 ; đùa/2 ; bạn/1 ; thôi/-
+ja: からかわれたんだよ{karakawareta n da yo}/2,1,0
+= 944 That's 95 dollars.
+vi: Tổng cộng/0 ; chín mươi lăm/1 ; đồng/2
+ja: 全部で{zenbu de}/0 ; 九十五{kyūjūgo}/1 ; ドル{doru}/2
+= 945 Onion and cilantro?
+vi: Hành/0 ; và/1 ; ngò?/2
+ja: 玉ねぎ{tamanegi}/0 ; と{to}/1 ; パクチー？{pakuchī?}/2
+= 946 Just onion and green salsa.
+vi: Chỉ/0 ; hành/1 ; và/2 ; sốt xanh/3
+ja: 玉ねぎ{tamanegi}/1 ; と{to}/2 ; グリーンサルサ{gurīn sarusa}/3 ; だけ{dake}/0
+= 947 Five with everything for Mom.
+vi: Năm cái/0 ; đầy đủ/1,2 ; cho mẹ/3
+ja: ママに{mama ni}/3 ; 全部のせ{zenbu nose}/1,2 ; 五つ{itsutsu}/0
+= 948 Horchata, please.
+vi: Cho/0 ; một ly/1 ; horchata/2
+ja: オルチャータ{oruchāta}/2 ; 一杯{ippai}/1 ; ください{kudasai}/0
+= 949 That'll be $43.20.
+vi: Tổng cộng/0 ; bốn mươi ba/1 ; đô/2 ; hai mươi xu/3
+ja: 全部で{zenbu de}/0 ; 四十三{yonjūsan}/1 ; ドル{doru}/2 ; 二十セント{nijussento}/3
+= 950 A photo?
+vi: Một/0 ; tấm ảnh?/1
+ja: 写真？{shashin?}/1
+= 951 Yes, I can show you.
+vi: Có/0 ; tôi/1 ; có thể/2 ; cho anh xem/3
+ja: あります{arimasu}/0 ; お見せできます{omise dekimasu}/3,2
+= 952 Don't you like your current head?
+vi: Anh/0 ; không thích/1 ; cái đầu/4 ; hiện tại/3 ; của anh/2 ; à?/-
+ja: 今の{ima no}/3 ; 頭が{atama ga}/4 ; 好きじゃないの？{suki ja nai no?}/1
+= 953 I mean your current hair!
+vi: Ý tôi là/0 ; mái tóc/2 ; hiện tại!/1
+ja: 今の{ima no}/1 ; 髪型って{kamigata tte}/2 ; 意味！{imi!}/0
+= 954 Spicy or not?
+vi: Có/0 ; cay/1 ; không?/0
+ja: 辛く{karaku}/1 ; する？{suru?}/0
+= 955 Just a little.
+vi: Một chút thôi/0
+ja: ちょっとだけ{chotto dake}/0
+= 956 This is very hot!
+vi: Cái này/0 ; nóng lắm!/1
+ja: これ{kore}/0 ; すごく熱いよ！{sugoku atsui yo!}/1
+= 957 Don't touch it!
+vi: Đừng/0 ; chạm vào!/1
+ja: 触らないで！{sawaranaide!}/1,0
+= 958 Delicious!
+vi: Ngon!/0
+ja: おいしい！{oishii!}/0
+= 959 Do you speak Cantonese?
+vi: Bạn/0 ; có biết/1 ; nói/2 ; tiếng Quảng Đông/3 ; không?/1
+ja: 広東語{Kantongo}/3 ; 話せる？{hanaseru?}/2,1
+= 960 I understand it, but I can't speak it.
+vi: Tôi/0 ; nghe hiểu/1 ; nhưng/2 ; không biết/3 ; nói/4
+ja: 聞いてわかるけど{kiite wakaru kedo}/1,2 ; 話せない{hanasenai}/4,3
+= 961 Knowing Cantonese makes life in Guangzhou easier.
+vi: Biết tiếng Quảng Đông/0 ; thì/- ; sống/2 ; ở Quảng Châu/1 ; sẽ/3 ; dễ hơn/4
+ja: 広東語ができると{Kantongo ga dekiru to}/0 ; 広州での{Kōshū de no}/1 ; 生活が{seikatsu ga}/2 ; 楽に{raku ni}/4 ; なる{naru}/3
+= 962 I listened to a lot of Cantonese songs.
+vi: Tôi/0 ; đã nghe/1 ; rất nhiều/2 ; nhạc Quảng/3
+ja: 広東語の歌を{Kantongo no uta o}/3 ; たくさん{takusan}/2 ; 聴いた{kiita}/1
+= 963 Where I'm from, we speak Baakwaa.
+vi: Chỗ tôi/0 ; nói/1 ; tiếng Bạch thoại/2
+ja: 私の地元では{watashi no jimoto de wa}/0 ; 白話を{hakuwa o}/2 ; 話す{hanasu}/1
+= 964 Seared salmon sushi.
+vi: Sushi/2 ; cá hồi/1 ; khò lửa/0
+ja: 炙り{aburi}/0 ; サーモン{sāmon}/1 ; 寿司{sushi}/2
+= 965 Salmon? What's that?
+vi: Cá hồi?/0 ; Là/1 ; cái gì vậy?/2
+ja: サーモン？{sāmon?}/0 ; それ{sore}/1 ; 何？{nani?}/2
+= 966 What's sushi in Cantonese?
+vi: Sushi/0 ; tiếng Quảng Đông/1 ; nói/3 ; thế nào?/2
+ja: 寿司って{sushi tte}/0 ; 広東語で{Kantongo de}/1 ; 何て{nante}/2 ; 言うの？{iu no?}/3
+= 967 I love barbecue.
+vi: Tôi/0 ; rất thích/1 ; đồ nướng/2
+ja: バーベキューが{bābekyū ga}/2 ; 大好き{daisuki}/1
+= 968 What's his name?
+vi: Nó/0 ; tên/2 ; là/1 ; gì?/2
+ja: この子の{kono ko no}/0 ; 名前は？{namae wa?}/2
+= 969 You're so cute!
+vi: Mày/0 ; dễ thương quá!/1
+ja: かわいいね！{kawaii ne!}/1
+= 970 Why are you so fat?
+vi: Sao/0 ; mày/1 ; mập thế?/2
+ja: なんで{nande}/0 ; そんなに{sonna ni}/2 ; 太ってるの？{futotteru no?}/2
+= 971 I came here because of him.
+vi: Tôi/0 ; đến đây/2 ; vì nó/1
+ja: この子に会いに{kono ko ni ai ni}/1 ; 来たんです{kita n desu}/2
+= 972 Nice to meet you.
+vi: Rất vui/0 ; được quen bạn/1
+ja: お会いできて{oai dekite}/1 ; うれしいです{ureshii desu}/0
+= 973 Coming through!
+vi: Cho qua!/0
+ja: 通ります！{tōrimasu!}/0
+= 974 Excuse me, coming through.
+vi: Xin lỗi/0 ; cho qua chút/1
+ja: すみません{sumimasen}/0 ; 通してください{tōshite kudasai}/1
+= 975 What are you doing today?
+vi: Hôm nay/1 ; chị/0 ; sẽ làm/2 ; gì vậy?/2
+ja: 今日は{kyō wa}/1 ; 何を{nani o}/2 ; するんですか？{suru n desu ka?}/2
+= 976 After this, I go back home.
+vi: Bán xong/0 ; chị/1 ; thì/2 ; về nhà/3
+ja: これが終わったら{kore ga owattara}/0 ; 家に帰ります{ie ni kaerimasu}/3,2
+= 977 I went from south to north by motorbike.
+vi: Em/0 ; đã đi/3 ; từ Nam/2 ; ra Bắc/3 ; bằng xe máy/1
+ja: バイクで{baiku de}/1 ; 南から{minami kara}/2 ; 北まで{kita made}/3 ; 行きました{ikimashita}/0
+= 978 Which country is your favorite?
+vi: Chị/0 ; thích/1 ; nước/3 ; nào/2 ; nhất?/1
+ja: 一番好きな{ichiban suki na}/1 ; 国は{kuni wa}/3 ; どこですか？{doko desu ka?}/2
+= 979 Can I scan the code?
+vi: Cho em/0 ; quét mã/2 ; nha?/1
+ja: コードを{kōdo o}/2 ; スキャンしても{sukyan shite mo}/2 ; いいですか？{ii desu ka?}/1
+= 980 Fifteen thousand.
+vi: Mười lăm nghìn/0
+ja: 一万五千{ichiman gosen}/0

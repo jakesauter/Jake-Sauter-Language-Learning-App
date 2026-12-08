@@ -1,0 +1,65 @@
+@ Guess Where We're From | Do you have lamb skewers?
+g: you (plural) / have or not / lamb skewers
+y: 你哋/nei5 dei6/0 ; 有冇/jau5 mou5/1 ; 羊肉串/joeng4 juk6 cyun3/2
+m: 你们/nǐ men/0 ; 有没有/yǒu méi yǒu/1 ; 羊肉串/yáng ròu chuàn/2
+t: 偌/niak21/0 ; 有冇/yiu33 mɔu55/1 ; 羊肉串/yiaŋ22 ŋuk32 tsɔn33/2?
+s: ¿Tienen/0,1 ; brochetas de cordero?/2
+f: Vous avez/0,1 ; des brochettes d'agneau ?/2
+d: Habt ihr/0,1 ; Lammspieße?/2
+n: From a reel where two Americans order at a barbecue place in China and surprise the staff. 有冇 / 有没有 "have or not have" is the everyday way to ask "do you have…?"
+nt: 偌 niak21 "you (plural)" and 有冇 yiu33 mɔu55 are in Stephen Li's dictionary; 羊肉串 is not confirmed.
+
+@ Guess Where We're From | What's the minimum order?
+g: at least / need to / order / how many
+y: 最少/zeoi3 siu2/0 ; 要/jiu3/1 ; 叫/giu3/2 ; 幾多/gei2 do1/3
+m: 最少/zuì shǎo/0 ; 要/yào/1 ; 点/diǎn/2 ; 多少/duō shao/3
+t: 最少/dui33 siau55/0 ; 要/yiau33/1? ; 叫/diu33/2 ; 几多/gi55 ɔ335/3
+s: ¿Cuántos/3 ; hay que/1 ; pedir/2 ; como mínimo?/0
+f: Il faut/1 ; en commander/2 ; combien/3 ; au minimum ?/0
+d: Wie viele/3 ; muss man/1 ; mindestens/0 ; bestellen?/2
+n: Skewers often come in a minimum order. Cantonese orders with 叫 giu3 "call"; Mandarin with 点 diǎn "point".
+nt: 最少 dui33 siau55 "at least", 叫 diu33 and 几多 gi55 ɔ335 "how many" are in Stephen Li's dictionary; 要 is not confirmed.
+
+@ Guess Where We're From | One order of lamb skewers first.
+g: first / bring / one order / lamb skewers
+y: 先嚟/sin1 lai4/0,1 ; 一份/jat1 fan6/2 ; 羊肉串/joeng4 juk6 cyun3/3
+m: 先来/xiān lái/0,1 ; 一份/yí fèn/2 ; 羊肉串/yáng ròu chuàn/3
+t: 先来/ɬein33 lɔi22/0,1 ; 一份/yit55 fun32/2 ; 羊肉串/yiaŋ22 ŋuk32 tsɔn33/3?
+s: Primero/0 ; tráiganos/1 ; una orden de/2 ; brochetas de cordero./3
+f: D'abord/0 ; une portion de/1,2 ; brochettes d'agneau./3
+d: Erst mal/0 ; eine Portion/1,2 ; Lammspieße./3
+n: 先嚟 / 先来 "first come" is how you start an order and add more later.
+nt: 先 ɬein33, 来 lɔi22, 一 yit55 and 份 fun32 "portion" are in Stephen Li's dictionary.
+
+@ Guess Where We're From | Which country are you from?
+g: you / are / which country / person
+y: 你哋/nei5 dei6/0 ; 係/hai6/1 ; 邊國/bin1 gwok3/2 ; 人呀/jan4 aa3/3
+m: 你们/nǐ men/0 ; 是/shì/1 ; 哪国/nǎ guó/2 ; 人/rén/3
+t: 偌/niak21/0 ; 系/hai32/1 ; 边国/bein33 gɔk55/2? ; 人/ŋin22/3
+s: ¿De qué país/2 ; son/0,1 ; ustedes?/0
+f: Vous venez/0,1 ; de quel pays ?/2,3
+d: Aus welchem Land/2 ; kommt ihr?/0,1
+n: The staff couldn't believe they spoke Chinese. 邊國人 / 哪国人 "which-country person" asks nationality.
+nt: 偌 niak21, 系 hai32 and 国 gɔk55 are in Stephen Li's dictionary; 边 "which" is not confirmed here.
+
+@ Guess Where We're From | Guess!
+g: you / guess
+y: 你/nei5/0 ; 估吓/gu2 haa5/1
+m: 你/nǐ/0 ; 猜/cāi/1
+t: 你/ni33/0 ; 估下/gu55 ha21/1
+s: ¡Adivina!/0,1
+f: Devine !/0,1
+d: Rate mal!/0,1
+n: Cantonese 估 gu2 is "guess"; adding 吓 haa5 makes it a light "have a go".
+nt: 估 gu55 "to guess" is in Stephen Li's dictionary.
+
+@ Guess Where We're From | Lots of people think we look Russian.
+g: many people / think / we / look like / Russians
+y: 好多人/hou2 do1 jan4/0 ; 覺得/gok3 dak1/1 ; 我哋/ngo5 dei6/2 ; 似/ci5/3 ; 俄羅斯人/ngo4 lo4 si1 jan4/4
+m: 很多人/hěn duō rén/0 ; 觉得/jué de/1 ; 我们/wǒ men/2 ; 像/xiàng/3 ; 俄罗斯人/é luó sī rén/4
+t: 好多人/hɔu55 ɔ335 ŋin22/0 ; 谂/nam55/1 ; 我/ŋɔi21/2 ; 好似/hɔu55 ti215/3 ; 俄国人/ŋɔ22 gɔk55 ŋin22/4
+s: Mucha gente/0 ; cree/1 ; que parecemos/2,3 ; rusos./4
+f: Beaucoup de gens/0 ; trouvent/1 ; qu'on a l'air/2,3 ; russes./4
+d: Viele Leute/0 ; finden,/1 ; wir sehen aus/2,3 ; wie Russen./4
+n: 似 ci5 / 像 xiàng "resemble". The staff guessed Korea, then Russia; they were American.
+nt: 好多 hɔu55 ɔ335, 谂 nam55 "think", 我 ŋɔi21 "we", 好似 hɔu55 ti215 "look like" and 俄国 ŋɔ22 gɔk55 "Russia" are in Stephen Li's dictionary.

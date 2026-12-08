@@ -1,0 +1,32 @@
+@ Thanks in Taiwanese | Thank you!
+g: thank you
+y: 多謝/do1 ze6/0
+m: 谢谢/xiè xie/0
+t: 多谢/ɔ33 dia32/0
+s: ¡Gracias!/0
+f: Merci !/0
+d: Danke!/0
+n: From a reel about thanking people in Taiwan. Taiwanese Hokkien says 多謝 to-siā, the same characters as Cantonese 多謝 do1 ze6, the "thanks for a gift or a favor" word.
+nt: 多谢 ɔ33 dia32 "thank you" is in Stephen Li's dictionary.
+
+@ Thanks in Taiwanese | I'm so grateful.
+g: so / grateful
+y: 好/hou2/0 ; 感恩/gam2 jan1/1
+m: 好/hǎo/0 ; 感恩/gǎn ēn/1
+t: 好/hɔu55/0 ; 感恩/gam55 yin33/1?
+s: Estoy muy/0 ; agradecido./1
+f: Je suis très/0 ; reconnaissant./1
+d: Ich bin so/0 ; dankbar./1
+n: For someone who helps you again and again, Taiwanese says 感恩 kám-un "feel grace". It is common in Cantonese and Mandarin too.
+nt: 好 hɔu55 is in Stephen Li's dictionary; 感恩 is not, so its reading is not confirmed.
+
+@ Thanks in Taiwanese | I can't believe my eyes!
+g: see / a ghost
+y: 見/gin3/0 ; 鬼咩/gwai2 me1/1
+m: 见/jiàn/0 ; 鬼了/guǐ le/1
+t: 见/gin33/0? ; 鬼/gi55/1
+s: ¡No puedo/0 ; creerlo!/1
+f: J'hallucine/0 ; !/1
+d: Ich glaub,/0 ; ich seh nicht recht!/1
+n: The punchline: if someone literally hands you his hand, say 看到鬼 khuànn-tio̍h kuí "seeing a ghost". 見鬼 "see a ghost" means "no way, I can't believe it" in Cantonese and Mandarin too.
+nt: 鬼 gi55 "ghost" is in Stephen Li's dictionary; 见 is not confirmed.

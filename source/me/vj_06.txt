@@ -1,0 +1,300 @@
+= 600 If you don't, I'll pick them for you.
+vi: Bạn/0 ; không biết/1 ; thì/- ; tôi/2 ; chọn/5 ; giúp/3 ; bạn/4
+ja: わからなければ{wakaranakereba}/1 ; 私が{watashi ga}/2 ; 選んであげる{erande ageru}/5,3
+= 601 You asked me to pick, so they'll be good!
+vi: Bạn/0 ; nhờ/1 ; tôi/2 ; chọn/3 ; thì/4 ; ngon thôi!/5
+ja: 私に{watashi ni}/2 ; 選ばせたら{erabasetara}/3,1,4 ; 間違いないよ！{machigai nai yo!}/5
+= 602 Has this stall been here a long time?
+vi: Sạp/0 ; này/0 ; mở/1 ; lâu/2 ; chưa?/2
+ja: このお店{kono omise}/0 ; 長いんですか？{nagai n desu ka?}/1,2
+= 603 Oh, decades!
+vi: Ồ/- ; mấy chục/0 ; năm rồi!/1
+ja: もう{mō}/- ; 何十年も！{nanjūnen mo!}/0,1
+= 604 Thirty dollars is fine.
+vi: Ba mươi/0 ; đồng/1 ; được rồi/2
+ja: 三十ドルで{sanjū doru de}/0,1 ; いいよ{ii yo}/2
+= 605 Do you want some scallions?
+vi: Có lấy/0 ; hành lá/1 ; không?/0
+ja: ネギ{negi}/1 ; いる？{iru?}/0
+= 606 Are the scallions free?
+vi: Hành lá/0 ; có phải/1 ; cho không?/2
+ja: ネギは{negi wa}/0 ; おまけ？{omake?}/2,1
+= 607 If you like it, come back for more!
+vi: Bạn/0 ; thấy/1 ; ngon/2 ; thì/3 ; lại/4 ; ghé nhé!/5
+ja: おいしかったら{oishikattara}/2,1,3 ; また{mata}/4 ; 来てね！{kite ne!}/5
+= 608 Thank you, thank you!
+vi: Cảm ơn/0 ; cảm ơn/1
+ja: ありがとう{arigatō}/0,1 ; ありがとう！{arigatō!}/0
+= 609 Have you eaten yet?
+vi: Bạn/0 ; ăn/1 ; cơm/2 ; chưa?/3
+ja: ご飯{gohan}/2 ; 食べた？{tabeta?}/1,3
+= 610 I've eaten!
+vi: Ăn rồi!/0
+ja: 食べた！{tabeta!}/0
+= 611 Are you home yet?
+vi: Về/0 ; nhà/1 ; chưa?/2
+ja: もう{mō}/2 ; 家に{ie ni}/1 ; 着いた？{tsuita?}/0
+= 612 I'm home!
+vi: Tới rồi!/0
+ja: 着いた！{tsuita!}/0
+= 613 Have you paid the bill?
+vi: Trả/0 ; tiền/1 ; chưa?/2
+ja: もう{mō}/2 ; お会計{okaikei}/1 ; した？{shita?}/0
+= 614 I've paid!
+vi: Trả rồi!/0
+ja: 払った！{haratta!}/0
+= 615 Got it?
+vi: Hiểu/0 ; chưa?/1
+ja: わかった？{wakatta?}/0,1
+= 616 Mouth
+vi: Miệng/0
+ja: 口{kuchi}/0
+= 617 To eat
+vi: Ăn/0
+ja: 食べる{taberu}/0
+= 618 To taste
+vi: Nếm/0
+ja: 味わう{ajiwau}/0
+= 619 He has good character.
+vi: Anh ấy/0 ; tính tình/1 ; rất tốt/2
+ja: 彼は{kare wa}/0 ; 人柄が{hitogara ga}/1 ; とてもいい{totemo ii}/2
+= 620 The sun
+vi: Mặt trời/0
+ja: 太陽{taiyō}/0
+= 621 New Year's Day
+vi: Mùng một Tết/0
+ja: 元旦{gantan}/0
+= 622 Tomorrow
+vi: Ngày mai/0
+ja: 明日{ashita}/0
+= 623 Eye
+vi: Mắt/0
+ja: 目{me}/0
+= 624 Hand
+vi: Tay/0
+ja: 手{te}/0
+= 625 To look
+vi: Nhìn/0
+ja: 見る{miru}/0
+= 626 So much seafood!
+vi: Nhiều/0 ; hải sản/1 ; quá!/0
+ja: 海鮮が{kaisen ga}/1 ; いっぱい！{ippai!}/0
+= 627 Hello, uncle, I want to buy some beef to stir-fry.
+vi: Chào/1 ; chú/0 ; tôi/2 ; muốn/3 ; mua/4 ; thịt bò/5 ; để/6 ; xào/7
+ja: おじさん{ojisan}/0 ; こんにちは{konnichiwa}/1 ; 炒め物用の{itamemono yō no}/7,6 ; 牛肉が{gyūniku ga}/5 ; 欲しいです{hoshii desu}/3,4
+= 628 How much do you want?
+vi: Lấy/- ; bao nhiêu?/0
+ja: どのくらい？{dono kurai?}/0
+= 629 Five hundred grams.
+vi: Năm trăm/0 ; gram/1
+ja: 五百{gohyaku}/0 ; グラム{guramu}/1
+= 630 Do you want it fatty?
+vi: Bạn/0 ; muốn/1 ; có mỡ/2 ; không?/1
+ja: 脂身{aburami}/2 ; あるのがいい？{aru no ga ii?}/1
+= 631 This one, this one.
+vi: Cái này/0 ; cái này/1
+ja: これ{kore}/0 ; これ{kore}/1
+= 632 Thank you, thank you!
+vi: Cảm ơn/0 ; cảm ơn!/0
+ja: ありがとう{arigatō}/0 ; ありがとう！{arigatō!}/0
+= 633 I bought some beef.
+vi: Tôi/0 ; mua/1 ; thịt bò/2
+ja: 牛肉を{gyūniku o}/2 ; 買った{katta}/1
+= 634 This cost sixty dollars.
+vi: Cái này/0 ; sáu mươi/1 ; đồng/2
+ja: これ{kore}/0 ; 六十ドル{rokujū doru}/1,2
+= 635 I'm going to buy some vegetables.
+vi: Tôi/0 ; đi/1 ; mua rau/2
+ja: 野菜を{yasai o}/2 ; 買いに{kai ni}/2 ; 行く{iku}/1
+= 636 One watermelon.
+vi: Một/0 ; quả dưa hấu/1
+ja: スイカ{suika}/1 ; 一つ{hitotsu}/0
+= 637 Fifty-eight.
+vi: Năm mươi tám/0
+ja: 五十八{gojūhachi}/0
+= 638 Can I pay with Octopus?
+vi: Trả bằng thẻ Octopus/0 ; được không?/1
+ja: オクトパスで{okutopasu de}/0 ; 払える？{haraeru?}/1
+= 639 Yes, you can.
+vi: Được/0
+ja: いいよ{ii yo}/0
+= 640 I'll bag it for you.
+vi: Tôi/0 ; bỏ túi/2 ; cho bạn/1
+ja: 袋に{fukuro ni}/2 ; 入れるね{ireru ne}/2
+= 641 Ah, how much is it?
+vi: À/- ; bao nhiêu tiền?/0
+ja: あ{a}/- ; いくら？{ikura?}/0
+= 642 Ten dollars.
+vi: Mười/0 ; đồng/1
+ja: 十ドル{jū doru}/0,1
+= 643 I bought so much stuff.
+vi: Tôi/0 ; mua/1 ; nhiều/2 ; đồ/3 ; quá/2
+ja: いっぱい{ippai}/2 ; 買っちゃった{katchatta}/1
+= 644 It's so heavy!
+vi: Nặng/1 ; quá!/0
+ja: 重い！{omoi!}/1
+= 645 Let's go to Yuen Long to eat.
+vi: Đi/0 ; Nguyên Lãng/1 ; ăn/2 ; đi/-
+ja: 元朗に{Yuenron ni}/1 ; 食べに{tabe ni}/2 ; 行こう{ikō}/0
+= 646 Chicken wing tips
+vi: Đầu cánh gà/0
+ja: 手羽先{tebasaki}/0
+= 647 Finished eating
+vi: Ăn xong/0
+ja: 食べ終わった{tabeowatta}/0
+= 648 Sweet potato
+vi: Khoai lang/0
+ja: さつまいも{satsumaimo}/0
+= 649 Cat
+vi: Con mèo/0
+ja: 猫{neko}/0
+= 650 Camera
+vi: Máy ảnh/0
+ja: カメラ{kamera}/0
+= 651 Bus
+vi: Xe buýt/0
+ja: バス{basu}/0
+= 652 Bubble tea
+vi: Trà sữa trân châu/0
+ja: タピオカミルクティー{tapioka miruku tī}/0
+= 653 Capsule toy
+vi: Đồ chơi gacha/0
+ja: ガチャガチャ{gachagacha}/0
+= 654 Sichuan fish with pickled greens
+vi: Cá nấu dưa chua/0
+ja: 酸菜魚{sansaigyo}/0
+= 655 Pay the bill
+vi: Tính tiền/0
+ja: お会計{okaikei}/0
+= 656 So full!
+vi: No/1 ; quá!/0
+ja: お腹いっぱい！{onaka ippai!}/0,1
+= 657 Go home
+vi: Về nhà/0
+ja: 家に帰る{ie ni kaeru}/0
+= 658 Mommy, your husband is calling!
+vi: Mẹ ơi/0 ; chồng mẹ/1 ; gọi kìa!/2
+ja: ママ{mama}/0 ; 旦那さんから{dannasan kara}/1 ; 電話だよ！{denwa da yo!}/2
+= 659 I'm busy right now, answer it for me.
+vi: Mẹ/0 ; đang/1 ; bận/2 ; con/3 ; nghe/5 ; giúp mẹ/4
+ja: 今{ima}/1 ; 忙しいから{isogashii kara}/2 ; 代わりに{kawari ni}/4 ; 出て{dete}/5
+= 660 What should I say?
+vi: Con/0 ; nên/1 ; nói/3 ; gì?/2
+ja: 何て{nante}/2 ; 言えば{ieba}/3 ; いい？{ii?}/1
+= 661 Just say it the way I always do.
+vi: Mẹ/0 ; thường/1 ; nói sao/2 ; con/3 ; cứ/4 ; nói vậy/5 ; là được/6
+ja: いつも{itsumo}/1 ; 私が{watashi ga}/0 ; 言ってる通りに{itteru tōri ni}/2 ; 言えば{ieba}/5 ; いいの{ii no}/6
+= 662 Where on earth have you been?!
+vi: Anh/- ; chết dí/0 ; ở đâu/2 ; vậy hả?!/1
+ja: 一体{ittai}/0 ; どこ{doko}/2 ; ほっつき歩いてるの？！{hottsuki aruiteru no?!}/1
+= 663 What time is it now?!
+vi: Bây giờ/0 ; mấy giờ rồi?!/1
+ja: 今{ima}/0 ; 何時だと思ってるの？！{nanji da to omotteru no?!}/1
+= 664 Get back here right now!
+vi: Còn không/0 ; về/2 ; ngay!/1
+ja: さっさと{sassato}/1 ; 帰ってきなさい！{kaette kinasai!}/2
+= 665 Excuse me!
+vi: Xin lỗi!/0
+ja: すみません！{sumimasen!}/0
+= 666 Handsome, what would you like?
+vi: Anh đẹp trai/0 ; muốn/1 ; gì?/2
+ja: お兄さん{onīsan}/0 ; 何に{nani ni}/2 ; する？{suru?}/1
+= 667 Do you have any sugar?
+vi: Có/0 ; đường/1 ; không?/0
+ja: 砂糖{satō}/1 ; ありますか？{arimasu ka?}/0
+= 668 Oh, soup!
+vi: À/0 ; súp!/1
+ja: あ{a}/0 ; スープね！{sūpu ne!}/1
+= 669 Borscht, Chinese soup or cream soup
+vi: Súp củ dền/0 ; canh Tàu/1 ; hay súp kem/2
+ja: ボルシチ{borushichi}/0 ; 中華スープ{chūka sūpu}/1 ; クリームスープ{kurīmu sūpu}/2
+= 670 Sugar! Not soup!
+vi: Đường!/0 ; Không phải/1 ; súp!/2
+ja: 砂糖！{satō!}/0 ; スープ{sūpu}/2 ; じゃない！{ja nai!}/1
+= 671 So, is there any sugar?
+vi: Vậy/0 ; có/1 ; đường/2 ; không?/1
+ja: で{de}/0 ; 砂糖{satō}/2 ; あるの？{aru no?}/1
+= 672 Thanks (for the help)!
+vi: Cảm ơn!/0
+ja: ありがとう！{arigatō!}/0
+= 673 Thank you (for the gift)!
+vi: Cảm ơn!/0
+ja: ありがとう！{arigatō!}/0
+= 674 No problem.
+vi: Không/0 ; sao/1
+ja: 大丈夫{daijōbu}/0,1
+= 675 You're welcome.
+vi: Không có/0 ; gì/1
+ja: どういたしまして{dōitashimashite}/0,1
+= 676 No need!
+vi: Không cần!/0
+ja: いいよいいよ！{ii yo ii yo!}/0
+= 677 Don't mention it, it's nothing.
+vi: Chuyện nhỏ/0
+ja: お安い御用{oyasui goyō}/0
+= 678 Oh, stop it! (between friends)
+vi: Nói/0 ; mấy cái đó/1 ; làm gì!/-
+ja: 水くさいなあ！{mizukusai nā!}/0,1
+= 679 I'm eating.
+vi: Tôi/0 ; đang/2 ; ăn/1
+ja: 食べ{tabe}/1 ; ている{te iru}/2
+= 680 He's running.
+vi: Anh ấy/0 ; đang/2 ; chạy/1
+ja: 彼は{kare wa}/0 ; 走っ{hashit}/1 ; ている{te iru}/2
+= 681 They're sleeping.
+vi: Họ/0 ; đang/2 ; ngủ/1
+ja: 彼らは{karera wa}/0 ; 寝{ne}/1 ; ている{te iru}/2
+= 682 She did it.
+vi: Cô ấy/0 ; đã/2 ; làm/1
+ja: 彼女が{kanojo ga}/0 ; し{shi}/1 ; た{ta}/2
+= 683 I'm going to have lunch.
+vi: Tôi/0 ; sắp/1 ; ăn/2 ; trưa/3
+ja: これから{kore kara}/1 ; お昼を{ohiru o}/3 ; 食べる{taberu}/2
+= 684 She's about to arrive.
+vi: Cô ấy/0 ; sắp/1 ; tới/2
+ja: 彼女は{kanojo wa}/0 ; もうすぐ{mō sugu}/1 ; 着く{tsuku}/2
+= 685 I've had lunch.
+vi: Tôi/0 ; ăn/1 ; trưa/3 ; rồi/2
+ja: お昼は{ohiru wa}/3 ; もう{mō}/2 ; 食べ終わった{tabeowatta}/1,2
+= 686 I've watched the movie.
+vi: Tôi/0 ; xem/1 ; bộ/3 ; phim/4 ; đó/3 ; rồi/2
+ja: その{sono}/3 ; 映画は{eiga wa}/4 ; もう{mō}/2 ; 見た{mita}/1
+= 687 I need to poop so bad!
+vi: Tôi/0 ; mắc/2 ; ị/2 ; quá!/1
+ja: うんち{unchi}/2 ; めっちゃ{metcha}/1 ; したい！{shitai!}/2
+= 688 I need to pee.
+vi: Tôi/0 ; mắc tè/1
+ja: おしっこ{oshikko}/1 ; したい{shitai}/1
+= 689 I'll go to the bathroom first.
+vi: Tôi/0 ; đi/1 ; vệ sinh/2 ; trước/3
+ja: 先に{saki ni}/3 ; トイレ{toire}/2 ; 行ってくる{itte kuru}/1
+= 690 Where's the bathroom?
+vi: Nhà vệ sinh/0 ; ở/1 ; đâu?/2
+ja: トイレは{toire wa}/0 ; どこ{doko}/2 ; ですか？{desu ka?}/1
+= 691 Can I use your bathroom?
+vi: Cho tôi/0 ; mượn/1 ; nhà vệ sinh/2 ; chút/3 ; được không?/0
+ja: トイレ{toire}/2 ; 借りても{karite mo}/1 ; いいですか？{ii desu ka?}/0
+= 692 There's no toilet paper!
+vi: Hết/0 ; giấy vệ sinh/1 ; rồi!/-
+ja: トイレットペーパーが{toirettopēpā ga}/1 ; ない！{nai!}/0
+= 693 Remember to wash your hands!
+vi: Nhớ/0 ; rửa tay!/1
+ja: 手を洗うの{te o arau no}/1 ; 忘れないで！{wasurenaide!}/0
+= 694 Seriously?!
+vi: Thật hả trời?!/0
+ja: マジで？！{maji de?!}/0
+= 695 Are you kidding me? That's so expensive!
+vi: Đùa à?/0 ; đắt/2 ; thật!/1
+ja: 冗談でしょ？{jōdan desho?}/0 ; 高すぎ！{takasugi!}/2,1
+= 696 Really?
+vi: Thật không?/0
+ja: 本当？{hontō?}/0
+= 697 You must be joking!
+vi: Bạn/0 ; đùa/1 ; chắc!/2
+ja: 冗談でしょ！{jōdan desho!}/1,2
+= 698 That's ridiculous!
+vi: Vô lý/1 ; quá!/0
+ja: ありえない！{arienai!}/0,1
+= 699 You scared me to death!
+vi: Làm tôi/1 ; sợ chết khiếp!/0
+ja: びっくりした！{bikkuri shita!}/0,1

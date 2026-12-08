@@ -143,9 +143,14 @@ data += parse("batches/guangzhou.txt") # "Cantonese in Guangzhou" (street interv
 data += parse("batches/sushi.txt") # "Sushi Night"
 data += parse("batches/catvillage.txt") # "Cat Village"
 data += parse("batches/comingthrough.txt") # "Coming Through"
-data += parse("batches/banhmi.txt") # "Banh Mi Stand", last topic
+data += parse("batches/banhmi.txt") # "Banh Mi Stand"
+data += parse("batches/taiwanthanks.txt") # "Thanks in Taiwanese"
+data += parse("batches/gansu.txt") # "Bike Ride in Gansu"
+data += parse("batches/protein.txt") # "Protein Powder"
+data += parse("batches/guessus.txt") # "Guess Where We're From"
+data += parse("batches/jackfruit.txt") # "Jackfruit Auntie", last topic
 
-order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not", "Who Did This?", "Pronouns", "Chinese Medicine Doctor", "Trust the Process", "Big Boss", "Hot Pot", "Countryside Trip", "What a Coincidence!", "No Time!", "Hong Kong Slang", "Losing Weight", "Soft Rice", "Dark House", "Soup for a Cold", "Ironing or Soup?", "Noodle Lunch", "This or That?", "Three Ways to Say Can", "Daily Routine", "Pressure Cooker", "Teaching Dad Cantonese", "Meal Prep", "Pricey Tea", "Light and Dark", "Old Beijing", "Almost There", "Accidental Call", "Tea Tapping", "Little Learner", "Snow in Beijing", "Taiwan Breakfast", "Taco Truck", "Head or Hair?", "Night Market Skewers", "Cantonese in Guangzhou", "Sushi Night", "Cat Village", "Coming Through", "Banh Mi Stand"]
+order = ["Start Here", "Talking About the Day", "Quick Patterns", "Greetings", "Getting to know you", "Family", "Visiting", "Meals", "Small Talk", "Plans", "Around the House", "Cooking Together", "Family Events", "Road Trip", "Travel", "Weather", "Work", "School", "Hobbies", "Swimming", "Running & Biking", "Shopping", "Pets", "Health", "Helping Out", "Learning", "Holidays", "Feelings", "Joking Around", "Goodbyes", "Word Fun", "Food Words", "Mom Talk", "Eating Out", "Colors", "Herbal Shop", "Wet Market", "Saying Yes", "Character Pictures", "Market Run", "Day in Yuen Long", "Taking Dad's Call", "Soup or Sugar", "You're Welcome", "Tense Formulas", "Bathroom Break", "No Way!", "Songs", "Cat Cuddles", "Tone Pair 2-2", "Finding the Way", "Yes or Not", "Who Did This?", "Pronouns", "Chinese Medicine Doctor", "Trust the Process", "Big Boss", "Hot Pot", "Countryside Trip", "What a Coincidence!", "No Time!", "Hong Kong Slang", "Losing Weight", "Soft Rice", "Dark House", "Soup for a Cold", "Ironing or Soup?", "Noodle Lunch", "This or That?", "Three Ways to Say Can", "Daily Routine", "Pressure Cooker", "Teaching Dad Cantonese", "Meal Prep", "Pricey Tea", "Light and Dark", "Old Beijing", "Almost There", "Accidental Call", "Tea Tapping", "Little Learner", "Snow in Beijing", "Taiwan Breakfast", "Taco Truck", "Head or Hair?", "Night Market Skewers", "Cantonese in Guangzhou", "Sushi Night", "Cat Village", "Coming Through", "Banh Mi Stand", "Thanks in Taiwanese", "Bike Ride in Gansu", "Protein Powder", "Guess Where We're From", "Jackfruit Auntie"]
 data.sort(key = lambda p: order.index(p["cat"]))
 
 for p in data:
@@ -167,7 +172,7 @@ def me_tokens(line):
         out.append({"hz": hz, "rom": rom, "refs": [] if refs == "-" else [int(r) for r in refs.split(",")]})
     return out
 
-ME_TOK = {"fa": "fa", "la": "apc", "he": "he", "tr": "tr", "pt": "pt"}
+ME_TOK = {"fa": "fa", "la": "apc", "he": "he", "tr": "tr", "pt": "pt", "vi": "vi", "ja": "ja"}
 ME_FULL = {"fw": "fa_w", "eg": "arz", "ms": "ar"}
 by_en = {p["en"]: p for p in data}
 miss = []
@@ -188,7 +193,7 @@ for f in sorted(glob.glob("me/*.txt")):
             t, _, r = line[4:].partition(" || ")
             cur[ME_FULL[line[:2]]] = {"t": t.strip(), "r": r.strip()}
 if miss: print("me: unmatched", len(miss), miss[:3])
-print("me coverage:", {k: sum(1 for p in data if p.get(k)) for k in ["pt", "fa", "fa_w", "apc", "arz", "ar", "he", "tr"]})
+print("me coverage:", {k: sum(1 for p in data if p.get(k)) for k in ["pt", "fa", "fa_w", "apc", "arz", "ar", "he", "tr", "vi", "ja"]})
 
 # Google Translate's version of each sentence (gathered daily by google_ref.py), shown "for comparison".
 # Older Cantonese/Mandarin lines from the google*.txt files are kept where they exist.
