@@ -1,0 +1,65 @@
+@ Chaozhou Snacks | Here, here, here!
+g: here
+y: 呢度呢度呢度/ni1 dou6 ni1 dou6 ni1 dou6/0
+m: 这里这里这里/zhè lǐ zhè lǐ zhè lǐ/0
+t: 该埞该埞/kɔi21 tiaŋ215 kɔi21 tiaŋ215/0
+s: ¡Aquí, aquí, aquí!/0
+f: Ici, ici, ici !/0
+d: Hier, hier, hier!/0
+n: From a reel where a local guide takes a visitor to try street snacks in Chaozhou, Guangdong. Said while waving you over to the right stall.
+nt: 该埞 kɔi21 tiaŋ215 "here" is in Stephen Li's dictionary.
+
+@ Chaozhou Snacks | This is the best drink here.
+g: here / most / good to drink
+y: 呢度/ni1 dou6/0 ; 最/zeoi3/1 ; 好飲嘅/hou2 jam2 ge3/2
+m: 这里/zhè lǐ/0 ; 最/zuì/1 ; 好喝的/hǎo hē de/2
+t: 该埞/kɔi21 tiaŋ215/0 ; 最/dui33/1 ; 好饮/hɔu55 ŋim55/2
+s: Esta es/- ; la mejor bebida/1,2 ; de aquí./0
+f: C'est/- ; la meilleure boisson/1,2 ; d'ici./0
+d: Das ist/- ; das beste Getränk/1,2 ; hier./0
+n: "Good to drink" 好飲 / 好喝 is the drink version of "tasty" 好食 / 好吃.
+nt: 最 dui33 and 饮 ŋim55 "drink" are in Stephen Li's dictionary.
+
+@ Chaozhou Snacks | This amla juice tastes better.
+g: this / amla juice / tastes / better
+y: 呢個/ni1 go3/0 ; 油柑汁/jau4 gam1 zap1/1 ; 飲落/jam2 lok6/2 ; 好啲/hou2 di1/3
+m: 这个/zhè ge/0 ; 油柑汁/yóu gān zhī/1 ; 喝起来/hē qǐ lái/2 ; 好一点/hǎo yì diǎn/3
+t: 该个/kɔi21 gɔi33/0 ; 油柑汁/yiu22 gam33 dzap55/1? ; 饮/ŋim55/2 ; 好滴/hɔu55 nit55/3
+s: Este/0 ; jugo de amla/1 ; sabe/2 ; mejor./3
+f: Ce/0 ; jus d'amla/1 ; a meilleur goût./2,3
+d: Dieser/0 ; Amla-Saft/1 ; schmeckt/2 ; besser./3
+n: 油柑 yóu gān (amla, Indian gooseberry) juice is a Chaozhou favorite: sour first, sweet after.
+nt: 饮 ŋim55 and 滴 nit55 are in Stephen Li's dictionary; 油柑 is not confirmed.
+
+@ Chaozhou Snacks | It's so sour!
+g: so / sour
+y: 好/hou2/0 ; 酸/syun1/1
+m: 好/hǎo/0 ; 酸/suān/1
+t: 好/hɔu55/0 ; 酸/ɬɔn33/1
+s: ¡Qué/0 ; ácido!/1
+f: C'est trop/0 ; acide !/1
+d: So/0 ; sauer!/1
+n: The visitor's face says it all.
+nt: 酸 ɬɔn33 "sour" is in Stephen Li's dictionary.
+
+@ Chaozhou Snacks | Where did you get this?
+g: this / you / where / bought
+y: 呢個/ni1 go3/0 ; 你/nei5/1 ; 喺邊度/hai2 bin1 dou6/2 ; 買㗎/maai5 gaa3/3
+m: 这个/zhè ge/0 ; 你/nǐ/1 ; 从哪里/cóng nǎ lǐ/2 ; 买来的/mǎi lái de/3
+t: 该个/kɔi21 gɔi33/0 ; 你/ni33/1 ; 在边埞/dɔi32 bein33 tiaŋ215/2? ; 买/mai33/3
+s: ¿Dónde/2 ; compraste/1,3 ; esto?/0
+f: Où/2 ; tu as acheté/1,3 ; ça ?/0
+d: Wo/2 ; hast du/1 ; das/0 ; gekauft?/3
+n: The guide spots that the visitor's juice came from another shop.
+nt: 买 mai33 "buy" is in Stephen Li's dictionary.
+
+@ Chaozhou Snacks | Drink this one!
+g: drink / this
+y: 飲/jam2/0 ; 呢個/ni1 go3/1
+m: 喝/hē/0 ; 这个/zhè ge/1
+t: 饮/ŋim55/0 ; 该个/kɔi21 gɔi33/1
+s: ¡Bebe/0 ; este!/1
+f: Bois/0 ; celui-ci !/1
+d: Trink/0 ; das hier!/1
+n: The guide swaps the store-bought juice for the good stuff.
+nt: 饮 ŋim55 and 该个 kɔi21 gɔi33 are in Stephen Li's dictionary.

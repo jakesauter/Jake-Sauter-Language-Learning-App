@@ -1,0 +1,43 @@
+@ Vietnamese Wife? | With a mask on, how would I know?
+g: wearing a mask / how / know
+y: 戴住口罩/daai3 zyu6 hau2 zaau3/0 ; 我點/ngo5 dim2/1 ; 知呀/zi1 aa3/2
+m: 戴着口罩/dài zhe kǒu zhào/0 ; 我怎么/wǒ zěn me/1 ; 知道/zhī dào/2
+t: 戴住口罩/ai33 dzi32 həu55 dzɔu215/0 ; 我点/ŋɔi33 iam55/1? ; 知/di33/2?
+s: Con mascarilla,/0 ; ¿cómo/1 ; voy a saber?/2
+f: Avec un masque,/0 ; comment/1 ; je peux savoir ?/2
+d: Mit Maske,/0 ; woher soll ich/1 ; das wissen?/2
+n: From a reel where a tall foreign traveler banters with a Vietnamese girl at a rice-terrace lookout. She said: "Đeo khẩu trang thì sao biết?"
+nt: 戴 ai33 "wear" and 口罩 həu55 dzɔu215 "face mask" are in Stephen Li's dictionary.
+
+@ Vietnamese Wife? | Take off your mask!
+g: take off / mask
+y: 除咗/ceoi4 zo2/0 ; 個口罩佢啦/go3 hau2 zaau3 keoi5 laa1/1
+m: 摘下/zhāi xià/0 ; 口罩吧/kǒu zhào ba/1
+t: 除/tsui22/0 ; 口罩/həu55 dzɔu215/1
+s: ¡Quítate/0 ; la mascarilla!/1
+f: Enlève/0 ; ton masque !/1
+d: Nimm/0 ; die Maske ab!/1
+n: Cantonese uses 除 ceoi4 "remove" for taking off hats, masks and shoes.
+nt: 除 tsui22 "take off (clothes)" and 口罩 həu55 dzɔu215 are in Stephen Li's dictionary.
+
+@ Vietnamese Wife? | Are you looking for a Vietnamese wife?
+g: you / come / find / Vietnamese wife
+y: 你/nei5/0 ; 係咪嚟/hai6 mai6 lai4/1 ; 搵/wan2/2 ; 越南老婆呀/jyut6 naam4 lou5 po4 aa3/3
+m: 你/nǐ/0 ; 是来/shì lái/1 ; 找/zhǎo/2 ; 越南老婆吗/yuè nán lǎo pó ma/3
+t: 你/ni33/0 ; 系唔系来/hai32 m22 hai32 lɔi22/1 ; 揾/vun55/2? ; 越南老婆/yɔt32 nam22 lɔu55 pɔ21/3
+s: ¿Viniste/0,1 ; a buscar/2 ; una esposa vietnamita?/3
+f: Tu es venu/0,1 ; chercher/2 ; une femme vietnamienne ?/3
+d: Bist du hier,/0,1 ; um eine vietnamesische Frau/3 ; zu finden?/2
+n: Vietnamese: "Lấy vợ Việt Nam hả anh?" A classic joke Vietnamese people make with foreign men.
+nt: 来 lɔi22 and 老婆 lɔu55 pɔ21 "wife" are in Stephen Li's dictionary.
+
+@ Vietnamese Wife? | Deal, deal, deal!
+g: deal
+y: 搞掂搞掂/gaau2 dim6 gaau2 dim6/0
+m: 成交成交/chéng jiāo chéng jiāo/0
+t: 搞掂/gau55 iam32/0?
+s: ¡Trato, trato, trato!/0
+f: Marché conclu !/0
+d: Abgemacht, abgemacht!/0
+n: Vietnamese "Chốt, chốt, chốt!" (lock it in). Mandarin 成交 "deal done"; Cantonese 搞掂 "sorted".
+nt: 搞掂 is not confirmed in Stephen Li's dictionary.

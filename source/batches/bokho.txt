@@ -1,0 +1,65 @@
+@ Bò Kho Lunch | Looks delicious!
+g: looks / delicious
+y: 睇落/tai2 lok6/0 ; 好好食/hou2 hou2 sik6/1
+m: 看起来/kàn qǐ lái/0 ; 很好吃/hěn hǎo chī/1
+t: 睇落/hai55 lɔk32/0? ; 好好吃/hɔu55 hɔu55 hiak33/1
+s: ¡Se ve/0 ; riquísimo!/1
+f: Ça a l'air/0 ; délicieux !/1
+d: Sieht/0 ; lecker aus!/1
+n: From a reel where a traveler eats bò kho (Vietnamese beef stew) at a street stall and the aunties adopt him. Vietnamese: "Nhìn ngon!"
+nt: 睇 hai55 and 好吃 hɔu55 hiak33 are in Stephen Li's dictionary.
+
+@ Bò Kho Lunch | How do I eat this?
+g: this / how / eat
+y: 呢個/ni1 go3/0 ; 點/dim2/1 ; 食呀/sik6 aa3/2
+m: 这个/zhè ge/0 ; 怎么/zěn me/1 ; 吃/chī/2
+t: 该个/kɔi21 gɔi33/0 ; 点/iam55/1? ; 吃/hiak33/2
+s: ¿Cómo/1 ; se come/2 ; esto?/0
+f: Comment/1 ; on mange/2 ; ça ?/0
+d: Wie/1 ; isst man/2 ; das?/0
+n: Vietnamese: "Làm sao ăn cái này?" The answer was to dip the bread in the stew.
+nt: 该个 kɔi21 gɔi33 and 吃 hiak33 are in Stephen Li's dictionary.
+
+@ Bò Kho Lunch | Dip it!
+g: dip
+y: 點嚟食/dim2 lai4 sik6/0
+m: 蘸着吃/zhàn zhe chī/0
+t: 蘸/ləm33/0
+s: ¡Mójalo!/0
+f: Trempe-le !/0
+d: Eintunken!/0
+n: Vietnamese "Chấm!" Cantonese 點 dim2 also means "dip": 點豉油 "dip in soy sauce".
+nt: 蘸 ləm33 "dip in sauce" is in Stephen Li's dictionary; 点 iam55 also means "dip" there.
+
+@ Bò Kho Lunch | I'm American.
+g: I / am / American
+y: 我/ngo5/0 ; 係/hai6/1 ; 美國人/mei5 gwok3 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 美国人/měi guó rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 美国人/mi21 gɔk55 ŋin22/2
+s: Soy/0,1 ; estadounidense./2
+f: Je suis/0,1 ; américain./2
+d: Ich bin/0,1 ; Amerikaner./2
+n: Vietnamese: "Người Mỹ" "American person". Same pattern in Chinese: country + 人.
+nt: 美国 mi21 gɔk55 is in Stephen Li's dictionary.
+
+@ Bò Kho Lunch | I like being on my own.
+g: I / like / on my own
+y: 我/ngo5/0 ; 鍾意/zung1 ji3/1 ; 一個人/jat1 go3 jan4/2
+m: 我/wǒ/0 ; 喜欢/xǐ huan/1 ; 一个人/yí ge rén/2
+t: 我/ŋɔi33/0 ; 中意/dzəŋ33 yi33/1 ; 一个佬/yit55 gɔi33 lɔu55/2
+s: Me gusta/0,1 ; estar solo./2
+f: J'aime/0,1 ; être seul./2
+d: Ich bin gern/0,1 ; allein./2
+n: His answer when the aunties tried to set him up. Vietnamese: "Mình thích một mình."
+nt: 中意 dzəŋ33 yi33 and (一)个佬 yit55 gɔi33 lɔu55 "on one's own" are in Stephen Li's dictionary.
+
+@ Bò Kho Lunch | It's okay, no worries.
+g: it's okay / no worries
+y: 冇事/mou5 si6/0 ; 唔緊要/m4 gan2 jiu3/1
+m: 没事/méi shì/0 ; 没关系/méi guān xi/1
+t: 冇计/mɔu33 gai33/0 ; 唔紧要/m22 gin55 yiau33/1
+s: Está bien,/0 ; no te preocupes./1
+f: C'est bon,/0 ; t'inquiète pas./1
+d: Schon gut,/0 ; keine Sorge./1
+n: What the aunties said when they wouldn't let him pay. Vietnamese: "Không sao."
+nt: 冇计 mɔu33 gai33 and 唔紧要 m22 gin55 yiau33 "don't worry about it" are in Stephen Li's dictionary.

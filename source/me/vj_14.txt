@@ -1,0 +1,87 @@
+= 1081 How are you? I'm good.
+vi: Khỏe không?/0 ; Khỏe./1
+ja: 元気？{genki?}/0 ; 元気だよ{genki da yo}/1
+= 1082 Look at the fresh falafel!
+vi: Nhìn/0 ; falafel/2 ; tươi nè!/1
+ja: 見て{mite}/0 ; 揚げたての{agetate no}/1 ; ファラフェル！{farafueru!}/2
+= 1083 You make this yourself, right? Every day.
+vi: Cái này/0 ; anh/1 ; tự làm/2 ; phải không?/3 ; Ngày nào cũng làm./4
+ja: これ{kore}/0 ; 自分で作ってるの？{jibun de tsukutteru no?}/1,2,3 ; 毎日{mainichi}/4
+= 1084 It's crunchy outside and soft inside.
+vi: Bên ngoài/0 ; giòn/1 ; bên trong/2 ; mềm/3
+ja: 外は{soto wa}/0 ; カリカリ{karikari}/1 ; 中は{naka wa}/2 ; ふわふわ{fuwafuwa}/3
+= 1085 Pickles are very important.
+vi: Dưa chua/0 ; rất/1 ; quan trọng/2
+ja: ピクルスは{pikurusu wa}/0 ; とても{totemo}/1 ; 大事{daiji}/2
+= 1086 Not too much hot sauce.
+vi: Đừng/0 ; cho nhiều/1 ; tương ớt/2
+ja: 辛いソースは{karai sōsu wa}/2 ; 少なめで{sukuname de}/0,1
+= 1087 Number 20? Here I am!
+vi: Số 20?/0 ; Đây rồi!/1
+ja: 20番？{nijūban?}/0 ; はーい！{hāi!}/1
+= 1088 Please, have a seat!
+vi: Mời/0 ; ngồi!/1
+ja: どうぞ{dōzo}/0 ; お座りください！{osuwari kudasai!}/1
+= 1089 What would you like to try?
+vi: Bạn/0 ; muốn/1 ; thử/2 ; gì?/3
+ja: 何を{nani o}/3 ; 試食{shishoku}/2 ; したい？{shitai?}/1
+= 1090 Pistachio and hazelnut.
+vi: Hạt dẻ cười/0 ; và/1 ; hạt phỉ/2
+ja: ピスタチオ{pisutachio}/0 ; と{to}/1 ; ヘーゼルナッツ{hēzerunattsu}/2
+= 1091 I first came to China as a student.
+vi: Lúc đầu/1 ; tôi/0 ; đến Trung Quốc/3 ; là sinh viên/2
+ja: 最初は{saisho wa}/1 ; 留学生として{ryūgakusei to shite}/2 ; 中国に来ました{Chūgoku ni kimashita}/3
+= 1092 It's on the house.
+vi: Quán/0 ; mời/1 ; miễn phí/2
+ja: お店からの{omise kara no}/0 ; サービスです{sābisu desu}/1,2
+= 1093 Enjoy your meal!
+vi: Chúc ngon miệng!/0,1
+ja: ごゆっくりどうぞ！{goyukkuri dōzo!}/0,1
+= 1094 With a mask on, how would I know?
+vi: Đeo khẩu trang/0 ; thì/- ; sao/1 ; biết?/2
+ja: マスクしてたら{masuku shitetara}/0 ; わかる{wakaru}/2 ; わけないでしょ？{wake nai desho?}/1
+= 1095 Take off your mask!
+vi: Bỏ/0 ; khẩu trang/1 ; ra!/0
+ja: マスク{masuku}/1 ; 外して！{hazushite!}/0
+= 1096 Are you looking for a Vietnamese wife?
+vi: Lấy/2 ; vợ Việt Nam/3 ; hả anh?/0,1
+ja: ベトナム人の{Betonamujin no}/3 ; お嫁さんを{oyomesan o}/3 ; 探しに来たの？{sagashi ni kita no?}/1,2
+= 1097 Deal, deal, deal!
+vi: Chốt, chốt, chốt!/0
+ja: 決まり、決まり！{kimari, kimari!}/0
+= 1098 Here, here, here!
+vi: Đây, đây, đây!/0
+ja: ここ、ここ、ここ！{koko, koko, koko!}/0
+= 1099 This is the best drink here.
+vi: Đây là/- ; đồ uống/2 ; ngon nhất/1 ; ở đây/0
+ja: ここで{koko de}/0 ; 一番{ichiban}/1 ; おいしい飲み物{oishii nomimono}/2
+= 1100 This amla juice tastes better.
+vi: Nước/1 ; me rừng/1 ; này/0 ; uống/2 ; ngon hơn/3
+ja: この{kono}/0 ; アムラジュースの方が{amura jūsu no hō ga}/1 ; おいしい{oishii}/2,3
+= 1101 It's so sour!
+vi: Chua/1 ; quá!/0
+ja: すっぱい！{suppai!}/0,1
+= 1102 Where did you get this?
+vi: Cái này/0 ; bạn/1 ; mua/3 ; ở đâu?/2
+ja: これ{kore}/0 ; どこで{doko de}/2 ; 買ったの？{katta no?}/3
+= 1103 Drink this one!
+vi: Uống/0 ; cái này!/1
+ja: こっち{kotchi}/1 ; 飲んで！{nonde!}/0
+= 1104 Looks delicious!
+vi: Nhìn/0 ; ngon!/1
+ja: おいし{oishi}/1 ; そう！{sō!}/0
+= 1105 How do I eat this?
+vi: Làm sao/1 ; ăn/2 ; cái này?/0
+ja: これ{kore}/0 ; どうやって{dō yatte}/1 ; 食べるの？{taberu no?}/2
+= 1106 Dip it!
+vi: Chấm!/0
+ja: つけて！{tsukete!}/0
+= 1107 I'm American.
+vi: Người Mỹ/2 ; ạ/1
+ja: アメリカ人{Amerikajin}/2 ; です{desu}/1
+= 1108 I like being on my own.
+vi: Mình/0 ; thích/1 ; một mình/2
+ja: 一人が{hitori ga}/2 ; 好きなんです{suki na n desu}/1
+= 1109 It's okay, no worries.
+vi: Không sao/0 ; đừng lo/1
+ja: 大丈夫{daijōbu}/0 ; 気にしないで{ki ni shinaide}/1

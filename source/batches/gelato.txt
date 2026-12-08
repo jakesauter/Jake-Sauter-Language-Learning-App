@@ -1,0 +1,76 @@
+@ Gelato in Shanghai | Number 20? Here I am!
+g: number 20 / here I am
+y: 二十號/ji6 sap6 hou6/0 ; 嚟喇/lai4 laa3/1
+m: 二十号/èr shí hào/0 ; 我来了/wǒ lái le/1
+t: 二十号/ŋi32 sip32 hɔu32/0 ; 来喇/lɔi22 la33/1?
+s: ¿Número 20?/0 ; ¡Aquí estoy!/1
+f: Numéro 20 ?/0 ; Me voilà !/1
+d: Nummer 20?/0 ; Hier bin ich!/1
+n: From a reel where a Sicilian who has lived in China for 13 years runs a gelato shop in Shanghai, chatting in Mandarin and Italian. Turn on Italian under Display.
+nt: 二 ŋi32, 十 sip32 and 来 lɔi22 are in Stephen Li's dictionary.
+
+@ Gelato in Shanghai | Please, have a seat!
+g: please / sit
+y: 請坐請坐/ceng2 co5 ceng2 co5/0,1
+m: 请坐请坐/qǐng zuò qǐng zuò/0,1
+t: 请坐/tiaŋ55 tɔ33/0,1
+s: ¡Siéntese,/1 ; por favor!/0
+f: Asseyez-vous,/1 ; je vous en prie !/0
+d: Bitte,/0 ; setzen Sie sich!/1
+n: Italian: "Prego, accomodati!" Saying 請坐 twice is extra welcoming.
+nt: 请 tiaŋ55 "please" and 坐 tɔ33 "sit" are in Stephen Li's dictionary.
+
+@ Gelato in Shanghai | What would you like to try?
+g: you / want / try / what
+y: 你/nei5/0 ; 想/soeng2/1 ; 試/si3/2 ; 乜嘢呀/mat1 je5 aa3/3
+m: 你/nǐ/0 ; 想/xiǎng/1 ; 尝/cháng/2 ; 什么/shén me/3
+t: 你/ni33/0 ; 想/ɬiaŋ55/1? ; 试/si33/2 ; 乜/mɔt55/3
+s: ¿Qué/3 ; quieres/0,1 ; probar?/2
+f: Qu'est-ce que/3 ; tu veux/0,1 ; goûter ?/2
+d: Was/3 ; möchtest du/0,1 ; probieren?/2
+n: Italian: "Cosa ti va di assaggiare?"
+nt: 试 si33 "try" and 乜 mɔt55 "what" are in Stephen Li's dictionary; 想 is not confirmed.
+
+@ Gelato in Shanghai | Pistachio and hazelnut.
+g: pistachio / and / hazelnut
+y: 開心果/hoi1 sam1 gwo2/0 ; 同/tung4/1 ; 榛子/zeon1 zi2/2
+m: 开心果/kāi xīn guǒ/0 ; 和/hé/1 ; 榛子/zhēn zi/2
+t: 开心果/hɔi33 ɬim33 gɔ55/0? ; 同/həŋ22/1 ; 榛子/dzun33 du55/2?
+s: Pistacho/0 ; y/1 ; avellana./2
+f: Pistache/0 ; et/1 ; noisette./2
+d: Pistazie/0 ; und/1 ; Haselnuss./2
+n: The pistachio is the "happy nut" 開心果, from its split, smiling shell.
+nt: 同 həŋ22 is in Stephen Li's dictionary; 开心果 and 榛子 are not confirmed.
+
+@ Gelato in Shanghai | I first came to China as a student.
+g: I / at first / as a student / came to China
+y: 我/ngo5/0 ; 一開始/jat1 hoi1 ci2/1 ; 係做學生/hai6 zou6 hok6 saang1/2 ; 嚟中國嘅/lai4 zung1 gwok3 ge3/3
+m: 我/wǒ/0 ; 当初/dāng chū/1 ; 是作为学生/shì zuò wéi xué sheng/2 ; 来到中国的/lái dào zhōng guó de/3
+t: 我/ŋɔi33/0 ; 开头/hɔi33 həu22/1? ; 系做学生/hai32 du33 hɔk32 saŋ335/2 ; 来中国/lɔi22 dzəŋ33 gɔk55/3
+s: Al principio/1 ; vine a China/0,3 ; como estudiante./2
+f: Au début,/1 ; je suis venu en Chine/0,3 ; comme étudiant./2
+d: Anfangs/1 ; kam ich/0 ; als Student/2 ; nach China./3
+n: "Sono arrivato in Cina da studente." Chinese uses 是…的 to stress how or when something happened.
+nt: 学生 hɔk32 saŋ335 "student" and 中国 dzəŋ33 gɔk55 are in Stephen Li's dictionary.
+
+@ Gelato in Shanghai | It's on the house.
+g: the shop / treats you / free
+y: 呢度/ni1 dou6/0 ; 請你/ceng2 nei5/1 ; 唔使錢/m4 sai2 cin2/2
+m: 本店/běn diàn/0 ; 请你/qǐng nǐ/1 ; 免费赠送的/miǎn fèi zèng sòng de/2
+t: 该埞/kɔi21 tiaŋ215/0 ; 请你/tiaŋ55 ni33/1 ; 唔使钱/m22 sɔi55 tein225/2?
+s: Es/- ; cortesía/1 ; de la casa./0,2
+f: C'est/- ; offert/1,2 ; par la maison./0
+d: Das geht/- ; aufs Haus./0,1,2
+n: "Offerto dalla casa." 請 ceng2 / 请 qǐng also means "treat (someone)": 我請你 "it's on me".
+nt: 请 tiaŋ55 and 唔使 m22 sɔi55 are in Stephen Li's dictionary; 钱 is not confirmed here.
+
+@ Gelato in Shanghai | Enjoy your meal!
+g: please / eat slowly
+y: 慢慢食/maan6 maan2 sik6/1
+m: 请慢用/qǐng màn yòng/0,1
+t: 慢慢吃/man32 man32 hiak33/1?
+s: ¡Buen provecho!/0,1
+f: Bon appétit !/0,1
+d: Guten Appetit!/0,1
+n: Chinese wishes you "eat slowly" (take your time and enjoy). Italian: "Buon appetito!"
+nt: 吃 hiak33 is in Stephen Li's dictionary; 慢慢 is not confirmed.

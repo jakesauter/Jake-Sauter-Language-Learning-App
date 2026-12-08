@@ -1,0 +1,261 @@
+= 1081 How are you? I'm good.
+pt: Tudo bem? Tudo bem./0,1
+fa: خوبی؟ خوبم.{khubi? khubam.}/0,1
+fw: خوبی؟ خوبم. || khubi? khubam.
+la: كيفك؟ منيح.{kīfak? mnīḥ.}/0,1
+eg: إزيك؟ كويس. || izzayyak? kwayyis.
+ms: كيف حالك؟ أنا بخير. || kayfa ḥāluk? anā bi-khayr.
+he: מה שלומך? טוב.{ma shlomkha? tov.}/0,1
+tr: Nasılsın? İyiyim./0,1
+= 1082 Look at the fresh falafel!
+pt: Olha o falafel fresquinho!/0,2,1
+fa: فلافل تازه رو ببین!{falāfel-e tāze ro bebin!}/2,1,0
+fw: فلافل تازه رو ببین! || falāfel-e tāze ro bebin!
+la: شوف الفلافل الطازة!{shūf il-falāfel iṭ-ṭāza!}/0,2,1
+eg: بص الطعمية الطازة! || buṣṣ iṭ-ṭa'miyya iṭ-ṭāza!
+ms: انظر إلى الفلافل الطازجة! || unẓur ilā l-falāfil aṭ-ṭāzija!
+he: תראה את הפלאפל הטרי!{tir'e et hafalafel hatari!}/0,2,1
+tr: Taze falafele bak!/1,2,0
+= 1083 You make this yourself, right? Every day.
+pt: Você mesmo faz isso, né? Todo dia./1,2,0,3,4
+fa: اینو خودت درست می‌کنی، نه؟ هر روز.{ino khodet dorost mikoni, na? har ruz.}/0,1,2,3,4
+fw: اینو خودت درست می‌کنی، نه؟ هر روز. || ino khodet dorost mikoni, na? har ruz.
+la: هاد إنت بتعملو، صح؟ كل يوم.{hāda inta bta'mlo, ṣaḥḥ? kell yōm.}/0,1,2,3,4
+eg: ده إنت اللي بتعمله، صح؟ كل يوم. || da inta illi bti'milu, ṣaḥḥ? kull yōm.
+ms: أنت تصنع هذا بنفسك، صحيح؟ كل يوم. || anta taṣna'u hādhā bi-nafsik, ṣaḥīḥ? kull yawm.
+he: את זה אתה מכין בעצמך, נכון? כל יום.{et ze ata mekhin be'atsmekha, nakhon? kol yom.}/0,1,2,3,4
+tr: Bunu kendin yapıyorsun, değil mi? Her gün./0,2,3,4
+= 1084 It's crunchy outside and soft inside.
+pt: É crocante por fora e macio por dentro./1,0,3,2
+fa: بیرونش ترده، داخلش نرم.{birunesh tord-e, dākhelesh narm.}/0,1,2,3
+fw: بیرونش ترده، داخلش نرم. || birunesh tord-e, dākhelesh narm.
+la: مقرمش من برا وطري من جوا.{m'armash min barra w ṭari min jowwa.}/1,0,3,2
+eg: مقرمش من بره وطري من جوه. || m'armish min barra w ṭari min gowwa.
+ms: مقرمش من الخارج وطري من الداخل. || muqarmash min al-khārij wa-ṭarī min ad-dākhil.
+he: פריך מבחוץ ורך מבפנים.{parikh mibachuts verakh mibifnim.}/1,0,3,2
+tr: Dışı çıtır, içi yumuşak./0,1,2,3
+= 1085 Pickles are very important.
+pt: Os picles são muito importantes./0,1,2
+fa: ترشی خیلی مهمه.{torshi kheyli mohemme.}/0,1,2
+fw: ترشی خیلی مهمه. || torshi kheyli mohemme.
+la: الكبيس كتير مهم.{il-kabīs ktīr muhimm.}/0,1,2
+eg: المخلل مهم جداً. || il-mikhallil muhimm giddan.
+ms: المخللات مهمة جداً. || al-mukhallalāt muhimma jiddan.
+he: חמוצים זה מאוד חשוב.{chamutsim ze me'od chashuv.}/0,1,2
+tr: Turşu çok önemli./0,1,2
+= 1086 Not too much hot sauce.
+pt: Não muito molho picante./0,1,2
+fa: سس تند زیاد نریز.{sos-e tond ziyād nariz.}/2,1,0
+fw: سس تند زیاد نریز. || sos-e tond ziyād nariz.
+la: مش كتير حر.{mish ktīr ḥarr.}/0,1,2
+eg: مش شطة كتير. || mish shaṭṭa ktīr.
+ms: ليس الكثير من الصلصة الحارة. || laysa l-kathīr min aṣ-ṣalṣa l-ḥārra.
+he: לא יותר מדי רוטב חריף.{lo yoter miday rotev charif.}/0,1,2
+tr: Çok acı sos olmasın./1,2,0
+= 1087 Number 20? Here I am!
+pt: Número 20? Aqui!/0,1
+fa: شماره ۲۰؟ اومدم!{shomāre-ye bist? umadam!}/0,1
+fw: شماره ۲۰؟ اومدم! || shomāre-ye bist? umadam!
+la: رقم عشرين؟ أنا هون!{ra'm 'ishrīn? ana hōn!}/0,1
+eg: رقم عشرين؟ أنا هنا! || ra'am 'ishrīn? ana hina!
+ms: الرقم عشرون؟ ها أنا ذا! || ar-raqm 'ishrūn? hā anā dhā!
+he: מספר 20? אני כאן!{mispar esrim? ani kan!}/0,1
+tr: 20 numara mı? Geldim!/0,1
+= 1088 Please, have a seat!
+pt: Por favor, sente-se!/0,1
+fa: بفرمایید بشینید!{befarmāyid beshinid!}/0,1
+fw: بفرمایید بشینید! || befarmāyid beshinid!
+la: تفضل اقعد!{tfaḍḍal o'od!}/0,1
+eg: اتفضل اقعد! || itfaḍḍal o'od!
+ms: تفضل بالجلوس! || tafaḍḍal bil-julūs!
+he: בבקשה, שבי!{bevakasha, shvi!}/0,1
+tr: Buyurun, oturun!/0,1
+= 1089 What would you like to try?
+pt: O que você quer provar?/3,0,1,2
+fa: چی می‌خوای امتحان کنی؟{chi mikhāy emtehān koni?}/3,0,1,2
+fw: چی می‌خوای امتحان کنی؟ || chi mikhāy emtehān koni?
+la: شو بدك تدوق؟{shu baddak tdū'?}/3,0,1,2
+eg: عايز تدوق إيه؟ || 'āyiz tdū' ēh?
+ms: ماذا تريد أن تتذوق؟ || mādhā turīdu an tatadhawwaq?
+he: מה תרצי לטעום?{ma tirtsi lit'om?}/3,0,1,2
+tr: Ne tatmak istersin?/3,2,0,1
+= 1090 Pistachio and hazelnut.
+pt: Pistache e avelã./0,1,2
+fa: پسته و فندق.{peste o fandoq.}/0,1,2
+fw: پسته و فندق. || peste o fandoq.
+la: فستق وبندق.{fis'u' w bundu'.}/0,1,2
+eg: فستق وبندق. || fosto' w bondo'.
+ms: فستق وبندق. || fustuq wa-bunduq.
+he: פיסטוק ואגוזי לוז.{pistuk ve'egozei luz.}/0,1,2
+tr: Fıstık ve fındık./0,1,2
+= 1091 I first came to China as a student.
+pt: Eu vim pra China primeiro como estudante./0,3,1,2
+fa: اولش به عنوان دانشجو اومدم چین.{avvalesh be onvān-e dāneshju umadam chin.}/1,2,0,3
+fw: اولش به عنوان دانشجو اومدم چین. || avvalesh be onvān-e dāneshju umadam chin.
+la: أول ما إجيت عالصين كنت طالب.{awwal ma jīt 'aṣ-ṣīn kont ṭāleb.}/1,0,3,2
+eg: أول ما جيت الصين كنت طالب. || awwil ma gēt iṣ-ṣīn kunt ṭālib.
+ms: جئت إلى الصين أول مرة كطالب. || ji'tu ilā ṣ-ṣīn awwal marra ka-ṭālib.
+he: בהתחלה הגעתי לסין כסטודנט.{behatchala higati lesin kestudent.}/1,0,3,2
+tr: Çin'e ilk olarak öğrenci olarak geldim./3,1,2,0
+= 1092 It's on the house.
+pt: É cortesia da casa./0,1,2
+fa: مهمون ما باشید.{mehmun-e mā bāshid.}/0,1,2
+fw: مهمون ما باشید. || mehmun-e mā bāshid.
+la: عحساب المحل.{'a-ḥsāb il-maḥall.}/0,1,2
+eg: على حساب المحل. || 'ala ḥsāb il-maḥall.
+ms: على حساب المحل. || 'alā ḥisāb al-maḥall.
+he: על חשבון הבית.{al cheshbon habayit.}/0,1,2
+tr: Bizden ikram./0,1,2
+= 1093 Enjoy your meal!
+pt: Bom apetite!/0,1
+fa: نوش جان!{nush-e jān!}/0,1
+fw: نوش جان! || nush-e jān!
+la: صحتين!{ṣaḥtēn!}/0,1
+eg: بالهنا والشفا! || bil-hana wish-shifa!
+ms: بالهناء والشفاء! || bil-hanā' wash-shifā'!
+he: בתיאבון!{bete'avon!}/0,1
+tr: Afiyet olsun!/0,1
+= 1094 With a mask on, how would I know?
+pt: De máscara, como eu vou saber?/0,1,2
+fa: با ماسک از کجا بدونم؟{bā māsk az kojā bedunam?}/0,1,2
+fw: با ماسک از کجا بدونم؟ || bā māsk az kojā bedunam?
+la: مع الكمامة، كيف بدي أعرف؟{ma' il-kammāme, kīf baddi a'ref?}/0,1,2
+eg: بالكمامة، هعرف إزاي؟ || bil-kammāma, ha'raf izzāy?
+ms: مع الكمامة، كيف لي أن أعرف؟ || ma'a l-kammāma, kayfa lī an a'rif?
+he: עם מסכה, איך אני אדע?{im masekha, eikh ani eda?}/0,1,2
+tr: Maskeyle nereden bileyim?/0,1,2
+= 1095 Take off your mask!
+pt: Tira a máscara!/0,1
+fa: ماسکت رو بردار!{māsket ro bardār!}/1,0
+fw: ماسکت رو بردار! || māsket ro bardār!
+la: شيلي الكمامة!{shīli l-kammāme!}/0,1
+eg: شيلي الكمامة! || shīli l-kammāma!
+ms: انزعي الكمامة! || inza'ī l-kammāma!
+he: תורידי את המסכה!{toridi et hamasekha!}/0,1
+tr: Maskeni çıkar!/1,0
+= 1096 Are you looking for a Vietnamese wife?
+pt: Veio procurar uma esposa vietnamita?/0,1,2,3
+fa: اومدی زن ویتنامی پیدا کنی؟{umadi zan-e vietnāmi peydā koni?}/0,1,3,2
+fw: اومدی زن ویتنامی پیدا کنی؟ || umadi zan-e vietnāmi peydā koni?
+la: إجيت تدور على مرا فيتنامية؟{jīt tdawwer 'ala mara vietnāmiyye?}/0,1,2,3
+eg: جاي تدور على زوجة فيتنامية؟ || gayy tdawwar 'ala zōga vietnamiyya?
+ms: هل جئت تبحث عن زوجة فيتنامية؟ || hal ji'ta tabḥathu 'an zawja fiyitnāmiyya?
+he: באת לחפש אישה וייטנאמית?{bata lechapes isha vietnamit?}/0,1,2,3
+tr: Vietnamlı bir eş mi arıyorsun?/3,2,0
+= 1097 Deal, deal, deal!
+pt: Fechado, fechado!/0
+fa: قبوله، قبوله!{qabule, qabule!}/0
+fw: قبوله، قبوله! || qabule, qabule!
+la: اتفقنا، اتفقنا!{ittafa'na, ittafa'na!}/0
+eg: اتفقنا، اتفقنا! || ittafa'na, ittafa'na!
+ms: اتفقنا، اتفقنا! || ittafaqnā, ittafaqnā!
+he: סגרנו, סגרנו!{sagarnu, sagarnu!}/0
+tr: Anlaştık, anlaştık!/0
+= 1098 Here, here, here!
+pt: Aqui, aqui, aqui!/0
+fa: اینجا، اینجا، اینجا!{injā, injā, injā!}/0
+fw: اینجا، اینجا، اینجا! || injā, injā, injā!
+la: هون، هون، هون!{hōn, hōn, hōn!}/0
+eg: هنا، هنا، هنا! || hina, hina, hina!
+ms: هنا، هنا، هنا! || hunā, hunā, hunā!
+he: פה, פה, פה!{po, po, po!}/0
+tr: Burası, burası, burası!/0
+= 1099 This is the best drink here.
+pt: Essa é a melhor bebida daqui./1,2,0
+fa: این بهترین نوشیدنی اینجاست.{in behtarin nushidani-ye injāst.}/1,2,0
+fw: این بهترین نوشیدنی اینجاست. || in behtarin nushidani-ye injāst.
+la: هاد أطيب مشروب هون.{hāda aṭyab mashrūb hōn.}/1,2,0
+eg: ده أحلى مشروب هنا. || da aḥla mashrūb hina.
+ms: هذا أفضل مشروب هنا. || hādhā afḍal mashrūb hunā.
+he: זה המשקה הכי טוב פה.{ze hamashke hachi tov po.}/2,1,0
+tr: Buranın en iyi içeceği bu./0,1,2
+= 1100 This amla juice tastes better.
+pt: Esse suco de amla é mais gostoso./0,1,2,3
+fa: این آب آملا خوشمزه‌تره.{in āb-e āmlā khoshmazetare.}/0,1,2,3
+fw: این آب آملا خوشمزه‌تره. || in āb-e āmlā khoshmazetare.
+la: عصير الأملا هاد أطيب.{'aṣīr il-amla hāda aṭyab.}/1,0,2,3
+eg: عصير الأملا ده أحلى. || 'aṣīr il-amla da aḥla.
+ms: عصير الأملا هذا ألذ. || 'aṣīr al-amlā hādhā aladhdh.
+he: מיץ האמלה הזה טעים יותר.{mits ha'amla haze ta'im yoter.}/1,0,2,3
+tr: Bu amla suyu daha lezzetli./0,1,2,3
+= 1101 It's so sour!
+pt: Que azedo!/0,1
+fa: چقدر ترشه!{cheqadr torshe!}/0,1
+fw: چقدر ترشه! || cheqadr torshe!
+la: كتير حامض!{ktīr ḥāmeḍ!}/0,1
+eg: حامض أوي! || ḥāmiḍ awi!
+ms: حامض جداً! || ḥāmiḍ jiddan!
+he: כל כך חמוץ!{kol kakh chamuts!}/0,1
+tr: Çok ekşi!/0,1
+= 1102 Where did you get this?
+pt: Onde você comprou isso?/2,1,3,0
+fa: اینو از کجا خریدی؟{ino az kojā kharidi?}/0,2,1,3
+fw: اینو از کجا خریدی؟ || ino az kojā kharidi?
+la: من وين جبت هاد؟{min wēn jibt hāda?}/2,1,3,0
+eg: جبت ده منين؟ || gibt da minēn?
+ms: من أين اشتريت هذا؟ || min ayna shtarayta hādhā?
+he: איפה קנית את זה?{eifo kanita et ze?}/2,1,3,0
+tr: Bunu nereden aldın?/0,2,1,3
+= 1103 Drink this one!
+pt: Bebe esse!/0,1
+fa: اینو بخور!{ino bokhor!}/1,0
+fw: اینو بخور! || ino bokhor!
+la: اشرب هاد!{ishrab hāda!}/0,1
+eg: اشرب ده! || ishrab da!
+ms: اشرب هذا! || ishrab hādhā!
+he: תשתה את זה!{tishte et ze!}/0,1
+tr: Bunu iç!/1,0
+= 1104 Looks delicious!
+pt: Parece delicioso!/0,1
+fa: خوشمزه به نظر میاد!{khoshmaze be nazar miyād!}/1,0
+fw: خوشمزه به نظر میاد! || khoshmaze be nazar miyād!
+la: شكلو طيب!{shaklo ṭayyeb!}/0,1
+eg: شكله حلو! || shaklu ḥilw!
+ms: يبدو لذيذاً! || yabdū ladhīdhan!
+he: נראה טעים!{nir'e ta'im!}/0,1
+tr: Lezzetli görünüyor!/1,0
+= 1105 How do I eat this?
+pt: Como eu como isso?/1,2,0
+fa: اینو چطوری بخورم؟{ino chetori bokhoram?}/0,1,2
+fw: اینو چطوری بخورم؟ || ino chetori bokhoram?
+la: كيف باكل هاد؟{kīf bākol hāda?}/1,2,0
+eg: آكل ده إزاي؟ || ākul da izzāy?
+ms: كيف آكل هذا؟ || kayfa ākulu hādhā?
+he: איך אוכלים את זה?{eikh okhlim et ze?}/1,2,0
+tr: Bunu nasıl yiyeceğim?/0,1,2
+= 1106 Dip it!
+pt: Molha!/0
+fa: بزن توش!{bezan tush!}/0
+fw: بزن توش! || bezan tush!
+la: غمّس!{ghammes!}/0
+eg: غمّس! || ghammis!
+ms: اغمسه! || ighmishu!
+he: תטבול!{titbol!}/0
+tr: Batır!/0
+= 1107 I'm American.
+pt: Sou americano./0,1,2
+fa: من آمریکایی‌ام.{man āmrikāyi-am.}/0,2,1
+fw: من آمریکایی‌ام. || man āmrikāyi-am.
+la: أنا أميركي.{ana amērki.}/0,2
+eg: أنا أمريكاني. || ana amrikāni.
+ms: أنا أمريكي. || anā amrīkī.
+he: אני אמריקאי.{ani amerika'i.}/0,2
+tr: Amerikalıyım./2,1
+= 1108 I like being on my own.
+pt: Eu gosto de ficar sozinho./0,1,2
+fa: دوست دارم تنها باشم.{dust dāram tanhā bāsham.}/1,0,2
+fw: دوست دارم تنها باشم. || dust dāram tanhā bāsham.
+la: بحب كون لحالي.{bḥebb kūn la-ḥāli.}/0,1,2
+eg: بحب أبقى لوحدي. || baḥibb ab'a liwaḥdi.
+ms: أحب أن أكون وحدي. || uḥibbu an akūna waḥdī.
+he: אני אוהב להיות לבד.{ani ohev lihyot levad.}/0,1,2
+tr: Yalnız olmayı seviyorum./2,1,0
+= 1109 It's okay, no worries.
+pt: Tudo bem, não se preocupe./0,1
+fa: اشکال نداره، نگران نباش.{eshkāl nadāre, negarān nabāsh.}/0,1
+fw: اشکال نداره، نگران نباش. || eshkāl nadāre, negarān nabāsh.
+la: مش مشكلة، ولا يهمك.{mish mushkle, wala yhemmak.}/0,1
+eg: مفيش مشكلة، ولا يهمك. || mafīsh mushkila, wala yhimmak.
+ms: لا بأس، لا تقلق. || lā ba's, lā taqlaq.
+he: זה בסדר, אל תדאג.{ze beseder, al tid'ag.}/0,1
+tr: Sorun değil, merak etme./0,1

@@ -1,0 +1,65 @@
+@ Falafel Stand | How are you? I'm good.
+g: how are you / I'm good
+y: 你點呀/nei5 dim2 aa3/0 ; 我幾好/ngo5 gei2 hou2/1
+m: 你怎么样/nǐ zěn me yàng/0 ; 我很好/wǒ hěn hǎo/1
+t: 你几好嘛/ni33 gi55 hɔu55 ma33/0? ; 我几好/ŋɔi33 gi55 hɔu55/1
+s: ¿Cómo estás?/0 ; Bien./1
+f: Comment ça va ?/0 ; Ça va bien./1
+d: Wie geht's?/0 ; Gut./1
+n: From a reel at a falafel stand, in Arabic: "Kīfak?" "Mnīḥ." Turn on Arabic under Display to see it.
+nt: 几好 gi55 hɔu55 "pretty good" is in Stephen Li's dictionary.
+
+@ Falafel Stand | Look at the fresh falafel!
+g: look / fresh / falafel
+y: 睇吓/tai2 haa5/0 ; 新鮮嘅/san1 sin1 ge3/1 ; 炸豆丸/zaa3 dau6 jyun2/2
+m: 看看/kàn kan/0 ; 新鲜的/xīn xiān de/1 ; 炸豆丸子/zhá dòu wán zi/2
+t: 睇下/hai55 ha21/0 ; 新鲜个/ɬin33 ɬein33 gɔi33/1? ; 炸豆丸/dza33 əu32 yɔn22/2?
+s: ¡Mira/0 ; los falafel/2 ; frescos!/1
+f: Regarde/0 ; les falafels/2 ; frais !/1
+d: Schau dir/0 ; die frischen/1 ; Falafel an!/2
+n: Falafel is fried chickpea or fava balls. Chinese has no set name; "fried bean balls" 炸豆丸 describes it.
+nt: 睇 hai55 and 炸 dza33 "deep fry" are in Stephen Li's dictionary; the rest is not confirmed.
+
+@ Falafel Stand | You make this yourself, right? Every day.
+g: this / you / make yourself / right / every day
+y: 呢啲/ni1 di1/0 ; 你/nei5/1 ; 自己整/zi6 gei2 zing2/2 ; 係咪/hai6 mai6/3 ; 日日都整/jat6 jat6 dou1 zing2/4
+m: 这些/zhè xiē/0 ; 你/nǐ/1 ; 自己做的/zì jǐ zuò de/2 ; 对吧/duì ba/3 ; 每天都做/měi tiān dōu zuò/4
+t: 该滴/kɔi21 nit55/0 ; 你/ni33/1 ; 自己整/du32 gi55 dzein55/2 ; 系唔系/hai32 m22 hai32/3 ; 日日/ŋit33 ŋit21/4
+s: Esto/0 ; lo haces tú mismo,/1,2 ; ¿verdad?/3 ; Todos los días./4
+f: Ça,/0 ; tu le fais toi-même,/1,2 ; hein ?/3 ; Tous les jours./4
+d: Das/0 ; machst du selbst,/1,2 ; oder?/3 ; Jeden Tag./4
+n: Doubling a time word makes "every": 日日 jat6 jat6 "every day".
+nt: 自己 du32 gi55, 整 dzein55 "make" and 日日 ŋit33 ŋit21 "every day" are in Stephen Li's dictionary.
+
+@ Falafel Stand | It's crunchy outside and soft inside.
+g: outside / crunchy / inside / soft
+y: 出面/ceot1 min6/0 ; 好脆/hou2 ceoi3/1 ; 入面/jap6 min6/2 ; 好軟/hou2 jyun5/3
+m: 外面/wài miàn/0 ; 很脆/hěn cuì/1 ; 里面/lǐ miàn/2 ; 很软/hěn ruǎn/3
+t: 外面/ŋɔi32 mein32/0 ; 好脆/hɔu55 tui33/1 ; 入面/yip32 mein32/2 ; 好软/hɔu55 ŋun33/3
+s: Por fuera/0 ; está crujiente/1 ; y por dentro/2 ; suave./3
+f: Croustillant/1 ; dehors/0 ; et moelleux/3 ; dedans./2
+d: Außen/0 ; knusprig,/1 ; innen/2 ; weich./3
+n: The highest compliment for anything fried, in every language.
+nt: 外面 ŋɔi32 mein32, 脆 tui33 "crispy", 入面 yip32 mein32 "inside" and 软 ŋun33 "soft" are in Stephen Li's dictionary.
+
+@ Falafel Stand | Pickles are very important.
+g: pickles / very / important
+y: 酸瓜/syun1 gwaa1/0 ; 好/hou2/1 ; 重要/zung6 jiu3/2
+m: 酸黄瓜/suān huáng guā/0 ; 很/hěn/1 ; 重要/zhòng yào/2
+t: 酸瓜/ɬɔn33 ga33/0? ; 好/hɔu55/1 ; 重要/dzəŋ32 yiau33/2
+s: Los pepinillos/0 ; son muy/1 ; importantes./2
+f: Les cornichons,/0 ; c'est très/1 ; important./2
+d: Essiggurken/0 ; sind sehr/1 ; wichtig./2
+n: The falafel maker's rule for a good sandwich.
+nt: 好 hɔu55 and 重要 dzəŋ32 yiau33 "important" are in Stephen Li's dictionary; 酸瓜 is not confirmed.
+
+@ Falafel Stand | Not too much hot sauce.
+g: don't / too much / hot sauce
+y: 唔好/m4 hou2/0 ; 落太多/lok6 taai3 do1/1 ; 辣椒醬/laat6 ziu1 zoeng3/2
+m: 不要/bú yào/0 ; 放太多/fàng tài duō/1 ; 辣椒酱/là jiāo jiàng/2
+t: 唔好/mɔu55/0 ; 落太多/lɔk32 hai33 ɔ33/1? ; 辣椒酱/lat32 diau33 diaŋ335/2
+s: No/0 ; mucha/1 ; salsa picante./2
+f: Pas/0 ; trop de/1 ; sauce piquante./2
+d: Nicht/0 ; zu viel/1 ; scharfe Soße./2
+n: Cantonese "put in" for sauces and seasoning is 落 lok6 "drop".
+nt: 唔好 mɔu55 and 辣椒酱 lat32 diau33 diaŋ335 "hot pepper sauce" are in Stephen Li's dictionary.

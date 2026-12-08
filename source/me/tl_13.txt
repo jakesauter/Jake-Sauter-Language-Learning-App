@@ -1,0 +1,58 @@
+= 1081 How are you? I'm good.
+tl: Kumusta ka?/0 ; Mabuti./1
+= 1082 Look at the fresh falafel!
+tl: Tingnan/0 ; mo ang sariwang/1 ; falafel!/2
+= 1083 You make this yourself, right? Every day.
+tl: Ikaw/1 ; mismo/2 ; ang gumagawa nito/0,2 ; di ba?/3 ; Araw-araw./4
+= 1084 It's crunchy outside and soft inside.
+tl: Malutong/1 ; sa labas/0 ; malambot/3 ; sa loob/2
+= 1085 Pickles are very important.
+tl: Napakahalaga/1,2 ; ng atsara/0
+= 1086 Not too much hot sauce.
+tl: Huwag/0 ; masyadong/1 ; maanghang na sarsa/2
+= 1087 Number 20? Here I am!
+tl: Number 20?/0 ; Nandito ako!/1
+= 1088 Please, have a seat!
+tl: Upo/1 ; po kayo!/0
+= 1089 What would you like to try?
+tl: Ano/3 ; ang gusto/1 ; mong/0 ; tikman?/2
+= 1090 Pistachio and hazelnut.
+tl: Pistachio/0 ; at/1 ; hazelnut/2
+= 1091 I first came to China as a student.
+tl: Una/1 ; akong/0 ; pumunta sa China/3 ; bilang estudyante/2
+= 1092 It's on the house.
+tl: Libre/2 ; na/- ; ng tindahan/0,1
+= 1093 Enjoy your meal!
+tl: Kain/1 ; nang mabuti!/0
+= 1094 With a mask on, how would I know?
+tl: Naka-mask ka/0 ; paano/1 ; ko malalaman?/2
+= 1095 Take off your mask!
+tl: Tanggalin/0 ; mo ang mask!/1
+= 1096 Are you looking for a Vietnamese wife?
+tl: Naghahanap/2 ; ka/0 ; ba ng/1 ; asawang Vietnamese?/3
+= 1097 Deal, deal, deal!
+tl: Deal, deal, deal!/0
+= 1098 Here, here, here!
+tl: Dito, dito, dito!/0
+= 1099 This is the best drink here.
+tl: Ito/- ; ang pinakamasarap/1,2 ; na inumin dito/0
+= 1100 This amla juice tastes better.
+tl: Mas masarap/2,3 ; itong/0 ; amla juice/1
+= 1101 It's so sour!
+tl: Ang/0 ; asim!/1
+= 1102 Where did you get this?
+tl: Saan/2 ; mo/1 ; binili/3 ; ito?/0
+= 1103 Drink this one!
+tl: Inumin/0 ; mo ito!/1
+= 1104 Looks delicious!
+tl: Mukhang/0 ; masarap!/1
+= 1105 How do I eat this?
+tl: Paano/1 ; kainin/2 ; ito?/0
+= 1106 Dip it!
+tl: Isawsaw!/0
+= 1107 I'm American.
+tl: Amerikano/2 ; ako/0,1
+= 1108 I like being on my own.
+tl: Gusto/1 ; kong/0 ; mag-isa/2
+= 1109 It's okay, no worries.
+tl: Okay lang/0 ; huwag kang mag-alala/1
