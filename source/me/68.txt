@@ -1,0 +1,18 @@
+= 973 Coming through!
+pt: Com licença!/0
+fa: ببخشید، رد می‌شم!{bebakhshid, rad misham!}/0
+fw: ببخشید، رد می‌شم! || bebakhshid, rad misham!
+la: عن إذنك!{'an iznak!}/0
+eg: عن إذنك! || 'an iznak!
+ms: عن إذنك! || 'an idhnik!
+he: סליחה!{slicha!}/0
+tr: Pardon!/0
+= 974 Excuse me, coming through.
+pt: Com licença, deixa eu passar./0,1
+fa: ببخشید، می‌شه رد بشم؟{bebakhshid, mishe rad besham?}/0,1
+fw: ببخشید، می‌شه رد بشم؟ || bebakhshid, mishe rad besham?
+la: عفوًا، بدي مرّق.{'afwan, baddi marre'.}/0,1
+eg: لو سمحت، عايز أعدّي. || law samaḥt, 'āyiz a'addi.
+ms: عذرًا، اسمح لي بالمرور. || 'udhran, isamaḥ lī bil-murūr.
+he: סליחה, אפשר לעבור?{slicha, efshar la'avor?}/0,1
+tr: Pardon, geçebilir miyim?/0,1

@@ -1,0 +1,45 @@
+= 968 What's his name?
+pt: Como ele se chama?/2,0,1
+fa: اسمش چیه؟{esmesh chiye?}/0,1,2
+fw: اسمش چیه؟ || esmesh chiye?
+la: شو اسمه؟{shu ismo?}/2,0,1
+eg: اسمه إيه؟ || ismu ēh?
+ms: ما اسمه؟ || mā smuhu?
+he: איך קוראים לו?{ech kor'im lo?}/2,1,0
+tr: Adı ne?/0,1,2
+= 969 You're so cute!
+pt: Você é tão fofo!/0,1
+fa: چقدر نازی!{cheqadr nāzi!}/1,0
+fw: چقدر نازی! || cheqadr nāzi!
+la: شو مهضوم!{shu mahḍūm!}/1
+eg: إنت عسول أوي! || inta 'assūl awi!
+ms: أنت لطيف جدًا! || anta laṭīf jiddan!
+he: אתה כל כך חמוד!{ata kol kakh chamud!}/0,1
+tr: Çok tatlısın!/1,0
+= 970 Why are you so fat?
+pt: Por que você é tão gordinho?/0,1,2
+fa: چرا اینقدر چاقی؟{cherā inqadr chāqi?}/0,2,1
+fw: چرا اینقدر چاقی؟ || cherā inqadr chāqi?
+la: ليش إنت هلقد سمين؟{lēsh inta halla'add smīn?}/0,1,2
+eg: إنت تخين كده ليه؟ || inta tikhīn kida lēh?
+ms: لماذا أنت سمين هكذا؟ || limādhā anta samīn hākadhā?
+he: למה אתה כל כך שמן?{lama ata kol kakh shamen?}/0,1,2
+tr: Neden bu kadar şişmansın?/0,2,1
+= 971 I came here because of him.
+pt: Eu vim aqui por causa dele./0,2,1
+fa: به خاطر اون اومدم اینجا.{be khāter-e un umadam injā.}/1,0,2
+fw: به خاطر اون اومدم اینجا. || be khāter-e un umadam injā.
+la: إجيت لهون كرمالو.{jīt la-hōn kermālo.}/0,2,1
+eg: جيت هنا عشانه. || gēt hina 'ashānu.
+ms: جئت إلى هنا بسببه. || ji'tu ilā hunā bi-sababihi.
+he: באתי לפה בגללו.{bati lepo biglalo.}/0,2,1
+tr: Buraya onun için geldim./2,1,0
+= 972 Nice to meet you.
+pt: Prazer em te conhecer./0,1
+fa: از آشنایی‌ات خوشحالم.{az āshnāyiat khoshhālam.}/1,0
+fw: از آشنایی‌ات خوشحالم. || az āshnāyiat khoshhālam.
+la: تشرّفنا.{tsharrafna.}/0,1
+eg: فرصة سعيدة. || forṣa sa'īda.
+ms: تشرفت بمعرفتك. || tasharraftu bi-ma'rifatik.
+he: נעים להכיר.{na'im lehakir.}/0,1
+tr: Tanıştığıma memnun oldum./1,0

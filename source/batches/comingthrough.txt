@@ -1,0 +1,21 @@
+@ Coming Through | Coming through!
+g: coming through
+y: 借借/ze3 ze3/0
+m: 借过/jiè guò/0
+t: 借借/dia33 dia33/0
+s: ¡Permiso!/0
+f: Pardon !/0
+d: Darf ich mal!/0
+n: From a reel on the quickest way past someone in a crowd. Mandarin 借过 jiè guò is "lend (me the) pass"; Cantonese doubles the verb: 借借 ze3 ze3.
+nt: 借借 dia33 dia33 "excuse me please, step aside" is in Stephen Li's dictionary.
+
+@ Coming Through | Excuse me, coming through.
+g: excuse me / coming through
+y: 唔該/m4 goi1/0 ; 借借/ze3 ze3/1
+m: 不好意思/bù hǎo yì si/0 ; 借过一下/jiè guò yí xià/1
+t: 唔该/m22 gɔi33/0 ; 借借/dia33 dia33/1
+s: Perdón,/0 ; ¿me deja pasar?/1
+f: Excusez-moi,/0 ; je peux passer ?/1
+d: Entschuldigung,/0 ; darf ich vorbei?/1
+n: Adding 唔該 m4 goi1 (Mandarin 不好意思) makes it polite. 一下 yí xià softens a Mandarin request: "just a moment".
+nt: 唔该 m22 gɔi33 and 借借 dia33 dia33 are in Stephen Li's dictionary.

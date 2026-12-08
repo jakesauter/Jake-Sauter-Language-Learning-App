@@ -1,0 +1,54 @@
+= 975 What are you doing today?
+pt: O que você vai fazer hoje?/2,0,1
+fa: امروز چی کار می‌کنی؟{emruz chi kār mikoni?}/1,2,0
+fw: امروز چی کار می‌کنی؟ || emruz chi kār mikoni?
+la: شو عم تعمل اليوم؟{shu 'am ta'mel el-yōm?}/2,0,1
+eg: بتعمل إيه النهارده؟ || bti'mil ēh innaharda?
+ms: ماذا تفعل اليوم؟ || mādhā taf'al al-yawm?
+he: מה את עושה היום?{ma at osa hayom?}/2,0,1
+tr: Bugün ne yapıyorsun?/1,2,0
+= 976 After this, I go back home.
+pt: Depois disso, eu volto pra casa./0,1,2,3
+fa: بعد از این، برمی‌گردم خونه.{ba'd az in, barmigardam khune.}/0,1,2,3
+fw: بعد از این، برمی‌گردم خونه. || ba'd az in, barmigardam khune.
+la: بعد هيك، برجع عالبيت.{ba'd hēk, berja' 'al-bēt.}/0,1,2,3
+eg: بعد كده، هرجع البيت. || ba'd kida, harga' il-bēt.
+ms: بعد هذا، أعود إلى البيت. || ba'da hādhā, a'ūdu ilā l-bayt.
+he: אחרי זה, אני חוזרת הביתה.{acharei ze, ani chozeret habayta.}/0,1,2,3
+tr: Bundan sonra eve dönüyorum./0,3,1,2
+= 977 I went from south to north by motorbike.
+pt: Eu fui do sul ao norte de moto./0,2,3,1
+fa: با موتور از جنوب تا شمال رفتم.{bā motor az jonub tā shomāl raftam.}/1,2,3,0
+fw: با موتور از جنوب تا شمال رفتم. || bā motor az jonub tā shomāl raftam.
+la: رحت من الجنوب للشمال عالموتسيكل.{reḥt men ej-jnūb lash-shmāl 'al-motosikl.}/0,2,3,1
+eg: رحت من الجنوب للشمال بالموتوسيكل. || ruḥt min ig-ganūb lish-shamāl bil-motosikl.
+ms: ذهبت من الجنوب إلى الشمال بالدراجة النارية. || dhahabtu mina l-janūb ilā sh-shamāl bid-darrāja n-nāriyya.
+he: נסעתי מהדרום לצפון באופנוע.{nasati mehadarom latsafon be'ofanoa.}/0,2,3,1
+tr: Güneyden kuzeye motosikletle gittim./2,3,1,0
+= 978 Which country is your favorite?
+pt: Qual é o seu país favorito?/2,3,0,1
+fa: کدوم کشور رو از همه بیشتر دوست داری؟{kodum keshvar ro az hame bishtar dust dāri?}/2,3,1,0
+fw: کدوم کشور رو از همه بیشتر دوست داری؟ || kodum keshvar ro az hame bishtar dust dāri?
+la: أي بلد بتحبه أكتر شي؟{ayya balad bitḥebbo aktar shi?}/2,3,0,1
+eg: أكتر بلد بتحبها إيه؟ || aktar balad bitḥibbaha ēh?
+ms: ما هو بلدك المفضل؟ || mā huwa baladuka l-mufaḍḍal?
+he: איזו מדינה הכי אהובה עלייך?{eizo medina hachi ahuva alayich?}/2,3,1,0
+tr: En sevdiğin ülke hangisi?/1,0,3,2
+= 979 Can I scan the code?
+pt: Posso escanear o código?/0,1,2
+fa: می‌تونم کد رو اسکن کنم؟{mitunam kod ro eskan konam?}/0,1,2
+fw: می‌تونم کد رو اسکن کنم؟ || mitunam kod ro eskan konam?
+la: فيني امسح الكود؟{fīni imsaḥ el-kōd?}/0,1,2
+eg: ممكن أمسح الكود؟ || mumkin amsaḥ il-kōd?
+ms: هل يمكنني مسح الرمز؟ || hal yumkinunī masḥ ar-ramz?
+he: אפשר לסרוק את הקוד?{efshar lisrok et hakod?}/1,2
+tr: Kodu tarayabilir miyim?/2,1,0
+= 980 Fifteen thousand.
+pt: Quinze mil./0
+fa: پونزده هزار.{punzdah hezār.}/0
+fw: پونزده هزار. || punzdah hezār.
+la: خمستعشر ألف.{khamsta'shar alf.}/0
+eg: خمستاشر ألف. || khamastāshar alf.
+ms: خمسة عشر ألفًا. || khamsata 'ashara alfan.
+he: חמש עשרה אלף.{chamesh esre elef.}/0
+tr: On beş bin./0

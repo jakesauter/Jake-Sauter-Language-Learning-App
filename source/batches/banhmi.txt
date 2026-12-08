@@ -1,0 +1,65 @@
+@ Banh Mi Stand | What are you doing today?
+g: you / today / do what
+y: 你/nei5/0 ; 今日/gam1 jat6/1 ; 做咩呀/zou6 me1 aa3/2
+m: 你/nǐ/0 ; 今天/jīn tiān/1 ; 做什么/zuò shén me/2
+t: 你/ni33/0 ; 今日/gim33 ŋit21/1 ; 做乜/du33 mɔt55/2?
+s: ¿Qué/2 ; haces/0,2 ; hoy?/1
+f: Qu'est-ce que tu fais/0,2 ; aujourd'hui ?/1
+d: Was machst du/0,2 ; heute?/1
+n: From a reel where a traveler chats in Vietnamese with a bánh mì seller in Vietnam. There's no Chinese in it, so these cards give her lines in Cantonese and Mandarin.
+nt: 今日 gim33 ŋit21 "today" is in Stephen Li's dictionary. It lists 做乜 as "why", so its use for "do what" is not confirmed.
+
+@ Banh Mi Stand | After this, I go back home.
+g: finish this / I / then / go home
+y: 做完呢個/zou6 jyun4 ni1 go3/0 ; 我/ngo5/1 ; 就/zau6/2 ; 返屋企/faan1 uk1 kei2/3
+m: 做完这个/zuò wán zhè ge/0 ; 我/wǒ/1 ; 就/jiù/2 ; 回家/huí jiā/3
+t: 做完该个/du33 yɔn22 kɔi21 gɔi33/0 ; 我/ŋɔi33/1 ; 就/diu32/2 ; 返归/fan33 gi33/3
+s: Cuando termine esto,/0 ; me voy/1,2 ; a casa./3
+f: Après ça,/0 ; je rentre/1,2,3 ; à la maison./3
+d: Danach/0 ; gehe ich/1,2 ; nach Hause./3
+n: 做完 "do-finish" then 就 "then": a handy pattern for any "after X, I'll Y".
+nt: 做完 du33 yɔn22, 该个 kɔi21 gɔi33, 就 diu32 and 返归 fan33 gi33 "go home" are in Stephen Li's dictionary.
+
+@ Banh Mi Stand | I went from south to north by motorbike.
+g: I / ride a motorbike / from the south / to the north
+y: 我/ngo5/0 ; 揸電單車/zaa1 din6 daan1 ce1/1 ; 由南/jau4 naam4/2 ; 去到北/heoi3 dou3 bak1/3
+m: 我/wǒ/0 ; 骑摩托车/qí mó tuō chē/1 ; 从南/cóng nán/2 ; 到北/dào běi/3
+t: 我/ŋɔi33/0 ; 揸摩托车/dza33 mɔ55 hɔk55 tsia335/1 ; 由南/yiu22 nam22/2? ; 去到北/hui33 au33 bak55/3
+s: Fui/0 ; en moto/1 ; del sur/2 ; al norte./3
+f: J'ai roulé/0 ; à moto/1 ; du sud/2 ; au nord./3
+d: Ich bin/0 ; mit dem Motorrad/1 ; vom Süden/2 ; in den Norden gefahren./3
+n: The seller's own trip across Vietnam. Hong Kong says 電單車 din6 daan1 ce1 for motorbike; 揸 zaa1 "hold" is how Cantonese drives or rides anything.
+nt: 揸 dza33 "hold", 摩托车 mɔ55 hɔk55 tsia335, 南 nam22, 去 hui33, 到 au33 and 北 bak55 are in Stephen Li's dictionary; 由 "from" is not confirmed.
+
+@ Banh Mi Stand | Which country is your favorite?
+g: you / like most / which / country
+y: 你/nei5/0 ; 最鍾意/zeoi3 zung1 ji3/1 ; 邊個/bin1 go3/2 ; 國家/gwok3 gaa1/3
+m: 你/nǐ/0 ; 最喜欢/zuì xǐ huan/1 ; 哪个/nǎ ge/2 ; 国家/guó jiā/3
+t: 你/ni33/0 ; 最中意/dui33 dzəŋ33 yi33/1 ; 边个/bein33 gɔi33/2? ; 国家/gɔk55 ga33/3
+s: ¿Cuál/2 ; es tu país/0,3 ; favorito?/1
+f: Quel/2 ; est ton pays/0,3 ; préféré ?/1
+d: Welches/2 ; Land/3 ; magst du am liebsten?/0,1
+n: Her answer was Thailand. 最 "most" + 鍾意 "like" = favorite.
+nt: 最 dui33, 中意 dzəŋ33 yi33 and 国家 gɔk55 ga33 are in Stephen Li's dictionary; 边个 "which" is not confirmed.
+
+@ Banh Mi Stand | Can I scan the code?
+g: I / can or not / scan the code
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1 ; 掃碼/sou3 maa5/2
+m: 我/wǒ/0 ; 可不可以/kě bu kě yǐ/1 ; 扫码/sǎo mǎ/2
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1 ; 扫码/ɬɔu33 ma21/2?
+s: ¿Puedo/0,1 ; escanear el código?/2
+f: Je peux/0,1 ; scanner le code ?/2
+d: Kann ich/0,1 ; den Code scannen?/2
+n: He paid by scanning her QR code. 掃碼 "sweep the code" is the everyday word for paying by QR in both languages.
+nt: 可以 hɔ55 yi21 and 扫 ɬɔu33 "sweep, scan" are in Stephen Li's dictionary; 码 "code" is not confirmed.
+
+@ Banh Mi Stand | Fifteen thousand.
+g: fifteen thousand
+y: 一萬五/jat1 maan6 ng5/0
+m: 一万五/yí wàn wǔ/0
+t: 一万五/yit55 man32 m55/0
+s: Quince mil./0
+f: Quinze mille./0
+d: Fünfzehntausend./0
+n: The bánh mì cost 15,000 dong. Chinese counts big numbers in 萬 (10,000s), so 15,000 is "one 萬 five": 一萬五 jat1 maan6 ng5 / 一万五 yí wàn wǔ.
+nt: 一 yit55, 万 man32 and 五 m55 are in Stephen Li's dictionary.

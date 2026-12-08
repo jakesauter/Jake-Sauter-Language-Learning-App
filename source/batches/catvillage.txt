@@ -1,0 +1,54 @@
+@ Cat Village | What's his name?
+g: he / is called / what name
+y: 佢/keoi5/0 ; 叫/giu3/1 ; 咩名/me1 meng2/2
+m: 他/tā/0 ; 叫/jiào/1 ; 什么名字/shén me míng zi/2
+t: 佢/kui33/0 ; 估/gu55/1 ; 乜名/mɔt55 miaŋ22/2
+s: ¿Cómo/2 ; se llama?/0,1
+f: Il s'appelle/0,1 ; comment ?/2
+d: Wie/2 ; heißt er?/0,1
+n: From a reel at a café in Taiwan's cat village (Houtong). The cat's name was "Fat Tiger". Taishanese uses 估 "guess" here: 你估乜名啊 is how the dictionary asks "what's your name?"
+nt: 佢 kui33, 乜 mɔt55 and 名 miaŋ "name" are in Stephen Li's dictionary, in the phrase 你估乜名啊 "what is your name?"
+
+@ Cat Village | You're so cute!
+g: you / so cute
+y: 你/nei5/0 ; 好得意/hou2 dak1 ji3/1 ; 呀/aa3/-
+m: 你/nǐ/0 ; 好可爱/hǎo kě ài/1 ; 啊/a/-
+t: 你/ni33/0 ; 好得意/hɔu55 ak55 yi33/1
+s: ¡Eres/0 ; muy lindo!/1
+f: Tu es/0 ; trop mignon !/1
+d: Du bist/0 ; so süß!/1
+n: Cantonese says 得意 dak1 ji3 for cute (kids, pets, small things); Mandarin says 可爱 kě ài.
+nt: 得意 ak55 yi33 "cute" and 好 hɔu55 "very" are in Stephen Li's dictionary.
+
+@ Cat Village | Why are you so fat?
+g: why / you / so fat
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 咁肥/gam3 fei4/2
+m: 为什么/wèi shén me/0 ; 你/nǐ/1 ; 这么胖/zhè me pàng/2
+t: 做乜/du33 mɔt55/0 ; 你/ni33/1 ; 咁肥/gam33 fi22/2?
+s: ¿Por qué/0 ; estás/1 ; tan gordito?/2
+f: Pourquoi/0 ; tu es/1 ; si gros ?/2
+d: Warum/0 ; bist du/1 ; so dick?/2
+n: Said to the cat, lovingly. Cantonese 肥 fei4 is the word for fat people and animals; Mandarin uses 胖 pàng for them and keeps 肥 féi for fatty meat.
+nt: 做乜 du33 mɔt55 "why" and 肥 fi22 "plump" are in Stephen Li's dictionary; 咁 "so" is not confirmed.
+
+@ Cat Village | I came here because of him.
+g: I / because of him / came here
+y: 我/ngo5/0 ; 因為佢/jan1 wai6 keoi5/1 ; 先嚟呢度/sin1 lai4 ni1 dou6/2
+m: 我/wǒ/0 ; 因为他/yīn wèi tā/1 ; 才来这里/cái lái zhè lǐ/2
+t: 我/ŋɔi33/0 ; 因为佢/yin33 vi32 kui33/1 ; 来该埞/lɔi22 kɔi21 tiaŋ215/2
+s: Vine aquí/0,2 ; por él./1
+f: Je suis venu ici/0,2 ; pour lui./1
+d: Ich bin/0 ; wegen ihm/1 ; hergekommen./2
+n: The traveler came to the café just to see the cat. 先 sin1 (Mandarin 才 cái) means "only then": "it was because of him that I came."
+nt: 因为 yin33 vi32, 来 lɔi22 and 该埞 kɔi21 tiaŋ215 "here" are in Stephen Li's dictionary.
+
+@ Cat Village | Nice to meet you.
+g: very glad / to know you
+y: 好高興/hou2 gou1 hing3/0 ; 識到你/sik1 dou2 nei5/1
+m: 很高兴/hěn gāo xìng/0 ; 认识你/rèn shi nǐ/1
+t: 好欢喜/hɔu55 fɔn33 hi55/0 ; 识倒你/sɛt55 au55 ni33/1?
+s: Encantado/0 ; de conocerte./1
+f: Ravi/0 ; de te rencontrer./1
+d: Schön,/0 ; dich kennenzulernen./1
+n: The café owner said this as they left. Mandarin 认识 and Cantonese 識 both mean "get to know".
+nt: 欢喜 fɔn33 hi55 "glad" and 识 sɛt55 are in Stephen Li's dictionary; 识倒 "get to know" is not confirmed.
