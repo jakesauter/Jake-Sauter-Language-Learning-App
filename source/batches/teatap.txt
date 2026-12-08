@@ -1,0 +1,43 @@
+@ Tea Tapping | Let me pour you some tea
+g: I / help / you / pour tea
+y: 我/ngo5/0 ; 幫/bong1/1 ; 你/nei5/2 ; 斟茶/zam1 caa4/3 ; 啦/laa1/-
+m: 我/wǒ/0 ; 帮/bāng/1 ; 你/nǐ/2 ; 倒茶/dào chá/3 ; 吧/ba/-
+t: 我/ŋɔi33/0 ; 帮/bɔŋ33/1 ; 你/ni33/2 ; 斟茶/dzim33 tsa22/3 ; 啦/la55/-
+s: Te/2 ; sirvo/0,1 ; té/3
+f: Je/0 ; te/2 ; sers du thé/1,3
+d: Ich/0 ; schenk dir/1,2 ; Tee ein/3
+n: 斟茶 zam1 caa4 is Cantonese for pouring tea; Mandarin says 倒茶 dào chá. 幫你 "help you" makes it a friendly offer.
+nt: 帮 bɔŋ33 "help" and 斟茶 dzim33 tsa22 "pour tea" are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Tea Tapping | Tap the table three times
+g: tap / three times / table
+y: 敲/haau1/0 ; 三下/saam1 haa5/1 ; 枱/toi2/2
+m: 敲/qiāo/0 ; 三下/sān xià/1 ; 桌子/zhuō zi/2
+t: 搉/kɔk55/0 ; 三下/ɬam33 ha32/1? ; 枱/hɔi215/2
+s: Golpea/0 ; la mesa/2 ; tres veces/1
+f: Tape/0 ; trois fois/1 ; sur la table/2
+d: Dreimal/1 ; auf den Tisch/2 ; klopfen/0
+n: When someone pours your tea, bend two fingers and tap the table three times: a silent "thank you". The story: Emperor Qianlong (Qing dynasty) traveled in disguise and poured tea for his servants. They couldn't kneel without giving him away, so they tapped the table like bowing heads. (The reel's captions say "Qin emperor"; the usual story is Qianlong.)
+nt: 搉 kɔk55 "to knock", 三 ɬam33 and 枱 hɔi215 "table" are in Stephen Li's dictionary; 下 ha32 as "times" is not confirmed.
+
+@ Tea Tapping | That's enough, thanks
+g: enough / thanks
+y: 夠喇/gau3 laa3/0 ; 唔該/m4 goi1/1
+m: 够了/gòu le/0 ; 谢谢/xiè xie/1
+t: 够啦/gəu33 la55/0 ; 唔该/m22 gɔi33/1
+s: Ya está,/0 ; gracias/1
+f: Ça suffit,/0 ; merci/1
+d: Das reicht,/0 ; danke/1
+n: For when your cup is full: the reel says the tap means "thanks, I'm good". Cantonese thanks someone for a service with 唔該 m4 goi1, and for a gift with 多謝 do1 ze6.
+nt: 够 gəu33 "enough" and 唔该 m22 gɔi33 "thanks (for a service)" are in Stephen Li's dictionary.
+
+@ Tea Tapping | No words needed
+g: no need / talk
+y: 唔使/m4 sai2/0 ; 講嘢/gong2 je5/1
+m: 不用/bú yòng/0 ; 说话/shuō huà/1
+t: 唔使/m22 sɔi55/0 ; 讲嘢/gɔŋ55 yia33/1
+s: No hacen falta/0 ; palabras/1
+f: Pas besoin/0 ; de mots/1
+d: Ohne/0 ; Worte/1
+n: The reel's last line: three taps, one thank you, no words needed. 唔使 m4 sai2 "no need" + 講嘢 gong2 je5 "say things".
+nt: 唔使 m22 sɔi55 "need not", 讲 gɔŋ55 "to speak" and 嘢 yia33 "things" are in Stephen Li's dictionary.
