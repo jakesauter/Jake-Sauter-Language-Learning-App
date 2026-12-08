@@ -1,0 +1,46 @@
+= 1058 Oh, chocolate!
+it: Oh/0 ; cioccolato!/1
+= 1059 One, two, three!
+it: Uno/0 ; due/1 ; tre!/2
+= 1060 Happy birthday to you!
+it: Tanti auguri/0,2 ; di buon compleanno!/1
+= 1061 Thank you, everyone!
+it: Grazie/0 ; a tutti!/1
+= 1062 Shall we sing? Let's sing!
+it: Cantiamo?/0,1 ; Dai, cantiamo!/2
+= 1063 How much is that?
+it: Quanto costa/1 ; quello?/0
+= 1064 Can I try one?
+it: Posso/0 ; assaggiarne/1 ; uno?/2
+= 1065 I want one.
+it: Ne voglio/0,1 ; uno/2
+= 1066 No, thank you.
+it: No/0 ; grazie/1
+= 1067 A bit more of this, please.
+it: Ancora/0,1 ; un po'/2 ; di questo/3
+= 1068 Never mind, never mind.
+it: Lascia stare, lascia stare/0
+= 1069 Are you from France?
+it: Siete/0 ; di/1 ; Francia?/2
+= 1070 He's my grandfather.
+it: Lui/0 ; è/1 ; mio/2 ; nonno/3
+= 1071 I think I've seen you online.
+it: Mi sembra/0,1 ; di averti visto/3 ; online/2
+= 1072 You're the guy traveling around China by bike.
+it: Sei/0,1 ; quello che viaggia in bici/3,4 ; per la Cina/2
+= 1073 Grandpa, do you like Serbia?
+it: Nonno/0 ; ti piace/1,2 ; la Serbia?/3
+= 1074 He wants us to take a photo together.
+it: Vuole/0,1 ; che ci facciamo/2 ; una foto/4 ; insieme/3
+= 1075 I'll take a roast duck.
+it: Prendo/0,1 ; un'/2 ; anatra arrosto/3
+= 1076 The ducks raised by the sea.
+it: Le anatre/4 ; allevate/3 ; vicino al mare/2
+= 1077 Which one's better?
+it: Quale/0 ; è più buona?/1
+= 1078 Then I'll take that one.
+it: Allora/0 ; prendo/1,2 ; quella/3
+= 1079 More breast meat, please.
+it: Più/1 ; petto/0 ; per favore/-
+= 1080 Your Mandarin is so good!
+it: Parli/0,1 ; benissimo/2,3 ; il cinese!/1

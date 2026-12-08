@@ -1,0 +1,65 @@
+@ Roadside Roast Duck | I'll take a roast duck.
+g: I / want / one / roast duck
+y: 我/ngo5/0 ; 要/jiu3/1 ; 一份/jat1 fan6/2 ; 燒鴨/siu1 aap3/3
+m: 我/wǒ/0 ; 来/lái/1 ; 一份/yí fèn/2 ; 烤鸭吧/kǎo yā ba/3
+t: 我/ŋɔi33/0 ; 要/yiau33/1? ; 一份/yit55 fun32/2 ; 烧鸭/siau33 ap335/3
+s: Me llevo/0,1 ; un/2 ; pato asado./3
+f: Je prends/0,1 ; un/2 ; canard rôti./3
+d: Ich nehme/0,1 ; eine/2 ; Röstente./3
+n: From a reel where a motorbike traveler stops at a roadside roast-duck stall in southern China. Mandarin orders with 来 lái "bring".
+nt: 烧 siau33, 鸭 ap335 and 份 fun32 are in Stephen Li's dictionary.
+
+@ Roadside Roast Duck | The ducks raised by the sea.
+g: saltwater / is / by the sea / raised / kind
+y: 鹹水/haam4 seoi2/0 ; 即係/zik1 hai6/1 ; 海邊/hoi2 bin1/2 ; 養嘅/joeng5 ge3/3 ; 嗰種/go2 zung2/4
+m: 咸水/xián shuǐ/0 ; 就是/jiù shì/1 ; 海边/hǎi biān/2 ; 养的/yǎng de/3 ; 那种/nà zhǒng/4
+t: 咸水/ham22 sui55/0? ; 即系/dzɛt55 hai32/1? ; 海边/hɔi55 bein335/2 ; 养个/yiaŋ33 gɔi33/3 ; 种/dzəŋ55/4?
+s: Los de agua salada/0 ; son/1 ; los criados/3,4 ; junto al mar./2
+f: L'eau salée,/0 ; ce sont/1 ; ceux élevés/3,4 ; au bord de la mer./2
+d: Salzwasser heißt:/0,1 ; die Enten,/4 ; die am Meer/2 ; aufgezogen werden./3
+n: The seller offered "saltwater" ducks, raised on the coast, said to taste better.
+nt: 海边 hɔi55 bein335 "seaside" and 养 yiaŋ33 "raise" are in Stephen Li's dictionary.
+
+@ Roadside Roast Duck | Which one's better?
+g: which one / tastes better
+y: 邊隻/bin1 zek3/0 ; 好食啲/hou2 sik6 di1/1
+m: 哪个/nǎ ge/0 ; 好吃一点/hǎo chī yì diǎn/1
+t: 边只/bein33 dzɛk55/0? ; 好吃滴/hɔu55 hiak33 nit55/1
+s: ¿Cuál/0 ; está más rico?/1
+f: Lequel/0 ; est meilleur ?/1
+d: Welche/0 ; schmeckt besser?/1
+n: Adding 啲 / 一点 after an adjective makes it a comparison: "tastier".
+nt: 好吃 hɔu55 hiak33 "tasty" and 滴 nit55 are in Stephen Li's dictionary.
+
+@ Roadside Roast Duck | Then I'll take that one.
+g: then / I / bring / one portion
+y: 咁/gam2/0 ; 我/ngo5/1 ; 要/jiu3/2 ; 一份啦/jat1 fan6 laa1/3
+m: 那/nà/0 ; 我/wǒ/1 ; 来/lái/2 ; 一份吧/yí fèn ba/3
+t: 咁/gam55/0? ; 我/ŋɔi33/1 ; 要/yiau33/2? ; 一份/yit55 fun32/3
+s: Entonces/0 ; me llevo/1,2 ; ese./3
+f: Alors/0 ; je prends/1,2 ; celui-là./3
+d: Dann/0 ; nehme ich/1,2 ; die./3
+n: 咁 gam2 / 那 nà at the start means "in that case".
+nt: 一 yit55 and 份 fun32 are in Stephen Li's dictionary.
+
+@ Roadside Roast Duck | More breast meat, please.
+g: breast meat / more
+y: 鴨胸/aap3 hung1/0 ; 多啲/do1 di1/1
+m: 胸肉/xiōng ròu/0 ; 多一点/duō yì diǎn/1
+t: 鸭胸/ap335 hiəŋ33/0? ; 多滴/ɔ33 nit55/1
+s: Más/1 ; pechuga, por favor./0
+f: Plus de/1 ; blanc, s'il vous plaît./0
+d: Mehr/1 ; Brustfleisch, bitte./0
+n: Cantonese and Mandarin put "more" after the thing: "breast meat more".
+nt: 多 ɔ33 and 滴 nit55 are in Stephen Li's dictionary; 胸 is not confirmed.
+
+@ Roadside Roast Duck | Your Mandarin is so good!
+g: you / speak Mandarin / so / standard
+y: 你/nei5/0 ; 普通話講得/pou2 tung1 waa2 gong2 dak1/1 ; 好/hou2/2 ; 標準/biu1 zeon2/3
+m: 你/nǐ/0 ; 普通话讲得/pǔ tōng huà jiǎng de/1 ; 好/hǎo/2 ; 标准/biāo zhǔn/3
+t: 你/ni33/0 ; 讲普通话/gɔŋ55 pu55 həŋ33 va325/1 ; 好/hɔu55/2 ; 标准/biau33 dzun55/3
+s: ¡Hablas/0,1 ; mandarín/1 ; muy/2 ; bien!/3
+f: Tu parles/0,1 ; mandarin/1 ; très/2 ; bien !/3
+d: Dein Mandarin/0,1 ; ist so/2 ; gut!/3
+n: Chinese praises pronunciation as 標準 "standard". People say it to every learner who tries.
+nt: 讲 gɔŋ55, 普通话 pu55 həŋ33 va325 and 标准 biau33 dzun55 "standard" are in Stephen Li's dictionary.

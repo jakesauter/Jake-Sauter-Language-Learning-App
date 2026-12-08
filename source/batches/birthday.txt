@@ -1,0 +1,54 @@
+@ Birthday Cake | Oh, chocolate!
+g: oh / chocolate
+y: 哦/o4/0 ; 朱古力/zyu1 gu1 lik1/1
+m: 哦/ò/0 ; 巧克力/qiǎo kè lì/1
+t: 哦/ɔ33/0? ; 朱古力/dzi33 gu55 lɛt55/1
+s: ¡Oh,/0 ; chocolate!/1
+f: Oh,/0 ; du chocolat !/1
+d: Oh,/0 ; Schokolade!/1
+n: From a reel where a member of a livestream crew in Shanghai slips away and comes back with a birthday cake. Cantonese 朱古力 and Mandarin 巧克力 are both sound loans of "chocolate".
+nt: 朱古力 dzi33 gu55 lɛt55 "chocolate" is in Stephen Li's dictionary.
+
+@ Birthday Cake | One, two, three!
+g: one / two / three
+y: 一/jat1/0 ; 二/ji6/1 ; 三/saam1/2
+m: 一/yī/0 ; 二/èr/1 ; 三/sān/2
+t: 一/yit55/0 ; 二/ŋi32/1 ; 三/ɬam33/2
+s: ¡Uno,/0 ; dos,/1 ; tres!/2
+f: Un,/0 ; deux,/1 ; trois !/2
+d: Eins,/0 ; zwei,/1 ; drei!/2
+n: The count-in before everyone sings.
+nt: 一 yit55, 二 ŋi32 and 三 ɬam33 are in Stephen Li's dictionary.
+
+@ Birthday Cake | Happy birthday to you!
+g: wish you / birthday / happy
+y: 祝你/zuk1 nei5/0 ; 生日/saang1 jat6/1 ; 快樂/faai3 lok6/2
+m: 祝你/zhù nǐ/0 ; 生日/shēng rì/1 ; 快乐/kuài lè/2
+t: 祝你/dzək55 ni33/0? ; 生日/saŋ33 ŋit32/1 ; 快乐/fai33 lɔk32/2
+s: ¡Feliz/2 ; cumpleaños/1 ; a ti!/0
+f: Joyeux/2 ; anniversaire/1 ; !/0
+d: Alles Gute/2 ; zum Geburtstag/1 ; dir!/0
+n: The birthday song in Chinese is just this line, sung four times to the familiar tune.
+nt: 生日 saŋ33 ŋit32 and 快乐 fai33 lɔk32 are in Stephen Li's dictionary; 祝 is not confirmed.
+
+@ Birthday Cake | Thank you, everyone!
+g: thank / everyone
+y: 多謝/do1 ze6/0 ; 大家/daai6 gaa1/1
+m: 谢谢/xiè xie/0 ; 大家/dà jiā/1
+t: 多谢/ɔ33 dia32/0 ; 大家/ai32 ga33/1?
+s: ¡Gracias/0 ; a todos!/1
+f: Merci/0 ; à tous !/1
+d: Danke/0 ; euch allen!/1
+n: The birthday boy's reply. 大家 "big family" means "everyone".
+nt: 多谢 ɔ33 dia32 is in Stephen Li's dictionary; 大家 is not confirmed.
+
+@ Birthday Cake | Shall we sing? Let's sing!
+g: sing / or not / let's sing
+y: 唱/coeng3/0 ; 唔唱呀/m4 coeng3 aa3/1 ; 唱啦/coeng3 laa1/2
+m: 唱/chàng/0 ; 吗/ma/1 ; 唱吧/chàng ba/2
+t: 唱/tsiaŋ33/0 ; 唔唱/m22 tsiaŋ33/1 ; 唱啦/tsiaŋ33 la33/2
+s: ¿Cantamos?/0,1 ; ¡Cantemos!/2
+f: On chante ?/0,1 ; Allez, on chante !/2
+d: Singen wir?/0,1 ; Los, singen!/2
+n: 吧 ba / 啦 laa1 turn a verb into a friendly "let's".
+nt: 唱 tsiaŋ33 "sing" and 唔 m22 are in Stephen Li's dictionary.

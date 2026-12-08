@@ -1,0 +1,65 @@
+@ Street Food Phrases | How much is that?
+g: that / how much money
+y: 嗰個/go2 go3/0 ; 幾多錢/gei2 do1 cin2/1
+m: 那个/nà ge/0 ; 多少钱/duō shao qián/1
+t: 咛个/nein21 gɔi33/0? ; 几多钱/gi55 ɔ335 tein225/1?
+s: ¿Cuánto cuesta/1 ; eso?/0
+f: Combien coûte/1 ; ça ?/0
+d: Was kostet/1 ; das?/0
+n: From a reel of phrases to use at a Chinese street food market. Point and ask.
+nt: 几多 gi55 ɔ335 "how many" is in Stephen Li's dictionary; 钱 and 咛个 are not confirmed here.
+
+@ Street Food Phrases | Can I try one?
+g: can / try / one
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 試吓/si3 haa5/1 ; 一個/jat1 go3/2
+m: 能/néng/0 ; 尝尝/cháng chang/1 ; 一个吗/yí ge ma/2
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 试下/si33 ha21/1 ; 一个/yit55 gɔi33/2
+s: ¿Puedo/0 ; probar/1 ; uno?/2
+f: Je peux/0 ; en goûter/1 ; un ?/2
+d: Kann ich/0 ; einen/2 ; probieren?/1
+n: Doubling the verb (尝尝 cháng chang) or adding 吓 haa5 makes it "have a little try".
+nt: 可以 hɔ55 yi21 and 试下 si33 ha21 "to try" are in Stephen Li's dictionary.
+
+@ Street Food Phrases | I want one.
+g: I / want / one
+y: 我/ngo5/0 ; 要/jiu3/1 ; 一個/jat1 go3/2
+m: 我/wǒ/0 ; 要/yào/1 ; 一个/yí ge/2
+t: 我/ŋɔi33/0 ; 要/yiau33/1? ; 一个/yit55 gɔi33/2
+s: Quiero/0,1 ; uno./2
+f: J'en veux/0,1 ; un./2
+d: Ich möchte/0,1 ; einen./2
+n: 要 "want" is the plain, polite-enough way to order at a stall.
+nt: 一 yit55 and 个 gɔi33 are in Stephen Li's dictionary; 要 is not confirmed.
+
+@ Street Food Phrases | No, thank you.
+g: no need / thank you
+y: 唔使喇/m4 sai2 laa3/0 ; 唔該/m4 goi1/1
+m: 不用了/bú yòng le/0 ; 谢谢/xiè xie/1
+t: 唔使/m22 sɔi55/0 ; 唔该/m22 gɔi33/1
+s: No,/0 ; gracias./1
+f: Non,/0 ; merci./1
+d: Nein,/0 ; danke./1
+n: "No need" is the polite no. Cantonese thanks for a service with 唔該 m4 goi1.
+nt: 唔使 m22 sɔi55 and 唔该 m22 gɔi33 are in Stephen Li's dictionary.
+
+@ Street Food Phrases | A bit more of this, please.
+g: again / add / a bit / this
+y: 再/zoi3/0 ; 加/gaa1/1 ; 啲/di1/2 ; 呢個啦/ni1 go3 laa1/3
+m: 再/zài/0 ; 来/lái/1 ; 点/diǎn/2 ; 这个吧/zhè ge ba/3
+t: 再/dɔi33/0 ; 加/ga33/1 ; 滴/nit55/2 ; 该个/kɔi21 gɔi33/3
+s: Un poco más/0,1,2 ; de esto, por favor./3
+f: Encore un peu/0,1,2 ; de ça, s'il vous plaît./3
+d: Noch etwas/0,1,2 ; davon, bitte./3
+n: 再来点 zài lái diǎn "again bring a bit" is how you ask for more.
+nt: 再 dɔi33, 加 ga33, 滴 nit55 and 该个 kɔi21 gɔi33 are in Stephen Li's dictionary.
+
+@ Street Food Phrases | Never mind, never mind.
+g: never mind
+y: 算啦算啦/syun3 laa1 syun3 laa1/0
+m: 算了算了/suàn le suàn le/0
+t: 算啦/ɬɔn33 la33/0?
+s: Déjalo, déjalo./0
+f: Laisse tomber, laisse tomber./0
+d: Schon gut, schon gut./0
+n: 算了 "count it done" means "forget it, never mind".
+nt: 算啦 is not confirmed in Stephen Li's dictionary.

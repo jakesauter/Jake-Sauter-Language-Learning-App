@@ -1,0 +1,69 @@
+= 1058 Oh, chocolate!
+vi: Ồ/0 ; sô-cô-la!/1
+ja: わあ{wā}/0 ; チョコレート！{chokorēto!}/1
+= 1059 One, two, three!
+vi: Một/0 ; hai/1 ; ba!/2
+ja: いち{ichi}/0 ; に{ni}/1 ; さん！{san!}/2
+= 1060 Happy birthday to you!
+vi: Chúc mừng/0,2 ; sinh nhật!/1
+ja: お誕生日{otanjōbi}/1 ; おめでとう！{omedetō!}/0,2
+= 1061 Thank you, everyone!
+vi: Cảm ơn/0 ; mọi người!/1
+ja: みんな{minna}/1 ; ありがとう！{arigatō!}/0
+= 1062 Shall we sing? Let's sing!
+vi: Hát/0 ; không?/1 ; Hát đi!/2
+ja: 歌う？{utau?}/0,1 ; 歌おう！{utaō!}/2
+= 1063 How much is that?
+vi: Cái kia/0 ; bao nhiêu tiền?/1
+ja: あれは{are wa}/0 ; いくら？{ikura?}/1
+= 1064 Can I try one?
+vi: Cho tôi/0 ; thử/1 ; một cái/2 ; được không?/0
+ja: 一つ{hitotsu}/2 ; 試食しても{shishoku shite mo}/1 ; いい？{ii?}/0
+= 1065 I want one.
+vi: Tôi/0 ; muốn/1 ; một cái/2
+ja: 一つ{hitotsu}/2 ; ください{kudasai}/1
+= 1066 No, thank you.
+vi: Thôi/0 ; cảm ơn/1
+ja: 結構です{kekkō desu}/0 ; ありがとう{arigatō}/1
+= 1067 A bit more of this, please.
+vi: Thêm/0,1 ; chút/2 ; cái này/3
+ja: これを{kore o}/3 ; もう少し{mō sukoshi}/0,2 ; ください{kudasai}/1
+= 1068 Never mind, never mind.
+vi: Thôi/0 ; thôi/0
+ja: やっぱりいいです{yappari ii desu}/0
+= 1069 Are you from France?
+vi: Các bạn/0 ; là người/1 ; Pháp à?/2
+ja: フランスから{Furansu kara}/2,1 ; 来たの？{kita no?}/1
+= 1070 He's my grandfather.
+vi: Ông ấy/0 ; là/1 ; ông nội/3 ; tôi/2
+ja: 彼は{kare wa}/0 ; 私の{watashi no}/2 ; 祖父です{sofu desu}/3,1
+= 1071 I think I've seen you online.
+vi: Hình như/1 ; tôi/0 ; đã thấy bạn/3 ; trên mạng/2
+ja: ネットで{netto de}/2 ; 見たこと{mita koto}/3 ; ある気がする{aru ki ga suru}/1
+= 1072 You're the guy traveling around China by bike.
+vi: Bạn/0 ; là/1 ; blogger/4 ; đạp xe du lịch/3 ; ở Trung Quốc/2
+ja: 中国を{Chūgoku o}/2 ; 自転車で旅してる{jitensha de tabi shiteru}/3 ; 人だよね{hito da yo ne}/4,1
+= 1073 Grandpa, do you like Serbia?
+vi: Ông ơi/0 ; ông/1 ; có thích/2 ; Serbia không?/3
+ja: おじいさん{ojīsan}/0 ; セルビアは{Serubia wa}/3 ; 好き？{suki?}/2
+= 1074 He wants us to take a photo together.
+vi: Ông ấy/0 ; muốn/1 ; chúng ta/2 ; chụp ảnh/4 ; chung/3
+ja: みんなで{minna de}/2,3 ; 写真を撮りたいって{shashin o toritai tte}/4,1
+= 1075 I'll take a roast duck.
+vi: Cho tôi/0,1 ; một phần/2 ; vịt quay/3
+ja: ローストダック{rōsuto dakku}/3 ; 一つ{hitotsu}/2 ; ください{kudasai}/1
+= 1076 The ducks raised by the sea.
+vi: Nước mặn/0 ; là/1 ; loại/4 ; nuôi/3 ; ven biển/2
+ja: 塩水って{shiomizu tte}/0 ; 海辺で{umibe de}/2 ; 育った{sodatta}/3 ; アヒルのこと{ahiru no koto}/4
+= 1077 Which one's better?
+vi: Loại nào/0 ; ngon hơn?/1
+ja: どっちが{dotchi ga}/0 ; おいしい？{oishii?}/1
+= 1078 Then I'll take that one.
+vi: Vậy/0 ; cho tôi/1,2 ; một phần/3
+ja: じゃあ{jā}/0 ; それを{sore o}/3 ; ください{kudasai}/2
+= 1079 More breast meat, please.
+vi: Nhiều/1 ; thịt ức/0 ; nhé/-
+ja: 胸肉{muneniku}/0 ; 多めで{ōme de}/1
+= 1080 Your Mandarin is so good!
+vi: Bạn/0 ; nói tiếng Phổ thông/1 ; chuẩn/3 ; quá!/2
+ja: 中国語が{Chūgokugo ga}/1 ; すごく{sugoku}/2 ; 上手！{jōzu!}/3

@@ -1,0 +1,65 @@
+@ Recognized in China | Are you from France?
+g: you / are from / France
+y: 你哋/nei5 dei6/0 ; 係咪嚟自/hai6 mai6 lai4 zi6/1 ; 法國/faat3 gwok3/2
+m: 你们/nǐ men/0 ; 是来自/shì lái zì/1 ; 法国吗/fǎ guó ma/2
+t: 偌/niak21/0 ; 系唔系/hai32 m22 hai32/1 ; 法国人/fat55 gɔk55 ŋin22/2
+s: ¿Son/0 ; de/1 ; Francia?/2
+f: Vous êtes/0 ; de/1 ; France ?/2
+d: Kommt ihr/0 ; aus/1 ; Frankreich?/2
+n: From a reel where a traveler in China is recognized from the internet. Grandpa's first guess was France; they were from Serbia.
+nt: 偌 niak21 and 法国 fat55 gɔk55 "France" are in Stephen Li's dictionary.
+
+@ Recognized in China | He's my grandfather.
+g: he / is / my / grandfather
+y: 佢/keoi5/0 ; 係/hai6/1 ; 我/ngo5/2 ; 爺爺/je4 je2/3
+m: 他/tā/0 ; 是/shì/1 ; 我的/wǒ de/2 ; 爷爷/yé ye/3
+t: 佢/kui33/0 ; 系/hai32/1 ; 我/ŋɔi33/2 ; 阿爷/a33 yia22/3
+s: Él/0 ; es/1 ; mi/2 ; abuelo./3
+f: C'est/0,1 ; mon/2 ; grand-père./3
+d: Er/0 ; ist/1 ; mein/2 ; Opa./3
+n: 爺爺 je4 je2 is dad's father.
+nt: 阿爷 a33 yia22 "grandfather (father's father)" is in Stephen Li's dictionary.
+
+@ Recognized in China | I think I've seen you online.
+g: I / seem to have / online / seen you
+y: 我/ngo5/0 ; 好似/hou2 ci5/1 ; 喺網上/hai2 mong5 soeng6/2 ; 見過你/gin3 gwo3 nei5/3
+m: 我/wǒ/0 ; 好像/hǎo xiàng/1 ; 在网上/zài wǎng shàng/2 ; 看到过你/kàn dào guo nǐ/3
+t: 我/ŋɔi33/0 ; 好似/hɔu55 ti215/1 ; 在网上/dɔi32 mɔŋ55 siaŋ32/2? ; 见过你/gin33 gɔ33 ni33/3?
+s: Creo que/0,1 ; te he visto/3 ; en internet./2
+f: Je crois/0,1 ; t'avoir vu/3 ; sur internet./2
+d: Ich glaube,/0,1 ; ich habe dich/3 ; im Internet gesehen./2
+n: The young man recognized him from his travel videos. 過 gwo3 / 过 guo after a verb means "have done before".
+nt: 好似 hɔu55 ti215 is in Stephen Li's dictionary; 网上 and 见过 are not confirmed.
+
+@ Recognized in China | You're the guy traveling around China by bike.
+g: you / are / in China / traveling by bike / blogger
+y: 你/nei5/0 ; 係/hai6/1 ; 喺中國/hai2 zung1 gwok3/2 ; 踩單車旅行嘅/caai2 daan1 ce1 leoi5 hang4 ge3/3 ; 博主/bok3 zyu2/4
+m: 你/nǐ/0 ; 是/shì/1 ; 在中国/zài zhōng guó/2 ; 骑车旅游的/qí chē lǚ yóu de/3 ; 博主/bó zhǔ/4
+t: 你/ni33/0 ; 系/hai32/1 ; 在中国/dɔi32 dzəŋ33 gɔk55/2 ; 踩单车/tsai55 an33 tsia335/3? ; 博主/bɔk55 dzi55/4?
+s: Tú/0 ; eres/1 ; el que viaja en bici/3,4 ; por China./2
+f: Tu es/0,1 ; le blogueur qui voyage à vélo/3,4 ; en Chine./2
+d: Du bist/0,1 ; der Blogger, der mit dem Rad/3,4 ; durch China reist./2
+n: 博主 "blog host" is the everyday word for an influencer or vlogger.
+nt: 中国 dzəŋ33 gɔk55 and 单车 an33 tsia335 "bicycle" are in Stephen Li's dictionary; 踩 and 博主 are not confirmed.
+
+@ Recognized in China | Grandpa, do you like Serbia?
+g: grandpa / you / like or not / Serbia
+y: 爺爺/je4 je2/0 ; 你/nei5/1 ; 鍾唔鍾意/zung1 m4 zung1 ji3/2 ; 塞爾維亞/coi3 ji5 wai4 aa3/3
+m: 爷爷/yé ye/0 ; 你/nǐ/1 ; 喜欢/xǐ huan/2 ; 塞尔维亚吗/sài ěr wéi yà ma/3
+t: 阿爷/a33 yia22/0 ; 你/ni33/1 ; 中唔中意/dzəŋ33 m22 dzəŋ33 yi33/2 ; 塞尔维亚/ɬɔi33 yi55 vi22 a33/3?
+s: Abuelo,/0 ; ¿te gusta/1,2 ; Serbia?/3
+f: Papi,/0 ; tu aimes/1,2 ; la Serbie ?/3
+d: Opa,/0 ; magst du/1,2 ; Serbien?/3
+n: Chinese calls any older man 爺爺 "grandpa" as a friendly title. Grandpa had been to Serbia himself.
+nt: 阿爷 a33 yia22 and 中意 dzəŋ33 yi33 are in Stephen Li's dictionary; 塞尔维亚 is not confirmed.
+
+@ Recognized in China | He wants us to take a photo together.
+g: he / wants / us / together / take a photo
+y: 佢/keoi5/0 ; 想/soeng2/1 ; 我哋/ngo5 dei6/2 ; 一齊/jat1 cai4/3 ; 影相/jing2 soeng2/4
+m: 他/tā/0 ; 想/xiǎng/1 ; 我们/wǒ men/2 ; 一起/yì qǐ/3 ; 拍照/pāi zhào/4
+t: 佢/kui33/0 ; 想/ɬiaŋ55/1? ; 我/ŋɔi21/2 ; 一齐/yit55 tai22/3 ; 影相/yein55 ɬiaŋ335/4
+s: Quiere/0,1 ; que nos tomemos/2,4 ; una foto juntos./3
+f: Il veut/0,1 ; qu'on prenne/2,4 ; une photo ensemble./3
+d: Er will,/0,1 ; dass wir/2 ; zusammen/3 ; ein Foto machen./4
+n: The happy ending: a group photo with grandpa.
+nt: 佢 kui33, 我 ŋɔi21 "we", 一齐 yit55 tai22 and 影相 yein55 ɬiaŋ335 are in Stephen Li's dictionary.

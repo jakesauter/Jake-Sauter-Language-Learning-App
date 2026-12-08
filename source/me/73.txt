@@ -1,0 +1,207 @@
+= 1058 Oh, chocolate!
+pt: Oh, chocolate!/0,1
+fa: اوه، شکلات!{oh, shokolāt!}/0,1
+fw: اوه، شکلات! || oh, shokolāt!
+la: أوه، شوكولا!{ōh, shokola!}/0,1
+eg: أوه، شوكولاتة! || ōh, shokolāta!
+ms: أوه، شوكولاتة! || ōh, shūkūlāta!
+he: או, שוקולד!{o, shokolad!}/0,1
+tr: Ooo, çikolata!/0,1
+= 1059 One, two, three!
+pt: Um, dois, três!/0,1,2
+fa: یک، دو، سه!{yek, do, se!}/0,1,2
+fw: یک، دو، سه! || yek, do, se!
+la: واحد، تنين، تلاتة!{wāḥad, tnēn, tlāte!}/0,1,2
+eg: واحد، اتنين، تلاتة! || wāḥid, itnēn, talāta!
+ms: واحد، اثنان، ثلاثة! || wāḥid, ithnān, thalātha!
+he: אחת, שתיים, שלוש!{achat, shtayim, shalosh!}/0,1,2
+tr: Bir, iki, üç!/0,1,2
+= 1060 Happy birthday to you!
+pt: Parabéns pra você!/0,1,2
+fa: تولدت مبارک!{tavallodet mobārak!}/1,0,2
+fw: تولدت مبارک! || tavallodet mobārak!
+la: عيد ميلاد سعيد!{'īd mīlād sa'īd!}/1,2
+eg: كل سنة وإنت طيب! || kull sana w inta ṭayyib!
+ms: عيد ميلاد سعيد! || 'īd mīlād sa'īd!
+he: יום הולדת שמח!{yom huledet same'ach!}/1,2
+tr: Doğum günün kutlu olsun!/1,0,2
+= 1061 Thank you, everyone!
+pt: Obrigado, pessoal!/0,1
+fa: مرسی از همه!{mersi az hame!}/0,1
+fw: مرسی از همه! || mersi az hame!
+la: شكراً للكل!{shukran lal-kell!}/0,1
+eg: شكراً يا جماعة! || shukran ya gamā'a!
+ms: شكراً للجميع! || shukran lil-jamī'!
+he: תודה לכולם!{toda lekulam!}/0,1
+tr: Herkese teşekkürler!/1,0
+= 1062 Shall we sing? Let's sing!
+pt: Vamos cantar? Bora cantar!/0,1,2
+fa: بخونیم؟ بیاین بخونیم!{bekhunim? biyāin bekhunim!}/0,1,2
+fw: بخونیم؟ بیاین بخونیم! || bekhunim? biyāin bekhunim!
+la: منغني؟ يلا نغني!{mnghanni? yalla nghanni!}/0,1,2
+eg: نغني؟ يلا نغني! || nighanni? yalla nighanni!
+ms: هل نغني؟ هيا نغني! || hal nughannī? hayyā nughannī!
+he: נשיר? בואו נשיר!{nashir? bo'u nashir!}/0,1,2
+tr: Söyleyelim mi? Hadi söyleyelim!/0,1,2
+= 1063 How much is that?
+pt: Quanto custa aquilo?/1,0
+fa: اون چنده؟{un chande?}/0,1
+fw: اون چنده؟ || un chande?
+la: قديش حق هيداك؟{'addēsh ḥa' haydāk?}/1,0
+eg: ده بكام؟ || da bikām?
+ms: بكم ذلك؟ || bikam dhālik?
+he: כמה זה עולה?{kama ze ole?}/1,0
+tr: O ne kadar?/0,1
+= 1064 Can I try one?
+pt: Posso provar um?/0,1,2
+fa: می‌تونم یکی امتحان کنم؟{mitunam yeki emtehān konam?}/0,2,1
+fw: می‌تونم یکی امتحان کنم؟ || mitunam yeki emtehān konam?
+la: فيني دوق وحدة؟{fīni dū' waḥde?}/0,1,2
+eg: ممكن أدوق واحدة؟ || mumkin adū' waḥda?
+ms: هل يمكنني تذوق واحدة؟ || hal yumkinunī tadhawwuq wāḥida?
+he: אפשר לטעום אחד?{efshar lit'om echad?}/0,1,2
+tr: Bir tane deneyebilir miyim?/2,1,0
+= 1065 I want one.
+pt: Quero um./0,1,2
+fa: یکی می‌خوام.{yeki mikhām.}/2,0,1
+fw: یکی می‌خوام. || yeki mikhām.
+la: بدي وحدة.{baddi waḥde.}/0,1,2
+eg: عايز واحدة. || 'āyiz waḥda.
+ms: أريد واحدة. || urīdu wāḥida.
+he: אני רוצה אחד.{ani rotse echad.}/0,1,2
+tr: Bir tane istiyorum./2,0,1
+= 1066 No, thank you.
+pt: Não, obrigado./0,1
+fa: نه، مرسی.{na, mersi.}/0,1
+fw: نه، مرسی. || na, mersi.
+la: لا، شكراً.{la, shukran.}/0,1
+eg: لا، شكراً. || la, shukran.
+ms: لا، شكراً. || lā, shukran.
+he: לא, תודה.{lo, toda.}/0,1
+tr: Hayır, teşekkürler./0,1
+= 1067 A bit more of this, please.
+pt: Mais um pouco disso, por favor./0,1,2,3
+fa: یه کم دیگه از این، لطفاً.{ye kam dige az in, lotfan.}/2,0,1,3
+fw: یه کم دیگه از این، لطفاً. || ye kam dige az in, lotfan.
+la: شوي كمان من هيدا، لو سمحت.{shway kamān min hayda, law samaḥt.}/2,0,1,3
+eg: شوية كمان من ده، لو سمحت. || shwayya kamān min da, law samaḥt.
+ms: المزيد من هذا قليلاً، من فضلك. || al-mazīd min hādhā qalīlan, min faḍlik.
+he: עוד קצת מזה, בבקשה.{od ktsat mize, bevakasha.}/0,1,2,3
+tr: Bundan biraz daha, lütfen./3,2,0,1
+= 1068 Never mind, never mind.
+pt: Deixa pra lá, deixa pra lá./0
+fa: ولش کن، ولش کن.{velesh kon, velesh kon.}/0
+fw: ولش کن، ولش کن. || velesh kon, velesh kon.
+la: خلص، خلص.{khalaṣ, khalaṣ.}/0
+eg: خلاص، خلاص. || khalāṣ, khalāṣ.
+ms: لا بأس، لا بأس. || lā ba's, lā ba's.
+he: עזוב, עזוב.{azov, azov.}/0
+tr: Boş ver, boş ver./0
+= 1069 Are you from France?
+pt: Vocês são da França?/0,1,2
+fa: شما اهل فرانسه‌این؟{shomā ahl-e farānse-in?}/0,1,2
+fw: شما اهل فرانسه‌این؟ || shomā ahl-e farānse-in?
+la: إنتو من فرنسا؟{intu min fransa?}/0,1,2
+eg: إنتو من فرنسا؟ || intu min faransa?
+ms: هل أنتم من فرنسا؟ || hal antum min faransā?
+he: אתם מצרפת?{atem mi-tsarfat?}/0,1,2
+tr: Fransa'dan mısınız?/2,1,0
+= 1070 He's my grandfather.
+pt: Ele é meu avô./0,1,2,3
+fa: اون پدربزرگمه.{un pedarbozorgame.}/0,3,2,1
+fw: اون پدربزرگمه. || un pedarbozorgame.
+la: هو جدي.{huwwe jeddi.}/0,3,2
+eg: ده جدي. || da giddi.
+ms: هو جدّي. || huwa jaddī.
+he: הוא סבא שלי.{hu saba sheli.}/0,3,2
+tr: O benim dedem./0,2,3
+= 1071 I think I've seen you online.
+pt: Acho que já te vi na internet./0,1,3,2
+fa: فکر کنم تو اینترنت دیدمت.{fekr konam tu internet didamet.}/0,1,2,3
+fw: فکر کنم تو اینترنت دیدمت. || fekr konam tu internet didamet.
+la: كأني شفتك عالإنترنت.{ka'anni shiftak 'al-internet.}/0,1,3,2
+eg: شكلي شفتك على النت. || shakli shuftak 'ala n-net.
+ms: أظن أنني رأيتك على الإنترنت. || aẓunnu annanī ra'aytuka 'alā l-internet.
+he: נראה לי שראיתי אותך באינטרנט.{nir'e li shera'iti otkha ba'internet.}/0,1,3,2
+tr: Sanırım seni internette gördüm./1,2,0,3
+= 1072 You're the guy traveling around China by bike.
+pt: Você é o cara que viaja pela China de bicicleta./0,1,3,4,2
+fa: تو همونی هستی که با دوچرخه تو چین سفر می‌کنه.{to hamuni hasti ke bā docharkhe tu chin safar mikone.}/0,1,3,2,4
+fw: تو همونی هستی که با دوچرخه تو چین سفر می‌کنه. || to hamuni hasti ke bā docharkhe tu chin safar mikone.
+la: إنت الشب اللي عم يسافر بالصين عالبسكليت.{inta sh-shabb illi 'am ysāfer biṣ-ṣīn 'al-bisiklēt.}/0,1,4,2,3
+eg: إنت اللي بتلف الصين بالعجلة. || inta illi bitlif iṣ-ṣīn bil-'agala.
+ms: أنت الذي يسافر في الصين بالدراجة. || anta lladhī yusāfiru fī ṣ-ṣīn bid-darrāja.
+he: אתה הבחור שמטייל בסין באופניים.{ata habachur shemetayel besin ba'ofanayim.}/0,1,4,3,2
+tr: Sen Çin'i bisikletle gezen adamsın./0,2,3,4,1
+= 1073 Grandpa, do you like Serbia?
+pt: Vovô, você gosta da Sérvia?/0,1,2,3
+fa: پدربزرگ، صربستان رو دوست داری؟{pedarbozorg, serbestān ro dust dāri?}/0,3,2,1
+fw: پدربزرگ، صربستان رو دوست داری؟ || pedarbozorg, serbestān ro dust dāri?
+la: جدو، بتحب صربيا؟{jeddo, btḥebb ṣerbya?}/0,1,2,3
+eg: يا جدو، بتحب صربيا؟ || ya geddo, bitḥibb ṣirbya?
+ms: يا جدي، هل تحب صربيا؟ || yā jaddī, hal tuḥibbu ṣirbyā?
+he: סבא, אתה אוהב את סרביה?{saba, ata ohev et serbia?}/0,1,2,3
+tr: Dede, Sırbistan'ı seviyor musun?/0,3,2,1
+= 1074 He wants us to take a photo together.
+pt: Ele quer que a gente tire uma foto junto./0,1,2,4,3
+fa: می‌خواد با هم عکس بگیریم.{mikhād bā ham aks begirim.}/0,1,3,4,2
+fw: می‌خواد با هم عکس بگیریم. || mikhād bā ham aks begirim.
+la: بدو ناخد صورة سوا.{baddo nākhod ṣūra sawa.}/0,1,2,4,3
+eg: عايزنا نتصور مع بعض. || 'ayizna nitṣawwar ma' ba'ḍ.
+ms: يريد أن نلتقط صورة معاً. || yurīdu an naltaqiṭa ṣūra ma'an.
+he: הוא רוצה שנצטלם יחד.{hu rotse shenitstalem yachad.}/0,1,2,4,3
+tr: Birlikte fotoğraf çekilmemizi istiyor./3,4,2,0,1
+= 1075 I'll take a roast duck.
+pt: Vou querer um pato assado./0,1,2,3
+fa: یه اردک کبابی می‌خوام.{ye ordak-e kabābi mikhām.}/2,3,0,1
+fw: یه اردک کبابی می‌خوام. || ye ordak-e kabābi mikhām.
+la: بدي بطة مشوية.{baddi baṭṭa mashwiyye.}/0,1,2,3
+eg: عايز بطة مشوية. || 'āyiz baṭṭa mashwiyya.
+ms: سآخذ بطة مشوية. || sa-ākhudhu baṭṭa mashwiyya.
+he: אני אקח ברווז צלוי.{ani ekach barvaz tsaluy.}/0,1,3
+tr: Bir kızarmış ördek alayım./2,3,0,1
+= 1076 The ducks raised by the sea.
+pt: Os patos criados à beira-mar./4,3,2
+fa: اردک‌هایی که کنار دریا بزرگ شدن.{ordak-hāyi ke kenār-e daryā bozorg shodan.}/4,2,3
+fw: اردک‌هایی که کنار دریا بزرگ شدن. || ordak-hāyi ke kenār-e daryā bozorg shodan.
+la: البط اللي متربي جنب البحر.{il-baṭṭ illi mitrabbi janb il-baḥr.}/4,3,2
+eg: البط اللي متربي جنب البحر. || il-baṭṭ illi mitrabbi gamb il-baḥr.
+ms: البط الذي يُربّى بجانب البحر. || al-baṭṭ alladhī yurabbā bi-jānib al-baḥr.
+he: הברווזים שגדלו ליד הים.{habarvazim shegadlu leyad hayam.}/4,3,2
+tr: Deniz kenarında yetiştirilen ördekler./2,3,4
+= 1077 Which one's better?
+pt: Qual é mais gostoso?/0,1
+fa: کدوم خوشمزه‌تره؟{kodum khoshmazetare?}/0,1
+fw: کدوم خوشمزه‌تره؟ || kodum khoshmazetare?
+la: أي وحدة أطيب؟{ayya waḥde aṭyab?}/0,1
+eg: أنهي واحدة أحلى؟ || anhi waḥda aḥla?
+ms: أيهما ألذ؟ || ayyuhumā aladhdh?
+he: איזה יותר טעים?{eize yoter ta'im?}/0,1
+tr: Hangisi daha lezzetli?/0,1
+= 1078 Then I'll take that one.
+pt: Então eu quero esse./0,1,2,3
+fa: پس همونو می‌خوام.{pas hamuno mikhām.}/0,3,1,2
+fw: پس همونو می‌خوام. || pas hamuno mikhām.
+la: طيب، باخد هيداك.{ṭayyeb, bākhod haydāk.}/0,1,2,3
+eg: خلاص، هاخد ده. || khalāṣ, hākhud da.
+ms: إذن سآخذ ذلك. || idhan sa-ākhudhu dhālik.
+he: אז אני אקח את זה.{az ani ekach et ze.}/0,1,2,3
+tr: O zaman onu alayım./0,3,1,2
+= 1079 More breast meat, please.
+pt: Mais peito, por favor./1,0
+fa: سینه بیشتر، لطفاً.{sine bishtar, lotfan.}/0,1
+fw: سینه بیشتر، لطفاً. || sine bishtar, lotfan.
+la: صدر أكتر، لو سمحت.{ṣadr aktar, law samaḥt.}/0,1
+eg: صدر أكتر لو سمحت. || ṣidr aktar law samaḥt.
+ms: صدر أكثر، من فضلك. || ṣadr akthar, min faḍlik.
+he: יותר חזה, בבקשה.{yoter chaze, bevakasha.}/1,0
+tr: Daha çok göğüs eti, lütfen./1,0
+= 1080 Your Mandarin is so good!
+pt: Seu mandarim é muito bom!/0,1,2,3
+fa: ماندارینت خیلی خوبه!{māndārinet kheyli khube!}/1,0,2,3
+fw: ماندارینت خیلی خوبه! || māndārinet kheyli khube!
+la: صينيتك كتير منيحة!{ṣīniytak ktīr mnīḥa!}/1,0,2,3
+eg: الماندرين بتاعك حلو أوي! || il-mandarin btā'ak ḥilw awi!
+ms: لغتك الماندرينية ممتازة! || lughatuka l-māndarīniyya mumtāza!
+he: המנדרינית שלך כל כך טובה!{hamandarinit shelkha kol kakh tova!}/1,0,2,3
+tr: Mandarin'in çok iyi!/1,0,2,3

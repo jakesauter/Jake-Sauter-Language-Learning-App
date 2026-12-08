@@ -1,0 +1,46 @@
+= 1058 Oh, chocolate!
+tl: Uy/0 ; tsokolate!/1
+= 1059 One, two, three!
+tl: Isa/0 ; dalawa/1 ; tatlo!/2
+= 1060 Happy birthday to you!
+tl: Maligayang/2 ; kaarawan/1 ; sa iyo!/0
+= 1061 Thank you, everyone!
+tl: Salamat/0 ; sa inyong lahat!/1
+= 1062 Shall we sing? Let's sing!
+tl: Kakanta/0 ; ba?/1 ; Kanta tayo!/2
+= 1063 How much is that?
+tl: Magkano/1 ; iyan?/0
+= 1064 Can I try one?
+tl: Pwede/0 ; bang/0 ; tumikim/1 ; ng isa?/2
+= 1065 I want one.
+tl: Gusto/1 ; ko/0 ; ng isa/2
+= 1066 No, thank you.
+tl: Hindi na/0 ; salamat/1
+= 1067 A bit more of this, please.
+tl: Dagdagan/0,1 ; pa/2 ; nito/3
+= 1068 Never mind, never mind.
+tl: Huwag na/0 ; huwag na/0
+= 1069 Are you from France?
+tl: Taga-France/1,2 ; ba kayo?/0
+= 1070 He's my grandfather.
+tl: Siya/0 ; ang/1 ; lolo/3 ; ko/2
+= 1071 I think I've seen you online.
+tl: Parang/1 ; nakita/3 ; na kita/0 ; online/2
+= 1072 You're the guy traveling around China by bike.
+tl: Ikaw/0 ; yung/1 ; blogger/4 ; na nagba-bike/3 ; sa China/2
+= 1073 Grandpa, do you like Serbia?
+tl: Lolo/0 ; gusto/2 ; mo/1 ; ba ang Serbia?/3
+= 1074 He wants us to take a photo together.
+tl: Gusto/1 ; niya/0 ; na magpa-picture/4 ; tayo/2 ; nang sabay/3
+= 1075 I'll take a roast duck.
+tl: Isang/2 ; roast duck/3 ; nga/1 ; sa akin/0
+= 1076 The ducks raised by the sea.
+tl: Saltwater/0 ; ay/1 ; yung pato/4 ; na inalagaan/3 ; sa tabing-dagat/2
+= 1077 Which one's better?
+tl: Alin/0 ; ang mas masarap?/1
+= 1078 Then I'll take that one.
+tl: Sige/0 ; iyon/3 ; na lang/- ; sa akin/1,2
+= 1079 More breast meat, please.
+tl: Mas/1 ; maraming/1 ; pitso/0 ; po/-
+= 1080 Your Mandarin is so good!
+tl: Ang/2 ; galing/3 ; ng Mandarin/1 ; mo!/0
