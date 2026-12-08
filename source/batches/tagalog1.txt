@@ -1,0 +1,54 @@
+@ Tagalog Surprise | My kids are excited to learn Tagalog.
+g: my kids / are excited / to learn / Tagalog
+y: 我啲仔女/ngo5 di1 zai2 neoi2/0 ; 好期待/hou2 kei4 doi6/1 ; 學/hok6/2 ; 他加祿話/taa1 gaa1 luk6 waa2/3
+m: 我的孩子/wǒ de hái zi/0 ; 很期待/hěn qī dài/1 ; 学/xué/2 ; 他加禄语/tā jiā lù yǔ/3
+t: 我仔女/ŋɔi33 dɔi55 nui55/0 ; 好想/hɔu55 ɬiaŋ55/1? ; 学/hɔk32/2 ; 他加禄话/ha33 ga33 luk32 va325/3?
+s: Mis hijos/0 ; están emocionados por/1 ; aprender/2 ; tagalo./3
+f: Mes enfants/0 ; ont hâte d'/1 ; apprendre/2 ; le tagalog./3
+d: Meine Kinder/0 ; freuen sich darauf,/1 ; Tagalog/3 ; zu lernen./2
+n: From a reel where an American surprises Filipinos by speaking Tagalog. In Tagalog he said "Excited na yung mga bata ko…".
+nt: 仔女 dɔi55 nui55 "children" and 学 hɔk32 are in Stephen Li's dictionary; the rest is not confirmed.
+
+@ Tagalog Surprise | They don't want to go home, they want to stay here.
+g: they / don't want / go home / want / stay here
+y: 佢哋/keoi5 dei6/0 ; 唔想/m4 soeng2/1 ; 返屋企/faan1 uk1 kei2/2 ; 想/soeng2/3 ; 留喺度/lau4 hai2 dou6/4
+m: 他们/tā men/0 ; 不想/bù xiǎng/1 ; 回家/huí jiā/2 ; 想/xiǎng/3 ; 留在这里/liú zài zhè lǐ/4
+t: 佢地/kui33 ei32/0? ; 唔想/m22 ɬiaŋ55/1? ; 返屋企/fan33 ək55 ki55/2 ; 想/ɬiaŋ55/3? ; 留该埞/liu22 kɔi21 tiaŋ215/4?
+s: No quieren/0,1 ; volver a casa,/2 ; quieren/3 ; quedarse aquí./4
+f: Ils ne veulent pas/0,1 ; rentrer,/2 ; ils veulent/3 ; rester ici./4
+d: Sie wollen nicht/0,1 ; nach Hause,/2 ; sie wollen/3 ; hierbleiben./4
+n: What his grown sons said after visiting the Philippines.
+nt: 屋企 ək55 ki55 "home" and 该埞 kɔi21 tiaŋ215 "here" are in Stephen Li's dictionary; 想 and 留 are not confirmed.
+
+@ Tagalog Surprise | Life is hard, but people are happy.
+g: life / is hard / but / people / are happy
+y: 生活/sang1 wut6/0 ; 好難/hou2 naan4/1 ; 但係/daan6 hai6/2 ; 啲人/di1 jan4/3 ; 好開心/hou2 hoi1 sam1/4
+m: 生活/shēng huó/0 ; 很难/hěn nán/1 ; 但是/dàn shì/2 ; 人们/rén men/3 ; 很开心/hěn kāi xīn/4
+t: 生活/saŋ33 vɔt32/0 ; 好难/hɔu55 nan22/1 ; 但系/an32 hai32/2 ; 啲人/nit55 ŋin22/3? ; 好开心/hɔu55 hɔi33 ɬim33/4
+s: La vida/0 ; es difícil,/1 ; pero/2 ; la gente/3 ; es feliz./4
+f: La vie/0 ; est dure,/1 ; mais/2 ; les gens/3 ; sont heureux./4
+d: Das Leben/0 ; ist hart,/1 ; aber/2 ; die Leute/3 ; sind glücklich./4
+n: One of the Filipinos: "Mahirap ang buhay, pero masaya." Same idea in every language.
+nt: 生活 saŋ33 vɔt32, 难 nan22, 但系 an32 hai32 and 开心 hɔi33 ɬim33 are in Stephen Li's dictionary.
+
+@ Tagalog Surprise | Time goes by so fast here.
+g: here / time / goes by / so fast
+y: 喺度/hai2 dou6/0 ; 時間/si4 gaan3/1 ; 過得/gwo3 dak1/2 ; 好快/hou2 faai3/3
+m: 这里/zhè lǐ/0 ; 时间/shí jiān/1 ; 过得/guò de/2 ; 很快/hěn kuài/3
+t: 该埞/kɔi21 tiaŋ215/0 ; 时间/si22 gan33/1 ; 过得/gɔ33 ak55/2? ; 好快/hɔu55 fai33/3
+s: Aquí/0 ; el tiempo/1 ; pasa/2 ; muy rápido./3
+f: Ici,/0 ; le temps/1 ; passe/2 ; très vite./3
+d: Hier/0 ; vergeht/2 ; die Zeit/1 ; so schnell./3
+n: Verb + 得 + how: 過得好快 "passes very fast".
+nt: 时间 si22 gan33 and 快 fai33 are in Stephen Li's dictionary; 过得 is not confirmed.
+
+@ Tagalog Surprise | Can I take a picture with you?
+g: can I / with you / take a picture
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 同你/tung4 nei5/1 ; 影張相/jing2 zoeng1 soeng2/2
+m: 可不可以/kě bu kě yǐ/0 ; 跟你/gēn nǐ/1 ; 拍张照/pāi zhāng zhào/2
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 同你/həŋ22 ni33/1 ; 影相/yein55 ɬiaŋ335/2
+s: ¿Puedo/0 ; tomarme una foto/2 ; contigo?/1
+f: Je peux/0 ; prendre une photo/2 ; avec toi ?/1
+d: Kann ich/0 ; ein Foto/2 ; mit dir machen?/1
+n: Tagalog: "Pwede ba magpapicture sa'yo?" Answer: "Pwede!" ("Sure!").
+nt: 可以 hɔ55 yi21, 同 həŋ22 and 影相 yein55 ɬiaŋ335 "take a picture" are in Stephen Li's dictionary.

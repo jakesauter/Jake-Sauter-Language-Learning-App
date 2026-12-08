@@ -1,0 +1,64 @@
+= 1004 I'm Chinese, you know?
+tl: Chinese/2 ; ako/0 ; alam mo ba?/3
+= 1005 No way!
+tl: Imposible!/0
+= 1006 No wonder you speak so well.
+tl: Kaya pala/0 ; ang galing/3 ; mong/1 ; magsalita/2
+= 1007 Where do you go to school?
+tl: Saan/1 ; ka/0 ; nag-aaral?/2
+= 1008 No, you're the good-looking one!
+tl: Hindi/- ; ikaw/0 ; ang/1 ; maganda!/2
+= 1009 My kids are excited to learn Tagalog.
+tl: Excited/1 ; na/- ; ang mga bata ko/0 ; matuto/2 ; ng Tagalog/3
+= 1010 They don't want to go home, they want to stay here.
+tl: Ayaw/1 ; nilang/0 ; umuwi/2 ; mas gusto/3 ; nila dito/4
+= 1011 Life is hard, but people are happy.
+tl: Mahirap/1 ; ang buhay/0 ; pero/2 ; masaya/4 ; ang mga tao/3
+= 1012 Time goes by so fast here.
+tl: Mabilis/3 ; ang oras/1 ; dito/0
+= 1013 Can I take a picture with you?
+tl: Pwede/0 ; ba/0 ; magpapicture/2 ; sa'yo?/1
+= 1014 Nobody is playing badminton on the badminton court.
+tl: Walang/1 ; naglalaro ng badminton/2 ; sa badminton court/0
+= 1015 Someone is throwing a ball, though.
+tl: Pero/0 ; may/1 ; nagbabato/2 ; ng bola/3
+= 1016 This is a running track.
+tl: Ito/0 ; ay/1 ; running track/2
+= 1017 Someone is running on the track.
+tl: May/1 ; tumatakbo/2 ; sa track/0
+= 1018 There's not a single person on the basketball court.
+tl: Walang kahit isang tao/1 ; sa basketball court/0
+= 1019 Can you play basketball?
+tl: Marunong/1 ; ka/0 ; bang/1 ; mag-basketball?/2
+= 1020 How good are you at basketball?
+tl: Gaano/3 ; ka/0 ; kagaling/3 ; mag-basketball?/1,2
+= 1021 Don't be so stingy!
+tl: Huwag/0 ; kang/- ; masyadong/1 ; kuripot!/2
+= 1022 I'm Taishanese!
+tl: Taga-Taishan/2 ; ako!/0,1
+= 1023 One steamed fish.
+tl: Isang/0 ; steamed/1 ; na isda/2
+= 1024 Sit and eat with us!
+tl: Umupo/0 ; ka/- ; at kumain/2 ; kasama namin!/1
+= 1025 Everything's homemade!
+tl: Lahat/0 ; ay/1 ; gawang-bahay!/2
+= 1026 Take care, stay healthy!
+tl: Ingat/0 ; at manatiling/1 ; malusog!/2
+= 1027 First, meatballs, obviously.
+tl: Siyempre/0 ; una/1 ; ang bola-bola/2
+= 1028 There are forks over there.
+tl: May/1 ; tinidor/2 ; doon/0
+= 1029 We need that too.
+tl: Kailangan/2 ; din/1 ; natin/0 ; iyan/3
+= 1030 A cutlery tray.
+tl: Isang/0 ; lalagyan ng kubyertos/1
+= 1031 But I don't like it.
+tl: Pero/0 ; ayaw/2 ; ko/1 ; nito/3
+= 1032 But we need a little basket.
+tl: Pero/0 ; kailangan/2 ; natin/1 ; ng maliit na basket/3
+= 1033 Why are you laughing?
+tl: Bakit/0 ; ka/1 ; tumatawa?/2
+= 1034 Why are you so funny?
+tl: Bakit/0 ; ka/1 ; nakakatawa?/2
+= 1035 That's different.
+tl: Iba/1 ; iyon/0

@@ -1,0 +1,54 @@
+@ I'm Chinese, You Know | I'm Chinese, you know?
+g: I / am / Chinese / you know
+y: 我/ngo5/0 ; 係/hai6/1 ; 中國人嚟㗎/zung1 gwok3 jan4 lai4 gaa3/2 ; 知唔知/zi1 m4 zi1/3
+m: 我/wǒ/0 ; 是/shì/1 ; 中国人的/zhōng guó rén de/2 ; 知道吧/zhī dào ba/3
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 中国人/dzəŋ33 gɔk55 ŋin22/2 ; 知唔知/di33 m22 di33/3?
+s: Soy/0,1 ; chino,/2 ; ¿sabes?/3
+f: Je suis/0,1 ; chinois,/2 ; tu sais ?/3
+d: Ich bin/0,1 ; Chinese,/2 ; weißt du?/3
+n: From a reel where a foreign-looking student in China jokingly tells an auntie he's Chinese. 嚟㗎 lai4 gaa3 at the end of a Cantonese sentence stresses "that's what I am".
+nt: 系 hai32 and 中国 dzəŋ33 gɔk55 "China" are in Stephen Li's dictionary; 知 "know" is not confirmed.
+
+@ I'm Chinese, You Know | No way!
+g: no way
+y: 冇可能/mou5 ho2 nang4/0
+m: 不可能吧/bù kě néng ba/0
+t: 冇可能/mɔu33 hɔ55 naŋ22/0
+s: ¡No puede ser!/0
+f: Pas possible !/0
+d: Unmöglich!/0
+n: The auntie's first reaction. Cantonese says "no possible" 冇可能; Mandarin "not possible" 不可能.
+nt: 冇 mɔu33 and 可能 hɔ55 naŋ22 are in Stephen Li's dictionary.
+
+@ I'm Chinese, You Know | No wonder you speak so well.
+g: no wonder / you / speak / so well
+y: 怪唔得/gwaai3 m4 dak1/0 ; 你/nei5/1 ; 講嘢/gong2 je5/2 ; 咁犀利/gam3 sai1 lei6/3
+m: 怪不得/guài bu de/0 ; 你/nǐ/1 ; 说话/shuō huà/2 ; 那么厉害/nà me lì hai/3
+t: 唔怪得/m22 gai33 ak33/0 ; 你/ni33/1 ; 讲/gɔŋ55/2 ; 咁犀利/gam33 sai33 li325/3?
+s: Con razón/0 ; hablas/1,2 ; tan bien./3
+f: Pas étonnant que/0 ; tu parles/1,2 ; si bien./3
+d: Kein Wunder,/0 ; dass du/1 ; so gut/3 ; sprichst./2
+n: When his friend said he was from Xinjiang, she believed it. Cantonese 犀利 sai1 lei6 is "awesome, impressive".
+nt: 唔怪得 m22 gai33 ak33 "no wonder" and 犀利 sai33 li325 are in Stephen Li's dictionary; Taishanese flips the order to 唔怪得. 咁 is not confirmed.
+
+@ I'm Chinese, You Know | Where do you go to school?
+g: you / where / go to school
+y: 你/nei5/0 ; 喺邊度/hai2 bin1 dou6/1 ; 讀書呀/duk6 syu1 aa3/2
+m: 你/nǐ/0 ; 在哪儿/zài nǎr/1 ; 上学/shàng xué/2
+t: 你/ni33/0 ; 在边埞/dɔi32 bein33 tiaŋ215/1? ; 读书/ək32 si33/2
+s: ¿Dónde/1 ; estudias?/0,2
+f: Tu vas à l'école/0,2 ; où ?/1
+d: Wo/1 ; gehst du zur Schule?/0,2
+n: Cantonese "study books" 讀書 duk6 syu1 means going to school; Mandarin uses 上学 "go up to school".
+nt: 读书 ək32 si33 "to go to school" is in Stephen Li's dictionary; 在边埞 "where" is not confirmed.
+
+@ I'm Chinese, You Know | No, you're the good-looking one!
+g: you / are the one / good-looking
+y: 你/nei5/0 ; 先係/sin1 hai6/1 ; 靚呀/leng3 aa3/2
+m: 你/nǐ/0 ; 才/cái/1 ; 漂亮/piào liang/2
+t: 你/ni33/0 ; 先系/ɬein33 hai32/1 ; 靓/liaŋ33/2
+s: ¡No, tú/0 ; eres la/1 ; guapa!/2
+f: Non, c'est toi/0,1 ; la plus belle !/2
+d: Nein, du/0 ; bist hier die/1 ; Hübsche!/2
+n: He told her "you're beautiful" and she turned it around. 先係 / 才 "it's you who…" bounces a compliment back.
+nt: 先 ɬein33, 系 hai32 and 靓 liaŋ33 (in 靓女 "pretty girl") are in Stephen Li's dictionary.

@@ -1,0 +1,288 @@
+= 1004 I'm Chinese, you know?
+pt: Eu sou chinês, sabia?/0,1,2,3
+fa: من چینی‌ام، می‌دونستی؟{man chini-am, midunesti?}/0,2,1,3
+fw: من چینی‌ام، می‌دونستی؟ || man chini-am, midunesti?
+la: أنا صيني، بتعرف؟{ana ṣīni, bta'ref?}/0,1,2,3
+eg: أنا صيني، عارف؟ || ana ṣīni, 'ārif?
+ms: أنا صيني، هل تعلم؟ || anā ṣīnī, hal ta'lam?
+he: אני סיני, אתה יודע?{ani sini, ata yode'a?}/0,1,2,3
+tr: Ben Çinliyim, biliyor musun?/0,2,1,3
+= 1005 No way!
+pt: Não pode ser!/0
+fa: امکان نداره!{emkān nadāre!}/0
+fw: امکان نداره! || emkān nadāre!
+la: مستحيل!{mustaḥīl!}/0
+eg: مستحيل! || mustaḥīl!
+ms: مستحيل! || mustaḥīl!
+he: אין מצב!{ein matsav!}/0
+tr: Olamaz!/0
+= 1006 No wonder you speak so well.
+pt: Não é à toa que você fala tão bem./0,1,2,3
+fa: پس برای همینه که اینقدر خوب حرف می‌زنی.{pas barāye hamine ke inqadr khub harf mizani.}/0,3,1,2
+fw: پس برای همینه که اینقدر خوب حرف می‌زنی. || pas barāye hamine ke inqadr khub harf mizani.
+la: مشان هيك بتحكي منيح هلقد.{mishān hēk btiḥki mnīḥ halla'add.}/0,1,2,3
+eg: علشان كده بتتكلم كويس كده. || 'alashān kida bititkallim kwayyis kida.
+ms: لا عجب أنك تتحدث جيداً. || lā 'ajaba annaka tataḥaddathu jayyidan.
+he: אין פלא שאתה מדבר כל כך טוב.{ein pele she'ata medaber kol kakh tov.}/0,1,2,3
+tr: Bu kadar iyi konuşmana şaşmamalı./3,1,2,0
+= 1007 Where do you go to school?
+pt: Onde você estuda?/1,0,2
+fa: کجا مدرسه می‌ری؟{kojā madrese miri?}/1,2,0
+fw: کجا مدرسه می‌ری؟ || kojā madrese miri?
+la: وين بتدرس؟{wēn btedros?}/1,0,2
+eg: بتدرس فين؟ || bitidris fēn?
+ms: أين تدرس؟ || ayna tadrus?
+he: איפה אתה לומד?{eifo ata lomed?}/1,0,2
+tr: Nerede okuyorsun?/1,0,2
+= 1008 No, you're the good-looking one!
+pt: Não, bonita é você!/2,0,1
+fa: نه، خوشگل تویی!{na, khoshgel toyi!}/2,0,1
+fw: نه، خوشگل تویی! || na, khoshgel toyi!
+la: لا، إنتي الحلوة!{la, inti l-ḥilwe!}/0,1,2
+eg: لا، إنتي اللي حلوة! || la, inti illi ḥilwa!
+ms: لا، أنتِ الجميلة! || lā, anti l-jamīla!
+he: לא, את היפה!{lo, at hayafa!}/0,1,2
+tr: Hayır, asıl sen güzelsin!/1,0,2
+= 1009 My kids are excited to learn Tagalog.
+pt: Meus filhos estão animados para aprender tagalo./0,1,2,3
+fa: بچه‌هام برای یاد گرفتن تاگالوگ هیجان دارن.{bachche-hām barāye yād gereftan-e tāgālog hayajān dāran.}/0,2,3,1
+fw: بچه‌هام برای یاد گرفتن تاگالوگ هیجان دارن. || bachche-hām barāye yād gereftan-e tāgālog hayajān dāran.
+la: ولادي متحمسين يتعلمو تاغالوغ.{wlādi mitḥammsīn yit'allamu tagalog.}/0,1,2,3
+eg: عيالي متحمسين يتعلموا تاجالوج. || 'iyāli mitḥammisīn yit'allimu tagalog.
+ms: أطفالي متحمسون لتعلم التاغالوغية. || aṭfālī mutaḥammisūn li-ta'allum at-tāghālūghiyya.
+he: הילדים שלי מתלהבים ללמוד טגלוג.{hayeladim sheli mitlahavim lilmod tagalog.}/0,1,2,3
+tr: Çocuklarım Tagalogca öğrenmek için heyecanlı./0,3,2,1
+= 1010 They don't want to go home, they want to stay here.
+pt: Eles não querem voltar pra casa, querem ficar aqui./0,1,2,3,4
+fa: نمی‌خوان برگردن خونه، می‌خوان اینجا بمونن.{nemikhān bargardan khune, mikhān injā bemunan.}/0,1,2,3,4
+fw: نمی‌خوان برگردن خونه، می‌خوان اینجا بمونن. || nemikhān bargardan khune, mikhān injā bemunan.
+la: ما بدهن يرجعو عالبيت، بدهن يضلو هون.{ma baddon yirja'u 'al-bēt, baddon yḍallu hōn.}/1,0,2,3,4
+eg: مش عايزين يروحوا، عايزين يفضلوا هنا. || mish 'ayzīn yirawwaḥu, 'ayzīn yifḍalu hina.
+ms: لا يريدون العودة إلى البيت، يريدون البقاء هنا. || lā yurīdūna l-'awda ilā l-bayt, yurīdūna l-baqā' hunā.
+he: הם לא רוצים לחזור הביתה, הם רוצים להישאר פה.{hem lo rotsim lachzor habayta, hem rotsim lehisha'er po.}/0,1,2,3,4
+tr: Eve dönmek istemiyorlar, burada kalmak istiyorlar./2,1,0,4,3
+= 1011 Life is hard, but people are happy.
+pt: A vida é difícil, mas as pessoas são felizes./0,1,2,3,4
+fa: زندگی سخته، ولی مردم خوشحالن.{zendegi sakhte, vali mardom khoshhālan.}/0,1,2,3,4
+fw: زندگی سخته، ولی مردم خوشحالن. || zendegi sakhte, vali mardom khoshhālan.
+la: الحياة صعبة، بس الناس مبسوطين.{il-ḥayāt ṣa'be, bass in-nās mabsūṭīn.}/0,1,2,3,4
+eg: الحياة صعبة، بس الناس مبسوطة. || il-ḥayā ṣa'ba, bass in-nās mabsūṭa.
+ms: الحياة صعبة، لكن الناس سعداء. || al-ḥayāh ṣa'ba, lākin an-nās su'adā'.
+he: החיים קשים, אבל האנשים שמחים.{hachayim kashim, aval ha'anashim smechim.}/0,1,2,3,4
+tr: Hayat zor ama insanlar mutlu./0,1,2,3,4
+= 1012 Time goes by so fast here.
+pt: Aqui o tempo passa muito rápido./0,1,2,3
+fa: اینجا زمان خیلی زود می‌گذره.{injā zamān kheyli zud migozare.}/0,1,3,2
+fw: اینجا زمان خیلی زود می‌گذره. || injā zamān kheyli zud migozare.
+la: هون الوقت بيمرق كتير بسرعة.{hōn il-wa't bimarre' ktīr b-sur'a.}/0,1,2,3
+eg: هنا الوقت بيعدي بسرعة أوي. || hina il-wa't biy'addi b-sur'a awi.
+ms: هنا يمر الوقت بسرعة كبيرة. || hunā yamurru l-waqt bi-sur'a kabīra.
+he: פה הזמן עובר כל כך מהר.{po hazman over kol kakh maher.}/0,1,2,3
+tr: Burada zaman çok hızlı geçiyor./0,1,3,2
+= 1013 Can I take a picture with you?
+pt: Posso tirar uma foto com você?/0,2,1
+fa: می‌تونم باهات عکس بگیرم؟{mitunam bāhāt aks begiram?}/0,1,2
+fw: می‌تونم باهات عکس بگیرم؟ || mitunam bāhāt aks begiram?
+la: فيني آخد صورة معك؟{fīni ākhod ṣūra ma'ak?}/0,2,1
+eg: ممكن آخد صورة معاك؟ || mumkin ākhud ṣūra ma'āk?
+ms: هل يمكنني التقاط صورة معك؟ || hal yumkinunī iltiqāṭ ṣūra ma'ak?
+he: אפשר להצטלם איתך?{efshar lehitstalem itkha?}/0,2,1
+tr: Seninle fotoğraf çekinebilir miyim?/1,2,0
+= 1014 Nobody is playing badminton on the badminton court.
+pt: Ninguém está jogando badminton na quadra de badminton./1,2,0
+fa: تو زمین بدمینتون هیچ‌کس بدمینتون بازی نمی‌کنه.{tu zamin-e badminton hichkas badminton bāzi nemikone.}/0,1,2
+fw: تو زمین بدمینتون هیچ‌کس بدمینتون بازی نمی‌کنه. || tu zamin-e badminton hichkas badminton bāzi nemikone.
+la: ما حدا عم يلعب ريشة بملعب الريشة.{ma ḥada 'am yil'ab rīshe b-mal'ab ir-rīshe.}/1,2,0
+eg: مفيش حد بيلعب ريشة في ملعب الريشة. || mafīsh ḥadd biyil'ab rīsha fi mal'ab ir-rīsha.
+ms: لا أحد يلعب الريشة في ملعب الريشة. || lā aḥad yal'ab ar-rīsha fī mal'ab ar-rīsha.
+he: אף אחד לא משחק בדמינטון במגרש הבדמינטון.{af echad lo mesachek badminton bamigrash habadminton.}/1,2,0
+tr: Badminton sahasında kimse badminton oynamıyor./0,1,2
+= 1015 Someone is throwing a ball, though.
+pt: Mas tem alguém jogando bola./0,1,2,3
+fa: ولی یکی داره توپ پرت می‌کنه.{vali yeki dāre tup part mikone.}/0,1,3,2
+fw: ولی یکی داره توپ پرت می‌کنه. || vali yeki dāre tup part mikone.
+la: بس في حدا عم يرمي طابة.{bass fī ḥada 'am yirmi ṭābe.}/0,1,2,3
+eg: بس فيه حد بيرمي كورة. || bass fīh ḥadd biyirmi kōra.
+ms: لكن هناك من يرمي كرة. || lākin hunāka man yarmī kura.
+he: אבל מישהו זורק כדור.{aval mishehu zorek kadur.}/0,1,2,3
+tr: Ama biri top atıyor./0,1,3,2
+= 1016 This is a running track.
+pt: Esta é uma pista de corrida./0,1,2
+fa: این پیست دوئه.{in pist-e do'e.}/0,2,1
+fw: این پیست دوئه. || in pist-e do'e.
+la: هاد مضمار ركض.{hāda maḍmār rakḍ.}/0,2
+eg: ده تراك جري. || da trak gary.
+ms: هذا مضمار جري. || hādhā miḍmār jary.
+he: זה מסלול ריצה.{ze maslul ritsa.}/0,2
+tr: Bu bir koşu pisti./0,2,1
+= 1017 Someone is running on the track.
+pt: Tem alguém correndo na pista./1,2,0
+fa: یکی داره تو پیست می‌دوه.{yeki dāre tu pist midave.}/1,0,2
+fw: یکی داره تو پیست می‌دوه. || yeki dāre tu pist midave.
+la: في حدا عم يركض عالمضمار.{fī ḥada 'am yirkoḍ 'al-maḍmār.}/1,2,0
+eg: فيه حد بيجري على التراك. || fīh ḥadd biyigri 'ala t-trak.
+ms: هناك شخص يجري على المضمار. || hunāka shakhṣ yajrī 'alā l-miḍmār.
+he: מישהו רץ על המסלול.{mishehu rats al hamaslul.}/1,2,0
+tr: Pistte biri koşuyor./0,1,2
+= 1018 There's not a single person on the basketball court.
+pt: Não tem uma única pessoa na quadra de basquete./1,0
+fa: تو زمین بسکتبال حتی یه نفر هم نیست.{tu zamin-e basketbāl hatta ye nafar ham nist.}/0,1
+fw: تو زمین بسکتبال حتی یه نفر هم نیست. || tu zamin-e basketbāl hatta ye nafar ham nist.
+la: ما في ولا حدا بملعب السلة.{ma fī wala ḥada b-mal'ab is-salle.}/1,0
+eg: مفيش ولا واحد في ملعب السلة. || mafīsh wala wāḥid fi mal'ab is-salla.
+ms: لا يوجد شخص واحد في ملعب كرة السلة. || lā yūjad shakhṣ wāḥid fī mal'ab kurat as-salla.
+he: אין אף אחד במגרש הכדורסל.{ein af echad bamigrash hakadursal.}/1,0
+tr: Basketbol sahasında tek bir kişi bile yok./0,1
+= 1019 Can you play basketball?
+pt: Você sabe jogar basquete?/0,1,2
+fa: بسکتبال بلدی؟{basketbāl baladi?}/2,0,1
+fw: بسکتبال بلدی؟ || basketbāl baladi?
+la: بتعرف تلعب سلة؟{bta'ref til'ab salle?}/0,1,2
+eg: بتعرف تلعب باسكت؟ || bti'raf til'ab basket?
+ms: هل تجيد لعب كرة السلة؟ || hal tujīdu la'ib kurat as-salla?
+he: אתה יודע לשחק כדורסל?{ata yode'a lesachek kadursal?}/0,1,2
+tr: Basketbol oynayabiliyor musun?/2,0,1
+= 1020 How good are you at basketball?
+pt: Você joga basquete bem?/0,2,1,3
+fa: بسکتبالت چطوره؟{basketbālet chetore?}/1,0,3
+fw: بسکتبالت چطوره؟ || basketbālet chetore?
+la: قديش منيح بالسلة؟{'addēsh mnīḥ bis-salle?}/3,0,1
+eg: إنت شاطر في الباسكت قد إيه؟ || inta shāṭir fil-basket 'add ēh?
+ms: ما مستواك في كرة السلة؟ || mā mustawāka fī kurat as-salla?
+he: כמה אתה טוב בכדורסל?{kama ata tov bekadursal?}/3,0,1
+tr: Basketbolda ne kadar iyisin?/1,3,0
+= 1021 Don't be so stingy!
+pt: Não seja tão pão-duro!/0,1,2
+fa: اینقدر خسیس نباش!{inqadr khasis nabāsh!}/1,2,0
+fw: اینقدر خسیس نباش! || inqadr khasis nabāsh!
+la: لا تكون بخيل هلقد!{la tkūn bakhīl halla'add!}/0,2,1
+eg: ما تبقاش بخيل كده! || ma tib'āsh bakhīl kida!
+ms: لا تكن بخيلاً هكذا! || lā takun bakhīlan hākadhā!
+he: אל תהיה כזה קמצן!{al tihye kaze kamtsan!}/0,1,2
+tr: Bu kadar cimri olma!/1,2,0
+= 1022 I'm Taishanese!
+pt: Eu sou de Taishan!/0,1,2
+fa: من اهل تایشانم!{man ahl-e Tāyshānam!}/0,2,1
+fw: من اهل تایشانم! || man ahl-e Tāyshānam!
+la: أنا من تايشان!{ana min Tayshan!}/0,1,2
+eg: أنا من تايشان! || ana min Tayshan!
+ms: أنا من تايشان! || anā min Tayshan!
+he: אני מטאישאן!{ani mi-Taishan!}/0,1,2
+tr: Ben Taishanlıyım!/0,2,1
+= 1023 One steamed fish.
+pt: Um peixe no vapor./0,2,1
+fa: یه ماهی بخارپز.{ye māhi-ye bokhārpaz.}/0,2,1
+fw: یه ماهی بخارپز. || ye māhi-ye bokhārpaz.
+la: سمكة وحدة عالبخار.{samake waḥde 'al-bukhār.}/2,0,1
+eg: سمكة واحدة على البخار. || samaka waḥda 'ala l-bukhār.
+ms: سمكة واحدة مطهوة على البخار. || samaka wāḥida maṭhuwwa 'alā l-bukhār.
+he: דג אחד מאודה.{dag echad me'ude.}/2,0,1
+tr: Bir buğulama balık./0,1,2
+= 1024 Sit and eat with us!
+pt: Senta e come com a gente!/0,2,1
+fa: بشین با ما غذا بخور!{beshin bā mā ghazā bokhor!}/0,1,2
+fw: بشین با ما غذا بخور! || beshin bā mā ghazā bokhor!
+la: اقعدي كلي معنا!{'o'odi kili ma'na!}/0,2,1
+eg: اقعدي كلي معانا! || o'odi kuli ma'āna!
+ms: اجلسي وكلي معنا! || ijlisī wa-kulī ma'anā!
+he: שבי ותאכלי איתנו!{shvi vetokhli itanu!}/0,2,1
+tr: Otur, bizimle ye!/0,1,2
+= 1025 Everything's homemade!
+pt: É tudo caseiro!/1,0,2
+fa: همه‌ش خونگیه!{hamash khunegiye!}/0,2,1
+fw: همه‌ش خونگیه! || hamash khunegiye!
+la: كلو عمل البيت!{kello 'amal il-bēt!}/0,2
+eg: كله بيتي! || kullu bēti!
+ms: كل شيء منزلي الصنع! || kull shay' manzilī aṣ-ṣun'!
+he: הכול ביתי!{hakol beiti!}/0,2
+tr: Her şey ev yapımı!/0,2,1
+= 1026 Take care, stay healthy!
+pt: Se cuida, muita saúde!/0,1,2
+fa: مواظب خودت باش، سلامت باشی!{movāzeb-e khodet bāsh, salāmat bāshi!}/0,1,2
+fw: مواظب خودت باش، سلامت باشی! || movāzeb-e khodet bāsh, salāmat bāshi!
+la: دير بالك عحالك، الله يعطيك الصحة!{dīr bālak 'a-ḥālak, alla ya'ṭīk iṣ-ṣaḥḥa!}/0,1,2
+eg: خلي بالك من نفسك، ربنا يديك الصحة! || khalli bālak min nafsak, rabbina yiddīk iṣ-ṣiḥḥa!
+ms: اعتنِ بنفسك، دمت بصحة! || i'tani bi-nafsik, dumta bi-ṣiḥḥa!
+he: תשמרי על עצמך, שתהיי בריאה!{tishmeri al atsmekh, shetihyi bri'a!}/0,1,2
+tr: Kendine iyi bak, sağlıcakla kal!/0,1,2
+= 1027 First, meatballs, obviously.
+pt: Primeiro, almôndegas, claro./1,2,0
+fa: معلومه، اول کوفته‌قلقلی.{ma'lume, avval kufte-qelqeli.}/0,1,2
+fw: معلومه، اول کوفته‌قلقلی. || ma'lume, avval kufte-qelqeli.
+la: أكيد، أول شي كبة.{akīd, awwal shi kibbe.}/0,1,2
+eg: طبعاً، الأول كفتة. || ṭab'an, il-awwil kofta.
+ms: بالطبع، أولاً كرات اللحم. || bi-ṭ-ṭab', awwalan kurāt al-laḥm.
+he: קודם כל קציצות, ברור.{kodem kol ktsitsot, barur.}/1,2,0
+tr: Tabii ki önce köfte./0,1,2
+= 1028 There are forks over there.
+pt: Tem garfos ali./1,2,0
+fa: اونجا چنگال هست.{unjā changāl hast.}/0,2,1
+fw: اونجا چنگال هست. || unjā changāl hast.
+la: في شوك هونيك.{fī shūke hōnīk.}/1,2,0
+eg: فيه شوك هناك. || fīh shuwak hināk.
+ms: هناك شوك هناك. || hunāka shuwak hunāk.
+he: יש שם מזלגות.{yesh sham mazlegot.}/1,0,2
+tr: Orada çatallar var./0,2,1
+= 1029 We need that too.
+pt: A gente também precisa disso./0,1,2,3
+fa: اونم لازم داریم.{unam lāzem dārim.}/3,1,2,0
+fw: اونم لازم داریم. || unam lāzem dārim.
+la: كمان منحتاجو.{kamān minḥtāju.}/1,0,2,3
+eg: إحنا محتاجين ده كمان. || iḥna miḥtagīn da kamān.
+ms: نحتاج ذلك أيضاً. || naḥtāju dhālika ayḍan.
+he: גם את זה אנחנו צריכים.{gam et ze anachnu tsrikhim.}/1,3,0,2
+tr: Ona da ihtiyacımız var./3,1,2,0
+= 1030 A cutlery tray.
+pt: Um porta-talheres./0,1
+fa: یه جاقاشقی.{ye jā-qāshoqi.}/0,1
+fw: یه جاقاشقی. || ye jā-qāshoqi.
+la: صينية معالق.{ṣīniyyet ma'āle'.}/1
+eg: صينية معالق. || ṣiniyyit ma'āli'.
+ms: صينية أدوات المائدة. || ṣīniyyat adawāt al-mā'ida.
+he: מגש סכו"ם.{magash sakum.}/1
+tr: Bir çatal kaşıklık./0,1
+= 1031 But I don't like it.
+pt: Mas eu não gosto./0,1,2,3
+fa: ولی خوشم نمیاد.{vali khosham nemiyād.}/0,1,2,3
+fw: ولی خوشم نمیاد. || vali khosham nemiyād.
+la: بس ما حبيتو.{bass ma ḥabbēto.}/0,2,3
+eg: بس مش عاجبني. || bass mish 'agibni.
+ms: لكنني لا أحبه. || lākinnanī lā uḥibbuhu.
+he: אבל אני לא אוהב את זה.{aval ani lo ohev et ze.}/0,1,2,3
+tr: Ama sevmedim./0,2
+= 1032 But we need a little basket.
+pt: Mas a gente precisa de uma cestinha./0,1,2,3
+fa: ولی یه سبد کوچیک لازم داریم.{vali ye sabad-e kuchik lāzem dārim.}/0,3,2,1
+fw: ولی یه سبد کوچیک لازم داریم. || vali ye sabad-e kuchik lāzem dārim.
+la: بس منحتاج سلة صغيرة.{bass minḥtāj salle zghīre.}/0,1,2,3
+eg: بس محتاجين سبت صغير. || bass miḥtagīn sabat ṣughayyar.
+ms: لكننا نحتاج سلة صغيرة. || lākinnanā naḥtāju salla ṣaghīra.
+he: אבל אנחנו צריכים סלסלה קטנה.{aval anachnu tsrikhim salsala ktana.}/0,1,2,3
+tr: Ama küçük bir sepete ihtiyacımız var./0,3,2,1
+= 1033 Why are you laughing?
+pt: Por que você está rindo?/0,1,2
+fa: چرا می‌خندی؟{cherā mikhandi?}/0,1,2
+fw: چرا می‌خندی؟ || cherā mikhandi?
+la: ليش عم تضحك؟{lēsh 'am tiḍḥak?}/0,1,2
+eg: بتضحك ليه؟ || bitiḍḥak lēh?
+ms: لماذا تضحك؟ || limādhā taḍḥak?
+he: למה אתה צוחק?{lama ata tsochek?}/0,1,2
+tr: Neden gülüyorsun?/0,1,2
+= 1034 Why are you so funny?
+pt: Por que você é tão engraçado?/0,1,2
+fa: چرا اینقدر بامزه‌ای؟{cherā inqadr bāmazei?}/0,2,1
+fw: چرا اینقدر بامزه‌ای؟ || cherā inqadr bāmazei?
+la: ليش إنت مهضوم هلقد؟{lēsh inta mahḍūm halla'add?}/0,1,2
+eg: إنت ظريف كده ليه؟ || inta ẓarīf kida lēh?
+ms: لماذا أنت مضحك هكذا؟ || limādhā anta muḍḥik hākadhā?
+he: למה אתה כל כך מצחיק?{lama ata kol kakh matschik?}/0,1,2
+tr: Neden bu kadar komiksin?/0,2,1
+= 1035 That's different.
+pt: Isso é diferente./0,1
+fa: اون فرق می‌کنه.{un farq mikone.}/0,1
+fw: اون فرق می‌کنه. || un farq mikone.
+la: هاد غير شي.{hāda ghēr shi.}/0,1
+eg: ده حاجة تانية. || da ḥāga tanya.
+ms: هذا مختلف. || hādhā mukhtalif.
+he: זה שונה.{ze shone.}/0,1
+tr: O farklı./0,1

@@ -1,0 +1,65 @@
+@ Grandma's Dinner | Don't be so stingy!
+g: don't / so / stingy
+y: 唔好/m4 hou2/0 ; 咁/gam3/1 ; 孤寒/gu1 hon4/2
+m: 别/bié/0 ; 那么/nà me/1 ; 小气/xiǎo qi/2
+t: 唔好/mɔu55/0 ; 咁/gam33/1? ; 孤寒/gu33 hɔn22/2
+s: ¡No seas/0 ; tan/1 ; tacaño!/2
+f: Ne sois pas/0 ; si/1 ; radin !/2
+d: Sei nicht/0 ; so/1 ; geizig!/2
+n: From a reel where a granddaughter surprises her grandma (Por Por) with dinner at a Chinese-Latin restaurant in Queens. Grandma tells her to order more: 孤寒 gu1 hon4 is Cantonese "stingy".
+nt: 唔好 mɔu55 and 孤寒 gu33 hɔn22 "stingy" are in Stephen Li's dictionary.
+
+@ Grandma's Dinner | I'm Taishanese!
+g: I / am / Taishanese
+y: 我/ngo5/0 ; 係/hai6/1 ; 台山人/toi4 saan1 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 台山人/tái shān rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 台山人/hɔi22 san33 ŋin22/2
+s: ¡Soy/0,1 ; de Taishan!/2
+f: Je suis/0,1 ; de Taishan !/2
+d: Ich bin/0,1 ; aus Taishan!/2
+n: The owner said it when she heard grandma, and grandma was thrilled. Many older Chinese families in America are Taishanese ("Toisanese").
+nt: 台山 hɔi22 san33 is in Stephen Li's dictionary.
+
+@ Grandma's Dinner | One steamed fish.
+g: one / steamed / fish
+y: 一條/jat1 tiu4/0 ; 蒸/zing1/1 ; 魚/jyu2/2
+m: 一条/yì tiáo/0 ; 清蒸/qīng zhēng/1 ; 鱼/yú/2
+t: 一条/yit55 hiau22/0? ; 蒸/dzein33/1 ; 鱼/ŋui215/2
+s: Un/0 ; pescado/2 ; al vapor./1
+f: Un/0 ; poisson/2 ; à la vapeur./1
+d: Ein/0 ; gedämpfter/1 ; Fisch./2
+n: Steamed fish with ginger and scallion is a classic Cantonese dish. 條 tiu4 is the counter for long things like fish.
+nt: 蒸 dzein33 "steam" and 鱼 ŋui215 are in Stephen Li's dictionary; 条 is not confirmed.
+
+@ Grandma's Dinner | Sit and eat with us!
+g: sit down / together / eat
+y: 坐低/co5 dai1/0 ; 一齊/jat1 cai4/1 ; 食啦/sik6 laa1/2
+m: 坐下/zuò xià/0 ; 一起/yì qǐ/1 ; 吃吧/chī ba/2
+t: 坐/tɔ33/0 ; 一齐/yit55 tai22/1 ; 吃/hiak33/2
+s: ¡Siéntate/0 ; a comer/2 ; con nosotros!/1
+f: Assieds-toi/0 ; et mange/2 ; avec nous !/1
+d: Setz dich/0 ; und iss/2 ; mit uns!/1
+n: Grandma invites the owner to join. 坐低 "sit down" + 一齊 "together".
+nt: 坐 tɔ33, 一齐 yit55 tai22 and 吃 hiak33 are in Stephen Li's dictionary.
+
+@ Grandma's Dinner | Everything's homemade!
+g: everything / is / made ourselves
+y: 全部/cyun4 bou6/0 ; 都係/dou1 hai6/1 ; 自己整嘅/zi6 gei2 zing2 ge3/2
+m: 全部/quán bù/0 ; 都是/dōu shì/1 ; 自己做的/zì jǐ zuò de/2
+t: 做下/du33 ha21/0 ; 都系/u33 hai32/1 ; 自己整/du32 gi55 dzein55/2
+s: ¡Todo/0 ; es/1 ; casero!/2
+f: Tout/0 ; est/1 ; fait maison !/2
+d: Alles/0 ; ist/1 ; hausgemacht!/2
+n: Cantonese 整 zing2 "make, fix" is the everyday word for making food.
+nt: 做下 du33 ha21 "all", 自己 du32 gi55 and 整 dzein55 "make" are in Stephen Li's dictionary.
+
+@ Grandma's Dinner | Take care, stay healthy!
+g: take care / body / healthy
+y: 保重/bou2 zung6/0 ; 身體/san1 tai2/1 ; 健康/gin6 hong1/2
+m: 保重/bǎo zhòng/0 ; 身体/shēn tǐ/1 ; 健康/jiàn kāng/2
+t: 保重/bɔu55 dzəŋ32/0 ; 身体/sin33 hai55/1 ; 健康/gein32 hɔŋ33/2
+s: ¡Cuídate,/0 ; mucha salud!/1,2
+f: Prends soin de toi,/0 ; bonne santé !/1,2
+d: Pass auf dich auf,/0 ; bleib gesund!/1,2
+n: The goodbye to an elder: "body healthy" 身體健康 is a classic wish.
+nt: 保重 bɔu55 dzəŋ32, 身体 sin33 hai55 and 健康 gein32 hɔŋ33 are in Stephen Li's dictionary.

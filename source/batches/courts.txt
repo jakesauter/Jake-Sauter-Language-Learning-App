@@ -1,0 +1,76 @@
+@ Sports Courts | Nobody is playing badminton on the badminton court.
+g: on the badminton court / nobody / is playing badminton
+y: 羽毛球場度/jyu5 mou4 kau4 coeng4 dou6/0 ; 冇人/mou5 jan4/1 ; 打羽毛球/daa2 jyu5 mou4 kau4/2
+m: 羽毛球场上/yǔ máo qiú chǎng shàng/0 ; 没有人/méi yǒu rén/1 ; 打羽毛球/dǎ yǔ máo qiú/2
+t: 羽毛球场/yi55 mɔu22 kiu22 tsiaŋ22/0? ; 冇人/mɔu33 ŋin22/1 ; 打羽毛球/a55 yi55 mɔu22 kiu22/2?
+s: En la cancha de bádminton/0 ; nadie/1 ; juega al bádminton./2
+f: Sur le terrain de badminton,/0 ; personne/1 ; ne joue au badminton./2
+d: Auf dem Badmintonplatz/0 ; spielt niemand/1 ; Badminton./2
+n: From a reel naming sports courts in China. "Feather-hair ball" 羽毛球 is badminton; you 打 "hit" ball games.
+nt: 冇 mɔu33 and 打波 a55 bɔ335 "play ball" are in Stephen Li's dictionary; 羽毛球 is not.
+
+@ Sports Courts | Someone is throwing a ball, though.
+g: though / someone / is throwing / a ball
+y: 反而/faan2 ji4/0 ; 有人/jau5 jan4/1 ; 喺度掟/hai2 dou6 deng3/2 ; 波/bo1/3
+m: 倒是/dào shì/0 ; 有人/yǒu rén/1 ; 在扔/zài rēng/2 ; 球/qiú/3
+t: 反而/fan55 yi22/0? ; 有人/yiu33 ŋin22/1 ; 掟/iaŋ33/2 ; 波/bɔ335/3
+s: Pero/0 ; alguien/1 ; está lanzando/2 ; una pelota./3
+f: Par contre,/0 ; quelqu'un/1 ; lance/2 ; un ballon./3
+d: Dafür/0 ; wirft jemand/1,2 ; einen Ball./3
+n: Cantonese 掟 deng3 is "throw"; Mandarin 扔 rēng. Cantonese calls balls 波 bo1, from English "ball".
+nt: 掟 iaŋ33 "throw" and 波 bɔ335 "ball" are in Stephen Li's dictionary.
+
+@ Sports Courts | This is a running track.
+g: this / is / a running track
+y: 呢度/ni1 dou6/0 ; 係/hai6/1 ; 跑道/paau2 dou6/2
+m: 这/zhè/0 ; 是/shì/1 ; 跑道/pǎo dào/2
+t: 该埞/kɔi21 tiaŋ215/0 ; 系/hai32/1 ; 跑道/pɔu55 au32/2?
+s: Esta/0 ; es/1 ; una pista de atletismo./2
+f: C'est/0,1 ; une piste d'athlétisme./2
+d: Das/0 ; ist/1 ; eine Laufbahn./2
+n: 跑道 "running road" is a track (and also an airport runway).
+nt: 该埞 kɔi21 tiaŋ215 and 系 hai32 are in Stephen Li's dictionary; 跑道 is not confirmed.
+
+@ Sports Courts | Someone is running on the track.
+g: on the track / someone / is running
+y: 跑道度/paau2 dou6 dou6/0 ; 有人/jau5 jan4/1 ; 跑緊步/paau2 gan2 bou6/2
+m: 跑道上/pǎo dào shàng/0 ; 有人/yǒu rén/1 ; 在跑步/zài pǎo bù/2
+t: 跑道/pɔu55 au32/0? ; 有人/yiu33 ŋin22/1 ; 跑步/pɔu55 bu325/2
+s: En la pista/0 ; alguien/1 ; está corriendo./2
+f: Sur la piste,/0 ; quelqu'un/1 ; court./2
+d: Auf der Bahn/0 ; läuft jemand./1,2
+n: Cantonese marks "-ing" with 緊 gan2 inside the verb (跑緊步); Mandarin puts 在 zài before it.
+nt: 跑步 pɔu55 bu325 "running" is in Stephen Li's dictionary.
+
+@ Sports Courts | There's not a single person on the basketball court.
+g: on the basketball court / not a single person
+y: 籃球場度/laam4 kau4 coeng4 dou6/0 ; 一個人都冇/jat1 go3 jan4 dou1 mou5/1
+m: 篮球场上/lán qiú chǎng shàng/0 ; 一个人也没有/yí ge rén yě méi yǒu/1
+t: 篮球场/lam22 kiu22 tsiaŋ22/0? ; 一个人都冇/yit55 gɔi33 ŋin22 u33 mɔu33/1
+s: En la cancha de básquet/0 ; no hay ni una persona./1
+f: Sur le terrain de basket,/0 ; il n'y a personne./1
+d: Auf dem Basketballplatz/0 ; ist kein einziger Mensch./1
+n: "One person also not have" 一個人都冇 / 一个人也没有 = not a single person.
+nt: 一 yit55, 个 gɔi33, 都 u33 and 冇 mɔu33 are in Stephen Li's dictionary; 篮球场 is not.
+
+@ Sports Courts | Can you play basketball?
+g: you / can / play basketball
+y: 你/nei5/0 ; 識唔識/sik1 m4 sik1/1 ; 打籃球/daa2 laam4 kau4/2
+m: 你/nǐ/0 ; 会/huì/1 ; 打篮球吗/dǎ lán qiú ma/2
+t: 你/ni33/0 ; 识唔识/sɛt55 m22 sɛt55/1 ; 打篮球/a55 lam22 kiu22/2?
+s: ¿Sabes/0,1 ; jugar al básquet?/2
+f: Tu sais/0,1 ; jouer au basket ?/2
+d: Kannst du/0,1 ; Basketball spielen?/2
+n: 識 / 会 is "can" for skills you learned.
+nt: 识 sɛt55 is in Stephen Li's dictionary; 篮球 is not confirmed.
+
+@ Sports Courts | How good are you at basketball?
+g: your / basketball / play / how well
+y: 你/nei5/0 ; 籃球/laam4 kau4/1 ; 打得/daa2 dak1/2 ; 點呀/dim2 aa3/3
+m: 你的/nǐ de/0 ; 篮球/lán qiú/1 ; 打得/dǎ de/2 ; 怎么样/zěn me yàng/3
+t: 你/ni33/0 ; 篮球/lam22 kiu22/1? ; 打得/a55 ak55/2? ; 几好/gi55 hɔu55/3
+s: ¿Qué tal/3 ; juegas/0,2 ; al básquet?/1
+f: Tu joues/0,2 ; bien/3 ; au basket ?/1
+d: Wie gut/3 ; spielst du/0,2 ; Basketball?/1
+n: Verb + 得 + 點 / 怎么样 asks how well you do something.
+nt: 几好 gi55 hɔu55 "pretty good" is in Stephen Li's dictionary.

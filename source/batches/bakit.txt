@@ -1,0 +1,32 @@
+@ Why Are You Laughing? | Why are you laughing?
+g: why / you / laughing
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 笑呀/siu3 aa3/2
+m: 你/nǐ/1 ; 为什么/wèi shén me/0 ; 在笑/zài xiào/2
+t: 做乜/du33 mɔt55/0 ; 你/ni33/1 ; 笑/liau33/2
+s: ¿Por qué/0 ; te ríes?/1,2
+f: Pourquoi/0 ; tu ris ?/1,2
+d: Warum/0 ; lachst du?/1,2
+n: From a reel where a Filipino-American family laughs at a learner's Tagalog in the car. The right Tagalog is "Bakit ka tumatawa?"
+nt: 做乜 du33 mɔt55 "why" and 笑 liau33 "laugh" are in Stephen Li's dictionary.
+
+@ Why Are You Laughing? | Why are you so funny?
+g: why / you / so funny
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 咁好笑/gam3 hou2 siu3/2
+m: 你/nǐ/1 ; 为什么/wèi shén me/0 ; 这么好笑/zhè me hǎo xiào/2
+t: 做乜/du33 mɔt55/0 ; 你/ni33/1 ; 咁好笑/gam33 hɔu55 ɬiau33/2
+s: ¿Por qué/0 ; eres/1 ; tan gracioso?/2
+f: Pourquoi/0 ; tu es/1 ; si drôle ?/2
+d: Warum/0 ; bist du/1 ; so lustig?/2
+n: His slip: "Bakit ka nakakatawa?" means "why are you funny?", not "why are you laughing?". In Chinese 笑 "laugh" vs 好笑 "funny" is the same trap.
+nt: 好笑 hɔu55 ɬiau33 "funny" is in Stephen Li's dictionary; 咁 is not confirmed.
+
+@ Why Are You Laughing? | That's different.
+g: that / is different
+y: 嗰個/go2 go3/0 ; 唔同㗎/m4 tung4 gaa3/1
+m: 那个/nà ge/0 ; 不一样/bù yí yàng/1
+t: 咛个/nein21 gɔi33/0? ; 唔同/m22 həŋ22/1
+s: Eso/0 ; es diferente./1
+f: Ça,/0 ; c'est différent./1
+d: Das/0 ; ist was anderes./1
+n: 唔同 m4 tung4 "not same" = different.
+nt: 唔 m22 and 同 həŋ22 are in Stephen Li's dictionary.
