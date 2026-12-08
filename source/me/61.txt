@@ -1,0 +1,72 @@
+= 937 It snowed in Beijing last night.
+pt: Nevou em Pequim ontem à noite./2,1,0
+fa: دیشب تو پکن برف اومد.{dishab tu pekan barf umad.}/0,1,2
+fw: دیشب تو پکن برف اومد. || dishab tu pekan barf umad.
+la: مبارح بالليل تلجت ببكين.{mbāreḥ bil-lēl tellejet b-Bijīn.}/0,2,1
+eg: امبارح بالليل نزل تلج في بكين. || imbāriḥ bil-lēl nizil talg fi Bikīn.
+ms: تساقط الثلج في بكين الليلة الماضية. || tasāqaṭa ath-thalj fī Bikīn al-layla al-māḍiya.
+he: אתמול בלילה ירד שלג בבייג'ינג.{etmol balayla yarad sheleg be-Beijing.}/0,2,1
+tr: Dün gece Pekin'e kar yağdı./0,1,2
+= 938 Foreign students suddenly started singing Chinese songs.
+pt: Uns estudantes estrangeiros de repente começaram a cantar músicas chinesas./0,1,2,3
+fa: چند تا دانشجوی خارجی یهو شروع کردن آهنگ چینی خوندن.{chand tā dāneshju-ye khāreji yeho shoru' kardan āhang-e chini khundan.}/0,1,2,3
+fw: چند تا دانشجوی خارجی یهو شروع کردن آهنگ چینی خوندن. || chand tā dāneshju-ye khāreji yeho shoru' kardan āhang-e chini khundan.
+la: طلاب أجانب فجأة بلّشوا يغنّوا أغاني صينية.{ṭullāb ajāneb faj'a ballashu yghannu aghāni ṣīniyye.}/0,1,2,3
+eg: طلبة أجانب فجأة بدأوا يغنّوا أغاني صيني. || ṭalaba agānib fag'a bada'u yghannu aghāni ṣīni.
+ms: بدأ طلاب أجانب فجأة يغنّون أغاني صينية. || bada'a ṭullāb ajānib faj'atan yughannūn aghānī ṣīniyya.
+he: סטודנטים זרים פתאום התחילו לשיר שירים בסינית.{studentim zarim pit'om hitchilu lashir shirim besinit.}/0,1,2,3
+tr: Yabancı öğrenciler birden Çince şarkılar söylemeye başladı./0,1,3,2
+= 939 Everyone was so warm.
+pt: Todo mundo foi muito caloroso./0,1,2,3
+fa: همه خیلی گرم بودن.{hame kheyli garm budan.}/0,2,3,1
+fw: همه خیلی گرم بودن. || hame kheyli garm budan.
+la: كل الناس كانوا كتير لطاف.{kell en-nās kānu ktīr lṭāf.}/0,1,2,3
+eg: الناس كلهم كانوا لطاف جداً. || in-nās kulluhum kānu luṭāf giddan.
+ms: كان الجميع ودودين جداً. || kāna al-jamī' wadūdīn jiddan.
+he: כולם היו כל כך חמים.{kulam hayu kol kach chamim.}/0,1,2,3
+tr: Herkes çok sıcakkanlıydı./0,2,3,1
+= 940 One plain egg crepe
+pt: Um crepe de ovo simples/0,1,3,2
+fa: یه کرپ تخم‌مرغ ساده{ye kerep-e tokhm-e morgh-e sāde}/0,1,3,2
+fw: یه کرپ تخم‌مرغ ساده || ye kerep-e tokhm-e morgh-e sāde
+la: واحد كريب بيض عادي{wāḥed krep bēḍ 'ādi}/0,1,3,2
+eg: واحد كريب بيض سادة || wāḥid krēb bēḍ sāda
+ms: كريب بيض عادي واحد || krīb bayḍ 'ādī wāḥid
+he: קרפ ביצה אחד רגיל{krep beitsa echad ragil}/3,0,1,2
+tr: Bir sade yumurtalı krep/0,1,2,3
+= 941 Add an egg.
+pt: Põe um ovo a mais./0,1,2
+fa: یه تخم‌مرغ اضافه کن.{ye tokhm-e morgh ezāfe kon.}/1,2,0
+fw: یه تخم‌مرغ اضافه کن. || ye tokhm-e morgh ezāfe kon.
+la: زيد بيضة.{zīd bayḍa.}/0,1,2
+eg: زوّد بيضة. || zawwid bēḍa.
+ms: أضف بيضة. || aḍif bayḍa.
+he: תוסיף ביצה.{tosif beitsa.}/0,1,2
+tr: Bir yumurta ekle./1,2,0
+= 942 What kind of egg is this?
+pt: Que ovo é esse?/2,3,1,0
+fa: این چه تخم‌مرغیه؟{in che tokhm-e morghiye?}/0,2,3,1
+fw: این چه تخم‌مرغیه؟ || in che tokhm-e morghiye?
+la: شو هيدي البيضة؟{shu hayde el-bayḍa?}/2,0,3
+eg: دي بيضة إيه؟ || di bēḍa eh?
+ms: ما نوع هذه البيضة؟ || mā naw' hādhihi al-bayḍa?
+he: איזו ביצה זאת?{eizo beitsa zot?}/2,3,0
+tr: Bu ne yumurtası?/0,2,3
+= 943 They were kidding you.
+pt: Eles estavam brincando com você./0,2,1
+fa: داشتن باهات شوخی می‌کردن.{dāshtan bāhāt shukhi mikardan.}/0,1,2
+fw: داشتن باهات شوخی می‌کردن. || dāshtan bāhāt shukhi mikardan.
+la: كانوا عم يمزحوا معك.{kānu 'am yimzaḥu ma'ak.}/0,2,1
+eg: كانوا بيهزروا معاك. || kānu biyhazzaru ma'āk.
+ms: كانوا يمزحون معك. || kānū yamzaḥūna ma'ak.
+he: הם צחקו איתך.{hem tsachaku itcha.}/0,2,1
+tr: Seninle dalga geçiyorlardı./1,2,0
+= 944 That's 95 dollars.
+pt: Dá 95 dólares./0,1,2
+fa: می‌شه ۹۵ دلار.{mishe navad-o panj dolār.}/0,1,2
+fw: می‌شه ۹۵ دلار. || mishe navad-o panj dolār.
+la: هيدا ٩٥ دولار.{hayda khamse w tis'īn dolār.}/0,1,2
+eg: كده ٩٥ دولار. || kida khamsa w tis'īn dolār.
+ms: المجموع ٩٥ دولاراً. || al-majmū' khamsa wa-tis'ūn dūlāran.
+he: זה 95 דולר.{ze tish'im vechamesh dolar.}/0,1,2
+tr: Toplam 95 dolar./0,1,2

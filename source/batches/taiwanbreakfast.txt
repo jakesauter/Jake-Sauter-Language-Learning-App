@@ -1,0 +1,54 @@
+@ Taiwan Breakfast | One plain egg crepe
+g: one / portion / plain / egg crepe
+y: 一/jat1/0 ; 份/fan6/1 ; 原味/jyun4 mei6/2 ; 蛋餅/daan6 beng2/3
+m: 一/yí/0 ; 份/fèn/1 ; 原味/yuán wèi/2 ; 蛋饼/dàn bǐng/3
+t: 一/yit55/0 ; 份/fun32/1 ; 原味/ŋun22 mi32/2? ; 蛋饼/an32 biaŋ55/3?
+s: Un/0,1 ; crepe de huevo/3 ; sencillo/2
+f: Une/0,1 ; crêpe aux œufs/3 ; nature/2
+d: Einmal/0,1 ; Eierpfannkuchen/3 ; ohne alles/2
+n: 蛋餅 dàn bǐng is Taiwan's classic breakfast: a thin crepe rolled around an egg. 原味 "original flavor" means plain, and 份 fèn "portion" is how you count orders.
+nt: 份 fun32 "portion", 蛋 an32 (as in 蛋白) and 饼 biaŋ55 are in Stephen Li's dictionary; 原味 and 蛋饼 are put together here.
+
+@ Taiwan Breakfast | Add an egg.
+g: add / one / egg
+y: 加/gaa1/0 ; 一隻/jat1 zek3/1 ; 蛋/daan2/2
+m: 加/jiā/0 ; 一个/yí gè/1 ; 蛋/dàn/2
+t: 加/ga33/0 ; 一只/yit55 dziak33/1? ; 鸡蛋/gai33 an325/2
+s: Añade/0 ; un/1 ; huevo/2
+f: Ajoutez/0 ; un/1 ; œuf/2
+d: Ein/1 ; Ei/2 ; dazu/0
+n: Count eggs with 個 gè in Mandarin and 隻 zek3 in Cantonese.
+nt: 加 ga33 "add" and 鸡蛋 gai33 an325 "egg" are in Stephen Li's dictionary; 只 as the counter is not confirmed.
+
+@ Taiwan Breakfast | What kind of egg is this?
+g: this / is / what / egg
+y: 呢隻/ni1 zek3/0 ; 係/hai6/1 ; 乜嘢/mat1 je5/2 ; 蛋/daan2/3 ; 嚟㗎/lai4 gaa3/-
+m: 这/zhè/0 ; 是/shì/1 ; 什么/shén me/2 ; 蛋/dàn/3
+t: 该只/kɔi21 dziak33/0? ; 系/hai32/1 ; 乜嘢/mɔt55 yia33/2 ; 蛋/an325/3
+s: ¿Qué/2 ; huevo/3 ; es/1 ; este?/0
+f: C'est/0,1 ; quel/2 ; œuf ?/3
+d: Was ist/1,2 ; das/0 ; für ein Ei?/3
+n: The cashier asked this when he ordered 笨蛋 bèn dàn, which his students told him was a tasty egg. It really means "idiot" (literally "stupid egg").
+nt: 乜 mɔt55 "what", 嘢 yia33 and 系 hai32 are in Stephen Li's dictionary; 该只 "this one" is not confirmed.
+
+@ Taiwan Breakfast | They were kidding you.
+g: they / with you / joking
+y: 佢哋/keoi5 dei6/0 ; 同你/tung4 nei5/1 ; 講笑/gong2 siu3/2 ; 啫/ze1/-
+m: 他们/tā men/0 ; 跟你/gēn nǐ/1 ; 开玩笑/kāi wán xiào/2 ; 啦/la/-
+t: 佢哋/kui21/0? ; 同你/həŋ22 ni33/1 ; 讲笑/gɔŋ55 ɬiau335/2 ; 啊/a33/-
+s: Te/1 ; estaban tomando el pelo/0,2
+f: Ils/0 ; te/1 ; faisaient une blague/2
+d: Die haben/0 ; dich/1 ; veräppelt/2
+n: The cashier's laughing reply. Mandarin 开玩笑 kāi wán xiào "open a joke"; Cantonese 講笑 gong2 siu3 "talk laughs".
+nt: 讲笑 gɔŋ55 ɬiau335 "to joke" is in Stephen Li's dictionary; kui21 for "they" is not confirmed.
+
+@ Taiwan Breakfast | That's 95 dollars.
+g: in total / ninety-five / dollars
+y: 一共/jat1 gung6/0 ; 九十五/gau2 sap6 ng5/1 ; 蚊/man1/2
+m: 一共/yí gòng/0 ; 九十五/jiǔ shí wǔ/1 ; 元/yuán/2
+t: 一共/yit55 kəŋ32/0? ; 九十五/giu55 sip32 m55/1? ; 文/mun55/2
+s: Son/0 ; noventa y cinco/1 ; dólares/2
+f: Ça fait/0 ; quatre-vingt-quinze/1 ; dollars/2
+d: Das macht/0 ; fünfundneunzig/1 ; Dollar/2
+n: NT$95 in Taiwan, and he thought it was very cheap (很便宜 hěn pián yi). In speech Cantonese says 蚊 man1 for dollars; Mandarin says 元 yuán, or casually 块 kuài.
+nt: 十 sip32, 五 m55 and 文 mun55 "dollar" are in Stephen Li's dictionary or earlier cards; 九 giu55 and 一共 are not confirmed here.

@@ -1,0 +1,32 @@
+@ Snow in Beijing | It snowed in Beijing last night.
+g: last night / Beijing / snowed
+y: 尋晚/cam4 maan5/0 ; 北京/bak1 ging1/1 ; 落雪/lok6 syut3/2 ; 喎/wo3/-
+m: 昨晚/zuó wǎn/0 ; 北京/běi jīng/1 ; 下雪/xià xuě/2 ; 了/le/-
+t: 昨晚/dɔu21 man215/0 ; 北京/bak55 gein33/1 ; 落雪/lɔk32 ɬut55/2?
+s: Anoche/0 ; nevó/2 ; en Pekín/1
+f: Il a neigé/2 ; à Pékin/1 ; hier soir/0
+d: Gestern Abend/0 ; hat es/2 ; in Peking/1 ; geschneit/2
+n: Cantonese "falls snow" 落雪 lok6 syut3, just like 落雨 "falls rain"; Mandarin says 下雪 xià xuě "down snow". "Last night" is 尋晚 cam4 maan5 in Cantonese, 昨晚 zuó wǎn in Mandarin.
+nt: 昨晚 dɔu21 man215, 北京 bak55 gein33 and 雪 ɬut55 are in Stephen Li's dictionary; 落雪 is built like 落水 "rain" and is not confirmed.
+
+@ Snow in Beijing | Foreign students suddenly started singing Chinese songs.
+g: foreign students / suddenly / started singing / Chinese songs
+y: 啲外國留學生/di1 ngoi6 gwok3 lau4 hok6 saang1/0 ; 突然/dat6 jin4/1 ; 唱起/coeng3 hei2/2 ; 中文歌/zung1 man4 go1/3
+m: 外国留学生/wài guó liú xué shēng/0 ; 突然/tū rán/1 ; 唱起/chàng qǐ/2 ; 中文歌/zhōng wén gē/3
+t: 外国留学生/ŋɔi32 kɔk33 liu22 hɔk32 saŋ33/0? ; 突然/dzɔk33 sat215/1? ; 唱起/tsiaŋ33 hi55/2? ; 中文歌/dzəŋ33 mun22 gɔ215/3?
+s: Unos estudiantes extranjeros/0 ; de repente/1 ; se pusieron a cantar/2 ; canciones en chino/3
+f: Des étudiants étrangers/0 ; se sont soudain/1 ; mis à chanter/2 ; des chansons chinoises/3
+d: Ausländische Studenten/0 ; sangen/2 ; plötzlich/1 ; chinesische Lieder/3
+n: 留學生 lau4 hok6 saang1 "stay-study-student" is a student studying abroad. 起 hei2 after a verb means it suddenly got going: 唱起 "broke into song". (Commenters on this reel think the video is AI-made; the phrases are useful anyway.)
+nt: 唱歌 tsiaŋ33 gɔ215 "sing songs" is in Stephen Li's dictionary; the dictionary's "suddenly" entry is unclear, and the rest is put together here.
+
+@ Snow in Beijing | Everyone was so warm.
+g: everyone / all / so / warm
+y: 大家/daai6 gaa1/0 ; 都/dou1/1 ; 好/hou2/2 ; 熱情/jit6 cing4/3
+m: 大家/dà jiā/0 ; 都/dōu/1 ; 好/hǎo/2 ; 热情/rè qíng/3
+t: 成众人/siaŋ22 dəŋ33 ŋin22/0 ; 都/u33/1? ; 好/hɔu55/2 ; 热情/ŋiat32 tsein22/3?
+s: Todos/0,1 ; fueron muy/2 ; cálidos/3
+f: Tout le monde/0,1 ; était très/2 ; chaleureux/3
+d: Alle/0,1 ; waren so/2 ; herzlich/3
+n: 熱情 jit6 cing4 "hot feelings" means warm and welcoming. The reel's caption says it the slangy way: 大家都好暖 "everyone's so warm".
+nt: 成众人 siaŋ22 dəŋ33 ŋin22 "everyone" and 好 hɔu55 are in Stephen Li's dictionary; 热情 is not confirmed.
