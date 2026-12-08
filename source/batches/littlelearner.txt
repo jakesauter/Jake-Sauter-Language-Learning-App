@@ -1,0 +1,65 @@
+@ Little Learner | Good morning, grandma!
+g: grandma / good morning
+y: 婆婆/po4 po2/0 ; 早晨/zou2 san4/1
+m: 外婆/wài pó/0 ; 早/zǎo/1
+t: 阿婆/a33 pɔ22/0? ; 早晨/dɔu55 sin22/1
+s: ¡Buenos días,/1 ; abuela!/0
+f: Bonjour,/1 ; mamie !/0
+d: Guten Morgen,/1 ; Oma!/0
+n: From a mom teaching her little boy the Cantonese his grandma speaks. 婆婆 po4 po2 is mom's mom; dad's mom is 嫲嫲 maa4 maa4. Say the name first, then 早晨 zou2 san4.
+nt: 早晨 dɔu55 sin22 is in Stephen Li's dictionary. 阿婆 for mom's mom is not confirmed; the dictionary lists 阿人 a33 ŋin22 for dad's mom.
+
+@ Little Learner | How old are you?
+g: you / how many / years old
+y: 你/nei5/0 ; 幾多/gei2 do1/1 ; 歲/seoi3/2 ; 呀/aa3/-
+m: 你/nǐ/0 ; 几/jǐ/1 ; 岁/suì/2 ; 呀/ya/-
+t: 你/ni33/0 ; 几多/gi55 ɔ335/1? ; 岁/ɬui33/2 ; 啊/a33/-
+s: ¿Cuántos años/1,2 ; tienes?/0
+f: Tu as/0 ; quel âge ?/1,2
+d: Wie alt/1,2 ; bist du?/0
+n: 幾多 gei2 do1 is "how many"; 歲 seoi3 is "years of age". For little kids Mandarin uses 几 jǐ; Cantonese says 幾多 either way.
+nt: 岁 ɬui33 is in Stephen Li's dictionary, and 几多 gi55 ɔ335 shows up inside 亿几多 "a lot"; 几多岁 as a question is not confirmed.
+
+@ Little Learner | I'm three years old.
+g: I / three / years old
+y: 我/ngo5/0 ; 三/saam1/1 ; 歲/seoi3/2
+m: 我/wǒ/0 ; 三/sān/1 ; 岁/suì/2
+t: 我/ŋɔi33/0 ; 三/ɬam33/1 ; 岁/ɬui33/2
+s: Tengo/0 ; tres/1 ; años/2
+f: J'ai/0 ; trois/1 ; ans/2
+d: Ich bin/0 ; drei/1 ; Jahre alt/2
+n: No verb needed: just "I three years". In the reel he counts it out first: 一、二、三 jat1, ji6, saam1.
+nt: 三 ɬam33 and 岁 ɬui33 are in Stephen Li's dictionary.
+
+@ Little Learner | He's your little brother.
+g: he / is / your / little brother
+y: 佢/keoi5/0 ; 係/hai6/1 ; 你/nei5/2 ; 細佬/sai3 lou2/3
+m: 他/tā/0 ; 是/shì/1 ; 你/nǐ/2 ; 弟弟/dì di/3
+t: 佢/kui33/0 ; 系/hai32/1 ; 你/ni33/2 ; 弟/hai21/3
+s: Es/0,1 ; tu/2 ; hermanito/3
+f: C'est/0,1 ; ton/2 ; petit frère/3
+d: Er ist/0,1 ; dein/2 ; kleiner Bruder/3
+n: 細佬 sai3 lou2 "little guy" means little brother. No 嘅 ge3 is needed between 你 and family words: 你細佬 "your little brother".
+nt: 弟 hai21 "younger brother" and 系 hai32 are in Stephen Li's dictionary.
+
+@ Little Learner | You're his big brother.
+g: you / are / his / big brother
+y: 你/nei5/0 ; 係/hai6/1 ; 佢/keoi5/2 ; 哥哥/go4 go1/3
+m: 你/nǐ/0 ; 是/shì/1 ; 他/tā/2 ; 哥哥/gē ge/3
+t: 你/ni33/0 ; 系/hai32/1 ; 佢/kui33/2 ; 哥/gɔ55/3
+s: Tú eres/0,1 ; su/2 ; hermano mayor/3
+f: Tu es/0,1 ; son/2 ; grand frère/3
+d: Du bist/0,1 ; sein/2 ; großer Bruder/3
+n: 哥哥 go4 go1 is big brother; note the low-then-high tones. Mandarin says it gē ge.
+nt: 哥 gɔ55 "older brother" and 系 hai32 are in Stephen Li's dictionary.
+
+@ Little Learner | Drink some water.
+g: drink / water
+y: 飲/jam2/0 ; 水/seoi2/1 ; 啦/laa1/-
+m: 喝/hē/0 ; 水/shuǐ/1 ; 吧/ba/-
+t: 饮/ŋim55/0 ; 水/sui55/1 ; 啦/la55/-
+s: Bebe/0 ; agua/1
+f: Bois/0 ; de l'eau/1
+d: Trink/0 ; Wasser/1
+n: 水 seoi2 is "water"; 飲 jam2 is "drink". 啦 laa1 makes it a gentle nudge rather than an order.
+nt: 饮 ŋim55 "drink" and 水 sui55 "water" are in Stephen Li's dictionary.
