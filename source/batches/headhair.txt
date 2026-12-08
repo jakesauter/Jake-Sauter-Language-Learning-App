@@ -1,0 +1,43 @@
+@ Head or Hair? | A photo?
+g: one / photo
+y: 一張/jat1 zoeng1/0 ; 相/soeng2/1
+m: 一张/yì zhāng/0 ; 照片/zhào piàn/1
+t: 一张/yit55 dziaŋ33/0 ; 相/ɬiaŋ335/1
+s: ¿Una/0 ; foto?/1
+f: Une/0 ; photo ?/1
+d: Ein/0 ; Foto?/1
+n: From a reel where a learner chats with his barber in Mandarin. The barber asks if he has a photo of the cut he wants. A photo is 相 soeng2 in Cantonese and 照片 zhào piàn in Mandarin; 張 is the counter for flat things.
+nt: 一 yit55, 张 dziaŋ33 and 相 ɬiaŋ335 "photo" are in Stephen Li's dictionary.
+
+@ Head or Hair? | Yes, I can show you.
+g: have / I / can / show you
+y: 有/jau5/0 ; 我/ngo5/1 ; 可以/ho2 ji5/2 ; 畀你睇/bei2 nei5 tai2/3
+m: 有/yǒu/0 ; 我/wǒ/1 ; 可以/kě yǐ/2 ; 给你看/gěi nǐ kàn/3
+t: 有/yiu33/0 ; 我/ŋɔi33/1 ; 可以/hɔ55 yi21/2 ; 畀你睇/i55 ni33 hai55/3
+s: Sí,/0 ; puedo/1,2 ; enseñártela./3
+f: Oui,/0 ; je peux/1,2 ; te la montrer./3
+d: Ja,/0 ; ich kann/1,2 ; es dir zeigen./3
+n: Chinese answers "do you have…?" by repeating the verb: 有 "have" means "yes". 畀你睇 bei2 nei5 tai2 is literally "give you look": "show you".
+nt: 有 yiu33, 我 ŋɔi33, 可以 hɔ55 yi21, 畀 i55, 你 ni33 and 睇 hai55 "see" are in Stephen Li's dictionary.
+
+@ Head or Hair? | Don't you like your current head?
+g: you / don't like / your / current / head
+y: 你/nei5/0 ; 唔鍾意/m4 zung1 ji3/1 ; 你/nei5/2 ; 而家個/ji4 gaa1 go3/3 ; 頭/tau4/4
+m: 你/nǐ/0 ; 不喜欢/bù xǐ huan/1 ; 你/nǐ/2 ; 现在的/xiàn zài de/3 ; 头/tóu/4
+t: 你/ni33/0 ; 唔中意/m22 dzəŋ33 yi33/1 ; 你/ni33/2 ; 该时个/kɔi21 si215 gɔi33/3 ; 头/həu22/4
+s: ¿No te gusta/0,1 ; tu/2 ; cabeza/4 ; actual?/3
+f: Tu n'aimes pas/0,1 ; ta/2 ; tête/4 ; actuelle ?/3
+d: Magst du/0,1 ; deinen/2 ; jetzigen/3 ; Kopf nicht?/4
+n: The slip in the reel: he meant 頭髮 "hair" but said only 頭 "head", so he asked the barber if he dislikes his own head. 而家 ji4 gaa1 is Cantonese for "now"; Mandarin uses 现在 xiàn zài.
+nt: 唔 m22, 中意 dzəŋ33 yi33 "like", 该时 kɔi21 si215 "now", 个 gɔi33 and 头 həu22 "head" are in Stephen Li's dictionary.
+
+@ Head or Hair? | I mean your current hair!
+g: I mean / current / hair
+y: 我話/ngo5 waa6/0 ; 而家個/ji4 gaa1 go3/1 ; 頭髮/tau4 faat3/2
+m: 我是说/wǒ shì shuō/0 ; 现在的/xiàn zài de/1 ; 头发/tóu fa/2
+t: 我讲/ŋɔi33 gɔŋ55/0 ; 该时个/kɔi21 si215 gɔi33/1 ; 头毛/həu22 mɔu22/2
+s: Quiero decir,/0 ; tu pelo/2 ; actual./1
+f: Je veux dire/0 ; tes cheveux/2 ; actuels !/1
+d: Ich meine/0 ; deine jetzigen/1 ; Haare!/2
+n: Add 髮 faat3 / 发 fa to 頭 and "head" becomes "hair". Cantonese 我話 ngo5 waa6 "I say" and Mandarin 我是说 wǒ shì shuō both fix a slip.
+nt: Taishanese says 头毛 həu22 mɔu22 "head fur" for hair. 头毛, 该时 and 讲 gɔŋ55 "say" are in Stephen Li's dictionary.
