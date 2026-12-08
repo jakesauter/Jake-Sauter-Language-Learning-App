@@ -1,0 +1,200 @@
+= 400 That's too expensive.
+tl: Masyadong/0 ; mahal/1
+= 401 It's on sale.
+tl: Naka-sale/0 ; ito/-
+= 402 Where did you buy that?
+tl: Saan/1 ; mo/0 ; nabili/2 ; iyan?/-
+= 403 Let's go to the mall.
+tl: Tara/3 ; sa mall/2 ; tayo/0
+= 404 I need to buy a gift.
+tl: Kailangan/1 ; kong/0 ; bumili/2 ; ng regalo/3
+= 405 Do you have this in a bigger size?
+tl: May/0 ; mas malaking size/1 ; ba nito?/2
+= 406 Can I try it on?
+tl: Pwede/0 ; bang/0 ; isukat?/1
+= 407 It doesn't fit.
+tl: Hindi/0 ; kasya/1
+= 408 I'll take this one.
+tl: Ito/2 ; na lang/- ; ang kukunin/1 ; ko/0
+= 409 Can I pay by card?
+tl: Pwede/0 ; bang/0 ; mag-card?/1,2
+= 410 Do you need a bag?
+tl: Kailangan/0 ; mo ba ng/0 ; supot?/1
+= 411 Keep the change.
+tl: Sa iyo/1 ; na/0 ; ang sukli/1
+= 412 Let's go to the market.
+tl: Tara/3 ; sa palengke/2 ; tayo/0
+= 413 These vegetables look fresh.
+tl: Mukhang/2 ; sariwa/3 ; ang mga gulay/1 ; na ito/0
+= 414 How much for a pound?
+tl: Magkano/1 ; ang isang libra?/0
+= 415 Can you give me a discount?
+tl: Pwede/0 ; bang/0 ; pakibawasan/1 ; nang kaunti?/2
+= 416 I'm just looking.
+tl: Tumitingin/2 ; lang/1 ; ako/0
+= 417 Buy
+tl: Bumili/0
+= 418 Sell
+tl: Magbenta/0
+= 419 This one
+tl: Ito/0,1
+= 420 That one
+tl: Iyan/0,1
+= 421 Do you have a dog?
+tl: May/1 ; aso/3 ; ka/0 ; ba?/1
+= 422 What's your dog's name?
+tl: Ano/3 ; ang pangalan/2 ; ng aso/1 ; mo?/0
+= 423 Can I pet your cat?
+tl: Pwede/0 ; bang/0 ; himasin/1 ; ang pusa/3 ; mo?/2
+= 424 Take care of yourself.
+tl: Ingatan/0 ; mo/1 ; ang sarili mo/1
+= 425 Get well soon.
+tl: Sana/- ; gumaling/1 ; ka/- ; agad/0
+= 426 Are you feeling better?
+tl: Mabuti/1 ; na/2 ; ba ang pakiramdam/1 ; mo?/0
+= 427 I have a headache.
+tl: Masakit/1 ; ang ulo/1 ; ko/0
+= 428 I have a cold.
+tl: Sipon/1 ; ako/0
+= 429 Do you need to see a doctor?
+tl: Kailangan/1 ; mo/0 ; bang/1 ; magpatingin sa doktor?/2
+= 430 Be careful driving.
+tl: Mag-ingat/0 ; sa pagmamaneho/1
+= 431 How was the doctor's appointment?
+tl: Kumusta/2 ; ang pagpapatingin/0 ; sa doktor?/1
+= 432 Do you need anything?
+tl: May/1 ; kailangan/1 ; ka/0 ; ba?/3 ; kahit ano/2
+= 433 Is there anything I can help with?
+tl: May/0 ; maitutulong/4 ; ba/0 ; ako?/3 ; kahit ano/1
+= 434 Would you like some water?
+tl: Gusto/1 ; mo/0 ; bang/1 ; uminom/2 ; ng/3 ; tubig?/4
+= 435 Let me carry that for you.
+tl: Ako/1 ; na/0 ; ang magbubuhat/2 ; para sa iyo/3
+= 436 Thank you all for having me.
+tl: Salamat/0 ; sa inyong lahat/1 ; sa pagtanggap/2 ; sa akin/3
+= 437 I'll watch the kids.
+tl: Ako/1 ; na/0 ; ang magbabantay/2 ; sa mga bata/3
+= 438 Can I help you cook?
+tl: Pwede/0 ; ba kitang/2 ; tulungang/1 ; magluto?/3
+= 439 Do you want me to carry that?
+tl: Gusto/0 ; mo bang/0 ; ako/1 ; ang magbuhat/2 ; para sa iyo?/3
+= 440 Let me get it for you.
+tl: Ako/1 ; na/0 ; ang kukuha/2 ; para sa iyo/4
+= 441 Sit down and rest.
+tl: Umupo/0 ; ka/- ; at magpahinga/1 ; muna/2
+= 442 Do you need a ride?
+tl: Gusto/0 ; mo bang/0 ; ihatid/2 ; kita?/1,3
+= 443 Call me if you need anything.
+tl: Kung/0 ; may/0 ; kailangan/2 ; ka/- ; kahit ano/1 ; tawagan/4 ; mo/3 ; ako/5
+= 444 I don't understand.
+tl: Hindi/1 ; ko/0 ; maintindihan/2
+= 445 Please speak more slowly.
+tl: Pakisalita/0,1 ; nang/- ; mas mabagal/2,3
+= 446 How do you say this in Cantonese?
+tl: Paano/2 ; sabihin/3 ; ito/0 ; sa Cantonese?/1
+= 447 What did you say?
+tl: Ano/2 ; ang sinabi/1 ; mo?/0
+= 448 Can you say that again?
+tl: Pwede/0 ; mo bang/0 ; ulitin/2,3 ; ang sinabi/1
+= 449 What does this mean?
+tl: Ano/2 ; ang ibig sabihin/3 ; nito?/0
+= 450 How do you write this?
+tl: Paano/1 ; isulat/2 ; ito?/0
+= 451 Your Cantonese is very good.
+tl: Ang galing/2,3 ; ng Cantonese/1 ; mo/0
+= 452 I'm learning Cantonese.
+tl: Nag-aaral/1 ; ako/0 ; ng Cantonese/2
+= 453 I'm still learning.
+tl: Nag-aaral/2 ; pa/1 ; ako/0
+= 454 Teach me some Taishanese.
+tl: Turuan/0 ; mo/- ; ako/1 ; ng kaunting/2 ; Taishanese/3
+= 455 Did I say that right?
+tl: Tama/2 ; ba ang/2 ; sinabi/1 ; ko?/0
+= 456 Happy Lunar New Year!
+tl: Manigong/0 ; Bagong Taon/0 ; at kasaganaan!/1
+= 457 Merry Christmas!
+tl: Maligayang/1 ; Pasko!/0
+= 458 What are we doing for the holidays?
+tl: Ano/3 ; ang gagawin/2 ; natin/1 ; sa bakasyon?/0
+= 459 Let's celebrate!
+tl: Mag-celebrate/1 ; tayo!/0
+= 460 I'm so excited!
+tl: Sobrang/1 ; excited/2 ; ako!/0
+= 461 I'm a little nervous.
+tl: Medyo/1 ; kinakabahan/2 ; ako/0
+= 462 I'm bored.
+tl: Bored/2 ; na/1 ; ako/0
+= 463 I'm really sorry.
+tl: Pasensya/2 ; na/- ; talaga/1
+= 464 I'm so proud of you.
+tl: Sobrang/2 ; proud/3 ; ako/0 ; sa iyo/1
+= 465 Don't be sad.
+tl: Huwag/0 ; kang malungkot/1
+= 466 Don't be angry.
+tl: Huwag/0 ; kang magalit/1
+= 467 Calm down.
+tl: Kalma/0 ; lang/1
+= 468 It's okay, don't cry.
+tl: Okay lang/0 ; huwag/1 ; kang umiyak/2
+= 469 I'm sleepy.
+tl: Inaantok/2 ; na/1 ; ako/0
+= 470 That's amazing, I'm so happy for you!
+tl: Ang galing/0 ; sobrang/3 ; saya/4 ; ko/1 ; para sa iyo!/2
+= 471 You're always so busy.
+tl: Lagi/1 ; kang/0 ; sobrang/2 ; busy/3
+= 472 Take a break, you work too hard.
+tl: Magpahinga/0 ; ka muna/1 ; masyado/3 ; kang/2 ; masipag/4
+= 473 I'm proud of you.
+tl: Proud/3 ; ako/0 ; sa iyo/1
+= 474 Don't piss me off.
+tl: Huwag/0 ; mo akong/2 ; inisin/1
+= 475 I'm just kidding!
+tl: Biro/1 ; lang/2 ; iyon!/0
+= 476 Are you kidding me?
+tl: Seryoso/1 ; ka/- ; ba?/0
+= 477 Very funny.
+tl: Nakakatawa/1 ; talaga/0 ; ha/2
+= 478 You're so annoying.
+tl: Ang kulit/1,2 ; mo/0
+= 479 Whatever you say.
+tl: Kung/- ; ano/2 ; ang sabi/1 ; mo/0 ; edi/3 ; sige/4
+= 480 Don't be silly.
+tl: Huwag/0 ; kang/- ; magloko/1 ; uy/2
+= 481 You're full of it.
+tl: Ang yabang/1 ; mo/0 ; uy/2
+= 482 Who ate my food?!
+tl: Sino/0 ; ang kumain/1 ; ng pagkain/3 ; ko?!/2
+= 483 You wish!
+tl: Asa/1 ; ka pa!/0,2
+= 484 I'm the favorite, right?
+tl: Ako/0 ; ang/1 ; pinakamamahal/2,3 ; di ba?/4
+= 485 Stop showing off.
+tl: Tama na/0 ; ang pagyayabang/1 ; uy/2
+= 486 Text me when you get home.
+tl: I-text/1 ; mo ako/2 ; pag-uwi mo/0
+= 487 I'll call you later.
+tl: Tatawagan/2 ; kita/0,3 ; mamaya/1
+= 488 See you tomorrow.
+tl: Kita/1 ; tayo/1 ; bukas/0
+= 489 See you next time.
+tl: Kita/1 ; tayo/1 ; sa susunod/0
+= 490 Have a safe trip.
+tl: Ingat/0 ; sa biyahe/0
+= 491 We'll miss you.
+tl: Mamimiss/1,3 ; ka/4 ; namin/0 ; nang sobra/2
+= 492 Come visit us again.
+tl: Bisita/1,2 ; ulit/0 ; kayo/- ; sa amin/3
+= 493 Call me anytime.
+tl: Tawagan/1 ; mo ako/2 ; kahit kailan/0
+= 494 I love you guys.
+tl: Mahal/1 ; ko/0 ; kayo/2
+= 495 See you this weekend!
+tl: Kita tayo/1 ; ngayong weekend!/0
+= 496 Forget it.
+tl: Hayaan/0 ; mo na/0
+= 497 Owl
+tl: Kuwago/0,1,2
+= 498 A stir (a sound or movement)
+tl: Kaluskos/0,1
+= 499 Thing, stuff
+tl: Bagay/0,1

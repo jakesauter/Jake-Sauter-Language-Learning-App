@@ -172,7 +172,7 @@ def me_tokens(line):
         out.append({"hz": hz, "rom": rom, "refs": [] if refs == "-" else [int(r) for r in refs.split(",")]})
     return out
 
-ME_TOK = {"fa": "fa", "la": "apc", "he": "he", "tr": "tr", "pt": "pt", "vi": "vi", "ja": "ja"}
+ME_TOK = {"fa": "fa", "la": "apc", "he": "he", "tr": "tr", "pt": "pt", "vi": "vi", "ja": "ja", "tl": "tl"}
 ME_FULL = {"fw": "fa_w", "eg": "arz", "ms": "ar"}
 by_en = {p["en"]: p for p in data}
 miss = []
@@ -193,7 +193,7 @@ for f in sorted(glob.glob("me/*.txt")):
             t, _, r = line[4:].partition(" || ")
             cur[ME_FULL[line[:2]]] = {"t": t.strip(), "r": r.strip()}
 if miss: print("me: unmatched", len(miss), miss[:3])
-print("me coverage:", {k: sum(1 for p in data if p.get(k)) for k in ["pt", "fa", "fa_w", "apc", "arz", "ar", "he", "tr", "vi", "ja"]})
+print("me coverage:", {k: sum(1 for p in data if p.get(k)) for k in ["pt", "fa", "fa_w", "apc", "arz", "ar", "he", "tr", "vi", "ja", "tl"]})
 
 # Google Translate's version of each sentence (gathered daily by google_ref.py), shown "for comparison".
 # Older Cantonese/Mandarin lines from the google*.txt files are kept where they exist.

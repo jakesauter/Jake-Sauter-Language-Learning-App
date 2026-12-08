@@ -1,0 +1,200 @@
+= 200 That's a good idea.
+tl: Magandang/0 ; ideya/1 ; iyan/-
+= 201 I agree.
+tl: Sang-ayon/1 ; ako/0
+= 202 Really?
+tl: Talaga?/0
+= 203 That's so funny.
+tl: Ang/0 ; nakakatawa!/1
+= 204 I'm so happy for you.
+tl: Sobrang/2 ; saya/3 ; ko/0 ; para sa iyo/1
+= 205 Congratulations!
+tl: Binabati kita!/0
+= 206 It's my turn.
+tl: Ako/0 ; na/1
+= 207 Hurry up!
+tl: Bilisan/0 ; mo!/1
+= 208 Wait a moment.
+tl: Sandali/1 ; lang/0
+= 209 Slow down.
+tl: Dahan-dahan/0 ; lang/1
+= 210 What happened?
+tl: Ano/0 ; ang nangyari?/1
+= 211 I got some good news today.
+tl: May/2 ; magandang balita/4 ; ako/1 ; ngayon/0
+= 212 What are you doing this weekend?
+tl: Ano/3 ; ang gagawin/2 ; mo/0 ; ngayong weekend?/1
+= 213 Are you free tomorrow?
+tl: Libre/2 ; ka/0 ; ba bukas?/1
+= 214 Let's meet at six.
+tl: Magkita/2 ; tayo/0 ; nang alas-sais/1
+= 215 I'll pick you up.
+tl: Susunduin/1,2 ; kita/0,3
+= 216 I'm on my way.
+tl: Papunta/1 ; na ako/0,2
+= 217 I'll be there in ten minutes.
+tl: Darating/2 ; ako/0 ; sa loob ng sampung minuto/1
+= 218 Sorry to keep you waiting.
+tl: Pasensya/0 ; na/- ; at pinaghintay/2 ; kita/1 ; nang matagal/3
+= 219 Let's go home.
+tl: Uwi/1 ; na/2 ; tayo/0
+= 220 What time is it?
+tl: Anong oras/1 ; na?/0
+= 221 It's almost dinner time.
+tl: Malapit/0 ; nang/0 ; maghapunan/1,2
+= 222 I'm running late.
+tl: Male-late/1 ; ako/0
+= 223 We have plenty of time.
+tl: Marami/2 ; pa/- ; tayong/0 ; oras/3
+= 224 I'm running a little late.
+tl: Medyo/1 ; male-late/2 ; ako/0
+= 225 What are your plans this weekend?
+tl: Ano/3 ; ang plano/4 ; mo/1 ; ngayong weekend?/0
+= 226 I'm going to bed.
+tl: Matutulog/1,2 ; na ako/0
+= 227 Did you sleep well?
+tl: Nakatulog/1 ; ka/0 ; ba nang maayos?/2
+= 228 Wake up, it's late.
+tl: Gising/0 ; na/1 ; tanghali na/2
+= 229 I'm going to take a shower.
+tl: Maliligo/1,2 ; ako/0
+= 230 Can I borrow a towel?
+tl: Pwede/0 ; bang/0 ; makahiram/1 ; ng/2 ; tuwalya?/3
+= 231 Where do you keep the cups?
+tl: Saan/2 ; nakalagay/1 ; ang mga baso?/0
+= 232 Can I use your charger?
+tl: Pwede/0 ; ko bang/- ; magamit/1 ; ang charger/3 ; mo?/2
+= 233 What's the wifi password?
+tl: Ano/3 ; ang password/1 ; ng wifi?/0
+= 234 Turn down the TV, please.
+tl: Pakihinaan/0,1 ; ang TV/2
+= 235 I'll take out the trash.
+tl: Ako/1 ; na/0 ; ang magtatapon/2 ; ng basura/3
+= 236 Let me help you clean up.
+tl: Tutulungan/2 ; na/0 ; kita/1,3 ; maglinis/4
+= 237 I'll make the coffee.
+tl: Ako/0 ; na/3 ; ang magtitimpla/1 ; ng kape/2
+= 238 We're out of milk.
+tl: Wala/1 ; na/3 ; tayong/0 ; gatas/2
+= 239 The kids are already asleep.
+tl: Tulog/2 ; na/1 ; ang mga bata/0
+= 240 What should we watch tonight?
+tl: Ano/3 ; ang panonoorin/2 ; natin/1 ; mamayang gabi?/0
+= 241 Pick something, I don't care.
+tl: Ikaw/0 ; na ang pumili/1 ; kahit ano/3 ; sa akin/2
+= 242 This show is so boring.
+tl: Ang boring/2,3 ; ng palabas/1 ; na ito/0
+= 243 Turn it up, I can't hear.
+tl: Lakasan/0 ; mo/- ; ang volume/1 ; hindi ko/2,3 ; marinig/3
+= 244 It's getting late, I'm going to bed.
+tl: Gabi na/0 ; matutulog/2,3 ; na ako/1
+= 245 Don't stay up too late.
+tl: Huwag/0 ; kang/- ; magpuyat/1,2 ; masyado/2
+= 246 Lock the door before you go to bed.
+tl: I-lock/2 ; mo/1 ; ang pinto/3 ; bago matulog/0
+= 247 It's freezing in here.
+tl: Sobrang/1 ; lamig/2 ; dito/0 ; grabe/3
+= 248 Can you close the window?
+tl: Pakisara/0,1 ; ang bintana/2
+= 249 Where did you put my keys?
+tl: Saan/3 ; mo/0 ; nilagay/1 ; ang susi ko?/2
+= 250 I can't find my phone.
+tl: Hindi/1 ; ko/0 ; makita/1 ; ang phone ko/2
+= 251 It's on the table.
+tl: Nasa/0 ; mesa/1 ; o/2
+= 252 Dinner's almost ready, wash your hands.
+tl: Malapit/0 ; nang/0 ; kumain/1,2 ; maghugas/3 ; na kayo ng kamay/4
+= 253 Can you help me chop the vegetables?
+tl: Pwede/0 ; mo/- ; ba akong/1 ; tulungang/1 ; maghiwa/2 ; ng gulay?/3
+= 254 How much salt should I add?
+tl: Gaano/2 ; karaming/2 ; asin/3 ; ang ilalagay/1 ; ko?/0
+= 255 Taste this, is it good?
+tl: Tikman/0 ; mo ito/1 ; masarap ba?/2
+= 256 It needs a little more soy sauce.
+tl: Kailangan/0 ; pa ng/1 ; kaunting/1 ; toyo/2
+= 257 Don't burn the rice!
+tl: Huwag/0 ; mong/- ; sunugin/1 ; ang kanin!/2
+= 258 Who's doing the dishes tonight?
+tl: Sino/1 ; ang maghuhugas/2 ; ng pinggan/3 ; mamaya?/0
+= 259 It's your turn to do the dishes.
+tl: Ikaw/0 ; na/3 ; ang maghuhugas/1 ; ng pinggan/2
+= 260 Did you turn off the stove?
+tl: Pinatay/1 ; mo/0 ; na/3 ; ba ang kalan?/2
+= 261 Can you teach me grandma's recipe?
+tl: Pwede/0 ; mo/- ; ba akong turuan/1 ; ng luto/2,4 ; ni Lola?/3
+= 262 Let's have a barbecue on Sunday.
+tl: Mag-ihaw/2 ; tayo/1 ; sa Linggo/0 ; tara/3
+= 263 Should we invite your cousins?
+tl: Imbitahan/1 ; din/3 ; ba natin/0 ; ang mga pinsan mo?/2
+= 264 I'll bring dessert.
+tl: Ako/0 ; na/3 ; ang magdadala/1 ; ng panghimagas/2
+= 265 The wedding is next month.
+tl: Sa susunod na buwan/0 ; na/2 ; ang kasal/1
+= 266 What should I wear to the wedding?
+tl: Ano/5 ; ang dapat/3 ; kong/2 ; isuot/4 ; sa kasal?/0,1
+= 267 Have you bought a gift yet?
+tl: Nakabili/1 ; ka/0 ; na/3 ; ba ng regalo?/2
+= 268 Your cousin is having a baby!
+tl: Magkakaanak/1,2,3 ; na/1 ; ang pinsan mo!/0
+= 269 When is the baby due?
+tl: Kailan/1 ; ang due date/2 ; ng baby?/0
+= 270 Let's all go to dim sum on Saturday.
+tl: Mag-dim sum/2,3 ; tayong lahat/1 ; sa Sabado/0 ; tara/4
+= 271 I'll call to book a table.
+tl: Tatawag/1 ; ako/0 ; para mag-reserve/2 ; ng mesa/3
+= 272 Who's coming to dinner?
+tl: Sino/0 ; ang pupunta/1 ; sa hapunan?/2
+= 273 Your aunt is coming to visit next week.
+tl: Bibisita/2,3 ; ang tita mo/0 ; sa susunod na linggo/1
+= 274 She's staying with us for a few days.
+tl: Titira/2 ; siya/0 ; sa amin/1 ; nang ilang araw/3
+= 275 Let's clean the house before she comes.
+tl: Linisin/2 ; natin/1 ; ang bahay/3 ; bago siya dumating/0 ; tara/4
+= 276 How much longer until we get there?
+tl: Gaano/0 ; katagal/0 ; pa/1,2 ; bago tayo/3 ; makarating?/4
+= 277 Do we need to stop for a rest?
+tl: Kailangan/0 ; ba nating/- ; huminto/1 ; sandali/2 ; para magpahinga/3,4
+= 278 I'll drive, you can sleep.
+tl: Ako/0 ; na ang magmamaneho/1 ; ikaw/2 ; matulog/4 ; ka na lang/3
+= 279 Do you need to use the bathroom?
+tl: Kailangan/1 ; mo/0 ; bang/4 ; mag-CR?/2,3
+= 280 What time do we leave tomorrow?
+tl: Anong oras/2 ; tayo/0 ; aalis/3 ; bukas?/1
+= 281 Do you have everything?
+tl: Kumpleto/2 ; na ba/2 ; ang gamit/1 ; mo?/0
+= 282 Don't forget your phone.
+tl: Huwag/0 ; mong kalimutan/1 ; dalhin/2 ; ang phone mo/3
+= 283 Put on your seatbelt.
+tl: Ikabit/0 ; mo/- ; nang maayos/1 ; ang seatbelt/2
+= 284 Is it far from here?
+tl: Malayo/2 ; ba/2 ; mula/0 ; dito?/1
+= 285 We're almost there.
+tl: Malapit/1 ; na/3 ; tayo/0 ; dumating/2
+= 286 Turn left here.
+tl: Kumaliwa/1,2 ; ka dito/0
+= 287 Where should we park?
+tl: Saan/3 ; tayo/0 ; dapat/1 ; mag-park?/2
+= 288 I'm a little tired.
+tl: Medyo/1 ; pagod/2 ; ako/0
+= 289 Let's take a photo together.
+tl: Mag-picture/2,3 ; tayo/0 ; nang sabay/1 ; tara/4
+= 290 Let's leave early to avoid traffic.
+tl: Umalis/0 ; tayo/- ; nang maaga/1 ; para iwas/2 ; traffic/3
+= 291 The traffic is terrible.
+tl: Grabe/0 ; ang traffic/1
+= 292 There's an accident ahead.
+tl: May/1 ; aksidente/2 ; sa unahan/0
+= 293 We need to get gas.
+tl: Kailangan/1 ; nating/0 ; magpa-gas/2,3
+= 294 Can you give me directions?
+tl: Pwede/0 ; mo/- ; bang ituro/1 ; sa akin/1 ; ang daan?/2
+= 295 Go straight, then turn right.
+tl: Diretso/0 ; tapos/1 ; kumanan/2,3
+= 296 It's across the street.
+tl: Nasa/0 ; tapat/1 ; lang/-
+= 297 It's just around the corner.
+tl: Nasa/0 ; kanto lang/1
+= 298 I'm lost.
+tl: Naliligaw/1 ; ako/0
+= 299 Can you send me the address?
+tl: Pakisend/0,1 ; sa akin/3 ; ang address/2

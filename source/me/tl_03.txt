@@ -1,0 +1,200 @@
+= 300 Let's take the subway.
+tl: Sumakay/1 ; tayo/0 ; ng subway/2 ; tara/3
+= 301 Where is the bus stop?
+tl: Saan/2 ; ang/1 ; sakayan ng bus?/0
+= 302 I'll get a taxi.
+tl: Tatawag/1 ; ako/0 ; ng taxi/2
+= 303 Traffic was terrible today.
+tl: Sobrang/2 ; traffic/1 ; ngayon/0 ; grabe/3
+= 304 We are going on a cruise.
+tl: Magku-cruise/1,2,3 ; kami/0
+= 305 Have you ever been on a cruise?
+tl: Nakasakay/1,2 ; ka/0 ; na ba/1 ; ng cruise?/3
+= 306 I get seasick.
+tl: Nalalasing/1,2 ; ako/0 ; sa dagat/2
+= 307 The ship is huge.
+tl: Ang laki/2,3 ; ng barko/1
+= 308 What time do we board?
+tl: Anong oras/1 ; tayo/0 ; sasakay?/2
+= 309 Let's watch the sunset from the deck.
+tl: Panoorin/2 ; natin/0 ; ang paglubog ng araw/3 ; sa deck/1
+= 310 Where are you going on vacation?
+tl: Saan/2 ; ka/0 ; magbabakasyon?/1,3
+= 311 We're going to Hong Kong.
+tl: Pupunta/1 ; kami/0 ; sa Hong Kong/2
+= 312 Have you been to China?
+tl: Nakapunta/1,2 ; ka/0 ; na ba/1 ; sa China?/3
+= 313 I want to visit Taishan someday.
+tl: Gusto/2 ; kong/0 ; pumunta/3 ; sa Taishan/4 ; balang araw/1
+= 314 How long is the flight?
+tl: Gaano/2 ; katagal/2 ; ang lipad?/0,1
+= 315 I need to pack my suitcase.
+tl: Kailangan/1 ; kong/0 ; mag-impake/2,3
+= 316 Did you bring your passport?
+tl: Dala/1 ; mo/0 ; na/3 ; ba ang passport?/2
+= 317 Our flight is delayed.
+tl: Delayed/2 ; ang flight/1 ; namin/0
+= 318 The hotel is very nice.
+tl: Ang ganda/2,3 ; ng hotel/1
+= 319 Let's take a lot of photos.
+tl: Mag-picture/1,3 ; tayo/0 ; nang marami/2 ; tara/4
+= 320 I'll send you the pictures.
+tl: Ise-send/1 ; ko/0 ; sa iyo/3 ; ang mga litrato/2
+= 321 How was your trip?
+tl: Kumusta/2 ; ang biyahe/1 ; mo?/0
+= 322 I had a great time.
+tl: Nag-enjoy/1,2 ; ako/0 ; nang sobra/2
+= 323 I can't wait to come back.
+tl: Excited/1 ; na/- ; akong/0 ; bumalik/2
+= 324 It's so hot today.
+tl: Ang init/0,1 ; ngayon/2
+= 325 Is it going to rain tomorrow?
+tl: Uulan/0,1 ; ba/3 ; bukas?/2
+= 326 It's very cold outside.
+tl: Sobrang/0 ; lamig/1 ; sa labas/2
+= 327 Remember to bring a jacket.
+tl: Tandaang/0 ; magdala/1 ; ng/2 ; jacket/3
+= 328 The weather is really nice today.
+tl: Ang ganda/1,2 ; ng panahon/0 ; ngayon/3
+= 329 It's windy today.
+tl: Mahangin/1,2 ; ngayon/0
+= 330 It's going to be sunny tomorrow.
+tl: Maaraw/2 ; daw/1 ; bukas/0
+= 331 Bring an umbrella.
+tl: Magdala/0 ; ng/1 ; payong/2
+= 332 Are you cold?
+tl: Nilalamig/1 ; ka/0 ; ba?/1
+= 333 Turn on the air conditioning.
+tl: Buksan/0 ; mo/2 ; ang aircon/1
+= 334 How's work been lately?
+tl: Kumusta/0,3 ; ang trabaho/1 ; nitong mga nakaraan?/2
+= 335 Are you busy at work?
+tl: Busy/1 ; ka/0 ; ba sa trabaho?/2
+= 336 What do you do for work?
+tl: Ano/0 ; ang trabaho/2,3 ; mo?/1
+= 337 I work with computers.
+tl: Sa computer/3 ; ang trabaho/2 ; ko/0,1
+= 338 Don't work yourself too hard!
+tl: Huwag/0 ; mong/- ; masyadong/1 ; pagurin ang sarili mo/2 ; ha!/3
+= 339 How was your day?
+tl: Kumusta/2 ; ang araw/1 ; mo?/0
+= 340 When do you finish work?
+tl: Kailan/1 ; ka/0 ; matatapos sa trabaho?/2
+= 341 Do you work tomorrow?
+tl: May/2 ; pasok/3 ; ka/0 ; bukas?/1
+= 342 I'm on vacation this week.
+tl: Naka-bakasyon/2 ; ako/0 ; ngayong linggo/1
+= 343 My work is very busy.
+tl: Sobrang/2 ; busy/3 ; ng trabaho/1 ; ko/0
+= 344 How's your job going?
+tl: Kumusta/2 ; ang trabaho/1 ; mo?/0
+= 345 I have a meeting tomorrow.
+tl: May/2 ; meeting/3 ; ako/0 ; bukas/1
+= 346 I have to work late tonight.
+tl: Kailangan/2 ; kong/0 ; mag-overtime/3 ; ngayong gabi/1
+= 347 I work from home.
+tl: Nagtatrabaho/2 ; ako/0 ; sa bahay/1
+= 348 My boss is very nice.
+tl: Sobrang/2 ; bait/3 ; ng boss/1 ; ko/0
+= 349 I got a new job.
+tl: May/1 ; bago/2 ; akong/0 ; trabaho/2
+= 350 I'm off tomorrow.
+tl: Day off/2 ; ko/0 ; bukas/1
+= 351 I'm so tired after work.
+tl: Sobrang/1 ; pagod/2 ; ako pagkatapos ng trabaho/0
+= 352 I'm so tired, work was crazy.
+tl: Sobrang/1 ; pagod/2 ; ko/0 ; ang gulo/4 ; ng trabaho/3
+= 353 My boss gave me a lot of work.
+tl: Binigyan/1 ; ako/2 ; ng boss ko/0 ; ng maraming/3 ; trabaho/4
+= 354 I finally finished my project.
+tl: Sa wakas/1 ; natapos/2 ; ko/0 ; ang project ko/3
+= 355 What grade are you in?
+tl: Anong grade/2 ; ka na?/0,1
+= 356 How was school today?
+tl: Kumusta/2 ; ang school/1 ; ngayon?/0
+= 357 Do you have homework?
+tl: May/1 ; assignment/2 ; ka/0 ; ba?/1
+= 358 Did you finish your homework?
+tl: Tapos/1 ; mo/0 ; na/3 ; ba ang assignment?/2
+= 359 What's your favorite subject?
+tl: Ano/2 ; ang paborito/1 ; mong/0 ; subject?/3
+= 360 Do you like your teacher?
+tl: Gusto/1 ; mo/0 ; ba ang teacher/3 ; mo?/2
+= 361 When does school start?
+tl: Kailan/0 ; magsisimula ang klase?/1
+= 362 I studied computer science in college.
+tl: Nag-aral/2 ; ako/0 ; ng computer science/3 ; sa kolehiyo/1
+= 363 Did you go to university?
+tl: Nag-aral/2 ; ka/0 ; ba/1 ; sa unibersidad?/3
+= 364 What do you do for fun?
+tl: Ano/3 ; ang madalas/1 ; mong/0 ; ginagawa para maglibang?/2
+= 365 What are your hobbies?
+tl: Ano/2 ; ang mga hilig/3 ; mo?/0
+= 366 I like to cook.
+tl: Mahilig/1 ; akong/0 ; magluto/2
+= 367 I like to read.
+tl: Mahilig/1 ; akong/0 ; magbasa/2
+= 368 Do you like to watch movies?
+tl: Mahilig/1 ; ka/0 ; bang/1 ; manood ng sine?/2
+= 369 Have you seen this show?
+tl: Napanood/1 ; mo/0 ; na/4 ; ba ang palabas/3 ; na ito?/2
+= 370 Let's play cards.
+tl: Mag-baraha/1 ; tayo/0 ; tara/2
+= 371 Do you want to play a game?
+tl: Gusto/1 ; mo/0 ; bang/1 ; maglaro/2 ; ng game?/3
+= 372 I'm not very good at this.
+tl: Hindi/1 ; ako/0 ; masyadong/1 ; magaling/2 ; dito/3
+= 373 You're really good at that.
+tl: Ang galing/1,2 ; mo/0
+= 374 Do you play any sports?
+tl: Naglalaro/1,2 ; ka/0 ; ba ng/1 ; sports?/3
+= 375 Do you want to go swimming?
+tl: Gusto/1 ; mo/0 ; bang/1 ; lumangoy?/2,3
+= 376 Is the water cold?
+tl: Malamig/3 ; ba/0 ; ang tubig?/1,2
+= 377 I forgot to bring my swimsuit.
+tl: Nakalimutan/1 ; kong/0 ; dalhin/2 ; ang swimsuit ko/3
+= 378 Be careful, the water is deep.
+tl: Ingat/0 ; malalim/3 ; ang tubig/1
+= 379 Let's go to the beach.
+tl: Tara/3 ; sa beach/2 ; tayo/0
+= 380 Put on sunscreen.
+tl: Maglagay/0 ; ng sunscreen/1
+= 381 Can you swim?
+tl: Marunong/1 ; ka/0 ; bang/1 ; lumangoy?/2
+= 382 The water is warm.
+tl: Maligamgam/3 ; ang tubig/1
+= 383 I like to swim.
+tl: Mahilig/1 ; akong/0 ; lumangoy/2
+= 384 I swim every morning.
+tl: Lumalangoy/2 ; ako/0 ; tuwing umaga/1
+= 385 The pool is too crowded.
+tl: Masyadong/2 ; maraming tao/3 ; sa pool/1
+= 386 Let's go for a swim.
+tl: Langoy/2 ; tayo/0 ; tara/3
+= 387 I go running every day.
+tl: Tumatakbo/2 ; ako/0 ; araw-araw/1
+= 388 Let's go for a run.
+tl: Takbo/1 ; tayo/0 ; tara/2
+= 389 How far did you run?
+tl: Gaano/2 ; kalayo/2 ; ang tinakbo/1 ; mo?/0
+= 390 I'm training for a marathon.
+tl: Nag-eensayo/1 ; ako/0 ; para sa marathon/2
+= 391 My legs are sore.
+tl: Masakit/3 ; ang binti/1 ; ko/0
+= 392 I need to drink some water.
+tl: Kailangan/1 ; kong/0 ; uminom/2 ; ng/3 ; tubig/4
+= 393 Do you want to go biking?
+tl: Gusto/1 ; mo/0 ; bang/1 ; mag-bike?/2,3
+= 394 I ride my bike to work.
+tl: Nagba-bike/1 ; ako/0 ; papunta sa trabaho/2
+= 395 Wear your helmet.
+tl: Isuot/0 ; mo/1 ; ang helmet/2
+= 396 My bike has a flat tire.
+tl: Flat/3 ; ang gulong/3 ; ng bike/1 ; ko/0
+= 397 Let's go for a walk.
+tl: Maglakad-lakad/1 ; tayo/0 ; tara/2
+= 398 Let's go hiking this weekend.
+tl: Mag-hike/1 ; tayo/2 ; ngayong weekend/0
+= 399 How much is this?
+tl: Magkano/1 ; ito?/0

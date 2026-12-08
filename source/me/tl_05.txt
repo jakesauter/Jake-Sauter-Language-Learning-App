@@ -1,0 +1,200 @@
+= 500 Business, trade
+tl: Kalakalan/0,1
+= 501 Brothers
+tl: Magkakapatid/1,0
+= 502 Pea shoots
+tl: Talbos/1 ; ng gisantes/0
+= 503 Big bun (dai bao)
+tl: Malaking/0 ; siopao/1
+= 504 White rice
+tl: Puting/0 ; kanin/1
+= 505 Chicken
+tl: Manok/0
+= 506 Steak
+tl: Bistek/0,1
+= 507 Lobster
+tl: Ulang/0,1
+= 508 Fish
+tl: Isda/0
+= 509 Shrimp
+tl: Hipon/0
+= 510 Crab
+tl: Alimango/0
+= 511 Pork
+tl: Baboy/0,1
+= 512 Beef
+tl: Baka/0,1
+= 513 Lamb
+tl: Tupa/0,1
+= 514 Duck
+tl: Pato/0
+= 515 Egg
+tl: Itlog/0,1
+= 516 Tofu
+tl: Tokwa/0,1
+= 517 Bok choy
+tl: Pechay/0,1
+= 518 Choy sum
+tl: Choy sum/0,1
+= 519 Chinese broccoli
+tl: Kailan/0,1
+= 520 Bean sprouts
+tl: Togue/0,1
+= 521 Rice porridge (congee)
+tl: Lugaw/0
+= 522 Soup
+tl: Sabaw/0
+= 523 Dumplings
+tl: Dumplings/0
+= 524 Wonton noodles
+tl: Mami/1 ; na may wonton/0
+= 525 Barbecued pork (char siu)
+tl: Asado/0,1
+= 526 Roast pork (crispy skin)
+tl: Lechon/0,1 ; kawali/1
+= 527 Shrimp dumplings (har gow)
+tl: Dumpling/1 ; na hipon/0
+= 528 Siu mai
+tl: Siomai/0,1
+= 529 Rice noodle rolls (cheung fun)
+tl: Rice noodle roll/0,1
+= 530 Rice noodles (mai fun)
+tl: Bihon/0,1
+= 531 Fried rice
+tl: Sinangag/0,1
+= 532 Chow mein
+tl: Pansit/1 ; guisado/0
+= 533 Chicken wings
+tl: Pakpak/1 ; ng manok/0
+= 534 Egg tart
+tl: Egg pie/0,1
+= 535 Bread
+tl: Tinapay/0,1
+= 536 Milk
+tl: Gatas/0,1
+= 537 Tea
+tl: Tsaa/0
+= 538 Orange
+tl: Dalandan/0
+= 539 Apple
+tl: Mansanas/0
+= 540 Banana
+tl: Saging/0
+= 541 Watermelon
+tl: Pakwan/0,1
+= 542 Sweet potato
+tl: Kamote/0,1
+= 543 Potato
+tl: Patatas/0,1
+= 544 Corn
+tl: Mais/0,1
+= 545 Soy sauce
+tl: Toyo/0,1
+= 546 Ginger
+tl: Luya/0
+= 547 Green onion
+tl: Dahon ng sibuyas/0
+= 548 Garlic
+tl: Bawang/0,1
+= 549 Nagging, going on and on
+tl: Bunganga/0
+= 550 Nag, nag, nag (on and on)
+tl: Dakdak nang dakdak/0
+= 551 Grumbling back (yi yi o o)
+tl: Reklamo nang reklamo/0
+= 552 Stop whining!
+tl: Tumigil/0 ; ka/- ; sa pagrereklamo!/1
+= 553 Stop nagging!
+tl: Tama na/0 ; ang sobrang/1 ; bunganga!/2
+= 554 I tell you, but you don't listen
+tl: Sinasabihan/0,1 ; ka na/2 ; pero/3 ; hindi/4 ; ka nakikinig/5
+= 555 You listen, but you don't understand
+tl: Nakikinig/0,1 ; ka/2 ; pero/3 ; hindi/4 ; mo naiintindihan/5
+= 556 You understand, but you don't do it
+tl: Naiintindihan/0,1 ; mo/2 ; pero/3 ; hindi/4 ; mo ginagawa/5
+= 557 You do it, but you do it wrong
+tl: Ginagawa/0 ; mo/- ; pero/1 ; mali/2
+= 558 It's wrong, and you won't admit it
+tl: Mali/0 ; na/1 ; ayaw/4 ; mo pang/2,3 ; aminin/5
+= 559 One bowl of congee, please
+tl: Isang/0 ; mangkok/1 ; na lugaw/2 ; nga/3 ; po/4
+= 560 What?
+tl: Ano?/0
+= 561 OK, sure (can do)
+tl: Sige/0
+= 562 Red
+tl: Pula/0,1
+= 563 Orange
+tl: Kahel/0,1
+= 564 Yellow
+tl: Dilaw/0,1
+= 565 Green
+tl: Berde/0,1
+= 566 Blue
+tl: Asul/0,1
+= 567 Purple
+tl: Lila/0,1
+= 568 Pink
+tl: Rosas/0,1
+= 569 Brown
+tl: Kayumanggi/0,1
+= 570 Black
+tl: Itim/0,1
+= 571 White
+tl: Puti/0,1
+= 572 Grey
+tl: Abo/0,1
+= 573 Excuse me, can I ask you a question?
+tl: Excuse me/0 ; pwede/1 ; po bang/- ; magtanong/2 ; sa inyo/3 ; ng isang/4 ; bagay?/5
+= 574 Do you sell American ginseng?
+tl: May/0 ; tinda/2 ; ba kayong/0 ; American ginseng?/1
+= 575 Yes. Which kind do you want?
+tl: Meron/0 ; Anong/3 ; klase/4 ; ang gusto/2 ; ninyo?/1
+= 576 How much is this?
+tl: Magkano/1 ; ito?/0
+= 577 A hundred dollars a pound.
+tl: Isandaang/0 ; dolyar/1 ; ang isang/2 ; libra/3
+= 578 Do you have a cheaper one?
+tl: May/0 ; mas/2 ; mura/1 ; ba kayo?/0,3
+= 579 How do you take it?
+tl: Paano/1 ; ito/0 ; iniinom?/2
+= 580 Slice it, boil it in water and drink it.
+tl: Hiwain/0 ; pakuluan/1 ; sa tubig/2 ; at inumin/3
+= 581 I'll take half a pound, please.
+tl: Kalahating/2 ; libra/3 ; nga/4 ; ang kukunin/1 ; ko/0
+= 582 Can you slice it for me?
+tl: Pwede/0 ; po bang/- ; pakihiwa/1,3 ; para sa akin?/2
+= 583 Do you take cards?
+tl: Tumatanggap/0 ; ba kayo/0 ; ng card?/1
+= 584 Handsome!
+tl: Pogi!/0
+= 585 Just tell me what you want to eat.
+tl: Sabihin/5 ; mo/4 ; lang/7 ; sa akin/6 ; ano/3 ; ang gusto/1 ; mong/0 ; kainin/2
+= 586 I'm just taking a look.
+tl: Titingin/0 ; muna/1 ; ako/-
+= 587 How much for the spinach?
+tl: Magkano/1 ; ang spinach?/0
+= 588 Baby spinach is twenty dollars.
+tl: Bente/2 ; dolyar/3 ; ang baby/1 ; spinach/0
+= 589 I only have an Octopus card.
+tl: Octopus card/3 ; lang/1 ; ang meron/2 ; ako/0
+= 590 Pay me next time you pass by.
+tl: Sa susunod/0 ; na dumaan/1 ; ka/- ; saka/2 ; mo ako/4 ; bayaran/3
+= 591 Huh? Next time?
+tl: Ha?/0 ; Sa susunod?/1 ; magbabayad?/2
+= 592 I'll have a look around first.
+tl: Titingin-tingin/2 ; ulit/1 ; muna ako/0
+= 593 Thanks a lot.
+tl: Maraming salamat/0
+= 594 Hey handsome, got cash now?
+tl: Pogi/0 ; may/1 ; pera/2 ; ka na?/1
+= 595 I got cash from the ATM.
+tl: Nag-withdraw/1,2 ; na ako/0 ; ng pera/3
+= 596 Is it baby spinach you want?
+tl: Baby spinach/1 ; ba/0 ; ang gusto mo?/0
+= 597 Do you have tomatoes?
+tl: May/0 ; kamatis/1 ; ba kayo?/0
+= 598 Tomatoes? I've got those too.
+tl: Kamatis?/0 ; Meron/3 ; din/2 ; ako/1
+= 599 Do you know how to pick tomatoes?
+tl: Marunong/1 ; ka/0 ; bang/1 ; pumili/2 ; ng kamatis?/3

@@ -1,0 +1,200 @@
+= 800 Look at all this sweat!
+tl: Tingnan/0 ; mo/- ; ang daming/1 ; pawis!/2
+= 801 Can you tell the difference?
+tl: Alam/1,2 ; ba ninyo/0 ; ang pagkakaiba?/1
+= 802 Bro, have you eaten yet?
+tl: Pre/0 ; kumain/1,2 ; ka na/4 ; ba?/3
+= 803 Bro, found a sugar mommy yet?
+tl: Pre/0 ; may sugar mommy/1,2,3 ; ka na/4 ; ba?/4
+= 804 So be careful, everyone.
+tl: Kaya/0 ; mag-ingat/2,3 ; kayong lahat/1
+= 805 Or you might just become a soft rice king!
+tl: Baka/0 ; maging/1 ; hari/3 ; ka ng sugar mommy!/2
+= 806 What is that?
+tl: Ano/2 ; iyon?/0
+= 807 Let's go over and take a look.
+tl: Puntahan/1 ; natin/0 ; at tingnan/2
+= 808 My shoes are wet.
+tl: Basa/2 ; na/3 ; ang sapatos/1 ; ko/0
+= 809 There's a ladder here.
+tl: May/1 ; hagdan/3 ; dito/0
+= 810 Let's climb up.
+tl: Umakyat/1 ; tayo/0
+= 811 We need to jump across.
+tl: Kailangan/1 ; nating/0 ; tumalon/2
+= 812 I don't want to fall down.
+tl: Ayaw/1 ; kong/0 ; mahulog/2
+= 813 It's so dark! The light is broken.
+tl: Ang/0 ; dilim!/1 ; Sira/3 ; ang ilaw/2
+= 814 I can't see anything at all.
+tl: Wala/1,2 ; akong/0 ; makita/3
+= 815 Now I can see!
+tl: Ngayon/0 ; nakikita/2,3 ; ko na!/1
+= 816 But I can't see clearly.
+tl: Pero/0 ; hindi/2 ; ko/1 ; makita nang malinaw/2
+= 817 I caught a cold.
+tl: Nagkasipon/1 ; ako/0
+= 818 I'm the head chef.
+tl: Ako/0 ; ang/1 ; head chef/2
+= 819 Let's make soup.
+tl: Magluto/1 ; tayo/0 ; ng sabaw/2
+= 820 How much water?
+tl: Gaano/0 ; karaming/0 ; tubig?/1
+= 821 One and a half liters of water.
+tl: Isa't kalahating/0 ; litro/1 ; ng tubig/2
+= 822 The pork bones are already blanched.
+tl: Napakuluan/1 ; na/2 ; ang buto ng baboy/0
+= 823 Put in the mushrooms.
+tl: Ilagay/0 ; ang kabute/1
+= 824 Goji berries and red dates.
+tl: Goji berries/0 ; at/1 ; red dates/2
+= 825 And carrots too.
+tl: May/0 ; carrots/1 ; din/0
+= 826 This is called ginger.
+tl: Ito/0 ; ay tinatawag na/1 ; luya/2
+= 827 This soup cured my cold.
+tl: Ang sabaw/1 ; na ito/0 ; ang nagpagaling/2 ; sa sipon/4 ; ko/3
+= 828 I'm ironing three shirts.
+tl: Namamalantsa/1 ; ako/0 ; ng tatlong/2 ; damit/3
+= 829 I need to iron my clothes.
+tl: Kailangan/1 ; kong/0 ; mamalantsa ng damit/2
+= 830 It's not "pain"!
+tl: Hindi/0 ; "sakit"!/1
+= 831 "Three" and "clothes" sound the same.
+tl: Pareho/4 ; ang bigkas/3 ; ng "tatlo"/0 ; at/1 ; "damit"/2
+= 832 I'm not making soup!
+tl: Hindi/1 ; ako/0 ; nagluluto/2 ; ng sabaw!/3
+= 833 This hurts my heart.
+tl: Ang sakit/1,2 ; sa puso/2 ; ko/0
+= 834 Beef noodles.
+tl: Beef/0 ; mami/1
+= 835 Is it spicy?
+tl: Maanghang/1 ; ba?/0
+= 836 A little spicy.
+tl: Medyo/0 ; maanghang/1
+= 837 Delicious!
+tl: Masarap!/0,1
+= 838 These are chopsticks.
+tl: Ito/0 ; ay/1 ; chopsticks/2
+= 839 This is seaweed.
+tl: Ito/0 ; ay/1 ; damong-dagat/2
+= 840 Well done, but that's not what I mean.
+tl: Magaling/0 ; pero/1 ; hindi iyon/3 ; ang ibig kong sabihin/2
+= 841 You're so clever!
+tl: Ang/1 ; talino/2 ; mo!/0
+= 842 This is cucumber.
+tl: Ito/0 ; ay/1 ; pipino/2
+= 843 What's a wonton again?
+tl: Ano/1 ; nga ulit/1 ; ang wonton?/0
+= 844 It's like a dumpling.
+tl: Parang/0 ; dumpling/1
+= 845 Iced lemon tea.
+tl: Iced/0 ; lemon tea/1
+= 846 All you drink is water.
+tl: Tubig/3 ; lang/1 ; ang iniinom/2 ; mo/0
+= 847 Because I'm very healthy.
+tl: Kasi/0 ; sobrang/2 ; healthy/3 ; ako/1
+= 848 Let's eat!
+tl: Kain/0,1 ; na tayo!/2
+= 849 Apples or grapes?
+tl: Mansanas/0 ; o/1 ; ubas?/2
+= 850 A phone or a computer?
+tl: Phone/0 ; o/1 ; computer?/2
+= 851 Blue or purple?
+tl: Asul/0 ; o/1 ; lila?/2
+= 852 Do you want it or not?
+tl: Gusto/0 ; mo/- ; o/1 ; ayaw?/2
+= 853 Do you like it or not?
+tl: Gusto/0 ; mo/- ; o/1 ; hindi?/2
+= 854 Coffee or tea?
+tl: Kape/0 ; o/1 ; tsaa?/2
+= 855 Do you want coffee or tea?
+tl: Gusto/1 ; mo/0 ; ba ng kape/2 ; o/3 ; tsaa?/4
+= 856 Coffee or tea, either is fine.
+tl: Kape/0 ; o/1 ; tsaa/2 ; kahit alin/3 ; okay lang/4
+= 857 I can swim.
+tl: Marunong/1 ; akong/0 ; lumangoy/2
+= 858 I can't swim today.
+tl: Hindi/2 ; ako/0 ; makakalangoy/3 ; ngayon/1
+= 859 Can I swim here?
+tl: Pwede/0 ; ba/0 ; akong/1 ; lumangoy/2 ; dito?/3
+= 860 I can speak Chinese.
+tl: Marunong/1 ; akong/0 ; magsalita/2 ; ng Chinese/3
+= 861 I can't drive.
+tl: Hindi/1 ; ako/0 ; marunong/1 ; magmaneho/2
+= 862 Yes, you can.
+tl: Oo/0 ; pwede/0
+= 863 I get up.
+tl: Bumabangon/1 ; ako/0
+= 864 I brush my teeth.
+tl: Nagsisipilyo/1,2 ; ako/0
+= 865 I wash my face.
+tl: Naghihilamos/1,2 ; ako/0
+= 866 I brush my hair.
+tl: Nagsusuklay/1,2 ; ako/0
+= 867 I eat breakfast.
+tl: Nag-aalmusal/1,2 ; ako/0
+= 868 I go to school.
+tl: Pumapasok/1 ; ako/0 ; sa paaralan/2
+= 869 I come back home.
+tl: Umuuwi/1,2 ; ako/0
+= 870 I take a bath.
+tl: Naliligo/1 ; ako/0
+= 871 I have dinner.
+tl: Naghahapunan/1,2 ; ako/0
+= 872 I go to bed.
+tl: Natutulog/1 ; ako/0
+= 873 How do you say this in Cantonese?
+tl: Paano/0 ; sabihin/0 ; ito/1 ; sa Cantonese?/2
+= 874 Pressure cooker.
+tl: Pressure/0 ; cooker/1
+= 875 Pressure-cook this.
+tl: I-pressure cook/0 ; ito/1
+= 876 How long?
+tl: Gaano/1 ; katagal?/0,1
+= 877 Half an hour.
+tl: Kalahating/0 ; oras/1
+= 878 I'm hungry.
+tl: Gutom/1 ; ako/0
+= 879 Say it again.
+tl: Sabihin/1 ; mo/- ; ulit/0,2
+= 880 Yes, good!
+tl: Oo/0 ; galing!/1
+= 881 That means I'm hungry.
+tl: Ibig sabihin/0 ; gutom/2 ; ako/1
+= 882 But I'm not!
+tl: Pero/0 ; hindi/2 ; naman ako!/1
+= 883 I just had breakfast.
+tl: Kakatapos/1,2 ; ko lang/0,1 ; mag-almusal/3
+= 884 This week I'll cook lunch and dinner.
+tl: Ngayong linggo/1 ; magluluto/2,3 ; ako/0 ; ng tanghalian/4 ; at/5 ; hapunan/6
+= 885 For lunch, I'll cook ground turkey, green beans and sweet potatoes.
+tl: Sa tanghalian/0 ; magluluto/2 ; ako/1 ; ng giniling na turkey/3 ; green beans/4 ; at/5 ; kamote/6
+= 886 For dinner, I'll make easy bibimbap.
+tl: Sa hapunan/0 ; gagawa/2 ; ako/1 ; ng madaling/3 ; bibimbap/4
+= 887 It has ground beef, carrots and spinach.
+tl: May/0 ; giniling na baka/1 ; carrots/2 ; at/3 ; spinach/4
+= 888 We bought a yellow watermelon.
+tl: Bumili/1 ; kami/0 ; ng dilaw/2 ; na pakwan/3
+= 889 We wanted to try this.
+tl: Gusto/1 ; naming/0 ; subukan/2 ; ito/3
+= 890 But it didn't taste like anything.
+tl: Pero/0 ; wala/2 ; itong/1 ; masyadong/3 ; lasa/4
+= 891 This week I'll cook turkey chili.
+tl: Magluluto/1,2 ; ako/0 ; ng turkey/3 ; chili/4
+= 892 It has tomato sauce, kidney beans, chicken broth and onions.
+tl: May/0 ; tomato sauce/1 ; kidney beans/2 ; sabaw ng manok/3 ; at/4 ; sibuyas/5
+= 893 For snacks, I'll eat carrots and brownies.
+tl: Sa meryenda/1 ; kakain/2 ; ako/0 ; ng carrots/3 ; at/4 ; brownies/5
+= 894 Lots of brownies!
+tl: Maraming/0 ; brownies!/1
+= 895 This is rose cherry tea.
+tl: Ito/0 ; ay/1 ; rose/2 ; cherry/3 ; tea/4
+= 896 I bought a very expensive bag of fruit tea.
+tl: Bumili/1 ; ako/0 ; ng isang supot/2 ; ng sobrang mahal/3 ; na fruit tea/4
+= 897 So expensive!
+tl: Ang/1 ; mahal!/0
+= 898 Add some rock sugar.
+tl: Lagyan/0 ; ng kaunting/1 ; rock sugar/2
+= 899 I added too much.
+tl: Napasobra/2 ; ang lagay/1 ; ko/0

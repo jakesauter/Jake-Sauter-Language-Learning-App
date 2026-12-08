@@ -1,0 +1,200 @@
+= 100 You look great.
+tl: Ang ganda/2 ; ng itsura/1 ; mo/0
+= 101 You haven't changed at all.
+tl: Hindi/1 ; ka/0 ; nagbago/2 ; kahit kaunti/1
+= 102 Have you lost weight?
+tl: Pumayat/1 ; ka/0 ; ba?/2
+= 103 I like your haircut.
+tl: Ang ganda/2,3 ; ng buhok/1 ; mo/0
+= 104 That shirt looks nice on you.
+tl: Bagay/3 ; sa iyo/0 ; ang suot/1 ; mong damit/2
+= 105 What is your name?
+tl: Ano/2 ; ang pangalan/3 ; mo?/0
+= 106 How old is he?
+tl: Ilang taon/1,2 ; na siya?/0
+= 107 How is everyone doing?
+tl: Kumusta/1 ; ang lahat?/0
+= 108 How is your mom?
+tl: Kumusta/2 ; ang nanay/1 ; mo?/0
+= 109 Say hi to your parents for me.
+tl: Ikumusta/1 ; mo ako/0 ; sa mga magulang/3 ; mo/2
+= 110 When is your birthday?
+tl: Kailan/1 ; ang birthday/2 ; mo?/0
+= 111 How old are your kids now?
+tl: Ilang taon/3 ; na/2 ; ang mga anak/1 ; mo?/0
+= 112 Your kids are so cute.
+tl: Ang cute/2,3 ; ng mga anak/1 ; mo/0
+= 113 They have grown so much.
+tl: Ang laki/1,2 ; na nila/0
+= 114 Does your brother still live nearby?
+tl: Malapit/4 ; pa/2 ; rin ba nakatira/3 ; ang kuya/1 ; mo?/0
+= 115 Are you married?
+tl: Kasal/1 ; ka/0 ; na ba?/2
+= 116 How did you two meet?
+tl: Paano/1 ; kayo/0 ; nagkakilala?/2
+= 117 We've been together for two years.
+tl: Dalawang taon/2 ; na kaming/0 ; magkasama/1
+= 118 Where did you grow up?
+tl: Saan/1 ; ka/0 ; lumaki?/2
+= 119 Where are you from?
+tl: Taga-saan/1,2,3 ; ka?/0
+= 120 How long have you lived here?
+tl: Gaano katagal/3 ; ka/0 ; nang nakatira/2 ; dito?/1
+= 121 Do you have any brothers or sisters?
+tl: May/1 ; kapatid/2 ; ka/0 ; ba?/1
+= 122 How many people are in your family?
+tl: Ilan/3 ; kayo/4 ; sa pamilya/1 ; ninyo?/0
+= 123 Please sit down.
+tl: Upo/1 ; po kayo/0
+= 124 Make yourself at home.
+tl: Feel at home/0,2 ; ka/1 ; lang/3
+= 125 Your home is beautiful.
+tl: Ang ganda/2,3 ; ng bahay/1 ; mo/0
+= 126 Happy birthday!
+tl: Maligayang/1 ; kaarawan!/0
+= 127 Happy New Year!
+tl: Manigong/1 ; Bagong Taon!/0
+= 128 I miss you all.
+tl: Miss/2 ; ko na/0,1 ; kayong lahat/3
+= 129 Thank you for the gift.
+tl: Salamat/0 ; sa regalo/2 ; mo/1
+= 130 Sorry, I'm late.
+tl: Pasensya/0 ; na/- ; late/2 ; ako/1
+= 131 Have you eaten yet?
+tl: Kumain/1 ; ka/0 ; na/3 ; ba?/2
+= 132 This is really delicious!
+tl: Ang sarap/1,2 ; nito!/0
+= 133 I'm full, thank you.
+tl: Busog/2 ; na/1 ; ako/0 ; salamat/3
+= 134 Please pass me the soy sauce.
+tl: Pakiabot/0,1 ; sa akin/2 ; ang toyo/3
+= 135 Everyone, let's eat!
+tl: Tara/1 ; kain/2 ; tayo/0
+= 136 Would you like more tea?
+tl: Gusto/0 ; mo pa/1 ; ng tsaa?/2
+= 137 Are you hungry?
+tl: Gutom/1 ; ka/0 ; ba?/1
+= 138 What would you like to eat?
+tl: Ano/3 ; ang gusto/1 ; mong/0 ; kainin?/2
+= 139 Do you like spicy food?
+tl: Mahilig/1 ; ka/0 ; ba/1 ; sa maanghang?/2,3
+= 140 I can't eat spicy food.
+tl: Hindi/1 ; ako/0 ; kumakain/1 ; ng maanghang/2
+= 141 Can I have some more rice?
+tl: Pwede/0 ; padagdag/1 ; pa ng kaunting/2 ; kanin?/3
+= 142 Let me wash the dishes.
+tl: Ako/1 ; na/0 ; ang maghuhugas/2 ; ng pinggan/3
+= 143 Who cooked this?
+tl: Sino/2 ; ang nagluto/3 ; nito?/0
+= 144 This soup is very good.
+tl: Ang sarap/2,3 ; ng sabaw/1 ; na ito/0
+= 145 Can you teach me how to make this?
+tl: Pwede/1 ; mo/0 ; ba akong/3 ; turuan/2 ; kung paano/4 ; gawin/5 ; ito?/6
+= 146 Let's go out for dim sum.
+tl: Tara/3 ; mag-dim sum/2 ; tayo/0 ; sa labas/1
+= 147 I'll pay the bill.
+tl: Ako/1 ; na/0 ; ang magbabayad/2
+= 148 Dinner is ready!
+tl: Handa/0 ; na/2 ; ang hapunan!/1
+= 149 Come eat!
+tl: Halika/0 ; kain/1 ; na!/2
+= 150 Wash your hands before eating.
+tl: Maghugas/2 ; ka muna/3 ; ng kamay/2 ; bago/1 ; kumain/0
+= 151 Grab some chopsticks.
+tl: Kumuha/0 ; ka ng/1 ; chopsticks/2
+= 152 Pass me a bowl, please.
+tl: Pakiabot/0,1 ; ng/2 ; isang mangkok/3 ; sa akin/4
+= 153 Eat more vegetables.
+tl: Kumain/0 ; ka pa/1 ; ng gulay/2
+= 154 Try some of this.
+tl: Tikman/0 ; mo/- ; ito/2 ; kahit kaunti/1
+= 155 Is there any more soup?
+tl: May/1 ; sabaw/2 ; pa/0 ; ba?/1
+= 156 I'm still hungry.
+tl: Gutom/2 ; pa/1 ; ako/0
+= 157 I've had enough, thank you.
+tl: Tama na/1 ; ako/0 ; salamat/2
+= 158 This is too salty.
+tl: Masyadong/1 ; maalat/2 ; ito/0
+= 159 It's a little bland.
+tl: Medyo/0 ; matabang/1
+= 160 This is so fresh.
+tl: Ang sariwa/1,2 ; nito/0
+= 161 Is this spicy?
+tl: Maanghang/1 ; ba/1 ; ito?/0
+= 162 What's in this dish?
+tl: Ano/3 ; ang laman/2 ; ng ulam/1 ; na ito?/0
+= 163 I've never tried this before.
+tl: Hindi/1 ; ko pa/0 ; natitikman/2 ; ito/3
+= 164 I love your cooking.
+tl: Ang sarap/2,3 ; mong/0 ; magluto/1
+= 165 Who wants the last piece?
+tl: Sino/0 ; ang may gusto/1 ; ng huling/2 ; piraso?/3
+= 166 Save some for later.
+tl: Magtabi/0 ; ka ng/- ; kaunti/1 ; para mamaya/2,3
+= 167 Put the leftovers in the fridge.
+tl: Ilagay/0,2 ; ang tira/1 ; sa ref/3
+= 168 Let's order takeout tonight.
+tl: Mag-order/1 ; tayo/3 ; ng takeout/2 ; mamayang gabi/0
+= 169 What do you want for dinner?
+tl: Ano/3 ; ang gusto/2 ; mo/0 ; sa hapunan?/1
+= 170 Let's eat out tonight.
+tl: Kumain/2 ; tayo/3 ; sa labas/1 ; mamayang gabi/0
+= 171 I'll make breakfast.
+tl: Ako/1 ; na/0 ; ang gagawa/2 ; ng almusal/3
+= 172 Do you want some coffee?
+tl: Gusto/1 ; mo/0 ; ng kape?/2,3
+= 173 I'm going to make some tea.
+tl: Magtitimpla/1,2 ; ako/0 ; ng tsaa/3
+= 174 Do you want hot or cold water?
+tl: Gusto/1 ; mo/0 ; ba/- ; ng mainit/2 ; o/3 ; malamig na tubig?/4
+= 175 Cheers!
+tl: Tagay!/0
+= 176 Let's go grocery shopping.
+tl: Tara/3 ; mamalengke/2 ; tayo/0
+= 177 We're out of rice.
+tl: Ubos/0 ; na/- ; ang bigas/1
+= 178 The food is getting cold.
+tl: Lumalamig/1 ; na/2 ; ang pagkain/0
+= 179 Can you heat this up?
+tl: Pwede/0 ; mo bang/- ; initin/1 ; ito?/2
+= 180 Be careful, it's hot.
+tl: Ingat/0 ; mainit/2 ; ito/1
+= 181 Do you want rice or noodles?
+tl: Gusto/1 ; mo/0 ; ba ng kanin/2 ; o/3 ; pansit?/4
+= 182 I don't eat pork.
+tl: Hindi/1 ; ako/0 ; kumakain/2 ; ng baboy/3
+= 183 I'm allergic to peanuts.
+tl: Allergic/3 ; ako/0 ; sa/1 ; mani/2
+= 184 I'm full, I can't eat any more.
+tl: Busog/0 ; na ako/0 ; hindi na/2 ; kaya/1
+= 185 Who wants dessert?
+tl: Sino/0 ; ang gusto/1 ; ng panghimagas?/2
+= 186 This fruit is very sweet.
+tl: Ang tamis/2,3 ; ng prutas/1 ; na ito/0
+= 187 Let's eat dumplings.
+tl: Kain/1 ; tayo/0 ; ng dumplings/2 ; tara/3
+= 188 How do you make this sauce?
+tl: Paano/2 ; gawin/3 ; ang sarsa/1 ; na ito?/0
+= 189 Can I have the recipe?
+tl: Pwede/0 ; ko bang/2 ; makuha/1 ; ang recipe?/3
+= 190 It smells so good.
+tl: Ang bango!/0,1
+= 191 Let's set the table.
+tl: Ayusin/1 ; natin/0 ; ang mesa/2 ; tara/3
+= 192 Sit next to me.
+tl: Umupo/0 ; ka/- ; sa tabi/1 ; ko/2
+= 193 Is this seat taken?
+tl: May/2 ; nakaupo/3 ; ba/2 ; dito?/0,1
+= 194 I'm so full I can't move.
+tl: Sobrang busog/1 ; ko/0 ; hindi na ako makagalaw/2
+= 195 Let's go for a walk after dinner.
+tl: Maglakad-lakad/2 ; tayo/3 ; pagkatapos kumain/0
+= 196 I miss home cooking.
+tl: Miss/1 ; ko na/0 ; ang lutong bahay/2,3
+= 197 Mom's cooking is the best.
+tl: Pinakamasarap/3,4 ; ang luto/1,2 ; ni Nanay/0
+= 198 Don't worry about it.
+tl: Huwag/0 ; kang mag-alala/1
+= 199 It's no problem.
+tl: Walang/0 ; problema/1

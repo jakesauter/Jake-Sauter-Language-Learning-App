@@ -1,0 +1,200 @@
+= 600 If you don't, I'll pick them for you.
+tl: Kung hindi/1 ; ka/0 ; marunong/1 ; ako/2 ; na/- ; ang pipili/5 ; para sa iyo/3,4
+= 601 You asked me to pick, so they'll be good!
+tl: Ako/2 ; ang pinapili/3 ; mo/0,1 ; kaya/4 ; maganda yan!/5
+= 602 Has this stall been here a long time?
+tl: Matagal/2 ; na/- ; ba ang pwesto/1 ; dito?/0
+= 603 Oh, decades!
+tl: Ay/- ; ilang dekada/0,1 ; na!/-
+= 604 Thirty dollars is fine.
+tl: Trenta/0 ; dolyar/1 ; okay na/2
+= 605 Do you want some scallions?
+tl: Gusto/0 ; mo/- ; ng dahon ng sibuyas?/1
+= 606 Are the scallions free?
+tl: Libre/2 ; ba/1 ; ang dahon ng sibuyas?/0
+= 607 If you like it, come back for more!
+tl: Kung/3 ; nasarapan/1,2 ; ka/0 ; balik/5 ; ka ulit!/4
+= 608 Thank you, thank you!
+tl: Salamat/0 ; salamat!/1
+= 609 Have you eaten yet?
+tl: Kumain/1 ; ka/0 ; na/3 ; ba?/2
+= 610 I've eaten!
+tl: Kumain/0 ; na!/0
+= 611 Are you home yet?
+tl: Nakauwi/0,1 ; ka/- ; na?/2
+= 612 I'm home!
+tl: Nandito/0 ; na!/0
+= 613 Have you paid the bill?
+tl: Nabayaran/0 ; mo/- ; na/2 ; ang bill?/1
+= 614 I've paid!
+tl: Bayad/0 ; na!/0
+= 615 Got it?
+tl: Gets/0 ; mo?/1
+= 616 Mouth
+tl: Bibig/0
+= 617 To eat
+tl: Kumain/0
+= 618 To taste
+tl: Tumikim/0
+= 619 He has good character.
+tl: Mabuti/2 ; ang ugali/1 ; niya/0
+= 620 The sun
+tl: Araw/0
+= 621 New Year's Day
+tl: Bagong Taon/0
+= 622 Tomorrow
+tl: Bukas/0
+= 623 Eye
+tl: Mata/0
+= 624 Hand
+tl: Kamay/0
+= 625 To look
+tl: Tumingin/0
+= 626 So much seafood!
+tl: Ang daming/0 ; seafood!/1
+= 627 Hello, uncle, I want to buy some beef to stir-fry.
+tl: Hello/1 ; tito/0 ; gusto/3 ; kong/2 ; bumili/4 ; ng baka/5 ; pang-/6 ; gisa/7
+= 628 How much do you want?
+tl: Gaano/0 ; karami?/0
+= 629 Five hundred grams.
+tl: Limandaang/0 ; gramo/1
+= 630 Do you want it fatty?
+tl: Gusto/1 ; mo/0 ; ba ng may taba?/2
+= 631 This one, this one.
+tl: Ito/0 ; ito/1
+= 632 Thank you, thank you!
+tl: Salamat/0 ; salamat!/0
+= 633 I bought some beef.
+tl: Bumili/1 ; ako/0 ; ng baka/2
+= 634 This cost sixty dollars.
+tl: Ito/0 ; ay animnapung/1 ; dolyar/2
+= 635 I'm going to buy some vegetables.
+tl: Bibili/1,2 ; ako/0 ; ng gulay/2
+= 636 One watermelon.
+tl: Isang/0 ; pakwan/1
+= 637 Fifty-eight.
+tl: Singkuwenta'y otso/0
+= 638 Can I pay with Octopus?
+tl: Pwede/1 ; ba/1 ; ang Octopus?/0
+= 639 Yes, you can.
+tl: Pwede/0
+= 640 I'll bag it for you.
+tl: Isusupot/2 ; ko/0 ; para sa iyo/1
+= 641 Ah, how much is it?
+tl: Ah/- ; magkano?/0
+= 642 Ten dollars.
+tl: Sampung/0 ; dolyar/1
+= 643 I bought so much stuff.
+tl: Ang dami/2 ; kong/0 ; nabili/1,3
+= 644 It's so heavy!
+tl: Ang/0 ; bigat!/1
+= 645 Let's go to Yuen Long to eat.
+tl: Tara/0 ; sa Yuen Long/1 ; kain tayo/2
+= 646 Chicken wing tips
+tl: Dulo ng pakpak ng manok/0
+= 647 Finished eating
+tl: Tapos nang kumain/0
+= 648 Sweet potato
+tl: Kamote/0
+= 649 Cat
+tl: Pusa/0
+= 650 Camera
+tl: Kamera/0
+= 651 Bus
+tl: Bus/0
+= 652 Bubble tea
+tl: Milk tea/0
+= 653 Capsule toy
+tl: Laruang gachapon/0
+= 654 Sichuan fish with pickled greens
+tl: Isdang may atsarang gulay/0
+= 655 Pay the bill
+tl: Magbayad/0
+= 656 So full!
+tl: Ang/0 ; busog!/1
+= 657 Go home
+tl: Umuwi/0
+= 658 Mommy, your husband is calling!
+tl: Mommy/0 ; tumatawag/2 ; ang asawa mo!/1
+= 659 I'm busy right now, answer it for me.
+tl: Busy/2 ; ako/0 ; ngayon/1 ; ikaw/3 ; na ang/4 ; sumagot/5
+= 660 What should I say?
+tl: Ano/2 ; ang dapat/1 ; kong/0 ; sabihin?/3
+= 661 Just say it the way I always do.
+tl: Sabihin/5 ; mo/3 ; lang/4,6 ; kung paano/2 ; ko/0 ; lagi/1 ; sinasabi/2
+= 662 Where on earth have you been?!
+tl: Saan/2 ; ka/- ; ba nagpunta/1 ; ha?!/0
+= 663 What time is it now?!
+tl: Anong oras/1 ; na/0 ; ngayon?!/0
+= 664 Get back here right now!
+tl: Umuwi/2 ; ka/- ; na/1 ; ngayon din!/0
+= 665 Excuse me!
+tl: Excuse me!/0
+= 666 Handsome, what would you like?
+tl: Pogi/0 ; ano/2 ; ang gusto mo?/1
+= 667 Do you have any sugar?
+tl: May/0 ; asukal/1 ; ba kayo?/0
+= 668 Oh, soup!
+tl: Ah/0 ; sabaw!/1
+= 669 Borscht, Chinese soup or cream soup
+tl: Borscht/0 ; Chinese soup/1 ; o cream soup/2
+= 670 Sugar! Not soup!
+tl: Asukal!/0 ; Hindi/1 ; sabaw!/2
+= 671 So, is there any sugar?
+tl: So/0 ; may/1 ; asukal/2 ; ba?/1
+= 672 Thanks (for the help)!
+tl: Salamat!/0
+= 673 Thank you (for the gift)!
+tl: Salamat!/0
+= 674 No problem.
+tl: Walang/0 ; problema/1
+= 675 You're welcome.
+tl: Walang/0 ; anuman/1
+= 676 No need!
+tl: Hindi na kailangan!/0
+= 677 Don't mention it, it's nothing.
+tl: Wala/0 ; iyon/0
+= 678 Oh, stop it! (between friends)
+tl: Ano ka ba/0 ; ganyan/1 ; pa!/-
+= 679 I'm eating.
+tl: Kumakain/1,2 ; ako/0
+= 680 He's running.
+tl: Tumatakbo/1,2 ; siya/0
+= 681 They're sleeping.
+tl: Natutulog/1,2 ; sila/0
+= 682 She did it.
+tl: Ginawa/1,2 ; niya/0
+= 683 I'm going to have lunch.
+tl: Kakain/1,2 ; ako/0 ; ng tanghalian/3
+= 684 She's about to arrive.
+tl: Darating/1,2 ; na/1 ; siya/0
+= 685 I've had lunch.
+tl: Tapos/2 ; na akong/0 ; kumain/1 ; ng tanghalian/3
+= 686 I've watched the movie.
+tl: Napanood/1,2 ; ko/0 ; na/2 ; ang/3 ; pelikula/4
+= 687 I need to poop so bad!
+tl: Natatae/2 ; na/- ; talaga/1 ; ako!/0
+= 688 I need to pee.
+tl: Naiihi/1 ; ako/0
+= 689 I'll go to the bathroom first.
+tl: Mag-CR/1,2 ; muna/3 ; ako/0
+= 690 Where's the bathroom?
+tl: Saan/2 ; ang/1 ; CR?/0
+= 691 Can I use your bathroom?
+tl: Pwede/0 ; bang/0 ; makigamit/1,3 ; ng CR?/2
+= 692 There's no toilet paper!
+tl: Walang/0 ; tisyu!/1
+= 693 Remember to wash your hands!
+tl: Huwag/- ; kalimutang/0 ; maghugas ng kamay!/1
+= 694 Seriously?!
+tl: Grabe/0 ; naman?!/0
+= 695 Are you kidding me? That's so expensive!
+tl: Seryoso ka?/0 ; Ang/1 ; mahal!/2
+= 696 Really?
+tl: Talaga?/0
+= 697 You must be joking!
+tl: Nagbibiro/1 ; ka/0 ; siguro!/2
+= 698 That's ridiculous!
+tl: Ang/0 ; walang kwenta!/1
+= 699 You scared me to death!
+tl: Ginulat/0 ; mo/- ; ako!/1

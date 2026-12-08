@@ -1,0 +1,200 @@
+= 700 Our lives are destined to be full of ups and downs.
+tl: Ang buhay/1 ; natin/0 ; ay itinakdang/2 ; puno ng tagumpay at kabiguan/3
+= 701 We came crying; we must walk on smiling.
+tl: Umiiyak/0 ; tayong/- ; dumating/1 ; dapat/2 ; nakangiti/3 ; tayong lumakad/4
+= 702 Oh friends, let's always remember this together.
+tl: Mga kaibigan/0 ; sabay/2 ; nating/1 ; tandaan ito/3
+= 703 Our brotherhood will last a lifetime.
+tl: Ang aming/0 ; kapatiran/2 ; ay panghabambuhay/1,3
+= 704 I love you.
+tl: Mahal/1 ; kita/0,2
+= 705 May your grand plans come true!
+tl: Sana/- ; matupad/1 ; nang lubos/0 ; ang malalaking plano mo!/2
+= 706 Singing karaoke in the villa.
+tl: Nagka-karaoke/3 ; sa loob/0,2 ; ng villa/1
+= 707 There's a silver arowana in the pond.
+tl: May/2 ; silver arowana/3 ; sa loob/1 ; ng lawa/0
+= 708 Even Guan Gong nods: you've got real skill.
+tl: Pati si Guan Gong/0,1 ; tumatango/2 ; magaling ka talaga/3
+= 709 Good luck won't always be on your side.
+tl: Ang suwerte/0 ; ay hindi/1 ; laging/2 ; nasa iyo/3
+= 710 If you're going to play, play big.
+tl: Kung/0 ; maglalaro ka/0 ; dapat/1 ; malakihan/3 ; na/2
+= 711 I hug the cat.
+tl: Niyayakap/1 ; ko/0 ; ang pusa/2
+= 712 I kiss the cat.
+tl: Hinahalikan/1 ; ko/0 ; ang pusa/2
+= 713 I pet the cat.
+tl: Hinihimas/1 ; ko/0 ; ang pusa/2
+= 714 I pat the cat.
+tl: Tinatapik/1 ; ko/0 ; ang pusa/2
+= 715 I play with my cat.
+tl: Nakikipaglaro/1 ; ako/0 ; sa pusa ko/2
+= 716 I feed the cat.
+tl: Pinapakain/1 ; ko/0 ; ang pusa/2
+= 717 usually
+tl: karaniwan/0
+= 718 to study
+tl: mag-aral/0
+= 719 never
+tl: hindi kailanman/0
+= 720 actually
+tl: sa totoo lang/0
+= 721 often
+tl: madalas/0
+= 722 Where is it?
+tl: Nasaan/0,1 ; ito?/-
+= 723 I don't know.
+tl: Hindi/0 ; ko alam/1
+= 724 How do we get there?
+tl: Paano/0 ; pumunta/1 ; doon?/-
+= 725 I don't know the way.
+tl: Hindi/1 ; ko/0 ; alam ang daan/2
+= 726 What should we do?
+tl: Ano/0 ; ang gagawin natin?/1
+= 727 I'm lost.
+tl: Naligaw/1 ; ako/0
+= 728 want / don't want
+tl: gusto/0 ; ayaw/1
+= 729 good / not good
+tl: mabuti/0 ; hindi mabuti/1
+= 730 it is / it isn't
+tl: oo/0 ; hindi/1
+= 731 know / don't know
+tl: alam/0 ; hindi alam/1
+= 732 can / can't
+tl: kaya/0 ; hindi kaya/1
+= 733 Who did this?
+tl: Sino/0 ; ang gumawa nito?/1
+= 734 Did you do this?
+tl: Ikaw/1 ; ba ang gumawa/2 ; nito?/0
+= 735 Was it you who did this?
+tl: Ikaw/1 ; ba/0 ; ang gumawa nito?/2
+= 736 Don't do it again!
+tl: Huwag/0 ; mo nang/- ; uulitin!/1,2
+= 737 Don't pretend to be asleep!
+tl: Huwag/0 ; kang/- ; magtulog-tulugan!/1,2
+= 738 I
+tl: ako/0
+= 739 you
+tl: ikaw/0
+= 740 we
+tl: tayo/0
+= 741 he
+tl: siya/0
+= 742 she
+tl: siya/0
+= 743 they (all men)
+tl: sila/0
+= 744 they (all women)
+tl: sila/0
+= 745 it
+tl: ito/0
+= 746 It's a dog.
+tl: Aso/2 ; ito/0 ; iyan/1
+= 747 I'd like to see a Chinese medicine doctor.
+tl: Gusto/1 ; kong/0 ; magpatingin/2 ; sa doktor ng Chinese medicine/3
+= 748 What brings you in?
+tl: Ano/1 ; ang ipapatingin/2 ; mo?/0
+= 749 Am I going to die?
+tl: Mamamatay/2 ; ba/1 ; ako?/0
+= 750 What time do you go to sleep?
+tl: Anong oras/1 ; ka/0 ; natutulog?/2
+= 751 You should be asleep by eleven.
+tl: Dapat/2 ; tulog/3 ; ka/0 ; na/- ; ng alas-onse/1
+= 752 My muscles feel a bit sore.
+tl: Medyo/0 ; masakit/1 ; ang kalamnan ko/1
+= 753 No need for medicine, just sleep more.
+tl: Hindi/0 ; kailangan ng gamot/1 ; matulog/2 ; ka lang nang mas marami/2,3
+= 754 How much is the consultation?
+tl: Magkano/1 ; ang konsulta?/0
+= 755 Do you have some medicine I could try?
+tl: May/0 ; gamot/1 ; ba/0 ; na pwedeng/2 ; ipasubok/4 ; sa akin?/3
+= 756 I'm so frustrated.
+tl: Sobrang/1 ; frustrated/2 ; ako/0
+= 757 Why do I have to think for so long?
+tl: Bakit/0 ; kailangan/1 ; kong/- ; mag-isip/2 ; nang ganito katagal?/3
+= 758 I want to understand right away.
+tl: Gusto/1 ; kong/0 ; maintindihan/3 ; agad/2
+= 759 It doesn't happen in a day or two.
+tl: Hindi/0 ; ito nangyayari/- ; sa isa o dalawang araw/1
+= 760 You're making progress.
+tl: Umuunlad/1 ; ka/0
+= 761 You have to trust the process.
+tl: Kailangan/1 ; mong/0 ; magtiwala/2 ; sa proseso/3
+= 762 I'm your boss.
+tl: Ako/0 ; ang/1 ; boss/3 ; mo/2
+= 763 The boss drinks first.
+tl: Ang boss/0 ; ang unang/2 ; iinom/1
+= 764 This tastes so good!
+tl: Ang/0 ; sarap!/1
+= 765 I told you it's good.
+tl: Sabi/1 ; ko/0 ; sa iyo/- ; masarap/2
+= 766 It's not blue, it's green.
+tl: Hindi/0 ; asul/1 ; berde/3 ; ito/2
+= 767 My friend and I went out for hot pot.
+tl: Lumabas/3 ; kami/0 ; ng kaibigan/1,2 ; ko/0 ; para mag-hot pot/4
+= 768 This is my dipping sauce.
+tl: Ito/0 ; ang/1 ; sawsawan/3 ; ko/2
+= 769 My friend is cooking the food.
+tl: Nagluluto/1 ; ang kaibigan ko/0
+= 770 It's so delicious!
+tl: Ang/0 ; sarap!/1
+= 771 I need to blow on it first.
+tl: Kailangan/1 ; ko/0 ; munang/3 ; hipan/2
+= 772 We're almost done eating.
+tl: Malapit/1 ; na/1 ; kaming/0 ; matapos kumain/2
+= 773 I hope to come back next time.
+tl: Sana/0 ; makabalik/2 ; ako/- ; sa susunod/1
+= 774 I'm in the Korean countryside.
+tl: Nasa/1 ; probinsya/3 ; ako/0 ; ng Korea/2
+= 775 Let's go hiking.
+tl: Mag-hike/1,2 ; tayo/0
+= 776 The scenery is so beautiful.
+tl: Ang/1 ; ganda/2 ; ng tanawin/0
+= 777 Take a photo of me, please.
+tl: Pakikuhanan/0 ; mo ako/0 ; ng litrato/1
+= 778 The air is so fresh.
+tl: Ang/1 ; presko/2 ; ng hangin/0
+= 779 What a coincidence!
+tl: Ang/0 ; nagkataon naman!/1
+= 780 Are you Chinese?
+tl: Chinese/2 ; ka/0 ; ba?/1
+= 781 I'm Chinese too.
+tl: Chinese/3 ; din/1 ; ako/0,2
+= 782 Do you like kittens?
+tl: Gusto/1 ; mo/0 ; ba/1 ; ng kuting?/2
+= 783 I like kittens too.
+tl: Gusto/2 ; ko/0 ; rin/1 ; ng kuting/3
+= 784 Do you like Americanos?
+tl: Mahilig/1 ; ka/0 ; bang/1 ; uminom/2 ; ng Americano?/3
+= 785 Yes, I like it.
+tl: Oo/0 ; gusto/2 ; ko/1 ; iyon/3
+= 786 What do I do?!
+tl: Paano/0 ; na?!/1
+= 787 There's not enough time!
+tl: Kulang/0,1 ; ang oras!/2
+= 788 There's no time!
+tl: Wala/0 ; nang oras!/1
+= 789 What happened, Uncle Chan?
+tl: Ano'ng nangyari/0 ; Uncle Chan?/1
+= 790 Hurry up!
+tl: Bilisan mo!/0
+= 791 She got rejected.
+tl: Nabasted/1 ; siya/0
+= 792 He stood me up.
+tl: Inindiyan/1 ; niya ako/0
+= 793 This job is really draining.
+tl: Nakakapagod/1 ; talaga/1 ; ang trabahong ito/0
+= 794 I can't bear to watch.
+tl: Hindi/1 ; ko/0 ; kayang panoorin/1
+= 795 Starting today, I'm going to lose weight.
+tl: Simula/0,2 ; ngayon/1 ; magda-diet/4,5 ; na ako/3
+= 796 I'll go running every day.
+tl: Tatakbo/1,4 ; ako/0 ; araw-araw/2 ; nang tuloy-tuloy/3
+= 797 You can do it!
+tl: Kaya mo yan!/0
+= 798 But I think...
+tl: Pero/0 ; sa tingin/2 ; ko.../1
+= 799 Drinking hot milk tea in summer beats running.
+tl: Mas masarap/3 ; uminom/1 ; ng mainit na milk tea/2 ; sa tag-init/0 ; kaysa tumakbo/4

@@ -1,0 +1,208 @@
+= 900 Let it steep for a bit.
+tl: Hayaan/0 ; mo itong/1 ; ibabad/2 ; sandali/3
+= 901 The tea smells really good.
+tl: Ang/1 ; bango/2 ; ng tsaa/0
+= 902 It tastes really good.
+tl: Ang/0 ; sarap!/1
+= 903 Where is my money?
+tl: Nasaan/2,3 ; ang pera/1 ; ko?/0
+= 904 Color
+tl: Kulay/0
+= 905 What color do you like?
+tl: Anong/2 ; kulay/3 ; ang gusto/1 ; mo?/0
+= 906 Dark color
+tl: Madilim/0 ; na kulay/1
+= 907 Light color
+tl: Mapusyaw/0 ; na kulay/1
+= 908 Dark gray
+tl: Madilim/0 ; na abo/1,2
+= 909 Light gray
+tl: Mapusyaw/0 ; na abo/1,2
+= 910 Bright red
+tl: Matingkad/0 ; na pula/1,2
+= 911 Bro
+tl: Pare/0
+= 912 Of course!
+tl: Siyempre!/0
+= 913 What's that supposed to mean?
+tl: Ano/1 ; ang ibig sabihin/2 ; niyan?/0
+= 914 Do you get it or not?
+tl: Gets/1 ; mo/0 ; o/- ; hindi?/2,3
+= 915 Dongzhimen is definitely Beijing
+tl: Siguradong/1 ; Beijing/3 ; ang/2 ; Dongzhimen/0
+= 916 We're old Beijingers
+tl: Kami/0 ; ay/1 ; tunay/2 ; na taga-Beijing/3
+= 917 Eat lamb skewers
+tl: Kumain/0 ; ng tupa/1 ; na barbecue/2
+= 918 Drink douzhi
+tl: Uminom/0 ; ng douzhi/1,2
+= 919 I'm almost there
+tl: Malapit/1 ; na/1 ; ako/0 ; dumating/2
+= 920 I'm about to fall asleep
+tl: Makakatulog/2 ; na/1 ; ako/0
+= 921 I'm going crazy
+tl: Mababaliw/2 ; na/1 ; ako/0
+= 922 It's about to rain
+tl: Uulan/1 ; na/0
+= 923 She accidentally called me
+tl: Natawagan/2,3 ; niya/0 ; ako/5 ; nang hindi sinasadya/1
+= 924 Call me
+tl: Tawagan/0 ; mo/1 ; ako/2
+= 925 Sorry, I called you by accident
+tl: Sorry/0 ; natawagan/3 ; kita/1,5 ; nang hindi sinasadya/2
+= 926 Call me back
+tl: Tawagan/0 ; mo/2 ; ako/3 ; ulit/1
+= 927 Let me pour you some tea
+tl: Ako/0 ; na/1 ; ang magbubuhos/3 ; ng tsaa/3 ; para sa iyo/2
+= 928 Tap the table three times
+tl: Tapikin/0 ; ang mesa/2 ; nang tatlong beses/1
+= 929 That's enough, thanks
+tl: Tama na/0 ; salamat/1
+= 930 No words needed
+tl: Hindi/0 ; kailangang/0 ; magsalita/1
+= 931 Good morning, grandma!
+tl: Magandang umaga/1 ; Lola!/0
+= 932 How old are you?
+tl: Ilang taon/1,2 ; ka na?/0
+= 933 I'm three years old.
+tl: Tatlong taon/1,2 ; na ako/0
+= 934 He's your little brother.
+tl: Siya/0 ; ang/1 ; bunsong kapatid/3 ; mo/2
+= 935 You're his big brother.
+tl: Ikaw/0 ; ang/1 ; kuya/3 ; niya/2
+= 936 Drink some water.
+tl: Uminom/0 ; ka ng tubig/1
+= 937 It snowed in Beijing last night.
+tl: Nag-snow/2 ; sa Beijing/1 ; kagabi/0
+= 938 Foreign students suddenly started singing Chinese songs.
+tl: Biglang/1 ; kumanta/2 ; ng mga kantang Chinese/3 ; ang mga dayuhang estudyante/0
+= 939 Everyone was so warm.
+tl: Ang/2 ; babait/3 ; ng lahat/0,1
+= 940 One plain egg crepe
+tl: Isang/0 ; order/1 ; ng plain/2 ; egg crepe/3
+= 941 Add an egg.
+tl: Dagdagan/0 ; ng isang/1 ; itlog/2
+= 942 What kind of egg is this?
+tl: Anong/2 ; itlog/3 ; ito?/0,1
+= 943 They were kidding you.
+tl: Binibiro/2 ; ka/1 ; lang nila/0
+= 944 That's 95 dollars.
+tl: Lahat-lahat/0 ; siyamnapu't lima/1 ; dolyar/2
+= 945 Onion and cilantro?
+tl: Sibuyas/0 ; at/1 ; wansoy?/2
+= 946 Just onion and green salsa.
+tl: Sibuyas/1 ; at/2 ; berdeng salsa/3 ; lang/0
+= 947 Five with everything for Mom.
+tl: Lima/0 ; na kumpleto/1,2 ; para kay Mama/3
+= 948 Horchata, please.
+tl: Isang/1 ; horchata/2 ; nga po/0
+= 949 That'll be $43.20.
+tl: Lahat-lahat/0 ; apatnapu't tatlong/1 ; dolyar/2 ; at bente sentimo/3
+= 950 A photo?
+tl: Isang/0 ; litrato?/1
+= 951 Yes, I can show you.
+tl: Meron/0 ; pwede/2 ; kong/1 ; ipakita/3
+= 952 Don't you like your current head?
+tl: Ayaw/1 ; mo/0 ; ba sa ulo/4 ; mo/2 ; ngayon?/3
+= 953 I mean your current hair!
+tl: Ibig kong sabihin/0 ; ang buhok/2 ; mo ngayon!/1
+= 954 Spicy or not?
+tl: Gusto/0 ; mo ba/0 ; maanghang?/1
+= 955 Just a little.
+tl: Kaunti lang/0
+= 956 This is very hot!
+tl: Sobrang/1 ; init/1 ; nito!/0
+= 957 Don't touch it!
+tl: Huwag/0 ; mong hawakan!/1
+= 958 Delicious!
+tl: Masarap!/0
+= 959 Do you speak Cantonese?
+tl: Marunong/1 ; ka/0 ; bang/1 ; mag-Cantonese?/2,3
+= 960 I understand it, but I can't speak it.
+tl: Naiintindihan/1 ; ko/0 ; pero/2 ; hindi/3 ; ako marunong magsalita/4
+= 961 Knowing Cantonese makes life in Guangzhou easier.
+tl: Kapag marunong ka ng Cantonese/0 ; mas/3 ; madali/4 ; ang buhay/2 ; sa Guangzhou/1
+= 962 I listened to a lot of Cantonese songs.
+tl: Nakinig/1 ; ako/0 ; ng maraming/2 ; kantang Cantonese/3
+= 963 Where I'm from, we speak Baakwaa.
+tl: Sa amin/0 ; Baakwaa/2 ; ang salita/1
+= 964 Seared salmon sushi.
+tl: Seared/0 ; salmon/1 ; sushi/2
+= 965 Salmon? What's that?
+tl: Salmon?/0 ; Ano/2 ; iyon?/1
+= 966 What's sushi in Cantonese?
+tl: Paano/2 ; sabihin/3 ; ang sushi/0 ; sa Cantonese?/1
+= 967 I love barbecue.
+tl: Mahilig/1 ; ako/0 ; sa barbecue/2
+= 968 What's his name?
+tl: Ano/2 ; ang pangalan/1,2 ; niya?/0
+= 969 You're so cute!
+tl: Ang/1 ; cute/1 ; mo!/0
+= 970 Why are you so fat?
+tl: Bakit/0 ; ang/2 ; taba/2 ; mo?/1
+= 971 I came here because of him.
+tl: Pumunta/2 ; ako/0 ; dito/2 ; dahil sa kanya/1
+= 972 Nice to meet you.
+tl: Ikinagagalak/0 ; kitang makilala/1
+= 973 Coming through!
+tl: Makikiraan!/0
+= 974 Excuse me, coming through.
+tl: Excuse me/0 ; makikiraan po/1
+= 975 What are you doing today?
+tl: Ano/2 ; ang gagawin/2 ; mo/0 ; ngayon?/1
+= 976 After this, I go back home.
+tl: Pagkatapos nito/0 ; uuwi/3 ; na/2 ; ako/1
+= 977 I went from south to north by motorbike.
+tl: Nagmotor/1 ; ako/0 ; mula timog/2 ; hanggang hilaga/3
+= 978 Which country is your favorite?
+tl: Anong/2 ; bansa/3 ; ang paborito/1 ; mo?/0
+= 979 Can I scan the code?
+tl: Pwede/1 ; ko/0 ; bang i-scan/2 ; ang code?/2
+= 980 Fifteen thousand.
+tl: Labinlimang libo/0
+= 981 Thank you!
+tl: Salamat!/0
+= 982 I'm so grateful.
+tl: Sobrang/0 ; nagpapasalamat ako/1
+= 983 I can't believe my eyes!
+tl: Nakakita/0 ; ako ng/- ; multo!/1
+= 984 This road isn't easy to ride.
+tl: Hindi/1 ; masyadong/1 ; madaanan/2 ; ang daang ito/0
+= 985 You came from over there, right?
+tl: Galing/2 ; ka/0 ; doon/1 ; di ba?/3
+= 986 It's all downhill from here.
+tl: Mula rito/0 ; puro/1 ; pababa/3 ; na/2
+= 987 Where are you going?
+tl: Saan/2 ; ka/0 ; pupunta?/1
+= 988 Put your bike on my truck.
+tl: Ilagay/1 ; mo/- ; ang bike mo/0 ; sa trak ko/2
+= 989 Do you take protein powder?
+tl: Umiinom/1 ; ka/0 ; ba ng protein powder?/2
+= 990 Don't just say "white powder"!
+tl: Huwag/0 ; mong/- ; sabihing/1 ; "puting pulbos" lang!/2
+= 991 It's protein powder!
+tl: Protein powder/1 ; iyan!/0
+= 992 Do you have lamb skewers?
+tl: May/1 ; inihaw na tupa/2 ; ba kayo?/0
+= 993 What's the minimum order?
+tl: Ilan/3 ; ang pinakamababang/0 ; dapat/1 ; i-order?/2
+= 994 One order of lamb skewers first.
+tl: Isang order/2 ; muna/0 ; ng inihaw na tupa/3 ; po/1
+= 995 Which country are you from?
+tl: Taga-saang/2 ; bansa/2,3 ; kayo?/0,1
+= 996 Guess!
+tl: Hulaan/1 ; mo!/0
+= 997 Lots of people think we look Russian.
+tl: Maraming tao/0 ; ang nag-aakala/1 ; na/- ; mukha/3 ; kaming/2 ; Russian/4
+= 998 My motorbike's turn signals don't work.
+tl: Sira/2 ; ang signal light/1 ; ng motor ko/0
+= 999 Can I get an oil change here?
+tl: Pwede/1 ; bang/1 ; magpa-change oil/2 ; dito?/0
+= 1000 Do you have a girlfriend?
+tl: May/1 ; girlfriend/2 ; ka/0 ; na ba?/1
+= 1001 Not yet.
+tl: Wala pa/0
+= 1002 How long have you been selling jackfruit?
+tl: Gaano katagal/2 ; ka/0 ; nang nagtitinda ng langka?/1
+= 1003 Wow, you look so young!
+tl: Wow/0 ; ang/3 ; bata/3 ; mo/1 ; tingnan!/2

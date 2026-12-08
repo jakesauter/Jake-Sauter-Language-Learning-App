@@ -1,0 +1,200 @@
+= 0 I made an app to learn Cantonese and Taishanese.
+tl: Gumawa/1 ; ako/0 ; ng app/2 ; para matuto/3 ; ng Cantonese/4 ; at/5 ; Taishanese/6
+= 1 So I can talk with all of you.
+tl: Para/0 ; makausap/2,5 ; ko/1 ; kayong lahat/3,4
+= 2 If I say something wrong, please tell me.
+tl: Kung/0 ; may mali/3 ; akong/1 ; masabi/2 ; pakisabi/4,5 ; sa akin/6
+= 3 I'm home!
+tl: Nandito/1 ; na/2 ; ako!/0
+= 4 What did you do today?
+tl: Ano/3 ; ang ginawa/2 ; mo/0 ; ngayong araw?/1
+= 5 What did you have for lunch?
+tl: Ano/3 ; ang kinain/2 ; mo/0 ; sa tanghalian?/1
+= 6 Did anything fun happen today?
+tl: May/1 ; nangyari bang/1 ; masaya/3 ; ngayong araw?/0
+= 7 Work was so busy today.
+tl: Sobrang/2 ; busy/3 ; sa trabaho/1 ; ngayon/0
+= 8 What's for dinner tonight?
+tl: Ano/2 ; ang kakainin/1 ; natin/- ; mamayang gabi?/0
+= 9 Did you go out today?
+tl: Lumabas/2 ; ka/0 ; ba/3 ; ngayon?/1
+= 10 What time did you get home?
+tl: Anong oras/1 ; ka/0 ; nakauwi/2,3 ; ?/-
+= 11 What are you watching?
+tl: Ano/2 ; ang pinapanood/1 ; mo?/0
+= 12 Let's watch something together tonight.
+tl: Manood/2 ; tayo/4 ; ng kahit ano/3 ; nang sabay/1 ; mamayang gabi/0
+= 13 I'm going to the store. Do you need anything?
+tl: Pupunta/1 ; ako/0 ; sa tindahan/2 ; May/4 ; kailangan/4 ; ka/3 ; ba?/5
+= 14 Did you call grandma?
+tl: Tinawagan/1 ; mo/0 ; na/3 ; ba si Lola?/2
+= 15 How are you feeling today?
+tl: Kumusta/3 ; ang pakiramdam/2 ; mo/0 ; ngayon?/1
+= 16 Today was a good day.
+tl: Ang saya/1,2 ; ng araw/0 ; na ito/0
+= 17 Good morning, did you sleep okay?
+tl: Magandang umaga/0 ; maayos/3 ; ba ang tulog/2 ; mo?/1
+= 18 What do you want for breakfast?
+tl: Ano/2 ; ang gusto mong/0,1 ; almusal?/3
+= 19 Did you eat yet? I saved you some.
+tl: Kumain/1 ; ka/0 ; na ba?/2 ; Nagtabi/4 ; ako/3 ; ng kaunti/5 ; para sa iyo/6
+= 20 I'm heading out now.
+tl: Aalis/2 ; na/1,3 ; ako/0
+= 21 Drive safe, text me when you get there.
+tl: Mag-ingat/1 ; sa pagmamaneho/0 ; i-text/3 ; mo ako/4 ; pagdating mo/2
+= 22 What time will you be home?
+tl: Anong oras/1 ; ka/0 ; uuwi?/2,3
+= 23 I'll be home around six.
+tl: Uuwi/2,3 ; ako/0 ; mga alas-sais/1
+= 24 Do you need me to pick anything up?
+tl: May/0 ; ipapabili/2 ; ka/- ; ba/0 ; sa akin/1 ; na iuuwi/4 ; ?/3
+= 25 I'll stop by the store on the way home.
+tl: Dadaan/2 ; ako/0 ; sa tindahan/3 ; pauwi/1
+= 26 Did grandma call today?
+tl: Tumawag/2 ; na/3 ; ba si Lola/0 ; ngayon?/1
+= 27 Tell her I said hi.
+tl: Ikumusta/1 ; mo ako/0 ; sa kanya/2
+= 28 I want to eat.
+tl: Gusto/1 ; kong/0 ; kumain/2
+= 29 Do you want to eat?
+tl: Gusto/1 ; mo/0 ; bang/3 ; kumain?/2
+= 30 I don't want to eat.
+tl: Ayaw/1,2 ; kong/0 ; kumain/3
+= 31 Did you eat?
+tl: Kumain/1 ; ka/0 ; ba?/2
+= 32 I didn't eat.
+tl: Hindi/1 ; ako/0 ; kumain/2
+= 33 I'm eating.
+tl: Kumakain/1 ; ako/0
+= 34 I'm going to eat later.
+tl: Kakain/1,2 ; ako/0 ; mamaya/3
+= 35 Let's eat together.
+tl: Kumain/1 ; tayo/0 ; nang sabay/2
+= 36 I want to go out.
+tl: Gusto/1 ; kong/0 ; lumabas/2
+= 37 Do you want to go out?
+tl: Gusto/1 ; mo/0 ; bang/3 ; lumabas?/2
+= 38 I don't want to go out.
+tl: Ayaw/1,2 ; kong/0 ; lumabas/3
+= 39 Did you go out today?
+tl: Lumabas/1 ; ka/0 ; ba/3 ; ngayon?/2
+= 40 I'm going out now.
+tl: Lalabas/1 ; na ako/0,2
+= 41 Let's go out tonight.
+tl: Lumabas/1 ; tayo/0 ; mamayang gabi/2
+= 42 I want to sleep.
+tl: Gusto/1 ; kong/0 ; matulog/2
+= 43 Did you sleep well?
+tl: Nakatulog/1 ; ka/0 ; ba nang maayos?/2
+= 44 I didn't sleep well.
+tl: Hindi/1 ; ako/0 ; nakatulog nang maayos/2
+= 45 I'm going to sleep now.
+tl: Matutulog/1,2 ; na ako/0,3
+= 46 I can cook.
+tl: Marunong/1 ; akong/0 ; magluto/2
+= 47 Can you cook?
+tl: Marunong/1 ; ka/0 ; bang/3 ; magluto?/2
+= 48 I can't cook.
+tl: Hindi/1 ; ako/0 ; marunong/2 ; magluto/3
+= 49 Who cooked this?
+tl: Sino/0 ; ang nagluto/1 ; nito?/2
+= 50 I'm cooking dinner.
+tl: Nagluluto/1 ; ako/0 ; ng hapunan/2
+= 51 Let's cook together.
+tl: Magluto/1 ; tayo/0 ; nang sabay/2
+= 52 I like it.
+tl: Gusto/1 ; ko/0 ; ito/2
+= 53 Do you like it?
+tl: Gusto/1 ; mo/0 ; ba/3 ; ito?/2
+= 54 I don't like it.
+tl: Ayaw/1,2 ; ko/0 ; ito/3
+= 55 I really like this.
+tl: Gustong-gusto/1,3 ; ko/0 ; ito/2
+= 56 I need help.
+tl: Kailangan/1 ; ko/0 ; ng tulong/2
+= 57 Do you need help?
+tl: Kailangan/1 ; mo/0 ; ba/3 ; ng tulong?/2
+= 58 I don't need anything.
+tl: Wala/1 ; akong/0 ; kailangan/2 ; na kahit ano/3
+= 59 I know.
+tl: Alam/1 ; ko/0
+= 60 I don't know.
+tl: Hindi/1 ; ko/0 ; alam/2
+= 61 Do you know?
+tl: Alam/1 ; mo/0 ; ba?/2
+= 62 I understand.
+tl: Naiintindihan/1 ; ko/0
+= 63 Do you understand?
+tl: Naiintindihan/1 ; mo/0 ; ba?/2
+= 64 I don't understand.
+tl: Hindi/1 ; ko/0 ; naiintindihan/2
+= 65 I forgot.
+tl: Nakalimutan/1 ; ko/0
+= 66 Don't forget.
+tl: Huwag/0 ; mong kalimutan/1
+= 67 I remember.
+tl: Naaalala/1 ; ko/0
+= 68 Do you remember?
+tl: Naaalala/1 ; mo/0 ; ba?/2
+= 69 I'm busy.
+tl: Busy/1 ; ako/0
+= 70 Are you busy?
+tl: Busy/1 ; ka/0 ; ba?/2
+= 71 I'm not busy.
+tl: Hindi/1 ; ako/0 ; busy/2
+= 72 I'm tired.
+tl: Pagod/1 ; ako/0
+= 73 Are you tired?
+tl: Pagod/1 ; ka/0 ; ba?/2
+= 74 I'm not tired.
+tl: Hindi/1 ; ako/0 ; pagod/2
+= 75 It's good.
+tl: Masarap/1 ; ito/0
+= 76 Is it good?
+tl: Masarap/1 ; ba/2 ; ito?/0
+= 77 It's not good.
+tl: Hindi/1 ; ito/0 ; masarap/2
+= 78 It's ready.
+tl: Handa/1 ; na/-
+= 79 Is it ready?
+tl: Handa/1 ; na ba?/2
+= 80 It's not ready yet.
+tl: Hindi/1 ; pa/3 ; handa/2
+= 81 I'm coming.
+tl: Papunta/1 ; na ako/0
+= 82 Are you coming?
+tl: Darating/1 ; ka/0 ; ba?/2
+= 83 I'm not coming.
+tl: Hindi/1 ; ako/0 ; pupunta/2
+= 84 Who is coming?
+tl: Sino/0 ; ang darating?/1
+= 85 When are you coming?
+tl: Kailan/0 ; ka/1 ; darating?/2
+= 86 Where are you going?
+tl: Saan/0,3 ; ka/1 ; pupunta?/2
+= 87 What are you doing?
+tl: Ano/0 ; ang ginagawa/2 ; mo?/1
+= 88 What did you do?
+tl: Ano/0 ; ang ginawa/2 ; mo?/1
+= 89 What do you want?
+tl: Ano/0 ; ang gusto/2 ; mo?/1
+= 90 Why not?
+tl: Bakit/0 ; hindi?/1
+= 91 How much is it?
+tl: Magkano/0 ; ito?/1
+= 92 How many people?
+tl: Ilan/0 ; ang tao?/1
+= 93 Good morning!
+tl: Magandang umaga!/0
+= 94 Good night, sleep well.
+tl: Magandang gabi/0 ; matulog/1 ; nang mahimbing/2
+= 95 Nice to meet you.
+tl: Ikinagagalak/0,1 ; kitang/3 ; makilala/2
+= 96 How have you been?
+tl: Kumusta/2 ; ka/0 ; na/1 ; ?/-
+= 97 How is your health?
+tl: Kumusta/2 ; ang kalusugan/1 ; mo?/0
+= 98 Good afternoon.
+tl: Magandang hapon/0
+= 99 Long time no see!
+tl: Matagal/0 ; tayong/- ; hindi/1 ; nagkita!/2
