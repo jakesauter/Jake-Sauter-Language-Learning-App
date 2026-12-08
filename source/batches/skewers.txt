@@ -1,0 +1,54 @@
+@ Night Market Skewers | Spicy or not?
+g: want or not / spicy
+y: 要唔要/jiu3 m4 jiu3/0 ; 辣/laat6/1
+m: 要不要/yào bu yào/0 ; 辣/là/1
+t: 要唔要/yiau33 m22 yiau33/0? ; 辣/lat32/1
+s: ¿Lo quieres/0 ; picante?/1
+f: Tu le veux/0 ; épicé ?/1
+d: Willst du es/0 ; scharf?/1
+n: From a reel where a traveler with almost no Chinese orders skewers at a night market. "Want or not want" (要唔要 / 要不要) is how sellers ask if you want something added.
+nt: 辣 lat32 "spicy" is in Stephen Li's dictionary; 要 yiau33 is not confirmed.
+
+@ Night Market Skewers | Just a little.
+g: a little bit
+y: 一啲啲/jat1 di1 di1/0
+m: 一点点/yì diǎn diǎn/0
+t: 一尼/yit55 nai55/0
+s: Solo un poquito./0
+f: Juste un petit peu./0
+d: Nur ein bisschen./0
+n: Doubling the measure word makes it smaller: 一啲 "a bit", 一啲啲 "a tiny bit". Mandarin does the same with 一点点.
+nt: 一尼 yit55 nai55 "a little bit, some" is in Stephen Li's dictionary.
+
+@ Night Market Skewers | This is very hot!
+g: this / very hot
+y: 呢個/ni1 go3/0 ; 好熱㗎/hou2 jit6 gaa3/1
+m: 这个/zhè ge/0 ; 很烫的/hěn tàng de/1
+t: 该个/kɔi21 gɔi33/0 ; 好热/hɔu55 ŋɛt32/1
+s: ¡Esto/0 ; quema mucho!/1
+f: C'est/0 ; très chaud !/1
+d: Das ist/0 ; sehr heiß!/1
+n: The tray came straight off the grill. For "hot to the touch" Mandarin says 烫 tàng; Cantonese usually says 熱 jit6 (or 辣 laat6 for spicy, so don't mix them up).
+nt: 该个 kɔi21 gɔi33 "this", 好 hɔu55 "very" and 热 ŋɛt32 "hot" are in Stephen Li's dictionary.
+
+@ Night Market Skewers | Don't touch it!
+g: don't / touch
+y: 唔好/m4 hou2/0 ; 掂/dim6/1
+m: 不准/bù zhǔn/0 ; 碰/pèng/1
+t: 唔好/mɔu55/0 ; 掂/iam33/1
+s: ¡No/0 ; lo toques!/1
+f: Ne/0 ; touche pas !/1
+d: Nicht/0 ; anfassen!/1
+n: The seller in the reel says 不准碰 "not allowed to touch". In Cantonese, 唔好掂 m4 hou2 dim6 is what every parent says.
+nt: Taishanese 唔好 "don't" is said as one syllable, mɔu55. It and 掂 iam33 "touch" are in Stephen Li's dictionary.
+
+@ Night Market Skewers | Delicious!
+g: delicious
+y: 好食/hou2 sik6/0
+m: 好吃/hǎo chī/0
+t: 好吃/hɔu55 hiak33/0
+s: ¡Qué rico!/0
+f: Délicieux !/0
+d: Lecker!/0
+n: "Good to eat": 好食 hou2 sik6 in Cantonese, 好吃 hǎo chī in Mandarin. His caption says thank you and good vibes did the rest.
+nt: 好吃 hɔu55 hiak33 "delicious" is in Stephen Li's dictionary.

@@ -1,0 +1,45 @@
+= 954 Spicy or not?
+pt: Quer apimentado?/0,1
+fa: تند می‌خوای؟{tond mikhāy?}/1,0
+fw: تند می‌خوای؟ || tond mikhāy?
+la: بدك حار؟{baddak ḥārr?}/0,1
+eg: عايزه حامي؟ || 'āyzu ḥāmi?
+ms: هل تريده حارًا؟ || hal turīduhu ḥārran?
+he: אתה רוצה חריף?{ata rotse charif?}/0,1
+tr: Acılı mı olsun?/1,0
+= 955 Just a little.
+pt: Só um pouquinho./0
+fa: فقط یه کم.{faqat ye kam.}/0
+fw: فقط یه کم. || faqat ye kam.
+la: بس شوي.{bass shway.}/0
+eg: حتة صغيرة بس. || ḥitta ṣughayyara bass.
+ms: قليلًا فقط. || qalīlan faqaṭ.
+he: רק קצת.{rak ktsat.}/0
+tr: Sadece biraz./0
+= 956 This is very hot!
+pt: Isso está muito quente!/0,1
+fa: این خیلی داغه!{in kheyli dāghe!}/0,1
+fw: این خیلی داغه! || in kheyli dāghe!
+la: هاد كتير سخن!{hāda ktīr sukhn!}/0,1
+eg: ده سخن أوي! || da sukhn awi!
+ms: هذا ساخن جدًا! || hādhā sākhin jiddan!
+he: זה חם מאוד!{ze cham me'od!}/0,1
+tr: Bu çok sıcak!/0,1
+= 957 Don't touch it!
+pt: Não toca!/0,1
+fa: دست نزن!{dast nazan!}/0,1
+fw: دست نزن! || dast nazan!
+la: لا تلمسه!{la tilmso!}/0,1
+eg: ما تلمسوش! || ma telmesūsh!
+ms: لا تلمسه! || lā talmashu!
+he: אל תיגע!{al tiga!}/0,1
+tr: Dokunma!/0,1
+= 958 Delicious!
+pt: Que delícia!/0
+fa: خوشمزه‌ست!{khoshmaze-st!}/0
+fw: خوشمزه‌ست! || khoshmaze-st!
+la: طيّب!{ṭayyeb!}/0
+eg: حلو أوي! || ḥelw awi!
+ms: لذيذ! || ladhīdh!
+he: טעים!{ta'im!}/0
+tr: Çok lezzetli!/0
