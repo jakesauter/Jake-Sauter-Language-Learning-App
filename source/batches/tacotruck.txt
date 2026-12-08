@@ -1,0 +1,54 @@
+@ Taco Truck | Onion and cilantro?
+g: onion / and / cilantro
+y: 洋蔥/joeng4 cung1/0 ; 同/tung4/1 ; 芫荽/jim4 sai1/2 ; 要唔要呀/jiu3 m4 jiu3 aa3/-
+m: 洋葱/yáng cōng/0 ; 和/hé/1 ; 香菜/xiāng cài/2 ; 要不要/yào bu yào/-
+t: 洋葱/yiaŋ22 təŋ21/0 ; 同埋/həŋ22 mɔi22/1 ; 芫茜/yɔn22 ɬai335/2 ; 使唔使/sɔi55 m22 sɔi55/-
+s: ¿Cebolla/0 ; y/1 ; cilantro?/2
+f: Oignon/0 ; et/1 ; coriandre ?/2
+d: Zwiebeln/0 ; und/1 ; Koriander?/2
+n: From a reel where a 3-year-old orders tacos in Spanish for his whole family. This is the truck's standard question. Cilantro is 芫荽 jim4 sai1 in Cantonese and 香菜 xiāng cài "fragrant vegetable" in Mandarin; 要唔要 "want or not" makes it a question.
+nt: 洋葱 yiaŋ22 təŋ21, 同埋 həŋ22 mɔi22 and 芫茜 yɔn22 ɬai335 "cilantro" are in Stephen Li's dictionary.
+
+@ Taco Truck | Just onion and green salsa.
+g: only / onion / and / green salsa
+y: 淨係要/zing6 hai6 jiu3/0 ; 洋蔥/joeng4 cung1/1 ; 同/tung4/2 ; 青辣醬/ceng1 laat6 zoeng3/3
+m: 只要/zhǐ yào/0 ; 洋葱/yáng cōng/1 ; 和/hé/2 ; 青辣酱/qīng là jiàng/3
+t: 净系要/dein32 hai32 yiau33/0 ; 洋葱/yiaŋ22 təŋ21/1 ; 同埋/həŋ22 mɔi22/2 ; 青辣椒酱/tiaŋ33 lat32 diau33 diaŋ335/3?
+s: Solo/0 ; cebolla/1 ; y/2 ; salsa verde/3
+f: Juste/0 ; de l'oignon/1 ; et/2 ; de la sauce verte/3
+d: Nur/0 ; Zwiebeln/1 ; und/2 ; grüne Soße/3
+n: 淨係 zing6 hai6 "only" is everyday Cantonese. 青 ceng1 is the green of chilies and leafy vegetables.
+nt: 净系 dein32 hai32 "only" and 辣椒酱 lat32 diau33 diaŋ335 "hot pepper sauce" are in Stephen Li's dictionary; 青 tiaŋ33 "green" is not confirmed.
+
+@ Taco Truck | Five with everything for Mom.
+g: five / everything / add / for Mom
+y: 五個/ng5 go3/0 ; 乜都/mat1 dou1/1 ; 加/gaa1/2 ; 畀媽咪/bei2 maa1 mi4/3
+m: 五个/wǔ gè/0 ; 全都/quán dōu/1 ; 加/jiā/2 ; 给妈妈/gěi mā ma/3
+t: 五个/m55 gɔi33/0 ; 做下/du33 ha21/1 ; 加/ga33/2 ; 畀阿妈/i55 a33 ma55/3?
+s: Cinco/0 ; con todo/1,2 ; para mamá/3
+f: Cinq/0 ; avec tout/1,2 ; pour maman/3
+d: Fünf/0 ; mit allem/1,2 ; für Mama/3
+n: "With everything" is 乜都加 mat1 dou1 gaa1, "add whatever there is". 畀 bei2 "give" marks who it's for.
+nt: 五 m55, 做下 du33 ha21 "all", 加 ga33, 畀 i55 and 妈 ma55 are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Taco Truck | Horchata, please.
+g: please / a cup / horchata
+y: 唔該/m4 goi1/0 ; 一杯/jat1 bui1/1 ; 米漿/mai5 zoeng1/2
+m: 请给我/qǐng gěi wǒ/0 ; 一杯/yì bēi/1 ; 米浆/mǐ jiāng/2
+t: 唔该/m22 gɔi33/0 ; 一杯/yit55 bɔi335/1 ; 米浆/mai55 diaŋ33/2?
+s: Una horchata/1,2 ; por favor/0
+f: Une horchata/1,2 ; s'il vous plaît/0
+d: Eine Horchata/1,2 ; bitte/0
+n: Horchata is a sweet Mexican rice-and-cinnamon drink. Chinese has no set name for it; 米漿 "rice milk" (mai5 zoeng1, mǐ jiāng) is the closest everyday drink, or you can just say "horchata".
+nt: 唔该 m22 gɔi33 and 杯 bɔi335 "cup" are in Stephen Li's dictionary; 米浆 is not confirmed.
+
+@ Taco Truck | That'll be $43.20.
+g: in total / forty-three / dollars / twenty cents
+y: 一共/jat1 gung6/0 ; 四十三/sei3 sap6 saam1/1 ; 蚊/man1/2 ; 二/ji6/3
+m: 一共/yí gòng/0 ; 四十三/sì shí sān/1 ; 块/kuài/2 ; 二/èr/3
+t: 一共/yit55 kəŋ32/0? ; 四十三/ɬi33 sip32 ɬam33/1 ; 文/mun55/2 ; 二/ŋi32/3?
+s: Van a ser/0 ; cuarenta y tres/1,2 ; con veinte/3
+f: Ça fait/0 ; quarante-trois/1,2 ; vingt/3
+d: Das macht/0 ; dreiundvierzig/1,2 ; zwanzig/3
+n: Both Cantonese and Mandarin drop the word for cents: 四十三蚊二 "forty-three dollars two" means $43.20.
+nt: 四 ɬi33, 十 sip32, 三 ɬam33 and 文 mun55 are in Stephen Li's dictionary; 二 ŋi32 and 一共 are not confirmed here.

@@ -1,0 +1,45 @@
+= 945 Onion and cilantro?
+pt: Cebola e coentro?/0,1,2
+fa: پیاز و گشنیز؟{piyāz va geshniz?}/0,1,2
+fw: پیاز و گشنیز؟ || piyāz va geshniz?
+la: بصل وكزبرة؟{baṣal w kezbra?}/0,1,2
+eg: بصل وكزبرة؟ || baṣal w kuzbara?
+ms: بصل وكزبرة؟ || baṣal wa-kuzbara?
+he: בצל וכוסברה?{batsal ve'kusbara?}/0,1,2
+tr: Soğan ve kişniş?/0,1,2
+= 946 Just onion and green salsa.
+pt: Só cebola e molho verde./0,1,2,3
+fa: فقط پیاز و سس سبز.{faqat piyāz va sos-e sabz.}/0,1,2,3
+fw: فقط پیاز و سس سبز. || faqat piyāz va sos-e sabz.
+la: بس بصل وصلصة خضرا.{bass baṣal w ṣalṣa khaḍra.}/0,1,2,3
+eg: بصل وصلصة خضرا بس. || baṣal w ṣalṣa khaḍra bass.
+ms: بصل وصلصة خضراء فقط. || baṣal wa-ṣalṣa khaḍrā' faqaṭ.
+he: רק בצל וסלסה ירוקה.{rak batsal ve'salsa yeruka.}/0,1,2,3
+tr: Sadece soğan ve yeşil sos./0,1,2,3
+= 947 Five with everything for Mom.
+pt: Cinco com tudo pra mamãe./0,1,3
+fa: پنج تا با همه چی برای مامان.{panj tā bā hame chi barāye māmān.}/0,1,3
+fw: پنج تا با همه چی برای مامان. || panj tā bā hame chi barāye māmān.
+la: خمسة مع كل شي لماما.{khamse ma' kell shi la-māma.}/0,1,3
+eg: خمسة بكل حاجة لماما. || khamsa b-kull ḥāga li-māma.
+ms: خمسة مع كل شيء لأمي. || khamsa ma'a kull shay' li-ummī.
+he: חמש עם הכול לאמא.{chamesh im hakol le'ima.}/0,1,3
+tr: Anneme her şeyli beş tane./3,1,0
+= 948 Horchata, please.
+pt: Uma horchata, por favor./1,2,0
+fa: یه اورچاتا لطفاً.{ye orchātā lotfan.}/1,2,0
+fw: یه اورچاتا لطفاً. || ye orchātā lotfan.
+la: وحدة أورتشاتا لو سمحت.{waḥde orchata law samaḥt.}/1,2,0
+eg: واحد أورتشاتا لو سمحت. || wāḥid orchata law samaḥt.
+ms: أورتشاتا واحدة من فضلك. || orchata wāḥida min faḍlik.
+he: הורצ'טה אחת בבקשה.{orchata achat bevakasha.}/2,1,0
+tr: Bir horchata lütfen./1,2,0
+= 949 That'll be $43.20.
+pt: Dá 43,20./0,1,2,3
+fa: می‌شه ۴۳ دلار و ۲۰ سنت.{mishe chehel-o se dolār va bist sent.}/0,1,2,3
+fw: می‌شه ۴۳ دلار و ۲۰ سنت. || mishe chehel-o se dolār va bist sent.
+la: بيطلعوا ٤٣ و٢٠.{byeṭla'u tlēte w arb'īn w 'eshrīn.}/0,1,3
+eg: كده ٤٣ و٢٠. || kida talāta w arbi'īn w 'ishrīn.
+ms: المجموع ٤٣ دولاراً و٢٠ سنتاً. || al-majmū' thalātha wa-arba'ūn dūlāran wa-'ishrūn sintan.
+he: זה יוצא 43.20.{ze yotse arba'im veshalosh esrim.}/0,1,3
+tr: 43 dolar 20 sent tutuyor./1,2,3,0

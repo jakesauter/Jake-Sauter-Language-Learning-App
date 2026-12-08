@@ -2,12 +2,12 @@
 g: grandma / good morning
 y: 婆婆/po4 po2/0 ; 早晨/zou2 san4/1
 m: 外婆/wài pó/0 ; 早/zǎo/1
-t: 阿婆/a33 pɔ22/0? ; 早晨/dɔu55 sin22/1
+t: 外婆/ŋɔi32 pɔ22/0 ; 早晨/dɔu55 sin22/1
 s: ¡Buenos días,/1 ; abuela!/0
 f: Bonjour,/1 ; mamie !/0
 d: Guten Morgen,/1 ; Oma!/0
 n: From a mom teaching her little boy the Cantonese his grandma speaks. 婆婆 po4 po2 is mom's mom; dad's mom is 嫲嫲 maa4 maa4. Say the name first, then 早晨 zou2 san4.
-nt: 早晨 dɔu55 sin22 is in Stephen Li's dictionary. 阿婆 for mom's mom is not confirmed; the dictionary lists 阿人 a33 ŋin22 for dad's mom.
+nt: 早晨 dɔu55 sin22 and (外)婆 ŋɔi32 pɔ22 "mom's mom" are in Stephen Li's dictionary; dad's mom is 阿人 a33 ŋin22.
 
 @ Little Learner | How old are you?
 g: you / how many / years old
