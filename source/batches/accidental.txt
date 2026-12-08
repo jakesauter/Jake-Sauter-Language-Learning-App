@@ -1,0 +1,43 @@
+@ Accidental Call | She accidentally called me
+g: she / accidentally / called / phone / to / me
+y: 佢/keoi5/0 ; 唔小心/m4 siu2 sam1/1 ; 打咗/daa2 zo2/2 ; 電話/din6 waa2/3 ; 畀/bei2/4 ; 我/ngo5/5
+m: 她/tā/0 ; 不小心/bù xiǎo xīn/1 ; 打了/dǎ le/2 ; 电话/diàn huà/3 ; 给/gěi/4 ; 我/wǒ/5
+t: 佢/kui33/0 ; 唔小心/m22 ɬiau55 ɬim335/1? ; 打诶/a55 ə33/2 ; 电话/ein32 va325/3 ; 畀/i55/4 ; 我/ŋɔi33/5
+s: Ella/0 ; me/4,5 ; llamó/2,3 ; sin querer/1
+f: Elle/0 ; m'a/4,5 ; appelé/2,3 ; par erreur/1
+d: Sie/0 ; hat mich/4,5 ; aus Versehen/1 ; angerufen/2,3
+n: 打 daa2 "hit" is the verb for things you do with your hands, so "make a call" is 打電話 daa2 din6 waa2. 咗 zo2 marks it as done, and 畀我 bei2 ngo5 "to me" says who got the call.
+nt: 打电话 a55 ein32 va325, 畀 i55 "to", 小心 ɬiau55 ɬim335 and 诶 ə33 (done) are in Stephen Li's dictionary. 唔小心 as one phrase is not confirmed; Taishanese also says 失手 sit55 siu55 for "by accident".
+
+@ Accidental Call | Call me
+g: call / to / me
+y: 打/daa2/0 ; 畀/bei2/1 ; 我/ngo5/2 ; 啦/laa1/-
+m: 打/dǎ/0 ; 给/gěi/1 ; 我/wǒ/2 ; 吧/ba/-
+t: 打/a55/0 ; 畀/i55/1 ; 我/ŋɔi33/2 ; 啦/la55/-
+s: Llámame/0,1,2
+f: Appelle-moi/0,1,2
+d: Ruf mich an/0,1,2
+n: In real life people drop 電話 "phone": 打畀我 daa2 bei2 ngo5 already means "call me".
+nt: 打 a55 (as in 打电话) and 畀 i55 are in Stephen Li's dictionary; dropping 电话 in Taishanese is not confirmed.
+
+@ Accidental Call | Sorry, I called you by accident
+g: sorry / I / accidentally / called / to / you
+y: 唔好意思/m4 hou2 ji3 si1/0 ; 我/ngo5/1 ; 唔小心/m4 siu2 sam1/2 ; 打咗/daa2 zo2/3 ; 畀/bei2/4 ; 你/nei5/5
+m: 不好意思/bù hǎo yì si/0 ; 我/wǒ/1 ; 不小心/bù xiǎo xīn/2 ; 打/dǎ/3 ; 给/gěi/4 ; 你/nǐ/5 ; 了/le/-
+t: 唔好意思/m22 hɔu55 yi33 ɬu33/0 ; 我/ŋɔi33/1 ; 唔小心/m22 ɬiau55 ɬim335/2? ; 打诶/a55 ə33/3 ; 畀/i55/4 ; 你/ni33/5
+s: Perdón,/0 ; te/4,5 ; llamé/1,3 ; sin querer/2
+f: Pardon,/0 ; je/1 ; t'ai/4,5 ; appelé/3 ; par erreur/2
+d: Sorry,/0 ; ich/1 ; hab dich/4,5 ; aus Versehen/2 ; angerufen/3
+n: The pocket-dial apology. Same pattern as the reel with 電話 dropped: 打咗畀你 "called you".
+nt: 畀 i55, 打 a55 and 你 ni33 are in Stephen Li's dictionary; the sentence is put together here.
+
+@ Accidental Call | Call me back
+g: call / back / to / me
+y: 打/daa2/0 ; 返/faan1/1 ; 畀/bei2/2 ; 我/ngo5/3 ; 啦/laa1/-
+m: 回/huí/1 ; 电话/diàn huà/0 ; 给/gěi/2 ; 我/wǒ/3 ; 吧/ba/-
+t: 打/a55/0 ; 返/fan33/1 ; 畀/i55/2 ; 我/ŋɔi33/3 ; 啦/la55/-
+s: Devuélveme/1,2,3 ; la llamada/0
+f: Rappelle-moi/0,1,2,3
+d: Ruf mich/0,2,3 ; zurück/1
+n: 返 faan1 "back" goes right after the verb: 打返畀我 "call back to me" (not in the reel). Mandarin says 回电话 huí diàn huà "return the call".
+nt: 打 a55, 返 fan33 "to return" and 畀 i55 are in Stephen Li's dictionary; the sentence is put together here.
