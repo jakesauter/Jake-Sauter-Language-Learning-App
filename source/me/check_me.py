@@ -32,11 +32,11 @@ def problem(kind, where, text):
     print(f"{kind.upper():7} {where}: {text}")
 
 
-seen_vj, seen_tl = set(), set()
+seen_vj, seen_tl, seen_it = set(), set(), set()
 for path in files:
     base = path.split("/")[-1]
-    vj, tlf = base.startswith("vj"), base.startswith("tl")
-    tok_lines, full_lines = (VJ_LINES, ()) if vj else (("tl",), ()) if tlf else (TOKEN_LINES, FULL_LINES)
+    vj, tlf, itf = base.startswith("vj"), base.startswith("tl"), base.startswith("it_")
+    tok_lines, full_lines = (VJ_LINES, ()) if vj else (("tl",), ()) if tlf else (("it",), ()) if itf else (TOKEN_LINES, FULL_LINES)
     blocks, current = [], None
     for number, line in enumerate(open(path, encoding="utf-8"), 1):
         line = line.rstrip("\n")
@@ -56,6 +56,8 @@ for path in files:
             seen_vj.add(int(key))
         if tlf:
             seen_tl.add(int(key))
+        if itf:
+            seen_it.add(int(key))
         for tag in tok_lines + full_lines:
             if tag not in block["lines"]:
                 problem("error", where, f"missing {tag}: line")
@@ -91,5 +93,8 @@ if not sys.argv[2:]:
     gap = [i for i in range(len(phrases)) if i not in seen_tl]
     if gap:
         problem("warning", "tl", f"{len(gap)} sentence(s) without Tagalog, first {gap[:5]}")
+    gap = [i for i in range(len(phrases)) if i not in seen_it]
+    if gap:
+        problem("warning", "it", f"{len(gap)} sentence(s) without Italian, first {gap[:5]}")
 print(f"{len(files)} file(s): {errors} error(s), {warnings} warning(s)")
 sys.exit(1 if errors else 0)

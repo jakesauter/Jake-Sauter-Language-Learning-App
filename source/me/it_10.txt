@@ -1,0 +1,108 @@
+= 1004 I'm Chinese, you know?
+it: Sono/0,1 ; cinese/2 ; sai?/3
+= 1005 No way!
+it: Impossibile!/0
+= 1006 No wonder you speak so well.
+it: Ecco perché/0 ; parli/1,2 ; così bene/3
+= 1007 Where do you go to school?
+it: In che scuola/1 ; vai?/0,2
+= 1008 No, you're the good-looking one!
+it: No/- ; sei tu/0,1 ; quella bella!/2
+= 1009 My kids are excited to learn Tagalog.
+it: I miei figli/0 ; non vedono l'ora/1 ; di imparare/2 ; il tagalog/3
+= 1010 They don't want to go home, they want to stay here.
+it: Non vogliono/0,1 ; tornare a casa/2 ; vogliono/3 ; restare qui/4
+= 1011 Life is hard, but people are happy.
+it: La vita/0 ; è dura/1 ; ma/2 ; la gente/3 ; è felice/4
+= 1012 Time goes by so fast here.
+it: Qui/0 ; il tempo/1 ; passa/2 ; velocissimo/3
+= 1013 Can I take a picture with you?
+it: Posso/0 ; fare una foto/2 ; con te?/1
+= 1014 Nobody is playing badminton on the badminton court.
+it: Sul campo da badminton/0 ; nessuno/1 ; gioca a badminton/2
+= 1015 Someone is throwing a ball, though.
+it: Però/0 ; qualcuno/1 ; lancia/2 ; una palla/3
+= 1016 This is a running track.
+it: Questa/0 ; è/1 ; una pista di atletica/2
+= 1017 Someone is running on the track.
+it: Sulla pista/0 ; qualcuno/1 ; sta correndo/2
+= 1018 There's not a single person on the basketball court.
+it: Sul campo da basket/0 ; non c'è nessuno/1
+= 1019 Can you play basketball?
+it: Sai/0,1 ; giocare a basket?/2
+= 1020 How good are you at basketball?
+it: Come/3 ; giochi/0,2 ; a basket?/1
+= 1021 Don't be so stingy!
+it: Non/0 ; essere così/1 ; tirchio!/2
+= 1022 I'm Taishanese!
+it: Sono/0,1 ; di Taishan!/2
+= 1023 One steamed fish.
+it: Un/0 ; pesce/2 ; al vapore/1
+= 1024 Sit and eat with us!
+it: Siediti/0 ; e mangia/2 ; con noi!/1
+= 1025 Everything's homemade!
+it: È tutto/0,1 ; fatto in casa!/2
+= 1026 Take care, stay healthy!
+it: Abbi cura di te/0 ; stammi bene!/1,2
+= 1027 First, meatballs, obviously.
+it: Ovviamente/0 ; prima/1 ; le polpette/2
+= 1028 There are forks over there.
+it: Lì/0 ; ci sono/1 ; le forchette/2
+= 1029 We need that too.
+it: Ci serve/0,2 ; anche/1 ; quello/3
+= 1030 A cutlery tray.
+it: Un/0 ; portaposate/1
+= 1031 But I don't like it.
+it: Ma/0 ; non/2 ; mi piace/1,2,3
+= 1032 But we need a little basket.
+it: Ma/0 ; ci serve/1,2 ; un cestino/3
+= 1033 Why are you laughing?
+it: Perché/0 ; ridi?/1,2
+= 1034 Why are you so funny?
+it: Perché/0 ; sei/1 ; così divertente?/2
+= 1035 That's different.
+it: Quello/0 ; è diverso/1
+= 1036 You speak Mandarin?
+it: Parli/0,1 ; mandarino?/2
+= 1037 Just a little.
+it: Solo un po'/0
+= 1038 I'm American.
+it: Sono/0,1 ; americano/2
+= 1039 There's a Ganzhou Market nearby, right?
+it: Qui vicino/0 ; c'è/1 ; un mercato Ganzhou/2 ; vero?/3
+= 1040 I don't want the new part, I want the traditional one.
+it: Non voglio/0,1 ; la parte nuova/2 ; voglio/3 ; quella tradizionale/4
+= 1041 Can I get breakfast there?
+it: Lì/0 ; posso/1 ; fare colazione?/2,3
+= 1042 Do you have any barbacoa?
+it: Avete/0,1 ; la barbacoa?/2
+= 1043 Can I get this noodle bowl, but with fajita?
+it: Posso avere/0 ; questa ciotola di noodles/1 ; ma/2 ; con la fajita?/3
+= 1044 We don't have fajita.
+it: Non/1 ; abbiamo/0,1 ; fajita/2
+= 1045 Pho is like a Vietnamese broth with noodles and meat.
+it: Il pho/0 ; è come/1 ; un brodo vietnamita/2 ; con noodles/3 ; e carne/4
+= 1046 Egg rolls are like Vietnamese flautas.
+it: Gli involtini primavera/0 ; sono come/1 ; flautas/3 ; vietnamite/2
+= 1047 Do you have tamales?
+it: Avete/0,1 ; i tamales?/2
+= 1048 Waiter!
+it: Cameriere!/0
+= 1049 Can you handle this kind of chili?
+it: Reggi/0,1 ; questo tipo di/2 ; peperoncino?/3
+= 1050 Can you add some more chili for us?
+it: Ci/0 ; aggiunge/1 ; un po' di/2 ; peperoncino?/3
+= 1051 Sure, sure!
+it: Certo, certo!/0
+= 1052 I brought you a gift.
+it: Ti/3 ; ho portato/0,1 ; un regalo/2
+= 1053 Mooncakes for the Mid-Autumn Festival.
+it: Torte della luna/2 ; per/1 ; la Festa di metà autunno/0
+= 1054 Oh my heavens!
+it: Santo cielo!/0
+= 1055 You didn't have to buy this!
+it: Non dovevi/0 ; comprare/1 ; tutto questo!/2
+= 1056 Come in and hang out!
+it: Entra/0 ; e siediti/1 ; un po'!/2
+= 1057 Can you leave my mom your phone number?
+it: Puoi/0 ; lasciare/1 ; il tuo numero/2 ; a mia mamma?/3

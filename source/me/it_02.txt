@@ -1,0 +1,200 @@
+= 200 That's a good idea.
+it: È una/- ; buona/0 ; idea/1
+= 201 I agree.
+it: Sono/0 ; d'accordo/1
+= 202 Really?
+it: Davvero?/0
+= 203 That's so funny.
+it: Che/0 ; ridere!/1
+= 204 I'm so happy for you.
+it: Sono/0 ; così/2 ; contento/3 ; per te/1
+= 205 Congratulations!
+it: Congratulazioni!/0
+= 206 It's my turn.
+it: Tocca/1 ; a me/0
+= 207 Hurry up!
+it: Sbrigati!/0,1
+= 208 Wait a moment.
+it: Aspetta/0 ; un attimo/1
+= 209 Slow down.
+it: Rallenta/0,1
+= 210 What happened?
+it: Cosa/0 ; è successo?/1
+= 211 I got some good news today.
+it: Oggi/0 ; ho ricevuto/1,2 ; una/3 ; bella notizia/4
+= 212 What are you doing this weekend?
+it: Cosa/3 ; fai/0,2 ; questo fine settimana?/1
+= 213 Are you free tomorrow?
+it: Sei libero/0,2 ; domani?/1
+= 214 Let's meet at six.
+it: Vediamoci/0,2,3 ; alle sei/1
+= 215 I'll pick you up.
+it: Passo/0,1 ; a prenderti/2,3
+= 216 I'm on my way.
+it: Sto/0 ; arrivando/1,2
+= 217 I'll be there in ten minutes.
+it: Arrivo/0,2 ; tra dieci minuti/1
+= 218 Sorry to keep you waiting.
+it: Scusa/0 ; se/- ; ti ho fatto/1 ; aspettare/2 ; tanto/3
+= 219 Let's go home.
+it: Andiamo/0,2 ; a casa/1
+= 220 What time is it?
+it: Che ore/1 ; sono?/0
+= 221 It's almost dinner time.
+it: È quasi/0 ; ora/2 ; di cena/1
+= 222 I'm running late.
+it: Sono/0 ; in ritardo/1
+= 223 We have plenty of time.
+it: Abbiamo/0,1 ; un sacco di/2 ; tempo/3
+= 224 I'm running a little late.
+it: Sono/0 ; un po'/1 ; in ritardo/2
+= 225 What are your plans this weekend?
+it: Che/3 ; programmi/4 ; hai/1,2 ; per questo fine settimana?/0
+= 226 I'm going to bed.
+it: Vado/0,1 ; a letto/2
+= 227 Did you sleep well?
+it: Hai dormito/0,1 ; bene?/2
+= 228 Wake up, it's late.
+it: Svegliati/0 ; è/- ; già/1 ; tardi/2
+= 229 I'm going to take a shower.
+it: Vado/0,1 ; a farmi la doccia/2
+= 230 Can I borrow a towel?
+it: Posso/0 ; prendere/1 ; un/2 ; asciugamano?/3
+= 231 Where do you keep the cups?
+it: Dove/2 ; tieni/1 ; le tazze?/0
+= 232 Can I use your charger?
+it: Posso/0 ; usare/1 ; il tuo/2 ; caricatore?/3
+= 233 What's the wifi password?
+it: Qual è/2,3 ; la password/1 ; del wifi?/0
+= 234 Turn down the TV, please.
+it: Abbassa/1 ; la TV/2 ; per favore/0
+= 235 I'll take out the trash.
+it: Porto/2 ; fuori/2 ; io/0,1 ; la spazzatura/3
+= 236 Let me help you clean up.
+it: Lascia/0 ; che/- ; ti/3 ; aiuti/1,2 ; a sistemare/4
+= 237 I'll make the coffee.
+it: Il caffè/2 ; lo faccio/1 ; io/0
+= 238 We're out of milk.
+it: In casa/0 ; non c'è più/1,3 ; latte/2
+= 239 The kids are already asleep.
+it: I bambini/0 ; dormono/2 ; già/1
+= 240 What should we watch tonight?
+it: Cosa/3 ; guardiamo/1,2 ; stasera?/0
+= 241 Pick something, I don't care.
+it: Scegli tu/0,1 ; per me/2 ; è uguale/3
+= 242 This show is so boring.
+it: Questo/0 ; programma/1 ; è/- ; noiosissimo/2,3
+= 243 Turn it up, I can't hear.
+it: Alza/0 ; il volume/1 ; non/3 ; sento/2,3
+= 244 It's getting late, I'm going to bed.
+it: Si è fatto tardi/0 ; vado/1,2 ; a letto/3
+= 245 Don't stay up too late.
+it: Non/0 ; fare/- ; troppo tardi/2 ; la notte/1
+= 246 Lock the door before you go to bed.
+it: Prima di dormire/0 ; ricordati di/1 ; chiudere a chiave/2 ; la porta/3
+= 247 It's freezing in here.
+it: Qui/0 ; si gela/1,2,3
+= 248 Can you close the window?
+it: Puoi/0 ; chiudere/1 ; la finestra?/2
+= 249 Where did you put my keys?
+it: Dove/3 ; hai messo/0,1 ; le mie chiavi?/2
+= 250 I can't find my phone.
+it: Non/1 ; trovo/0,1 ; il telefono/2
+= 251 It's on the table.
+it: È/- ; sul/0 ; tavolo/1
+= 252 Dinner's almost ready, wash your hands.
+it: È quasi/0 ; pronta/1 ; la cena/2 ; andate a/3 ; lavarvi le mani/4
+= 253 Can you help me chop the vegetables?
+it: Puoi/0 ; aiutarmi/1 ; a tagliare/2 ; le verdure?/3
+= 254 How much salt should I add?
+it: Quanto/2 ; sale/3 ; devo/0 ; mettere?/1
+= 255 Taste this, is it good?
+it: Assaggia/0 ; questo/1 ; è buono?/2
+= 256 It needs a little more soy sauce.
+it: Ci vuole/0 ; un po' più/1 ; di salsa di soia/2
+= 257 Don't burn the rice!
+it: Non/0 ; bruciare/1 ; il riso!/2
+= 258 Who's doing the dishes tonight?
+it: Chi/1 ; lava/2 ; i piatti/3 ; stasera?/0
+= 259 It's your turn to do the dishes.
+it: Tocca a te/0 ; lavare/1 ; i piatti/2
+= 260 Did you turn off the stove?
+it: Hai spento/0,1,3 ; il fornello?/2
+= 261 Can you teach me grandma's recipe?
+it: Puoi/0 ; insegnarmi/1 ; la ricetta/2,4 ; della nonna?/3
+= 262 Let's have a barbecue on Sunday.
+it: Domenica/0 ; facciamo/1,3 ; una grigliata/2
+= 263 Should we invite your cousins?
+it: Invitiamo/0,1 ; anche/3 ; i tuoi cugini?/2
+= 264 I'll bring dessert.
+it: Il dolce/2 ; lo porto/1 ; io/0
+= 265 The wedding is next month.
+it: Il matrimonio/1 ; è/2 ; il mese prossimo/0
+= 266 What should I wear to the wedding?
+it: Cosa/5 ; mi/2 ; metto/4 ; per andare/0 ; al matrimonio?/1
+= 267 Have you bought a gift yet?
+it: Hai già/0,3 ; comprato/1 ; il regalo?/2
+= 268 Your cousin is having a baby!
+it: Tua cugina/0 ; aspetta/1,2 ; un bambino!/3
+= 269 When is the baby due?
+it: Quando/1 ; nasce/2 ; il bambino?/0
+= 270 Let's all go to dim sum on Saturday.
+it: Sabato/0 ; andiamo/2,4 ; tutti/1 ; a mangiare dim sum/3
+= 271 I'll call to book a table.
+it: Chiamo/0,1 ; per prenotare/2 ; un tavolo/3
+= 272 Who's coming to dinner?
+it: Chi/0 ; viene/1 ; a cena?/2
+= 273 Your aunt is coming to visit next week.
+it: Tua zia/0 ; viene/2 ; a trovarci/3 ; la settimana prossima/1
+= 274 She's staying with us for a few days.
+it: Resta/0,2 ; da noi/1 ; qualche giorno/3
+= 275 Let's clean the house before she comes.
+it: Prima che arrivi/0 ; puliamo/1,2,4 ; la casa/3
+= 276 How much longer until we get there?
+it: Quanto/0 ; manca/1,2 ; per/3 ; arrivare?/4
+= 277 Do we need to stop for a rest?
+it: Dobbiamo/0 ; fermarci/1 ; un attimo/2 ; a riposare?/3,4
+= 278 I'll drive, you can sleep.
+it: Guido/1 ; io/0 ; tu/2 ; puoi/3 ; dormire/4
+= 279 Do you need to use the bathroom?
+it: Devi/0,1 ; andare/2 ; in bagno?/3,4
+= 280 What time do we leave tomorrow?
+it: A che ora/2 ; partiamo/0,3 ; domani?/1
+= 281 Do you have everything?
+it: Hai/0 ; preso/- ; tutto?/1,2
+= 282 Don't forget your phone.
+it: Non/0 ; dimenticare/1 ; il telefono/2,3
+= 283 Put on your seatbelt.
+it: Allaccia/0,1 ; la cintura/2
+= 284 Is it far from here?
+it: È lontano/2 ; da/0 ; qui?/1
+= 285 We're almost there.
+it: Ci siamo/0 ; quasi/1,2,3
+= 286 Turn left here.
+it: Qui/0 ; gira/1 ; a sinistra/2
+= 287 Where should we park?
+it: Dove/3 ; parcheggiamo?/0,1,2
+= 288 I'm a little tired.
+it: Sono/0 ; un po'/1 ; stanco/2
+= 289 Let's take a photo together.
+it: Facciamoci/0,2,4 ; una foto/3 ; insieme/1
+= 290 Let's leave early to avoid traffic.
+it: Partiamo/0 ; presto/1 ; per evitare/2 ; il traffico/3
+= 291 The traffic is terrible.
+it: Il traffico/1 ; è terribile/0
+= 292 There's an accident ahead.
+it: C'è/1 ; un incidente/2 ; più avanti/0
+= 293 We need to get gas.
+it: Dobbiamo/0,1 ; fare benzina/2,3
+= 294 Can you give me directions?
+it: Puoi/0 ; indicarmi/1 ; la strada?/2
+= 295 Go straight, then turn right.
+it: Vai dritto/0 ; poi/1 ; gira/2 ; a destra/3
+= 296 It's across the street.
+it: È/0 ; dall'altra parte della strada/1
+= 297 It's just around the corner.
+it: È/- ; proprio/0 ; dietro l'angolo/1
+= 298 I'm lost.
+it: Mi sono perso/0,1
+= 299 Can you send me the address?
+it: Puoi/0 ; mandarmi/1,3 ; l'indirizzo?/2

@@ -1,0 +1,200 @@
+= 600 If you don't, I'll pick them for you.
+it: Se non/1 ; sai/0,1 ; te li/3,4 ; scelgo/5 ; io/2
+= 601 You asked me to pick, so they'll be good!
+it: Mi hai/0,1,2 ; chiesto di sceglierli/3 ; quindi/4 ; saranno buoni!/5
+= 602 Has this stall been here a long time?
+it: Questo banco/0 ; è qui/1 ; da tanto?/2
+= 603 Oh, decades!
+it: Oh/- ; da decenni!/0,1
+= 604 Thirty dollars is fine.
+it: Trenta/0 ; dollari/1 ; va bene/2
+= 605 Do you want some scallions?
+it: Vuoi/0 ; un po' di cipollotto?/1
+= 606 Are the scallions free?
+it: Il cipollotto/0 ; è/1 ; in omaggio?/2
+= 607 If you like it, come back for more!
+it: Se/3 ; ti piace/0,1,2 ; torna/4 ; a prenderne ancora!/5
+= 608 Thank you, thank you!
+it: Grazie/0 ; grazie!/1
+= 609 Have you eaten yet?
+it: Hai già/0,3 ; mangiato?/1,2
+= 610 I've eaten!
+it: Ho mangiato!/0
+= 611 Are you home yet?
+it: Sei/- ; arrivato/0 ; a casa?/1,2
+= 612 I'm home!
+it: Sono arrivato!/0
+= 613 Have you paid the bill?
+it: Hai pagato/0,2 ; il conto?/1
+= 614 I've paid!
+it: Ho pagato!/0
+= 615 Got it?
+it: Capito?/0,1
+= 616 Mouth
+it: Bocca/0
+= 617 To eat
+it: Mangiare/0
+= 618 To taste
+it: Assaggiare/0
+= 619 He has good character.
+it: Lui/0 ; ha/- ; un buon/2 ; carattere/1
+= 620 The sun
+it: Il sole/0
+= 621 New Year's Day
+it: Capodanno/0
+= 622 Tomorrow
+it: Domani/0
+= 623 Eye
+it: Occhio/0
+= 624 Hand
+it: Mano/0
+= 625 To look
+it: Guardare/0
+= 626 So much seafood!
+it: Quanti/0 ; frutti di mare!/1
+= 627 Hello, uncle, I want to buy some beef to stir-fry.
+it: Buongiorno/1 ; zio/0 ; vorrei/2,3 ; comprare/4 ; del manzo/5 ; da/6 ; saltare in padella/7
+= 628 How much do you want?
+it: Quanto/0 ; ne vuoi?/-
+= 629 Five hundred grams.
+it: Cinquecento/0 ; grammi/1
+= 630 Do you want it fatty?
+it: Lo vuoi/0,1 ; grasso?/2
+= 631 This one, this one.
+it: Questo/0 ; questo/1
+= 632 Thank you, thank you!
+it: Grazie/0 ; grazie!/0
+= 633 I bought some beef.
+it: Ho comprato/0,1 ; del manzo/2
+= 634 This cost sixty dollars.
+it: Questo/0 ; è costato/- ; sessanta/1 ; dollari/2
+= 635 I'm going to buy some vegetables.
+it: Vado/0,1 ; a comprare la verdura/2
+= 636 One watermelon.
+it: Un'/0 ; anguria/1
+= 637 Fifty-eight.
+it: Cinquantotto/0
+= 638 Can I pay with Octopus?
+it: Posso pagare/1 ; con Octopus?/0
+= 639 Yes, you can.
+it: Sì/0 ; certo/0
+= 640 I'll bag it for you.
+it: Te lo/1 ; metto/2 ; in una busta/2 ; io/0
+= 641 Ah, how much is it?
+it: Ah/- ; quanto costa?/0
+= 642 Ten dollars.
+it: Dieci/0 ; dollari/1
+= 643 I bought so much stuff.
+it: Ho comprato/0,1 ; un sacco di/2 ; roba/3
+= 644 It's so heavy!
+it: È/- ; pesantissimo!/0,1
+= 645 Let's go to Yuen Long to eat.
+it: Andiamo/0 ; a Yuen Long/1 ; a mangiare/2
+= 646 Chicken wing tips
+it: Punte d'ala di pollo/0
+= 647 Finished eating
+it: Finito di mangiare/0
+= 648 Sweet potato
+it: Patata dolce/0
+= 649 Cat
+it: Gatto/0
+= 650 Camera
+it: Macchina fotografica/0
+= 651 Bus
+it: Autobus/0
+= 652 Bubble tea
+it: Bubble tea/0
+= 653 Capsule toy
+it: Giocattolo a sorpresa/0
+= 654 Sichuan fish with pickled greens
+it: Pesce con verdure in salamoia/0
+= 655 Pay the bill
+it: Pagare il conto/0
+= 656 So full!
+it: Che/0 ; pieno!/1
+= 657 Go home
+it: Tornare a casa/0
+= 658 Mommy, your husband is calling!
+it: Mamma/0 ; tuo marito/1 ; ti sta chiamando!/2
+= 659 I'm busy right now, answer it for me.
+it: Adesso/1 ; sono/0 ; impegnata/2 ; rispondi/5 ; tu/3 ; per me/4
+= 660 What should I say?
+it: Cosa/2 ; devo/0,1 ; dire?/3
+= 661 Just say it the way I always do.
+it: Di'/5 ; solo/4 ; quello che/2 ; dico/0 ; sempre/1 ; io/0 ; e basta/6
+= 662 Where on earth have you been?!
+it: Dove/2 ; diavolo/0 ; sei finito?!/1
+= 663 What time is it now?!
+it: Che ore/1 ; sono/- ; adesso?!/0
+= 664 Get back here right now!
+it: Torna/2 ; subito/1 ; qui!/0
+= 665 Excuse me!
+it: Scusi!/0
+= 666 Handsome, what would you like?
+it: Bello/0 ; cosa/2 ; desideri?/1
+= 667 Do you have any sugar?
+it: Avete/0 ; dello zucchero?/1
+= 668 Oh, soup!
+it: Ah/0 ; la zuppa!/1
+= 669 Borscht, Chinese soup or cream soup
+it: Boršč/0 ; zuppa cinese/1 ; o vellutata/2
+= 670 Sugar! Not soup!
+it: Zucchero!/0 ; Non/1 ; zuppa!/2
+= 671 So, is there any sugar?
+it: Allora/0 ; c'è/1 ; zucchero?/2
+= 672 Thanks (for the help)!
+it: Grazie!/0
+= 673 Thank you (for the gift)!
+it: Grazie!/0
+= 674 No problem.
+it: Nessun/0 ; problema/1
+= 675 You're welcome.
+it: Prego/0,1
+= 676 No need!
+it: Non c'è bisogno!/0
+= 677 Don't mention it, it's nothing.
+it: Figurati/0
+= 678 Oh, stop it! (between friends)
+it: Ma dai/0 ; smettila!/1
+= 679 I'm eating.
+it: Sto/2 ; mangiando/0,1
+= 680 He's running.
+it: Sta/2 ; correndo/0,1
+= 681 They're sleeping.
+it: Stanno/2 ; dormendo/0,1
+= 682 She did it.
+it: L'ha/0,2 ; fatto/1 ; lei/0
+= 683 I'm going to have lunch.
+it: Sto per/1 ; pranzare/0,2,3
+= 684 She's about to arrive.
+it: Sta per/1 ; arrivare/2 ; lei/0
+= 685 I've had lunch.
+it: Ho/0 ; già/2 ; pranzato/1,3
+= 686 I've watched the movie.
+it: Ho/0 ; già/2 ; visto/1 ; il film/3,4
+= 687 I need to poop so bad!
+it: Devo/0 ; proprio/1 ; fare la cacca!/2
+= 688 I need to pee.
+it: Devo/0 ; fare pipì/1
+= 689 I'll go to the bathroom first.
+it: Prima/3 ; vado/0,1 ; in bagno/2
+= 690 Where's the bathroom?
+it: Dov'è/1,2 ; il bagno?/0
+= 691 Can I use your bathroom?
+it: Posso/0 ; usare/1,3 ; il bagno?/2
+= 692 There's no toilet paper!
+it: Non c'è/0 ; carta igienica!/1
+= 693 Remember to wash your hands!
+it: Ricordati/0 ; di lavarti le mani!/1
+= 694 Seriously?!
+it: Ma sul serio?!/0
+= 695 Are you kidding me? That's so expensive!
+it: Scherzi?/0 ; È/- ; carissimo!/1,2
+= 696 Really?
+it: Davvero?/0
+= 697 You must be joking!
+it: Starai/0 ; scherzando!/1,2
+= 698 That's ridiculous!
+it: È/- ; ridicolo!/0,1
+= 699 You scared me to death!
+it: Mi hai fatto/1 ; morire di paura!/0

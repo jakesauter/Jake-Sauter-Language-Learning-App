@@ -1,0 +1,208 @@
+= 900 Let it steep for a bit.
+it: Lascialo/0,1 ; in infusione/2 ; un po'/3
+= 901 The tea smells really good.
+it: Il tè/0 ; ha/- ; un profumo/2 ; buonissimo/1
+= 902 It tastes really good.
+it: È/- ; davvero/0 ; buono/1
+= 903 Where is my money?
+it: Dove/3 ; sono/2 ; i miei/0 ; soldi?/1
+= 904 Color
+it: Colore/0
+= 905 What color do you like?
+it: Che/2 ; colore/3 ; ti piace?/0,1
+= 906 Dark color
+it: Colore/1 ; scuro/0
+= 907 Light color
+it: Colore/1 ; chiaro/0
+= 908 Dark gray
+it: Grigio/1,2 ; scuro/0
+= 909 Light gray
+it: Grigio/1,2 ; chiaro/0
+= 910 Bright red
+it: Rosso/1,2 ; acceso/0
+= 911 Bro
+it: Fratello/0
+= 912 Of course!
+it: Certo!/0
+= 913 What's that supposed to mean?
+it: Che/1 ; vuol dire/2 ; questo?/0
+= 914 Do you get it or not?
+it: Capisci/0,1 ; o no?/2,3
+= 915 Dongzhimen is definitely Beijing
+it: Dongzhimen/0 ; è/2 ; sicuramente/1 ; Pechino/3
+= 916 We're old Beijingers
+it: Siamo/0,1 ; pechinesi/3 ; doc/2
+= 917 Eat lamb skewers
+it: Mangiare/0 ; spiedini/2 ; di agnello/1
+= 918 Drink douzhi
+it: Bere/0 ; douzhi/1,2
+= 919 I'm almost there
+it: Sto/0 ; per/1 ; arrivare/2
+= 920 I'm about to fall asleep
+it: Sto/0 ; per/1 ; addormentarmi/2
+= 921 I'm going crazy
+it: Sto/0 ; per/1 ; impazzire/2
+= 922 It's about to rain
+it: Sta per/0 ; piovere/1
+= 923 She accidentally called me
+it: Mi/4,5 ; ha chiamato/2,3 ; per sbaglio/1 ; lei/0
+= 924 Call me
+it: Chiamami/0,1,2
+= 925 Sorry, I called you by accident
+it: Scusa/0 ; ti/4,5 ; ho chiamato/1,3 ; per sbaglio/2
+= 926 Call me back
+it: Richiamami/0,1,2,3
+= 927 Let me pour you some tea
+it: Ti/2 ; verso/0,1 ; il tè/3
+= 928 Tap the table three times
+it: Batti/0 ; tre volte/1 ; sul tavolo/2
+= 929 That's enough, thanks
+it: Basta così/0 ; grazie/1
+= 930 No words needed
+it: Non servono/0 ; parole/1
+= 931 Good morning, grandma!
+it: Buongiorno/1 ; nonna!/0
+= 932 How old are you?
+it: Quanti anni/1,2 ; hai?/0
+= 933 I'm three years old.
+it: Ho/0 ; tre/1 ; anni/2
+= 934 He's your little brother.
+it: Lui/0 ; è/1 ; il tuo/2 ; fratellino/3
+= 935 You're his big brother.
+it: Tu/0 ; sei/1 ; il suo/2 ; fratellone/3
+= 936 Drink some water.
+it: Bevi/0 ; un po' d'acqua/1
+= 937 It snowed in Beijing last night.
+it: Ieri sera/0 ; a Pechino/1 ; ha nevicato/2
+= 938 Foreign students suddenly started singing Chinese songs.
+it: Gli studenti stranieri/0 ; all'improvviso/1 ; hanno iniziato a cantare/2 ; canzoni cinesi/3
+= 939 Everyone was so warm.
+it: Erano/- ; tutti/0,1 ; così/2 ; calorosi/3
+= 940 One plain egg crepe
+it: Una/0 ; porzione/1 ; di crêpe all'uovo/3 ; semplice/2
+= 941 Add an egg.
+it: Aggiungi/0 ; un/1 ; uovo/2
+= 942 What kind of egg is this?
+it: Che/2 ; uovo/3 ; è/1 ; questo?/0
+= 943 They were kidding you.
+it: Ti/1 ; stavano prendendo in giro/0,2
+= 944 That's 95 dollars.
+it: In totale/0 ; novantacinque/1 ; dollari/2
+= 945 Onion and cilantro?
+it: Cipolla/0 ; e/1 ; coriandolo?/2
+= 946 Just onion and green salsa.
+it: Solo/0 ; cipolla/1 ; e/2 ; salsa verde/3
+= 947 Five with everything for Mom.
+it: Cinque/0 ; con tutto/1,2 ; per la mamma/3
+= 948 Horchata, please.
+it: Una/1 ; horchata/2 ; per favore/0
+= 949 That'll be $43.20.
+it: Fanno/0 ; quarantatré/1 ; dollari/2 ; e venti/3
+= 950 A photo?
+it: Una/0 ; foto?/1
+= 951 Yes, I can show you.
+it: Sì/0 ; posso/1,2 ; fargliela vedere/3
+= 952 Don't you like your current head?
+it: Non/1 ; ti piace/0,1 ; la tua/2 ; testa/4 ; attuale?/3
+= 953 I mean your current hair!
+it: Voglio dire/0 ; i tuoi capelli/2 ; attuali!/1
+= 954 Spicy or not?
+it: Piccante/1 ; o no?/0
+= 955 Just a little.
+it: Solo un pochino/0
+= 956 This is very hot!
+it: Questo/0 ; scotta!/1
+= 957 Don't touch it!
+it: Non/0 ; toccarlo!/1
+= 958 Delicious!
+it: Buonissimo!/0
+= 959 Do you speak Cantonese?
+it: Parli/0,1,2 ; cantonese?/3
+= 960 I understand it, but I can't speak it.
+it: Lo capisco/0,1 ; ma/2 ; non/3 ; lo so parlare/4
+= 961 Knowing Cantonese makes life in Guangzhou easier.
+it: Sapere il cantonese/0 ; rende/3 ; la vita/2 ; a Canton/1 ; più facile/4
+= 962 I listened to a lot of Cantonese songs.
+it: Ho ascoltato/0,1 ; tante/2 ; canzoni cantonesi/3
+= 963 Where I'm from, we speak Baakwaa.
+it: Da me/0 ; si parla/1 ; il baakwaa/2
+= 964 Seared salmon sushi.
+it: Sushi/2 ; di salmone/1 ; scottato/0
+= 965 Salmon? What's that?
+it: Salmone?/0 ; Cos'è/1,2 ; ?/-
+= 966 What's sushi in Cantonese?
+it: Come/2 ; si dice/3 ; sushi/0 ; in cantonese?/1
+= 967 I love barbecue.
+it: Adoro/0,1 ; il barbecue/2
+= 968 What's his name?
+it: Come/2 ; si chiama?/0,1
+= 969 You're so cute!
+it: Sei/0 ; carinissimo!/1
+= 970 Why are you so fat?
+it: Perché/0 ; sei/1 ; così grasso?/2
+= 971 I came here because of him.
+it: Sono venuto qui/0,2 ; per lui/1
+= 972 Nice to meet you.
+it: Piacere/0 ; di conoscerti/1
+= 973 Coming through!
+it: Permesso!/0
+= 974 Excuse me, coming through.
+it: Scusi/0 ; permesso/1
+= 975 What are you doing today?
+it: Cosa/2 ; fai/0,2 ; oggi?/1
+= 976 After this, I go back home.
+it: Finito questo/0 ; me ne/1 ; torno/2 ; a casa/3
+= 977 I went from south to north by motorbike.
+it: Sono andata/0 ; in moto/1 ; da sud/2 ; a nord/3
+= 978 Which country is your favorite?
+it: Qual è/2 ; il tuo paese/0,3 ; preferito?/1
+= 979 Can I scan the code?
+it: Posso/0,1 ; scansionare il codice?/2
+= 980 Fifteen thousand.
+it: Quindicimila/0
+= 981 Thank you!
+it: Grazie!/0
+= 982 I'm so grateful.
+it: Ti sono/- ; così/0 ; grato/1
+= 983 I can't believe my eyes!
+it: Non credo/0 ; ai miei occhi!/1
+= 984 This road isn't easy to ride.
+it: Questa strada/0 ; non è/1 ; facile/2
+= 985 You came from over there, right?
+it: Vieni/0,2 ; da lì/1 ; vero?/3
+= 986 It's all downhill from here.
+it: Da qui/0 ; è tutta/1,2 ; discesa/3
+= 987 Where are you going?
+it: Dove/2 ; vai?/0,1
+= 988 Put your bike on my truck.
+it: Metti/1 ; la tua bici/0 ; sul mio furgone/2
+= 989 Do you take protein powder?
+it: Prendi/0,1 ; le proteine in polvere?/2
+= 990 Don't just say "white powder"!
+it: Non/0 ; dire/1 ; solo "polvere bianca"!/2
+= 991 It's protein powder!
+it: Sono/0 ; proteine in polvere!/1
+= 992 Do you have lamb skewers?
+it: Avete/0,1 ; spiedini di agnello?/2
+= 993 What's the minimum order?
+it: Quanti/3 ; bisogna/1 ; ordinarne/2 ; come minimo?/0
+= 994 One order of lamb skewers first.
+it: Per iniziare/0 ; una porzione/1,2 ; di spiedini di agnello/3
+= 995 Which country are you from?
+it: Di che paese/2,3 ; siete?/0,1
+= 996 Guess!
+it: Indovina!/0,1
+= 997 Lots of people think we look Russian.
+it: Tanta gente/0 ; pensa/1 ; che sembriamo/2,3 ; russi/4
+= 998 My motorbike's turn signals don't work.
+it: Le frecce/1 ; della mia moto/0 ; non funzionano/2
+= 999 Can I get an oil change here?
+it: Posso/1 ; fare il cambio dell'olio/2 ; qui?/0
+= 1000 Do you have a girlfriend?
+it: Hai/0,1 ; la ragazza?/2
+= 1001 Not yet.
+it: Non ancora/0
+= 1002 How long have you been selling jackfruit?
+it: Da quanto tempo/2 ; vendi/0 ; il jackfruit?/1
+= 1003 Wow, you look so young!
+it: Wow/0 ; sembri/1,2 ; così giovane!/3

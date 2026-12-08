@@ -1,0 +1,200 @@
+= 700 Our lives are destined to be full of ups and downs.
+it: La nostra/0 ; vita/1 ; è destinata/2 ; a essere piena di alti e bassi/3
+= 701 We came crying; we must walk on smiling.
+it: Siamo arrivati/1 ; piangendo/0 ; dobbiamo/2 ; andare avanti/4 ; sorridendo/3
+= 702 Oh friends, let's always remember this together.
+it: Amici/0 ; ricordiamolo/1,3 ; sempre/3 ; insieme/2
+= 703 Our brotherhood will last a lifetime.
+it: La nostra/0 ; fratellanza/2 ; durerà/3 ; tutta la vita/1
+= 704 I love you.
+it: Ti/2 ; amo/0,1
+= 705 May your grand plans come true!
+it: Che i tuoi grandi progetti/2 ; si realizzino/1 ; alla grande!/0
+= 706 Singing karaoke in the villa.
+it: Cantare al karaoke/3 ; nella/0,2 ; villa/1
+= 707 There's a silver arowana in the pond.
+it: Nello stagno/0,1 ; c'è/2 ; un arowana argentato/3
+= 708 Even Guan Gong nods: you've got real skill.
+it: Persino Guan Gong/0,1 ; annuisce/2 ; hai vero talento/3
+= 709 Good luck won't always be on your side.
+it: La fortuna/0 ; non/1 ; sarà sempre/2 ; dalla tua parte/3
+= 710 If you're going to play, play big.
+it: Se giochi/0 ; devi/1 ; giocare/2 ; in grande/3
+= 711 I hug the cat.
+it: Abbraccio/0,1 ; il gatto/2
+= 712 I kiss the cat.
+it: Bacio/0,1 ; il gatto/2
+= 713 I pet the cat.
+it: Accarezzo/0,1 ; il gatto/2
+= 714 I pat the cat.
+it: Do dei colpetti/0,1 ; al gatto/2
+= 715 I play with my cat.
+it: Gioco/0,1 ; con il mio gatto/2
+= 716 I feed the cat.
+it: Do da mangiare/0,1 ; al gatto/2
+= 717 usually
+it: di solito/0
+= 718 to study
+it: studiare/0
+= 719 never
+it: mai/0
+= 720 actually
+it: in realtà/0
+= 721 often
+it: spesso/0
+= 722 Where is it?
+it: Dov'è?/0,1
+= 723 I don't know.
+it: Non/0 ; lo so/1
+= 724 How do we get there?
+it: Come/0 ; ci arriviamo?/1
+= 725 I don't know the way.
+it: Non/1 ; conosco/0 ; la strada/2
+= 726 What should we do?
+it: Come/0 ; facciamo?/1
+= 727 I'm lost.
+it: Mi sono perso/0,1
+= 728 want / don't want
+it: volere/0 ; non volere/1
+= 729 good / not good
+it: buono/0 ; non buono/1
+= 730 it is / it isn't
+it: sì/0 ; no/1
+= 731 know / don't know
+it: sapere/0 ; non sapere/1
+= 732 can / can't
+it: potere/0 ; non potere/1
+= 733 Who did this?
+it: Chi/0 ; è stato?/1
+= 734 Did you do this?
+it: Questo/0 ; l'hai fatto/2 ; tu?/1
+= 735 Was it you who did this?
+it: Sei stato/0 ; tu/1 ; a farlo?/2
+= 736 Don't do it again!
+it: Non/0 ; farlo/2 ; più!/1
+= 737 Don't pretend to be asleep!
+it: Non/0 ; fare finta/1 ; di dormire!/2
+= 738 I
+it: io/0
+= 739 you
+it: tu/0
+= 740 we
+it: noi/0
+= 741 he
+it: lui/0
+= 742 she
+it: lei/0
+= 743 they (all men)
+it: loro/0
+= 744 they (all women)
+it: loro/0
+= 745 it
+it: esso/0
+= 746 It's a dog.
+it: È/0,1 ; un cane/2
+= 747 I'd like to see a Chinese medicine doctor.
+it: Vorrei/0,1 ; vedere/2 ; un medico di medicina cinese/3
+= 748 What brings you in?
+it: Cosa/1 ; la porta/0 ; qui?/2
+= 749 Am I going to die?
+it: Sto/0 ; per morire?/1,2
+= 750 What time do you go to sleep?
+it: A che ora/1 ; vai a dormire?/0,2
+= 751 You should be asleep by eleven.
+it: Dovresti/0,2 ; dormire/3 ; entro le undici/1
+= 752 My muscles feel a bit sore.
+it: Ho/- ; i muscoli/- ; un po'/0 ; indolenziti/1
+= 753 No need for medicine, just sleep more.
+it: Non servono/0 ; medicine/1 ; basta/3 ; dormire di più/2
+= 754 How much is the consultation?
+it: Quanto/1 ; costa/1 ; la visita?/0
+= 755 Do you have some medicine I could try?
+it: Ha/0 ; qualche medicina/1 ; che potrei/2 ; provare?/4
+= 756 I'm so frustrated.
+it: Sono/0 ; così/1 ; frustrato/2
+= 757 Why do I have to think for so long?
+it: Perché/0 ; devo/1 ; pensarci/2 ; così tanto?/3
+= 758 I want to understand right away.
+it: Voglio/0,1 ; capire/3 ; subito/2
+= 759 It doesn't happen in a day or two.
+it: Non/0 ; succede in un giorno o due/1
+= 760 You're making progress.
+it: Stai/0 ; facendo progressi/1
+= 761 You have to trust the process.
+it: Devi/0,1 ; fidarti/2 ; del processo/3
+= 762 I'm your boss.
+it: Sono/0,1 ; il tuo/2 ; capo/3
+= 763 The boss drinks first.
+it: Il capo/0 ; beve/1 ; per primo/2
+= 764 This tastes so good!
+it: È/- ; buonissimo!/0,1
+= 765 I told you it's good.
+it: Te l'avevo detto/0,1 ; che è buono/2
+= 766 It's not blue, it's green.
+it: Non/0 ; è blu/1 ; è/2 ; verde/3
+= 767 My friend and I went out for hot pot.
+it: Io/0 ; e/1 ; il mio amico/2 ; siamo usciti/3 ; a mangiare hot pot/4
+= 768 This is my dipping sauce.
+it: Questa/0 ; è/1 ; la mia/2 ; salsa/3
+= 769 My friend is cooking the food.
+it: Il mio amico/0 ; sta cucinando/1
+= 770 It's so delicious!
+it: È/- ; buonissimo!/0,1
+= 771 I need to blow on it first.
+it: Prima/3 ; devo/0,1 ; soffiarci sopra/2
+= 772 We're almost done eating.
+it: Abbiamo/0 ; quasi/1 ; finito di mangiare/2
+= 773 I hope to come back next time.
+it: Spero/0 ; di tornare/2 ; la prossima volta/1
+= 774 I'm in the Korean countryside.
+it: Sono/0,1 ; nella campagna/3 ; coreana/2
+= 775 Let's go hiking.
+it: Andiamo/0,1 ; a fare escursioni/2
+= 776 The scenery is so beautiful.
+it: Il paesaggio/0 ; è/- ; bellissimo/1,2
+= 777 Take a photo of me, please.
+it: Mi fai/0 ; una foto/1 ; per favore?/-
+= 778 The air is so fresh.
+it: L'aria/0 ; è/- ; così/1 ; fresca/2
+= 779 What a coincidence!
+it: Che/0 ; coincidenza!/1
+= 780 Are you Chinese?
+it: Sei/0,1 ; cinese?/2
+= 781 I'm Chinese too.
+it: Anch'io/0,1 ; sono/2 ; cinese/3
+= 782 Do you like kittens?
+it: Ti piacciono/0,1 ; i gattini?/2
+= 783 I like kittens too.
+it: Anche a me/0,1 ; piacciono/2 ; i gattini/3
+= 784 Do you like Americanos?
+it: Ti piace/0,1 ; bere/2 ; l'americano?/3
+= 785 Yes, I like it.
+it: Sì/0 ; mi piace/1,2,3
+= 786 What do I do?!
+it: Come/0 ; faccio?!/1
+= 787 There's not enough time!
+it: Non c'è/0 ; abbastanza/1 ; tempo!/2
+= 788 There's no time!
+it: Non c'è/0 ; tempo!/1
+= 789 What happened, Uncle Chan?
+it: Che succede/0 ; zio Chan?/1
+= 790 Hurry up!
+it: Sbrigati!/0
+= 791 She got rejected.
+it: Lei/0 ; è stata respinta/1
+= 792 He stood me up.
+it: Mi/1 ; ha dato buca/1 ; lui/0
+= 793 This job is really draining.
+it: Questo lavoro/0 ; è davvero sfiancante/1
+= 794 I can't bear to watch.
+it: Non/1 ; ce la faccio/0,1 ; a guardare/1
+= 795 Starting today, I'm going to lose weight.
+it: Da/0 ; oggi/1 ; comincio/2,3,4 ; a dimagrire/5
+= 796 I'll go running every day.
+it: Andrò/0,1 ; a correre/4 ; tutti i giorni/2,3
+= 797 You can do it!
+it: Forza!/0
+= 798 But I think...
+it: Ma/0 ; io/1 ; penso.../2
+= 799 Drinking hot milk tea in summer beats running.
+it: D'estate/0 ; bere/1 ; il tè al latte caldo/2 ; è meglio che/3 ; correre/4

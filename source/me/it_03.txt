@@ -1,0 +1,200 @@
+= 300 Let's take the subway.
+it: Prendiamo/0,1,3 ; la metro/2
+= 301 Where is the bus stop?
+it: Dov'è/1,2 ; la fermata dell'autobus?/0
+= 302 I'll get a taxi.
+it: Chiamo/0,1 ; un taxi/2
+= 303 Traffic was terrible today.
+it: Oggi/0 ; il traffico/1 ; era/- ; terribile/2,3
+= 304 We are going on a cruise.
+it: Andiamo/0,1,2 ; in crociera/3
+= 305 Have you ever been on a cruise?
+it: Sei mai/0,1 ; stato/2 ; in crociera?/3
+= 306 I get seasick.
+it: Soffro/0,1 ; il mal di mare/2
+= 307 The ship is huge.
+it: La nave/0,1 ; è/- ; enorme/2,3
+= 308 What time do we board?
+it: A che ora/1 ; ci imbarchiamo?/0,2
+= 309 Let's watch the sunset from the deck.
+it: Guardiamo/0,2,4 ; il tramonto/3 ; dal ponte/1
+= 310 Where are you going on vacation?
+it: Dove/2 ; vai/0,1 ; in vacanza?/3
+= 311 We're going to Hong Kong.
+it: Andiamo/0,1 ; a Hong Kong/2
+= 312 Have you been to China?
+it: Sei mai/0,1 ; stato/2 ; in Cina?/3
+= 313 I want to visit Taishan someday.
+it: Un giorno/1 ; voglio/0,2 ; andare/3 ; a Taishan/4
+= 314 How long is the flight?
+it: Quanto/2 ; dura/1 ; il volo?/0
+= 315 I need to pack my suitcase.
+it: Devo/0,1 ; fare/2 ; la valigia/3
+= 316 Did you bring your passport?
+it: Hai preso/0,1,3 ; il passaporto?/2
+= 317 Our flight is delayed.
+it: Il nostro/0 ; volo/1 ; è in ritardo/2
+= 318 The hotel is very nice.
+it: L'hotel/1 ; è/- ; molto/2 ; bello/3
+= 319 Let's take a lot of photos.
+it: Facciamo/0,1,4 ; tante/2 ; foto/3
+= 320 I'll send you the pictures.
+it: Ti/3 ; mando/0,1 ; le foto/2
+= 321 How was your trip?
+it: Com'è andato/2 ; il tuo/0 ; viaggio?/1
+= 322 I had a great time.
+it: Mi sono/0 ; divertito/1,2 ; tantissimo/2
+= 323 I can't wait to come back.
+it: Non vedo l'ora/0,1 ; di tornare/2
+= 324 It's so hot today.
+it: Oggi/2 ; fa/- ; caldissimo/0,1
+= 325 Is it going to rain tomorrow?
+it: Domani/2 ; pioverà?/0,1,3
+= 326 It's very cold outside.
+it: Fuori/2 ; fa/- ; molto/0 ; freddo/1
+= 327 Remember to bring a jacket.
+it: Ricordati/0 ; di portare/1 ; una/2 ; giacca/3
+= 328 The weather is really nice today.
+it: Oggi/3 ; il tempo/0 ; è/- ; davvero/1 ; bello/2
+= 329 It's windy today.
+it: Oggi/0 ; c'è/1 ; molto vento/1,2
+= 330 It's going to be sunny tomorrow.
+it: Domani/0 ; ci sarà/1 ; il sole/2
+= 331 Bring an umbrella.
+it: Porta/0 ; un/1 ; ombrello/2
+= 332 Are you cold?
+it: Hai/0 ; freddo?/1
+= 333 Turn on the air conditioning.
+it: Accendi/0,2 ; l'aria condizionata/1
+= 334 How's work been lately?
+it: Come/0,3 ; va/0 ; il lavoro/1 ; ultimamente?/2
+= 335 Are you busy at work?
+it: Sei/0 ; impegnato/1 ; al lavoro?/2
+= 336 What do you do for work?
+it: Che/0 ; lavoro/3 ; fai?/1,2
+= 337 I work with computers.
+it: Lavoro/0,1,2 ; con i computer/3
+= 338 Don't work yourself too hard!
+it: Non/0 ; stancarti/2 ; troppo!/1,3
+= 339 How was your day?
+it: Com'è andata/2 ; la tua/0 ; giornata?/1
+= 340 When do you finish work?
+it: Quando/1 ; finisci/0 ; di lavorare?/2
+= 341 Do you work tomorrow?
+it: Domani/1 ; lavori?/0,2,3
+= 342 I'm on vacation this week.
+it: Questa settimana/1 ; sono/0 ; in ferie/2
+= 343 My work is very busy.
+it: Il mio/0 ; lavoro/1 ; è/- ; molto/2 ; impegnativo/3
+= 344 How's your job going?
+it: Come/2 ; va/2 ; il tuo/0 ; lavoro?/1
+= 345 I have a meeting tomorrow.
+it: Domani/1 ; ho/0,2 ; una riunione/3
+= 346 I have to work late tonight.
+it: Stasera/1 ; devo/0,2 ; fare gli straordinari/3
+= 347 I work from home.
+it: Lavoro/0,2 ; da casa/1
+= 348 My boss is very nice.
+it: Il mio/0 ; capo/1 ; è/- ; molto/2 ; gentile/3
+= 349 I got a new job.
+it: Ho trovato/0,1 ; un nuovo lavoro/2
+= 350 I'm off tomorrow.
+it: Domani/1 ; sono/0 ; libero/2
+= 351 I'm so tired after work.
+it: Dopo il lavoro/0 ; sono/- ; stanchissimo/1,2
+= 352 I'm so tired, work was crazy.
+it: Sono/0 ; stanchissimo/1,2 ; il lavoro/3 ; era una follia/4
+= 353 My boss gave me a lot of work.
+it: Il mio capo/0 ; mi/2 ; ha dato/1 ; un sacco di/3 ; lavoro/4
+= 354 I finally finished my project.
+it: Ho/0 ; finalmente/1 ; finito/2 ; il mio progetto/3
+= 355 What grade are you in?
+it: Che classe/2 ; fai?/0,1
+= 356 How was school today?
+it: Com'è andata/2 ; a scuola/1 ; oggi?/0
+= 357 Do you have homework?
+it: Hai/0,1 ; compiti?/2
+= 358 Did you finish your homework?
+it: Hai finito/0,1,3 ; i compiti?/2
+= 359 What's your favorite subject?
+it: Qual è/2 ; la tua/0 ; materia/3 ; preferita?/1
+= 360 Do you like your teacher?
+it: Ti piace/0,1 ; la tua/2 ; maestra?/3
+= 361 When does school start?
+it: Quando/0 ; inizia la scuola?/1
+= 362 I studied computer science in college.
+it: All'università/1 ; ho studiato/0,2 ; informatica/3
+= 363 Did you go to university?
+it: Hai fatto/0,1,2 ; l'università?/3
+= 364 What do you do for fun?
+it: Cosa/3 ; fai/0,2 ; di solito/1 ; per divertirti?/-
+= 365 What are your hobbies?
+it: Quali/2 ; sono i tuoi/0,1 ; hobby?/3
+= 366 I like to cook.
+it: Mi piace/0,1 ; cucinare/2
+= 367 I like to read.
+it: Mi piace/0,1 ; leggere/2
+= 368 Do you like to watch movies?
+it: Ti piace/0,1 ; guardare film?/2
+= 369 Have you seen this show?
+it: Hai visto/0,1,4 ; questo/2 ; programma?/3
+= 370 Let's play cards.
+it: Giochiamo/0,1,2 ; a carte/1
+= 371 Do you want to play a game?
+it: Vuoi/0,1 ; fare/2 ; un gioco?/3
+= 372 I'm not very good at this.
+it: Non/1 ; sono/0 ; molto/1 ; bravo/2 ; in questo/3
+= 373 You're really good at that.
+it: Sei/0 ; davvero/1 ; bravo/2
+= 374 Do you play any sports?
+it: Fai/0,1,2 ; qualche sport?/3
+= 375 Do you want to go swimming?
+it: Vuoi/0,1 ; andare/2 ; a nuotare?/3
+= 376 Is the water cold?
+it: L'acqua/1,2 ; è fredda?/0,3
+= 377 I forgot to bring my swimsuit.
+it: Ho dimenticato/0,1 ; di portare/2 ; il costume/3
+= 378 Be careful, the water is deep.
+it: Attenzione/0 ; l'acqua/1 ; è/- ; molto/2 ; profonda/3
+= 379 Let's go to the beach.
+it: Andiamo/0,1,3 ; al mare/2
+= 380 Put on sunscreen.
+it: Metti/0 ; la crema solare/1
+= 381 Can you swim?
+it: Sai/0,1 ; nuotare?/2
+= 382 The water is warm.
+it: L'acqua/0,1 ; è/- ; calda/2,3
+= 383 I like to swim.
+it: Mi piace/0,1 ; nuotare/2
+= 384 I swim every morning.
+it: Nuoto/0,2 ; ogni mattina/1
+= 385 The pool is too crowded.
+it: La piscina/0,1 ; è/- ; troppo/2 ; affollata/3
+= 386 Let's go for a swim.
+it: Andiamo/0,1,3 ; a nuotare/2
+= 387 I go running every day.
+it: Corro/0,2 ; ogni giorno/1
+= 388 Let's go for a run.
+it: Andiamo/0,2 ; a correre/1
+= 389 How far did you run?
+it: Quanto/2 ; hai corso?/0,1
+= 390 I'm training for a marathon.
+it: Mi sto allenando/0,1 ; per una maratona/2
+= 391 My legs are sore.
+it: Mi/0 ; fanno/- ; male/2,3 ; le gambe/1
+= 392 I need to drink some water.
+it: Devo/0,1 ; bere/2 ; un po'/3 ; d'acqua/4
+= 393 Do you want to go biking?
+it: Vuoi/0,1 ; andare/2 ; in bici?/3
+= 394 I ride my bike to work.
+it: Vado/0 ; al lavoro/2 ; in bici/1
+= 395 Wear your helmet.
+it: Metti/0 ; il casco/1,2
+= 396 My bike has a flat tire.
+it: La mia/0 ; bici/1 ; ha/2 ; una gomma a terra/3
+= 397 Let's go for a walk.
+it: Facciamo/0,1,2 ; una passeggiata/1
+= 398 Let's go hiking this weekend.
+it: Questo fine settimana/0 ; andiamo/1,2 ; a fare escursioni/1
+= 399 How much is this?
+it: Quanto/1 ; costa/1 ; questo?/0

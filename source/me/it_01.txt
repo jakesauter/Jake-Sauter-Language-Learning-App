@@ -1,0 +1,200 @@
+= 100 You look great.
+it: Stai/0,1 ; benissimo/2
+= 101 You haven't changed at all.
+it: Non/1 ; sei cambiato/0,2 ; per niente/1
+= 102 Have you lost weight?
+it: Sei dimagrito?/0,1,2
+= 103 I like your haircut.
+it: Mi piace/2,3 ; il tuo/0 ; taglio di capelli/1
+= 104 That shirt looks nice on you.
+it: Quella maglietta/2 ; ti sta/0,1 ; benissimo/3
+= 105 What is your name?
+it: Come/2,3 ; ti chiami?/0,1
+= 106 How old is he?
+it: Quanti anni/1,2 ; ha?/0
+= 107 How is everyone doing?
+it: Come/1 ; stanno/1 ; tutti?/0
+= 108 How is your mom?
+it: Come/2 ; sta/2 ; tua/0 ; mamma?/1
+= 109 Say hi to your parents for me.
+it: Saluta/1 ; i tuoi/2 ; genitori/3 ; da parte mia/0
+= 110 When is your birthday?
+it: Quando/1 ; è il tuo/0 ; compleanno?/2
+= 111 How old are your kids now?
+it: Quanti anni/3 ; hanno/- ; i tuoi/0 ; figli/1 ; adesso?/2
+= 112 Your kids are so cute.
+it: I tuoi/0 ; figli/1 ; sono/- ; così/2 ; carini/3
+= 113 They have grown so much.
+it: Sono cresciuti/0,1 ; tantissimo/2
+= 114 Does your brother still live nearby?
+it: Tuo/0 ; fratello/1 ; abita/3 ; ancora/2 ; qui vicino?/4
+= 115 Are you married?
+it: Sei/0 ; sposato?/1,2
+= 116 How did you two meet?
+it: Come/1 ; vi siete conosciuti/0,2 ; voi due?/0
+= 117 We've been together for two years.
+it: Stiamo/0 ; insieme/1 ; da due anni/2
+= 118 Where did you grow up?
+it: Dove/1 ; sei cresciuto?/0,2
+= 119 Where are you from?
+it: Di dove/2,3 ; sei?/0,1
+= 120 How long have you lived here?
+it: Da quanto tempo/3 ; vivi/0,2 ; qui?/1
+= 121 Do you have any brothers or sisters?
+it: Hai/0,1 ; fratelli o sorelle?/2
+= 122 How many people are in your family?
+it: Quante/3 ; persone/4 ; ci sono/2 ; nella tua/0 ; famiglia?/1
+= 123 Please sit down.
+it: Prego/0 ; siediti/1
+= 124 Make yourself at home.
+it: Fai/0 ; come se fossi/0 ; a casa tua/1,2
+= 125 Your home is beautiful.
+it: La tua/0 ; casa/1 ; è/- ; davvero/2 ; bellissima/3
+= 126 Happy birthday!
+it: Buon/1 ; compleanno!/0
+= 127 Happy New Year!
+it: Buon/1 ; anno nuovo!/0
+= 128 I miss you all.
+it: Mi mancate/0,2 ; tanto/1 ; tutti/3
+= 129 Thank you for the gift.
+it: Grazie/0,1 ; per il regalo/2
+= 130 Sorry, I'm late.
+it: Scusa/0 ; sono/1 ; in ritardo/2
+= 131 Have you eaten yet?
+it: Hai già/0,3 ; mangiato?/1,2
+= 132 This is really delicious!
+it: Questo/0 ; è davvero/1 ; buonissimo!/2
+= 133 I'm full, thank you.
+it: Sono/0 ; pieno/1,2 ; grazie/3
+= 134 Please pass me the soy sauce.
+it: Per favore/0 ; passami/1,2 ; la salsa di soia/3
+= 135 Everyone, let's eat!
+it: Tutti/0 ; a tavola!/1,2
+= 136 Would you like more tea?
+it: Vuoi/0 ; ancora/1 ; un po' di tè?/2
+= 137 Are you hungry?
+it: Hai/0 ; fame?/1
+= 138 What would you like to eat?
+it: Cosa/3 ; vuoi/0,1 ; mangiare?/2
+= 139 Do you like spicy food?
+it: Ti piace/0,1 ; mangiare/2 ; piccante?/3
+= 140 I can't eat spicy food.
+it: Non/1 ; posso/1 ; mangiare/1 ; piccante/2
+= 141 Can I have some more rice?
+it: Posso/0 ; avere/1 ; ancora un po'/2 ; di riso?/3
+= 142 Let me wash the dishes.
+it: Lascia/0 ; che/- ; lavi/2 ; io/1 ; i piatti/3
+= 143 Who cooked this?
+it: Chi/2 ; ha cucinato/3 ; questo?/0
+= 144 This soup is very good.
+it: Questa/0 ; zuppa/1 ; è/- ; molto/2 ; buona/3
+= 145 Can you teach me how to make this?
+it: Puoi/0,1 ; insegnarmi/2,3 ; come/4 ; si fa/5 ; questo?/6
+= 146 Let's go out for dim sum.
+it: Andiamo/0,1,3 ; a mangiare dim sum/2
+= 147 I'll pay the bill.
+it: Pago/2 ; io/0,1
+= 148 Dinner is ready!
+it: La cena/1 ; è pronta!/0,2
+= 149 Come eat!
+it: Venite/0 ; a mangiare!/1,2
+= 150 Wash your hands before eating.
+it: Lavati le mani/2 ; prima/1,3 ; di mangiare/0
+= 151 Grab some chopsticks.
+it: Prendi/0 ; un paio di/1 ; bacchette/2
+= 152 Pass me a bowl, please.
+it: Passami/1,4 ; una/2 ; ciotola/3 ; per favore/0
+= 153 Eat more vegetables.
+it: Mangia/0 ; più/1 ; verdure/2
+= 154 Try some of this.
+it: Assaggia/0 ; un po'/1 ; di questo/2
+= 155 Is there any more soup?
+it: C'è/1 ; ancora/0 ; zuppa?/2
+= 156 I'm still hungry.
+it: Ho/0 ; ancora/1 ; fame/2
+= 157 I've had enough, thank you.
+it: Basta così/0,1 ; grazie/2
+= 158 This is too salty.
+it: È/0 ; troppo/1 ; salato/2
+= 159 It's a little bland.
+it: È/- ; un po'/0 ; insipido/1
+= 160 This is so fresh.
+it: È/0 ; freschissimo/1,2
+= 161 Is this spicy?
+it: È/0 ; piccante?/1
+= 162 What's in this dish?
+it: Cosa/3 ; c'è/2 ; in questo/0 ; piatto?/1
+= 163 I've never tried this before.
+it: Non/1 ; l'ho mai/1,3 ; assaggiato/2
+= 164 I love your cooking.
+it: Cucini/0,1 ; benissimo/2,3
+= 165 Who wants the last piece?
+it: Chi/0 ; vuole/1 ; l'ultimo/2 ; pezzo?/3
+= 166 Save some for later.
+it: Tienine/0 ; un po'/1 ; per dopo/2,3
+= 167 Put the leftovers in the fridge.
+it: Metti/0,2 ; gli avanzi/1 ; in frigo/3
+= 168 Let's order takeout tonight.
+it: Stasera/0 ; ordiniamo/1,3 ; da asporto/2
+= 169 What do you want for dinner?
+it: Cosa/3 ; vuoi mangiare/0,2 ; a cena?/1
+= 170 Let's eat out tonight.
+it: Stasera/0 ; mangiamo/2,3 ; fuori/1
+= 171 I'll make breakfast.
+it: Preparo/2 ; io/0,1 ; la colazione/3
+= 172 Do you want some coffee?
+it: Vuoi/0,1 ; un caffè?/2,3
+= 173 I'm going to make some tea.
+it: Vado/0,1 ; a fare/2 ; il tè/3
+= 174 Do you want hot or cold water?
+it: Vuoi/0,1 ; acqua calda/2 ; o/3 ; fredda?/4
+= 175 Cheers!
+it: Salute!/0
+= 176 Let's go grocery shopping.
+it: Andiamo/0,1,3 ; a fare la spesa/2
+= 177 We're out of rice.
+it: È finito/0 ; il riso/1
+= 178 The food is getting cold.
+it: Il cibo/0 ; si sta raffreddando/1,2
+= 179 Can you heat this up?
+it: Puoi/0 ; riscaldare/1 ; questo?/2
+= 180 Be careful, it's hot.
+it: Attenzione/0 ; è/- ; molto/1 ; caldo/2
+= 181 Do you want rice or noodles?
+it: Vuoi/0,1 ; riso/2 ; o/3 ; noodles?/4
+= 182 I don't eat pork.
+it: Non/1 ; mangio/0,2 ; maiale/3
+= 183 I'm allergic to peanuts.
+it: Sono allergico/0,3 ; alle/1 ; arachidi/2
+= 184 I'm full, I can't eat any more.
+it: Sono pieno/0 ; non riesco a mangiare/1 ; più niente/2
+= 185 Who wants dessert?
+it: Chi/0 ; vuole/1 ; il dolce?/2
+= 186 This fruit is very sweet.
+it: Questa/0 ; frutta/1 ; è/- ; molto/2 ; dolce/3
+= 187 Let's eat dumplings.
+it: Mangiamo/0,1,3 ; i ravioli cinesi/2
+= 188 How do you make this sauce?
+it: Come/2 ; si fa/3 ; questa/0 ; salsa?/1
+= 189 Can I have the recipe?
+it: Puoi/0 ; darmi/1,2 ; la ricetta?/3
+= 190 It smells so good.
+it: Che/1 ; profumo!/0
+= 191 Let's set the table.
+it: Apparecchiamo/0,1,3 ; la tavola/2
+= 192 Sit next to me.
+it: Siediti/0 ; accanto/1 ; a me/2
+= 193 Is this seat taken?
+it: Questo/0 ; posto/1 ; è occupato?/2,3
+= 194 I'm so full I can't move.
+it: Sono così pieno/0,1 ; che non riesco a muovermi/2
+= 195 Let's go for a walk after dinner.
+it: Dopo cena/0 ; facciamo/1,3 ; una passeggiata/2
+= 196 I miss home cooking.
+it: Mi manca/0,1 ; la cucina/3 ; di casa/2
+= 197 Mom's cooking is the best.
+it: La mamma/0 ; cucina/1,2 ; meglio/3,4 ; di tutti/3
+= 198 Don't worry about it.
+it: Non/0 ; ti preoccupare/1
+= 199 It's no problem.
+it: Nessun/0 ; problema/1

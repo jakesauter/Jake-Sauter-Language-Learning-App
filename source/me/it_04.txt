@@ -1,0 +1,200 @@
+= 400 That's too expensive.
+it: È/- ; troppo/0 ; caro/1
+= 401 It's on sale.
+it: È/- ; in saldo/0
+= 402 Where did you buy that?
+it: Dove/1 ; l'hai comprato?/0,2
+= 403 Let's go to the mall.
+it: Andiamo/0,1,3 ; al centro commerciale/2
+= 404 I need to buy a gift.
+it: Devo/0,1 ; comprare/2 ; un regalo/3
+= 405 Do you have this in a bigger size?
+it: Ce l'avete/0 ; in una taglia più grande?/1,2
+= 406 Can I try it on?
+it: Posso/0 ; provarlo?/1
+= 407 It doesn't fit.
+it: Non/0 ; mi sta/1
+= 408 I'll take this one.
+it: Prendo/0,1 ; questo/2
+= 409 Can I pay by card?
+it: Posso/0 ; pagare/1 ; con la carta?/2
+= 410 Do you need a bag?
+it: Le serve/0 ; una busta?/1
+= 411 Keep the change.
+it: Tenga/0 ; il resto/1
+= 412 Let's go to the market.
+it: Andiamo/0,1,3 ; al mercato/2
+= 413 These vegetables look fresh.
+it: Queste/0 ; verdure/1 ; sembrano/2 ; freschissime/3
+= 414 How much for a pound?
+it: Quanto/1 ; costa/1 ; mezzo chilo?/0
+= 415 Can you give me a discount?
+it: Mi fa/0 ; uno sconto/1,2 ; ?/-
+= 416 I'm just looking.
+it: Sto/0 ; solo/1 ; guardando/2
+= 417 Buy
+it: Comprare/0
+= 418 Sell
+it: Vendere/0
+= 419 This one
+it: Questo/0,1
+= 420 That one
+it: Quello/0,1
+= 421 Do you have a dog?
+it: Hai/0,1 ; un/2 ; cane?/3
+= 422 What's your dog's name?
+it: Come/3 ; si chiama/2 ; il tuo/0 ; cane?/1
+= 423 Can I pet your cat?
+it: Posso/0 ; accarezzare/1 ; il tuo/2 ; gatto?/3
+= 424 Take care of yourself.
+it: Abbi cura/0 ; di te/1
+= 425 Get well soon.
+it: Guarisci/1 ; presto/0
+= 426 Are you feeling better?
+it: Ti senti/0 ; meglio?/1,2
+= 427 I have a headache.
+it: Ho/0 ; mal di testa/1
+= 428 I have a cold.
+it: Ho/0 ; il raffreddore/1
+= 429 Do you need to see a doctor?
+it: Devi/0,1 ; andare dal medico?/2
+= 430 Be careful driving.
+it: Guida/1 ; con prudenza/0
+= 431 How was the doctor's appointment?
+it: Com'è andata/2 ; la visita/0 ; dal medico?/1
+= 432 Do you need anything?
+it: Ti serve/0,1 ; qualcosa?/2,3
+= 433 Is there anything I can help with?
+it: C'è/0 ; qualcosa/1 ; in cui/2 ; posso/3 ; aiutarti?/4
+= 434 Would you like some water?
+it: Vuoi/0,1 ; dell'acqua?/2,3,4
+= 435 Let me carry that for you.
+it: Lascia/0 ; che/- ; te lo porti/2,3 ; io/1
+= 436 Thank you all for having me.
+it: Grazie/0 ; a tutti/1 ; per l'ospitalità/2,3
+= 437 I'll watch the kids.
+it: Ai bambini/3 ; ci penso/2 ; io/0,1
+= 438 Can I help you cook?
+it: Posso/0 ; aiutarti/1,2 ; a cucinare?/3
+= 439 Do you want me to carry that?
+it: Vuoi/0 ; che/- ; te lo porti/2,3 ; io?/1
+= 440 Let me get it for you.
+it: Te lo prendo/2,3,4 ; io/0,1
+= 441 Sit down and rest.
+it: Siediti/0 ; e riposati/1 ; un po'/2
+= 442 Do you need a ride?
+it: Vuoi/0 ; un passaggio?/1,2,3
+= 443 Call me if you need anything.
+it: Se/0 ; ti serve/2 ; qualcosa/1 ; chiamami/4,5
+= 444 I don't understand.
+it: Non/1 ; capisco/0,2
+= 445 Please speak more slowly.
+it: Per favore/0 ; parla/1 ; più/3 ; piano/2
+= 446 How do you say this in Cantonese?
+it: Come/2 ; si dice/3 ; questo/0 ; in cantonese?/1
+= 447 What did you say?
+it: Cosa/2 ; hai detto?/0,1
+= 448 Can you say that again?
+it: Puoi/0 ; ripeterlo/1,2 ; un'altra volta?/3
+= 449 What does this mean?
+it: Cosa/2 ; vuol dire/1,3 ; questo?/0
+= 450 How do you write this?
+it: Come/1 ; si scrive/2 ; questo?/0
+= 451 Your Cantonese is very good.
+it: Il tuo/0 ; cantonese/1 ; è/- ; molto/2 ; buono/3
+= 452 I'm learning Cantonese.
+it: Sto imparando/0,1 ; il cantonese/2
+= 453 I'm still learning.
+it: Sto/0 ; ancora/1 ; imparando/2
+= 454 Teach me some Taishanese.
+it: Insegnami/0,1 ; un po' di/2 ; taishanese/3
+= 455 Did I say that right?
+it: L'ho detto/0,1 ; bene?/2
+= 456 Happy Lunar New Year!
+it: Buon/0 ; Capodanno cinese!/0 ; Prosperità!/1
+= 457 Merry Christmas!
+it: Buon/1 ; Natale!/0
+= 458 What are we doing for the holidays?
+it: Cosa/3 ; facciamo/1,2 ; per le feste?/0
+= 459 Let's celebrate!
+it: Festeggiamo!/0,1,2,3
+= 460 I'm so excited!
+it: Sono/0 ; così/1 ; emozionato!/2
+= 461 I'm a little nervous.
+it: Sono/0 ; un po'/1 ; nervoso/2
+= 462 I'm bored.
+it: Mi annoio/0,1,2
+= 463 I'm really sorry.
+it: Mi/0 ; dispiace/2 ; davvero/1
+= 464 I'm so proud of you.
+it: Sono/0 ; così/2 ; orgoglioso/3 ; di te/1
+= 465 Don't be sad.
+it: Non/0 ; essere triste/1
+= 466 Don't be angry.
+it: Non/0 ; arrabbiarti/1
+= 467 Calm down.
+it: Calmati/0
+= 468 It's okay, don't cry.
+it: Va tutto bene/0 ; non/1 ; piangere/2
+= 469 I'm sleepy.
+it: Ho/0 ; tanto/1 ; sonno/2
+= 470 That's amazing, I'm so happy for you!
+it: Fantastico/0 ; sono/1 ; così/3 ; felice/4 ; per te!/2
+= 471 You're always so busy.
+it: Sei/0 ; sempre/1 ; così/2 ; impegnato/3
+= 472 Take a break, you work too hard.
+it: Fai/0 ; una pausa/1 ; lavori/2,4 ; troppo/3
+= 473 I'm proud of you.
+it: Sono/0 ; orgoglioso/2,3 ; di te/1
+= 474 Don't piss me off.
+it: Non/0 ; farmi/2 ; arrabbiare/1
+= 475 I'm just kidding!
+it: Sto/0 ; solo/2 ; scherzando!/1
+= 476 Are you kidding me?
+it: Mi prendi in giro?/0,1
+= 477 Very funny.
+it: Molto/0 ; divertente/1,2
+= 478 You're so annoying.
+it: Sei/0 ; così/1 ; fastidioso/2
+= 479 Whatever you say.
+it: Come/2 ; dici/0,1 ; tu/0
+= 480 Don't be silly.
+it: Non/0 ; fare lo sciocco/1,2
+= 481 You're full of it.
+it: Sei/0 ; un gran chiacchierone/1,2
+= 482 Who ate my food?!
+it: Chi/0 ; ha mangiato/1 ; il mio/2 ; cibo?!/3
+= 483 You wish!
+it: Ti piacerebbe!/0,1,2
+= 484 I'm the favorite, right?
+it: Sono/0,1 ; il preferito/2,3 ; vero?/4
+= 485 Stop showing off.
+it: Smettila/0 ; di fare lo sbruffone/1,2
+= 486 Text me when you get home.
+it: Scrivimi/1,2 ; quando arrivi a casa/0
+= 487 I'll call you later.
+it: Ti/3 ; chiamo/0,2 ; dopo/1
+= 488 See you tomorrow.
+it: A domani/0,1
+= 489 See you next time.
+it: Alla prossima/0,1
+= 490 Have a safe trip.
+it: Buon viaggio/0
+= 491 We'll miss you.
+it: Ci/0 ; mancherai/1,3,4 ; tanto/2
+= 492 Come visit us again.
+it: Torna/0,1 ; a trovarci/2,3
+= 493 Call me anytime.
+it: Chiamami/1,2 ; quando vuoi/0
+= 494 I love you guys.
+it: Vi/2 ; voglio bene/0,1
+= 495 See you this weekend!
+it: Ci vediamo/1 ; questo fine settimana!/0
+= 496 Forget it.
+it: Lascia perdere/0
+= 497 Owl
+it: Gufo/0,1,2
+= 498 A stir (a sound or movement)
+it: Movimento/0,1
+= 499 Thing, stuff
+it: Roba/0,1

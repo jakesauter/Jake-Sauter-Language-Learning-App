@@ -1,0 +1,200 @@
+= 800 Look at all this sweat!
+it: Guarda/0 ; quanto/1 ; sudore!/2
+= 801 Can you tell the difference?
+it: Riuscite/0,2 ; a vedere/1 ; la differenza?/1
+= 802 Bro, have you eaten yet?
+it: Fratello/0 ; hai/1 ; già/4 ; mangiato?/1,2,3
+= 803 Bro, found a sugar mommy yet?
+it: Fratello/0 ; hai già/4 ; trovato/1 ; una donna che ti mantiene?/2,3
+= 804 So be careful, everyone.
+it: Quindi/0 ; state/2 ; attenti/3 ; tutti/1
+= 805 Or you might just become a soft rice king!
+it: Sennò/0 ; diventerete/1 ; re/3 ; dei mantenuti!/2
+= 806 What is that?
+it: Cos'è/1,2 ; quello?/0
+= 807 Let's go over and take a look.
+it: Andiamo/0,1 ; a dare un'occhiata/2
+= 808 My shoes are wet.
+it: Le mie/0 ; scarpe/1 ; sono bagnate/2,3
+= 809 There's a ladder here.
+it: Qui/0 ; c'è/1 ; una/2 ; scala/3
+= 810 Let's climb up.
+it: Saliamo/0,1
+= 811 We need to jump across.
+it: Dobbiamo/0,1 ; saltare dall'altra parte/2
+= 812 I don't want to fall down.
+it: Non voglio/0,1 ; cadere/2
+= 813 It's so dark! The light is broken.
+it: Che/0 ; buio!/1 ; La luce/2 ; è rotta/3
+= 814 I can't see anything at all.
+it: Non/3 ; vedo/0,3 ; proprio/2 ; niente/1
+= 815 Now I can see!
+it: Adesso/0 ; ci vedo!/1,2,3
+= 816 But I can't see clearly.
+it: Ma/0 ; non ci vedo bene/1,2
+= 817 I caught a cold.
+it: Mi sono preso/0,1 ; il raffreddore/1,2
+= 818 I'm the head chef.
+it: Sono/0,1 ; il capocuoco/2
+= 819 Let's make soup.
+it: Facciamo/0,1 ; la zuppa/2
+= 820 How much water?
+it: Quanta/0 ; acqua?/1
+= 821 One and a half liters of water.
+it: Un litro e mezzo/0,1 ; d'acqua/2
+= 822 The pork bones are already blanched.
+it: Le ossa di maiale/0 ; sono già/2 ; sbollentate/1
+= 823 Put in the mushrooms.
+it: Metti/0 ; i funghi/1
+= 824 Goji berries and red dates.
+it: Bacche di goji/0 ; e/1 ; giuggiole/2
+= 825 And carrots too.
+it: E anche/0 ; le carote/1
+= 826 This is called ginger.
+it: Questo/0 ; si chiama/1 ; zenzero/2
+= 827 This soup cured my cold.
+it: Questa/0 ; zuppa/1 ; mi/3 ; ha curato/2 ; il raffreddore/4
+= 828 I'm ironing three shirts.
+it: Sto stirando/0,1 ; tre/2 ; camicie/3
+= 829 I need to iron my clothes.
+it: Devo/0,1 ; stirare i vestiti/2
+= 830 It's not "pain"!
+it: Non è/0 ; "dolore"!/1
+= 831 "Three" and "clothes" sound the same.
+it: "Tre"/0 ; e/1 ; "vestiti"/2 ; si pronunciano/3 ; uguale/4
+= 832 I'm not making soup!
+it: Non/1 ; sto facendo/0,2 ; la zuppa!/3
+= 833 This hurts my heart.
+it: Mi/0 ; si spezza/1 ; il cuore/2
+= 834 Beef noodles.
+it: Noodles/1 ; al manzo/0
+= 835 Is it spicy?
+it: È/0 ; piccante?/1
+= 836 A little spicy.
+it: Un po'/0 ; piccante/1
+= 837 Delicious!
+it: Buonissimo!/0,1
+= 838 These are chopsticks.
+it: Queste/0 ; sono/1 ; bacchette/2
+= 839 This is seaweed.
+it: Queste/0 ; sono/1 ; alghe/2
+= 840 Well done, but that's not what I mean.
+it: Bravo/0 ; ma/1 ; non è/3 ; quello che voglio dire/2
+= 841 You're so clever!
+it: Sei/0 ; così/1 ; intelligente!/2
+= 842 This is cucumber.
+it: Questo/0 ; è/1 ; cetriolo/2
+= 843 What's a wonton again?
+it: Cos'era/1 ; un wonton?/0
+= 844 It's like a dumpling.
+it: È come/0 ; un raviolo/1
+= 845 Iced lemon tea.
+it: Tè freddo/0 ; al limone/1
+= 846 All you drink is water.
+it: Bevi/0,2 ; solo/1 ; acqua/3
+= 847 Because I'm very healthy.
+it: Perché/0 ; sono/1 ; molto/2 ; sano/3
+= 848 Let's eat!
+it: Mangiamo!/0,1,2
+= 849 Apples or grapes?
+it: Mele/0 ; o/1 ; uva?/2
+= 850 A phone or a computer?
+it: Telefono/0 ; o/1 ; computer?/2
+= 851 Blue or purple?
+it: Blu/0 ; o/1 ; viola?/2
+= 852 Do you want it or not?
+it: Lo vuoi/0 ; o/1 ; no?/2
+= 853 Do you like it or not?
+it: Ti piace/0 ; o/1 ; no?/2
+= 854 Coffee or tea?
+it: Caffè/0 ; o/1 ; tè?/2
+= 855 Do you want coffee or tea?
+it: Vuoi/0,1 ; caffè/2 ; o/3 ; tè?/4
+= 856 Coffee or tea, either is fine.
+it: Caffè/0 ; o/1 ; tè/2 ; vanno/4 ; bene tutti e due/3,4
+= 857 I can swim.
+it: So/0,1 ; nuotare/2
+= 858 I can't swim today.
+it: Oggi/1 ; non/2 ; posso/0,2 ; nuotare/3
+= 859 Can I swim here?
+it: Posso/0,1 ; nuotare/2 ; qui?/3
+= 860 I can speak Chinese.
+it: So/0,1 ; parlare/2 ; cinese/3
+= 861 I can't drive.
+it: Non/1 ; so/0,1 ; guidare/2
+= 862 Yes, you can.
+it: Sì/0 ; puoi/0
+= 863 I get up.
+it: Mi alzo/0,1
+= 864 I brush my teeth.
+it: Mi lavo/0,1 ; i denti/2
+= 865 I wash my face.
+it: Mi lavo/0,1 ; la faccia/2
+= 866 I brush my hair.
+it: Mi pettino/0,1,2
+= 867 I eat breakfast.
+it: Faccio/0,1 ; colazione/2
+= 868 I go to school.
+it: Vado/0,1 ; a scuola/2
+= 869 I come back home.
+it: Torno/0,1 ; a casa/2
+= 870 I take a bath.
+it: Faccio/0,1 ; il bagno/1
+= 871 I have dinner.
+it: Ceno/0,1,2
+= 872 I go to bed.
+it: Vado a letto/0,1
+= 873 How do you say this in Cantonese?
+it: Come/0 ; si dice/0 ; questo/1 ; in cantonese?/2
+= 874 Pressure cooker.
+it: Pentola/1 ; a pressione/0
+= 875 Pressure-cook this.
+it: Cuoci/0 ; questo/1 ; nella pentola a pressione/0
+= 876 How long?
+it: Quanto/1 ; ci vuole?/0
+= 877 Half an hour.
+it: Mezz'ora/0,1
+= 878 I'm hungry.
+it: Ho/0 ; fame/1
+= 879 Say it again.
+it: Ripetilo/0,1 ; ancora una volta/2
+= 880 Yes, good!
+it: Sì/0 ; bravo!/1
+= 881 That means I'm hungry.
+it: Vuol dire/0 ; ho/1 ; fame/2
+= 882 But I'm not!
+it: Ma/0 ; non/2 ; ce l'ho!/1
+= 883 I just had breakfast.
+it: Ho/0 ; appena/1 ; fatto/2 ; colazione/3
+= 884 This week I'll cook lunch and dinner.
+it: Questa settimana/1 ; cucino/0,2,3 ; pranzo/4 ; e/5 ; cena/6
+= 885 For lunch, I'll cook ground turkey, green beans and sweet potatoes.
+it: A pranzo/0 ; cucino/1,2 ; tacchino macinato/3 ; fagiolini/4 ; e/5 ; patate dolci/6
+= 886 For dinner, I'll make easy bibimbap.
+it: A cena/0 ; faccio/1,2 ; un bibimbap/4 ; facile/3
+= 887 It has ground beef, carrots and spinach.
+it: C'è/0 ; manzo macinato/1 ; carote/2 ; e/3 ; spinaci/4
+= 888 We bought a yellow watermelon.
+it: Abbiamo comprato/0,1 ; un'anguria/3 ; gialla/2
+= 889 We wanted to try this.
+it: Volevamo/0,1 ; provare/2 ; questa/3
+= 890 But it didn't taste like anything.
+it: Ma/0 ; non/2 ; sapeva/1 ; di molto/3,4
+= 891 This week I'll cook turkey chili.
+it: Cucino/0,1,2 ; il chili/4 ; di tacchino/3
+= 892 It has tomato sauce, kidney beans, chicken broth and onions.
+it: C'è/0 ; salsa di pomodoro/1 ; fagioli rossi/2 ; brodo di pollo/3 ; e/4 ; cipolle/5
+= 893 For snacks, I'll eat carrots and brownies.
+it: Come spuntino/1 ; mangio/0,2 ; carote/3 ; e/4 ; brownie/5
+= 894 Lots of brownies!
+it: Tanti/0 ; brownie!/1
+= 895 This is rose cherry tea.
+it: Questo/0 ; è/1 ; tè/4 ; rosa/2 ; e ciliegia/3
+= 896 I bought a very expensive bag of fruit tea.
+it: Ho comprato/0,1 ; un sacchetto/2 ; costosissimo/3 ; di tè alla frutta/4
+= 897 So expensive!
+it: Carissimo!/0,1
+= 898 Add some rock sugar.
+it: Aggiungi/0 ; un po' di/1 ; zucchero candito/2
+= 899 I added too much.
+it: Ne ho messo/0,1 ; troppo/2

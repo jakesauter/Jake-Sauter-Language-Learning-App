@@ -1,0 +1,200 @@
+= 0 I made an app to learn Cantonese and Taishanese.
+it: Ho fatto/0,1 ; un'app/2 ; per imparare/3 ; il cantonese/4 ; e/5 ; il taishanese/6
+= 1 So I can talk with all of you.
+it: Così/0 ; posso/1,2 ; parlare/5 ; con/3 ; tutti voi/4
+= 2 If I say something wrong, please tell me.
+it: Se/0 ; dico/1,2 ; qualcosa di sbagliato/3 ; per favore/4 ; ditemelo/5,6
+= 3 I'm home!
+it: Sono/0 ; a casa!/1,2
+= 4 What did you do today?
+it: Cosa/3 ; hai fatto/0,2 ; oggi?/1
+= 5 What did you have for lunch?
+it: Cosa/3 ; hai mangiato/0,2 ; a pranzo?/1
+= 6 Did anything fun happen today?
+it: È successo/1 ; qualcosa/2 ; di divertente/3 ; oggi?/0
+= 7 Work was so busy today.
+it: Oggi/0 ; al lavoro/1 ; è stata/- ; una giornata/- ; pienissima/2,3
+= 8 What's for dinner tonight?
+it: Cosa/2 ; mangiamo/1 ; stasera?/0
+= 9 Did you go out today?
+it: Sei uscito/0,2 ; oggi?/1,3
+= 10 What time did you get home?
+it: A che ora/1 ; sei tornato/0,2 ; a casa?/3
+= 11 What are you watching?
+it: Cosa/2 ; stai guardando?/0,1
+= 12 Let's watch something together tonight.
+it: Stasera/0 ; guardiamo/2,4 ; qualcosa/3 ; insieme/1
+= 13 I'm going to the store. Do you need anything?
+it: Vado/0,1 ; al negozio/2 ; Ti serve/3,4 ; qualcosa?/5
+= 14 Did you call grandma?
+it: Hai chiamato/0,1 ; la nonna?/2,3
+= 15 How are you feeling today?
+it: Come/3 ; ti senti/0,2 ; oggi?/1
+= 16 Today was a good day.
+it: Oggi/0 ; è stata/- ; una bella giornata/1,2
+= 17 Good morning, did you sleep okay?
+it: Buongiorno/0 ; hai dormito/1,2 ; bene?/3
+= 18 What do you want for breakfast?
+it: Cosa/2 ; vuoi mangiare/0,1 ; a colazione?/3
+= 19 Did you eat yet? I saved you some.
+it: Hai già mangiato?/0,1,2 ; Te/6 ; ne ho tenuto/3,4 ; un po'/5
+= 20 I'm heading out now.
+it: Io/0 ; esco/2 ; adesso/1,3
+= 21 Drive safe, text me when you get there.
+it: Guida/0 ; con prudenza/1 ; scrivimi/3,4 ; quando arrivi/2
+= 22 What time will you be home?
+it: A che ora/1 ; torni/0,2 ; a casa?/3
+= 23 I'll be home around six.
+it: Torno/0,2 ; a casa/3 ; verso le sei/1
+= 24 Do you need me to pick anything up?
+it: Vuoi/0 ; che/- ; ti/- ; compri/1,2 ; qualcosa/3 ; da portare a casa?/4
+= 25 I'll stop by the store on the way home.
+it: Passo/0,2 ; dal negozio/3 ; tornando a casa/1
+= 26 Did grandma call today?
+it: La nonna/0 ; ha chiamato/2,3 ; oggi?/1
+= 27 Tell her I said hi.
+it: Salutala/1,2 ; da parte mia/0
+= 28 I want to eat.
+it: Voglio/0,1 ; mangiare/2
+= 29 Do you want to eat?
+it: Vuoi/0,1 ; mangiare?/2,3
+= 30 I don't want to eat.
+it: Non/1 ; voglio/0,2 ; mangiare/3
+= 31 Did you eat?
+it: Hai mangiato?/0,1,2
+= 32 I didn't eat.
+it: Non/1 ; ho mangiato/0,2
+= 33 I'm eating.
+it: Sto mangiando/0,1
+= 34 I'm going to eat later.
+it: Mangio/0,1,2 ; dopo/3
+= 35 Let's eat together.
+it: Mangiamo/0,1 ; insieme/2
+= 36 I want to go out.
+it: Voglio/0,1 ; uscire/2
+= 37 Do you want to go out?
+it: Vuoi/0,1 ; uscire?/2,3
+= 38 I don't want to go out.
+it: Non/1 ; voglio/0,2 ; uscire/3
+= 39 Did you go out today?
+it: Sei uscito/0,1 ; oggi?/2,3
+= 40 I'm going out now.
+it: Esco/0,1 ; adesso/2
+= 41 Let's go out tonight.
+it: Usciamo/0,1 ; stasera/2
+= 42 I want to sleep.
+it: Voglio/0,1 ; dormire/2
+= 43 Did you sleep well?
+it: Hai dormito/0,1 ; bene?/2
+= 44 I didn't sleep well.
+it: Non/1 ; ho dormito/0,2 ; bene/-
+= 45 I'm going to sleep now.
+it: Vado/0,1 ; a dormire/2 ; adesso/3
+= 46 I can cook.
+it: So/0,1 ; cucinare/2
+= 47 Can you cook?
+it: Sai/0,1 ; cucinare?/2,3
+= 48 I can't cook.
+it: Non/1 ; so/0,2 ; cucinare/3
+= 49 Who cooked this?
+it: Chi/0 ; ha cucinato/1 ; questo?/2
+= 50 I'm cooking dinner.
+it: Sto preparando/0,1 ; la cena/2
+= 51 Let's cook together.
+it: Cuciniamo/0,1 ; insieme/2
+= 52 I like it.
+it: Mi/0 ; piace/1,2
+= 53 Do you like it?
+it: Ti/0 ; piace?/1,2,3
+= 54 I don't like it.
+it: Non/1 ; mi/0 ; piace/2,3
+= 55 I really like this.
+it: Questo/2 ; mi/0 ; piace/1 ; davvero/3
+= 56 I need help.
+it: Ho bisogno/0,1 ; di aiuto/2
+= 57 Do you need help?
+it: Hai bisogno/0,1 ; di aiuto?/2,3
+= 58 I don't need anything.
+it: Non/1 ; mi serve/0,2 ; niente/3
+= 59 I know.
+it: Lo so/0,1
+= 60 I don't know.
+it: Non/1 ; lo so/0,2
+= 61 Do you know?
+it: Lo sai?/0,1,2
+= 62 I understand.
+it: Ho capito/0,1
+= 63 Do you understand?
+it: Hai capito?/0,1,2
+= 64 I don't understand.
+it: Non/1 ; capisco/0,2
+= 65 I forgot.
+it: Ho dimenticato/0,1
+= 66 Don't forget.
+it: Non/0 ; dimenticare/1
+= 67 I remember.
+it: Mi ricordo/0,1
+= 68 Do you remember?
+it: Ti ricordi?/0,1,2
+= 69 I'm busy.
+it: Sono/0 ; impegnato/1
+= 70 Are you busy?
+it: Sei/0 ; impegnato?/1,2
+= 71 I'm not busy.
+it: Non/1 ; sono/0 ; impegnato/2
+= 72 I'm tired.
+it: Sono/0 ; stanco/1
+= 73 Are you tired?
+it: Sei/0 ; stanco?/1,2
+= 74 I'm not tired.
+it: Non/1 ; sono/0 ; stanco/2
+= 75 It's good.
+it: È/0 ; buono/1
+= 76 Is it good?
+it: È/0 ; buono?/1,2
+= 77 It's not good.
+it: Non/1 ; è/0 ; buono/2
+= 78 It's ready.
+it: È/0 ; pronto/1
+= 79 Is it ready?
+it: È/0 ; pronto?/1,2
+= 80 It's not ready yet.
+it: Non/1 ; è/0 ; ancora/3 ; pronto/2
+= 81 I'm coming.
+it: Arrivo/0,1
+= 82 Are you coming?
+it: Vieni?/0,1,2
+= 83 I'm not coming.
+it: Non/1 ; vengo/0,2
+= 84 Who is coming?
+it: Chi/0 ; viene?/1
+= 85 When are you coming?
+it: Quando/0 ; vieni?/1,2
+= 86 Where are you going?
+it: Dove/0,3 ; vai?/1,2
+= 87 What are you doing?
+it: Cosa/0 ; stai facendo?/1,2
+= 88 What did you do?
+it: Cosa/0 ; hai fatto?/1,2
+= 89 What do you want?
+it: Cosa/0 ; vuoi?/1,2
+= 90 Why not?
+it: Perché/0 ; no?/1
+= 91 How much is it?
+it: Quanto/0 ; costa?/1
+= 92 How many people?
+it: Quante/0 ; persone?/1
+= 93 Good morning!
+it: Buongiorno!/0
+= 94 Good night, sleep well.
+it: Buonanotte/0 ; dormi/1 ; bene/2
+= 95 Nice to meet you.
+it: Piacere/0,1 ; di conoscerti/2,3
+= 96 How have you been?
+it: Come/2 ; stai/0 ; ultimamente?/1
+= 97 How is your health?
+it: Come/2 ; va/2 ; la salute?/0,1
+= 98 Good afternoon.
+it: Buon pomeriggio/0
+= 99 Long time no see!
+it: Quanto tempo/0 ; che non ci vediamo!/1,2
