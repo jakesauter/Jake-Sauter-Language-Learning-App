@@ -1,0 +1,27 @@
+= 1129 Hey, don't run away!
+pt: Ei, não foge!/0,1,2
+fa: هی، فرار نکن!{hey, farār nakon!}/0,2,1
+fw: هی، فرار نکن! || hey, farār nakon!
+la: هيه، لا تهرب!{hē, lā tihrab!}/0,1,2
+eg: إيه، ما تجريش! || ēh, ma tigrīsh!
+ms: مهلًا، لا تهرب! || mahlan, lā tahrub!
+he: היי, אל תברח!{hey, al tivrach!}/0,1,2
+tr: Hey, kaçma!/0,2,1
+= 1130 I only know how to say hello.
+pt: Eu só sei dizer olá./0,1,2,3
+fa: من فقط بلدم بگم سلام.{man faghat baladam begam salām.}/0,1,2,3
+fw: من فقط بلدم بگم سلام. || man faghat baladam begam salām.
+la: أنا بس بعرف قول مرحبا.{ana bass ba'ref ūl marḥaba.}/0,1,2,3
+eg: أنا بس أعرف أقول أهلًا. || ana bass a'raf a'ūl ahlan.
+ms: لا أعرف إلا أن أقول مرحبًا. || lā a'rifu illā an aqūla marḥaban.
+he: אני יודע להגיד רק שלום.{ani yode'a lehagid rak shalom.}/0,2,1,3
+tr: Sadece merhaba demeyi biliyorum./1,3,2,0
+= 1131 My Chinese isn't that good.
+pt: Meu chinês não é tão bom./0,1,2
+fa: چینیم اونقدرا خوب نیست.{chinim unghadrā khub nist.}/0,2,1
+fw: چینیم اونقدرا خوب نیست. || chinim unghadrā khub nist.
+la: صينيّتي مش منيحة كتير.{ṣīniyyti mish mnīḥa ktīr.}/0,1,2
+eg: الصيني بتاعي مش كويس أوي. || iṣ-ṣīni bitā'i mish kwayyis awi.
+ms: لغتي الصينية ليست جيدة جدًا. || lughatī aṣ-ṣīniyya laysat jayyida jiddan.
+he: הסינית שלי לא כל כך טובה.{ha-sinit sheli lo kol kakh tova.}/0,1,2
+tr: Çincem o kadar iyi değil./0,2,1

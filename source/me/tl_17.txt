@@ -1,0 +1,6 @@
+= 1129 Hey, don't run away!
+tl: Uy/0 ; huwag kang/1 ; tumakbo!/2
+= 1130 I only know how to say hello.
+tl: Hello lang/3,1 ; ang alam kong/0,2 ; sabihin/2
+= 1131 My Chinese isn't that good.
+tl: Hindi/1 ; ganoon kagaling/2 ; ang Chinese ko/0

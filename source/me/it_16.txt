@@ -1,0 +1,6 @@
+= 1129 Hey, don't run away!
+it: Ehi/0 ; non/1 ; scappare!/2
+= 1130 I only know how to say hello.
+it: So/0,2 ; solo/1 ; dire ciao/2,3
+= 1131 My Chinese isn't that good.
+it: Il mio cinese/0 ; non è/1 ; così buono/2

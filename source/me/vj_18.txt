@@ -1,0 +1,9 @@
+= 1129 Hey, don't run away!
+vi: Ê/0 ; đừng/1 ; chạy!/2
+ja: ちょっと{chotto}/0 ; 逃げないで{nigenaide}/1,2
+= 1130 I only know how to say hello.
+vi: Tôi/0 ; chỉ/1 ; biết nói/2 ; xin chào/3
+ja: 「ニーハオ」{nīhao}/3 ; しか{shika}/1 ; 言えないんです{ienai n desu}/0,2
+= 1131 My Chinese isn't that good.
+vi: Tiếng Trung của tôi/0 ; không/1 ; giỏi lắm/2
+ja: 私の中国語は{watashi no chūgokugo wa}/0 ; そんなに{sonna ni}/2 ; 上手じゃないです{jōzu ja nai desu}/1,2

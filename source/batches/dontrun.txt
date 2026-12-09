@@ -1,0 +1,32 @@
+@ Don't Run Away! | Hey, don't run away!
+g: hey / don't / run away
+y: 喂/wai3/0 ; 唔好/m4 hou2/1 ; 走呀/zau2 aa3/2
+m: 欸/ēi/0 ; 别/bié/1 ; 跑/pǎo/2
+t: 喂/vai33/0? ; 唔好/mɔu55/1 ; 走/dəu55/2
+s: ¡Oye,/0 ; no/1 ; te vayas!/2
+f: Hé,/0 ; ne t'enfuis/2 ; pas !/1
+d: Hey,/0 ; lauf nicht/1,2 ; weg!/2
+n: From a reel where a learner says hello in Chinese, the other person assumes they're fluent, and the learner panics. Original Mandarin: "欸，别跑！" Cantonese 走 zau2 means "run away, leave", not "walk".
+nt: 唔好 mɔu55 "don't" (it fuses into one syllable) and 走 dəu55 "to run, to leave" are in Stephen Li's dictionary. 喂 vai33 as "hey" is not confirmed.
+
+@ Don't Run Away! | I only know how to say hello.
+g: I / only / know how to say / hello
+y: 我/ngo5/0 ; 淨係/zing6 hai6/1 ; 識講/sik1 gong2/2 ; 你好/nei5 hou2/3
+m: 我/wǒ/0 ; 只/zhǐ/1 ; 会说/huì shuō/2 ; 你好/nǐ hǎo/3
+t: 我/ŋɔi33/0 ; 净系/dein32 hai32/1 ; 识讲/sɛt55 gɔŋ55/2 ; 你好/ni33 hɔu55/3
+s: Solo/1 ; sé decir/0,2 ; hola./3
+f: Je sais/0,2 ; seulement/1 ; dire bonjour./2,3
+d: Ich kann/0,2 ; nur/1 ; Hallo sagen./2,3
+n: The reel's joke: the most dangerous thing in China is saying the three words you know, because people answer with their whole life story.
+nt: 净系 dein32 hai32 "only" and 识 sɛt55 "know how to" are in Stephen Li's dictionary.
+
+@ Don't Run Away! | My Chinese isn't that good.
+g: my Chinese / isn't / that good
+y: 我嘅中文/ngo5 ge3 zung1 man2/0 ; 冇/mou5/1 ; 咁好/gam3 hou2/2
+m: 我的中文/wǒ de zhōng wén/0 ; 没有/méi yǒu/1 ; 那么好/nà me hǎo/2
+t: 我个中文/ŋɔi33 gɔi33 dzəŋ33 mun22/0 ; 冇/mɔu55/1 ; 咁好/gam33 hɔu55/2?
+s: Mi chino/0 ; no es/1 ; tan bueno./2
+f: Mon chinois/0 ; n'est pas/1 ; si bon que ça./2
+d: Mein Chinesisch/0 ; ist nicht/1 ; so gut./2
+n: A polite way out when someone starts talking fast. Cantonese and Mandarin both say "doesn't have that good" (冇 / 没有 + 咁 / 那么).
+nt: 我个 ŋɔi33 gɔi33 "my" and 冇 mɔu55 are in Stephen Li's dictionary. 咁 gam33 "that, so" is not confirmed.
