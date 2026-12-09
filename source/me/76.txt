@@ -1,0 +1,45 @@
+= 1119 That's what I've heard too.
+pt: Foi o que eu ouvi também./2,0,1
+fa: منم همینو شنیدم.{manam hamino shenidam.}/0,1,2
+fw: منم همینو شنیدم. || manam hamino shenidam.
+la: وأنا كمان هيك سمعت.{w-ana kamān hēk sme't.}/0,1,2
+eg: وأنا كمان سمعت كده. || w-ana kamān simi't kida.
+ms: هذا ما سمعته أنا أيضًا. || hādhā mā sami'tuhu anā ayḍan.
+he: גם אני שמעתי ככה.{gam ani shamati kakha.}/1,0,2
+tr: Ben de öyle duydum./0,1,2
+= 1120 Go for it, try that out!
+pt: Força, experimenta!/0,1
+fa: ایول، امتحانش کن!{eyval, emtehānesh kon!}/0,1
+fw: ایول، امتحانش کن! || eyval, emtehānesh kon!
+la: يلا، جرّبها!{yalla, jarribha!}/0,1
+eg: يلا، جرّبها! || yalla, garrabha!
+ms: هيا، جرّبها! || hayyā, jarribhā!
+he: יאללה, תנסה את זה!{yalla, tenase et ze!}/0,1
+tr: Hadi, bir dene!/0,1
+= 1121 Does it hurt when you eat?
+pt: Dói quando você come?/3,2,0,1
+fa: وقتی غذا می‌خوری درد می‌کنه؟{vaghti ghazā mikhori dard mikone?}/2,1,0,3
+fw: وقتی غذا می‌خوری درد می‌کنه؟ || vaghti ghazā mikhori dard mikone?
+la: بيوجعك لما تاكل؟{biywaj'ak lamma tākol?}/3,2,0,1
+eg: بيوجعك لما بتاكل؟ || biywga'ak lamma btākul?
+ms: هل يؤلمك عندما تأكل؟ || hal yu'limuka 'indamā ta'kul?
+he: כואב לך כשאתה אוכל?{ko'ev lekha keshe-ata okhel?}/3,2,0,1
+tr: Yemek yerken ağrıyor mu?/1,2,3
+= 1122 Nothing hurts.
+pt: Não dói nada./1,0
+fa: هیچ جام درد نمی‌کنه.{hich jām dard nemikone.}/0,1
+fw: هیچ جام درد نمی‌کنه. || hich jām dard nemikone.
+la: ما في شي بيوجع.{mā fī shi biywaj'.}/0,1
+eg: مفيش حاجة بتوجع. || mafīsh ḥāga btiwga'.
+ms: لا شيء يؤلم. || lā shay'a yu'lim.
+he: שום דבר לא כואב.{shum davar lo ko'ev.}/0,1
+tr: Hiçbir yeri ağrımıyor./0,1
+= 1123 Yes, I'll take that here.
+pt: Sim, eu pego isso aqui./0,1,3,2
+fa: آره، اینو همین‌جا می‌گیرم.{āre, ino hamin-jā migiram.}/0,2,1,3
+fw: آره، اینو همین‌جا می‌گیرم. || āre, ino hamin-jā migiram.
+la: إي، باخدها هون.{ē, bākhodha hōn.}/0,1,3,2
+eg: أيوه، هاخدها هنا. || aywa, hakhudha hina.
+ms: نعم، سآخذه هنا. || na'am, sa-ākhudhuhu hunā.
+he: כן, אני אקח את זה כאן.{ken, ani ekach et ze kan.}/0,1,3,2
+tr: Evet, onu burada alırım./0,2,1,3

@@ -1,0 +1,32 @@
+@ Trilingual Dentist | Does it hurt when you eat?
+g: you / eat / when / hurt or not
+y: 你/nei5/0 ; 食嘢/sik6 je5/1 ; 嘅時候/ge3 si4 hau6/2 ; 痛唔痛呀/tung3 m4 tung3 aa3/3
+m: 你/nǐ/0 ; 吃东西/chī dōng xi/1 ; 的时候/de shí hou/2 ; 疼不疼/téng bu téng/3
+t: 你/ni33/0 ; 吃嘢/hiak33 yia33/1,2 ; 赤唔赤/tiak33 m22 tiak33/3
+s: ¿Te duele/3 ; cuando/2 ; comes?/0,1
+f: Ça te fait mal/3 ; quand/2 ; tu manges ?/0,1
+d: Tut es weh,/3 ; wenn/2 ; du isst?/0,1
+n: From a reel of a dentist who switches between English, Spanish and Mandarin with each patient. Taishanese asks simply "eating, painful or not?"
+nt: 赤 tiak33 "painful" is in Stephen Li's dictionary.
+
+@ Trilingual Dentist | Nothing hurts.
+g: nothing / hurts
+y: 乜都/mat1 dou1/0 ; 唔痛/m4 tung3/1
+m: 什么都/shén me dōu/0 ; 不疼/bù téng/1
+t: 乜嘢都/mɔt55 yia33 u33/0 ; 唔赤/m22 tiak33/1
+s: No duele/1 ; nada./0
+f: Rien/0 ; ne fait mal./1
+d: Nichts/0 ; tut weh./1
+n: Chinese says "anything at all + not hurt". Mandarin speakers in the north say 疼 téng, in the south often 痛 tòng.
+nt: 乜嘢 mɔt55 yia33 and 赤 tiak33 are in Stephen Li's dictionary.
+
+@ Trilingual Dentist | Yes, I'll take that here.
+g: yes / I / here / take it
+y: 係/hai6/0 ; 我/ngo5/1 ; 喺呢度/hai2 ni1 dou6/2 ; 攞/lo2/3
+m: 对/duì/0 ; 我/wǒ/1 ; 在这里/zài zhè lǐ/2 ; 拿/ná/3
+t: 系/hai32/0 ; 我/ŋɔi33/1 ; 喺该埞/hai55 kɔi21 tiaŋ215/2 ; 拎/nein55/3
+s: Sí,/0 ; eso lo tomo/1,3 ; aquí./2
+f: Oui,/0 ; je le prends/1,3 ; ici./2
+d: Ja,/0 ; ich nehme das/1,3 ; hier./2
+n: The Spanish line from the reel: "Sí, eso lo tomo aquí."
+nt: 该埞 kɔi21 tiaŋ215 "here" and 拎 nein55 "to take in the hand" are in Stephen Li's dictionary.

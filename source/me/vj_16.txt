@@ -1,0 +1,15 @@
+= 1119 That's what I've heard too.
+vi: Mình/0 ; cũng/1 ; nghe nói vậy/2
+ja: 私も{watashi mo}/0,1 ; そう聞きました{sō kikimashita}/2
+= 1120 Go for it, try that out!
+vi: Cố lên/0 ; thử đi!/1
+ja: 頑張って{ganbatte}/0 ; やってみて{yatte mite}/1
+= 1121 Does it hurt when you eat?
+vi: Bạn/0 ; ăn/1 ; có đau không?/3 ; khi/2
+ja: 食べる{taberu}/0,1 ; 時{toki}/2 ; 痛いですか{itai desu ka}/3
+= 1122 Nothing hurts.
+vi: Không/1 ; đau/1 ; gì cả/0
+ja: どこも{doko mo}/0 ; 痛くないです{itakunai desu}/1
+= 1123 Yes, I'll take that here.
+vi: Vâng/0 ; tôi/1 ; lấy/3 ; ở đây/2
+ja: はい{hai}/0 ; ここで{koko de}/2 ; 受け取ります{uketorimasu}/1,3
