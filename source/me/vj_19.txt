@@ -1,0 +1,15 @@
+= 1132 Are you local?
+vi: Bạn/0 ; là người địa phương/1 ; hả?/2
+ja: 地元の人{jimoto no hito}/1 ; ですか{desu ka}/2
+= 1133 Fake local!
+vi: Người địa phương/1 ; giả!/0
+ja: 偽{nise}/0 ; 地元民{jimotomin}/1
+= 1134 So you grew up here, right?
+vi: Vậy/0 ; bạn/1 ; lớn lên/2 ; ở đây/3 ; phải không?/4
+ja: じゃあ{jā}/0 ; ここで{koko de}/3 ; 育ったんですね{sodatta n desu ne}/2,4
+= 1135 So my Mandarin is really good, right?
+vi: Vậy là/0 ; tiếng Trung của tôi/1 ; giỏi lắm/2 ; đúng không?/3
+ja: つまり{tsumari}/0 ; 私の中国語は{watashi no chūgokugo wa}/1 ; すごく上手{sugoku jōzu}/2 ; ってことですね{tte koto desu ne}/3
+= 1136 Chinese people don't fool Chinese people.
+vi: Người Trung Quốc/0 ; không lừa/1 ; người Trung Quốc/2
+ja: 中国人は{chūgokujin wa}/0 ; 中国人を{chūgokujin o}/2 ; 騙さない{damasanai}/1

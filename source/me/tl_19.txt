@@ -1,0 +1,8 @@
+= 1137 I don't have much time.
+tl: Wala akong/0,1 ; masyadong/2 ; oras/3
+= 1138 You should take lessons online.
+tl: Dapat/1 ; mag-aral ka/0,3 ; online/2
+= 1139 I've never been to China.
+tl: Hindi pa ako/0,1 ; nakakapunta/1 ; sa China/2
+= 1140 I learned Chinese online.
+tl: Natuto ako/0,2 ; ng Chinese/3 ; online/1

@@ -1,0 +1,45 @@
+= 1132 Are you local?
+pt: Você é daqui?/0,1,2
+fa: تو اهل اینجایی؟{to ahl-e injāi?}/0,1,2
+fw: تو اهل اینجایی؟ || to ahl-e injāi?
+la: إنت من هون؟{inta min hōn?}/0,1,2
+eg: إنت من هنا؟ || inta min hina?
+ms: هل أنت من هنا؟ || hal anta min hunā?
+he: אתה מפה?{ata mi-po?}/0,1,2
+tr: Buralı mısın?/1,0,2
+= 1133 Fake local!
+pt: Falso local!/0,1
+fa: محلیِ قلابی!{mahalli-ye ghollābi!}/1,0
+fw: محلیِ قلابی! || mahalli-ye ghollābi!
+la: ابن بلد مزيّف!{ibn balad mzayyaf!}/1,0
+eg: ابن بلد مضروب! || ibn balad maḍrūb!
+ms: محلي مزيّف! || maḥallī muzayyaf!
+he: מקומי מזויף!{mekomi mezuyaf!}/1,0
+tr: Sahte yerli!/0,1
+= 1134 So you grew up here, right?
+pt: Então você cresceu aqui, né?/0,1,2,3,4
+fa: پس اینجا بزرگ شدی، نه؟{pas injā bozorg shodi, na?}/0,3,2,1,4
+fw: پس اینجا بزرگ شدی، نه؟ || pas injā bozorg shodi, na?
+la: يعني إنت ربيت هون، صح؟{ya'ni inta rbīt hōn, ṣaḥḥ?}/0,1,2,3,4
+eg: يعني إنت اتربيت هنا، صح؟ || ya'ni inta itrabbēt hina, ṣaḥḥ?
+ms: إذن نشأت هنا، أليس كذلك؟ || idhan nasha'ta hunā, alaysa kadhālik?
+he: אז גדלת פה, נכון?{az gadalta po, nakhon?}/0,1,2,3,4
+tr: Yani burada büyüdün, değil mi?/0,3,2,1,4
+= 1135 So my Mandarin is really good, right?
+pt: Então meu mandarim é muito bom, né?/0,1,2,3
+fa: پس چینی ماندارینم خیلی خوبه، نه؟{pas chini-ye māndārinam kheyli khube, na?}/0,1,2,3
+fw: پس چینی ماندارینم خیلی خوبه، نه؟ || pas chini-ye māndārinam kheyli khube, na?
+la: يعني الماندرين تبعي كتير منيح، صح؟{ya'ni il-mandarin tabaʿi ktīr mnīḥ, ṣaḥḥ?}/0,1,2,3
+eg: يعني الماندرين بتاعي كويس أوي، صح؟ || ya'ni il-mandarin bitā'i kwayyis awi, ṣaḥḥ?
+ms: إذن لغتي الماندرينية جيدة جدًا، أليس كذلك؟ || idhan lughatī al-māndarīniyya jayyida jiddan, alaysa kadhālik?
+he: אז המנדרינית שלי ממש טובה, נכון?{az ha-mandarinit sheli mamash tova, nakhon?}/0,1,2,3
+tr: Yani Mandarincem çok iyi, değil mi?/0,1,2,3
+= 1136 Chinese people don't fool Chinese people.
+pt: Chinês não engana chinês./0,1,2
+fa: چینی، چینی رو گول نمی‌زنه.{chini, chini ro gul nemizane.}/0,2,1
+fw: چینی، چینی رو گول نمی‌زنه. || chini, chini ro gul nemizane.
+la: الصيني ما بيضحك على الصيني.{iṣ-ṣīni mā biḍḥak 'a-ṣ-ṣīni.}/0,1,2
+eg: الصيني ما بيضحكش على الصيني. || iṣ-ṣīni ma biyiḍḥaksh 'ala-ṣ-ṣīni.
+ms: الصيني لا يخدع الصيني. || aṣ-ṣīnī lā yakhda'u aṣ-ṣīnī.
+he: סיני לא עובד על סיני.{sini lo oved al sini.}/0,1,2
+tr: Çinli Çinliyi kandırmaz./0,2,1

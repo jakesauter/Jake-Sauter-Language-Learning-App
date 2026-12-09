@@ -1,0 +1,54 @@
+@ Fake Local | Are you local?
+g: you / are local / ?
+y: 你/nei5/0 ; 係本地人/hai6 bun2 dei6 jan4/1 ; 嚟㗎/lai4 gaa4/2
+m: 你/nǐ/0 ; 是本地的/shì běn dì de/1 ; 吗/ma/2
+t: 你/ni33/0 ; 系本地人/hai32 bɔn55 i32 ŋin22/1 ; 啊/a33/2
+s: ¿Eres/0 ; de aquí?/1,2
+f: Tu es/0 ; d'ici ?/1,2
+d: Bist du/0 ; von hier?/1,2
+n: From a reel on a mountain in China where a foreigner claims to be local and the tourists play along. Original Mandarin: "你本地的？"
+nt: 本地 bɔn55 i32 is in Stephen Li's dictionary (from the saying 本地姜唔辣).
+
+@ Fake Local | Fake local!
+g: fake / local
+y: 假/gaa2/0 ; 本地人/bun2 dei6 jan4/1
+m: 假/jiǎ/0 ; 本地人/běn dì rén/1
+t: 假/ga55/0 ; 本地人/bɔn55 i32 ŋin22/1
+s: ¡Falso/0 ; local!/1
+f: Faux/0 ; local !/1
+d: Falscher/0 ; Einheimischer!/1
+n: The tourists' teasing verdict. 假 "fake" goes right before the noun, like English.
+nt: 假 ga55 "false" and 本地 bɔn55 i32 are in Stephen Li's dictionary.
+
+@ Fake Local | So you grew up here, right?
+g: so / you / grew up / here / right?
+y: 噉/gam2/0 ; 你/nei5/1 ; 喺呢度/hai2 ni1 dou6/3 ; 長大/zoeng2 daai6/2 ; 係咪/hai6 mai6/4
+m: 所以/suǒ yǐ/0 ; 你/nǐ/1 ; 一直在这里/yì zhí zài zhè lǐ/3 ; 长大/zhǎng dà/2 ; 是吧/shì ba/4
+t: 噉/gam55/0? ; 你/ni33/1 ; 喺该埞/hai55 kɔi21 tiaŋ215/3 ; 大/ai32/2 ; 系唔系/hai32 mai32/4
+s: Entonces/0 ; creciste/1,2 ; aquí,/3 ; ¿verdad?/4
+f: Donc/0 ; tu as grandi/1,2 ; ici,/3 ; c'est ça ?/4
+d: Du bist also/0,1 ; hier/3 ; aufgewachsen,/2 ; oder?/4
+n: Chinese puts "here" before "grow up". Taishanese can say just 大 ai32, "grow (big)".
+nt: 大 ai32 "to grow", 该埞 kɔi21 tiaŋ215 and 系唔系 hai32 mai32 are in Stephen Li's dictionary. 噉 gam55 "so" is not confirmed.
+
+@ Fake Local | So my Mandarin is really good, right?
+g: so / my Mandarin / is really good / right?
+y: 噉/gam2/0 ; 我嘅普通話/ngo5 ge3 pou2 tung1 waa2/1 ; 好好/hou2 hou2/2 ; 係咪/hai6 mai6/3
+m: 那就是/nà jiù shì/0 ; 我的普通话/wǒ de pǔ tōng huà/1 ; 很好/hěn hǎo/2 ; 是吧/shì ba/3
+t: 噉/gam55/0? ; 我个普通话/ŋɔi33 gɔi33 pu55 həŋ33 va325/1 ; 好好/hɔu55 hɔu55/2 ; 系唔系/hai32 mai32/3
+s: Entonces/0 ; mi mandarín/1 ; es muy bueno,/2 ; ¿no?/3
+f: Donc/0 ; mon mandarin/1 ; est très bon,/2 ; non ?/3
+d: Also ist/0 ; mein Mandarin/1 ; richtig gut,/2 ; oder?/3
+n: His proud conclusion after being mistaken for someone from Xinjiang. Original: "那就是我的普通话很好的是吧？"
+nt: 普通话 pu55 həŋ33 va325 "Mandarin" is in Stephen Li's dictionary. 噉 gam55 "so" is not confirmed.
+
+@ Fake Local | Chinese people don't fool Chinese people.
+g: Chinese people / don't fool / Chinese people
+y: 中國人/zung1 gwok3 jan4/0 ; 唔呃/m4 ngaak1/1 ; 中國人/zung1 gwok3 jan4/2
+m: 中国人/zhōng guó rén/0 ; 不骗/bú piàn/1 ; 中国人/zhōng guó rén/2
+t: 唐人/hɔŋ22 ŋin22/0 ; 唔呃/m22 ŋak55/1 ; 唐人/hɔŋ22 ŋin22/2
+s: Los chinos/0 ; no engañan/1 ; a los chinos./2
+f: Les Chinois/0 ; ne trompent pas/1 ; les Chinois./2
+d: Chinesen/0 ; legen keine/1 ; Chinesen rein./2
+n: A famous internet catchphrase, said jokingly when promising "trust me". Taishanese says 唐人 "Tang people" for Chinese, like in 唐人街 Chinatown.
+nt: 唐人 hɔŋ22 ŋin22 "ethnic Chinese" and 呃 ŋak55 "to cheat" are in Stephen Li's dictionary.

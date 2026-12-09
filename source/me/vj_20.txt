@@ -1,0 +1,12 @@
+= 1137 I don't have much time.
+vi: Tôi/0 ; không có/1 ; nhiều/2 ; thời gian/3
+ja: あまり{amari}/2 ; 時間が{jikan ga}/3 ; ないんです{nai n desu}/0,1
+= 1138 You should take lessons online.
+vi: Bạn/0 ; nên/1 ; học/3 ; online/2
+ja: オンラインで{onrain de}/2 ; レッスンを受けた{ressun o uketa}/3 ; ほうがいいよ{hō ga ii yo}/0,1
+= 1139 I've never been to China.
+vi: Tôi/0 ; chưa từng đến/1 ; Trung Quốc/2
+ja: 中国に{chūgoku ni}/2 ; 行ったことがないんです{itta koto ga nai n desu}/0,1
+= 1140 I learned Chinese online.
+vi: Tôi/0 ; học/2 ; tiếng Trung/3 ; trên mạng/1
+ja: 中国語は{chūgokugo wa}/3 ; ネットで{netto de}/1 ; 勉強しました{benkyō shimashita}/0,2

@@ -1,0 +1,10 @@
+= 1132 Are you local?
+tl: Taga-rito/1 ; ka/0 ; ba?/2
+= 1133 Fake local!
+tl: Pekeng/0 ; taga-rito!/1
+= 1134 So you grew up here, right?
+tl: So/0 ; dito/3 ; ka/1 ; lumaki/2 ; di ba?/4
+= 1135 So my Mandarin is really good, right?
+tl: Ibig sabihin/0 ; magaling talaga/2 ; ang Mandarin ko/1 ; di ba?/3
+= 1136 Chinese people don't fool Chinese people.
+tl: Hindi nanloloko/1 ; ang Chinese/0 ; ng kapwa Chinese/2

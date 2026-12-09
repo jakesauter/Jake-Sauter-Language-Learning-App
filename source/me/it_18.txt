@@ -1,0 +1,8 @@
+= 1137 I don't have much time.
+it: Non ho/0,1 ; molto/2 ; tempo/3
+= 1138 You should take lessons online.
+it: Dovresti/0,1 ; fare lezioni/3 ; online/2
+= 1139 I've never been to China.
+it: Non sono mai stato/0,1 ; in Cina/2
+= 1140 I learned Chinese online.
+it: Ho imparato/0,2 ; il cinese/3 ; online/1

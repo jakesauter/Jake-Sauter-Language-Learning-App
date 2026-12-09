@@ -1,0 +1,36 @@
+= 1137 I don't have much time.
+pt: Não tenho muito tempo./0,1,2,3
+fa: وقت زیادی ندارم.{vaght-e ziādi nadāram.}/3,2,1,0
+fw: وقت زیادی ندارم. || vaght-e ziādi nadāram.
+la: ما عندي وقت كتير.{mā 'indi wa't ktīr.}/1,0,3,2
+eg: ما عنديش وقت كتير. || ma 'andīsh wa't ktīr.
+ms: ليس لدي وقت كثير. || laysa ladayya waqtun kathīr.
+he: אין לי הרבה זמן.{ein li harbe zman.}/1,0,2,3
+tr: Çok vaktim yok./2,3,1,0
+= 1138 You should take lessons online.
+pt: Você devia fazer aulas online./0,1,3,2
+fa: باید آنلاین کلاس بری.{bāyad onlāyn kelās beri.}/1,2,3,0
+fw: باید آنلاین کلاس بری. || bāyad onlāyn kelās beri.
+la: لازم تاخد دروس أونلاين.{lāzem tākhod drūs onlāyn.}/1,0,3,2
+eg: لازم تاخد دروس أونلاين. || lāzim tākhud durūs onlāyn.
+ms: يجب أن تأخذ دروسًا عبر الإنترنت. || yajibu an ta'khudha durūsan 'abra al-internet.
+he: כדאי לך לקחת שיעורים אונליין.{kedai lekha lakachat shi'urim onlain.}/1,0,3,2
+tr: Online ders almalısın./2,3,1,0
+= 1139 I've never been to China.
+pt: Nunca fui à China./1,0,2
+fa: هیچ‌وقت چین نرفتم.{hichvaght chin naraftam.}/1,2,0
+fw: هیچ‌وقت چین نرفتم. || hichvaght chin naraftam.
+la: عمري ما رحت عالصين.{'omri mā roḥt 'a-ṣ-ṣīn.}/1,0,2
+eg: عمري ما رحت الصين. || 'umri ma ruḥt iṣ-ṣīn.
+ms: لم أذهب إلى الصين أبدًا. || lam adh-hab ilā aṣ-ṣīn abadan.
+he: אף פעם לא הייתי בסין.{af pa'am lo hayiti be-sin.}/1,0,2
+tr: Hiç Çin'e gitmedim./1,2,0
+= 1140 I learned Chinese online.
+pt: Aprendi chinês online./0,2,3,1
+fa: چینی رو آنلاین یاد گرفتم.{chini ro onlāyn yād gereftam.}/3,1,2,0
+fw: چینی رو آنلاین یاد گرفتم. || chini ro onlāyn yād gereftam.
+la: تعلمت صيني أونلاين.{t'allamt ṣīni onlāyn.}/0,2,3,1
+eg: اتعلمت صيني أونلاين. || it'allimt ṣīni onlāyn.
+ms: تعلمت الصينية عبر الإنترنت. || ta'allamtu aṣ-ṣīniyya 'abra al-internet.
+he: למדתי סינית אונליין.{lamadti sinit onlain.}/0,2,3,1
+tr: Çinceyi internetten öğrendim./3,1,2,0

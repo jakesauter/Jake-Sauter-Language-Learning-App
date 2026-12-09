@@ -1,0 +1,43 @@
+@ Learned It Online | I don't have much time.
+g: I / don't have / much / time
+y: 我/ngo5/0 ; 冇/mou5/1 ; 乜/mat1/2 ; 時間/si4 gaan3/3
+m: 我/wǒ/0 ; 没有/méi yǒu/1 ; 很多/hěn duō/2 ; 时间/shí jiān/3
+t: 我/ŋɔi33/0 ; 冇/mɔu55/1 ; 好多/hɔu55 ɔ33/2 ; 时间/si22 gan33/3
+s: No tengo/0,1 ; mucho/2 ; tiempo./3
+f: Je n'ai pas/0,1 ; beaucoup de/2 ; temps./3
+d: Ich habe/0 ; nicht viel/1,2 ; Zeit./3
+n: From a reel where a learner who has never been to China chats with a stranger in Mandarin. Cantonese says 冇乜 mou5 mat1, "hardly any".
+nt: 冇 mɔu55, 好多 hɔu55 ɔ33 and 时间 si22 gan33 are in Stephen Li's dictionary.
+
+@ Learned It Online | You should take lessons online.
+g: you / should / online / take lessons
+y: 你/nei5/0 ; 應該/jing1 goi1/1 ; 喺網上/hai2 mong5 soeng6/2 ; 上堂/soeng5 tong4/3
+m: 你/nǐ/0 ; 应该/yīng gāi/1 ; 在网上/zài wǎng shàng/2 ; 上课/shàng kè/3
+t: 你/ni33/0 ; 应该/yein33 gɔi335/1 ; 在网上/dɔi32 mɔŋ55 siaŋ32/2 ; 上课/siaŋ33 fɔ33/3?
+s: Deberías/0,1 ; tomar clases/3 ; en línea./2
+f: Tu devrais/0,1 ; prendre des cours/3 ; en ligne./2
+d: Du solltest/0,1 ; online/2 ; Unterricht nehmen./3
+n: The learner's advice in the reel: take a lesson or two a day and talk with real people. Cantonese says 上堂 "go up to class"; Mandarin says 上课.
+nt: 应该 yein33 gɔi335 and 课 fɔ33 "lesson" are in Stephen Li's dictionary. 上 siaŋ33 in 上课 is not confirmed.
+
+@ Learned It Online | I've never been to China.
+g: I / have never been / to China
+y: 我/ngo5/0 ; 未去過/mei6 heoi3 gwo3/1 ; 中國/zung1 gwok3/2
+m: 我/wǒ/0 ; 没去过/méi qù guo/1 ; 中国/zhōng guó/2
+t: 我/ŋɔi33/0 ; 唔曾去过/miaŋ21 hui33 gɔ33/1 ; 中国/dzəŋ33 gɔk55/2
+s: Nunca/1 ; he ido/0,1 ; a China./2
+f: Je ne suis jamais allé/0,1 ; en Chine./2
+d: Ich war/0 ; noch nie/1 ; in China./2
+n: The reel's surprise line: "我没去过中国" wǒ méi qù guo zhōng guó. 过 guo after a verb means "have ever done it".
+nt: Stephen Li's dictionary has 你去过中国唔曾 ni33 hui33 gɔ33 dzəŋ33 gɔk55 miaŋ21, "Have you been to China?"
+
+@ Learned It Online | I learned Chinese online.
+g: I / online / learned / Chinese
+y: 我/ngo5/0 ; 喺網上/hai2 mong5 soeng6/1 ; 學/hok6/2 ; 中文/zung1 man2/3 ; 嘅/ge3/-
+m: 我/wǒ/0 ; 在网上/zài wǎng shàng/1 ; 学的/xué de/2 ; 中文/zhōng wén/3
+t: 我/ŋɔi33/0 ; 在网上/dɔi32 mɔŋ55 siaŋ32/1 ; 学/hɔk32/2 ; 中文/dzəŋ33 mun22/3
+s: Aprendí/0,2 ; chino/3 ; en línea./1
+f: J'ai appris/0,2 ; le chinois/3 ; en ligne./1
+d: Ich habe/0 ; Chinesisch/3 ; online/1 ; gelernt./2
+n: Chinese puts "where" (online) before the verb. The 的 / 嘅 at the end stresses how it happened.
+nt: 网 mɔŋ55 and 学 hɔk32 are in Stephen Li's dictionary.

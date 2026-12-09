@@ -1,0 +1,10 @@
+= 1132 Are you local?
+it: Sei/0 ; di qui?/1,2
+= 1133 Fake local!
+it: Finto/0 ; locale!/1
+= 1134 So you grew up here, right?
+it: Quindi/0 ; sei cresciuto/1,2 ; qui/3 ; vero?/4
+= 1135 So my Mandarin is really good, right?
+it: Quindi/0 ; il mio cinese/1 ; è ottimo/2 ; vero?/3
+= 1136 Chinese people don't fool Chinese people.
+it: I cinesi/0 ; non fregano/1 ; i cinesi/2
