@@ -1,0 +1,21 @@
+@ Husband Yet? | Do you have a husband yet?
+g: you / have a husband / yet?
+y: 你/nei5/0 ; 有老公/jau5 lou5 gung1/1 ; 未呀?/mei6 aa3/2
+m: 你/nǐ/0 ; 有老公/yǒu lǎo gōng/1 ; 了没有?/le méi yǒu/2
+t: 你/ni33/0 ; 有老公/yiu33 lɔu55 gəŋ21/1 ; 未曾啊?/miaŋ21 a33/2
+s: ¿Ya tienes/0,2 ; esposo?/1
+f: Tu as déjà/0,2 ; un mari ?/1
+d: Hast du/0 ; schon/2 ; einen Mann?/1
+n: From a reel in Saigon: a learner teases a street vendor with "Có chồng chưa?" ("husband yet?"), and she answers "Chưa có" ("not yet"). Vietnamese, Cantonese and Taishanese all end the question with "not yet": chưa, 未 mei6, 未曾 miaŋ21.
+nt: 有 yiu33, 老公 lɔu55 gəŋ21 "husband" and 未曾 miaŋ21 "not yet" are in Stephen Li's dictionary.
+
+@ Husband Yet? | That's twenty thousand dong.
+g: twenty thousand / dong
+y: 兩萬/loeng5 maan6/0 ; 越南盾/jyut6 naam4 teon5/1
+m: 两万/liǎng wàn/0 ; 越南盾/yuè nán dùn/1
+t: 两万/liaŋ55 man32/0? ; 越南盾/yat32 nam22 un32/1?
+s: Son veinte mil/0 ; dongs./1
+f: Ça fait vingt mille/0 ; dongs./1
+d: Das macht zwanzigtausend/0 ; Dong./1
+n: The drink in the reel cost 20,000 VND. Chinese counts in 萬 (10,000s), so 20,000 is "two 萬": 兩萬 loeng5 maan6 / 两万 liǎng wàn.
+nt: 万 man32 is in Stephen Li's dictionary. 两 liaŋ55 "two (of)" is listed only as "tael", and 越南盾 "dong" is not confirmed.

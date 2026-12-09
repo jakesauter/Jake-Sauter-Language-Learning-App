@@ -1,0 +1,4 @@
+= 1180 Do you have a husband yet?
+tl: May asawa/1 ; ka/0 ; na ba?/2
+= 1181 That's twenty thousand dong.
+tl: Dalawampung libong/0 ; dong/1

@@ -1,0 +1,6 @@
+= 1180 Do you have a husband yet?
+vi: Có/0 ; chồng/1 ; chưa?/2
+ja: もう{mō}/2 ; 旦那さん{dannasan}/1 ; いますか？{imasu ka}/0
+= 1181 That's twenty thousand dong.
+vi: Hai mươi nghìn/0 ; đồng/1
+ja: 2万{niman}/0 ; ドンです{don desu}/1

@@ -1,0 +1,18 @@
+= 1180 Do you have a husband yet?
+pt: Você já tem/0,2 ; marido?/1
+fa: شوهر داری؟{showhar dāri?}/0,1,2
+fw: شوهر داری؟ || showhar dāri?
+la: صار عندك جوز؟{ṣār 'andik jōz?}/0,1,2
+eg: إنتي متجوزة ولا لسه؟ || inti metgawwiza walla lessa?
+ms: هل لديكِ زوج؟ || hal ladayki zawj?
+he: יש לך כבר בעל?{yesh lakh kvar ba'al?}/0,1,2
+tr: Kocan/1 ; var mı/0 ; artık?/2
+= 1181 That's twenty thousand dong.
+pt: São vinte mil/0 ; dongues./1
+fa: بیست هزار دونگ.{bist hezār dong.}/0,1
+fw: بیست هزار دونگ. || bist hezār dong.
+la: عشرين ألف دونغ.{'ishrīn alf dong.}/0,1
+eg: عشرين ألف دونج. || 'ishrīn alf dong.
+ms: عشرون ألف دونغ. || 'ishrūn alf dong.
+he: עשרים אלף דונג.{esrim elef dong.}/0,1
+tr: Yirmi bin/0 ; dong./1
