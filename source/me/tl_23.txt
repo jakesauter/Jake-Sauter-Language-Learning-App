@@ -1,0 +1,26 @@
+= 1161 Double A or triple A?
+tl: Double A/1 ; ba/0 ; o/2 ; triple A?/3
+= 1162 You don't speak English?
+tl: Hindi ka/0,1 ; marunong mag-/2 ; Ingles?/3
+= 1163 Were you born in China?
+tl: Ipinanganak ka/0,2 ; ba sa China?/1
+= 1164 No, I was born abroad.
+tl: Hindi/0 ; ipinanganak ako/1,3 ; sa ibang bansa/2
+= 1165 I only just started learning Chinese.
+tl: Kakasimula/1,2 ; ko lang/0 ; mag-aral ng Chinese/3
+= 1166 Do I pay here or over there?
+tl: Dito/0 ; ba ako magbabayad/1,4 ; o/2 ; doon?/3
+= 1167 I'll just use my Visa card.
+tl: Gagamitin/2 ; ko na lang/0,1 ; ang Visa card ko/3
+= 1168 Thanks for your hard work!
+tl: Salamat sa pagod mo!/0
+= 1169 You speak Vietnamese so well!
+tl: Ang galing mo/0,3 ; mag-/1 ; Vietnamese!/2
+= 1170 Do you want to add anything else?
+tl: May gusto ka pa bang/0 ; idagdag/1 ; na iba?/2
+= 1171 That's all.
+tl: Iyan lang./0
+= 1172 What time do you close?
+tl: Anong oras/2 ; kayo nagsasara?/0,1
+= 1173 Around 7:30.
+tl: Mga/0 ; alas-siyete y medya/1

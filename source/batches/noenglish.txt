@@ -1,0 +1,87 @@
+@ No English Here | Double A or triple A?
+g: is it / double A / or / triple A?
+y: 係/hai6/0 ; 雙A/soeng1 ei1/1 ; 定係/ding6 hai6/2 ; 三A呀?/saam1 ei1 aa3/3
+m: 是/shì/0 ; 双A/shuāng A/1 ; 还是/hái shì/2 ; 三A?/sān A/3
+t: 系/hai32/0 ; 双A/sɔŋ33 ei33/1? ; 定系/ein32 hai32/2 ; 三A?/ɬam33 ei33/3?
+s: ¿Son/0 ; AA/1 ; o/2 ; AAA?/3
+f: C'est/0 ; des AA/1 ; ou/2 ; des AAA ?/3
+d: Sind es/0 ; AA-/1 ; oder/2 ; AAA-Batterien?/3
+n: From a reel where a customer in Vancouver pretends not to speak English, so the shopkeeper switches to Mandarin. Battery sizes are said with the letter A: 双A "double A", 三A "triple A".
+nt: 双 sɔŋ33 "double", 三 ɬam33 and 定系 ein32 hai32 "or" are in Stephen Li's dictionary. The letter A read as ei33 is not confirmed.
+
+@ No English Here | You don't speak English?
+g: you / can't / speak / English?
+y: 你/nei5/0 ; 唔識/m4 sik1/1 ; 講/gong2/2 ; 英文呀?/jing1 man2 aa3/3
+m: 你/nǐ/0 ; 不会/bú huì/1 ; 说/shuō/2 ; 英文?/yīng wén/3
+t: 你/ni33/0 ; 唔识/m22 sɛt55/1 ; 讲/gɔŋ55/2 ; 英文?/yein33 mun225/3
+s: ¿No/1 ; hablas/0,2 ; inglés?/3
+f: Tu ne parles/0,1,2 ; pas anglais ?/1,3
+d: Du sprichst/0,2 ; kein/1 ; Englisch?/3
+n: The shopkeeper can't believe it in the reel. 会 huì / 识 sik1 mean "know how to", the usual way to say you can speak a language.
+nt: 唔识 m22 sɛt55, 讲 gɔŋ55 and 英文 yein33 mun225 are in Stephen Li's dictionary.
+
+@ No English Here | Were you born in China?
+g: you / in China / were born?
+y: 你/nei5/0 ; 喺中國/hai2 zung1 gwok3/1 ; 出世㗎?/ceot1 sai3 gaa3/2
+m: 你/nǐ/0 ; 在中国/zài zhōng guó/1 ; 出生的?/chū shēng de/2
+t: 你/ni33/0 ; 在中国/dɔi32 dzəŋ33 gɔk55/1 ; 出世个?/tsut55 sai21 gɔi33/2?
+s: ¿Naciste/0,2 ; en China?/1
+f: Tu es né/0,2 ; en Chine ?/1
+d: Bist du/0 ; in China/1 ; geboren?/2
+n: Mandarin says 出生 chū shēng "come out and live"; Cantonese and Taishanese say 出世 "come out into the world".
+nt: 出世 tsut55 sai21 "to be born" is in Stephen Li's dictionary. The ending 个 gɔi33 here is not confirmed.
+
+@ No English Here | No, I was born abroad.
+g: no / I / abroad / was born
+y: 唔係/m4 hai6/0 ; 我/ngo5/1 ; 喺外國/hai2 ngoi6 gwok3/2 ; 出世嘅/ceot1 sai3 ge3/3
+m: 不是/bú shì/0 ; 我/wǒ/1 ; 在国外/zài guó wài/2 ; 出生的/chū shēng de/3
+t: 唔系/m22 hai32/0 ; 我/ŋɔi33/1 ; 在外国/dɔi32 ŋɔi32 gɔk55/2? ; 出世个/tsut55 sai21 gɔi33/3?
+s: No/0 ; yo/1 ; nací/3 ; en el extranjero./2
+f: Non/0 ; je suis né/1,3 ; à l'étranger./2
+d: Nein/0 ; ich bin/1 ; im Ausland/2 ; geboren./3
+n: 国外 guó wài is "outside the country". Cantonese flips it to 外國 ngoi6 gwok3 "foreign country".
+nt: 外 ŋɔi32 "foreign", 国 gɔk55 and 出世 tsut55 sai21 are in Stephen Li's dictionary; 外国 as one word is not confirmed.
+
+@ No English Here | I only just started learning Chinese.
+g: I / only just / started learning / Chinese
+y: 我/ngo5/0 ; 啱啱/ngaam1 ngaam1/1 ; 開始學/hoi1 ci2 hok6/2 ; 中文/zung1 man2/3
+m: 我/wǒ/0 ; 刚刚/gāng gāng/1 ; 开始学/kāi shǐ xué/2 ; 中文/zhōng wén/3
+t: 我/ŋɔi33/0 ; 啱啱/ŋam55 ŋam55/1 ; 开始学/hɔi33 tsi55 hɔk32/2 ; 中文/dzəŋ33 mun22/3
+s: Acabo de/1 ; empezar a aprender/0,2 ; chino./3
+f: Je viens/0,1 ; de commencer à apprendre/2 ; le chinois./3
+d: Ich habe/0 ; gerade erst/1 ; angefangen, Chinesisch/2,3 ; zu lernen./2
+n: Her story in the reel: she's from Vietnam and only started learning Chinese later. 刚刚 gāng gāng / 啱啱 ngaam1 ngaam1 mean "just now, only just".
+nt: 啱啱 ŋam55 ŋam55, 开始 hɔi33 tsi55 and 学 hɔk32 are in Stephen Li's dictionary.
+
+@ No English Here | Do I pay here or over there?
+g: here / pay / or / over there / pay?
+y: 喺呢度/hai2 ni1 dou6/0 ; 畀錢/bei2 cin2/1 ; 定係/ding6 hai6/2 ; 嗰度/go2 dou6/3 ; 畀呀?/bei2 aa3/4
+m: 在这边/zài zhè biān/0 ; 付/fù/1 ; 还是/hái shì/2 ; 那边/nà biān/3 ; 付?/fù/4
+t: 在该埞/dɔi32 kɔi21 tiaŋ215/0 ; 畀钱/i55 tein225/1 ; 定系/ein32 hai32/2 ; 咛埞/nein21 tiaŋ215/3 ; 畀?/i55/4
+s: ¿Pago/1,4 ; aquí/0 ; o/2 ; allá?/3
+f: Je paie/1,4 ; ici/0 ; ou/2 ; là-bas ?/3
+d: Zahle ich/1,4 ; hier/0 ; oder/2 ; dort drüben?/3
+n: The shopkeeper's question at the till: 这边付还是那边付? Taishanese has its own words for here and there: 该埞 kɔi21 tiaŋ215 and 咛埞 nein21 tiaŋ215.
+nt: 该埞 kɔi21 tiaŋ215 "here", 咛埞 nein21 tiaŋ215 "there", 畀钱 i55 tein225 and 定系 ein32 hai32 are all in Stephen Li's dictionary.
+
+@ No English Here | I'll just use my Visa card.
+g: I / will just / use / Visa card
+y: 我/ngo5/0 ; 就/zau6/1 ; 用/jung6/2 ; Visa卡啦/Visa kaat1 laa1/3
+m: 我/wǒ/0 ; 就/jiù/1 ; 用/yòng/2 ; Visa卡吧/Visa kǎ ba/3
+t: 我/ŋɔi33/0 ; 就/diu32/1 ; 用/yəŋ32/2 ; Visa卡/Visa ka55/3
+s: Pagaré/0,1,2 ; con Visa./3
+f: Je vais juste/0,1 ; payer avec/2 ; ma carte Visa./3
+d: Ich zahle/0,2 ; einfach/1 ; mit Visa./3
+n: 卡 is "card": kǎ in Mandarin, kaat1 in Cantonese (from English "card"). 吧 ba / 啦 laa1 at the end softens it: "I'll just…".
+nt: 就 diu32, 用 yəŋ32 and 卡 ka55 "card" are in Stephen Li's dictionary.
+
+@ No English Here | Thanks for your hard work!
+g: thanks for your hard work
+y: 辛苦晒/san1 fu2 saai3/0
+m: 辛苦了/xīn kǔ le/0
+t: 辛苦你/ɬin33 fu55 ni33/0?
+s: ¡Gracias por tu trabajo!/0
+f: Merci pour ton travail !/0
+d: Danke für deine Mühe!/0
+n: A warm thank-you to a worker: 辛苦了 xīn kǔ le, "you've worked hard". The customer adds 姐 jiě, "big sister", as a friendly title.
+nt: 辛苦 ɬin33 fu55 "hard, exhausting" is in Stephen Li's dictionary; 辛苦你 as a thank-you is not confirmed.

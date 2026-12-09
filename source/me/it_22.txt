@@ -1,0 +1,26 @@
+= 1161 Double A or triple A?
+it: Sono/0 ; stilo/1 ; o/2 ; ministilo?/3
+= 1162 You don't speak English?
+it: Non/1 ; parli/0,2 ; inglese?/3
+= 1163 Were you born in China?
+it: Sei nato/0,2 ; in Cina?/1
+= 1164 No, I was born abroad.
+it: No/0 ; sono nata/1,3 ; all'estero/2
+= 1165 I only just started learning Chinese.
+it: Ho appena/0,1 ; iniziato a studiare/2 ; il cinese/3
+= 1166 Do I pay here or over there?
+it: Pago/1,4 ; qui/0 ; o/2 ; di là?/3
+= 1167 I'll just use my Visa card.
+it: Uso/0,2 ; la Visa/3 ; e basta/1
+= 1168 Thanks for your hard work!
+it: Grazie per il lavoro!/0
+= 1169 You speak Vietnamese so well!
+it: Parli/0,1 ; benissimo/3 ; il vietnamita!/2
+= 1170 Do you want to add anything else?
+it: Vuoi/0 ; aggiungere/1 ; altro?/2
+= 1171 That's all.
+it: È tutto./0
+= 1172 What time do you close?
+it: A che ora/2 ; chiudete?/0,1
+= 1173 Around 7:30.
+it: Verso/0 ; le sette e mezza/1

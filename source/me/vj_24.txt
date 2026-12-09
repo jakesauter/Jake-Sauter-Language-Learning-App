@@ -1,0 +1,39 @@
+= 1161 Double A or triple A?
+vi: Pin AA/0,1 ; hay/2 ; AAA?/3
+ja: 単三{tansan}/1 ; ですか、{desu ka}/0 ; それとも{soretomo}/2 ; 単四ですか？{tanyon desu ka}/3
+= 1162 You don't speak English?
+vi: Bạn/0 ; không biết/1 ; nói/2 ; tiếng Anh à?/3
+ja: 英語は{eigo wa}/3 ; 話せないんですか？{hanasenain desu ka}/0,1,2
+= 1163 Were you born in China?
+vi: Bạn/0 ; sinh ra/2 ; ở Trung Quốc à?/1
+ja: 中国で{chūgoku de}/1 ; 生まれたんですか？{umaretan desu ka}/0,2
+= 1164 No, I was born abroad.
+vi: Không/0 ; tôi/1 ; sinh ra/3 ; ở nước ngoài/2
+ja: いいえ{iie}/0 ; 海外で{kaigai de}/2 ; 生まれました{umaremashita}/1,3
+= 1165 I only just started learning Chinese.
+vi: Tôi/0 ; mới/1 ; bắt đầu học/2 ; tiếng Trung/3
+ja: 中国語は{chūgokugo wa}/3 ; 始めた{hajimeta}/2 ; ばかりです{bakari desu}/0,1
+= 1166 Do I pay here or over there?
+vi: Trả tiền/1,4 ; ở đây/0 ; hay/2 ; ở kia?/3
+ja: ここで{koko de}/0 ; 払いますか、{haraimasu ka}/1 ; それとも{soretomo}/2 ; あちらですか？{achira desu ka}/3,4
+= 1167 I'll just use my Visa card.
+vi: Tôi/0 ; dùng/2 ; thẻ Visa/3 ; luôn nhé/1
+ja: Visaカードで{biza kādo de}/3 ; お願いします{onegai shimasu}/0,1,2
+= 1168 Thanks for your hard work!
+vi: Cảm ơn chị đã vất vả!/0
+ja: お疲れ様です！{otsukaresama desu}/0
+= 1169 You speak Vietnamese so well!
+vi: Nói/1 ; tiếng Việt/2 ; giỏi quá!/3
+ja: ベトナム語{betonamugo}/2 ; すごく上手ですね！{sugoku jōzu desu ne}/0,1,3
+= 1170 Do you want to add anything else?
+vi: Thêm/1 ; gì nữa/2 ; không?/0
+ja: ほかに{hoka ni}/2 ; 何か追加しますか？{nanika tsuika shimasu ka}/0,1
+= 1171 That's all.
+vi: Hết rồi./0
+ja: 以上です。{ijō desu}/0
+= 1172 What time do you close?
+vi: Cô/0 ; đóng cửa/1 ; lúc mấy giờ?/2
+ja: 何時に{nanji ni}/2 ; 閉まりますか？{shimarimasu ka}/0,1
+= 1173 Around 7:30.
+vi: Khoảng/0 ; 7 giờ 30/1
+ja: 7時半{shichiji han}/1 ; ごろです{goro desu}/0

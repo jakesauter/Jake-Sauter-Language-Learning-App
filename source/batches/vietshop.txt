@@ -1,0 +1,54 @@
+@ Vietnamese Shop | You speak Vietnamese so well!
+g: you / speak / Vietnamese / so well
+y: 你/nei5/0 ; 講/gong2/1 ; 越南話/jyut6 naam4 waa2/2 ; 講得好好/gong2 dak1 hou2 hou2/1,3
+m: 你/nǐ/0 ; 说/shuō/1 ; 越南语/yuè nán yǔ/2 ; 说得真好/shuō de zhēn hǎo/1,3
+t: 你/ni33/0 ; 讲/gɔŋ55/1 ; 越南话/yɔt32 nam22 va325/2? ; 讲得好好/gɔŋ55 ak55 hɔu55 hɔu55/1,3?
+s: ¡Hablas/0,1 ; vietnamita/2 ; muy bien!/3
+f: Tu parles/0,1 ; très bien/3 ; vietnamien !/2
+d: Du sprichst/0,1 ; so gut/3 ; Vietnamesisch!/2
+n: From a reel where a learner speaks Vietnamese at a shop for the first time. Vietnamese: "Nói tiếng Việt giỏi quá!" Chinese repeats the verb before 得 to say how well: 说得真好.
+nt: 越南 yɔt32 nam22 and 讲 gɔŋ55 match earlier cards; 话 va325 "language" and 得 ak55 are not confirmed here.
+
+@ Vietnamese Shop | Do you want to add anything else?
+g: do you want / to add / anything else?
+y: 仲要唔要/zung6 jiu3 m4 jiu3/0 ; 加/gaa1/1 ; 啲乜嘢?/di1 mat1 je5/2
+m: 还要不要/hái yào bú yào/0 ; 加/jiā/1 ; 别的?/bié de/2
+t: 重爱唔爱/tsəŋ22 ɔi33 m22 ɔi33/0? ; 加/ga33/1 ; 乜嘢?/mɔt55 yia33/2?
+s: ¿Quieres/0 ; añadir/1 ; algo más?/2
+f: Tu veux/0 ; ajouter/1 ; autre chose ?/2
+d: Möchtest du/0 ; noch etwas/2 ; dazunehmen?/1
+n: The shopkeeper's question: "Thêm gì nữa không?" "Add what more, no?"
+nt: 加 ga33 "to add" is in Stephen Li's dictionary. 重爱唔爱 "still want or not" and 乜嘢 "what" are not confirmed.
+
+@ Vietnamese Shop | That's all.
+g: that's all
+y: 夠喇/gau3 laa3/0
+m: 就这些了/jiù zhè xiē le/0
+t: 够了/gəu33 liau55/0?
+s: Eso es todo./0
+f: C'est tout./0
+d: Das ist alles./0
+n: Vietnamese "Hết rồi!" "All finished!" Cantonese 夠喇 is "that's enough".
+nt: Not confirmed in Stephen Li's dictionary.
+
+@ Vietnamese Shop | What time do you close?
+g: you / close / at what time?
+y: 你哋/nei5 dei6/0 ; 幾點/gei2 dim2/2 ; 閂門呀?/saan1 mun4 aa3/1
+m: 你们/nǐ men/0 ; 几点/jǐ diǎn/2 ; 关门?/guān mén/1
+t: 你/ni21/0? ; 几点/gi55 iam55/2? ; 闩门?/san33 mɔŋ22/1
+s: ¿A qué hora/2 ; cierran?/0,1
+f: Vous fermez/0,1 ; à quelle heure ?/2
+d: Wann/2 ; schließt ihr?/0,1
+n: Vietnamese: "Cô đóng cửa lúc mấy giờ?" "Auntie, close the door at what hour?" Chinese also says "close the door": 关门 guān mén, 閂門 saan1 mun4.
+nt: 闩门 san33 mɔŋ22 "to close the door" is in Stephen Li's dictionary. 几点 "what time" and 你 ni21 "you (plural)" are not confirmed.
+
+@ Vietnamese Shop | Around 7:30.
+g: around / seven thirty
+y: 大概/daai6 koi3/0 ; 七點半/cat1 dim2 bun3/1
+m: 大概/dà gài/0 ; 七点半/qī diǎn bàn/1
+t: 大概/ai32 kɔi33/0? ; 七点半/tit55 iam55 bɔn21/1?
+s: Sobre/0 ; las siete y media./1
+f: Vers/0 ; sept heures et demie./1
+d: Gegen/0 ; halb acht./1
+n: "Khoảng 7 giờ 30." Chinese says the time as "seven o'clock half": 七点半 qī diǎn bàn.
+nt: 七 tit55 is in Stephen Li's dictionary; 点 iam55 as "o'clock" and 半 bɔn21 come from other entries and are not confirmed together.

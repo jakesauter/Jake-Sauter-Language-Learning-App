@@ -1,0 +1,117 @@
+= 1161 Double A or triple A?
+pt: É AA ou AAA?/0,1,2,3
+fa: دوتا A یا سه‌تا A؟{do-tā A yā se-tā A?}/1,2,3
+fw: دوتا A یا سه‌تا A؟ || do-tā A yā se-tā A?
+la: AA ولا AAA؟{AA walla AAA?}/1,2,3
+eg: AA ولا AAA؟ || AA walla AAA?
+ms: هل هي AA أم AAA؟ || hal hiya AA am AAA?
+he: AA או AAA?{AA o AAA?}/1,2,3
+tr: AA mı, AAA mı?/1,2,3
+= 1162 You don't speak English?
+pt: Você não fala inglês?/0,1,2,3
+fa: انگلیسی بلد نیستی؟{engelisi balad nisti?}/3,2,0,1
+fw: انگلیسی بلد نیستی؟ || engelisi balad nisti?
+la: ما بتحكي إنكليزي؟{mā btiḥki inglīzi?}/1,0,2,3
+eg: مابتتكلمش إنجليزي؟ || ma-btitkallimsh inglīzi?
+ms: ألا تتكلم الإنجليزية؟ || alā tatakallam al-injlīziyya?
+he: אתה לא מדבר אנגלית?{ata lo medaber anglit?}/0,1,2,3
+tr: İngilizce bilmiyor musun?/3,1,2,0
+= 1163 Were you born in China?
+pt: Você nasceu na China?/0,2,1
+fa: تو چین به دنیا اومدی؟{tu chin be donyā umadi?}/1,2,0
+fw: تو چین به دنیا اومدی؟ || tu chin be donyā umadi?
+la: انولدت بالصين؟{inwaladt biṣ-ṣīn?}/0,2,1
+eg: اتولدت في الصين؟ || itwalatt fi ṣ-ṣīn?
+ms: هل وُلدتَ في الصين؟ || hal wulidta fī aṣ-ṣīn?
+he: נולדת בסין?{noladeta be-sin?}/0,2,1
+tr: Çin'de mi doğdun?/1,2,0
+= 1164 No, I was born abroad.
+pt: Não, eu nasci no exterior./0,1,3,2
+fa: نه، من خارج از کشور به دنیا اومدم.{na, man khārej az keshvar be donyā umadam.}/0,1,2,3
+fw: نه، من خارج از کشور به دنیا اومدم. || na, man khārej az keshvar be donyā umadam.
+la: لا، أنا انولدت برّا.{la, ana nwaladt barra.}/0,1,3,2
+eg: لأ، أنا اتولدت برّه. || laʔ, ana twalatt barra.
+ms: لا، وُلدتُ في الخارج. || lā, wulidtu fī al-khārij.
+he: לא, נולדתי בחו"ל.{lo, noladeti be-chul.}/0,1,3,2
+tr: Hayır, yurt dışında doğdum./0,2,3,1
+= 1165 I only just started learning Chinese.
+pt: Eu acabei de começar a aprender chinês./0,1,2,3
+fa: من تازه شروع کردم چینی یاد بگیرم.{man tāze shoru' kardam chini yād begiram.}/0,1,2,3
+fw: من تازه شروع کردم چینی یاد بگیرم. || man tāze shoru' kardam chini yād begiram.
+la: أنا لسّا بلّشت إتعلّم صيني.{ana lissa ballasht it'allam ṣīni.}/0,1,2,3
+eg: أنا لسه بادئ أتعلم صيني. || ana lissa bādiʔ at'allim ṣīni.
+ms: لقد بدأتُ للتو تعلم الصينية. || laqad bada'tu lit-tawwi ta'allum aṣ-ṣīniyya.
+he: רק עכשיו התחלתי ללמוד סינית.{rak akhshav hitchalti lilmod sinit.}/1,0,2,3
+tr: Çinceyi daha yeni öğrenmeye başladım./3,1,2,0
+= 1166 Do I pay here or over there?
+pt: Pago aqui ou lá?/1,0,2,3
+fa: اینجا حساب کنم یا اونجا؟{injā hesāb konam yā unjā?}/0,1,2,3
+fw: اینجا حساب کنم یا اونجا؟ || injā hesāb konam yā unjā?
+la: بدفع هون ولا هونيك؟{badfa' hōn walla hōnīk?}/1,0,2,3
+eg: أدفع هنا ولا هناك؟ || adfa' hina walla hināk?
+ms: هل أدفع هنا أم هناك؟ || hal adfa' hunā am hunāk?
+he: משלמים פה או שם?{meshalmim po o sham?}/1,0,2,3
+tr: Burada mı ödüyorum, orada mı?/0,1,2,3
+= 1167 I'll just use my Visa card.
+pt: Vou usar meu cartão Visa mesmo./0,2,3,1
+fa: با کارت ویزام حساب می‌کنم.{bā kārt-e vizām hesāb mikonam.}/3,2,0
+fw: با کارت ویزام حساب می‌کنم. || bā kārt-e vizām hesāb mikonam.
+la: رح استعمل الفيزا تبعي.{raḥ ista'mil il-vīza taba'i.}/0,1,2,3
+eg: هدفع بالفيزا بتاعتي. || hadfa' bil-vīza bita'ti.
+ms: سأستخدم بطاقة الفيزا فقط. || sa-astakhdim biṭāqat al-vīzā faqaṭ.
+he: אני פשוט אשלם בויזה.{ani pashut ashalem be-viza.}/0,1,2,3
+tr: Visa kartımı kullanayım./3,2,0,1
+= 1168 Thanks for your hard work!
+pt: Obrigado pelo seu trabalho!/0
+fa: خسته نباشید!{khaste nabāshid!}/0
+fw: خسته نباشید! || khaste nabāshid!
+la: يعطيك العافية!{ya'ṭīk il-'āfye!}/0
+eg: تسلم إيدك! || tislam īdak!
+ms: شكرًا على جهدك! || shukran 'alā juhdik!
+he: תודה על העבודה הקשה!{toda al ha'avoda hakasha!}/0
+tr: Kolay gelsin!/0
+= 1169 You speak Vietnamese so well!
+pt: Você fala vietnamita muito bem!/0,1,2,3
+fa: چه خوب ویتنامی حرف می‌زنی!{che khub vietnāmi harf mizani!}/3,2,0,1
+fw: چه خوب ویتنامی حرف می‌زنی! || che khub vietnāmi harf mizani!
+la: بتحكي فيتنامي كتير منيح!{btiḥki vietnāmi ktīr mnīḥ!}/0,1,2,3
+eg: إنت بتتكلم فيتنامي كويس أوي! || inta bititkallim vietnāmi kwayyis awi!
+ms: تتكلم الفيتنامية جيدًا جدًا! || tatakallam al-fītnāmiyya jayyidan jiddan!
+he: אתה מדבר וייטנאמית ממש טוב!{ata medaber vietnamit mamash tov!}/0,1,2,3
+tr: Vietnamcayı çok iyi konuşuyorsun!/2,3,0,1
+= 1170 Do you want to add anything else?
+pt: Quer acrescentar mais alguma coisa?/0,1,2
+fa: چیز دیگه‌ای می‌خوای اضافه کنی؟{chiz-e dige-i mikhāy ezāfe koni?}/2,0,1
+fw: چیز دیگه‌ای می‌خوای اضافه کنی؟ || chiz-e dige-i mikhāy ezāfe koni?
+la: بدك تزيد شي تاني؟{baddak tzīd shi tāni?}/0,1,2
+eg: عايز تزود حاجة تانية؟ || 'āyiz tizawwid ḥāga tanya?
+ms: هل تريد إضافة شيء آخر؟ || hal turīd iḍāfat shay' ākhar?
+he: רוצה להוסיף עוד משהו?{rotse lehosif od mashehu?}/0,1,2
+tr: Başka bir şey eklemek ister misin?/2,1,0
+= 1171 That's all.
+pt: É só isso./0
+fa: همین.{hamin.}/0
+fw: همین. || hamin.
+la: هيك بس.{hēk bass.}/0
+eg: بس كده. || bass kida.
+ms: هذا كل شيء. || hādhā kull shay'.
+he: זה הכול.{ze hakol.}/0
+tr: Bu kadar./0
+= 1172 What time do you close?
+pt: Que horas vocês fecham?/2,0,1
+fa: ساعت چند می‌بندید؟{sā'at-e chand mibandid?}/2,0,1
+fw: ساعت چند می‌بندید؟ || sā'at-e chand mibandid?
+la: أيمتى بتسكّروا؟{aymta btsakkru?}/2,0,1
+eg: بتقفلوا الساعة كام؟ || bitʔfilu s-sā'a kām?
+ms: متى تغلقون؟ || matā tughliqūn?
+he: מתי אתם סוגרים?{matay atem sogrim?}/2,0,1
+tr: Saat kaçta kapatıyorsunuz?/2,0,1
+= 1173 Around 7:30.
+pt: Por volta das sete e meia./0,1
+fa: حدود هفت و نیم.{hodud-e haft o nim.}/0,1
+fw: حدود هفت و نیم. || hodud-e haft o nim.
+la: تقريبًا سبعة ونص.{taʔrīban sab'a w-nuṣṣ.}/0,1
+eg: حوالي سبعة ونص. || ḥawāli sab'a w-nuṣṣ.
+ms: حوالي السابعة والنصف. || ḥawālay as-sābi'a wan-niṣf.
+he: בערך בשבע וחצי.{be'erekh besheva vachetsi.}/0,1
+tr: Yedi buçuk gibi./1,0
