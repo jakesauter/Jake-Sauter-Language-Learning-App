@@ -1,0 +1,87 @@
+@ Arabic at the Deli | Are you for real right now?
+g: you / for real / right now?
+y: 你/nei5/0 ; 認真㗎/jing6 zan1 gaa3/1 ; 而家?/ji4 gaa1/2
+m: 你/nǐ/0 ; 认真的吗/rèn zhēn de ma/1 ; 现在?/xiàn zài/2
+t: 你/ni33/0 ; 真系/dzin33 hai32/1 ; 今下?/gim33 ha32/2?
+s: ¿En serio/1 ; ahora mismo?/0,2
+f: Tu es sérieux/0,1 ; là ?/2
+d: Ist das/0 ; dein Ernst/1 ; gerade?/2
+n: From a reel where a learner orders in Egyptian Arabic at a New York deli and shocks the Yemeni worker: "You forreal right now?"
+nt: 真系 dzin33 hai32 "really" is in Stephen Li's dictionary. 今下 "right now" is not confirmed.
+
+@ Arabic at the Deli | You were speaking Arabic for real!
+g: you / really / were speaking / Arabic
+y: 你/nei5/0 ; 真係/zan1 hai6/1 ; 講緊/gong2 gan2/2 ; 阿拉伯文!/aa3 laai1 baak3 man2/3
+m: 你/nǐ/0 ; 真的/zhēn de/1 ; 在说/zài shuō/2 ; 阿拉伯语!/ā lā bó yǔ/3
+t: 你/ni33/0 ; 真系/dzin33 hai32/1 ; 讲紧/gɔŋ55 gin55/2? ; 阿拉伯文!/a33 lai33 bak55 mun22/3?
+s: ¡De verdad/1 ; estabas hablando/0,2 ; árabe!/3
+f: Tu parlais/0,2 ; vraiment/1 ; arabe !/3
+d: Du hast/0 ; wirklich/1 ; Arabisch/3 ; gesprochen!/2
+n: 講緊 gong2 gan2 / 在说 zài shuō: 緊 and 在 mark "in the middle of doing".
+nt: 真系 dzin33 hai32 and 讲 gɔŋ55 are in Stephen Li's dictionary. 紧 and 阿拉伯 "Arabic" are not confirmed.
+
+@ Arabic at the Deli | I said I'm really hungry and want to eat something.
+g: I said / I'm really hungry / want to eat / something
+y: 我話/ngo5 waa6/0 ; 我好肚餓/ngo5 hou2 tou5 ngo6/1 ; 想食/soeng2 sik6/2 ; 啲嘢/di1 je5/3
+m: 我说/wǒ shuō/0 ; 我很饿/wǒ hěn è/1 ; 想吃/xiǎng chī/2 ; 点东西/diǎn dōng xi/3
+t: 我讲/ŋɔi33 gɔŋ55/0 ; 我好肚饥/ŋɔi33 hɔu55 u55 gi33/1 ; 想吃/ɬiaŋ55 hiak33/2 ; 啲嘢/nit55 yia33/3?
+s: Dije que/0 ; tengo mucha hambre/1 ; y quiero comer/2 ; algo/3
+f: J'ai dit que/0 ; j'ai très faim/1 ; et que je veux manger/2 ; quelque chose/3
+d: Ich sagte/0 ; ich habe großen Hunger/1 ; und will/2 ; etwas essen/3
+n: In the reel he said it in Egyptian Arabic: "ana ga'ān awi w-'āyez ākul ḥāga".
+nt: 肚饥 u55 gi33 "hungry", 讲 gɔŋ55 and 嘢 yia33 are in Stephen Li's dictionary. 啲 nit55 "some" is not confirmed.
+
+@ Arabic at the Deli | I was born here in America.
+g: I / here in America / was born
+y: 我/ngo5/0 ; 喺美國/hai2 mei5 gwok3/1 ; 出世嘅/ceot1 sai3 ge3/2
+m: 我/wǒ/0 ; 在美国/zài měi guó/1 ; 出生的/chū shēng de/2
+t: 我/ŋɔi33/0 ; 在美国/dɔi32 mi21 gɔk55/1 ; 出世个/tsut55 sai21 gɔi33/2
+s: Nací/0,2 ; aquí en Estados Unidos/1
+f: Je suis né/0,2 ; ici en Amérique/1
+d: Ich bin/0 ; hier in Amerika/1 ; geboren/2
+n: The learner explains he's not Egyptian at all: he was born in the US.
+nt: 美国 mi21 gɔk55 and 出世 tsut55 sai21 "be born" are in Stephen Li's dictionary.
+
+@ Arabic at the Deli | I'm from Aswan.
+g: I / am from / Aswan
+y: 我/ngo5/0 ; 係嚟自/hai6 lai4 zi6/1 ; 阿斯旺嘅/aa3 si1 mong6 ge3/2
+m: 我/wǒ/0 ; 来自/lái zì/1 ; 阿斯旺/ā sī wàng/2
+t: 我/ŋɔi33/0 ; 系来自/hai32 lɔi22 dzu32/1? ; 阿斯旺个/a33 ɬu33 mɔŋ32 gɔi33/2?
+s: Soy/0,1 ; de Asuán/2
+f: Je suis/0,1 ; d'Assouan/2
+d: Ich komme/0,1 ; aus Assuan/2
+n: The deli worker's joke reply, claiming a hometown in southern Egypt. Swap in your own city!
+nt: Only 系 hai32 is confirmed in Stephen Li's dictionary; 来自 and the city name are not confirmed.
+
+@ Arabic at the Deli | I want two burgers.
+g: I / want / two / burgers
+y: 我/ngo5/0 ; 要/jiu3/1 ; 兩個/loeng5 go3/2 ; 漢堡包/hon3 bou2 baau1/3
+m: 我/wǒ/0 ; 要/yào/1 ; 两个/liǎng gè/2 ; 汉堡/hàn bǎo/3
+t: 我/ŋɔi33/0 ; 要/yiau33/1 ; 两个/liaŋ55 gɔi33/2? ; 汉堡包/hɔn33 bɔu55 bau33/3?
+s: Quiero/0,1 ; dos/2 ; hamburguesas/3
+f: Je veux/0,1 ; deux/2 ; burgers/3
+d: Ich will/0,1 ; zwei/2 ; Burger/3
+n: Ordering at the counter: "ana 'āyez etnēn burger".
+nt: 个 gɔi33 is in Stephen Li's dictionary. 两 liaŋ55 is listed only as "tael"; 汉堡包 is not confirmed.
+
+@ Arabic at the Deli | Lettuce and tomato.
+g: lettuce / and / tomato
+y: 生菜/saang1 coi3/0 ; 同/tung4/1 ; 番茄/faan1 ke2/2
+m: 生菜/shēng cài/0 ; 和/hé/1 ; 番茄/fān qié/2
+t: 生菜/saŋ33 tɔi335/0 ; 同/həŋ22/1? ; 番茄/fan33 kia215/2
+s: Lechuga/0 ; y/1 ; tomate/2
+f: Laitue/0 ; et/1 ; tomate/2
+d: Salat/0 ; und/1 ; Tomate/2
+n: Toppings for the burgers. Cantonese and Taishanese say 番茄 "foreign eggplant" for tomato.
+nt: 生菜 saŋ33 tɔi335 "lettuce" and 番茄 fan33 kia21(5) "tomato" are in Stephen Li's dictionary. 同 həŋ22 "and" is not confirmed.
+
+@ Arabic at the Deli | Wow, that's crazy!
+g: wow / that's / crazy
+y: 嘩/waa3/0 ; 太/taai3/1 ; 癲喇!/din1 laa3/2
+m: 哇/wā/0 ; 太/tài/1 ; 疯狂了!/fēng kuáng le/2
+t: 哇/wa33/0 ; 好/hɔu55/1 ; 癫!/in33/2?
+s: ¡Guau/0 ; qué/1 ; locura!/2
+f: Waouh/0 ; c'est/1 ; dingue !/2
+d: Wow/0 ; das ist/1 ; verrückt!/2
+n: The worker's reaction at the end of the reel.
+nt: 好 hɔu55 is in Stephen Li's dictionary. 癫 "crazy" is not confirmed.

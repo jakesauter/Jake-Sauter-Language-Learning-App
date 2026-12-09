@@ -1,0 +1,126 @@
+= 1182 Are you for real right now?
+pt: Você tá falando sério/0,1 ; agora?/2
+fa: جدی میگی الان؟{jeddi migi alān?}/0,1,2
+fw: جدی میگی الان؟ || jeddi migi alān?
+la: عن جدّ هلّق؟{'an jadd halla'?}/0,1,2
+eg: بجد دلوقتي؟ || bgadd dilwaʔti?
+ms: هل أنت جاد الآن؟ || hal anta jādd al-ān?
+he: ברצינות עכשיו?{birtsinut akhshav?}/0,1,2
+tr: Şu an/2 ; ciddi misin?/0,1
+= 1183 You were speaking Arabic for real!
+pt: Você estava/0,2 ; falando árabe/2,3 ; de verdade!/1
+fa: واقعاً داشتی عربی حرف میزدی!{vāqe'an dāshti arabi harf mizadi!}/0,1,2,3
+fw: واقعاً داشتی عربی حرف میزدی! || vāqe'an dāshti arabi harf mizadi!
+la: عن جدّ كنت عم تحكي عربي!{'an jadd kint 'am tiḥki 'arabi!}/0,1,2,3
+eg: إنت كنت بتتكلم عربي بجد! || inta kunt bitetkallim 'arabi bgadd!
+ms: كنت تتكلم العربية حقًا! || kunta tatakallamu al-'arabiyya ḥaqqan!
+he: באמת דיברת ערבית!{be'emet dibarta aravit!}/0,1,2,3
+tr: Gerçekten/1 ; Arapça/3 ; konuşuyordun!/0,2
+= 1184 I said I'm really hungry and want to eat something.
+pt: Eu disse que/0 ; estou com muita fome/1 ; e quero comer/2 ; alguma coisa/3
+fa: گفتم خیلی گشنمه و می‌خوام یه چیزی بخورم.{goftam kheyli gorosnamé va mikhām ye chizi bokhoram.}/0,1,2,3
+fw: گفتم خیلی گشنمه و می‌خوام یه چیزی بخورم. || goftam kheyli gorosnamé va mikhām ye chizi bokhoram.
+la: قلت إني كتير جوعان وبدّي آكل شي.{ʔilt inni ktīr jū'ān w-baddi ākol shi.}/0,1,2,3
+eg: قلت أنا جعان أوي وعايز آكل حاجة. || ʔult ana ga'ān awi w-'āyez ākul ḥāga.
+ms: قلت إنني جائع جدًا وأريد أن آكل شيئًا. || qultu innanī jā'i' jiddan wa-urīdu an ākula shay'an.
+he: אמרתי שאני ממש רעב ורוצה לאכול משהו.{amarti she'ani mamash ra'ev ve'rotse le'ekhol mashehu.}/0,1,2,3
+tr: Dedim ki/0 ; çok açım/1 ; bir şey/3 ; yemek istiyorum/2
+= 1185 I was born here in America.
+pt: Eu nasci/0,2 ; aqui nos Estados Unidos/1
+fa: من همین‌جا تو آمریکا به دنیا اومدم.{man hamin-jā tu āmrikā be donyā umadam.}/0,1,2
+fw: من همین‌جا تو آمریکا به دنیا اومدم. || man hamin-jā tu āmrikā be donyā umadam.
+la: أنا خلقت هون بأميركا.{ana khliʔt hōn b-Amērka.}/0,1,2
+eg: أنا اتولدت هنا في أمريكا. || ana itwalatt hina fi Amrīka.
+ms: وُلدت هنا في أمريكا. || wulidtu hunā fī Amrīkā.
+he: נולדתי כאן באמריקה.{noladeti kan be'amerika.}/0,1,2
+tr: Ben/0 ; burada Amerika'da/1 ; doğdum/2
+= 1186 I'm from Aswan.
+pt: Eu sou/0,1 ; de Assuã/2
+fa: من اهل اسوانم.{man ahl-e asvānam.}/0,1,2
+fw: من اهل اسوانم. || man ahl-e asvānam.
+la: أنا من أسوان.{ana min Aswān.}/0,1,2
+eg: أنا من أسوان. || ana min Aswān.
+ms: أنا من أسوان. || anā min Aswān.
+he: אני מאסואן.{ani me'aswan.}/0,1,2
+tr: Ben/0 ; Asvanlıyım/1,2
+= 1187 I want two burgers.
+pt: Eu quero/0,1 ; dois/2 ; hambúrgueres/3
+fa: دوتا همبرگر می‌خوام.{do-tā hamberger mikhām.}/0,1,2,3
+fw: دوتا همبرگر می‌خوام. || do-tā hamberger mikhām.
+la: بدّي تنين برغر.{baddi tnēn burger.}/0,1,2,3
+eg: أنا عايز اتنين برجر. || ana 'āyez etnēn burger.
+ms: أريد اثنين برغر. || urīdu ithnayn burger.
+he: אני רוצה שני המבורגרים.{ani rotse shney hamburgerim.}/0,1,2,3
+tr: İki/2 ; hamburger/3 ; istiyorum/0,1
+= 1188 Lettuce and tomato.
+pt: Alface/0 ; e/1 ; tomate/2
+fa: کاهو و گوجه.{kāhu va gowje.}/0,1,2
+fw: کاهو و گوجه. || kāhu va gowje.
+la: خسّ وبندورة.{khass w-banadōra.}/0,1,2
+eg: خس وطماطم. || khass w-ṭamāṭim.
+ms: خس وطماطم. || khass wa-ṭamāṭim.
+he: חסה ועגבנייה.{chasa ve'agvaniya.}/0,1,2
+tr: Marul/0 ; ve/1 ; domates/2
+= 1189 Wow, that's crazy!
+pt: Nossa/0 ; que/1 ; loucura!/2
+fa: وای، دیوونگیه!{vāy, divunegiye!}/0,1,2
+fw: وای، دیوونگیه! || vāy, divunegiye!
+la: واو، هيدا جنون!{wow, hayda jnūn!}/0,1,2
+eg: واو، ده جنان! || wow, da ganān!
+ms: واو، هذا جنون! || wāw, hādhā junūn!
+he: וואו, זה מטורף!{wow, ze metoraf!}/0,1,2
+tr: Vay/0 ; bu/1 ; çılgınca!/2
+= 1190 The smell is blowing up to my place.
+pt: O cheiro/0 ; está subindo/1 ; até a minha casa/2
+fa: بوش داره میاد بالا خونه‌ی من.{bush dāre miyād bālā khune-ye man.}/0,1,2
+fw: بوش داره میاد بالا خونه‌ی من. || bush dāre miyād bālā khune-ye man.
+la: الريحة عم تطلع لعندي.{er-rīḥa 'am tiṭla' la-'andi.}/0,1,2
+eg: الريحة طالعة لحد عندي. || ir-rīḥa ṭal'a l-ḥadd 'andi.
+ms: الرائحة تصعد إلى بيتي. || ar-rā'iḥa taṣ'adu ilā baytī.
+he: הריח עולה אליי הביתה.{hare'ach ole elay habayta.}/0,1,2
+tr: Koku/0 ; benim eve kadar/2 ; çıkıyor/1
+= 1191 Is that so?
+pt: Ah, é?/0
+fa: اِ، واقعاً؟{e, vāqe'an?}/0
+fw: اِ، واقعاً؟ || e, vāqe'an?
+la: آه، هيك؟{āh, hēk?}/0
+eg: آه، كده؟ || āh, kida?
+ms: أهكذا؟ || a-hākadhā?
+he: אה, כן?{ah, ken?}/0
+tr: Öyle mi?/0
+= 1192 How about I buy another air purifier tomorrow?
+pt: E se/0 ; amanhã/1 ; eu comprar/2,3 ; outro purificador de ar?/3,4
+fa: چطوره فردا یه دستگاه تصفیه هوای دیگه بخرم؟{chetore fardā ye dastgāh-e tasfiye-ye havā-ye dige bekharam?}/0,1,2,3,4
+fw: چطوره فردا یه دستگاه تصفیه هوای دیگه بخرم؟ || chetore fardā ye dastgāh-e tasfiye-ye havā-ye dige bekharam?
+la: شو رأيك بكرا إشتري منقّي هوا تاني؟{shu ra'yak bukra ishtri mnaʔʔi hawa tāni?}/0,1,2,3,4
+eg: إيه رأيك أشتري بكرة منقي هوا تاني؟ || ēh ra'yak ashtiri bukra minaʔʔi hawa tāni?
+ms: ما رأيك أن أشتري غدًا جهاز تنقية هواء آخر؟ || mā ra'yuka an ashtariya ghadan jihāza tanqiyat hawā' ākhar?
+he: מה אם מחר אקנה עוד מטהר אוויר?{ma im machar ekne od metaher avir?}/0,1,2,3,4
+tr: Yarın/1 ; bir hava temizleyici/4 ; daha/3 ; alsam mı?/0,2
+= 1193 Then I have to taste it!
+pt: Então/0 ; eu tenho que/1,2 ; provar!/3
+fa: پس باید بچشمش!{pas bāyad becheshamesh!}/0,1,2,3
+fw: پس باید بچشمش! || pas bāyad becheshamesh!
+la: إذا هيك لازم دوقها!{iza hēk lāzim dūʔa!}/0,1,2,3
+eg: يبقى لازم أدوقها! || yibʔa lāzim adūʔha!
+ms: إذن يجب أن أتذوقه! || idhan yajibu an atadhawwaqahu!
+he: אז אני חייב לטעום!{az ani chayav lit'om!}/0,1,2,3
+tr: O zaman/0 ; tatmam/3 ; lazım!/1,2
+= 1194 Taste what?
+pt: Provar/0 ; o quê?/1
+fa: چی رو بچشی؟{chi ro becheshi?}/0,1
+fw: چی رو بچشی؟ || chi ro becheshi?
+la: تدوق شو؟{tdūʔ shu?}/0,1
+eg: تدوق إيه؟ || tdūʔ ēh?
+ms: تتذوق ماذا؟ || tatadhawwaqu mādhā?
+he: לטעום מה?{lit'om ma?}/0,1
+tr: Neyi/1 ; tadacaksın?/0
+= 1195 No, you can't!
+pt: Não/0 ; pode!/1
+fa: نه، نمیشه!{na, nemishe!}/0,1
+fw: نه، نمیشه! || na, nemishe!
+la: لا، ما بيصير!{la', ma biṣīr!}/0,1
+eg: لأ، مينفعش! || laʔ, minfa'sh!
+ms: لا، لا يمكنك! || lā, lā yumkinuk!
+he: לא, אסור!{lo, asur!}/0,1
+tr: Hayır/0 ; olmaz!/1

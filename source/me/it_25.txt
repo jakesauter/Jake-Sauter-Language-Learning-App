@@ -1,0 +1,28 @@
+= 1182 Are you for real right now?
+it: Dici/0 ; sul serio/1 ; adesso?/2
+= 1183 You were speaking Arabic for real!
+it: Parlavi/0,2 ; davvero/1 ; arabo!/3
+= 1184 I said I'm really hungry and want to eat something.
+it: Ho detto che/0 ; ho tanta fame/1 ; e voglio mangiare/2 ; qualcosa/3
+= 1185 I was born here in America.
+it: Sono nato/0,2 ; qui in America/1
+= 1186 I'm from Aswan.
+it: Sono/0,1 ; di Assuan/2
+= 1187 I want two burgers.
+it: Voglio/0,1 ; due/2 ; hamburger/3
+= 1188 Lettuce and tomato.
+it: Lattuga/0 ; e/1 ; pomodoro/2
+= 1189 Wow, that's crazy!
+it: Wow/0 ; è/1 ; pazzesco!/2
+= 1190 The smell is blowing up to my place.
+it: L'odore/0 ; sale/1 ; fino a casa mia/2
+= 1191 Is that so?
+it: Ah, sì?/0
+= 1192 How about I buy another air purifier tomorrow?
+it: E se/0 ; domani/1 ; comprassi/2,3 ; un altro purificatore d'aria?/3,4
+= 1193 Then I have to taste it!
+it: Allora/0 ; devo/1,2 ; assaggiare!/3
+= 1194 Taste what?
+it: Assaggiare/0 ; cosa?/1
+= 1195 No, you can't!
+it: No/0 ; non si può!/1

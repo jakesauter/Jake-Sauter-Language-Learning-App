@@ -1,0 +1,65 @@
+@ Smoky Neighbor | The smell is blowing up to my place.
+g: the smell / is blowing / up to my place
+y: 啲味/di1 mei6/0 ; 吹晒/ceoi1 saai3/1 ; 上嚟我度/soeng5 lai4 ngo5 dou6/2
+m: 味道/wèi dào/0 ; 吹到/chuī dào/1 ; 我上面去了/wǒ shàng miàn qù le/2
+t: 啲味/nit55 mi32/0? ; 吹到/tsui33 au33/1? ; 我上便/ŋɔi33 siaŋ32 bein32/2
+s: El olor/0 ; está llegando/1 ; hasta mi casa/2
+f: L'odeur/0 ; monte/1 ; jusque chez moi/2
+d: Der Geruch/0 ; zieht/1 ; zu mir hoch/2
+n: From a prank reel at a night-market grill in China: the upstairs neighbor complains, "往下吹的味道吹到我上面去了".
+nt: 味 mi32, 吹 tsui33 "to blow" and 上便 siaŋ32 bein32 "above" are in Stephen Li's dictionary. 到 au33 is not confirmed.
+
+@ Smoky Neighbor | Is that so?
+g: is that so?
+y: 係咁㗎?/hai6 gam2 gaa3/0
+m: 这样子啊?/zhè yàng zi a/0
+t: 系咁啊?/hai32 gam33 a33/0?
+s: ¿Ah, sí?/0
+f: Ah bon ?/0
+d: Ach so?/0
+n: The grill owner's reply in the reel: 这样子啊 zhè yàng zi a.
+nt: 系 hai32 is in Stephen Li's dictionary; 咁 gam33 matches earlier cards. The phrase is not confirmed.
+
+@ Smoky Neighbor | How about I buy another air purifier tomorrow?
+g: how about / tomorrow / I / buy another / air purifier
+y: 不如/bat1 jyu4/0 ; 聽日/ting1 jat6/1 ; 我/ngo5/2 ; 再買多部/zoi3 maai5 do1 bou6/3 ; 空氣淨化器/hung1 hei3 zing6 faa3 hei3/4
+m: 要不/yào bù/0 ; 明天/míng tiān/1 ; 我/wǒ/2 ; 再买个/zài mǎi gè/3 ; 净化器/jìng huà qì/4
+t: 不如/bat55 yi22/0? ; 明日/meŋ22 ŋit32/1? ; 我/ŋɔi33/2 ; 再买多个/dɔi33 mai33 ɔ33 gɔi33/3? ; 净化机/dein32 fa33 gi33/4?
+s: ¿Y si/0 ; mañana/1 ; compro/2,3 ; otro purificador de aire?/3,4
+f: Et si/0 ; demain/1 ; j'achetais/2,3 ; un autre purificateur d'air ?/3,4
+d: Wie wär's, wenn/0 ; ich morgen/1,2 ; noch einen Luftreiniger/3,4 ; kaufe?/3
+n: The owner offers a fix: "要不我明天再买个净化器装下去". 要不 yào bù / 不如 bat1 jyu4 means "how about...".
+nt: 买 mai33 "buy" and 净化 dein32 fa33 "purify" are in Stephen Li's dictionary. 不如, 明日 "tomorrow" and 机 are not confirmed.
+
+@ Smoky Neighbor | Then I have to taste it!
+g: then / I / have to / taste it
+y: 噉/gam2/0 ; 我/ngo5/1 ; 梗係要/gang2 hai6 jiu3/2 ; 試下啦!/si3 haa5 laa1/3
+m: 那/nà/0 ; 我/wǒ/1 ; 不得/bù děi/2 ; 尝一下啊!/cháng yí xià a/3
+t: 咁/gam55/0 ; 我/ŋɔi33/1 ; 梗系要/gaŋ55 hai32 yiau33/2? ; 试下啦!/si33 ha21 la33/3
+s: ¡Entonces/0 ; tengo que/1,2 ; probarlo!/3
+f: Alors/0 ; je dois/1,2 ; goûter !/3
+d: Dann/0 ; muss ich/1,2 ; das probieren!/3
+n: The neighbor's sneaky turn: if the smell comes up, he has to try the food. Mandarin 不得…啊 is a rhetorical "don't I have to...?".
+nt: 试下 si33 ha21 and 我 ŋɔi33 match earlier cards. 梗系要 "of course must" is not confirmed.
+
+@ Smoky Neighbor | Taste what?
+g: taste / what?
+y: 試/si3/0 ; 乜嘢?/mat1 je5/1
+m: 尝/cháng/0 ; 什么?/shén me/1
+t: 试/si33/0 ; 乜嘢?/mɔt55 yia33/1
+s: ¿Probar/0 ; qué?/1
+f: Goûter/0 ; quoi ?/1
+d: Was/1 ; probieren?/0
+n: The grill owner, confused: 尝什么 cháng shén me.
+nt: 乜嘢 mɔt55 yia33 "what" is used throughout Polylang; 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ Smoky Neighbor | No, you can't!
+g: no / you can't
+y: 唔得/m4 dak1/0 ; 喎!/wo3/1
+m: 不/bù/0 ; 可以!/kě yǐ/1
+t: 唔/m22/0 ; 得!/ak33/1
+s: ¡No/0 ; se puede!/1
+f: Non/0 ; tu ne peux pas !/1
+d: Nein/0 ; das geht nicht!/1
+n: The owner's laughing answer when he realizes it's a prank for free food: 不可以 bù kě yǐ.
+nt: 得 ak33 matches 得唔得 ak33 m22 ak33 on earlier cards.

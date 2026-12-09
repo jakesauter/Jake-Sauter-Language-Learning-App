@@ -1,0 +1,28 @@
+= 1182 Are you for real right now?
+tl: Seryoso/1 ; ka ba/0 ; ngayon?/2
+= 1183 You were speaking Arabic for real!
+tl: Talagang/1 ; nag-Arabic/2,3 ; ka!/0
+= 1184 I said I'm really hungry and want to eat something.
+tl: Sabi ko/0 ; gutom na gutom ako/1 ; at gusto kong kumain/2 ; ng kahit ano/3
+= 1185 I was born here in America.
+tl: Ipinanganak ako/0,2 ; dito sa Amerika/1
+= 1186 I'm from Aswan.
+tl: Taga-Aswan/1,2 ; ako/0
+= 1187 I want two burgers.
+tl: Gusto ko/0,1 ; ng dalawang/2 ; burger/3
+= 1188 Lettuce and tomato.
+tl: Letsugas/0 ; at/1 ; kamatis/2
+= 1189 Wow, that's crazy!
+tl: Wow/0 ; grabe/1,2 ; 'yan!/1
+= 1190 The smell is blowing up to my place.
+tl: Umaakyat/1 ; ang amoy/0 ; hanggang sa amin/2
+= 1191 Is that so?
+tl: Ganun ba?/0
+= 1192 How about I buy another air purifier tomorrow?
+tl: Paano kung/0 ; bukas/1 ; bumili ako/2,3 ; ng isa pang air purifier?/3,4
+= 1193 Then I have to taste it!
+tl: Eh di/0 ; kailangan kong/1,2 ; tikman!/3
+= 1194 Taste what?
+tl: Tikman/0 ; ang ano?/1
+= 1195 No, you can't!
+tl: Hindi/0 ; puwede!/1

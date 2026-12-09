@@ -1,0 +1,42 @@
+= 1182 Are you for real right now?
+vi: Bạn/0 ; nói thật/1 ; đó hả?/2
+ja: 今{ima}/2 ; 本気で{honki de}/1 ; 言ってるの？{itteru no}/0
+= 1183 You were speaking Arabic for real!
+vi: Bạn/0 ; nói tiếng Ả Rập/2,3 ; thật luôn!/1
+ja: 本当に{hontō ni}/1 ; アラビア語を{arabiago o}/3 ; 話してたね！{hanashiteta ne}/0,2
+= 1184 I said I'm really hungry and want to eat something.
+vi: Tôi nói/0 ; tôi đói lắm/1 ; muốn ăn/2 ; cái gì đó/3
+ja: すごくお腹が空いて{sugoku onaka ga suite}/1 ; 何か{nanika}/3 ; 食べたいって{tabetai tte}/2 ; 言ったんだ{itta n da}/0
+= 1185 I was born here in America.
+vi: Tôi/0 ; sinh ra/2 ; ở Mỹ này/1
+ja: 僕は{boku wa}/0 ; ここアメリカで{koko amerika de}/1 ; 生まれたんだ{umareta n da}/2
+= 1186 I'm from Aswan.
+vi: Tôi/0 ; đến từ/1 ; Aswan/2
+ja: アスワン{asuwan}/2 ; 出身です{shusshin desu}/0,1
+= 1187 I want two burgers.
+vi: Tôi/0 ; muốn/1 ; hai/2 ; cái bánh burger/3
+ja: ハンバーガーを{hanbāgā o}/3 ; 二つ{futatsu}/2 ; ください{kudasai}/0,1
+= 1188 Lettuce and tomato.
+vi: Xà lách/0 ; và/1 ; cà chua/2
+ja: レタスと{retasu to}/0,1 ; トマト{tomato}/2
+= 1189 Wow, that's crazy!
+vi: Trời ơi/0 ; điên/2 ; thật!/1
+ja: わあ{wā}/0 ; ヤバい！{yabai}/1,2
+= 1190 The smell is blowing up to my place.
+vi: Mùi/0 ; bay/1 ; lên tận nhà tôi/2
+ja: 匂いが{nioi ga}/0 ; うちの上まで{uchi no ue made}/2 ; 上がってくる{agatte kuru}/1
+= 1191 Is that so?
+vi: Vậy hả?/0
+ja: そうなの？{sō na no}/0
+= 1192 How about I buy another air purifier tomorrow?
+vi: Hay là/0 ; mai/1 ; tôi/2 ; mua thêm/3 ; máy lọc không khí?/4
+ja: 明日{ashita}/1 ; もう一台{mō ichidai}/3 ; 空気清浄機を{kūki seijōki o}/4 ; 買おうか？{kaō ka}/0,2
+= 1193 Then I have to taste it!
+vi: Vậy thì/0 ; tôi/1 ; phải/2 ; nếm thử!/3
+ja: じゃあ{jā}/0 ; 味見しなきゃ！{ajimi shinakya}/1,2,3
+= 1194 Taste what?
+vi: Nếm/0 ; cái gì?/1
+ja: 何を{nani o}/1 ; 味見するの？{ajimi suru no}/0
+= 1195 No, you can't!
+vi: Không/0 ; được!/1
+ja: ダメ！{dame}/0,1
