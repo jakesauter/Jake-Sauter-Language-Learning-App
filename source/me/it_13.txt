@@ -1,0 +1,18 @@
+= 1110 Have you paid?
+it: Hai/0 ; già/2 ; pagato?/1
+= 1111 Not yet.
+it: Non ancora/0
+= 1112 I don't have Venmo, I'm not American.
+it: Non ho/0,1 ; Venmo/2 ; non sono/3 ; americano/4
+= 1113 You need to go get cash, right?
+it: Devi/0,1 ; andare a prendere/2 ; i contanti/3 ; vero?/4
+= 1114 Leave your ID with me.
+it: Lasciami/1,3 ; il tuo documento/2
+= 1115 There's an ATM by the door.
+it: Vicino alla porta/0 ; c'è/1 ; un bancomat/2
+= 1116 Your ID stays here.
+it: Il tuo documento/0 ; resta qui/1,2
+= 1117 Got it, thanks!
+it: Capito/0 ; grazie!/1
+= 1118 Try the ATM.
+it: Prova/0,1 ; il bancomat/2

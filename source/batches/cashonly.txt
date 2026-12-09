@@ -1,0 +1,98 @@
+@ Cash Only in Chinatown | Have you paid?
+g: you / paid / yet?
+y: 你/nei5/0 ; 俾咗錢/bei2 zo2 cin2/1 ; 未呀/mei6 aa3/2
+m: 你/nǐ/0 ; 付钱了/fù qián le/1 ; 没有/méi yǒu/2
+t: 你/ni33/0 ; 畀啊钱/i55 a33 tein225/1 ; 唔曾/miaŋ21/2
+s: ¿Ya/2 ; pagaste?/0,1
+f: Tu as/0 ; déjà/2 ; payé ?/1
+d: Hast du/0 ; schon/2 ; bezahlt?/1
+n: From a reel at a cash-only restaurant in New York's Chinatown. The owner asked in Mandarin: "你付了吗？"
+nt: 畀钱 i55 tein225 "to pay" and 唔曾 miaŋ21 "not yet" are in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | Not yet.
+g: not yet
+y: 未呀/mei6 aa3/0
+m: 还没有/hái méi yǒu/0
+t: 唔曾/miaŋ21/0
+s: Todavía no./0
+f: Pas encore./0
+d: Noch nicht./0
+n: Cantonese and Taishanese answer with just the "not yet" word. Mandarin adds 还 hái, "still".
+nt: 唔曾 miaŋ21 is in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | I don't have Venmo, I'm not American.
+g: I / don't have / Venmo / I'm not / American
+y: 我/ngo5/0 ; 冇/mou5/1 ; Venmo/wen1 mou4/2 ; 我唔係/ngo5 m4 hai6/3 ; 美國人/mei5 gwok3 jan4/4
+m: 我/wǒ/0 ; 没有/méi yǒu/1 ; Venmo/wēn mò/2 ; 我不是/wǒ bú shì/3 ; 美国人/měi guó rén/4
+t: 我/ŋɔi33/0 ; 冇/mɔu55/1 ; Venmo/wen33 mɔu22/2 ; 我唔系/ŋɔi33 m22 hai32/3 ; 美国人/mi21 gɔk55 ŋin22/4
+s: No tengo/0,1 ; Venmo,/2 ; no soy/3 ; estadounidense./4
+f: Je n'ai pas/0,1 ; Venmo,/2 ; je ne suis pas/3 ; américain./4
+d: Ich habe kein/0,1 ; Venmo,/2 ; ich bin kein/3 ; Amerikaner./4
+n: Venmo only works with US bank accounts, so visitors often can't use it. People just say the English name.
+nt: 冇 mɔu55 and 美国 mi21 gɔk55 are in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | You need to go get cash, right?
+g: you / need to go / get / money / right?
+y: 你/nei5/0 ; 要去/jiu3 heoi3/1 ; 攞/lo2/2 ; 錢/cin2/3 ; 係唔係呀/hai6 m4 hai6 aa3/4
+m: 你/nǐ/0 ; 要去/yào qù/1 ; 拿/ná/2 ; 钱/qián/3 ; 对不对/duì bu duì/4
+t: 你/ni33/0 ; 要去/yiau33 hui33/1 ; 拎/nein55/2 ; 钱/tein225/3 ; 系唔系/hai32 m22 hai32/4
+s: Tienes que/0,1 ; ir a sacar/2 ; dinero,/3 ; ¿verdad?/4
+f: Tu dois/0,1 ; aller chercher/2 ; de l'argent,/3 ; c'est ça ?/4
+d: Du musst/0,1 ; Geld/3 ; holen gehen,/2 ; oder?/4
+n: The owner's line, word for word in Mandarin: "你要去拿钱对不对？"
+nt: 拎 nein55 "to carry in the hand" and 钱 tein225 are in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | Leave your ID with me.
+g: you / leave / your ID / with me
+y: 你/nei5/0 ; 留低/lau4 dai1/1 ; 張身份證/zoeng1 san1 fan2 zing3/2 ; 畀我/bei2 ngo5/3
+m: 你/nǐ/0 ; 留/liú/1 ; 个ID/ge ài dī/2 ; 给我/gěi wǒ/3
+t: 你/ni33/0 ; 留/liu22/1 ; 张身份证/dziaŋ33 sin33 fun21 dzein33/2 ; 畀我/i55 ŋɔi33/3
+s: Déjame/1,3 ; tu identificación/2
+f: Laisse-moi/1,3 ; ta pièce d'identité/2
+d: Lass mir/1,3 ; deinen Ausweis da/2
+n: So the reel's creator left their ID at the counter while going for cash. Mandarin speakers often just say "ID".
+nt: 留 liu22 and 身份证 sin33 fun21 dzein33 are in Stephen Li's dictionary. 张 dziaŋ33 is not confirmed.
+
+@ Cash Only in Chinatown | There's an ATM by the door.
+g: by the door / there is / an ATM
+y: 門口/mun4 hau2/0 ; 有/jau5/1 ; 部ATM/bou6 ei1 ti1 em1/2
+m: 门口/mén kǒu/0 ; 有/yǒu/1 ; 个ATM/ge ATM/2
+t: 门口/mɔn22 həu55/0 ; 有/yiu33/1 ; 部ATM/bu32 ei33 ti33 em33/2
+s: Junto a la puerta/0 ; hay/1 ; un cajero./2
+f: Près de la porte/0 ; il y a/1 ; un distributeur./2
+d: An der Tür/0 ; gibt es/1 ; einen Geldautomaten./2
+n: Everyone says "ATM" in English. The formal words are 自動櫃員機 zi6 dung6 gwai6 jyun4 gei1 and 自动取款机 zì dòng qǔ kuǎn jī.
+nt: 门口 mɔn22 həu55 is in Stephen Li's dictionary. 部 bu32 is not confirmed.
+
+@ Cash Only in Chinatown | Your ID stays here.
+g: your ID / here / stays
+y: 你張身份證/nei5 zoeng1 san1 fan2 zing3/0 ; 喺呢度/hai2 ni1 dou6/1
+m: 你的ID/nǐ de ài dī/0 ; 在这里/zài zhè lǐ/1
+t: 你张身份证/ni33 dziaŋ33 sin33 fun21 dzein33/0 ; 喺该埞/hai55 kɔi21 tiaŋ215/1
+s: Tu identificación/0 ; se queda aquí./1,2
+f: Ta pièce d'identité/0 ; reste ici./1,2
+d: Dein Ausweis/0 ; bleibt hier./1,2
+n: The owner held up the ID: "你的ID在这里。"
+nt: 该埞 kɔi21 tiaŋ215 "here" is in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | Got it, thanks!
+g: got it / thanks
+y: 明白/ming4 baak6/0 ; 唔該/m4 goi1/1
+m: 明白了/míng bai le/0 ; 谢谢/xiè xie/1
+t: 明白/mein22 bak32/0 ; 多谢/ɔ33 dia32/1
+s: Entendido,/0 ; ¡gracias!/1
+f: Compris,/0 ; merci !/1
+d: Verstanden,/0 ; danke!/1
+n: Cantonese uses 唔該 m4 goi1 to thank someone for a favor or service.
+nt: 明白 mein22 bak32 and 多谢 ɔ33 dia32 are in Stephen Li's dictionary.
+
+@ Cash Only in Chinatown | Try the ATM.
+g: you / try / the ATM
+y: 你/nei5/0 ; 試下/si3 haa5/1 ; 部ATM/bou6 ei1 ti1 em1/2
+m: 你/nǐ/0 ; 试一下/shì yí xià/1 ; ATM/ATM/2
+t: 你/ni33/0 ; 试下/si33 ha21/1 ; 部ATM/bu32 ei33 ti33 em33/2
+s: Prueba/0,1 ; el cajero./2
+f: Essaie/0,1 ; le distributeur./2
+d: Versuch's/0,1 ; am Geldautomaten./2
+n: Pointing the way to the cash machine.
+nt: 试下 si33 ha21 is in Stephen Li's dictionary.

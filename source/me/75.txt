@@ -1,0 +1,81 @@
+= 1110 Have you paid?
+pt: Você já pagou?/0,2,1
+fa: پول رو دادی؟{pul ro dādi?}/1,0,2
+fw: پول رو دادی؟ || pul ro dādi?
+la: دفعت؟{dafa't?}/0,1,2
+eg: دفعت؟ || dafa't?
+ms: هل دفعت؟ || hal dafa't?
+he: כבר שילמת?{kvar shilamta?}/2,1,0
+tr: Ödedin mi?/1,0,2
+= 1111 Not yet.
+pt: Ainda não./0
+fa: هنوز نه.{hanuz na.}/0
+fw: هنوز نه. || hanuz na.
+la: لسّا.{lissa.}/0
+eg: لسّه. || lissa.
+ms: ليس بعد. || laysa ba'd.
+he: עוד לא.{od lo.}/0
+tr: Henüz değil./0
+= 1112 I don't have Venmo, I'm not American.
+pt: Não tenho Venmo, não sou americano./0,1,2,3,4
+fa: ونمو ندارم، آمریکایی نیستم.{venmo nadāram, āmrikāyi nistam.}/2,1,0,4,3
+fw: ونمو ندارم، آمریکایی نیستم. || venmo nadāram, āmrikāyi nistam.
+la: ما عندي Venmo، أنا مش أمريكي.{mā 'indi venmo, ana mish amērkāni.}/1,0,2,3,4
+eg: ما عنديش Venmo، أنا مش أمريكاني. || ma 'andīsh venmo, ana mish amrikāni.
+ms: ليس لدي Venmo، لست أمريكيًا. || laysa ladayya venmo, lastu amrīkiyyan.
+he: אין לי ונמו, אני לא אמריקאי.{ein li venmo, ani lo amerika'i.}/1,0,2,3,4
+tr: Venmo'm yok, Amerikalı değilim./2,1,0,4,3
+= 1113 You need to go get cash, right?
+pt: Você precisa ir buscar dinheiro, né?/0,1,2,3,4
+fa: باید بری پول بیاری، نه؟{bāyad beri pul biāri, na?}/0,1,3,2,4
+fw: باید بری پول بیاری، نه؟ || bāyad beri pul biāri, na?
+la: لازم تروح تجيب مصاري، صح؟{lāzem trūḥ tjīb maṣāri, ṣaḥḥ?}/0,1,2,3,4
+eg: لازم تروح تجيب فلوس، صح؟ || lāzim tirūḥ tigīb filūs, ṣaḥḥ?
+ms: عليك أن تذهب لتحضر المال، أليس كذلك؟ || 'alayka an tadh-hab li-tuḥḍir al-māl, alaysa kadhālik?
+he: אתה צריך ללכת להביא כסף, נכון?{ata tsarikh lalekhet lehavi kesef, nakhon?}/0,1,2,3,4
+tr: Para almaya gitmen lazım, değil mi?/3,2,1,0,4
+= 1114 Leave your ID with me.
+pt: Deixa sua identidade comigo./1,2,3
+fa: کارت شناساییت رو پیش من بذار.{kārt-e shenāsāyit ro pish-e man bezār.}/2,3,1
+fw: کارت شناساییت رو پیش من بذار. || kārt-e shenāsāyit ro pish-e man bezār.
+la: اترك هويتك معي.{itruk hawītak ma'i.}/1,2,3
+eg: سيب البطاقة بتاعتك معايا. || sīb il-biṭā'a bitā'tak ma'āya.
+ms: اترك هويتك معي. || utruk hawiyyataka ma'ī.
+he: תשאיר לי את תעודת הזהות.{tash'ir li et te'udat ha-zehut.}/1,3,2
+tr: Kimliğini bana bırak./2,3,1
+= 1115 There's an ATM by the door.
+pt: Tem um caixa eletrônico perto da porta./1,2,0
+fa: دم در یه عابربانک هست.{dam-e dar ye āberbānk hast.}/0,2,1
+fw: دم در یه عابربانک هست. || dam-e dar ye āberbānk hast.
+la: في صرّاف آلي جنب الباب.{fī ṣarrāf āli janb il-bāb.}/1,2,0
+eg: فيه ماكينة ATM جنب الباب. || fīh makanit ATM gamb il-bāb.
+ms: يوجد صرّاف آلي بجانب الباب. || yūjad ṣarrāf ālī bi-jānib al-bāb.
+he: יש כספומט ליד הדלת.{yesh kaspomat leyad ha-delet.}/1,2,0
+tr: Kapının yanında bir ATM var./0,2,1
+= 1116 Your ID stays here.
+pt: Sua identidade fica aqui./0,2,1
+fa: کارت شناساییت اینجا می‌مونه.{kārt-e shenāsāyit injā mimune.}/0,1,2
+fw: کارت شناساییت اینجا می‌مونه. || kārt-e shenāsāyit injā mimune.
+la: هويتك بتضل هون.{hawītak bitḍall hōn.}/0,2,1
+eg: البطاقة بتاعتك هتفضل هنا. || il-biṭā'a bitā'tak hatifḍal hina.
+ms: تبقى هويتك هنا. || tabqā hawiyyatuka hunā.
+he: תעודת הזהות שלך נשארת כאן.{te'udat ha-zehut shelkha nish'eret kan.}/0,2,1
+tr: Kimliğin burada kalıyor./0,1,2
+= 1117 Got it, thanks!
+pt: Entendi, obrigado!/0,1
+fa: فهمیدم، مرسی!{fahmidam, merci!}/0,1
+fw: فهمیدم، مرسی! || fahmidam, merci!
+la: فهمت، شكرًا!{fhemt, shukran!}/0,1
+eg: فهمت، شكرًا! || fihimt, shukran!
+ms: فهمت، شكرًا! || fahimtu, shukran!
+he: הבנתי, תודה!{hevanti, toda!}/0,1
+tr: Anladım, teşekkürler!/0,1
+= 1118 Try the ATM.
+pt: Tenta o caixa eletrônico./0,1,2
+fa: عابربانک رو امتحان کن.{āberbānk ro emtehān kon.}/2,1,0
+fw: عابربانک رو امتحان کن. || āberbānk ro emtehān kon.
+la: جرّب الصرّاف الآلي.{jarrib iṣ-ṣarrāf il-āli.}/0,1,2
+eg: جرّب الـATM. || garrab il-ATM.
+ms: جرّب الصرّاف الآلي. || jarrib aṣ-ṣarrāf al-ālī.
+he: תנסה את הכספומט.{tenase et ha-kaspomat.}/0,1,2
+tr: ATM'yi dene./2,1,0

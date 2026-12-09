@@ -1,0 +1,27 @@
+= 1110 Have you paid?
+vi: Bạn/0 ; trả tiền/1 ; chưa?/2
+ja: もう{mō}/2 ; 払いました{haraimashita}/1 ; か？{ka}/-
+= 1111 Not yet.
+vi: Chưa/0
+ja: まだです{mada desu}/0
+= 1112 I don't have Venmo, I'm not American.
+vi: Mình/0 ; không có/1 ; Venmo/2 ; mình không phải/3 ; người Mỹ/4
+ja: Venmo{benmo}/2 ; 持ってないんです{motte nai n desu}/0,1 ; アメリカ人{amerikajin}/4 ; じゃないので{ja nai node}/3
+= 1113 You need to go get cash, right?
+vi: Bạn/0 ; phải đi/1 ; lấy/2 ; tiền/3 ; đúng không?/4
+ja: お金を{okane o}/3 ; 取りに{tori ni}/2 ; 行かなきゃ{ikanakya}/1 ; ですよね{desu yo ne}/4
+= 1114 Leave your ID with me.
+vi: Bạn/0 ; để lại/1 ; giấy tờ/2 ; cho tôi/3
+ja: 身分証を{mibunshō o}/2 ; 預けて{azukete}/1,3 ; ください{kudasai}/-
+= 1115 There's an ATM by the door.
+vi: Ở cửa/0 ; có/1 ; cây ATM/2
+ja: 入口に{iriguchi ni}/0 ; ATMが{ēteiemu ga}/2 ; あります{arimasu}/1
+= 1116 Your ID stays here.
+vi: Giấy tờ của bạn/0 ; ở đây/1
+ja: 身分証は{mibunshō wa}/0 ; ここに{koko ni}/1 ; 置いておきます{oite okimasu}/2
+= 1117 Got it, thanks!
+vi: Hiểu rồi/0 ; cảm ơn!/1
+ja: 分かりました{wakarimashita}/0 ; ありがとう{arigatō}/1
+= 1118 Try the ATM.
+vi: Thử/1 ; cây ATM/2 ; đi/-
+ja: ATMを{ēteiemu o}/2 ; 試してみて{tameshite mite}/1
