@@ -1,0 +1,36 @@
+= 1203 Money, come to me!
+pt: Dinheiro/0 ; vem pra mim!/1
+fa: پول، بیا پیش من!{pul, biyā pish-e man!}/0,1
+fw: پول، بیا پیش من! || pul, biyā pish-e man!
+la: يا مصاري، تعي لعندي!{ya maṣāri, ta'i la'andi!}/0,1
+eg: يا فلوس، تعالي! || ya filūs, ta'āli!
+ms: أيها المال، تعال إليّ! || ayyuhā al-māl, ta'āla ilayya!
+he: כסף, בוא אליי!{kesef, bo elay!}/0,1
+tr: Para/0 ; gel bana!/1
+= 1204 Bow three times.
+pt: Faça/0 ; três reverências/1
+fa: سه بار تعظیم کن.{se bār ta'zim kon.}/0,1
+fw: سه بار تعظیم کن. || se bār ta'zim kon.
+la: انحني تلات مرّات.{inḥani tlat marrāt.}/0,1
+eg: انحني تلات مرات. || inḥani talat marrāt.
+ms: انحنِ ثلاث مرات. || inḥani thalātha marrāt.
+he: תשתחווה שלוש פעמים.{tishtachave shalosh pe'amim.}/0,1
+tr: Üç kez/1 ; eğil/0
+= 1205 A few hundred more in my wallet.
+pt: Algumas centenas/1 ; a mais/2 ; na carteira/0
+fa: چند صد تا بیشتر توی کیف پولم.{chand sad tā bishtar tu-ye kif-e pulam.}/0,1,2
+fw: چند صد تا بیشتر توی کیف پولم. || chand sad tā bishtar tu-ye kif-e pulam.
+la: كم مية زيادة بجزدانتي.{kam miyye zyāde b-jizdānti.}/0,1,2
+eg: كام مية زيادة في محفظتي. || kām miyya ziyāda fi maḥfaẓti.
+ms: بضع مئات إضافية في محفظتي. || biḍ' mi'āt iḍāfiyya fī miḥfaẓatī.
+he: עוד כמה מאות בארנק.{od kama me'ot ba'arnak.}/0,1,2
+tr: Cüzdanımda/0 ; birkaç yüz/1 ; fazla/2
+= 1206 Good luck from every direction!
+pt: Boa sorte/0 ; de todos os lados!/1,2
+fa: خوش‌شانسی از همه طرف!{khosh-shānsi az hame taraf!}/0,1,2
+fw: خوش‌شانسی از همه طرف! || khosh-shānsi az hame taraf!
+la: الحظّ من كل الجهات!{el-ḥaẓẓ min kill el-jihāt!}/0,1,2
+eg: الحظ من كل ناحية! || el-ḥaẓẓ min kull nāḥya!
+ms: الحظ السعيد من كل اتجاه! || al-ḥaẓẓ as-sa'īd min kulli ittijāh!
+he: מזל מכל הכיוונים!{mazal mikol hakivunim!}/0,1,2
+tr: Her yönden/1,2 ; şans!/0

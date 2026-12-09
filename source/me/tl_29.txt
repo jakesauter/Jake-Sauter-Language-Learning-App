@@ -1,0 +1,8 @@
+= 1203 Money, come to me!
+tl: Pera/0 ; halika!/1
+= 1204 Bow three times.
+tl: Yumuko/0 ; nang tatlong beses/1
+= 1205 A few hundred more in my wallet.
+tl: Ilang daan/1 ; pa/2 ; sa wallet ko/0
+= 1206 Good luck from every direction!
+tl: Suwerte/0 ; mula sa lahat ng dako!/1,2

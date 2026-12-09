@@ -1,0 +1,12 @@
+= 1203 Money, come to me!
+vi: Tiền/0 ; ơi, đến đây!/1
+ja: お金{okane}/0 ; 来い！{koi}/1
+= 1204 Bow three times.
+vi: Vái/0 ; ba vái/1
+ja: 三回{sankai}/1 ; お辞儀して{ojigi shite}/0
+= 1205 A few hundred more in my wallet.
+vi: Trong ví/0 ; thêm/2 ; vài trăm/1
+ja: 財布に{saifu ni}/0 ; 数百{sūhyaku}/1 ; 多く{ōku}/2
+= 1206 Good luck from every direction!
+vi: May mắn/0 ; đến từ khắp nơi!/1,2
+ja: 四方八方から{shihō happō kara}/1,2 ; 幸運を！{kōun o}/0

@@ -1,0 +1,43 @@
+@ Money, Come! | Money, come to me!
+g: money / come!
+y: 財/coi4/0 ; 嚟啦!/lai4 laa1/1
+m: 来财/lái cái/1,0 ; 来!/lái/1
+t: 财/tɔi22/0 ; 来啦!/lɔi22 la33/1
+s: ¡Dinero/0 ; ven a mí!/1
+f: L'argent/0 ; viens à moi !/1
+d: Geld/0 ; komm zu mir!/1
+n: From a reel reacting to a viral Chinese song whose chorus is "来财，来！" lái cái, lái: "money, come!". Mandarin puts the verb first: 来财 "come, wealth".
+nt: 来 lɔi22 is in Stephen Li's dictionary, and 财 tɔi22 is the second syllable of 发财 fat33 tɔi22 "get rich".
+
+@ Money, Come! | Bow three times.
+g: bow / three times
+y: 拜/baai3/0 ; 三拜/saam1 baai3/1
+m: 拜/bài/0 ; 三拜/sān bài/1
+t: 拜/bai33/0? ; 三拜/ɬam33 bai33/1?
+s: Haz/0 ; tres reverencias/1
+f: Incline-toi/0 ; trois fois/1
+d: Verbeuge dich/0 ; dreimal/1
+n: The song's line "虔诚拜三拜": bowing three times with incense for luck, a common temple custom.
+nt: 三 ɬam33 "three" is in Stephen Li's dictionary. 拜 bai33 is not confirmed.
+
+@ Money, Come! | A few hundred more in my wallet.
+g: my wallet / has a few hundred / more
+y: 銀包/ngan4 baau1/0 ; 多咗/do1 zo2/2 ; 幾百蚊/gei2 baak3 man1/1
+m: 钱包里/qián bāo li/0 ; 多/duō/2 ; 几百/jǐ bǎi/1
+t: 银包/ŋan22 bɔu335/0 ; 多咗/ɔ33 dɔ55/2? ; 几百文/gi55 bak33 mun55/1
+s: Unos cientos/1 ; más/2 ; en mi cartera/0
+f: Quelques centaines/1 ; de plus/2 ; dans mon portefeuille/0
+d: Ein paar Hundert/1 ; mehr/2 ; im Geldbeutel/0
+n: Cantonese and Taishanese say 銀包 "silver bag" for wallet; Mandarin says 钱包 "money bag".
+nt: 银包 ŋan22 bɔu335 "wallet", 几 gi55, 百 bak33 and 多 ɔ33 are in Stephen Li's dictionary. 咗 is not confirmed.
+
+@ Money, Come! | Good luck from every direction!
+g: good luck / from every direction / comes!
+y: 好運/hou2 wan6/0 ; 八方/baat3 fong1/1 ; 嚟!/lai4/2
+m: 好运/hǎo yùn/0 ; 八方/bā fāng/1 ; 来!/lái/2
+t: 好运/hɔu55 vun32/0 ; 八方/bat33 fɔŋ33/1? ; 来!/lɔi22/2
+s: ¡Buena suerte/0 ; de todas partes!/1,2
+f: De la chance/0 ; de tous les côtés !/1,2
+d: Glück/0 ; aus allen Richtungen!/1,2
+n: 八方 "eight directions" means "everywhere". A favorite New Year blessing.
+nt: 好运 hɔu55 vun32 "good luck", 八 bat33 and 来 lɔi22 are in Stephen Li's dictionary. 方 fɔŋ33 "direction" is not confirmed.

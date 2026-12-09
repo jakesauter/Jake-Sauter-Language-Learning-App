@@ -1,0 +1,8 @@
+= 1203 Money, come to me!
+it: Soldi/0 ; venite da me!/1
+= 1204 Bow three times.
+it: Inchinati/0 ; tre volte/1
+= 1205 A few hundred more in my wallet.
+it: Qualche centinaio/1 ; in più/2 ; nel portafoglio/0
+= 1206 Good luck from every direction!
+it: Fortuna/0 ; da ogni parte!/1,2
