@@ -1,0 +1,45 @@
+= 1196 I thought my Spanish would be enough to order.
+pt: Achei que/0 ; meu espanhol/1 ; bastaria/2 ; para pedir/3
+fa: فکر می‌کردم اسپانیاییم برای سفارش دادن کافیه.{fekr mikardam espāniyāyim barā-ye sefāresh dādan kāfiye.}/0,1,2,3
+fw: فکر می‌کردم اسپانیاییم برای سفارش دادن کافیه. || fekr mikardam espāniyāyim barā-ye sefāresh dādan kāfiye.
+la: فكّرت إنو الإسباني تبعي بيكفّي لأطلب.{fakkart innu l-isbāni taba'i bikaffi la-oṭlob.}/0,1,2,3
+eg: كنت فاكر إن الإسباني بتاعي هيكفي إني أطلب. || kunt fāker in el-isbāni betā'i hayekfi inni aṭlob.
+ms: ظننت أن إسبانيتي تكفي للطلب. || ẓanantu anna isbāniyyatī takfī liṭ-ṭalab.
+he: חשבתי שהספרדית שלי תספיק כדי להזמין.{chashavti she'ha'sfaradit sheli taspik kedey lehazmin.}/0,1,2,3
+tr: İspanyolcamın/1 ; sipariş vermeye/3 ; yeteceğini/2 ; sanmıştım/0
+= 1197 Just the sandwich.
+pt: Só/0 ; o sanduíche/1
+fa: فقط ساندویچ.{faqat sāndevich.}/0,1
+fw: فقط ساندویچ. || faqat sāndevich.
+la: بس السندويش.{bass es-sandwīsh.}/0,1
+eg: السندوتش بس. || es-sandawitsh bass.
+ms: الشطيرة فقط. || ash-shaṭīra faqaṭ.
+he: רק את הכריך.{rak et hakarich.}/0,1
+tr: Sadece/0 ; sandviç/1
+= 1198 Five nuggets.
+pt: Cinco/0 ; nuggets/1
+fa: پنج تا ناگت.{panj tā nāget.}/0,1
+fw: پنج تا ناگت. || panj tā nāget.
+la: خمس ناغتس.{khams nagets.}/0,1
+eg: خمسة ناجتس. || khamsa nagets.
+ms: خمس قطع ناجتس. || khams qiṭa' nagets.
+he: חמישה נאגטס.{chamisha nagets.}/0,1
+tr: Beş/0 ; nugget/1
+= 1199 That's nine ninety-five.
+pt: São/0 ; nove/1 ; e noventa e cinco/2
+fa: میشه نه و نود و پنج.{mishe noh o navad o panj.}/0,1,2
+fw: میشه نه و نود و پنج. || mishe noh o navad o panj.
+la: صاروا تسعة وخمسة وتسعين.{ṣāru tis'a w-khamsa w-tis'īn.}/0,1,2
+eg: الحساب تسعة وخمسة وتسعين. || el-ḥisāb tis'a w-khamsa w-tis'īn.
+ms: المجموع تسعة وخمسة وتسعون. || al-majmū' tis'a wa-khamsa wa-tis'ūn.
+he: זה תשע תשעים וחמש.{ze tesha tish'im ve'chamesh.}/0,1,2
+tr: Toplam/0 ; dokuz/1 ; doksan beş/2
+= 1200 Which sauce? Honey mustard or barbecue?
+pt: Qual/0 ; molho?/1 ; Mostarda e mel/2 ; ou/3 ; barbecue?/4
+fa: کدوم سس؟ عسل‌خردل یا باربیکیو؟{kodum sos? asal-khardal yā bārbikiyu?}/0,1,2,3,4
+fw: کدوم سس؟ عسل‌خردل یا باربیکیو؟ || kodum sos? asal-khardal yā bārbikiyu?
+la: أيّا صلصة؟ عسل وخردل ولا باربكيو؟{ayya ṣalṣa? 'asal w-khardal walla barbikyu?}/0,1,2,3,4
+eg: صوص إيه؟ هاني مستردة ولا باربكيو؟ || ṣōṣ ēh? hani mastarda walla barbikyu?
+ms: أي صلصة؟ عسل وخردل أم باربكيو؟ || ayyu ṣalṣa? 'asal wa-khardal am bārbikyū?
+he: איזה רוטב? חרדל דבש או ברביקיו?{eize rotev? chardal dvash o barbikyu?}/0,1,2,3,4
+tr: Hangi/0 ; sos?/1 ; Ballı hardal/2 ; mı/3 ; barbekü mü?/4

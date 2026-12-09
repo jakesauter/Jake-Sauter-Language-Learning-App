@@ -1,0 +1,15 @@
+= 1196 I thought my Spanish would be enough to order.
+vi: Tôi tưởng/0 ; tiếng Tây Ban Nha của tôi/1 ; đủ/2 ; để gọi món/3
+ja: 自分のスペイン語で{jibun no supeingo de}/1 ; 注文するには{chūmon suru ni wa}/3 ; 十分だと{jūbun da to}/2 ; 思ってた{omotteta}/0
+= 1197 Just the sandwich.
+vi: Chỉ/0 ; bánh sandwich thôi/1
+ja: サンドイッチ{sandoicchi}/1 ; だけで{dake de}/0
+= 1198 Five nuggets.
+vi: Năm/0 ; miếng gà viên/1
+ja: ナゲット{nagetto}/1 ; 五個{goko}/0
+= 1199 That's nine ninety-five.
+vi: Tổng cộng/0 ; chín/1 ; chín mươi lăm/2
+ja: 9ドル{kyū doru}/0,1 ; 95セントです{kyūjūgo sento desu}/2
+= 1200 Which sauce? Honey mustard or barbecue?
+vi: Sốt/1 ; nào?/0 ; Mù tạt mật ong/2 ; hay/3 ; BBQ?/4
+ja: ソースは{sōsu wa}/1 ; どれに？{dore ni}/0 ; ハニーマスタードか{hanī masutādo ka}/2,3 ; バーベキュー？{bābekyū}/4

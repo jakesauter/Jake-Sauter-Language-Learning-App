@@ -1,0 +1,54 @@
+@ Drive-Thru in Puerto Rico | I thought my Spanish would be enough to order.
+g: I thought / my Spanish / would be enough / to order
+y: 我以為/ngo5 ji5 wai4/0 ; 我嘅西班牙文/ngo5 ge3 sai1 baan1 ngaa4 man2/1 ; 夠/gau3/2 ; 叫嘢食/giu3 je5 sik6/3
+m: 我以为/wǒ yǐ wéi/0 ; 我的西班牙语/wǒ de xī bān yá yǔ/1 ; 够/gòu/2 ; 点餐/diǎn cān/3
+t: 我以为/ŋɔi33 yi21 vi22/0? ; 我个西班牙文/ŋɔi33 gɔi33 ɬai33 ban33 ŋa22 mun22/1? ; 够/gəu33/2 ; 叫嘢吃/giau33 yia33 hiak33/3?
+s: Pensé que/0 ; mi español/1 ; bastaría/2 ; para pedir/3
+f: Je pensais que/0 ; mon espagnol/1 ; suffirait/2 ; pour commander/3
+d: Ich dachte/0 ; mein Spanisch/1 ; reicht/2 ; zum Bestellen/3
+n: From a reel at a Puerto Rico drive-thru: "Thought Duolingo would be enough to order in Puerto Rico... turns out they don't speak Spanish, they speak reggaeton."
+nt: 够 gəu33 "enough" and 嘢 yia33 are in Stephen Li's dictionary. 以为 "thought (wrongly)" and 叫 "to order" are not confirmed.
+
+@ Drive-Thru in Puerto Rico | Just the sandwich.
+g: just / the sandwich
+y: 淨係要/zing6 hai6 jiu3/0 ; 個三文治/go3 saam1 man4 zi6/1
+m: 只要/zhǐ yào/0 ; 三明治/sān míng zhì/1
+t: 净系要/dein32 hai32 yiau33/0 ; 个三文治/gɔi33 sam33 mun22 dzi32/1?
+s: Solo/0 ; el sándwich/1
+f: Juste/0 ; le sandwich/1
+d: Nur/0 ; das Sandwich/1
+n: Asked "combo?", she orders just the sandwich. Cantonese borrows "sandwich" as 三文治 saam1 man4 zi6.
+nt: 净系 dein32 hai32 "only, just" is in Stephen Li's dictionary. 三文治 is not confirmed.
+
+@ Drive-Thru in Puerto Rico | Five nuggets.
+g: five / nuggets
+y: 五件/ng5 gin6/0 ; 雞塊/gai1 faai3/1
+m: 五块/wǔ kuài/0 ; 鸡块/jī kuài/1
+t: 五件/m55 gein32/0? ; 鸡块/gai33 fai33/1
+s: Cinco/0 ; nuggets/1
+f: Cinq/0 ; nuggets/1
+d: Fünf/0 ; Nuggets/1
+n: Chicken nuggets are 雞塊 "chicken pieces": gai1 faai3 / jī kuài.
+nt: 五 m55, 鸡 gai33 and 块 fai33 are in Stephen Li's dictionary. 件 as the counter is not confirmed.
+
+@ Drive-Thru in Puerto Rico | That's nine ninety-five.
+g: that's / nine / ninety-five
+y: 一共/jat1 gung6/0 ; 九個/gau2 go3/1 ; 九毫半/gau2 hou4 bun3/2
+m: 一共/yí gòng/0 ; 九块/jiǔ kuài/1 ; 九毛五/jiǔ máo wǔ/2
+t: 一共/yit55 kəŋ32/0? ; 九文/giu55 mun55/1 ; 九毫半/giu55 hɔu22 bɔn21/2?
+s: Son/0 ; nueve/1 ; noventa y cinco/2
+f: Ça fait/0 ; neuf/1 ; quatre-vingt-quinze/2
+d: Das macht/0 ; neun/1 ; fünfundneunzig/2
+n: Cantonese says $9.95 as "nine dollars, nine-and-a-half dimes": 九個九毫半. Mandarin: 九块九毛五.
+nt: 九 giu55 is in Stephen Li's dictionary; 文 mun55 "dollar" matches earlier cards. 毫半 is not confirmed.
+
+@ Drive-Thru in Puerto Rico | Which sauce? Honey mustard or barbecue?
+g: which / sauce? / honey mustard / or / barbecue?
+y: 要邊隻/jiu3 bin1 zek3/0 ; 醬?/zoeng3/1 ; 蜜糖芥末/mat6 tong4 gaai3 mut6/2 ; 定係/ding6 hai6/3 ; 燒烤醬?/siu1 haau1 zoeng3/4
+m: 要哪种/yào nǎ zhǒng/0 ; 酱?/jiàng/1 ; 蜂蜜芥末/fēng mì jiè mo/2 ; 还是/hái shi/3 ; 烧烤酱?/shāo kǎo jiàng/4
+t: 要哪只/yiau33 nai215 dziak33/0? ; 酱?/dziaŋ33/1? ; 蜜糖芥辣/mit32 hɔŋ22 gai33 lat33/2 ; 定系/ein32 hai32/3 ; 烧烤酱?/siau33 hau33 dziaŋ33/4?
+s: ¿Qué/0 ; salsa?/1 ; ¿Miel y mostaza/2 ; o/3 ; barbacoa?/4
+f: Quelle/0 ; sauce ?/1 ; Miel-moutarde/2 ; ou/3 ; barbecue ?/4
+d: Welche/0 ; Soße?/1 ; Honig-Senf/2 ; oder/3 ; Barbecue?/4
+n: The worker rattles off the sauces: honey mustard, barbecue, sweet and sour...
+nt: 蜜糖 mit32 hɔŋ22 "honey", 芥辣 gai33 lat33 "mustard", 哪 nai215 "which" and 定系 ein32 hai32 "or" are in Stephen Li's dictionary. 酱 and 烧烤 are not confirmed.

@@ -1,0 +1,10 @@
+= 1196 I thought my Spanish would be enough to order.
+it: Pensavo che/0 ; il mio spagnolo/1 ; bastasse/2 ; per ordinare/3
+= 1197 Just the sandwich.
+it: Solo/0 ; il panino/1
+= 1198 Five nuggets.
+it: Cinque/0 ; nuggets/1
+= 1199 That's nine ninety-five.
+it: Sono/0 ; nove/1 ; e novantacinque/2
+= 1200 Which sauce? Honey mustard or barbecue?
+it: Quale/0 ; salsa?/1 ; Miele e senape/2 ; o/3 ; barbecue?/4
