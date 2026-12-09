@@ -1,0 +1,12 @@
+= 1216 Do you want to sing a song?
+it: Vuoi/0 ; cantare/1 ; una canzone?/2
+= 1217 Who's your favorite singer?
+it: Chi è/3 ; il tuo/0 ; cantante/2 ; preferito?/1
+= 1218 What do you want me to do?
+it: Cosa/3 ; vuoi che/0,1 ; faccia?/2
+= 1219 I don't know if it's good.
+it: Non so/0 ; se va bene/1,2
+= 1220 I should sing a French song.
+it: Dovrei/0,1 ; cantare/2 ; una canzone francese/3
+= 1221 Thank you so much for making me sing.
+it: Grazie mille/0 ; per avermi fatto/1 ; cantare/2

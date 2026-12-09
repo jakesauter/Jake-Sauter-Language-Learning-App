@@ -1,0 +1,12 @@
+= 1216 Do you want to sing a song?
+tl: Gusto mo bang/0 ; kumanta/1 ; ng kanta?/2
+= 1217 Who's your favorite singer?
+tl: Sino/3 ; ang paborito/1 ; mong/0 ; singer?/2
+= 1218 What do you want me to do?
+tl: Ano/3 ; ang gusto mong/0,1 ; gawin ko?/2
+= 1219 I don't know if it's good.
+tl: Hindi ko alam/0 ; kung maganda/1,2
+= 1220 I should sing a French song.
+tl: Dapat/1 ; kumanta ako/0,2 ; ng French na kanta/3
+= 1221 Thank you so much for making me sing.
+tl: Maraming salamat/0 ; at pinakanta/1,2 ; mo ako/1

@@ -1,0 +1,54 @@
+= 1216 Do you want to sing a song?
+pt: Quer/0 ; cantar/1 ; uma música?/2
+fa: می‌خوای یه آهنگ بخونی؟{mikhāy ye āhang bekhuni?}/0,1,2
+fw: می‌خوای یه آهنگ بخونی؟ || mikhāy ye āhang bekhuni?
+la: بدّك تغنّي غنية؟{baddak tghanni ghinniyye?}/0,1,2
+eg: عايز تغني أغنية؟ || 'āyez tighanni ughniya?
+ms: هل تريد أن تغني أغنية؟ || hal turīdu an tughanniya ughniya?
+he: רוצה לשיר שיר?{rotsa lashir shir?}/0,1,2
+tr: Bir şarkı/2 ; söylemek/1 ; ister misin?/0
+= 1217 Who's your favorite singer?
+pt: Quem é/3 ; seu/0 ; cantor/2 ; favorito?/1
+fa: خواننده‌ی مورد علاقه‌ت کیه؟{khānande-ye mored-e alāqat kiye?}/0,1,2,3
+fw: خواننده‌ی مورد علاقه‌ت کیه؟ || khānande-ye mored-e alāqat kiye?
+la: مين مطربك المفضّل؟{mīn muṭribak el-mufaḍḍal?}/0,1,2,3
+eg: مين المطرب المفضل بتاعك؟ || mīn el-muṭrib el-mufaḍḍal betā'ak?
+ms: من هو مغنيك المفضل؟ || man huwa mughannīka al-mufaḍḍal?
+he: מי הזמר האהוב עלייך?{mi hazamar ha'ahuv alayikh?}/0,1,2,3
+tr: En sevdiğin/0,1 ; şarkıcı/2 ; kim?/3
+= 1218 What do you want me to do?
+pt: O que/3 ; você quer que eu/0,1 ; faça?/2
+fa: می‌خوای چیکار کنم؟{mikhāy chikār konam?}/0,1,2,3
+fw: می‌خوای چیکار کنم؟ || mikhāy chikār konam?
+la: شو بدّك ياني إعمل؟{shu baddak yāni a'mel?}/0,1,2,3
+eg: عايزني أعمل إيه؟ || 'ayezni a'mil ēh?
+ms: ماذا تريدني أن أفعل؟ || mādhā turīdunī an af'al?
+he: מה אתה רוצה שאעשה?{ma ata rotse she'e'ese?}/0,1,2,3
+tr: Ne/3 ; yapmamı/2 ; istiyorsun?/0,1
+= 1219 I don't know if it's good.
+pt: Não sei/0 ; se está bom/1,2
+fa: نمی‌دونم خوبه یا نه.{nemidunam khube yā na.}/0,1,2
+fw: نمی‌دونم خوبه یا نه. || nemidunam khube yā na.
+la: ما بعرف إذا منيح.{ma ba'ref iza mnīḥ.}/0,1,2
+eg: مش عارفة إذا كان كويس. || mish 'arfa iza kān kwayyis.
+ms: لا أعرف إن كان جيدًا. || lā a'rifu in kāna jayyidan.
+he: אני לא יודעת אם זה טוב.{ani lo yoda'at im ze tov.}/0,1,2
+tr: İyi mi/1,2 ; bilmiyorum/0
+= 1220 I should sing a French song.
+pt: Eu deveria/0,1 ; cantar/2 ; uma música francesa/3
+fa: باید یه آهنگ فرانسوی بخونم.{bāyad ye āhang-e farānsavi bekhunam.}/0,1,2,3
+fw: باید یه آهنگ فرانسوی بخونم. || bāyad ye āhang-e farānsavi bekhunam.
+la: لازم غنّي غنية فرنسية.{lāzim ghanni ghinniyye franseyye.}/0,1,2,3
+eg: المفروض أغني أغنية فرنساوي. || el-mafrūḍ aghanni ughniya faransāwi.
+ms: يجب أن أغني أغنية فرنسية. || yajibu an ughanniya ughniya faransiyya.
+he: אני צריכה לשיר שיר צרפתי.{ani tsrikha lashir shir tsarfati.}/0,1,2,3
+tr: Fransızca bir şarkı/3 ; söylemeliyim/0,1,2
+= 1221 Thank you so much for making me sing.
+pt: Muito obrigada/0 ; por me fazer/1 ; cantar/2
+fa: خیلی ممنون که منو به خوندن وا داشتی.{kheyli mamnun ke mano be khundan vā dāshti.}/0,1,2
+fw: خیلی ممنون که منو به خوندن وا داشتی. || kheyli mamnun ke mano be khundan vā dāshti.
+la: شكرًا كتير إنّك خلّيتني غنّي.{shukran ktīr innak khallētni ghanni.}/0,1,2
+eg: شكرًا جدًا إنك خلتني أغني. || shukran giddan innak khallētni aghanni.
+ms: شكرًا جزيلًا لأنك جعلتني أغني. || shukran jazīlan li-annaka ja'altanī ughannī.
+he: תודה רבה שגרמת לי לשיר.{toda raba shegaramta li lashir.}/0,1,2
+tr: Beni/1 ; şarkı söylettiğin için/2 ; çok teşekkürler/0

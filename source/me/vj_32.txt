@@ -1,0 +1,18 @@
+= 1216 Do you want to sing a song?
+vi: Bạn có muốn/0 ; hát/1 ; một bài không?/2
+ja: 一曲{ikkyoku}/2 ; 歌って{utatte}/1 ; みない？{minai}/0
+= 1217 Who's your favorite singer?
+vi: Ca sĩ/2 ; yêu thích/1 ; của bạn/0 ; là ai?/3
+ja: 好きな{suki na}/0,1 ; 歌手は{kashu wa}/2 ; 誰？{dare}/3
+= 1218 What do you want me to do?
+vi: Bạn/0 ; muốn tôi/1 ; làm/2 ; gì?/3
+ja: 私に{watashi ni}/1 ; 何を{nani o}/3 ; してほしいの？{shite hoshii no}/0,2
+= 1219 I don't know if it's good.
+vi: Tôi không biết/0 ; có hay không/1,2
+ja: いいか{ii ka}/1,2 ; わからない{wakaranai}/0
+= 1220 I should sing a French song.
+vi: Tôi/0 ; nên/1 ; hát/2 ; một bài tiếng Pháp/3
+ja: フランスの歌を{furansu no uta o}/3 ; 歌うべきね{utau beki ne}/0,1,2
+= 1221 Thank you so much for making me sing.
+vi: Cảm ơn nhiều/0 ; vì đã cho tôi/1 ; hát/2
+ja: 歌わせてくれて{utawasete kurete}/1,2 ; 本当にありがとう{hontō ni arigatō}/0

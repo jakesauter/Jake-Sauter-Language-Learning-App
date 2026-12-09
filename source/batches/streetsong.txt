@@ -1,0 +1,65 @@
+@ Street Song | Do you want to sing a song?
+g: do you want / to sing / a song?
+y: 你想唔想/nei5 soeng2 m4 soeng2/0 ; 唱/coeng3/1 ; 首歌?/sau2 go1/2
+m: 你想不想/nǐ xiǎng bu xiǎng/0 ; 唱/chàng/1 ; 首歌?/shǒu gē/2
+t: 你想唔想/ni33 ɬiaŋ55 m22 ɬiaŋ55/0 ; 唱/tsiaŋ33/1 ; 首歌?/siu55 gɔ215/2?
+s: ¿Quieres/0 ; cantar/1 ; una canción?/2
+f: Tu veux/0 ; chanter/1 ; une chanson ?/2
+d: Willst du/0 ; ein Lied/2 ; singen?/1
+n: From a video where a street musician in New York invites a French passer-by to sing. 首 is the counter for songs and poems.
+nt: 唱 tsiaŋ33 and 歌 gɔ215 are in Stephen Li's dictionary; 想唔想 matches earlier cards. 首 siu55 is not confirmed.
+
+@ Street Song | Who's your favorite singer?
+g: your / favorite / singer / is who?
+y: 你/nei5/0 ; 最鍾意/zeoi3 zung1 ji3/1 ; 嘅歌手/ge3 go1 sau2/2 ; 係邊個?/hai6 bin1 go3/3
+m: 你/nǐ/0 ; 最喜欢的/zuì xǐ huan de/1 ; 歌手/gē shǒu/2 ; 是谁?/shì shéi/3
+t: 你/ni33/0 ; 最钟意/dui33 dzəŋ33 yi33/1 ; 个歌手/gɔi33 gɔ33 siu55/2? ; 系边个?/hai32 bein33 gɔi33/3
+s: ¿Quién/3 ; es tu/0 ; cantante/2 ; favorito?/1
+f: C'est qui/3 ; ton/0 ; chanteur/2 ; préféré ?/1
+d: Wer ist/3 ; dein/0 ; Lieblings-/1 ; sänger?/2
+n: The musician's first question. Her answer: Édith Piaf, so she sings "La Vie en rose" ("life in pink").
+nt: 最 dui33 and 钟意 dzəŋ33 yi33 are in Stephen Li's dictionary; 边个 bein33 gɔi33 matches an earlier card. 歌手 is not confirmed.
+
+@ Street Song | What do you want me to do?
+g: you / want me / to do / what?
+y: 你/nei5/0 ; 想我/soeng2 ngo5/1 ; 做/zou6/2 ; 乜嘢?/mat1 je5/3
+m: 你/nǐ/0 ; 要我/yào wǒ/1 ; 做/zuò/2 ; 什么?/shén me/3
+t: 你/ni33/0 ; 想我/ɬiaŋ55 ŋɔi33/1 ; 做/du33/2 ; 乜嘢?/mɔt55 yia33/3
+s: ¿Qué/3 ; quieres que/0,1 ; haga?/2
+f: Qu'est-ce que/3 ; tu veux que je/0,1 ; fasse ?/2
+d: Was/3 ; soll ich/0,1 ; machen?/2
+n: Her reply when handed the microphone.
+nt: 做 du33 "to do" is in Stephen Li's dictionary; 乜嘢 mɔt55 yia33 matches earlier cards.
+
+@ Street Song | I don't know if it's good.
+g: I don't know / it's good / or not
+y: 我唔知/ngo5 m4 zi1/0 ; 好唔好/hou2 m4 hou2/1,2
+m: 我不知道/wǒ bù zhī dào/0 ; 好不好/hǎo bù hǎo/1,2
+t: 我唔知/ŋɔi33 m22 di33/0? ; 好唔好/hɔu55 m22 hɔu55/1,2
+s: No sé/0 ; si está bien/1,2
+f: Je ne sais pas/0 ; si c'est bien/1,2
+d: Ich weiß nicht/0 ; ob das gut ist/1,2
+n: Chinese says "if it's good" as "good-not-good": 好不好 hǎo bù hǎo.
+nt: 好唔好 hɔu55 m22 hɔu55 matches earlier cards. 知 di33 "know" is not confirmed.
+
+@ Street Song | I should sing a French song.
+g: I / should / sing / a French song
+y: 我/ngo5/0 ; 應該/jing1 goi1/1 ; 唱/coeng3/2 ; 首法文歌/sau2 faat3 man2 go1/3
+m: 我/wǒ/0 ; 应该/yīng gāi/1 ; 唱/chàng/2 ; 一首法语歌/yì shǒu fǎ yǔ gē/3
+t: 我/ŋɔi33/0 ; 应该/yein33 gɔi335/1 ; 唱/tsiaŋ33/2 ; 首法国歌/siu55 fat55 gɔk55 gɔ215/3?
+s: Debería/0,1 ; cantar/2 ; una canción francesa/3
+f: Je devrais/0,1 ; chanter/2 ; une chanson française/3
+d: Ich sollte/0,1 ; ein französisches Lied/3 ; singen/2
+n: "I feel like I should sing a French song if I'm going to be singing."
+nt: 应该 yein33 gɔi335 "should", 唱 tsiaŋ33, 法国 fat55 gɔk55 "France" and 歌 gɔ215 are in Stephen Li's dictionary.
+
+@ Street Song | Thank you so much for making me sing.
+g: thank you so much / for letting me / sing
+y: 多謝晒你/do1 ze6 saai3 nei5/0 ; 叫我/giu3 ngo5/1 ; 唱歌/coeng3 go1/2
+m: 太谢谢你/tài xiè xie nǐ/0 ; 让我/ràng wǒ/1 ; 唱歌了/chàng gē le/2
+t: 多谢晒你/ɔ33 dia32 sai33 ni33/0? ; 叫我/giau33 ŋɔi33/1? ; 唱歌/tsiaŋ33 gɔ215/2
+s: Muchas gracias/0 ; por hacerme/1 ; cantar/2
+f: Merci beaucoup/0 ; de m'avoir fait/1 ; chanter/2
+d: Vielen Dank,/0 ; dass du mich/1 ; singen lässt/2
+n: Her goodbye at the end. Cantonese 多謝晒 do1 ze6 saai3 is an extra-warm "thanks so much".
+nt: 多谢 ɔ33 dia32 and 唱歌 tsiaŋ33 gɔ215 "to sing" are in Stephen Li's dictionary. 晒 and 叫 here are not confirmed.
