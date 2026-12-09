@@ -1,0 +1,18 @@
+= 1207 This is a game my mom plays.
+it: Questo/0 ; è/1 ; un gioco/2 ; a cui gioca mia mamma/3
+= 1208 Of course I know Riyadh!
+it: Certo che/0 ; conosco/1 ; Riad!/2
+= 1209 Can you give me one minute?
+it: Mi/1 ; dai/0 ; un minuto?/2
+= 1210 It's your turn.
+it: Tocca/0,2 ; a te/1
+= 1211 I just learned this.
+it: L'ho/0,3 ; appena/1 ; imparato/2
+= 1212 I've lived in Dubai for seven years.
+it: Vivo/0 ; a Dubai/1 ; da sette anni/2,3
+= 1213 How many years have you been learning Arabic?
+it: Da quanti anni/2 ; studi/0 ; l'arabo?/1
+= 1214 Arabic is really hard.
+it: L'arabo/0 ; è davvero/1 ; difficile/2
+= 1215 I think you're really smart.
+it: Penso che/0 ; tu sia/1 ; molto/2 ; intelligente/3

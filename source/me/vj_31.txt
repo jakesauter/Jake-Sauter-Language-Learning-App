@@ -1,0 +1,27 @@
+= 1207 This is a game my mom plays.
+vi: Đây/0 ; là/1 ; trò chơi/2 ; mẹ tôi chơi/3
+ja: これは{kore wa}/0 ; 母がやってる{haha ga yatteru}/3 ; ゲームです{gēmu desu}/1,2
+= 1208 Of course I know Riyadh!
+vi: Tất nhiên/0 ; tôi biết/1 ; Riyadh!/2
+ja: もちろん{mochiron}/0 ; リヤド{riyado}/2 ; 知ってるよ！{shitteru yo}/1
+= 1209 Can you give me one minute?
+vi: Bạn có thể/0 ; cho tôi/1 ; một phút không?/2
+ja: 一分だけ{ippun dake}/2 ; 待って{matte}/1 ; もらえる？{moraeru}/0
+= 1210 It's your turn.
+vi: Đến lượt/0,2 ; bạn/1
+ja: 君の{kimi no}/1 ; 番だよ{ban da yo}/0,2
+= 1211 I just learned this.
+vi: Tôi/0 ; vừa mới/1 ; học/2 ; cái này/3
+ja: これ{kore}/3 ; さっき{sakki}/1 ; 覚えたばかり{oboeta bakari}/0,2
+= 1212 I've lived in Dubai for seven years.
+vi: Tôi/0 ; sống ở Dubai/1 ; bảy năm rồi/2,3
+ja: ドバイに{dobai ni}/1 ; 住んで七年に{sunde nananen ni}/0,2 ; なります{narimasu}/3
+= 1213 How many years have you been learning Arabic?
+vi: Bạn/0 ; học tiếng Ả Rập/1 ; mấy năm rồi?/2
+ja: アラビア語を{arabiago o}/1 ; 何年{nannen}/2 ; 勉強してるの？{benkyō shiteru no}/0,1
+= 1214 Arabic is really hard.
+vi: Tiếng Ả Rập/0 ; thật sự/1 ; khó lắm/2
+ja: アラビア語は{arabiago wa}/0 ; 本当に{hontō ni}/1 ; 難しい{muzukashii}/2
+= 1215 I think you're really smart.
+vi: Tôi nghĩ/0 ; bạn/1 ; rất/2 ; thông minh/3
+ja: 君は{kimi wa}/1 ; すごく{sugoku}/2 ; 頭がいいと思う{atama ga ii to omou}/0,3

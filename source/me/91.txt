@@ -1,0 +1,81 @@
+= 1207 This is a game my mom plays.
+pt: Este/0 ; é/1 ; um jogo/2 ; que minha mãe joga/3
+fa: این بازیه که مامانم بازی می‌کنه.{in bāziye ke māmānam bāzi mikone.}/0,1,2,3
+fw: این بازیه که مامانم بازی می‌کنه. || in bāziye ke māmānam bāzi mikone.
+la: هيدي لعبة بتلعبها إمّي.{hayde li'be btil'aba immi.}/0,1,2,3
+eg: دي لعبة ماما بتلعبها. || di li'ba māma betel'abha.
+ms: هذه لعبة تلعبها أمي. || hādhihi lu'ba tal'abuhā ummī.
+he: זה משחק שאמא שלי משחקת.{ze mischak she'ima sheli mesacheket.}/0,1,2,3
+tr: Bu/0 ; annemin oynadığı/3 ; bir oyun/1,2
+= 1208 Of course I know Riyadh!
+pt: Claro que/0 ; eu conheço/1 ; Riad!/2
+fa: معلومه که ریاض رو می‌شناسم!{ma'lume ke riyāz ro mishnāsam!}/0,1,2
+fw: معلومه که ریاض رو می‌شناسم! || ma'lume ke riyāz ro mishnāsam!
+la: أكيد بعرف الرياض!{akīd ba'ref er-Riyāḍ!}/0,1,2
+eg: أكيد عارف الرياض! || akīd 'ārif er-Riyāḍ!
+ms: طبعًا أعرف الرياض! || ṭab'an a'rifu ar-Riyāḍ!
+he: ברור שאני מכיר את ריאד!{barur she'ani makir et riyad!}/0,1,2
+tr: Tabii ki/0 ; Riyad'ı/2 ; biliyorum!/1
+= 1209 Can you give me one minute?
+pt: Pode/0 ; me dar/1 ; um minuto?/2
+fa: می‌تونی یه دقیقه بهم وقت بدی؟{mituni ye daqiqe behem vaqt bedi?}/0,1,2
+fw: می‌تونی یه دقیقه بهم وقت بدی؟ || mituni ye daqiqe behem vaqt bedi?
+la: فيك تعطيني دقيقة؟{fīk ta'ṭīni daʔīʔa?}/0,1,2
+eg: ممكن تديني دقيقة؟ || mumkin tiddīni diʔīʔa?
+ms: هل يمكنك أن تمهلني دقيقة؟ || hal yumkinuka an tumhilanī daqīqa?
+he: אתה יכול לתת לי דקה?{ata yakhol latet li daka?}/0,1,2
+tr: Bana/1 ; bir dakika/2 ; verebilir misin?/0
+= 1210 It's your turn.
+pt: É/0 ; a sua/1 ; vez/2
+fa: نوبت توئه.{nowbat-e to'e.}/0,1,2
+fw: نوبت توئه. || nowbat-e to'e.
+la: دورك.{dōrak.}/0,1,2
+eg: دورك. || dōrak.
+ms: إنه دورك. || innahu dawruk.
+he: תורך.{torkha.}/0,1,2
+tr: Sıra/0,2 ; sende/1
+= 1211 I just learned this.
+pt: Eu/0 ; acabei de/1 ; aprender/2 ; isso/3
+fa: همین الان اینو یاد گرفتم.{hamin alān ino yād gereftam.}/0,1,2,3
+fw: همین الان اینو یاد گرفتم. || hamin alān ino yād gereftam.
+la: هلّق تعلّمتها.{halla' t'allamta.}/0,1,2,3
+eg: لسه متعلمها دلوقتي. || lessa met'allimha dilwaʔti.
+ms: تعلمت هذا للتو. || ta'allamtu hādhā lit-tawwi.
+he: הרגע למדתי את זה.{hareg'a lamadti et ze.}/0,1,2,3
+tr: Bunu/3 ; daha yeni/1 ; öğrendim/0,2
+= 1212 I've lived in Dubai for seven years.
+pt: Moro/0 ; em Dubai/1 ; há sete anos/2,3
+fa: هفت ساله که دبی زندگی می‌کنم.{haft sāle ke dobey zendegi mikonam.}/0,1,2,3
+fw: هفت ساله که دبی زندگی می‌کنم. || haft sāle ke dobey zendegi mikonam.
+la: صرلي سبع سنين ساكنة بدبي.{ṣarli sab' snīn sākne b-Dbayy.}/0,1,2,3
+eg: بقالي سبع سنين عايشة في دبي. || baʔāli saba' snīn 'ayša fi Dubayy.
+ms: أعيش في دبي منذ سبع سنوات. || a'īshu fī Dubayy mundhu sab' sanawāt.
+he: אני גרה בדובאי כבר שבע שנים.{ani gara be'dubai kvar sheva shanim.}/0,1,2,3
+tr: Yedi yıldır/2,3 ; Dubai'de/1 ; yaşıyorum/0
+= 1213 How many years have you been learning Arabic?
+pt: Há quantos anos/2 ; você/0 ; aprende árabe?/1
+fa: چند ساله عربی یاد می‌گیری؟{chand sāle arabi yād migiri?}/0,1,2
+fw: چند ساله عربی یاد می‌گیری؟ || chand sāle arabi yād migiri?
+la: قدّيش صرلك عم تتعلّم عربي؟{ʔaddēsh ṣarlak 'am tit'allam 'arabi?}/0,1,2
+eg: بقالك كام سنة بتتعلم عربي؟ || baʔālak kām sana bitit'allim 'arabi?
+ms: منذ كم سنة تتعلم العربية؟ || mundhu kam sana tata'allamu al-'arabiyya?
+he: כמה שנים את לומדת ערבית?{kama shanim at lomedet aravit?}/0,1,2
+tr: Kaç yıldır/2 ; Arapça/1 ; öğreniyorsun?/0,1
+= 1214 Arabic is really hard.
+pt: O árabe/0 ; é muito/1 ; difícil/2
+fa: عربی واقعاً سخته.{arabi vāqe'an sakhte.}/0,1,2
+fw: عربی واقعاً سخته. || arabi vāqe'an sakhte.
+la: العربي كتير صعب.{el-'arabi ktīr ṣa'b.}/0,1,2
+eg: العربي صعب أوي. || el-'arabi ṣa'b awi.
+ms: اللغة العربية صعبة جدًا. || al-lugha al-'arabiyya ṣa'ba jiddan.
+he: ערבית ממש קשה.{aravit mamash kasha.}/0,1,2
+tr: Arapça/0 ; gerçekten/1 ; zor/2
+= 1215 I think you're really smart.
+pt: Acho que/0 ; você é/1 ; muito/2 ; inteligente/3
+fa: به نظرم خیلی باهوشی.{be nazaram kheyli bāhushi.}/0,1,2,3
+fw: به نظرم خیلی باهوشی. || be nazaram kheyli bāhushi.
+la: بفكّر إنّك كتير ذكية.{bfakker innik ktīr zakiyye.}/0,1,2,3
+eg: أنا شايف إنك ذكية جدًا. || ana shāyef innik zakiyya giddan.
+ms: أظن أنك ذكية جدًا. || aẓunnu annaki dhakiyya jiddan.
+he: אני חושב שאת ממש חכמה.{ani choshev she'at mamash chakhama.}/0,1,2,3
+tr: Bence/0 ; sen/1 ; çok/2 ; zekisin/3

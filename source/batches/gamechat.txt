@@ -1,0 +1,98 @@
+@ Arabic Game Chat | This is a game my mom plays.
+g: this / is / a game / my mom plays
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 我媽媽玩嘅/ngo5 maa4 maa1 waan2 ge3/3 ; 遊戲/jau4 hei3/2
+m: 这/zhè/0 ; 是/shì/1 ; 我妈妈玩的/wǒ mā ma wán de/3 ; 游戏/yóu xì/2
+t: 该个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 我阿妈玩个/ŋɔi33 a33 ma55 vai55 gɔi33/3 ; 游戏/yiu22 hi33/2?
+s: Este/0 ; es/1 ; un juego/2 ; que juega mi mamá/3
+f: C'est/0,1 ; un jeu/2 ; auquel joue ma mère/3
+d: Das/0 ; ist/1 ; ein Spiel/2 ; von meiner Mama/3
+n: From a reel where a learner chats in Arabic with a Saudi gamer over voice chat: "He speaks English, I speak Arabic."
+nt: 该个 kɔi21 gɔi33, 阿妈 a33 ma55 and 玩 vai55 match earlier cards; 妈 ma55 is in Stephen Li's dictionary. 游戏 is not confirmed.
+
+@ Arabic Game Chat | Of course I know Riyadh!
+g: of course / I know / Riyadh
+y: 梗係/gang2 hai6/0 ; 識/sik1/1 ; 利雅得啦!/lei6 ngaa5 dak1 laa1/2
+m: 当然/dāng rán/0 ; 知道/zhī dào/1 ; 利雅得!/lì yǎ dé/2
+t: 梗系/gaŋ55 hai32/0? ; 识/sɛt55/1 ; 利雅得啦!/li32 ŋa21 ak55 la33/2?
+s: ¡Claro que/0 ; conozco/1 ; Riad!/2
+f: Bien sûr que/0 ; je connais/1 ; Riyad !/2
+d: Natürlich/0 ; kenne ich/1 ; Riad!/2
+n: The Saudi gamer says he's from Riyadh, the capital of Saudi Arabia. Cantonese uses 識 sik1 "know" for places and people.
+nt: 识 sɛt55 is in Stephen Li's dictionary. 梗系 "of course" and the city name are not confirmed.
+
+@ Arabic Game Chat | Can you give me one minute?
+g: can you / give me / one minute?
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 畀我/bei2 ngo5/1 ; 一分鐘?/jat1 fan1 zung1/2
+m: 可以/kě yǐ/0 ; 给我/gěi wǒ/1 ; 一分钟吗?/yì fēn zhōng ma/2
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 畀我/i55 ŋɔi33/1 ; 一分钟?/yit55 fun33 dzəŋ33/2?
+s: ¿Me das/0,1 ; un minuto?/2
+f: Tu peux/0 ; me donner/1 ; une minute ?/2
+d: Kannst du/0 ; mir/1 ; eine Minute geben?/2
+n: In the reel: "Can you give me just one minute?" Handy whenever you need a moment.
+nt: 可唔可以 and 畀 i55 are in Stephen Li's dictionary. 分钟 is not confirmed.
+
+@ Arabic Game Chat | It's your turn.
+g: it's / your / turn
+y: 輪到/leon4 dou3/0,2 ; 你喇/nei5 laa3/1
+m: 轮到/lún dào/0,2 ; 你了/nǐ le/1
+t: 轮到/lun22 au33/0,2? ; 你啦/ni33 la33/1
+s: Te/1 ; toca/0,2
+f: C'est/0 ; ton/1 ; tour/2
+d: Du/1 ; bist dran/0,2
+n: Gamers say it constantly: 輪到你 leon4 dou3 nei5 / 轮到你 lún dào nǐ, "the turn reaches you".
+nt: 轮 "turn" and 到 au33 "reach" are in Stephen Li's dictionary separately; the phrase is not confirmed.
+
+@ Arabic Game Chat | I just learned this.
+g: I / just / learned / this
+y: 我/ngo5/0 ; 啱啱/ngaam1 ngaam1/1 ; 學識/hok6 sik1/2 ; 呢個/ni1 go3/3
+m: 我/wǒ/0 ; 刚刚/gāng gāng/1 ; 学会/xué huì/2 ; 这个/zhè ge/3
+t: 我/ŋɔi33/0 ; 啱啱/ŋam55 ŋam55/1 ; 学识/hɔk32 sɛt55/2 ; 该个/kɔi21 gɔi33/3
+s: Acabo de/1 ; aprender/2 ; esto/3
+f: Je viens/0,1 ; d'apprendre/2 ; ça/3
+d: Ich habe/0 ; das/3 ; gerade/1 ; gelernt/2
+n: The learner, after using a new slang word: "I just learned this, man!" 學識 "learn-and-know" means you've got it now.
+nt: 啱啱 ŋam55 ŋam55 "just now", 学 hɔk32 and 识 sɛt55 are in Stephen Li's dictionary.
+
+@ Arabic Game Chat | I've lived in Dubai for seven years.
+g: I / live in Dubai / seven years / already
+y: 我/ngo5/0 ; 住喺杜拜/zyu6 hai2 dou6 baai3/1 ; 七年/cat1 nin4/2 ; 喇/laa3/3
+m: 我/wǒ/0 ; 住在迪拜/zhù zài dí bài/1 ; 七年/qī nián/2 ; 了/le/3
+t: 我/ŋɔi33/0 ; 住在迪拜/dzi32 dɔi32 di22 bai33/1? ; 七年/tit55 nein22/2 ; 啦/la33/3
+s: Vivo/0,1 ; en Dubái/1 ; desde hace siete años/2,3
+f: J'habite/0,1 ; à Dubaï/1 ; depuis sept ans/2,3
+d: Ich wohne/0,1 ; seit sieben Jahren/2,3 ; in Dubai/1
+n: The learner lives in Dubai, which is how she picked up Gulf Arabic. Chinese ends with 喇 / 了 to mean "and still counting".
+nt: 住 dzi32, 七 tit55 and 年 nein22 are in Stephen Li's dictionary. 迪拜 "Dubai" is not confirmed.
+
+@ Arabic Game Chat | How many years have you been learning Arabic?
+g: you / have learned Arabic / how many years?
+y: 你/nei5/0 ; 學咗阿拉伯文/hok6 zo2 aa3 laai1 baak3 man2/1 ; 幾多年?/gei2 do1 nin4/2
+m: 你/nǐ/0 ; 学阿拉伯语/xué ā lā bó yǔ/1 ; 几年了?/jǐ nián le/2
+t: 你/ni33/0 ; 学咗阿拉伯文/hɔk32 dɔ55 a33 lai33 bak55 mun22/1? ; 几多年?/gi55 ɔ33 nein22/2
+s: ¿Cuántos años/2 ; llevas/0 ; aprendiendo árabe?/1
+f: Ça fait combien d'années/2 ; que tu/0 ; apprends l'arabe ?/1
+d: Wie viele Jahre/2 ; lernst du/0 ; schon Arabisch?/1
+n: The gamer's question; her answer: "Two." "Only two years?!"
+nt: 学 hɔk32, 几多 gi55 ɔ33 and 年 nein22 are in Stephen Li's dictionary. 咗 and 阿拉伯 are not confirmed.
+
+@ Arabic Game Chat | Arabic is really hard.
+g: Arabic / really / is hard
+y: 阿拉伯文/aa3 laai1 baak3 man2/0 ; 真係/zan1 hai6/1 ; 好難/hou2 naan4/2
+m: 阿拉伯语/ā lā bó yǔ/0 ; 真的/zhēn de/1 ; 很难/hěn nán/2
+t: 阿拉伯文/a33 lai33 bak55 mun22/0? ; 真系/dzin33 hai32/1 ; 好难/hɔu55 nan22/2
+s: El árabe/0 ; es/2 ; muy difícil/1,2
+f: L'arabe/0 ; c'est vraiment/1 ; dur/2
+d: Arabisch/0 ; ist wirklich/1 ; schwer/2
+n: "Wallah, it's very hard": she agrees with him that Arabic is tough.
+nt: 真系 dzin33 hai32 and 难 nan22 "difficult" are in Stephen Li's dictionary.
+
+@ Arabic Game Chat | I think you're really smart.
+g: I think / you / are really / smart
+y: 我覺得/ngo5 gok3 dak1/0 ; 你/nei5/1 ; 好/hou2/2 ; 聰明/cung1 ming4/3
+m: 我觉得/wǒ jué de/0 ; 你/nǐ/1 ; 很/hěn/2 ; 聪明/cōng ming/3
+t: 我觉得/ŋɔi33 gɔk33 ak55/0 ; 你/ni33/1 ; 好/hɔu55/2 ; 聪明/təŋ33 mein22/3
+s: Creo que/0 ; eres/1 ; muy/2 ; inteligente/3
+f: Je trouve que/0 ; tu es/1 ; très/2 ; intelligent/3
+d: Ich finde/0 ; du bist/1 ; richtig/2 ; klug/3
+n: The gamer's compliment at the end of the reel. She jokes back: "I swear I'm very smart."
+nt: 聪明 təŋ33 mein22 "clever" is in Stephen Li's dictionary; 觉得 gɔk33 ak55 matches an earlier card.
