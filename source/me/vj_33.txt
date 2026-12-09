@@ -1,0 +1,18 @@
+= 1222 Can I eat here?
+vi: Em/0 ; muốn ăn ở đây/1 ; được không?/2
+ja: ここで{koko de}/1 ; 食べてもいいですか？{tabete mo ii desu ka}/0,1,2
+= 1223 I like sitting here.
+vi: Em/0 ; thích/1 ; ngồi ở đây/2
+ja: ここに座るのが{koko ni suwaru no ga}/2 ; 好きです{suki desu}/0,1
+= 1224 What's this one here?
+vi: Còn cái này/0 ; là gì?/1
+ja: これは{kore wa}/0 ; 何ですか？{nan desu ka}/1
+= 1225 Try it first to see if it's salty.
+vi: Anh thử đi/0 ; coi/1 ; có mặn không/2
+ja: まず味見して{mazu ajimi shite}/0 ; しょっぱいか{shoppai ka}/2 ; 見てみて{mite mite}/1
+= 1226 It's not salty.
+vi: Không/0 ; mặn/1
+ja: しょっぱく{shoppaku}/1 ; ないです{nai desu}/0
+= 1227 Was it fifty-eight or fifty-five?
+vi: Năm mươi tám/0 ; hay/1 ; năm mươi lăm?/2
+ja: 58{gojūhachi}/0 ; それとも{soretomo}/1 ; 55？{gojūgo}/2

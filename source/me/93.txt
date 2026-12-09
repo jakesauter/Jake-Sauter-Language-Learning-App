@@ -1,0 +1,54 @@
+= 1222 Can I eat here?
+pt: Posso/0,2 ; comer aqui?/1
+fa: می‌تونم اینجا غذا بخورم؟{mitunam injā qazā bokhoram?}/0,1,2
+fw: می‌تونم اینجا غذا بخورم؟ || mitunam injā qazā bokhoram?
+la: فيني آكل هون؟{fīni ākol hōn?}/0,1,2
+eg: ممكن آكل هنا؟ || mumkin ākul hina?
+ms: هل يمكنني أن آكل هنا؟ || hal yumkinunī an ākula hunā?
+he: אפשר לאכול פה?{efshar le'ekhol po?}/0,1,2
+tr: Burada/1 ; yiyebilir miyim?/0,2
+= 1223 I like sitting here.
+pt: Eu gosto/0,1 ; de sentar aqui/2
+fa: دوست دارم اینجا بشینم.{dust dāram injā beshinam.}/0,1,2
+fw: دوست دارم اینجا بشینم. || dust dāram injā beshinam.
+la: بحبّ إقعد هون.{bḥebb oʔ'od hōn.}/0,1,2
+eg: بحب أقعد هنا. || baḥebb aʔ'od hina.
+ms: أحب الجلوس هنا. || uḥibbu al-julūsa hunā.
+he: אני אוהב לשבת פה.{ani ohev lashevet po.}/0,1,2
+tr: Burada oturmayı/2 ; seviyorum/0,1
+= 1224 What's this one here?
+pt: E isto aqui/0 ; o que é?/1
+fa: این یکی چیه؟{in yeki chiye?}/0,1
+fw: این یکی چیه؟ || in yeki chiye?
+la: وهيدا شو؟{w-hayda shu?}/0,1
+eg: وده إيه؟ || w-da ēh?
+ms: ما هذا هنا؟ || mā hādhā hunā?
+he: ומה זה פה?{u'ma ze po?}/0,1
+tr: Peki bu/0 ; ne?/1
+= 1225 Try it first to see if it's salty.
+pt: Prova primeiro/0 ; pra ver/1 ; se está salgado/2
+fa: اول بچش ببین شوره یا نه.{avval becheshesh bebin shure yā na.}/0,1,2
+fw: اول بچش ببین شوره یا نه. || avval becheshesh bebin shure yā na.
+la: دوقها أوّل تشوف إذا مالحة.{dūʔa awwal tshūf iza mālḥa.}/0,1,2
+eg: دوقها الأول وشوف مالحة ولا لأ. || dūʔha l-awwil w-shūf malḥa walla laʔ.
+ms: تذوقه أولًا لترى إن كان مالحًا. || tadhawwaqhu awwalan litarā in kāna māliḥan.
+he: תטעם קודם לראות אם זה מלוח.{tit'am kodem lir'ot im ze maluach.}/0,1,2
+tr: Önce tat/0 ; bak/1 ; tuzlu mu/2
+= 1226 It's not salty.
+pt: Não está/0 ; salgado/1
+fa: شور نیست.{shur nist.}/0,1
+fw: شور نیست. || shur nist.
+la: مش مالحة.{mish mālḥa.}/0,1
+eg: مش مالحة. || mish malḥa.
+ms: ليس مالحًا. || laysa māliḥan.
+he: זה לא מלוח.{ze lo maluach.}/0,1
+tr: Tuzlu/1 ; değil/0
+= 1227 Was it fifty-eight or fifty-five?
+pt: Cinquenta e oito/0 ; ou/1 ; cinquenta e cinco?/2
+fa: پنجاه و هشت بود یا پنجاه و پنج؟{panjāh o hasht bud yā panjāh o panj?}/0,1,2
+fw: پنجاه و هشت بود یا پنجاه و پنج؟ || panjāh o hasht bud yā panjāh o panj?
+la: تمانة وخمسين ولا خمسة وخمسين؟{tmānye w-khamsīn walla khamse w-khamsīn?}/0,1,2
+eg: تمانية وخمسين ولا خمسة وخمسين؟ || tamanya w-khamsīn walla khamsa w-khamsīn?
+ms: ثمانية وخمسون أم خمسة وخمسون؟ || thamāniya wa-khamsūn am khamsa wa-khamsūn?
+he: חמישים ושמונה או חמישים וחמש?{chamishim u'shmone o chamishim ve'chamesh?}/0,1,2
+tr: Elli sekiz/0 ; mi/1 ; elli beş mi?/2

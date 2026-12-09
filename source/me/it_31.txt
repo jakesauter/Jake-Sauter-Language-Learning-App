@@ -1,0 +1,12 @@
+= 1222 Can I eat here?
+it: Posso/0,2 ; mangiare qui?/1
+= 1223 I like sitting here.
+it: Mi piace/0,1 ; sedermi qui/2
+= 1224 What's this one here?
+it: E questo qui/0 ; cos'è?/1
+= 1225 Try it first to see if it's salty.
+it: Assaggia prima/0 ; per vedere/1 ; se è salato/2
+= 1226 It's not salty.
+it: Non è/0 ; salato/1
+= 1227 Was it fifty-eight or fifty-five?
+it: Cinquantotto/0 ; o/1 ; cinquantacinque?/2

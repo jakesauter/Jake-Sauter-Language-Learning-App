@@ -1,0 +1,65 @@
+@ Auntie's Noodle Stall | Can I eat here?
+g: I / eat here / is that OK?
+y: 我/ngo5/0 ; 喺度食/hai2 dou6 sik6/1 ; 得唔得?/dak1 m4 dak1/2
+m: 我/wǒ/0 ; 在这里吃/zài zhè lǐ chī/1 ; 可以吗?/kě yǐ ma/2
+t: 我/ŋɔi33/0 ; 在该埞吃/dɔi32 kɔi21 tiaŋ215 hiak33/1 ; 得唔得?/ak33 m22 ak33/2
+s: ¿Puedo/0,2 ; comer aquí?/1
+f: Je peux/0,2 ; manger ici ?/1
+d: Kann ich/0,2 ; hier essen?/1
+n: From a reel at a bún bò Huế stall in Vietnam, where a learner orders in Vietnamese: "Em muốn ăn ở đây được không?" Vietnamese, Cantonese and Taishanese all put "OK?" at the end.
+nt: 该埞 kɔi21 tiaŋ215 "here" is in Stephen Li's dictionary; 吃 hiak33 and 得唔得 match earlier cards.
+
+@ Auntie's Noodle Stall | I like sitting here.
+g: I / like / sitting here
+y: 我/ngo5/0 ; 鍾意/zung1 ji3/1 ; 坐喺度/co5 hai2 dou6/2
+m: 我/wǒ/0 ; 喜欢/xǐ huan/1 ; 坐这里/zuò zhè lǐ/2
+t: 我/ŋɔi33/0 ; 钟意/dzəŋ33 yi33/1 ; 坐该埞/tɔ33 kɔi21 tiaŋ215/2
+s: Me gusta/0,1 ; sentarme aquí/2
+f: J'aime/0,1 ; m'asseoir ici/2
+d: Ich sitze/0,2 ; gern/1 ; hier/2
+n: "Em thích ngồi ở đây": he picks the little table by the cooking station.
+nt: 钟意 dzəŋ33 yi33 "like", 坐 tɔ33 "sit" and 该埞 kɔi21 tiaŋ215 "here" are all in Stephen Li's dictionary.
+
+@ Auntie's Noodle Stall | What's this one here?
+g: this one here / is what?
+y: 呢個/ni1 go3/0 ; 係乜嘢?/hai6 mat1 je5/1
+m: 这个/zhè ge/0 ; 是什么?/shì shén me/1
+t: 该个/kɔi21 gɔi33/0 ; 系乜嘢?/hai32 mɔt55 yia33/1
+s: ¿Y esto/0 ; qué es?/1
+f: Et ça/0 ; c'est quoi ?/1
+d: Was ist/1 ; das hier?/0
+n: Pointing at a sauce on the table: "Nhưng mà cái này, cái này ở đây?"
+nt: 该个 kɔi21 gɔi33, 系 hai32 and 乜嘢 mɔt55 yia33 match earlier cards.
+
+@ Auntie's Noodle Stall | Try it first to see if it's salty.
+g: try it first / see / if it's salty or not
+y: 試下先/si3 haa5 sin1/0 ; 睇下/tai2 haa5/1 ; 鹹唔鹹/haam4 m4 haam4/2
+m: 先尝一下/xiān cháng yí xià/0 ; 看看/kàn kan/1 ; 咸不咸/xián bù xián/2
+t: 试下先/si33 ha21 ɬein33/0 ; 睇下/hai55 ha21/1 ; 咸唔咸/ham22 m22 ham22/2
+s: Pruébalo primero/0 ; para ver/1 ; si está salado/2
+f: Goûte d'abord/0 ; pour voir/1 ; si c'est salé/2
+d: Probier erst/0 ; und schau/1 ; ob es salzig ist/2
+n: The auntie's advice before he dumps in the sauce: "Anh thử đi coi có mặn không..." Chinese asks "salty-not-salty": 咸不咸 xián bù xián.
+nt: 咸 ham22 "salty", 睇 hai55 "see" and 先 ɬein33 are in Stephen Li's dictionary; 试下 si33 ha21 matches earlier cards.
+
+@ Auntie's Noodle Stall | It's not salty.
+g: not / salty
+y: 唔/m4/0 ; 鹹/haam4/1
+m: 不/bù/0 ; 咸/xián/1
+t: 唔/m22/0 ; 咸/ham22/1
+s: No está/0 ; salado/1
+f: C'est pas/0 ; salé/1
+d: Nicht/0 ; salzig/1
+n: His verdict after tasting: "Không mặn."
+nt: 咸 ham22 "salty" is in Stephen Li's dictionary.
+
+@ Auntie's Noodle Stall | Was it fifty-eight or fifty-five?
+g: fifty-eight / or / fifty-five?
+y: 五十八/ng5 sap6 baat3/0 ; 定係/ding6 hai6/1 ; 五十五?/ng5 sap6 ng5/2
+m: 五十八/wǔ shí bā/0 ; 还是/hái shi/1 ; 五十五?/wǔ shí wǔ/2
+t: 五十八/m55 sip32 bat33/0 ; 定系/ein32 hai32/1 ; 五十五?/m55 sip32 m55/2
+s: ¿Cincuenta y ocho/0 ; o/1 ; cincuenta y cinco?/2
+f: Cinquante-huit/0 ; ou/1 ; cinquante-cinq ?/2
+d: Achtundfünfzig/0 ; oder/1 ; fünfundfünfzig?/2
+n: Paying by QR code, he mixes up the price (58,000 or 55,000 dong) and apologizes: "Xin lỗi, xin lỗi!"
+nt: 五 m55, 十 sip32, 八 bat33 and 定系 ein32 hai32 "or" are in Stephen Li's dictionary.

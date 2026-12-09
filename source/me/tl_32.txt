@@ -1,0 +1,12 @@
+= 1222 Can I eat here?
+tl: Puwede/2 ; ba akong/0 ; kumain dito?/1
+= 1223 I like sitting here.
+tl: Gusto ko/0,1 ; umupo dito/2
+= 1224 What's this one here?
+tl: Ano/1 ; ito?/0
+= 1225 Try it first to see if it's salty.
+tl: Tikman mo muna/0 ; para makita/1 ; kung maalat/2
+= 1226 It's not salty.
+tl: Hindi/0 ; maalat/1
+= 1227 Was it fifty-eight or fifty-five?
+tl: Fifty-eight/0 ; ba o/1 ; fifty-five?/2
