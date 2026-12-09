@@ -1,0 +1,54 @@
+= 1174 Why did you marry a Peruvian?
+pt: Por que/0 ; você se casou/1,2 ; com uma peruana?/3
+fa: چرا با یه زن پرویی ازدواج کردی؟{cherā bā ye zan-e peruyi ezdevāj kardi?}/0,1,2,3
+fw: چرا با یه زن پرویی ازدواج کردی؟ || cherā bā ye zan-e peruyi ezdevāj kardi?
+la: ليش تجوّزت وحدة من البيرو؟{lēsh tjawwazt waḥde min el-Bīru?}/0,1,2,3
+eg: إتجوزت واحدة من بيرو ليه؟ || itgawwizt waḥda min Biru lēh?
+ms: لماذا تزوجت امرأة من البيرو؟ || limādhā tazawwajta imra'atan min al-Bīrū?
+he: למה התחתנת עם פרואנית?{lama hitchatanta im peru'anit?}/0,1,2,3
+tr: Neden/0 ; Perulu biriyle/3 ; evlendin?/1,2
+= 1175 I like to suffer!
+pt: Eu gosto/0,1 ; de sofrer!/2
+fa: من عاشق زجر کشیدنم!{man āsheq-e zajr keshidanam!}/0,1,2
+fw: من عاشق زجر کشیدنم! || man āsheq-e zajr keshidanam!
+la: أنا بحبّ العذاب!{ana bḥebb el-'azāb!}/0,1,2
+eg: أنا بحب العذاب! || ana baḥebb el-'azāb!
+ms: أنا أحب المعاناة! || anā uḥibbu al-mu'ānāh!
+he: אני אוהב לסבול!{ani ohev lisbol!}/0,1,2
+tr: Acı çekmeyi/2 ; seviyorum!/0,1
+= 1176 I love her so much.
+pt: Eu a amo/0,1,2 ; muito./3
+fa: من خیلی دوستش دارم.{man kheyli dustesh dāram.}/0,1,2,3
+fw: من خیلی دوستش دارم. || man kheyli dustesh dāram.
+la: بحبّها كتير.{bḥebba ktīr.}/0,1,2,3
+eg: بحبها قوي. || baḥebbaha awi.
+ms: أحبها كثيرًا. || uḥibbuhā kathīran.
+he: אני אוהב אותה כל כך.{ani ohev ota kol kakh.}/0,1,2,3
+tr: Onu/2 ; çok/3 ; seviyorum./0,1
+= 1177 I fell in love with her country and her culture.
+pt: Eu me apaixonei/0,1 ; pelo país dela/2 ; e/3 ; pela cultura dela./4
+fa: من عاشق کشورش و فرهنگش شدم.{man āsheq-e keshvarash va farhangash shodam.}/0,1,2,3,4
+fw: من عاشق کشورش و فرهنگش شدم. || man āsheq-e keshvarash va farhangash shodam.
+la: حبّيت بلدها و ثقافتها.{ḥabbēt baladha w-thaʔāfeta.}/0,1,2,3,4
+eg: حبيت بلدها وثقافتها. || ḥabbēt baladha w-saʔafetha.
+ms: وقعت في حب بلدها وثقافتها. || waqa'tu fī ḥubbi baladihā wa-thaqāfatihā.
+he: התאהבתי בארץ שלה ו בתרבות שלה.{hit'ahavti ba'arets shela uvatarbut shela.}/0,1,2,3,4
+tr: Onun ülkesine/2 ; ve/3 ; kültürüne/4 ; aşık oldum./0,1
+= 1178 She's the love of my life.
+pt: Ela/0 ; é/1 ; o amor da minha vida./2
+fa: اون عشق زندگیمه.{un eshq-e zendegime.}/0,1,2
+fw: اون عشق زندگیمه. || un eshq-e zendegime.
+la: هيّي حبّ حياتي.{hiyye ḥobb ḥayāti.}/0,1,2
+eg: هي حب حياتي. || hiya ḥobb ḥayāti.
+ms: إنها حب حياتي. || innahā ḥubbu ḥayātī.
+he: היא אהבת חיי.{hi ahavat chayay.}/0,1,2
+tr: O/0 ; hayatımın aşkı./1,2
+= 1179 I'm not afraid of anything!
+pt: Eu não tenho medo/0,2 ; de nada!/1
+fa: من از هیچی نمی‌ترسم!{man az hichi nemitarsam!}/0,1,2
+fw: من از هیچی نمی‌ترسم! || man az hichi nemitarsam!
+la: أنا ما بخاف من شي!{ana ma bkhāf min shi!}/0,1,2
+eg: أنا مش خايف من حاجة! || ana mish khāyef min ḥāga!
+ms: أنا لا أخاف من شيء! || anā lā akhāfu min shay'!
+he: אני לא מפחד משום דבר!{ani lo mefached mishum davar!}/0,1,2
+tr: Hiçbir şeyden/1 ; korkmam!/0,2

@@ -1,0 +1,18 @@
+= 1174 Why did you marry a Peruvian?
+vi: Sao/0 ; anh/1 ; lấy/2 ; vợ người Peru?/3
+ja: どうして{dōshite}/0 ; ペルー人と{perūjin to}/3 ; 結婚したんですか？{kekkon shita n desu ka}/1,2
+= 1175 I like to suffer!
+vi: Tôi/0 ; thích/1 ; chịu khổ!/2
+ja: 苦しむのが{kurushimu no ga}/2 ; 好きなんです！{suki na n desu}/0,1
+= 1176 I love her so much.
+vi: Tôi/0 ; yêu/1 ; cô ấy/2 ; rất nhiều/3
+ja: 彼女を{kanojo o}/2 ; すごく{sugoku}/3 ; 愛しています{aishite imasu}/0,1
+= 1177 I fell in love with her country and her culture.
+vi: Tôi/0 ; đã yêu/1 ; đất nước của cô ấy/2 ; và/3 ; văn hóa/4
+ja: 彼女の国と{kanojo no kuni to}/2,3 ; 文化に{bunka ni}/4 ; 惚れました{horemashita}/0,1
+= 1178 She's the love of my life.
+vi: Cô ấy/0 ; là/1 ; tình yêu của đời tôi/2
+ja: 彼女は{kanojo wa}/0 ; 人生の愛です{jinsei no ai desu}/1,2
+= 1179 I'm not afraid of anything!
+vi: Tôi/0 ; không sợ/2 ; gì cả!/1
+ja: 何も{nani mo}/1 ; 怖くありません！{kowaku arimasen}/0,2

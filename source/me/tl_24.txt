@@ -1,0 +1,12 @@
+= 1174 Why did you marry a Peruvian?
+tl: Bakit/0 ; ka/1 ; nagpakasal/2 ; sa Peruana?/3
+= 1175 I like to suffer!
+tl: Gusto/1 ; kong/0 ; magdusa!/2
+= 1176 I love her so much.
+tl: Mahal na mahal/1,3 ; ko/0 ; siya/2
+= 1177 I fell in love with her country and her culture.
+tl: Na-in love ako/0,1 ; sa bansa niya/2 ; at/3 ; sa kultura niya/4
+= 1178 She's the love of my life.
+tl: Siya/0 ; ang/1 ; mahal ng buhay ko/2
+= 1179 I'm not afraid of anything!
+tl: Wala/1 ; akong/0 ; kinatatakutan!/2

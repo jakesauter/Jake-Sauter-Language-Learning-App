@@ -1,0 +1,65 @@
+@ Married a Peruvian | Why did you marry a Peruvian?
+g: why / you / married / a Peruvian wife
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 娶/ceoi2/2 ; 秘魯老婆?/bei3 lou5 lou5 po4/3
+m: 为什么/wèi shén me/0 ; 你/nǐ/1 ; 娶/qǔ/2 ; 秘鲁老婆?/bì lǔ lǎo po/3
+t: 为乜/vi32 mɔt55/0 ; 你/ni33/1 ; 娶/tui55/2 ; 秘鲁老婆?/bi33 lu21 lɔu55 pɔ21/3?
+s: ¿Por qué/0 ; te casaste/1,2 ; con una peruana?/3
+f: Pourquoi/0 ; tu as épousé/1,2 ; une Péruvienne ?/3
+d: Warum/0 ; hast du/1 ; eine Peruanerin/3 ; geheiratet?/2
+n: From a reel where a Japanese fan with a Peruvian wife is interviewed before a Peru vs Japan match: "¿Por qué se casó con una peruana?" Chinese says "take a wife": 娶老婆 qǔ lǎo po.
+nt: 为乜 vi32 mɔt55 "why" and 娶老婆 tui55 lɔu55 pɔ21 "take a wife" are in Stephen Li's dictionary. 秘鲁 "Peru" is not confirmed.
+
+@ Married a Peruvian | I like to suffer!
+g: I / like / to suffer
+y: 我/ngo5/0 ; 鍾意/zung1 ji3/1 ; 受苦!/sau6 fu2/2
+m: 我/wǒ/0 ; 喜欢/xǐ huan/1 ; 受苦!/shòu kǔ/2
+t: 我/ŋɔi33/0 ; 钟意/dzəŋ33 yi33/1 ; 捱苦!/ŋai22 fu55/2?
+s: ¡Me gusta/0,1 ; sufrir!/2
+f: J'aime/0,1 ; souffrir !/2
+d: Ich/0 ; leide/2 ; gern!/1
+n: The punchline of the reel: asked why he married a Peruvian, his answer (per the caption) was "me gusta sufrir".
+nt: 钟意 dzəŋ33 yi33 "like" and 捱 ŋai22 "to suffer, endure" are in Stephen Li's dictionary. 苦 fu55 is not confirmed.
+
+@ Married a Peruvian | I love her so much.
+g: I / love / her / so much
+y: 我/ngo5/0 ; 好/hou2/3 ; 愛/oi3/1 ; 佢/keoi5/2
+m: 我/wǒ/0 ; 很/hěn/3 ; 爱/ài/1 ; 她/tā/2
+t: 我/ŋɔi33/0 ; 好/hɔu55/3 ; 爱/ɔi33/1? ; 佢/kui33/2
+s: La amo/0,1,2 ; muchísimo./3
+f: Je l'aime/0,1,2 ; tellement./3
+d: Ich liebe/0,1 ; sie/2 ; so sehr./3
+n: Quickly backpedaling in the reel: "Es que yo la amo muchísimo."
+nt: 佢 kui33 and 好 hɔu55 are in Stephen Li's dictionary. 爱 ɔi33 is not confirmed.
+
+@ Married a Peruvian | I fell in love with her country and her culture.
+g: I / fell in love with / her country / and / culture
+y: 我/ngo5/0 ; 愛上咗/oi3 soeng5 zo2/1 ; 佢嘅國家/keoi5 ge3 gwok3 gaa1/2 ; 同/tung4/3 ; 文化/man4 faa3/4
+m: 我/wǒ/0 ; 爱上了/ài shang le/1 ; 她的国家/tā de guó jiā/2 ; 和/hé/3 ; 文化/wén huà/4
+t: 我/ŋɔi33/0 ; 好钟意/hɔu55 dzəŋ33 yi33/1 ; 佢个国家/kui33 gɔi33 gɔk55 ga33/2 ; 同/həŋ22/3? ; 文化/mun22 fa33/4
+s: Me enamoré/0,1 ; de su país/2 ; y/3 ; de su cultura./4
+f: Je suis tombé amoureux/0,1 ; de son pays/2 ; et/3 ; de sa culture./4
+d: Ich habe mich/0 ; in ihr Land/2 ; und/3 ; ihre Kultur/4 ; verliebt./1
+n: From the reel: "Me enamoré de su país, su cultura y todo eso." 爱上 ài shang means "come to love".
+nt: 钟意 dzəŋ33 yi33 means "to like, to fall in love" in Stephen Li's dictionary, as do 国家 gɔk55 ga33 "country" and 文化 mun22 fa33 "culture". 同 həŋ22 "and" is not confirmed.
+
+@ Married a Peruvian | She's the love of my life.
+g: she / is / the love of my life
+y: 佢/keoi5/0 ; 係/hai6/1 ; 我一生嘅最愛/ngo5 jat1 sang1 ge3 zeoi3 oi3/2
+m: 她/tā/0 ; 是/shì/1 ; 我一生的最爱/wǒ yì shēng de zuì ài/2
+t: 佢/kui33/0 ; 系/hai32/1 ; 我一生个最爱/ŋɔi33 yit55 saŋ33 gɔi33 dui33 ɔi33/2?
+s: Es/0,1 ; el amor de mi vida./2
+f: C'est/0,1 ; l'amour de ma vie./2
+d: Sie/0 ; ist/1 ; die Liebe meines Lebens./2
+n: Chinese says "my whole life's most-loved": 一生的最爱 yì shēng de zuì ài.
+nt: 一生 yit55 saŋ33 "one's whole life" and 最 dui33 "most" are in Stephen Li's dictionary. 爱 ɔi33 is not confirmed.
+
+@ Married a Peruvian | I'm not afraid of anything!
+g: I / anything / am not afraid of
+y: 我/ngo5/0 ; 乜都/mat1 dou1/1 ; 唔怕!/m4 paa3/2
+m: 我/wǒ/0 ; 什么都/shén me dōu/1 ; 不怕!/bú pà/2
+t: 我/ŋɔi33/0 ; 乜都/mɔt55 u33/1? ; 唔怕!/m22 pa33/2
+s: ¡No le tengo miedo/0,2 ; a nada!/1
+f: Je n'ai peur/0,2 ; de rien !/1
+d: Ich habe/0 ; vor nichts/1 ; Angst!/2
+n: The reel's caption: "¡No le tengo miedo a nada!" Chinese puts "anything" before the verb: 什么都不怕 "what-ever all not fear".
+nt: 怕 pa33 "to fear" and 乜 mɔt55 "what" are in Stephen Li's dictionary. 乜都 "anything at all" as a phrase is not confirmed.

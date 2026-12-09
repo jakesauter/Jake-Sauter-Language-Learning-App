@@ -1,0 +1,12 @@
+= 1174 Why did you marry a Peruvian?
+it: Perché/0 ; hai sposato/1,2 ; una peruviana?/3
+= 1175 I like to suffer!
+it: Mi piace/0,1 ; soffrire!/2
+= 1176 I love her so much.
+it: La amo/0,1,2 ; tantissimo/3
+= 1177 I fell in love with her country and her culture.
+it: Mi sono innamorato/0,1 ; del suo paese/2 ; e/3 ; della sua cultura/4
+= 1178 She's the love of my life.
+it: È/0,1 ; l'amore della mia vita/2
+= 1179 I'm not afraid of anything!
+it: Non ho paura/0,2 ; di niente!/1
