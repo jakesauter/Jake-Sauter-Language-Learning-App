@@ -1,0 +1,6 @@
+= 1201 Thank you, my friend!
+vi: Cảm ơn/0 ; bạn nhé!/1
+ja: ありがとう{arigatō}/0 ; 友よ！{tomo yo}/1
+= 1202 Welcome!
+vi: Chào mừng!/0
+ja: ようこそ！{yōkoso}/0

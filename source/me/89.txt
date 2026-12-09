@@ -1,0 +1,18 @@
+= 1201 Thank you, my friend!
+pt: Obrigado/0 ; meu amigo!/1
+fa: مرسی رفیق!{mersi rafiq!}/0,1
+fw: مرسی رفیق! || mersi rafiq!
+la: شكرًا يا صاحبي!{shukran ya ṣāḥbi!}/0,1
+eg: شكرًا يا صاحبي! || shukran ya ṣaḥbi!
+ms: شكرًا يا صديقي! || shukran yā ṣadīqī!
+he: תודה, חבר!{toda, chaver!}/0,1
+tr: Sağ ol/0 ; dostum!/1
+= 1202 Welcome!
+pt: Bem-vindo!/0
+fa: خوش اومدی!{khosh umadi!}/0
+fw: خوش اومدی! || khosh umadi!
+la: أهلا وسهلا!{ahla w-sahla!}/0
+eg: أهلًا وسهلًا! || ahlan wa sahlan!
+ms: مرحبًا بك! || marḥaban bik!
+he: ברוך הבא!{barukh haba!}/0
+tr: Hoş geldin!/0

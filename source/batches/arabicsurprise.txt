@@ -1,0 +1,21 @@
+@ Arabic Surprise | Thank you, my friend!
+g: thank you / my friend
+y: 多謝你/do1 ze6 nei5/0 ; 老友!/lou5 jau2/1
+m: 谢谢你/xiè xie nǐ/0 ; 朋友!/péng you/1
+t: 多谢你/ɔ33 dɛ32 ni33/0? ; 老友!/lɔu55 yiu33/1?
+s: ¡Gracias/0 ; amigo!/1
+f: Merci/0 ; mon ami !/1
+d: Danke/0 ; mein Freund!/1
+n: From a reel where a learner speaks Arabic to a surprised local: "shukran ya ṣadīqi". Cantonese 老友 lou5 jau2 is a warm "old pal".
+nt: Not confirmed in Stephen Li's dictionary; 你 ni33 matches earlier cards.
+
+@ Arabic Surprise | Welcome!
+g: welcome
+y: 歡迎!/fun1 jing4/0
+m: 欢迎!/huān yíng/0
+t: 欢迎!/fɔn33 yeŋ22/0?
+s: ¡Bienvenido!/0
+f: Bienvenue !/0
+d: Willkommen!/0
+n: The greeting "marḥaba" / "ahlan" for a guest, not the reply to "thank you". Chinese 歡迎 fun1 jing4 / 欢迎 huān yíng.
+nt: 欢迎 is not confirmed in Stephen Li's dictionary.

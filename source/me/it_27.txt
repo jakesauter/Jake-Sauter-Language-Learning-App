@@ -1,0 +1,4 @@
+= 1201 Thank you, my friend!
+it: Grazie/0 ; amico mio!/1
+= 1202 Welcome!
+it: Benvenuto!/0

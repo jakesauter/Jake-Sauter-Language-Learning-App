@@ -1,0 +1,4 @@
+= 1201 Thank you, my friend!
+tl: Salamat/0 ; pare!/1
+= 1202 Welcome!
+tl: Maligayang pagdating!/0
