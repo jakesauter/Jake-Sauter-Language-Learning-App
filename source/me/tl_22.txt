@@ -1,0 +1,10 @@
+= 1156 I learned Spanish in South America.
+tl: Natuto/0,2 ; ako ng Espanyol/3 ; sa Timog Amerika/1
+= 1157 Is my Spanish good?
+tl: Maayos ba/1 ; ang Espanyol ko?/0
+= 1158 Yes, but I'm not from Spain.
+tl: Oo/0 ; pero/1 ; hindi ako/2 ; taga-Espanya/3
+= 1159 Your Spanish and English are both amazing.
+tl: Ang galing/4 ; ng Espanyol/0 ; at/1 ; Ingles mo/2 ; pareho/3
+= 1160 Can we pay half and half?
+tl: Puwede ba/3 ; kaming/0 ; magbayad/2 ; nang hati?/1

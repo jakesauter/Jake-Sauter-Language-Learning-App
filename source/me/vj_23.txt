@@ -1,0 +1,15 @@
+= 1156 I learned Spanish in South America.
+vi: Tôi/0 ; học/2 ; tiếng Tây Ban Nha/3 ; ở Nam Mỹ/1
+ja: 私は{watashi wa}/0 ; 南米で{nanbei de}/1 ; スペイン語を{supeingo o}/3 ; 勉強しました{benkyō shimashita}/2
+= 1157 Is my Spanish good?
+vi: Tiếng Tây Ban Nha của tôi/0 ; có ổn không?/1
+ja: 私のスペイン語{watashi no supeingo}/0 ; 大丈夫ですか？{daijōbu desu ka}/1
+= 1158 Yes, but I'm not from Spain.
+vi: Vâng/0 ; nhưng/1 ; tôi không phải/2 ; người Tây Ban Nha/3
+ja: はい{hai}/0 ; でも{demo}/1 ; スペイン人じゃ{supeinjin ja}/3 ; ないです{nai desu}/2
+= 1159 Your Spanish and English are both amazing.
+vi: Tiếng Tây Ban Nha/0 ; và/1 ; tiếng Anh của bạn/2 ; đều/3 ; tuyệt vời/4
+ja: スペイン語も{supeingo mo}/0 ; 英語も{eigo mo}/1,2 ; すごいですね{sugoi desu ne}/3,4
+= 1160 Can we pay half and half?
+vi: Chúng tôi/0 ; trả/2 ; mỗi người một nửa/1 ; được không?/3
+ja: 半分ずつ{hanbun zutsu}/1 ; 払っても{harattemo}/0,2 ; いいですか？{ii desu ka}/3

@@ -1,0 +1,54 @@
+@ Steak in Alicante | I learned Spanish in South America.
+g: I / in South America / learned / Spanish
+y: 我/ngo5/0 ; 喺南美/hai2 naam4 mei5/1 ; 學/hok6/2 ; 西班牙文/sai1 baan1 ngaa4 man2/3 ; 嘅/ge3/-
+m: 我/wǒ/0 ; 在南美/zài nán měi/1 ; 学的/xué de/2 ; 西班牙语/xī bān yá yǔ/3
+t: 我/ŋɔi33/0 ; 在南美/dɔi32 nam22 mi33/1? ; 学/hɔk32/2 ; 西班牙文/ɬai33 ban33 ŋa22 mun22/3?
+s: Aprendí/0,2 ; español/3 ; en Sudamérica./1
+f: J'ai appris/0,2 ; l'espagnol/3 ; en Amérique du Sud./1
+d: Ich habe/0 ; Spanisch/3 ; in Südamerika/1 ; gelernt./2
+n: From a reel where a British traveler eats steak at midnight in Alicante, Spain, and chats with the waitress in Spanish: "Estaba aprendiendo en Sudamérica."
+nt: 学 hɔk32 and 西班牙 ɬai33 ban33 ŋa22 "Spain" are in Stephen Li's dictionary. 南美 "South America" and 文 mun22 as "language" here are not confirmed.
+
+@ Steak in Alicante | Is my Spanish good?
+g: my Spanish / is it good?
+y: 我嘅西班牙文/ngo5 ge3 sai1 baan1 ngaa4 man2/0 ; 好唔好呀?/hou2 m4 hou2 aa3/1
+m: 我的西班牙语/wǒ de xī bān yá yǔ/0 ; 好不好?/hǎo bù hǎo/1
+t: 我个西班牙文/ŋɔi33 gɔi33 ɬai33 ban33 ŋa22 mun22/0? ; 好唔好?/hɔu55 m22 hɔu55/1
+s: Mi español/0 ; ¿está bien?/1
+f: Mon espagnol/0 ; il est bien ?/1
+d: Ist mein Spanisch/0 ; gut?/1
+n: Chinese asks yes/no questions by saying "good-not-good": 好不好 hǎo bù hǎo, 好唔好 hou2 m4 hou2.
+nt: 好唔好 hɔu55 m22 hɔu55 is used in Stephen Li's dictionary examples; 我个 ŋɔi33 gɔi33 "my" matches earlier cards.
+
+@ Steak in Alicante | Yes, but I'm not from Spain.
+g: yes / but / I'm not / from Spain
+y: 係/hai6/0 ; 但係/daan6 hai6/1 ; 我唔係/ngo5 m4 hai6/2 ; 西班牙人/sai1 baan1 ngaa4 jan4/3
+m: 是/shì/0 ; 但是/dàn shì/1 ; 我不是/wǒ bú shì/2 ; 西班牙人/xī bān yá rén/3
+t: 系/hai32/0 ; 但系/an32 hai32/1 ; 我唔系/ŋɔi33 m22 hai32/2 ; 西班牙人/ɬai33 ban33 ŋa22 ŋin22/3?
+s: Sí/0 ; pero/1 ; no soy/2 ; de España./3
+f: Oui/0 ; mais/1 ; je ne suis pas/2 ; d'Espagne./3
+d: Ja/0 ; aber/1 ; ich komme nicht/2 ; aus Spanien./3
+n: The waitress's answer in the reel: she's from Ukraine. Chinese says "I'm not a Spain-person": 西班牙人 xī bān yá rén.
+nt: 系 hai32, 但系 an32 hai32 and 西班牙 ɬai33 ban33 ŋa22 are in Stephen Li's dictionary. 人 ŋin22 is not confirmed.
+
+@ Steak in Alicante | Your Spanish and English are both amazing.
+g: your Spanish / and / English / are both / amazing
+y: 你嘅西班牙文/nei5 ge3 sai1 baan1 ngaa4 man2/0 ; 同/tung4/1 ; 英文/jing1 man2/2 ; 都/dou1/3 ; 好犀利/hou2 sai1 lei6/4
+m: 你的西班牙语/nǐ de xī bān yá yǔ/0 ; 和/hé/1 ; 英语/yīng yǔ/2 ; 都/dōu/3 ; 很厉害/hěn lì hai/4
+t: 你个西班牙文/ni33 gɔi33 ɬai33 ban33 ŋa22 mun22/0? ; 同/həŋ22/1? ; 英文/yein33 mun225/2 ; 都/u33/3 ; 好犀利/hɔu55 sai33 li325/4
+s: Tu español/0 ; y/1 ; tu inglés/2 ; son/3 ; increíbles./4
+f: Ton espagnol/0 ; et/1 ; ton anglais/2 ; sont tous les deux/3 ; incroyables./4
+d: Dein Spanisch/0 ; und/1 ; dein Englisch/2 ; sind beide/3 ; unglaublich./4
+n: Cantonese and Taishanese praise with 犀利 "sharp, awesome"; Mandarin uses 厉害 lì hai.
+nt: 英文 yein33 mun225, 都 u33 and 犀利 sai33 li325 are in Stephen Li's dictionary. 同 həŋ22 "and" is not confirmed.
+
+@ Steak in Alicante | Can we pay half and half?
+g: we / half and half / pay / can we?
+y: 我哋/ngo5 dei6/0 ; 一人一半/jat1 jan4 jat1 bun3/1 ; 畀錢/bei2 cin2/2 ; 得唔得?/dak1 m4 dak1/3
+m: 我们/wǒ men/0 ; 一人一半/yì rén yí bàn/1 ; 付钱/fù qián/2 ; 可以吗?/kě yǐ ma/3
+t: 我/ŋɔi21/0 ; 一人一半/yit55 ŋin22 yit55 bɔn21/1? ; 畀钱/i55 tein225/2 ; 可唔可以?/hɔ55 m22 hɔ55 yi21/3
+s: ¿Podemos/0,3 ; pagar/2 ; a medias?/1
+f: On peut/0,3 ; payer/2 ; moitié-moitié ?/1
+d: Können wir/0,3 ; halbe-halbe/1 ; zahlen?/2
+n: Splitting the bill in the reel: "half and half". 一人一半 yì rén yí bàn means "one person, one half".
+nt: 一半 yit55 bɔn21, 畀钱 i55 tein225 and 可唔可以 are in Stephen Li's dictionary. Taishanese 我 ŋɔi21 (low tone) means "we". The phrase 一人一半 is not confirmed.

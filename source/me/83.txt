@@ -1,0 +1,45 @@
+= 1156 I learned Spanish in South America.
+pt: Eu aprendi espanhol na América do Sul./0,2,3,1
+fa: من اسپانیایی رو تو آمریکای جنوبی یاد گرفتم.{man espāniyāyi ro tu āmrikā-ye jonubi yād gereftam.}/0,3,1,2
+fw: من اسپانیایی رو تو آمریکای جنوبی یاد گرفتم. || man espāniyāyi ro tu āmrikā-ye jonubi yād gereftam.
+la: تعلّمت إسباني بأمريكا الجنوبية.{t'allamt isbāni b-amrīka l-janūbiyye.}/0,2,3,1
+eg: اتعلمت إسباني في أمريكا الجنوبية. || it'allimt isbāni fi amrīka l-ganubiyya.
+ms: تعلّمت الإسبانية في أمريكا الجنوبية. || ta'allamtu al-isbāniyya fī amrīkā al-janūbiyya.
+he: למדתי ספרדית בדרום אמריקה.{lamadeti sfaradit bidrom amerika.}/0,2,3,1
+tr: İspanyolcayı Güney Amerika'da öğrendim./3,1,0,2
+= 1157 Is my Spanish good?
+pt: Meu espanhol está bom?/0,1
+fa: اسپانیاییم خوبه؟{espāniyāyim khube?}/0,1
+fw: اسپانیاییم خوبه؟ || espāniyāyim khube?
+la: الإسباني تبعي منيح؟{il-isbāni taba'i mnīḥ?}/0,1
+eg: الإسباني بتاعي كويس؟ || il-isbāni bitā'i kwayyis?
+ms: هل لغتي الإسبانية جيدة؟ || hal lughatī al-isbāniyya jayyida?
+he: הספרדית שלי טובה?{hasfaradit sheli tova?}/0,1
+tr: İspanyolcam iyi mi?/0,1
+= 1158 Yes, but I'm not from Spain.
+pt: Sim, mas eu não sou da Espanha./0,1,2,3
+fa: آره، ولی من اسپانیایی نیستم.{āre, vali man espāniyāyi nistam.}/0,1,2,3
+fw: آره، ولی من اسپانیایی نیستم. || āre, vali man espāniyāyi nistam.
+la: إيه، بس أنا مش من إسبانيا.{ē, bass ana mish min isbānya.}/0,1,2,3
+eg: أيوه، بس أنا مش من إسبانيا. || aywa, bass ana mish min isbanya.
+ms: نعم، لكنني لست من إسبانيا. || na'am, lākinnanī lastu min isbānyā.
+he: כן, אבל אני לא מספרד.{ken, aval ani lo mi-sfarad.}/0,1,2,3
+tr: Evet ama İspanyol değilim./0,1,3,2
+= 1159 Your Spanish and English are both amazing.
+pt: Seu espanhol e seu inglês são incríveis./0,1,2,3,4
+fa: اسپانیایی و انگلیسیت هر دو فوق‌العاده‌ست.{espāniyāyi va engelisit har do fowqol'āde-st.}/0,1,2,3,4
+fw: اسپانیایی و انگلیسیت هر دو فوق‌العاده‌ست. || espāniyāyi va engelisit har do fowqol'āde-st.
+la: الإسباني والإنكليزي تبعك تنيناتهن رهيبين.{il-isbāni wil-inglīzi taba'ak tnēnāthon rahībīn.}/0,1,2,3,4
+eg: الإسباني والإنجليزي بتوعك الاتنين تحفة. || il-isbāni wil-inglīzi bitu'ak il-itnēn tuḥfa.
+ms: إسبانيتك وإنجليزيتك كلتاهما رائعتان. || isbāniyyatuka wa-injlīziyyatuka kiltāhumā rā'i'atān.
+he: הספרדית והאנגלית שלך מדהימות.{hasfaradit veha'anglit shelkha mad'himot.}/0,1,2,4
+tr: İspanyolcan da İngilizcen de harika./0,3,1,2,4
+= 1160 Can we pay half and half?
+pt: Podemos pagar meio a meio?/0,3,2,1
+fa: می‌تونیم نصف‌نصف حساب کنیم؟{mitunim nesf-nesf hesāb konim?}/0,3,1,2
+fw: می‌تونیم نصف‌نصف حساب کنیم؟ || mitunim nesf-nesf hesāb konim?
+la: فينا ندفع نص بنص؟{fīna nidfa' nuṣṣ b-nuṣṣ?}/0,3,2,1
+eg: ممكن ندفع نص بنص؟ || mumkin nidfa' nuṣṣ b-nuṣṣ?
+ms: هل يمكننا أن ندفع مناصفة؟ || hal yumkinunā an nadfa'a munāṣafatan?
+he: אפשר לשלם חצי-חצי?{efshar leshalem chetsi-chetsi?}/0,3,2,1
+tr: Yarı yarıya ödeyebilir miyiz?/1,2,0,3

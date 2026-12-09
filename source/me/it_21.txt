@@ -1,0 +1,10 @@
+= 1156 I learned Spanish in South America.
+it: Ho imparato/0,2 ; lo spagnolo/3 ; in Sudamerica/1
+= 1157 Is my Spanish good?
+it: Il mio spagnolo/0 ; va bene?/1
+= 1158 Yes, but I'm not from Spain.
+it: Sì/0 ; ma/1 ; non sono/2 ; spagnola/3
+= 1159 Your Spanish and English are both amazing.
+it: Il tuo spagnolo/0 ; e/1 ; il tuo inglese/2 ; sono entrambi/3 ; incredibili/4
+= 1160 Can we pay half and half?
+it: Possiamo/0,3 ; pagare/2 ; a metà?/1
