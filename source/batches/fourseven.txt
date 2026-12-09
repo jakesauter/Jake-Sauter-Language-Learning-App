@@ -1,0 +1,54 @@
+@ Four or Seven? | Two yuan a bottle.
+g: two yuan / a bottle
+y: 兩蚊/loeng5 man1/0 ; 一樽/jat1 zeon1/1
+m: 两块钱/liǎng kuài qián/0 ; 一瓶/yì píng/1
+t: 两文/liaŋ55 mun55/0? ; 一樽/yit55 dun21/1
+s: Dos yuanes/0 ; la botella./1
+f: Deux yuans/0 ; la bouteille./1
+d: Zwei Yuan/0 ; die Flasche./1
+n: From a reel at a drink stand in China where the price gets misheard. Mandarin says 块 kuài for yuan; Cantonese says 蚊 man1.
+nt: 一 yit55 and 樽 dun21 "a bottle of" are in Stephen Li's dictionary. 两文 liaŋ55 mun55 is not confirmed.
+
+@ Four or Seven? | Four yuan, right?
+g: four yuan / right?
+y: 四蚊/sei3 man1/0 ; 係咪呀/hai6 mai6 aa3/1
+m: 四块/sì kuài/0 ; 是吧/shì ba/1
+t: 四文/ɬi33 mun55/0? ; 系唔系/hai32 mai32/1
+s: Cuatro yuanes,/0 ; ¿verdad?/1
+f: Quatre yuans,/0 ; c'est ça ?/1
+d: Vier Yuan,/0 ; oder?/1
+n: In Mandarin, 四 sì "four" and 七 qī "seven" are easy to mix up in a noisy shop. Many sellers hold up fingers to be sure.
+nt: 四 ɬi33 and 系唔系 hai32 mai32 are in Stephen Li's dictionary. 文 mun55 "dollar" is not confirmed.
+
+@ Four or Seven? | Seven yuan.
+g: seven yuan
+y: 七蚊/cat1 man1/0
+m: 七块/qī kuài/0
+t: 七文/tit55 mun55/0?
+s: Siete yuanes./0
+f: Sept yuans./0
+d: Sieben Yuan./0
+n: Cantonese 七 cat1 and 四 sei3 sound nothing alike, so this mix-up is a Mandarin thing.
+nt: 七 tit55 is in Stephen Li's dictionary. 文 mun55 "dollar" is not confirmed.
+
+@ Four or Seven? | Is it four or seven?
+g: four / or / seven
+y: 四蚊/sei3 man1/0 ; 定係/ding6 hai6/1 ; 七蚊呀/cat1 man1 aa3/2
+m: 四块/sì kuài/0 ; 还是/hái shi/1 ; 七块/qī kuài/2
+t: 四文/ɬi33 mun55/0? ; 定系/ein32 hai32/1? ; 七文/tit55 mun55/2?
+s: ¿Son cuatro/0 ; o/1 ; siete?/2
+f: C'est quatre/0 ; ou/1 ; sept ?/2
+d: Vier/0 ; oder/1 ; sieben?/2
+n: For "or" in a question, Cantonese uses 定係 ding6 hai6 and Mandarin uses 还是 hái shi.
+nt: 四 ɬi33 and 七 tit55 are in Stephen Li's dictionary. 定系 ein32 hai32 "or" and 文 mun55 are not confirmed.
+
+@ Four or Seven? | I thought it was seven yuan.
+g: I / thought / it was / seven yuan
+y: 我/ngo5/0 ; 以為/ji5 wai4/1 ; 係/hai6/2 ; 七蚊/cat1 man1/3
+m: 我/wǒ/0 ; 以为/yǐ wéi/1 ; 是/shì/2 ; 七块/qī kuài/3
+t: 我/ŋɔi33/0 ; 估/gu55/1 ; 系/hai32/2 ; 七文/tit55 mun55/3?
+s: Pensé/0,1 ; que eran/2 ; siete yuanes./3
+f: Je croyais/0,1 ; que c'était/2 ; sept yuans./3
+d: Ich dachte,/0,1 ; es sind/2 ; sieben Yuan./3
+n: What the customer said after the seller switched to "four" once they heard Mandarin. Original: "我以为是七块" wǒ yǐ wéi shì qī kuài.
+nt: 估 gu55 "to guess, to figure" and 七 tit55 are in Stephen Li's dictionary. 文 mun55 is not confirmed.

@@ -1,0 +1,10 @@
+= 1124 Two yuan a bottle.
+tl: Dalawang yuan/0 ; isang bote/1
+= 1125 Four yuan, right?
+tl: Apat na yuan/0 ; di ba?/1
+= 1126 Seven yuan.
+tl: Pitong yuan/0
+= 1127 Is it four or seven?
+tl: Apat/0 ; o/1 ; pito?/2
+= 1128 I thought it was seven yuan.
+tl: Akala ko/0,1 ; pitong yuan/3 ; ito/2

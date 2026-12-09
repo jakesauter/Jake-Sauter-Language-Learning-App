@@ -1,0 +1,45 @@
+= 1124 Two yuan a bottle.
+pt: Dois iuanes a garrafa./0,1
+fa: بطری‌ای دو یوان.{botri-i do yuān.}/1,0
+fw: بطری‌ای دو یوان. || botri-i do yuān.
+la: القنينة بيوانين.{il-'innīne b-yuānēn.}/1,0
+eg: الإزازة باتنين يوان. || il-izāza b-itnēn yuān.
+ms: الزجاجة بيوانين. || az-zujāja bi-yuānayn.
+he: שני יואן לבקבוק.{shnei yuan la-bakbuk.}/0,1
+tr: Şişesi iki yuan./1,0
+= 1125 Four yuan, right?
+pt: Quatro iuanes, né?/0,1
+fa: چهار یوان، درسته؟{chahār yuān, doroste?}/0,1
+fw: چهار یوان، درسته؟ || chahār yuān, doroste?
+la: أربع يوان، صح؟{arba' yuān, ṣaḥḥ?}/0,1
+eg: أربعة يوان، صح؟ || arba'a yuān, ṣaḥḥ?
+ms: أربعة يوانات، صحيح؟ || arba'at yuānāt, ṣaḥīḥ?
+he: ארבעה יואן, נכון?{arba'a yuan, nakhon?}/0,1
+tr: Dört yuan, değil mi?/0,1
+= 1126 Seven yuan.
+pt: Sete iuanes./0
+fa: هفت یوان.{haft yuān.}/0
+fw: هفت یوان. || haft yuān.
+la: سبع يوان.{sabe' yuān.}/0
+eg: سبعة يوان. || sab'a yuān.
+ms: سبعة يوانات. || sab'at yuānāt.
+he: שבעה יואן.{shiv'a yuan.}/0
+tr: Yedi yuan./0
+= 1127 Is it four or seven?
+pt: É quatro ou sete?/0,1,2
+fa: چهاره یا هفت؟{chahār-e yā haft?}/0,1,2
+fw: چهاره یا هفت؟ || chahār-e yā haft?
+la: أربعة ولا سبعة؟{arb'a walla sab'a?}/0,1,2
+eg: أربعة ولا سبعة؟ || arba'a walla sab'a?
+ms: أربعة أم سبعة؟ || arba'a am sab'a?
+he: ארבע או שבע?{arba o sheva?}/0,1,2
+tr: Dört mü, yedi mi?/0,1,2
+= 1128 I thought it was seven yuan.
+pt: Achei que era sete iuanes./0,1,2,3
+fa: فکر کردم هفت یوانه.{fekr kardam haft yuān-e.}/0,1,3,2
+fw: فکر کردم هفت یوانه. || fekr kardam haft yuān-e.
+la: فكرتها سبع يوان.{fakkarta sabe' yuān.}/0,1,2,3
+eg: كنت فاكرها سبعة يوان. || kunt fakrha sab'a yuān.
+ms: ظننت أنها سبعة يوانات. || ẓanantu annahā sab'at yuānāt.
+he: חשבתי שזה שבעה יואן.{chashavti she-ze shiv'a yuan.}/0,1,2,3
+tr: Yedi yuan sandım./3,0,1,2

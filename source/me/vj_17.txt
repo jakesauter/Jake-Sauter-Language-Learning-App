@@ -1,0 +1,15 @@
+= 1124 Two yuan a bottle.
+vi: Hai tệ/0 ; một chai/1
+ja: 一本{ippon}/1 ; 二元{nigen}/0
+= 1125 Four yuan, right?
+vi: Bốn tệ/0 ; phải không?/1
+ja: 四元{yongen}/0 ; ですよね{desu yo ne}/1
+= 1126 Seven yuan.
+vi: Bảy tệ/0
+ja: 七元{nanagen}/0
+= 1127 Is it four or seven?
+vi: Bốn/0 ; hay/1 ; bảy?/2
+ja: 四{yon}/0 ; それとも{soretomo}/1 ; 七{nana}/2 ; ですか{desu ka}/-
+= 1128 I thought it was seven yuan.
+vi: Tôi/0 ; tưởng/1 ; là/2 ; bảy tệ/3
+ja: 七元{nanagen}/3 ; だと{da to}/2 ; 思いました{omoimashita}/0,1
