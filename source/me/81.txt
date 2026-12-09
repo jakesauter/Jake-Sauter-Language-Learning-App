@@ -1,0 +1,81 @@
+= 1141 Please give me a glass of water.
+pt: Por favor, me dá um copo d'água./0,1,2,3
+fa: لطفاً یه لیوان آب بهم بدین.{lotfan ye livān āb behem bedin.}/0,2,3,1
+fw: لطفاً یه لیوان آب بهم بدین. || lotfan ye livān āb behem bedin.
+la: لو سمحت، اعطيني كاسة مي.{law samaḥt, a'ṭīni kāset mayy.}/0,1,2,3
+eg: لو سمحت، إديني كوباية مية. || law samaḥt, iddīni kubbāyit mayya.
+ms: من فضلك، أعطني كوبًا من الماء. || min faḍlik, a'ṭinī kūban min al-mā'.
+he: בבקשה, תן לי כוס מים.{bevakasha, ten li kos mayim.}/0,1,2,3
+tr: Bir bardak su verir misiniz lütfen?/2,3,1,0
+= 1142 Sure, just a moment.
+pt: Claro, só um momento./0,1
+fa: حتماً، یه لحظه.{hatman, ye lahze.}/0,1
+fw: حتماً، یه لحظه. || hatman, ye lahze.
+la: أكيد، لحظة.{akīd, laḥẓa.}/0,1
+eg: حاضر، ثانية واحدة. || ḥāḍir, sanya waḥda.
+ms: بالتأكيد، لحظة من فضلك. || bit-ta'kīd, laḥẓa min faḍlik.
+he: בטח, רק רגע.{betach, rak rega.}/0,1
+tr: Tabii, bir dakika./0,1
+= 1143 This gift is for you.
+pt: Este presente é pra você./0,1,2,3
+fa: این هدیه مال توئه.{in hedye māl-e to-e.}/0,1,2,3
+fw: این هدیه مال توئه. || in hedye māl-e to-e.
+la: هالهدية إلك.{hal-hdiyye ilak.}/0,1,2,3
+eg: الهدية دي عشانك. || il-hidiyya di 'ashānak.
+ms: هذه الهدية لك. || hādhihi al-hadiyya lak.
+he: המתנה הזאת בשבילך.{ha-matana ha-zot bishvilkha.}/1,0,2,3
+tr: Bu hediye senin için./0,1,3,2
+= 1144 Sorry I'm late.
+pt: Desculpa o atraso./0,2
+fa: ببخشید دیر کردم.{bebakhshid dir kardam.}/0,2,1
+fw: ببخشید دیر کردم. || bebakhshid dir kardam.
+la: آسف، تأخرت.{āsef, t'akhkhart.}/0,1,2
+eg: آسف، اتأخرت. || āsif, it'akhkhart.
+ms: آسف على التأخير. || āsif 'alā at-ta'khīr.
+he: סליחה שאיחרתי.{slicha she-icharti.}/0,1,2
+tr: Geç kaldığım için özür dilerim./2,1,0
+= 1145 Thanks for helping me carry my things.
+pt: Obrigado por me ajudar a carregar as minhas coisas./0,1,2,3,4
+fa: ممنون که کمکم کردی وسایلمو بیارم.{mamnun ke komakam kardi vasāyelamo biāram.}/0,1,2,4,3
+fw: ممنون که کمکم کردی وسایلمو بیارم. || mamnun ke komakam kardi vasāyelamo biāram.
+la: شكرًا إنك ساعدتني أحمل غراضي.{shukran innak sā'adtni aḥmel ghrāḍi.}/0,1,2,3,4
+eg: شكرًا إنك ساعدتني أشيل حاجتي. || shukran innak sā'idtini ashīl ḥagti.
+ms: شكرًا لمساعدتي في حمل أغراضي. || shukran li-musā'adatī fī ḥaml aghrāḍī.
+he: תודה שעזרת לי לסחוב את הדברים.{toda she-azarta li lischov et ha-dvarim.}/0,1,2,3,4
+tr: Eşyalarımı taşımama yardım ettiğin için teşekkürler./4,3,2,1,0
+= 1146 Sorry I bumped into you.
+pt: Desculpa, esbarrei em você./0,1,2
+fa: ببخشید بهتون خوردم.{bebakhshid behetun khordam.}/0,2,1
+fw: ببخشید بهتون خوردم. || bebakhshid behetun khordam.
+la: آسف، خبطت فيك.{āsef, khabaṭt fīk.}/0,1,2
+eg: آسف، خبطت فيك. || āsif, khabaṭt fīk.
+ms: آسف لأنني اصطدمت بك. || āsif li-annanī iṣṭadamtu bik.
+he: סליחה שנתקלתי בך.{slicha she-nitkalti bekha.}/0,1,2
+tr: Pardon, size çarptım./0,2,1
+= 1147 That's okay, I'm fine.
+pt: Tudo bem, eu tô bem./0,1,2
+fa: اشکال نداره، من خوبم.{eshkāl nadāre, man khubam.}/0,1,2
+fw: اشکال نداره، من خوبم. || eshkāl nadāre, man khubam.
+la: مش مشكلة، أنا منيح.{mish mushkle, ana mnīḥ.}/0,1,2
+eg: ولا يهمك، أنا كويس. || wala yhimmak, ana kwayyis.
+ms: لا بأس، أنا بخير. || lā ba's, anā bi-khayr.
+he: זה בסדר, אני בסדר.{ze beseder, ani beseder.}/0,1,2
+tr: Sorun değil, iyiyim./0,2
+= 1148 Would you like to sit inside or outside?
+pt: Você quer sentar dentro ou fora?/0,1,2,3,4,5
+fa: می‌خواین داخل بشینین یا بیرون؟{mikhāin dākhel beshinin yā birun?}/0,1,3,2,4,5
+fw: می‌خواین داخل بشینین یا بیرون؟ || mikhāin dākhel beshinin yā birun?
+la: بدك تقعد جوّا ولا برّا؟{baddak to'od juwwa walla barra?}/0,1,2,3,4,5
+eg: عايز تقعد جوه ولا بره؟ || 'āyiz tu''ud guwwa walla barra?
+ms: هل تريد أن تجلس في الداخل أم في الخارج؟ || hal turīd an tajlisa fī ad-dākhil am fī al-khārij?
+he: אתה רוצה לשבת בפנים או בחוץ?{ata rotse lashevet bifnim o bachuts?}/0,1,2,3,4,5
+tr: İçeride mi dışarıda mı oturmak istersiniz?/3,4,5,2,1,0
+= 1149 Either is fine, you choose.
+pt: Tanto faz, você escolhe./0,1,2
+fa: فرقی نمی‌کنه، خودت انتخاب کن.{farghi nemikone, khodet entekhāb kon.}/0,1,2
+fw: فرقی نمی‌کنه، خودت انتخاب کن. || farghi nemikone, khodet entekhāb kon.
+la: متل ما بدك، إنت اختار.{metl mā baddak, inta khtār.}/0,1,2
+eg: مش فارقة، إنت اختار. || mish far'a, inta-khtār.
+ms: لا فرق، اختر أنت. || lā farq, ikhtar anta.
+he: לא משנה, אתה תבחר.{lo meshane, ata tivchar.}/0,1,2
+tr: Fark etmez, sen seç./0,1,2

@@ -1,0 +1,18 @@
+= 1141 Please give me a glass of water.
+it: Per favore/0 ; mi dia/1 ; un bicchiere d'/2 ; acqua/3
+= 1142 Sure, just a moment.
+it: Certo/0 ; un attimo/1
+= 1143 This gift is for you.
+it: Questo regalo/0,1 ; è per/2 ; te/3
+= 1144 Sorry I'm late.
+it: Scusa/0 ; sono/1 ; in ritardo/2
+= 1145 Thanks for helping me carry my things.
+it: Grazie/0 ; per avermi aiutato/1,2 ; a portare/3 ; le mie cose/4
+= 1146 Sorry I bumped into you.
+it: Scusa/0 ; ti ho urtato/1,2
+= 1147 That's okay, I'm fine.
+it: Non fa niente/0 ; sto/1 ; bene/2
+= 1148 Would you like to sit inside or outside?
+it: Vuoi/0,1 ; sederti/2 ; dentro/3 ; o/4 ; fuori?/5
+= 1149 Either is fine, you choose.
+it: È uguale/0 ; scegli/2 ; tu/1

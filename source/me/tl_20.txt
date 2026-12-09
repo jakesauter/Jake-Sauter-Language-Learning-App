@@ -1,0 +1,18 @@
+= 1141 Please give me a glass of water.
+tl: Pakibigyan/0,1 ; ako ng/1 ; isang basong/2 ; tubig/3
+= 1142 Sure, just a moment.
+tl: Sige po/0 ; sandali lang/1
+= 1143 This gift is for you.
+tl: Para sa iyo/2,3 ; ang regalong/1 ; ito/0
+= 1144 Sorry I'm late.
+tl: Pasensya na/0 ; late ako/1,2
+= 1145 Thanks for helping me carry my things.
+tl: Salamat/0 ; sa pagtulong/1,2 ; magbuhat/3 ; ng gamit ko/4
+= 1146 Sorry I bumped into you.
+tl: Sorry/0 ; nabangga kita/1,2
+= 1147 That's okay, I'm fine.
+tl: Okay lang/0 ; ayos lang/2 ; ako/1
+= 1148 Would you like to sit inside or outside?
+tl: Gusto mo bang/0,1 ; umupo/2 ; sa loob/3 ; o/4 ; sa labas?/5
+= 1149 Either is fine, you choose.
+tl: Kahit ano/0 ; ikaw/1 ; ang pumili/2

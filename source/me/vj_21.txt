@@ -1,0 +1,27 @@
+= 1141 Please give me a glass of water.
+vi: Làm ơn/0 ; cho tôi/1 ; một ly/2 ; nước/3
+ja: お水を{omizu o}/3 ; 一杯{ippai}/2 ; ください{kudasai}/0,1
+= 1142 Sure, just a moment.
+vi: Vâng/0 ; chờ một chút/1
+ja: はい{hai}/0 ; 少々お待ちください{shōshō omachi kudasai}/1
+= 1143 This gift is for you.
+vi: Món quà này/0,1 ; tặng/2 ; bạn/3
+ja: このプレゼント{kono purezento}/0,1 ; あなたに{anata ni}/3 ; どうぞ{dōzo}/2
+= 1144 Sorry I'm late.
+vi: Xin lỗi/0 ; tôi/1 ; đến muộn/2
+ja: 遅れて{okurete}/2 ; すみません{sumimasen}/0
+= 1145 Thanks for helping me carry my things.
+vi: Cảm ơn/0 ; bạn/1 ; đã giúp tôi/2 ; xách/3 ; đồ/4
+ja: 荷物を{nimotsu o}/4 ; 持ってくれて{motte kurete}/1,2,3 ; ありがとう{arigatō}/0
+= 1146 Sorry I bumped into you.
+vi: Xin lỗi/0 ; tôi va vào/1 ; bạn/2
+ja: ぶつかって{butsukatte}/1,2 ; すみません{sumimasen}/0
+= 1147 That's okay, I'm fine.
+vi: Không sao/0 ; tôi/1 ; ổn mà/2
+ja: 大丈夫です{daijōbu desu}/0 ; 何ともないです{nan to mo nai desu}/1,2
+= 1148 Would you like to sit inside or outside?
+vi: Bạn/0 ; muốn/1 ; ngồi/2 ; trong/3 ; hay/4 ; ngoài?/5
+ja: 中と{naka to}/3,4 ; 外{soto}/5 ; どちらに{dochira ni}/- ; 座りますか{suwarimasu ka}/0,1,2
+= 1149 Either is fine, you choose.
+vi: Sao cũng được/0 ; bạn/1 ; chọn đi/2
+ja: どちらでもいいよ{dochira demo ii yo}/0 ; 選んで{erande}/1,2

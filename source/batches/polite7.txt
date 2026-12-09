@@ -1,0 +1,98 @@
+@ Polite Cantonese | Please give me a glass of water.
+g: please / give me / a glass of / water
+y: 唔該/m4 goi1/0 ; 俾/bei2/1 ; 杯/bui1/2 ; 水/seoi2/3 ; 我/ngo5/1
+m: 请/qǐng/0 ; 给我/gěi wǒ/1 ; 一杯/yì bēi/2 ; 水/shuǐ/3
+t: 唔该/m22 gɔi33/0 ; 畀/i55/1 ; 一杯/yit55 bɔi335/2 ; 水/sui55/3 ; 我/ŋɔi33/1
+s: Por favor,/0 ; dame/1 ; un vaso de/2 ; agua./3
+f: S'il vous plaît,/0 ; donnez-moi/1 ; un verre d'/2 ; eau./3
+d: Bitte/0 ; geben Sie mir/1 ; ein Glas/2 ; Wasser./3
+n: From a CantoKingho post on 7 polite phrases. 唔該 m4 goi1 is "please / thanks" for a service. Cantonese puts "me" last: 俾杯水我 "give a glass of water (to) me".
+nt: 杯 bɔi335 and 水 sui55 are in Stephen Li's dictionary.
+
+@ Polite Cantonese | Sure, just a moment.
+g: sure / wait a moment
+y: 好呀/hou2 aa3/0 ; 等陣/dang2 zan6/1
+m: 好的/hǎo de/0 ; 等一下/děng yí xià/1
+t: 好啊/hɔu55 a33/0 ; 等阵/aŋ55 dzin215/1
+s: Claro,/0 ; un momento./1
+f: Bien sûr,/0 ; un instant./1
+d: Gern,/0 ; einen Moment./1
+n: The server's reply. 等陣 dang2 zan6 literally "wait a stretch".
+nt: 等阵 aŋ55 dzin215 "in a little while" is in Stephen Li's dictionary.
+
+@ Polite Cantonese | This gift is for you.
+g: this / gift / is given to / you
+y: 呢份/ni1 fan6/0 ; 禮物/lai5 mat6/1 ; 送俾/sung3 bei2/2 ; 你/nei5/3
+m: 这份/zhè fèn/0 ; 礼物/lǐ wù/1 ; 送给/sòng gěi/2 ; 你/nǐ/3
+t: 该份/kɔi21 fun32/0 ; 礼物/lai21 mut32/1? ; 送畀/ɬəŋ33 i55/2 ; 你/ni33/3
+s: Este regalo/0,1 ; es para/2 ; ti./3
+f: Ce cadeau/0,1 ; est pour/2 ; toi./3
+d: Dieses Geschenk/0,1 ; ist für/2 ; dich./3
+n: The answer is 多謝 do1 ze6, the "thank you" for gifts and favors, not 唔該.
+nt: 该 kɔi21 "this", 份 fun32 and 送 ɬəŋ33 "to give a gift" are in Stephen Li's dictionary. 礼物 lai21 mut32 is not confirmed.
+
+@ Polite Cantonese | Sorry I'm late.
+g: sorry / I / am late
+y: 唔好意思/m4 hou2 ji3 si1/0 ; 我/ngo5/1 ; 遲咗/ci4 zo2/2
+m: 不好意思/bù hǎo yì si/0 ; 我/wǒ/1 ; 迟到了/chí dào le/2
+t: 唔好意思/m22 hɔu55 yi33 ɬu33/0 ; 我/ŋɔi33/1 ; 迟到/tsi22 ɔu33/2
+s: Perdón,/0 ; llego/1 ; tarde./2
+f: Désolé,/0 ; je suis/1 ; en retard./2
+d: Entschuldigung,/0 ; ich bin/1 ; spät dran./2
+n: 唔好意思 is the light "sorry" for small things. 對唔住 deoi3 m4 zyu6 is for real apologies.
+nt: 迟到 tsi22 ɔu33 "late" is in Stephen Li's dictionary.
+
+@ Polite Cantonese | Thanks for helping me carry my things.
+g: thanks / you / help me / carry / things
+y: 唔該/m4 goi1/0 ; 你/nei5/1 ; 幫我/bong1 ngo5/2 ; 拎/ling1/3 ; 嘢/je5/4
+m: 谢谢/xiè xie/0 ; 你/nǐ/1 ; 帮我/bāng wǒ/2 ; 拿/ná/3 ; 东西/dōng xi/4
+t: 唔该/m22 gɔi33/0 ; 你/ni33/1 ; 帮我/bɔŋ33 ŋɔi33/2 ; 拎/nein55/3 ; 嘢/yia33/4
+s: Gracias/0 ; por ayudarme/1,2 ; a cargar/3 ; mis cosas./4
+f: Merci/0 ; de m'aider/1,2 ; à porter/3 ; mes affaires./4
+d: Danke,/0 ; dass du mir hilfst,/1,2 ; meine Sachen/4 ; zu tragen./3
+n: A favor someone does for you takes 唔該 m4 goi1. The reply: 唔使客氣 m4 sai2 haak3 hei3, "you're welcome".
+nt: 帮 bɔŋ33, 拎 nein55 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ Polite Cantonese | Sorry I bumped into you.
+g: sorry / bumped into / you
+y: 唔好意思/m4 hou2 ji3 si1/0 ; 撞到/zong6 dou2/1 ; 你/nei5/2
+m: 不好意思/bù hǎo yì si/0 ; 撞到/zhuàng dào/1 ; 你了/nǐ le/2
+t: 唔好意思/m22 hɔu55 yi33 ɬu33/0 ; 撞到/dzɔŋ32 ɔu55/1? ; 你/ni33/2
+s: Perdón,/0 ; choqué contigo./1,2
+f: Pardon,/0 ; je t'ai bousculé./1,2
+d: Entschuldigung,/0 ; ich habe dich/2 ; angerempelt./1
+n: 撞 zong6 is "bump into". It's also used for running into someone by chance.
+nt: 撞 dzɔŋ32 is in Stephen Li's dictionary. 到 ɔu55 after it is not confirmed.
+
+@ Polite Cantonese | That's okay, I'm fine.
+g: it doesn't matter / I / am fine
+y: 唔緊要/m4 gan2 jiu3/0 ; 我/ngo5/1 ; 冇事/mou5 si6/2
+m: 没关系/méi guān xi/0 ; 我/wǒ/1 ; 没事/méi shì/2
+t: 唔紧要/m22 gin55 yiau33/0 ; 我/ŋɔi33/1 ; 冇计/mɔu33 gai33/2
+s: No pasa nada,/0 ; estoy/1 ; bien./2
+f: Ce n'est rien,/0 ; je vais/1 ; bien./2
+d: Schon gut,/0 ; mir/1 ; geht's gut./2
+n: 唔緊要 "it's not important" smooths over a small accident.
+nt: 唔紧要 m22 gin55 yiau33 and 冇计 mɔu33 gai33 are in Stephen Li's dictionary.
+
+@ Polite Cantonese | Would you like to sit inside or outside?
+g: you / want to / sit / inside / or / outside
+y: 你/nei5/0 ; 想/soeng2/1 ; 坐/co5/2 ; 入面/jap6 min6/3 ; 定/ding6/4 ; 出面/ceot1 min6/5
+m: 你/nǐ/0 ; 想/xiǎng/1 ; 坐/zuò/2 ; 里面/lǐ miàn/3 ; 还是/hái shi/4 ; 外面/wài miàn/5
+t: 你/ni33/0 ; 想/ɬiaŋ55/1 ; 坐/tɔ33/2 ; 入面/yip32 mein32/3 ; 定系/ein32 hai32/4? ; 外面/ŋɔi32 mein32/5
+s: ¿Quieres/0,1 ; sentarte/2 ; adentro/3 ; o/4 ; afuera?/5
+f: Tu veux/0,1 ; t'asseoir/2 ; dedans/3 ; ou/4 ; dehors ?/5
+d: Möchtest du/0,1 ; drinnen/3 ; oder/4 ; draußen/5 ; sitzen?/2
+n: Cantonese says 出面 "out-face" for outside; Taishanese says 外面, like Mandarin.
+nt: 坐 tɔ33, 入面 yip32 mein32 and 外面 ŋɔi32 mein32 are in Stephen Li's dictionary. 定系 "or" is not confirmed.
+
+@ Polite Cantonese | Either is fine, you choose.
+g: either is fine / you / choose
+y: 冇所謂/mou5 so2 wai6/0 ; 你/nei5/1 ; 揀啦/gaan2 laa1/2
+m: 无所谓/wú suǒ wèi/0 ; 你/nǐ/1 ; 选吧/xuǎn ba/2
+t: 冇所谓/mɔu55 sɔ55 vi32/0? ; 你/ni33/1 ; 拣啦/gan55 la33/2
+s: Me da igual,/0 ; tú/1 ; eliges./2
+f: Peu importe,/0 ; c'est toi/1 ; qui choisis./2
+d: Ist mir egal,/0 ; du/1 ; entscheidest./2
+n: 冇所謂 mou5 so2 wai6 is "doesn't matter to me". Friendly, not rude.
+nt: 拣 gan55 "to choose" is in Stephen Li's dictionary. 冇所谓 mɔu55 sɔ55 vi32 is not confirmed.
