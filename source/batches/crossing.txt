@@ -1,0 +1,65 @@
+@ Crossing the Street | Sidewalk.
+g: sidewalk
+y: 行人路/hang4 jan4 lou6/0
+m: 人行道/rén xíng dào/0
+t: 行人路/haŋ22 ŋin22 lu32/0?
+s: La acera./0
+f: Le trottoir./0
+d: Der Gehweg./0
+n: From a reel walking through Beijing. Mandarin says 人行道 "people-walk-road"; Hong Kong Cantonese flips it to 行人路 "walk-people-road".
+nt: 行 haŋ22 "walk" and 路 lu32 "road" are in Stephen Li's dictionary; 人 ŋin22 and the whole word are not confirmed.
+
+@ Crossing the Street | To find your way, watch the street signs.
+g: to find your way / pay attention to / the street signs
+y: 認方向/jing6 fong1 hoeng3/0 ; 要留意/jiu3 lau4 ji3/1 ; 路牌/lou6 paai4/2
+m: 确认方向/què rèn fāng xiàng/0 ; 要留意/yào liú yì/1 ; 路牌/lù pái/2
+t: 认方向/ŋin32 fɔŋ33 hiaŋ33/0? ; 要留意/yiau33 liu22 yi33/1 ; 路牌/lu32 pai22/2?
+s: Para orientarte/0 ; fíjate en/1 ; las señales de la calle./2
+f: Pour trouver ton chemin/0 ; fais attention aux/1 ; panneaux de rue./2
+d: Um dich zurechtzufinden/0 ; achte auf/1 ; die Straßenschilder./2
+n: 路牌 lù pái "road sign" is the street-name sign at the corner, like 延安大街 Yán'ān Dàjiē in the reel. 留意 liú yì "keep an eye on" works in both Mandarin and Cantonese.
+nt: 留意 liu22 yi33 and 认 ŋin32 are in Stephen Li's dictionary. 方向 and 路牌 are not confirmed.
+
+@ Crossing the Street | Up ahead is an intersection.
+g: up ahead / is / an / intersection
+y: 前面/cin4 min6/0 ; 係/hai6/1 ; 一個/jat1 go3/2 ; 十字路口/sap6 zi6 lou6 hau2/3
+m: 前面/qián miàn/0 ; 是/shì/1 ; 一个/yí ge/2 ; 十字路口/shí zì lù kǒu/3
+t: 前便/tein22 bein32/0 ; 系/hai32/1 ; 一个/yit55 gɔi33/2 ; 十字路口/sip32 du32 lu32 həu55/3
+s: Más adelante/0 ; hay/1 ; un/2 ; cruce./3
+f: Plus loin/0 ; il y a/1 ; un/2 ; carrefour./3
+d: Da vorne/0 ; ist/1 ; eine/2 ; Kreuzung./3
+n: 十字路口 shí zì lù kǒu is literally "the 十-shaped road mouth": the character 十 "ten" looks like a four-way crossing.
+nt: 前便 tein22 bein32 "in front", 系 hai32 and 十字路口 sip32 du32 lu32 həu55 are all in Stephen Li's dictionary.
+
+@ Crossing the Street | To cross the street, check the traffic lights.
+g: cross the street / you need to / look at / the traffic lights
+y: 過馬路/gwo3 maa5 lou6/0 ; 要/jiu3/1 ; 睇/tai2/2 ; 紅綠燈/hung4 luk6 dang1/3
+m: 过马路/guò mǎ lù/0 ; 要/yào/1 ; 看/kàn/2 ; 红绿灯/hóng lǜ dēng/3
+t: 过马路/gɔ33 ma21 lu32/0 ; 要/yiau33/1 ; 睇/hai55/2 ; 红绿灯/həŋ22 lək32 aŋ335/3?
+s: Para cruzar la calle/0 ; hay que/1 ; mirar/2 ; el semáforo./3
+f: Pour traverser la rue/0 ; il faut/1 ; regarder/2 ; les feux./3
+d: Beim Überqueren der Straße/0 ; musst du/1 ; auf/2 ; die Ampel achten./2,3
+n: A traffic light is 红绿灯 hóng lǜ dēng, "red-green light". 过马路 guò mǎ lù is "cross the horse road", an old word for a wide street.
+nt: 过 gɔ33, 马路 ma21 lu32 and 睇 hai55 are in Stephen Li's dictionary. 红 həŋ22, 绿 lək32 and 灯 aŋ335 are listed one by one, but the word 红绿灯 is not confirmed.
+
+@ Crossing the Street | When the light is green, use the crosswalk.
+g: when the light is green / you need to / walk on / the crosswalk
+y: 綠燈嘅時候/luk6 dang1 ge3 si4 hau6/0 ; 要/jiu3/1 ; 行/haang4/2 ; 斑馬線/baan1 maa5 sin3/3
+m: 绿灯时/lǜ dēng shí/0 ; 要/yào/1 ; 走/zǒu/2 ; 斑马线/bān mǎ xiàn/3
+t: 绿灯个时/lək32 aŋ335 gɔi33 si22/0? ; 要/yiau33/1 ; 行/haŋ22/2 ; 斑马线/ban33 ma21 ɬein335/3
+s: Cuando el semáforo está en verde/0 ; hay que/1 ; cruzar por/2 ; el paso de cebra./3
+f: Quand le feu est vert/0 ; il faut/1 ; passer par/2 ; le passage piéton./3
+d: Wenn die Ampel grün ist/0 ; musst du/1 ; über/2 ; den Zebrastreifen gehen./2,3
+n: A crosswalk is 斑马线 bān mǎ xiàn, "zebra line". Mandarin uses 走 zǒu for "walk"; Cantonese and Taishanese use 行 haang4 / haŋ22 (in Cantonese 走 means "run away").
+nt: 斑马线 ban33 ma21 ɬein335 and 行 haŋ22 are in Stephen Li's dictionary. 个时 gɔi33 si22 "at the time" is not confirmed.
+
+@ Crossing the Street | You can also cross on the pedestrian overpass.
+g: to cross the street / you can also / take / the pedestrian overpass
+y: 過街/gwo3 gaai1/0 ; 都可以/dou1 ho2 ji5/1 ; 行/haang4/2 ; 天橋/tin1 kiu4/3
+m: 过街/guò jiē/0 ; 也可以/yě kě yǐ/1 ; 走/zǒu/2 ; 过街天桥/guò jiē tiān qiáo/3
+t: 过街/gɔ33 gai21/0 ; 都可以/du55 hɔ55 yi21/1 ; 行/haŋ22/2 ; 天桥/hein33 kiau22/3
+s: Para cruzar/0 ; también puedes/1 ; usar/2 ; el paso elevado./3
+f: Pour traverser/0 ; tu peux aussi/1 ; prendre/2 ; la passerelle./3
+d: Zum Überqueren/0 ; kannst du auch/1 ; die Fußgängerbrücke/3 ; nehmen./2
+n: 天桥 tiān qiáo "sky bridge" is an overpass. Beijing's wide avenues have many of them, like the pink-and-green stairs in the reel.
+nt: 过街 gɔ33 gai21, 可以 hɔ55 yi21, 都 du55 "also" and 天桥 hein33 kiau22 are in Stephen Li's dictionary.

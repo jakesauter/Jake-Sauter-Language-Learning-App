@@ -1,0 +1,54 @@
+= 1150 Sidewalk.
+pt: A calçada./0
+fa: پیاده‌رو{piyāderow}/0
+fw: پیاده‌رو || piyāderow
+la: الرصيف{ir-raṣīf}/0
+eg: الرصيف || ir-raṣīf
+ms: الرصيف || ar-raṣīf
+he: המדרכה{hamidrakha}/0
+tr: Kaldırım./0
+= 1151 To find your way, watch the street signs.
+pt: Para se orientar, preste atenção às placas de rua./0,1,2
+fa: برای پیدا کردن مسیر، به تابلوهای خیابان دقت کن.{barāye peydā kardan-e masir, be tāblohā-ye khiyābān deqqat kon.}/0,2,1
+fw: برای پیدا کردن مسیر، به تابلوهای خیابان دقت کن. || barāye peydā kardan-e masir, be tāblohā-ye khiyābān deqqat kon.
+la: لتعرف طريقك، انتبه للافتات الشوارع.{la-ta'rif ṭarīʔak, intebeh la-lāfitāt ish-shawāri'.}/0,1,2
+eg: عشان تعرف طريقك، خلي بالك من يافطات الشوارع. || 'ashān ti'raf ṭarīʔak, khalli bālak min yafṭāt ish-shawāri'.
+ms: لكي تعرف طريقك، انتبه إلى لافتات الشوارع. || likay ta'rifa ṭarīqak, intabih ilā lāfitāt ash-shawāri'.
+he: כדי למצוא את הדרך, שים לב לשלטי הרחוב.{kedey limtso et haderekh, sim lev leshilte harechov.}/0,1,2
+tr: Yolunu bulmak için sokak tabelalarına dikkat et./0,2,1
+= 1152 Up ahead is an intersection.
+pt: Mais à frente tem um cruzamento./0,1,2,3
+fa: جلوتر یه چهارراهه.{jelotar ye chahārrāhe.}/0,2,3,1
+fw: جلوتر یه چهارراهه. || jelotar ye chahārrāhe.
+la: قدّام في تقاطع.{ʔuddām fī taʔāṭu'.}/0,1,3
+eg: قدّام فيه تقاطع. || ʔuddām fīh taʔāṭu'.
+ms: يوجد تقاطع في الأمام. || yūjad taqāṭu' fī al-amām.
+he: קדימה יש צומת.{kadima yesh tsomet.}/0,1,3
+tr: İleride bir kavşak var./0,2,3,1
+= 1153 To cross the street, check the traffic lights.
+pt: Para atravessar a rua, olhe o semáforo./0,1,2,3
+fa: برای رد شدن از خیابون، باید به چراغ راهنما نگاه کنی.{barāye rad shodan az khiyābun, bāyad be cherāgh-e rāhnamā negāh koni.}/0,1,3,2
+fw: برای رد شدن از خیابون، باید به چراغ راهنما نگاه کنی. || barāye rad shodan az khiyābun, bāyad be cherāgh-e rāhnamā negāh koni.
+la: لتقطع الشارع، لازم تتطلع عالإشارة.{la-tiʔṭa' ish-shāri', lāzim titṭalla' 'al-ishāra.}/0,1,2,3
+eg: عشان تعدي الشارع، لازم تبص على الإشارة. || 'ashān ti'addi ish-shāri', lāzim tibuṣṣ 'ala l-ishāra.
+ms: لعبور الشارع، يجب أن تنظر إلى إشارة المرور. || li-'ubūr ash-shāri', yajibu an tanẓura ilā ishārat al-murūr.
+he: כדי לחצות את הכביש, צריך להסתכל ברמזור.{kedey lachatsot et hakvish, tsarikh lehistakel baramzor.}/0,1,2,3
+tr: Karşıya geçmek için trafik ışıklarına bakmalısın./0,3,2,1
+= 1154 When the light is green, use the crosswalk.
+pt: Quando o sinal estiver verde, atravesse na faixa de pedestres./0,1,2,3
+fa: وقتی چراغ سبزه، باید از خط عابر پیاده رد شی.{vaqti cherāgh sabze, bāyad az khatt-e 'āber-e piyāde rad shi.}/0,1,3,2
+fw: وقتی چراغ سبزه، باید از خط عابر پیاده رد شی. || vaqti cherāgh sabze, bāyad az khatt-e 'āber-e piyāde rad shi.
+la: لما تصير الإشارة خضرا، لازم تقطع عممرّ المشاة.{lamma tṣīr il-ishāra khaḍra, lāzim tiʔṭa' 'a-mamarr il-mushāt.}/0,1,2,3
+eg: لما الإشارة تبقى خضرا، لازم تعدي من على خط المشاة. || lamma l-ishāra tib'a khaḍra, lāzim ti'addi min 'ala khaṭṭ il-mushāh.
+ms: عندما تكون الإشارة خضراء، يجب أن تعبر من ممر المشاة. || 'indamā takūnu al-ishāra khaḍrā', yajibu an ta'bura min mamarr al-mushāh.
+he: כשהרמזור ירוק, צריך לעבור במעבר החצייה.{kshe-haramzor yarok, tsarikh la'avor bama'avar hachatsiya.}/0,1,2,3
+tr: Işık yeşil yanınca yaya geçidinden geçmelisin./0,3,2,1
+= 1155 You can also cross on the pedestrian overpass.
+pt: Para atravessar, você também pode usar a passarela./0,1,2,3
+fa: برای رد شدن، می‌تونی از پل عابر پیاده هم استفاده کنی.{barāye rad shodan, mitoni az pol-e 'āber-e piyāde ham estefāde koni.}/0,1,3,2
+fw: برای رد شدن، می‌تونی از پل عابر پیاده هم استفاده کنی. || barāye rad shodan, mitoni az pol-e 'āber-e piyāde ham estefāde koni.
+la: لتقطع، فيك كمان تطلع على جسر المشاة.{la-tiʔṭa', fīk kamān tiṭla' 'ala jisr il-mushāt.}/0,1,2,3
+eg: عشان تعدي، ممكن كمان تطلع على كوبري المشاة. || 'ashān ti'addi, mumkin kamān tiṭla' 'ala kubri l-mushāh.
+ms: للعبور، يمكنك أيضًا استخدام جسر المشاة. || lil-'ubūr, yumkinuka ayḍan istikhdām jisr al-mushāh.
+he: כדי לחצות, אפשר גם לעלות על גשר הולכי הרגל.{kedey lachatsot, efshar gam la'alot al gesher holkhey haregel.}/0,1,2,3
+tr: Karşıya geçmek için üst geçidi de kullanabilirsin./0,3,1,2

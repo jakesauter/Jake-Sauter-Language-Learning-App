@@ -1,0 +1,12 @@
+= 1150 Sidewalk.
+tl: Bangketa/0
+= 1151 To find your way, watch the street signs.
+tl: Para hindi maligaw/0 ; tingnan mo/1 ; ang mga karatula ng kalye/2
+= 1152 Up ahead is an intersection.
+tl: Sa unahan/0 ; may/1 ; isang/2 ; interseksyon/3
+= 1153 To cross the street, check the traffic lights.
+tl: Sa pagtawid ng kalye/0 ; kailangang/1 ; tingnan/2 ; ang traffic light/3
+= 1154 When the light is green, use the crosswalk.
+tl: Kapag berde na ang ilaw/0 ; dapat/1 ; tumawid sa/2 ; pedestrian lane/3
+= 1155 You can also cross on the pedestrian overpass.
+tl: Para tumawid/0 ; puwede ka ring/1 ; dumaan sa/2 ; overpass/3

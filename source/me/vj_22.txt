@@ -1,0 +1,18 @@
+= 1150 Sidewalk.
+vi: Vỉa hè/0
+ja: 歩道{hodō}/0
+= 1151 To find your way, watch the street signs.
+vi: Để tìm đường/0 ; hãy để ý/1 ; biển tên đường/2
+ja: 道に迷わないように{michi ni mayowanai yō ni}/0 ; 道路標識に{dōro hyōshiki ni}/2 ; 注意しよう{chūi shiyō}/1
+= 1152 Up ahead is an intersection.
+vi: Phía trước/0 ; là/1 ; một/2 ; ngã tư/3
+ja: この先は{kono saki wa}/0 ; 交差点{kōsaten}/3 ; です{desu}/1
+= 1153 To cross the street, check the traffic lights.
+vi: Qua đường/0 ; phải/1 ; nhìn/2 ; đèn giao thông/3
+ja: 道を渡るときは{michi o wataru toki wa}/0 ; 信号を{shingō o}/3 ; 見ないといけない{minai to ikenai}/1,2
+= 1154 When the light is green, use the crosswalk.
+vi: Khi đèn xanh/0 ; phải/1 ; đi trên/2 ; vạch kẻ đường/3
+ja: 青信号のときは{aoshingō no toki wa}/0 ; 横断歩道を{ōdan hodō o}/3 ; 渡ろう{watarō}/1,2
+= 1155 You can also cross on the pedestrian overpass.
+vi: Để qua đường/0 ; bạn cũng có thể/1 ; đi/2 ; cầu vượt/3
+ja: 道を渡るなら{michi o wataru nara}/0 ; 歩道橋を{hodōkyō o}/3 ; 使ってもいい{tsukattemo ii}/1,2
