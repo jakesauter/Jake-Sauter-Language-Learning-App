@@ -1,0 +1,45 @@
+= 1314 And you, what did you get?
+pt: E você/0 ; pegou o quê?/1
+fa: تو چی برداشتی؟{to chi bardāshti?}/0,1
+fw: تو چی برداشتی؟ || to chi bardāshti?
+la: وإنتِ شو أخدتي؟{w-inti shu akhadti?}/0,1
+eg: وإنتي خدتي إيه؟ || w-inti khadti ēh?
+ms: وأنتِ، ماذا أخذتِ؟ || wa-anti, mādhā akhadhti?
+he: ומה את לקחת?{u-ma at lakacht?}/0,1
+tr: Ya sen/0 ; ne aldın?/1
+= 1315 Here's my food.
+pt: Aqui/0 ; está a minha comida/1
+fa: این غذای منه.{in ghazā-ye mane.}/0,1
+fw: این غذای منه. || in ghazā-ye mane.
+la: هيدا أكلي.{hayda akli.}/0,1
+eg: ده أكلي. || da akli.
+ms: هذا طعامي. || hādhā ṭa'āmī.
+he: הנה האוכל שלי.{hine ha-ochel sheli.}/0,1
+tr: İşte/0 ; yemeğim/1
+= 1316 But I'm never coming back, because someone was mean to my mother-in-law.
+pt: Mas eu nunca vou/0 ; voltar/1 ; porque alguém/2 ; tratou mal a minha sogra/3
+fa: ولی دیگه هیچ‌وقت نمیام، چون یکی با مادرشوهرم بد رفتار کرد.{vali dige hichvaght nemiām, chon yeki bā mādarshoharam bad raftār kard.}/0,1,2,3
+fw: ولی دیگه هیچ‌وقت نمیام، چون یکی با مادرشوهرم بد رفتار کرد. || vali dige hichvaght nemiām, chon yeki bā mādarshoharam bad raftār kard.
+la: بس عمري ما رح إرجع، لأنو حدا عامل حماتي بقلة احترام.{bass 'omri mā raḥ erja', la'anno ḥada 'āmal ḥamāti b-'illet eḥtirām.}/0,1,2,3
+eg: بس عمري ما هرجع تاني، عشان حد عامل حماتي وحش. || bass 'umri ma harga' tāni, 'ashān ḥadd 'āmil ḥamāti weḥesh.
+ms: لكنني لن أعود أبداً، لأن أحدهم أساء معاملة حماتي. || lākinnanī lan a'ūda abadan, li-anna aḥadahum asā'a mu'āmalata ḥamātī.
+he: אבל אני לא אחזור לעולם, כי מישהו התייחס לא יפה לחמותי.{aval ani lo achzor le'olam, ki mishehu hityaches lo yafe la-chamoti.}/0,1,2,3
+tr: Ama asla/0 ; bir daha gelmeyeceğim/1 ; çünkü biri/2 ; kayınvalideme kötü davrandı/3
+= 1317 I'm never coming back here again.
+pt: Eu nunca vou/0 ; voltar/1 ; aqui/2
+fa: دیگه هیچ‌وقت این‌جا نمیام.{dige hichvaght injā nemiām.}/0,1,2
+fw: دیگه هیچ‌وقت این‌جا نمیام. || dige hichvaght injā nemiām.
+la: عمري ما رح إرجع لهون.{'omri mā raḥ erja' la-hōn.}/0,1,2
+eg: عمري ما هرجع هنا تاني. || 'umri ma harga' hina tāni.
+ms: لن أعود إلى هنا أبداً. || lan a'ūda ilā hunā abadan.
+he: אני לא אחזור לפה לעולם.{ani lo achzor lepo le'olam.}/0,1,2
+tr: Buraya/2 ; asla/0 ; bir daha gelmeyeceğim/1
+= 1318 I don't care about my food, it's not even good.
+pt: Não me importo/0 ; com a minha comida/1 ; nem está boa/2
+fa: غذام برام مهم نیست، اصلاً خوشمزه هم نیست.{ghazām barām mohem nist, aslan khoshmaze ham nist.}/0,1,2
+fw: غذام برام مهم نیست، اصلاً خوشمزه هم نیست. || ghazām barām mohem nist, aslan khoshmaze ham nist.
+la: ما بيهمني أكلي، حتى مش طيب.{mā bihemmni akli, ḥatta mish ṭayyeb.}/0,1,2
+eg: مش فارق معايا أكلي، ده حتى مش حلو. || mish fāre' ma'āya akli, da ḥatta mish ḥelw.
+ms: لا يهمني طعامي، فهو ليس جيداً حتى. || lā yuhimmunī ṭa'āmī, fa-huwa laysa jayyidan ḥattā.
+he: לא אכפת לי מהאוכל שלי, הוא אפילו לא טעים.{lo ichpat li me-ha-ochel sheli, hu afilu lo ta'im.}/0,1,2
+tr: Yemeğim/1 ; umurumda değil/0 ; güzel bile değil/2

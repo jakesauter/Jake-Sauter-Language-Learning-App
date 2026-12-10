@@ -1,0 +1,54 @@
+@ Never Coming Back! | And you, what did you get?
+g: and you / what did you get
+y: 噉你/gam2 nei5/0 ; 攞咗乜嘢?/lo2 zo2 mat1 je5/1
+m: 那你/nà nǐ/0 ; 拿了什么？/ná le shén me/1
+t: 咁你/gam55 ni33/0? ; 拎咗乜嘢?/nein55 dɔ55 mɔt55 yia33/1?
+s: ¿Y tú/0 ; qué agarraste?/1
+f: Et toi/0 ; tu as pris quoi ?/1
+d: Und du/0 ; was hast du genommen?/1
+n: From a reel at a buffet: a woman who has been teaching someone Spanish asks what she picked, and gets a very dramatic answer. Agarrar means "to grab" in Latin American Spanish.
+nt: 拎 nein55 "to carry in the hand", 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary. 咁 and 咗 are not confirmed.
+
+@ Never Coming Back! | Here's my food.
+g: here / is my food
+y: 呢度/ni1 dou6/0 ; 係我啲餸/hai6 ngo5 di1 sung3/1
+m: 这里/zhè lǐ/0 ; 是我的菜/shì wǒ de cài/1
+t: 该处/kɔi21 tsui55/0 ; 系我个餸/hai32 ŋɔi33 gɔi33 ɬəŋ21/1
+s: Aquí/0 ; tengo mi comida/1
+f: Voilà/0 ; ma nourriture/1
+d: Hier/0 ; ist mein Essen/1
+n: 餸 (Cantonese sung3) is what you eat with rice: the dishes, not the rice itself.
+nt: 该处 kɔi21 tsui55 "here", 系 hai32, 我个 ŋɔi33 gɔi33 "mine" and 餸 ɬəŋ21 "dishes" are in Stephen Li's dictionary.
+
+@ Never Coming Back! | But I'm never coming back, because someone was mean to my mother-in-law.
+g: but I'm never / coming back / because someone / was mean to my mother-in-law
+y: 但係我以後都唔會/daan6 hai6 ngo5 ji5 hau6 dou1 m4 wui5/0 ; 再嚟/zoi3 lai4/1 ; 因為有人/jan1 wai6 jau5 jan4/2 ; 蝦我家婆/haa1 ngo5 gaa1 po4/3
+m: 但是我以后再也不会/dàn shì wǒ yǐ hòu zài yě bú huì/0 ; 来了/lái le/1 ; 因为有人/yīn wèi yǒu rén/2 ; 欺负我婆婆/qī fu wǒ pó po/3
+t: 但系我永远唔会/an32 hai32 ŋɔi33 vein21 yɔn55 m22 vui21/0? ; 再返来/dɔi33 fan33 lɔi22/1 ; 因为有人/yin33 vi32 yiu33 ŋin22/2? ; 刻薄我家婆/hak55 bɔk32 ŋɔi33 ga33 pɔ225/3
+s: Pero nunca voy a/0 ; venir otra vez/1 ; porque alguien/2 ; trató mal a mi suegra/3
+f: Mais je ne vais jamais/0 ; revenir/1 ; parce que quelqu'un/2 ; a maltraité ma belle-mère/3
+d: Aber ich komme nie/0 ; wieder/1 ; weil jemand/2 ; meine Schwiegermutter schlecht behandelt hat/3
+n: 家婆 (Cantonese gaa1 po4, Mandarin 婆婆) is specifically your husband's mother. Spanish suegra covers both sides.
+nt: 永远 vein21 yɔn55 "forever", 再 dɔi33, 返来 fan33 lɔi22, 刻薄 hak55 bɔk32 "to mistreat" and 家婆 ga33 pɔ225 "husband's mother" are in Stephen Li's dictionary. 但系, 会 and 因为 are not confirmed.
+
+@ Never Coming Back! | I'm never coming back here again.
+g: I'm never / coming back / here
+y: 我以後都唔會/ngo5 ji5 hau6 dou1 m4 wui5/0 ; 再嚟/zoi3 lai4/1 ; 呢度/ni1 dou6/2
+m: 我再也不会/wǒ zài yě bú huì/0 ; 来/lái/1 ; 这里了/zhè lǐ le/2
+t: 我永远唔会/ŋɔi33 vein21 yɔn55 m22 vui21/0? ; 再返来/dɔi33 fan33 lɔi22/1 ; 该处/kɔi21 tsui55/2
+s: Nunca voy a/0 ; venir otra vez/1 ; aquí/2
+f: Je ne vais jamais/0 ; revenir/1 ; ici/2
+d: Ich komme nie/0 ; wieder/1 ; hierher/2
+n: Nunca voy a + verb means "I'm never going to…". She says it twice, for emphasis.
+nt: 永远 vein21 yɔn55, 再 dɔi33, 返来 fan33 lɔi22 and 该处 kɔi21 tsui55 are in Stephen Li's dictionary. 会 is not confirmed.
+
+@ Never Coming Back! | I don't care about my food, it's not even good.
+g: I don't care about / my food / it's not even good
+y: 我唔理/ngo5 m4 lei5/0 ; 我啲餸/ngo5 di1 sung3/1 ; 都唔好食/dou1 m4 hou2 sik6/2
+m: 我不在乎/wǒ bú zài hu/0 ; 我的菜/wǒ de cài/1 ; 一点都不好吃/yì diǎn dōu bù hǎo chī/2
+t: 我唔理/ŋɔi33 m22 li21/0 ; 我个餸/ŋɔi33 gɔi33 ɬəŋ21/1 ; 都唔好吃/du55 m22 hɔu55 hiak33/2
+s: No me importa/0 ; mi comida/1 ; ni siquiera está buena/2
+f: Je m'en fiche/0 ; de ma nourriture/1 ; elle n'est même pas bonne/2
+d: Mein Essen/1 ; ist mir egal/0 ; es ist nicht mal gut/2
+n: No me importa, "it doesn't matter to me", is the everyday way to say "I don't care".
+nt: 唔理 m22 li21 "don't care", 都 du55 and 好吃 hɔu55 hiak33 "tasty" are in Stephen Li's dictionary.

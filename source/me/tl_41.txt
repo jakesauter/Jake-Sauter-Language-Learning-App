@@ -1,0 +1,10 @@
+= 1314 And you, what did you get?
+tl: At ikaw/0 ; ano'ng kinuha mo?/1
+= 1315 Here's my food.
+tl: Heto/0 ; ang pagkain ko/1
+= 1316 But I'm never coming back, because someone was mean to my mother-in-law.
+tl: Pero hindi na ako kailanman/0 ; babalik/1 ; dahil may/2 ; nagmaltrato sa biyenan ko/3
+= 1317 I'm never coming back here again.
+tl: Hindi na ako kailanman/0 ; babalik/1 ; dito/2
+= 1318 I don't care about my food, it's not even good.
+tl: Wala akong pakialam/0 ; sa pagkain ko/1 ; hindi pa nga masarap/2

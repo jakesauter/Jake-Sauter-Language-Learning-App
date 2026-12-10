@@ -1,0 +1,15 @@
+= 1314 And you, what did you get?
+vi: Còn chị/0 ; lấy gì vậy?/1
+ja: で、あなたは{de, anata wa}/0 ; 何を取ったの？{nani o totta no}/1
+= 1315 Here's my food.
+vi: Đây là/0 ; đồ ăn của tôi/1
+ja: これが{kore ga}/0 ; 私のご飯{watashi no gohan}/1
+= 1316 But I'm never coming back, because someone was mean to my mother-in-law.
+vi: Nhưng tôi sẽ không bao giờ/0 ; quay lại/1 ; vì có người/2 ; đối xử tệ với mẹ chồng tôi/3
+ja: でも、もう二度と{demo, mō nido to}/0 ; 来ない{konai}/1 ; 誰かが{dareka ga}/2 ; 義母にひどいことをしたから{gibo ni hidoi koto o shita kara}/3
+= 1317 I'm never coming back here again.
+vi: Tôi sẽ không bao giờ/0 ; quay lại/1 ; đây nữa/2
+ja: ここには{koko ni wa}/2 ; もう二度と{mō nido to}/0 ; 来ない{konai}/1
+= 1318 I don't care about my food, it's not even good.
+vi: Tôi không quan tâm/0 ; đồ ăn của tôi/1 ; nó còn chẳng ngon/2
+ja: 自分のご飯なんて{jibun no gohan nante}/1 ; どうでもいい{dō demo ii}/0 ; おいしくもないし{oishiku mo nai shi}/2
