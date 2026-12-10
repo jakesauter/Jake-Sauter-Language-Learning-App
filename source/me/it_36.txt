@@ -1,0 +1,26 @@
+= 1276 She's speaking the village dialect.
+it: Sta parlando/0 ; il dialetto del villaggio/1
+= 1277 We're from Hoiping.
+it: Siamo/0 ; di Hoiping/1
+= 1278 We're Sze Yup people, right?
+it: Siamo/0 ; gente di Sze Yup/1 ; vero?/2
+= 1279 Hoiping and Taishan are very similar.
+it: Hoiping e Taishan/0 ; sono molto/1 ; simili/2
+= 1280 It's the same area.
+it: È/0 ; la stessa/1 ; zona/2
+= 1281 Today I woke up, and next to me I had... ice cream!
+it: Oggi mi sono svegliato/0 ; e accanto a me/1 ; avevo/2 ; il gelato!/3
+= 1282 Do you have another wife?
+it: Hai/0 ; un'altra/1 ; moglie?/2
+= 1283 We had breakfast together at the table.
+it: Abbiamo fatto colazione/0,1 ; insieme/2 ; a tavola/3
+= 1284 But my belly hurt.
+it: Ma/0 ; mi faceva male/2 ; la pancia/1
+= 1285 Then we went to buy medicine for my belly.
+it: Poi/0 ; siamo andati a comprare/1 ; una medicina/2 ; per la pancia/3
+= 1286 But at the pharmacy, there was nobody.
+it: Ma/0 ; in farmacia/1 ; non c'era nessuno/2
+= 1287 After the pharmacy, I went home.
+it: Dopo la farmacia/0 ; sono andato/1 ; a casa/2
+= 1288 So I went to sleep. Good night!
+it: Quindi/0 ; sono andato a dormire/1 ; Buonanotte!/2

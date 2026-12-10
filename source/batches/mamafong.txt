@@ -1,0 +1,54 @@
+@ Mama Fong's Dialect | She's speaking the village dialect.
+g: she's speaking / the village dialect
+y: 佢講緊/keoi5 gong2 gan2/0 ; 鄉下話/hoeng1 haa2 waa2/1
+m: 她说的是/tā shuō de shì/0 ; 家乡话/jiā xiāng huà/1
+t: 佢讲紧/kui33 gɔŋ55 gin55/0? ; 乡下话/hiaŋ33 ha32 va325/1
+s: Ella habla/0 ; el dialecto del pueblo/1
+f: Elle parle/0 ; le dialecte du village/1
+d: Sie spricht/0 ; den Dorfdialekt/1
+n: From a family reel in New Zealand where Allan explains Mama Fong's dialect. 鄉下話 "countryside talk" is what overseas Chinese call their home-village speech.
+nt: 乡下话 hiaŋ33 ha32 va325 "local dialect", 佢 kui33 and 讲 gɔŋ55 are in Stephen Li's dictionary. 紧 (-ing) is not confirmed.
+
+@ Mama Fong's Dialect | We're from Hoiping.
+g: we're from / Hoiping
+y: 我哋係/ngo5 dei6 hai6/0 ; 開平人/hoi1 ping4 jan4/1
+m: 我们是/wǒ men shì/0 ; 开平人/kāi píng rén/1
+t: 我地系/ŋɔi33 ei32 hai32/0? ; 开平人/hɔi33 pein22 ŋin22/1
+s: Somos/0 ; de Hoiping/1
+f: Nous sommes/0 ; de Hoiping/1
+d: Wir sind/0 ; aus Hoiping/1
+n: Hoiping (Kaiping, 开平) borders Taishan. Saying "I'm a Hoiping person" (开平人) is how you say where your family is from.
+nt: 开平 hɔi33 pein22 "Kaiping (Hoiping)" is in Stephen Li's dictionary.
+
+@ Mama Fong's Dialect | We're Sze Yup people, right?
+g: we're / Sze Yup people / right
+y: 我哋係/ngo5 dei6 hai6/0 ; 四邑人/sei3 jap1 jan4/1 ; 係咪?/hai6 mai6/2
+m: 我们是/wǒ men shì/0 ; 四邑人/sì yì rén/1 ; 对吧？/duì ba/2
+t: 我地系/ŋɔi33 ei32 hai32/0? ; 四邑人/ɬi33 yip55 ŋin22/1 ; 系唔系?/hai32 m22 hai32/2?
+s: Somos/0 ; gente de Sze Yup/1 ; ¿verdad?/2
+f: Nous sommes/0 ; des gens de Sze Yup/1 ; c'est ça ?/2
+d: Wir sind/0 ; Sze-Yup-Leute/1 ; oder?/2
+n: Sze Yup (四邑, "Four Counties") is Taishan, Hoiping, Sunwui and Yanping: the home of most early Chinese immigrants to America, Canada, Australia and New Zealand.
+nt: 四邑 ɬi33 yip55 "the Four Counties" is in Stephen Li's dictionary.
+
+@ Mama Fong's Dialect | Hoiping and Taishan are very similar.
+g: Hoiping and Taishan / are very / similar
+y: 開平同台山/hoi1 ping4 tung4 toi4 saan1/0 ; 好/hou2/1 ; 似/ci5/2
+m: 开平和台山/kāi píng hé tái shān/0 ; 非常/fēi cháng/1 ; 相似/xiāng sì/2
+t: 开平同台山/hɔi33 pein22 həŋ22 hɔi22 san33/0? ; 好/hɔu55/1 ; 似/ti21/2
+s: Hoiping y Taishan/0 ; son muy/1 ; parecidos/2
+f: Hoiping et Taishan/0 ; sont très/1 ; similaires/2
+d: Hoiping und Taishan/0 ; sind sehr/1 ; ähnlich/2
+n: Taishanese people say their county's name "Hoisan" (hɔi22 san33), not "Taishan."
+nt: 开平 hɔi33 pein22, 台山 hɔi22 san33, 好 hɔu55 and 似 ti21 "similar" are in Stephen Li's dictionary. 同 "and" is not confirmed.
+
+@ Mama Fong's Dialect | It's the same area.
+g: it's / the same / area
+y: 係/hai6/0 ; 同一個/tung4 jat1 go3/1 ; 地區/dei6 keoi1/2
+m: 是/shì/0 ; 同一个/tóng yí gè/1 ; 地区/dì qū/2
+t: 系/hai32/0 ; 一样个/yit55 yaŋ32 gɔi33/1? ; 地方/ei32 fɔŋ33/2?
+s: Es/0 ; la misma/1 ; zona/2
+f: C'est/0 ; la même/1 ; région/2
+d: Es ist/0 ; dieselbe/1 ; Gegend/2
+n: All four Sze Yup counties sit side by side in the Pearl River Delta, southwest of Guangzhou.
+nt: 一样 yit55 yaŋ32 "same" is in Stephen Li's dictionary. 地方 is not confirmed.

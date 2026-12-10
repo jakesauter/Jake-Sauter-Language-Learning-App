@@ -1,0 +1,26 @@
+= 1276 She's speaking the village dialect.
+tl: Nagsasalita siya/0 ; ng diyalekto ng baryo/1
+= 1277 We're from Hoiping.
+tl: Taga-Hoiping/1 ; kami/0
+= 1278 We're Sze Yup people, right?
+tl: Taga-Sze Yup/1 ; kami/0 ; di ba?/2
+= 1279 Hoiping and Taishan are very similar.
+tl: Ang Hoiping at Taishan/0 ; ay sobrang/1 ; magkahawig/2
+= 1280 It's the same area.
+tl: Iisang/1 ; lugar/2 ; lang/0
+= 1281 Today I woke up, and next to me I had... ice cream!
+tl: Ngayon nagising ako/0 ; at sa tabi ko/1 ; may/2 ; ice cream!/3
+= 1282 Do you have another wife?
+tl: May/0 ; iba/1 ; kang asawa?/2
+= 1283 We had breakfast together at the table.
+tl: Nag-almusal kami/0,1 ; nang magkasama/2 ; sa mesa/3
+= 1284 But my belly hurt.
+tl: Pero/0 ; sumakit/2 ; ang tiyan ko/1
+= 1285 Then we went to buy medicine for my belly.
+tl: Tapos/0 ; bumili kami/1 ; ng gamot/2 ; para sa tiyan ko/3
+= 1286 But at the pharmacy, there was nobody.
+tl: Pero/0 ; sa botika/1 ; walang tao/2
+= 1287 After the pharmacy, I went home.
+tl: Pagkatapos ng botika/0 ; umuwi/1 ; ako sa bahay/2
+= 1288 So I went to sleep. Good night!
+tl: Kaya/0 ; natulog ako/1 ; Good night!/2

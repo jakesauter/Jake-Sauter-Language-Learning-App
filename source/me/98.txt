@@ -1,0 +1,117 @@
+= 1276 She's speaking the village dialect.
+pt: Ela está falando/0 ; o dialeto da aldeia/1
+fa: داره به لهجه‌ی روستا حرف می‌زنه.{dāre be lahje-ye rustā harf mizane.}/0,1
+fw: داره به لهجه‌ی روستا حرف می‌زنه. || dāre be lahje-ye rustā harf mizane.
+la: عم تحكي بلهجة الضيعة.{'am tiḥki b-lahjet iḍ-ḍē'a.}/0,1
+eg: بتتكلم بلهجة البلد. || bititkallim bi-lahget il-balad.
+ms: إنها تتحدث بلهجة القرية. || innahā tataḥaddathu bi-lahjati l-qarya.
+he: היא מדברת בניב של הכפר.{hi medaberet baniv shel hakfar.}/0,1
+tr: Köy ağzıyla/1 ; konuşuyor/0
+= 1277 We're from Hoiping.
+pt: Nós somos/0 ; de Hoiping/1
+fa: ما اهل هویپینگیم.{mā ahl-e hoyping-im.}/0,1
+fw: ما اهل هویپینگیم. || mā ahl-e hoyping-im.
+la: نحنا من هويبينغ.{niḥna min hoypíng.}/0,1
+eg: إحنا من هويبينج. || iḥna min hoyping.
+ms: نحن من هويبينغ. || naḥnu min hūybīng.
+he: אנחנו מהויפינג.{anachnu me-hoiping.}/0,1
+tr: Biz/0 ; Hoiping'liyiz/1
+= 1278 We're Sze Yup people, right?
+pt: Nós somos/0 ; gente de Sze Yup/1 ; né?/2
+fa: ما اهل سی‌یاپ هستیم، نه؟{mā ahl-e si-yāp hastim, na?}/0,1,2
+fw: ما اهل سی‌یاپ هستیم، نه؟ || mā ahl-e si-yāp hastim, na?
+la: نحنا من سي ياب، صح؟{niḥna min si yāp, ṣaḥḥ?}/0,1,2
+eg: إحنا من سي ياب، صح؟ || iḥna min si yap, ṣaḥḥ?
+ms: نحن من أهل سي ياب، أليس كذلك؟ || naḥnu min ahli sī yāb, a-laysa kadhālik?
+he: אנחנו אנשי סי יאפ, נכון?{anachnu anshei si yap, nachon?}/0,1,2
+tr: Biz/0 ; Sze Yup'luyuz/1 ; değil mi?/2
+= 1279 Hoiping and Taishan are very similar.
+pt: Hoiping e Taishan/0 ; são muito/1 ; parecidos/2
+fa: هویپینگ و تایشان خیلی شبیه همن.{hoyping o tāyshān kheyli shabih-e haman.}/0,1,2
+fw: هویپینگ و تایشان خیلی شبیه همن. || hoyping o tāyshān kheyli shabih-e haman.
+la: هويبينغ وتايشان كتير متل بعض.{hoyping w-tayshan ktīr mitl ba'ḍ.}/0,1,2
+eg: هويبينج وتايشان شبه بعض قوي. || hoyping w-tayshan shabah ba'ḍ awi.
+ms: هويبينغ وتايشان متشابهتان جدًا. || hūybīng wa-tāyshān mutashābihatāni jiddan.
+he: הויפינג וטאישאן מאוד דומים.{hoiping ve-taishan me'od domim.}/0,1,2
+tr: Hoiping ve Taishan/0 ; çok/1 ; benzer/2
+= 1280 It's the same area.
+pt: É/0 ; a mesma/1 ; região/2
+fa: همون منطقه‌ست.{hamun mantaqe-ast.}/0,1,2
+fw: همون منطقه‌ست. || hamun mantaqe-ast.
+la: نفس المنطقة.{nafs il-manṭa'a.}/0,1,2
+eg: نفس المنطقة. || nafs il-manṭi'a.
+ms: إنها المنطقة نفسها. || innahā l-manṭiqatu nafsuhā.
+he: זה אותו אזור.{ze oto ezor.}/0,1,2
+tr: Aynı/1 ; bölge/2 ; işte/0
+= 1281 Today I woke up, and next to me I had... ice cream!
+pt: Hoje eu acordei/0 ; e do meu lado/1 ; tinha/2 ; sorvete/3
+fa: امروز بیدار شدم و کنارم... بستنی بود!{emruz bidār shodam o kenāram... bastani bud!}/0,1,2,3
+fw: امروز بیدار شدم و کنارم... بستنی بود! || emruz bidār shodam o kenāram... bastani bud!
+la: اليوم فقت، وحدّي كان في... بوظة!{il-yōm fi't, w-ḥaddi kān fī... būẓa!}/0,1,2,3
+eg: النهارده صحيت، وجنبي كان فيه... آيس كريم! || in-naharda ṣḥīt, w-gambi kān fīh... ays krīm!
+ms: اليوم استيقظت، وبجانبي كان... بوظة! || al-yawma stayqaẓtu, wa-bi-jānibī kāna... būẓa!
+he: היום התעוררתי, ולידי היה... גלידה!{hayom hit'orarti, veleyadi haya... glida!}/0,1,2,3
+tr: Bugün uyandım/0 ; ve yanımda/1 ; dondurma/3 ; vardı/2
+= 1282 Do you have another wife?
+pt: Você tem/0 ; outra/1 ; mulher?/2
+fa: یه زن دیگه داری؟{ye zan-e dige dāri?}/0,1,2
+fw: یه زن دیگه داری؟ || ye zan-e dige dāri?
+la: عندك مرا تانية؟{'andak mara tānye?}/0,1,2
+eg: عندك مراة تانية؟ || 'andak mirāt tanya?
+ms: هل لديك زوجة أخرى؟ || hal ladayka zawjatun ukhrā?
+he: יש לך אישה אחרת?{yesh lecha isha acheret?}/0,1,2
+tr: Başka/1 ; karın/2 ; mı var?/0
+= 1283 We had breakfast together at the table.
+pt: Tomamos café da manhã/0,1 ; juntas/2 ; na mesa/3
+fa: با هم سر میز صبحونه خوردیم.{bā ham sar-e miz sobhune khordim.}/0,1,2,3
+fw: با هم سر میز صبحونه خوردیم. || bā ham sar-e miz sobhune khordim.
+la: فطرنا سوا عالطاولة.{faṭarna sawa 'aṭ-ṭāwle.}/0,1,2,3
+eg: فطرنا مع بعض على الترابيزة. || faṭarna ma'a ba'ḍ 'ala t-tarabēza.
+ms: تناولنا الفطور معًا على الطاولة. || tanāwalnā l-fuṭūra ma'an 'ala ṭ-ṭāwila.
+he: אכלנו ארוחת בוקר ביחד ליד השולחן.{achalnu aruchat boker beyachad leyad hashulchan.}/0,1,2,3
+tr: Masada/3 ; birlikte/2 ; kahvaltı yaptık/0,1
+= 1284 But my belly hurt.
+pt: Mas/0 ; minha barriga/1 ; doía/2
+fa: ولی شکمم درد می‌کرد.{vali shekamam dard mikard.}/0,1,2
+fw: ولی شکمم درد می‌کرد. || vali shekamam dard mikard.
+la: بس بطني كان عم يوجعني.{bass baṭni kān 'am yūja'ni.}/0,1,2
+eg: بس بطني كانت بتوجعني. || bass baṭni kānit betewga'ni.
+ms: لكن بطني كان يؤلمني. || lākin baṭnī kāna yu'limunī.
+he: אבל כאבה לי הבטן.{aval ka'ava li habeten.}/0,1,2
+tr: Ama/0 ; karnım/1 ; ağrıyordu/2
+= 1285 Then we went to buy medicine for my belly.
+pt: Depois/0 ; fomos comprar/1 ; remédio/2 ; pra minha barriga/3
+fa: بعد رفتیم برای شکمم دارو بخریم.{ba'd raftim barā-ye shekamam dāru bekharim.}/0,1,2,3
+fw: بعد رفتیم برای شکمم دارو بخریم. || ba'd raftim barā-ye shekamam dāru bekharim.
+la: بعدين رحنا نشتري دوا لبطني.{ba'dēn riḥna nishtri dawa la-baṭni.}/0,1,2,3
+eg: بعدين رحنا نشتري دوا لبطني. || ba'dēn ruḥna nishtiri dawa li-baṭni.
+ms: بعد ذلك ذهبنا لشراء دواء لبطني. || ba'da dhālika dhahabnā li-shirā'i dawā'in li-baṭnī.
+he: אחר כך הלכנו לקנות תרופה לבטן.{achar kach halachnu liknot trufa labeten.}/0,1,2,3
+tr: Sonra/0 ; karnım için/3 ; ilaç/2 ; almaya gittik/1
+= 1286 But at the pharmacy, there was nobody.
+pt: Mas/0 ; na farmácia/1 ; não tinha ninguém/2
+fa: ولی تو داروخونه هیچکی نبود.{vali tu dārukhune hichki nabud.}/0,1,2
+fw: ولی تو داروخونه هیچکی نبود. || vali tu dārukhune hichki nabud.
+la: بس بالصيدلية ما كان في حدا.{bass biṣ-ṣaydaliyye ma kān fī ḥada.}/0,1,2
+eg: بس في الصيدلية مكانش فيه حد. || bass fi ṣ-ṣaydaliyya makānsh fīh ḥadd.
+ms: لكن لم يكن هناك أحد في الصيدلية. || lākin lam yakun hunāka aḥadun fi ṣ-ṣaydaliyya.
+he: אבל בבית המרקחת לא היה אף אחד.{aval bebeit hamirkachat lo haya af echad.}/0,1,2
+tr: Ama/0 ; eczanede/1 ; kimse yoktu/2
+= 1287 After the pharmacy, I went home.
+pt: Depois da farmácia/0 ; eu fui/1 ; pra casa/2
+fa: بعد از داروخونه رفتم خونه.{ba'd az dārukhune raftam khune.}/0,1,2
+fw: بعد از داروخونه رفتم خونه. || ba'd az dārukhune raftam khune.
+la: بعد الصيدلية رحت عالبيت.{ba'd iṣ-ṣaydaliyye riḥt 'al-bēt.}/0,1,2
+eg: بعد الصيدلية روّحت البيت. || ba'd iṣ-ṣaydaliyya rawwaḥt il-bēt.
+ms: بعد الصيدلية ذهبت إلى البيت. || ba'da ṣ-ṣaydaliyya dhahabtu ila l-bayt.
+he: אחרי בית המרקחת הלכתי הביתה.{acharei beit hamirkachat halachti habayta.}/0,1,2
+tr: Eczaneden sonra/0 ; eve/2 ; gittim/1
+= 1288 So I went to sleep. Good night!
+pt: Então/0 ; fui dormir/1 ; Boa noite!/2
+fa: پس رفتم خوابیدم. شب بخیر!{pas raftam khābidam. shab bekheyr!}/0,1,2
+fw: پس رفتم خوابیدم. شب بخیر! || pas raftam khābidam. shab bekheyr!
+la: فرحت نمت. تصبحوا على خير!{fa-riḥt nimt. tiṣbaḥu 'ala khēr!}/0,1,2
+eg: فرحت نمت. تصبحوا على خير! || fa-ruḥt nimt. tiṣbaḥu 'ala khēr!
+ms: لذلك ذهبت لأنام. تصبحون على خير! || li-dhālika dhahabtu li-anām. tuṣbiḥūna 'alā khayr!
+he: אז הלכתי לישון. לילה טוב!{az halachti lishon. laila tov!}/0,1,2
+tr: Ben de/0 ; yatmaya gittim/1 ; İyi geceler!/2

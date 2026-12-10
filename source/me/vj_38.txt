@@ -1,0 +1,39 @@
+= 1276 She's speaking the village dialect.
+vi: Bà ấy đang nói/0 ; tiếng làng quê/1
+ja: 村の方言を{mura no hōgen o}/1 ; 話してる{hanashiteru}/0
+= 1277 We're from Hoiping.
+vi: Chúng tôi là/0 ; người Khai Bình/1
+ja: 私たちは{watashitachi wa}/0 ; 開平の出身です{kaihei no shusshin desu}/1
+= 1278 We're Sze Yup people, right?
+vi: Chúng tôi là/0 ; người Tứ Ấp/1 ; phải không?/2
+ja: 私たちは{watashitachi wa}/0 ; 四邑の人{shiyū no hito}/1 ; でしょ？{desho}/2
+= 1279 Hoiping and Taishan are very similar.
+vi: Khai Bình và Đài Sơn/0 ; rất/1 ; giống nhau/2
+ja: 開平と台山は{kaihei to taizan wa}/0 ; とても{totemo}/1 ; 似てる{niteru}/2
+= 1280 It's the same area.
+vi: Là/0 ; cùng/1 ; một vùng/2
+ja: 同じ{onaji}/1 ; 地域{chiiki}/2 ; だよ{da yo}/0
+= 1281 Today I woke up, and next to me I had... ice cream!
+vi: Hôm nay tôi thức dậy/0 ; và bên cạnh tôi/1 ; có/2 ; kem!/3
+ja: 今日起きたら{kyō okitara}/0 ; 隣に{tonari ni}/1 ; アイスが{aisu ga}/3 ; あった{atta}/2
+= 1282 Do you have another wife?
+vi: Anh có/0 ; vợ/2 ; khác à?/1
+ja: 他に{hoka ni}/1 ; 奥さんが{okusan ga}/2 ; いるの？{iru no}/0
+= 1283 We had breakfast together at the table.
+vi: Chúng tôi/0 ; ăn sáng/1 ; cùng nhau/2 ; ở bàn/3
+ja: テーブルで{tēburu de}/3 ; 一緒に{issho ni}/2 ; 朝ごはんを食べた{asagohan o tabeta}/0,1
+= 1284 But my belly hurt.
+vi: Nhưng/0 ; bụng tôi/1 ; đau/2
+ja: でも{demo}/0 ; お腹が{onaka ga}/1 ; 痛かった{itakatta}/2
+= 1285 Then we went to buy medicine for my belly.
+vi: Sau đó/0 ; chúng tôi đi mua/1 ; thuốc/2 ; đau bụng/3
+ja: それから{sorekara}/0 ; お腹の{onaka no}/3 ; 薬を{kusuri o}/2 ; 買いに行った{kai ni itta}/1
+= 1286 But at the pharmacy, there was nobody.
+vi: Nhưng/0 ; ở nhà thuốc/1 ; không có ai/2
+ja: でも{demo}/0 ; 薬局には{yakkyoku ni wa}/1 ; 誰もいなかった{dare mo inakatta}/2
+= 1287 After the pharmacy, I went home.
+vi: Sau nhà thuốc/0 ; tôi/1 ; về nhà/1,2
+ja: 薬局のあと{yakkyoku no ato}/0 ; 家に{ie ni}/2 ; 帰った{kaetta}/1
+= 1288 So I went to sleep. Good night!
+vi: Thế là/0 ; tôi đi ngủ/1 ; Chúc ngủ ngon!/2
+ja: だから{dakara}/0 ; 寝た{neta}/1 ; おやすみ！{oyasumi}/2
