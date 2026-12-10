@@ -1,0 +1,20 @@
+= 1289 What would you like to eat?
+tl: Ano/0 ; ang gusto mong kainin?/1
+= 1290 Can you read Chinese?
+tl: Nakakabasa ka ba/0 ; ng Chinese?/1
+= 1291 Yeah, I'm a local, you know?
+tl: Oo/0 ; taga-rito ako/1 ; alam mo ba?/2
+= 1292 Which country are you from?
+tl: Taga-saang bansa/0 ; kayo?/1
+= 1293 Take a guess!
+tl: Hulaan mo!/0
+= 1294 You guessed it!
+tl: Tama ka!/0
+= 1295 Just kidding, I'm from Morocco.
+tl: Biro lang/0 ; taga-Morocco/2 ; ako/1
+= 1296 Morocco is in Africa.
+tl: Ang Morocco/0 ; ay nasa/1 ; Africa/2
+= 1297 Your Chinese is really good!
+tl: Ang galing/1,2 ; ng Chinese mo!/0
+= 1298 Thank you, auntie!
+tl: Salamat po/0 ; tita!/1

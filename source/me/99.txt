@@ -1,0 +1,90 @@
+= 1289 What would you like to eat?
+pt: O que/0 ; você quer comer?/1
+fa: چی میل دارین؟{chi meyl dārin?}/0,1
+fw: چی میل دارین؟ || chi meyl dārin?
+la: شو بدّك تاكل؟{shu baddak tākol?}/0,1
+eg: عايز تاكل إيه؟ || 'āyez tākol ēh?
+ms: ماذا تريد أن تأكل؟ || mādhā turīdu an ta'kul?
+he: מה תרצה לאכול?{ma tirtse le'echol?}/0,1
+tr: Ne/0 ; yemek istersin?/1
+= 1290 Can you read Chinese?
+pt: Você consegue ler/0 ; chinês?/1
+fa: چینی می‌تونی بخونی؟{chini mituni bekhuni?}/0,1
+fw: چینی می‌تونی بخونی؟ || chini mituni bekhuni?
+la: بتعرف تقرا صيني؟{bta'ref ti'ra ṣīni?}/0,1
+eg: بتعرف تقرا صيني؟ || bti'raf ti'ra ṣīni?
+ms: هل تستطيع قراءة الصينية؟ || hal tastaṭī'u qirā'ata ṣ-ṣīniyya?
+he: אתה יודע לקרוא סינית?{ata yode'a likro sinit?}/0,1
+tr: Çince/1 ; okuyabiliyor musun?/0
+= 1291 Yeah, I'm a local, you know?
+pt: É/0 ; eu sou daqui/1 ; sabia?/2
+fa: آره، من بچه‌ی همین‌جام، می‌دونی؟{āre, man bachche-ye hamin-jām, miduni?}/0,1,2
+fw: آره، من بچه‌ی همین‌جام، می‌دونی؟ || āre, man bachche-ye hamin-jām, miduni?
+la: إي، أنا من هون، بتعرف؟{ē, ana min hōn, bta'ref?}/0,1,2
+eg: أيوه، أنا من هنا، عارفة؟ || aywa, ana min hina, 'arfa?
+ms: نعم، أنا من هنا، أتعرفين؟ || na'am, ana min hunā, a-ta'rifīn?
+he: כן, אני מקומי, את יודעת?{ken, ani mekomi, at yoda'at?}/0,1,2
+tr: Evet/0 ; ben buralıyım/1 ; biliyor musun?/2
+= 1292 Which country are you from?
+pt: De que país/0 ; vocês são?/1
+fa: اهل کدوم کشورین؟{ahl-e kodum keshvarin?}/0,1
+fw: اهل کدوم کشورین؟ || ahl-e kodum keshvarin?
+la: من أيّ بلد إنتو؟{min ayy balad intu?}/0,1
+eg: إنتو من أنهي بلد؟ || intu min anhi balad?
+ms: من أي بلد أنتم؟ || min ayyi baladin antum?
+he: מאיזו מדינה אתם?{me'eizo medina atem?}/0,1
+tr: Hangi ülkedensiniz?/0,1
+= 1293 Take a guess!
+pt: Adivinha!/0
+fa: حدس بزن!{hads bezan!}/0
+fw: حدس بزن! || hads bezan!
+la: حزّري!{ḥazzri!}/0
+eg: خمّني! || khammini!
+ms: خمّني! || khammini!
+he: תנחשי!{tenachshi!}/0
+tr: Tahmin et!/0
+= 1294 You guessed it!
+pt: Acertou!/0
+fa: درست حدس زدی!{dorost hads zadi!}/0
+fw: درست حدس زدی! || dorost hads zadi!
+la: حزّرتي صح!{ḥazzarti ṣaḥḥ!}/0
+eg: خمّنتي صح! || khammanti ṣaḥḥ!
+ms: أصبتِ! || aṣabti!
+he: ניחשת נכון!{nichasht nachon!}/0
+tr: Bildin!/0
+= 1295 Just kidding, I'm from Morocco.
+pt: Brincadeira/0 ; eu sou/1 ; do Marrocos/2
+fa: شوخی کردم، من مراکشی‌ام.{shukhi kardam, man marākeshi-am.}/0,1,2
+fw: شوخی کردم، من مراکشی‌ام. || shukhi kardam, man marākeshi-am.
+la: عم بمزح، أنا من المغرب.{'am bimzaḥ, ana min il-maghrib.}/0,1,2
+eg: بهزر، أنا من المغرب. || bahazzar, ana min il-maghrib.
+ms: أمزح فقط، أنا من المغرب. || amzaḥu faqaṭ, ana mina l-maghrib.
+he: סתם צחקתי, אני ממרוקו.{stam tsachakti, ani mi-maroko.}/0,1,2
+tr: Şaka yaptım/0 ; ben/1 ; Faslıyım/2
+= 1296 Morocco is in Africa.
+pt: Marrocos/0 ; fica na/1 ; África/2
+fa: مراکش تو آفریقاست.{marākesh tu āfriqāst.}/0,1,2
+fw: مراکش تو آفریقاست. || marākesh tu āfriqāst.
+la: المغرب بأفريقيا.{il-maghrib b-afrī'ya.}/0,1,2
+eg: المغرب في أفريقيا. || il-maghrib fi afri'ya.
+ms: المغرب في أفريقيا. || al-maghribu fī afrīqiyā.
+he: מרוקו נמצאת באפריקה.{maroko nimtset be'afrika.}/0,1,2
+tr: Fas/0 ; Afrika'da/1,2
+= 1297 Your Chinese is really good!
+pt: Seu chinês/0 ; é/1 ; muito bom!/2
+fa: چینیت خیلی خوبه!{chini-t kheyli khube!}/0,1,2
+fw: چینیت خیلی خوبه! || chini-t kheyli khube!
+la: الصيني تبعك كتير منيح!{iṣ-ṣīni taba'ak ktīr mnīḥ!}/0,1,2
+eg: الصيني بتاعك حلو قوي! || iṣ-ṣīni betā'ak ḥilw awi!
+ms: لغتك الصينية جيدة جدًا! || lughatuka ṣ-ṣīniyya jayyida jiddan!
+he: הסינית שלך ממש טובה!{hasinit shelcha mamash tova!}/0,1,2
+tr: Çincen/0 ; çok/1 ; iyi!/2
+= 1298 Thank you, auntie!
+pt: Obrigado/0 ; tia/1
+fa: مرسی خاله!{mersi khāle!}/0,1
+fw: مرسی خاله! || mersi khāle!
+la: شكراً يا خالتي!{shukran ya khālti!}/0,1
+eg: شكراً يا طنط! || shukran ya ṭanṭ!
+ms: شكرًا يا خالة! || shukran yā khāla!
+he: תודה, דודה!{toda, doda!}/0,1
+tr: Teşekkürler/0 ; teyze/1

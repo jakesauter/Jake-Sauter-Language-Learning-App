@@ -1,0 +1,109 @@
+@ "I'm a Local!" | What would you like to eat?
+g: what would you like / to eat
+y: 你想食/nei5 soeng2 sik6/1 ; 乜嘢?/mat1 je5/0
+m: 你想吃/nǐ xiǎng chī/1 ; 什么？/shén me/0
+t: 你想吃/ni33 ɬiaŋ55 hiak33/1 ; 乜嘢?/mɔt55 yia33/0
+s: ¿Qué/0 ; quiere comer?/1
+f: Qu'est-ce que/0 ; vous voulez manger ?/1
+d: Was/0 ; möchtest du essen?/1
+n: From a reel where a young Moroccan traveler walks into a Chinese restaurant and pretends to be a local. The aunties can't stop laughing.
+nt: 想 ɬiaŋ55, 吃 hiak33, 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ "I'm a Local!" | Can you read Chinese?
+g: can you read / Chinese
+y: 你睇唔睇得明/nei5 tai2 m4 tai2 dak1 ming4/0 ; 中文?/zung1 man2/1
+m: 你看得懂/nǐ kàn de dǒng/0 ; 中文吗？/zhōng wén ma/1
+t: 你睇唔睇得明/ni33 hai55 m22 hai55 ak55 mein22/0? ; 唐文?/hɔŋ22 mun22/1?
+s: ¿Puede leer/0 ; chino?/1
+f: Vous savez lire/0 ; le chinois ?/1
+d: Kannst du/0 ; Chinesisch/1 ; lesen?/0
+n: 看得懂 "look-able-understand" = can read and understand it.
+nt: 睇 hai55 "to see" and 明 mein22 "to understand" are in Stephen Li's dictionary. 唐文 for written Chinese is not confirmed.
+
+@ "I'm a Local!" | Yeah, I'm a local, you know?
+g: yeah / I'm a local / you know
+y: 係呀/hai6 aa3/0 ; 我係本地人/ngo5 hai6 bun2 dei6 jan4/1 ; 知唔知?/zi1 m4 zi1/2
+m: 对啊/duì a/0 ; 我是本地的/wǒ shì běn dì de/1 ; 知道吧/zhī dào ba/2
+t: 系呀/hai32 a33/0? ; 我系本地人/ŋɔi33 hai32 bɔn55 i32 ŋin22/1 ; 知唔知𡃴/i33 m22 i33 tui22/2?
+s: Sí/0 ; soy de aquí/1 ; ¿sabe?/2
+f: Oui/0 ; je suis d'ici/1 ; vous savez ?/2
+d: Ja/0 ; ich bin von hier/1 ; weißt du?/2
+n: He says it with a straight face. Nobody believes him.
+nt: 本地 bɔn55 i32 "local" (from the saying 本地姜唔辣 "local ginger isn't hot") and 系 hai32 are in Stephen Li's dictionary.
+
+@ "I'm a Local!" | Which country are you from?
+g: which country / are you from
+y: 你哋係/nei5 dei6 hai6/1 ; 邊個國家嘅?/bin1 go3 gwok3 gaa1 ge3/0
+m: 你们是/nǐ men shì/1 ; 哪个国家的？/nǎ ge guó jiā de/0
+t: 你地系/ni33 ei32 hai32/1? ; 哪个国家个?/nai21 gɔi33 gɔk55 ga33 gɔi33/0
+s: ¿De qué país/0 ; son?/1
+f: Vous venez/1 ; de quel pays ?/0
+d: Aus welchem Land/0 ; kommt ihr?/1
+n: The auntie isn't fooled.
+nt: 哪个 nai21 gɔi33 "which one" and 国家 gɔk55 ga33 "country" are in Stephen Li's dictionary.
+
+@ "I'm a Local!" | Take a guess!
+g: take a guess
+y: 你估吓/nei5 gu2 haa5/0
+m: 你猜一下/nǐ cāi yí xià/0
+t: 你估下/ni33 gu55 ha21/0
+s: ¡Adivine!/0
+f: Devinez !/0
+d: Rate mal!/0
+n: Cantonese and Taishanese say 估 "guess"; Mandarin says 猜.
+nt: 估 gu55 "to guess" and 下 ha21 (from 试下) are in Stephen Li's dictionary.
+
+@ "I'm a Local!" | You guessed it!
+g: you guessed it
+y: 估啱咗!/gu2 ngaam1 zo2/0
+m: 猜对了！/cāi duì le/0
+t: 估中/gu55 dzəŋ33/0
+s: ¡Adivinó!/0
+f: Vous avez deviné !/0
+d: Richtig geraten!/0
+n: (She guessed Xinjiang, and he says yes... for now.)
+nt: 估中 gu55 dzəŋ33 "to guess correctly" is in Stephen Li's dictionary.
+
+@ "I'm a Local!" | Just kidding, I'm from Morocco.
+g: just kidding / I'm from / Morocco
+y: 講笑咋/gong2 siu3 zaa3/0 ; 我係/ngo5 hai6/1 ; 摩洛哥人/mo1 lok3 go1 jan4/2
+m: 跟你开玩笑/gēn nǐ kāi wán xiào/0 ; 我是/wǒ shì/1 ; 摩洛哥的/mó luò gē de/2
+t: 讲笑/gɔŋ55 ɬiau335/0 ; 我系/ŋɔi33 hai32/1 ; 摩洛哥人/mɔ22 lɔk32 gɔ55 ŋin22/2?
+s: Es broma/0 ; soy/1 ; de Marruecos/2
+f: Je plaisante/0 ; je suis/1 ; du Maroc/2
+d: Nur Spaß/0 ; ich komme/1 ; aus Marokko/2
+n: The reveal.
+nt: 讲笑 gɔŋ55 ɬiau335 "to joke" is in Stephen Li's dictionary. 摩洛哥 is not confirmed.
+
+@ "I'm a Local!" | Morocco is in Africa.
+g: Morocco / is in / Africa
+y: 摩洛哥/mo1 lok3 go1/0 ; 喺/hai2/1 ; 非洲/fei1 zau1/2
+m: 摩洛哥/mó luò gē/0 ; 在/zài/1 ; 非洲/fēi zhōu/2
+t: 摩洛哥/mɔ22 lɔk32 gɔ55/0? ; 喺/hai55/1? ; 非洲/fi33 dziu33/2?
+s: Marruecos/0 ; está en/1 ; África/2
+f: Le Maroc/0 ; est en/1 ; Afrique/2
+d: Marokko/0 ; liegt in/1 ; Afrika/2
+n: She thought Morocco was near Russia.
+nt: Country and continent names are not confirmed.
+
+@ "I'm a Local!" | Your Chinese is really good!
+g: your Chinese / is really / good
+y: 你啲中文/nei5 di1 zung1 man2/0 ; 講得/gong2 dak1/1 ; 好好喎/hou2 hou2 wo3/2
+m: 你的中文/nǐ de zhōng wén/0 ; 讲得/jiǎng de/1 ; 很好诶/hěn hǎo ei/2
+t: 你个唐话/ni33 gɔi33 hɔŋ22 va325/0 ; 讲得/gɔŋ55 ak55/1 ; 几好/gi55 hɔu55/2
+s: Hablas/1 ; muy bien/2 ; chino/0
+f: Tu parles/1 ; très bien/2 ; chinois/0
+d: Dein Chinesisch/0 ; ist/1 ; richtig gut/2
+n: Taishanese calls spoken Chinese 唐话 hɔŋ22 va325, "Tang speech."
+nt: 唐话 hɔŋ22 va325 "spoken Chinese", 讲 gɔŋ55 and 几好 gi55 hɔu55 "pretty good" are in Stephen Li's dictionary.
+
+@ "I'm a Local!" | Thank you, auntie!
+g: thank you / auntie
+y: 多謝/do1 ze6/0 ; 阿姨/aa3 ji1/1
+m: 谢谢/xiè xie/0 ; 阿姨/ā yí/1
+t: 多谢/ɔ33 dia32/0 ; 阿姨/a33 yi21/1?
+s: Gracias/0 ; tía/1
+f: Merci/0 ; madame/1
+d: Danke/0 ; Tantchen/1
+n: Calling an older woman 阿姨 "auntie" is warm and polite everywhere in China.
+nt: 多谢 ɔ33 dia32 "thank you" is in Stephen Li's dictionary. 阿姨 is not confirmed.

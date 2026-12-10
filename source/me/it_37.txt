@@ -1,0 +1,20 @@
+= 1289 What would you like to eat?
+it: Cosa/0 ; vuoi mangiare?/1
+= 1290 Can you read Chinese?
+it: Sai leggere/0 ; il cinese?/1
+= 1291 Yeah, I'm a local, you know?
+it: Sì/0 ; sono di qui/1 ; sa?/2
+= 1292 Which country are you from?
+it: Di che paese/0 ; siete?/1
+= 1293 Take a guess!
+it: Indovini!/0
+= 1294 You guessed it!
+it: Indovinato!/0
+= 1295 Just kidding, I'm from Morocco.
+it: Scherzo/0 ; sono/1 ; del Marocco/2
+= 1296 Morocco is in Africa.
+it: Il Marocco/0 ; è in/1 ; Africa/2
+= 1297 Your Chinese is really good!
+it: Parli/1 ; benissimo/2 ; il cinese/0
+= 1298 Thank you, auntie!
+it: Grazie/0 ; signora!/1
