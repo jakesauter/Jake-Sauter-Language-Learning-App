@@ -1,0 +1,76 @@
+@ Who Said You Could Go Out? | What time did you ask for permission?
+g: what time / did you ask / for permission
+y: 你幾點/nei5 gei2 dim2/0 ; 問過/man6 gwo3/1 ; 我准唔准/ngo5 zeon2 m4 zeon2/2
+m: 你几点/nǐ jǐ diǎn/0 ; 问过/wèn guo/1 ; 我同不同意/wǒ tóng bu tóng yì/2
+t: 你几点/ni33 gi55 iam55/0? ; 问过/mun32 kɔ33/1? ; 我准唔准/ŋɔi33 dzun55 m22 dzun55/2
+s: ¿A qué hora/0 ; pediste/1 ; permiso?/2
+f: À quelle heure/0 ; tu as demandé/1 ; la permission ?/2
+d: Wann/0 ; hast du/1 ; um Erlaubnis gefragt?/1,2
+n: From a Mexican couple's comedy reel: he's heading out, and she wants to know when exactly he asked permission.
+nt: 问 mun32 "to ask" and 准 dzun55 "to allow, permit" are in Stephen Li's dictionary. 几点 gi55 iam55 "what time" is not confirmed.
+
+@ Who Said You Could Go Out? | My mom isn't here for me to ask.
+g: my mom / isn't here / for me to ask
+y: 我阿媽/ngo5 aa3 maa1/0 ; 唔喺度/m4 hai2 dou6/1 ; 畀我問/bei2 ngo5 man6/2
+m: 我妈/wǒ mā/0 ; 不在/bú zài/1 ; 让我问/ràng wǒ wèn/2
+t: 我阿妈/ŋɔi33 a33 ma55/0 ; 唔喺度/m22 hai55 u32/1? ; 畀我问/i55 ŋɔi33 mun32/2
+s: No está/1 ; mi mamá/0 ; para pedirle permiso/2
+f: Ma mère/0 ; n'est pas là/1 ; pour que je lui demande/2
+d: Meine Mutter/0 ; ist nicht da/1 ; zum Fragen/2
+n: His comeback: he only asks his mom, and she isn't around.
+nt: 阿妈 a33 ma55, 畀 i55 "to let" and 问 mun32 are in Stephen Li's dictionary. 唔喺度 "not here" is not confirmed.
+
+@ Who Said You Could Go Out? | You have to let me know.
+g: you have to / let me know
+y: 你要/nei5 jiu3/0 ; 話我知/waa6 ngo5 zi1/1
+m: 你得/nǐ děi/0 ; 跟我说/gēn wǒ shuō/1
+t: 你要/ni33 yiau33/0 ; 开声/hɔi33 siaŋ33/1
+s: Tienes que/0 ; avisar/1
+f: Tu dois/0 ; me prévenir/1
+d: Du musst/0 ; mir Bescheid sagen/1
+n: Spanish "avisar" = to give someone a heads-up. Cantonese 話我知 is literally "tell me so I know."
+nt: 开声 hɔi33 siaŋ33 "to speak up, let me know" is in Stephen Li's dictionary. 要 yiau33 is from 唔紧要.
+
+@ Who Said You Could Go Out? | I come and go whenever I want.
+g: I / come and go / whenever I want
+y: 我/ngo5/0 ; 鍾意幾時/zung1 ji3 gei2 si4/2 ; 出入就幾時出入/ceot1 jap6 zau6 gei2 si4 ceot1 jap6/1
+m: 我/wǒ/0 ; 想什么时候/xiǎng shén me shí hou/2 ; 出去回来都行/chū qù huí lái dōu xíng/1
+t: 我/ŋɔi33/0 ; 随时/tui22 si22/2 ; 出入/tsut55 yip32/1?
+s: Yo/0 ; salgo y entro/1 ; cuando quiero/2
+f: Je/0 ; vais et viens/1 ; quand je veux/2
+d: Ich/0 ; komme und gehe/1 ; wann ich will/2
+n: His big declaration of independence...
+nt: 随时 tui22 si22 "whenever, anytime", 出 tsut55 "go out" and 入 yip32 "enter" are in Stephen Li's dictionary. 出入 as one word is not confirmed.
+
+@ Who Said You Could Go Out? | When I go out, I'll just let you know.
+g: when I go out / I'll just / let you know
+y: 我出去嗰陣/ngo5 ceot1 heoi3 go2 zan6/0 ; 就/zau6/1 ; 話你知/waa6 nei5 zi1/2
+m: 我出去的时候/wǒ chū qù de shí hou/0 ; 就/jiù/1 ; 跟你说一声/gēn nǐ shuō yì shēng/2
+t: 我出街个阵/ŋɔi33 tsut55 gai21 gɔi33 dzin32/0? ; 就/diu32/1 ; 通知你/həŋ33 dzi33 ni33/2
+s: Cuando yo salga/0 ; nomás/1 ; te voy a avisar/2
+f: Quand je sortirai/0 ; je vais juste/1 ; te prévenir/2
+d: Wenn ich rausgehe/0 ; sag ich dir/2 ; einfach/1 ; Bescheid/2
+n: ...which turns into a compromise. "Nomás" (just, only) is very Mexican.
+nt: 出街 tsut55 gai21 "to go out", 就 diu32 and 通知 həŋ33 dzi33 "to notify" are in Stephen Li's dictionary. 个阵 "when" is not confirmed.
+
+@ Who Said You Could Go Out? | I'll be right back.
+g: I'll be / right back
+y: 我/ngo5/0 ; 一陣就返/jat1 zan6 zau6 faan1/1
+m: 我/wǒ/0 ; 马上回来/mǎ shàng huí lái/1
+t: 我/ŋɔi33/0 ; 一阵就返来/yit55 jin215 diu32 fan33 lɔi22/1
+s: Ahorita/1 ; vengo/0
+f: Je reviens/0 ; tout de suite/1
+d: Ich bin/0 ; gleich zurück/1
+n: Mexican "ahorita" can mean "right now"... or "eventually." Context is everything.
+nt: 一阵 yit55 jin215 "a little while", 就 diu32 and 返来 fan33 lɔi22 "to come back" are in Stephen Li's dictionary.
+
+@ Who Said You Could Go Out? | Just give me your blessing and wish me well.
+g: just / give me your blessing / and wish me well
+y: 淨係/zing6 hai6/0 ; 祝福我/zuk1 fuk1 ngo5/1 ; 保佑我順順利利/bou2 jau6 ngo5 seon6 seon6 lei6 lei6/2
+m: 只要/zhǐ yào/0 ; 祝福我/zhù fú wǒ/1 ; 保佑我一切顺利/bǎo yòu wǒ yí qiè shùn lì/2
+t: 净系/dein32 hai32/0 ; 祝福我/dzək55 fək55 ŋɔi33/1 ; 保佑我/bɔu55 yiu32 ŋɔi33/2
+s: Nomás/0 ; dame la bendición/1 ; y que me vaya bien/2
+f: Donne-moi juste/0 ; ta bénédiction/1 ; et souhaite-moi bonne chance/2
+d: Gib mir einfach/0 ; deinen Segen/1 ; und wünsch mir Glück/2
+n: "Dame la bendición" (give me your blessing) is a real Mexican goodbye, often said to mom on the way out the door.
+nt: 净系 dein32 hai32 "only", 祝福 dzək55 fək55 "to bless" and 保佑 bɔu55 yiu32 "bless, protect" are in Stephen Li's dictionary.

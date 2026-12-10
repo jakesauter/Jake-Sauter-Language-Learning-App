@@ -1,0 +1,38 @@
+= 1257 What time did you ask for permission?
+tl: Anong oras/0 ; ka nagpaalam/1,2
+= 1258 My mom isn't here for me to ask.
+tl: Wala rito/1 ; ang nanay ko/0 ; para magpaalam/2
+= 1259 You have to let me know.
+tl: Dapat/0 ; sabihan mo ako/1
+= 1260 I come and go whenever I want.
+tl: Lumalabas at pumapasok/1 ; ako/0 ; kung kailan ko gusto/2
+= 1261 When I go out, I'll just let you know.
+tl: Pag lalabas ako/0 ; sasabihan na lang/1,2 ; kita/2
+= 1262 I'll be right back.
+tl: Babalik/0 ; agad ako/1
+= 1263 Just give me your blessing and wish me well.
+tl: Basbasan mo na lang ako/0,1 ; at ipagdasal mong maging maayos ako/2
+= 1264 Here, we speak Spanish.
+tl: Dito/0 ; nagsasalita kami/1 ; ng Espanyol/2
+= 1265 This is a show in Spanish.
+tl: Ito ay/0 ; isang programa/1 ; sa Espanyol/2
+= 1266 Your name is Luna, not "Moon."
+tl: Ang pangalan mo ay/0 ; Luna/1 ; hindi "Moon"/2
+= 1267 Where are you from?
+tl: Taga-saan/0 ; ka?/1
+= 1268 Speak Spanish to me!
+tl: Kausapin mo ako/0,2 ; sa Espanyol!/1
+= 1269 Do you understand me?
+tl: Naiintindihan/0 ; mo ba ako?/1
+= 1270 Someone who speaks two languages is called bilingual.
+tl: Ang nagsasalita/0 ; ng dalawang wika/1 ; ay tinatawag na/2 ; bilingual/3
+= 1271 Someone who speaks three is called trilingual.
+tl: Ang nagsasalita/0 ; ng tatlo/1 ; ay tinatawag na/2 ; trilingual/3
+= 1272 And someone who speaks one? American!
+tl: E ang nagsasalita ng isa/0 ; ano'ng tawag?/1 ; Amerikano!/2
+= 1273 You're not American, you're Colombian.
+tl: Hindi ka/0 ; Amerikana/1 ; ikaw ay/2 ; Colombiana/3
+= 1274 Yes, ma'am.
+tl: Opo/0 ; ma'am/1
+= 1275 Great, let's speak Spanish!
+tl: Mabuti/0 ; mag-usap tayo/1 ; sa Espanyol!/2

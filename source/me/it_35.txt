@@ -1,0 +1,38 @@
+= 1257 What time did you ask for permission?
+it: A che ora/0 ; hai chiesto/1 ; il permesso?/2
+= 1258 My mom isn't here for me to ask.
+it: Mia madre/0 ; non c'è/1 ; per chiederle il permesso/2
+= 1259 You have to let me know.
+it: Devi/0 ; avvisarmi/1
+= 1260 I come and go whenever I want.
+it: Io/0 ; entro ed esco/1 ; quando voglio/2
+= 1261 When I go out, I'll just let you know.
+it: Quando esco/0 ; ti/2 ; avviso/2 ; e basta/1
+= 1262 I'll be right back.
+it: Torno/0 ; subito/1
+= 1263 Just give me your blessing and wish me well.
+it: Dammi solo/0 ; la tua benedizione/1 ; e augurami buona fortuna/2
+= 1264 Here, we speak Spanish.
+it: Qui/0 ; si parla/1 ; spagnolo/2
+= 1265 This is a show in Spanish.
+it: Questo è/0 ; un programma/1 ; in spagnolo/2
+= 1266 Your name is Luna, not "Moon."
+it: Ti chiami/0 ; Luna/1 ; non "Moon"/2
+= 1267 Where are you from?
+it: Di dove/0 ; sei?/1
+= 1268 Speak Spanish to me!
+it: Parlami/0,2 ; in spagnolo!/1
+= 1269 Do you understand me?
+it: Mi/1 ; capisci?/0
+= 1270 Someone who speaks two languages is called bilingual.
+it: Chi parla/0 ; due lingue/1 ; si chiama/2 ; bilingue/3
+= 1271 Someone who speaks three is called trilingual.
+it: Chi ne parla/0 ; tre/1 ; si chiama/2 ; trilingue/3
+= 1272 And someone who speaks one? American!
+it: E chi ne parla una/0 ; come si chiama?/1 ; Americano!/2
+= 1273 You're not American, you're Colombian.
+it: Non sei/0 ; americana/1 ; sei/2 ; colombiana/3
+= 1274 Yes, ma'am.
+it: Sì/0 ; signora/1
+= 1275 Great, let's speak Spanish!
+it: Bene/0 ; parliamo/1 ; spagnolo!/2

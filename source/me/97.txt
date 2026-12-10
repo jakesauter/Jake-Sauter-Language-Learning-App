@@ -1,0 +1,171 @@
+= 1257 What time did you ask for permission?
+pt: A que horas/0 ; você pediu/1 ; permissão?/2
+fa: ساعت چند اجازه گرفتی؟{sā'at chand ejāze gerefti?}/0,1,2
+fw: ساعت چند اجازه گرفتی؟ || sā'at chand ejāze gerefti?
+la: أيمتى استأذنت؟{ēmta sta'zant?}/0,1,2
+eg: استأذنت إمتى؟ || ista'zint imta?
+ms: في أي ساعة استأذنت؟ || fī ayyi sā'atin ista'dhanta?
+he: באיזו שעה ביקשת רשות?{be'eizo sha'a bikashta reshut?}/0,1,2
+tr: Saat kaçta/0 ; izin/2 ; istedin?/1
+= 1258 My mom isn't here for me to ask.
+pt: Minha mãe/0 ; não está aqui/1 ; pra eu pedir/2
+fa: مامانم اینجا نیست که ازش اجازه بگیرم.{māmānam injā nist ke azash ejāze begiram.}/0,1,2
+fw: مامانم اینجا نیست که ازش اجازه بگیرم. || māmānam injā nist ke azash ejāze begiram.
+la: إمي مش هون لإستأذنها.{immi mish hōn la-sta'zina.}/0,1,2
+eg: أمي مش هنا عشان أستأذنها. || ommi mish hina 'ashān asta'zinha.
+ms: أمي ليست هنا لأستأذنها. || ummī laysat hunā li-asta'dhinahā.
+he: אמא שלי לא פה כדי שאבקש ממנה.{ima sheli lo po kedei she'avakesh mimena.}/0,1,2
+tr: Annem/0 ; burada değil/1 ; ki izin isteyeyim/2
+= 1259 You have to let me know.
+pt: Você tem que/0 ; me avisar/1
+fa: باید بهم خبر بدی.{bāyad behem khabar bedi.}/0,1
+fw: باید بهم خبر بدی. || bāyad behem khabar bedi.
+la: لازم تخبّرني.{lāzem tkhabbirni.}/0,1
+eg: لازم تقولّي. || lāzim t'olli.
+ms: يجب أن تخبرني. || yajibu an tukhbiranī.
+he: אתה חייב להודיע לי.{ata chayav lehodi'a li.}/0,1
+tr: Bana/1 ; haber vermen lazım/0,1
+= 1260 I come and go whenever I want.
+pt: Eu/0 ; entro e saio/1 ; quando quero/2
+fa: من هر وقت بخوام میرم و میام.{man har vaqt bekhām miram o miyām.}/0,1,2
+fw: من هر وقت بخوام میرم و میام. || man har vaqt bekhām miram o miyām.
+la: أنا بفوت وبطلع إيمتى ما بدي.{ana bfūt w-boṭla' ēmta ma baddi.}/0,1,2
+eg: أنا بخرج وأدخل وقت ما أحب. || ana bakhrog w-adkhol wa't ma aḥebb.
+ms: أنا أخرج وأدخل متى أشاء. || ana akhruju wa-adkhulu matā ashā'.
+he: אני יוצא ונכנס מתי שבא לי.{ani yotse venichnas matai sheba li.}/0,1,2
+tr: Ben/0 ; istediğim zaman/2 ; girip çıkarım/1
+= 1261 When I go out, I'll just let you know.
+pt: Quando eu sair/0 ; eu só/1 ; te aviso/2
+fa: هر وقت بیرون رفتم، فقط بهت خبر میدم.{har vaqt birun raftam, faqat behet khabar midam.}/0,1,2
+fw: هر وقت بیرون رفتم، فقط بهت خبر میدم. || har vaqt birun raftam, faqat behet khabar midam.
+la: لما بطلع، بس بخبّرك.{lamma boṭla', bass bkhabbrik.}/0,1,2
+eg: لما أخرج، هقولك وبس. || lamma akhrog, ha'ullik w-bass.
+ms: عندما أخرج، سأخبرك فقط. || 'indamā akhruju, sa-ukhbiruki faqaṭ.
+he: כשאני יוצא, אני פשוט אודיע לך.{kshe'ani yotse, ani pashut odi'a lach.}/0,1,2
+tr: Çıkarken/0 ; sana/2 ; haber veririm/2 ; o kadar/1
+= 1262 I'll be right back.
+pt: Eu/0 ; já volto/1
+fa: الان برمی‌گردم.{alān barmigardam.}/0,1
+fw: الان برمی‌گردم. || alān barmigardam.
+la: هلّق براجع.{halla' brāje'.}/0,1
+eg: راجع على طول. || rāge' 'ala ṭūl.
+ms: سأعود حالًا. || sa-a'ūdu ḥālan.
+he: אני תכף חוזר.{ani techef chozer.}/0,1
+tr: Hemen/1 ; dönerim/0
+= 1263 Just give me your blessing and wish me well.
+pt: Só/0 ; me dá a bênção/1 ; e me deseja sorte/2
+fa: فقط دعام کن و برام آرزوی خیر کن.{faqat do'ām kon o barām ārezu-ye kheyr kon.}/0,1,2
+fw: فقط دعام کن و برام آرزوی خیر کن. || faqat do'ām kon o barām ārezu-ye kheyr kon.
+la: بس ادعيلي وتمنّيلي التوفيق.{bass id'ili w-tmannili t-tawfī'.}/0,1,2
+eg: بس ادعيلي وقوليلي ربنا معاك. || bass id'īli w-'olīli rabbena ma'āk.
+ms: فقط ادعي لي وتمني لي التوفيق. || faqaṭ ud'ī lī wa-tamannay lī t-tawfīq.
+he: רק תברכי אותי ותאחלי לי בהצלחה.{rak tevarchi oti ve'te'achli li behatslacha.}/0,1,2
+tr: Sadece/0 ; hayır duanı ver/1 ; ve bana iyi şanslar dile/2
+= 1264 Here, we speak Spanish.
+pt: Aqui/0 ; se fala/1 ; espanhol/2
+fa: اینجا اسپانیایی حرف می‌زنیم.{injā espāniyāyi harf mizanim.}/0,1,2
+fw: اینجا اسپانیایی حرف می‌زنیم. || injā espāniyāyi harf mizanim.
+la: هون منحكي إسباني.{hōn minḥki isbāni.}/0,1,2
+eg: هنا بنتكلم إسباني. || hina binitkallim isbāni.
+ms: هنا نتحدث الإسبانية. || hunā nataḥaddathu l-isbāniyya.
+he: פה מדברים ספרדית.{po medabrim sfaradit.}/0,1,2
+tr: Burada/0 ; İspanyolca/2 ; konuşulur/1
+= 1265 This is a show in Spanish.
+pt: Este é/0 ; um programa/1 ; em espanhol/2
+fa: این یه برنامه‌ی اسپانیایی‌زبونه.{in ye barnāme-ye espāniyāyi-zabune.}/0,1,2
+fw: این یه برنامه‌ی اسپانیایی‌زبونه. || in ye barnāme-ye espāniyāyi-zabune.
+la: هيدا برنامج بالإسباني.{hayda barnāmaj bil-isbāni.}/0,1,2
+eg: ده برنامج بالإسباني. || da barnāmeg bil-isbāni.
+ms: هذا برنامج باللغة الإسبانية. || hādhā barnāmajun bil-lughati l-isbāniyya.
+he: זאת תוכנית בספרדית.{zot tochnit bisfaradit.}/0,1,2
+tr: Bu/0 ; İspanyolca/2 ; bir program/1
+= 1266 Your name is Luna, not "Moon."
+pt: Você se chama/0 ; Luna/1 ; não "Moon"/2
+fa: اسمت لوناست، نه «مون».{esmet lunāst, na "mun".}/0,1,2
+fw: اسمت لوناست، نه «مون». || esmet lunāst, na "mun".
+la: إسمك لونا، مش "مون".{ismik lūna, mish "mūn".}/0,1,2
+eg: اسمك لونا، مش "مون". || ismik luna, mish "mūn".
+ms: اسمك لونا، لا "مون". || ismuki lūnā, lā "mūn".
+he: קוראים לך לונה, לא "מון".{kor'im lach luna, lo "moon".}/0,1,2
+tr: Senin adın/0 ; Luna/1 ; "Moon" değil/2
+= 1267 Where are you from?
+pt: De onde/0 ; você é?/1
+fa: اهل کجایی؟{ahl-e kojāi?}/0,1
+fw: اهل کجایی؟ || ahl-e kojāi?
+la: من وين إنتِ؟{min wēn inti?}/0,1
+eg: إنتِ منين؟ || inti minēn?
+ms: من أين أنتِ؟ || min ayna anti?
+he: מאיפה את?{me'eifo at?}/0,1
+tr: Nerelisin?/0,1
+= 1268 Speak Spanish to me!
+pt: Fala/0 ; espanhol/1 ; comigo!/2
+fa: با من اسپانیایی حرف بزن!{bā man espāniyāyi harf bezan!}/0,1,2
+fw: با من اسپانیایی حرف بزن! || bā man espāniyāyi harf bezan!
+la: احكيني إسباني!{iḥkīni isbāni!}/0,1,2
+eg: كلميني إسباني! || kallimīni isbāni!
+ms: كلميني بالإسبانية! || kallimīnī bil-isbāniyya!
+he: תדברי איתי ספרדית!{tedabri iti sfaradit!}/0,1,2
+tr: Benimle/2 ; İspanyolca/1 ; konuş!/0
+= 1269 Do you understand me?
+pt: Você/0 ; está me entendendo?/1
+fa: می‌فهمی چی میگم؟{mifahmi chi migam?}/0,1
+fw: می‌فهمی چی میگم؟ || mifahmi chi migam?
+la: فاهمتيني؟{fāhmetīni?}/0,1
+eg: فاهماني؟ || fahmāni?
+ms: هل تفهمينني؟ || hal tafhamīnanī?
+he: את מבינה אותי?{at mevina oti?}/0,1
+tr: Beni/1 ; anlıyor musun?/0
+= 1270 Someone who speaks two languages is called bilingual.
+pt: Quem fala/0 ; duas línguas/1 ; se chama/2 ; bilíngue/3
+fa: کسی که دو زبون بلده، بهش میگن دوزبانه.{kasi ke do zabun balade, behesh migan dozabāne.}/0,1,2,3
+fw: کسی که دو زبون بلده، بهش میگن دوزبانه. || kasi ke do zabun balade, behesh migan dozabāne.
+la: يلّي بيحكي لغتين بيسمّوه ثنائي اللغة.{yalli biḥki loghtēn bisammū thunā'i l-logha.}/0,1,2,3
+eg: اللي بيتكلم لغتين اسمه ثنائي اللغة. || illi biyitkallim lughtēn ismu tunā'i l-lugha.
+ms: من يتحدث لغتين يُسمى ثنائي اللغة. || man yataḥaddathu lughatayni yusammā thunā'iyya l-lugha.
+he: מי שמדבר שתי שפות נקרא דו-לשוני.{mi shemedaber shtei safot nikra du-leshoni.}/0,1,2,3
+tr: İki dil/1 ; konuşana/0 ; iki dilli/3 ; denir/2
+= 1271 Someone who speaks three is called trilingual.
+pt: Quem fala/0 ; três/1 ; chamam de/2 ; trilíngue/3
+fa: کسی که سه تا بلده، بهش میگن سه‌زبانه.{kasi ke se tā balade, behesh migan sezabāne.}/0,1,2,3
+fw: کسی که سه تا بلده، بهش میگن سه‌زبانه. || kasi ke se tā balade, behesh migan sezabāne.
+la: يلّي بيحكي تلاتة بيسمّوه ثلاثي اللغة.{yalli biḥki tlēte bisammū thulāthi l-logha.}/0,1,2,3
+eg: واللي بيتكلم تلاتة اسمه ثلاثي اللغة. || w-illi biyitkallim talāta ismu tulāti l-lugha.
+ms: ومن يتحدث ثلاثًا يُسمى ثلاثي اللغة. || wa-man yataḥaddathu thalāthan yusammā thulāthiyya l-lugha.
+he: מי שמדבר שלוש נקרא תלת-לשוני.{mi shemedaber shalosh nikra tlat-leshoni.}/0,1,2,3
+tr: Üç/1 ; dil konuşana/0 ; üç dilli/3 ; denir/2
+= 1272 And someone who speaks one? American!
+pt: E quem fala uma/0 ; como chamam?/1 ; Americano!/2
+fa: اونی که فقط یکی بلده چی؟ آمریکایی!{uni ke faqat yeki balade chi? āmrikāyi!}/0,1,2
+fw: اونی که فقط یکی بلده چی؟ آمریکایی! || uni ke faqat yeki balade chi? āmrikāyi!
+la: ويلّي بيحكي وحدة؟ أميركاني!{w-yalli biḥki waḥde? amērkāni!}/0,1,2
+eg: واللي بيتكلم واحدة بس؟ أمريكاني! || w-illi biyitkallim waḥda bass? amrikāni!
+ms: ومن يتحدث واحدة؟ أمريكي! || wa-man yataḥaddathu wāḥida? amrīkī!
+he: ומי שמדבר אחת? אמריקאי!{umi shemedaber achat? amerika'i!}/0,1,2
+tr: Ya tek dil konuşana/0 ; ne denir?/1 ; Amerikalı!/2
+= 1273 You're not American, you're Colombian.
+pt: Você não é/0 ; americana/1 ; você é/2 ; colombiana/3
+fa: تو آمریکایی نیستی، کلمبیایی هستی.{to āmrikāyi nisti, kolombiyāyi hasti.}/0,1,2,3
+fw: تو آمریکایی نیستی، کلمبیایی هستی. || to āmrikāyi nisti, kolombiyāyi hasti.
+la: إنتِ مش أميركانية، إنتِ كولومبية.{inti mish amērkāniyye, inti kolombiyye.}/0,1,2,3
+eg: إنتِ مش أمريكانية، إنتِ كولومبية. || inti mish amrikaniyya, inti kolombiyya.
+ms: أنتِ لستِ أمريكية، أنتِ كولومبية. || anti lasti amrīkiyya, anti kūlūmbiyya.
+he: את לא אמריקאית, את קולומביאנית.{at lo amerika'it, at kolombianit.}/0,1,2,3
+tr: Sen/2 ; Amerikalı/1 ; değilsin/0 ; Kolombiyalısın/3
+= 1274 Yes, ma'am.
+pt: Sim/0 ; senhora/1
+fa: بله خانم.{bale khānom.}/0,1
+fw: بله خانم. || bale khānom.
+la: إي، يا مدام.{ē, ya madām.}/0,1
+eg: حاضر يا هانم. || ḥāḍer ya hānem.
+ms: نعم سيدتي. || na'am sayyidatī.
+he: כן, גברתי.{ken, gvirti.}/0,1
+tr: Evet/0 ; efendim/1
+= 1275 Great, let's speak Spanish!
+pt: Que bom/0 ; vamos falar/1 ; espanhol/2
+fa: عالیه، بیا اسپانیایی حرف بزنیم!{āliye, biyā espāniyāyi harf bezanim!}/0,1,2
+fw: عالیه، بیا اسپانیایی حرف بزنیم! || āliye, biyā espāniyāyi harf bezanim!
+la: منيح، يلا نحكي إسباني!{mnīḥ, yalla niḥki isbāni!}/0,1,2
+eg: كويس، يلا نتكلم إسباني! || kwayyis, yalla nitkallim isbāni!
+ms: جيد، لنتحدث بالإسبانية! || jayyid, li-nataḥaddath bil-isbāniyya!
+he: יופי, בואי נדבר ספרדית!{yofi, bo'i nedaber sfaradit!}/0,1,2
+tr: Güzel/0 ; hadi/1 ; İspanyolca konuşalım/1,2

@@ -1,0 +1,131 @@
+@ Spanish Only! | Here, we speak Spanish.
+g: here / we speak / Spanish
+y: 喺度/hai2 dou6/0 ; 講/gong2/1 ; 西班牙文/sai1 baan1 ngaa4 man2/2
+m: 这里/zhè lǐ/0 ; 说/shuō/1 ; 西班牙语/xī bān yá yǔ/2
+t: 该处/kɔi21 tsui55/0 ; 讲/gɔŋ55/1 ; 西班牙话/ɬai33 ban33 ŋa22 va325/2?
+s: Aquí/0 ; se habla/1 ; español/2
+f: Ici/0 ; on parle/1 ; espagnol/2
+d: Hier/0 ; spricht man/1 ; Spanisch/2
+n: From a clip of a Spanish-language TV courtroom show, where the judge insists that a guest speak Spanish on her show.
+nt: 该处 kɔi21 tsui55 "here", 讲 gɔŋ55 and 话 va325 "(spoken) language" are in Stephen Li's dictionary. 西班牙话 is not confirmed.
+
+@ Spanish Only! | This is a show in Spanish.
+g: this is / a show / in Spanish
+y: 呢個係/ni1 go3 hai6/0 ; 西班牙文/sai1 baan1 ngaa4 man2/2 ; 節目/zit3 muk6/1
+m: 这是/zhè shì/0 ; 西班牙语/xī bān yá yǔ/2 ; 节目/jié mù/1
+t: 该个系/kɔi21 gɔi33 hai32/0 ; 西班牙话/ɬai33 ban33 ŋa22 va325/2? ; 节目/dɛt33 mək32/1?
+s: Esto es/0 ; un programa/1 ; en español/2
+f: C'est/0 ; une émission/1 ; en espagnol/2
+d: Das ist/0 ; eine Sendung/1 ; auf Spanisch/2
+n: In Chinese the description comes before the noun: "Spanish show."
+nt: 该个 kɔi21 gɔi33 and 系 hai32 are in Stephen Li's dictionary. 节目 "show" is not confirmed.
+
+@ Spanish Only! | Your name is Luna, not "Moon."
+g: your name is / Luna / not "Moon"
+y: 你叫/nei5 giu3/0 ; Luna/Luna/1 ; 唔係「月亮」/m4 hai6 jyut6 loeng6/2
+m: 你叫/nǐ jiào/0 ; Luna/Luna/1 ; 不是“月亮”/bú shì yuè liang/2
+t: 你个名系/ni33 gɔi33 miaŋ225 hai32/0 ; Luna/Luna/1 ; 唔系月光/m22 hai32 ŋut32 gɔŋ33/2?
+s: Te llamas/0 ; Luna/1 ; no "Moon"/2
+f: Tu t'appelles/0 ; Luna/1 ; pas « Moon »/2
+d: Du heißt/0 ; Luna/1 ; nicht „Moon“/2
+n: The guest translated her own name into English. The judge is not having it.
+nt: 名 miaŋ225 "name" and 月光 ŋut32 gɔŋ33 "moonlight" are in Stephen Li's dictionary.
+
+@ Spanish Only! | Where are you from?
+g: where / are you from
+y: 你係/nei5 hai6/1 ; 邊度人/bin1 dou6 jan4/0
+m: 你是/nǐ shì/1 ; 哪里人/nǎ lǐ rén/0
+t: 你系/ni33 hai32/1 ; 哪埞人/nai215 tiaŋ215 ŋin22/0?
+s: ¿De dónde/0 ; eres?/1
+f: Tu viens/1 ; d'où ?/0
+d: Woher/0 ; kommst du?/1
+n: Chinese asks "you are where-person?": 你是哪里人.
+nt: 哪 nai215 is in Stephen Li's dictionary. 哪埞人 as "where from" is not confirmed.
+
+@ Spanish Only! | Speak Spanish to me!
+g: speak / Spanish / to me
+y: 同我/tung4 ngo5/2 ; 講/gong2/0 ; 西班牙文/sai1 baan1 ngaa4 man2/1
+m: 跟我/gēn wǒ/2 ; 说/shuō/0 ; 西班牙语/xī bān yá yǔ/1
+t: 同我/həŋ22 ŋɔi33/2? ; 讲/gɔŋ55/0 ; 西班牙话/ɬai33 ban33 ŋa22 va325/1?
+s: Háblame/0,2 ; español/1
+f: Parle-moi/0,2 ; espagnol/1
+d: Sprich/0 ; Spanisch/1 ; mit mir/2
+n: Spanish attaches "me" to the end of the command: hábla + me.
+nt: 讲 gɔŋ55 is in Stephen Li's dictionary. 同 "with" is not confirmed.
+
+@ Spanish Only! | Do you understand me?
+g: do you / understand me
+y: 你/nei5/0 ; 明唔明我講乜?/ming4 m4 ming4 ngo5 gong2 mat1/1
+m: 你/nǐ/0 ; 明白我的意思吗？/míng bai wǒ de yì si ma/1
+t: 你/ni33/0 ; 明唔明白?/mein22 m22 mein22 bak32/1
+s: ¿Me/1 ; estás entendiendo?/0,1
+f: Tu/0 ; me comprends ?/1
+d: Verstehst/0,1 ; du mich?/0,1
+n: Asking with "A-not-A" (明唔明 "understand-not-understand") is the standard way to make a yes/no question in Cantonese.
+nt: 明白 mein22 bak32 "to understand" is in Stephen Li's dictionary.
+
+@ Spanish Only! | Someone who speaks two languages is called bilingual.
+g: someone who speaks / two languages / is called / bilingual
+y: 識講/sik1 gong2/0 ; 兩種語言嘅人/loeng5 zung2 jyu5 jin4 ge3 jan4/1 ; 叫做/giu3 zou6/2 ; 雙語/soeng1 jyu5/3
+m: 会说/huì shuō/0 ; 两种语言的人/liǎng zhǒng yǔ yán de rén/1 ; 叫做/jiào zuò/2 ; 双语者/shuāng yǔ zhě/3
+t: 识讲/sɛt55 gɔŋ55/0 ; 两种语言个人/liaŋ55 dzəŋ55 ŋui21 ŋun22 gɔi33 ŋin22/1? ; 叫做/giau33 du33/2? ; 双语/sɔŋ33 ŋui21/3?
+s: El que habla/0 ; dos idiomas/1 ; se llama/2 ; bilingüe/3
+f: Celui qui parle/0 ; deux langues/1 ; on l'appelle/2 ; bilingue/3
+d: Wer/0 ; zwei Sprachen/1 ; spricht/0 ; nennt man/2 ; zweisprachig/3
+n: The setup for an old joke...
+nt: 识 sɛt55, 讲 gɔŋ55 and 语言 ŋui21 ŋun22 "language" are in Stephen Li's dictionary. 种, 叫做 and 双语 are not confirmed.
+
+@ Spanish Only! | Someone who speaks three is called trilingual.
+g: someone who speaks / three / is called / trilingual
+y: 識講三種嘅/sik1 gong2 saam1 zung2 ge3/0,1 ; 叫做/giu3 zou6/2 ; 三語/saam1 jyu5/3
+m: 会说三种的/huì shuō sān zhǒng de/0,1 ; 叫做/jiào zuò/2 ; 三语者/sān yǔ zhě/3
+t: 识讲三种个/sɛt55 gɔŋ55 ɬam33 dzəŋ55 gɔi33/0,1? ; 叫做/giau33 du33/2? ; 三语/ɬam33 ŋui21/3?
+s: El que habla/0 ; tres/1 ; le dicen/2 ; trilingüe/3
+f: Celui qui en parle/0 ; trois/1 ; on l'appelle/2 ; trilingue/3
+d: Wer/0 ; drei/1 ; spricht/0 ; nennt man/2 ; dreisprachig/3
+n: ...keep going...
+nt: 识 sɛt55, 讲 gɔŋ55 and 三 ɬam33 are in Stephen Li's dictionary.
+
+@ Spanish Only! | And someone who speaks one? American!
+g: and someone who speaks one / what are they called / American
+y: 淨係識講一種嘅/zing6 hai6 sik1 gong2 jat1 zung2 ge3/0 ; 叫乜嘢?/giu3 mat1 je5/1 ; 美國人!/mei5 gwok3 jan4/2
+m: 只会说一种的/zhǐ huì shuō yì zhǒng de/0 ; 叫什么？/jiào shén me/1 ; 美国人！/měi guó rén/2
+t: 净系识讲一种个/dein32 hai32 sɛt55 gɔŋ55 yit55 dzəŋ55 gɔi33/0? ; 叫乜嘢/giau33 mɔt55 yia33/1? ; 美国人/mi21 gɔk55 ŋin22/2
+s: Y el que habla uno/0 ; ¿cómo le dicen?/1 ; ¡Americano!/2
+f: Et celui qui en parle une/0 ; on l'appelle comment ?/1 ; Américain !/2
+d: Und wer nur eine spricht/0 ; wie nennt man den?/1 ; Amerikaner!/2
+n: The punchline of a joke told all over the world.
+nt: 净系 dein32 hai32, 美国 mi21 gɔk55 and 乜 mɔt55 are in Stephen Li's dictionary.
+
+@ Spanish Only! | You're not American, you're Colombian.
+g: you're not / American / you're / Colombian
+y: 你唔係/nei5 m4 hai6/0 ; 美國人/mei5 gwok3 jan4/1 ; 你係/nei5 hai6/2 ; 哥倫比亞人/go1 leon4 bei2 aa3 jan4/3
+m: 你不是/nǐ bú shì/0 ; 美国人/měi guó rén/1 ; 你是/nǐ shì/2 ; 哥伦比亚人/gē lún bǐ yà rén/3
+t: 你唔系/ni33 m22 hai32/0 ; 美国人/mi21 gɔk55 ŋin22/1 ; 你系/ni33 hai32/2 ; 哥伦比亚人/gɔ33 lun22 bei55 a33 ŋin22/3?
+s: Tú no eres/0 ; americana/1 ; tú eres/2 ; colombiana/3
+f: Tu n'es pas/0 ; américaine/1 ; tu es/2 ; colombienne/3
+d: Du bist keine/0 ; Amerikanerin/1 ; du bist/2 ; Kolumbianerin/3
+n: Nationalities just add 人 "person": 美国人 "America-person."
+nt: 美国 mi21 gɔk55 and 系 hai32 are in Stephen Li's dictionary. 哥伦比亚 is not confirmed.
+
+@ Spanish Only! | Yes, ma'am.
+g: yes / ma'am
+y: 係/hai6/0 ; 太太/taai3 taai2/1
+m: 是的/shì de/0 ; 女士/nǚ shì/1
+t: 系/hai32/0 ; 夫人/fu33 ŋin22/1
+s: Sí/0 ; señora/1
+f: Oui/0 ; madame/1
+d: Ja/0 ; gnädige Frau/1
+n: Her final answer.
+nt: 系 hai32 "yes" and 夫人 fu33 ŋin22 "madam" are in Stephen Li's dictionary.
+
+@ Spanish Only! | Great, let's speak Spanish!
+g: great / let's speak / Spanish
+y: 好啊/hou2 aa3/0 ; 我哋講/ngo5 dei6 gong2/1 ; 西班牙文啦/sai1 baan1 ngaa4 man2 laa1/2
+m: 很好/hěn hǎo/0 ; 我们说/wǒ men shuō/1 ; 西班牙语吧/xī bān yá yǔ ba/2
+t: 好/hɔu55/0 ; 我地讲/ŋɔi33 ei32 gɔŋ55/1? ; 西班牙话/ɬai33 ban33 ŋa22 va325/2?
+s: Qué bueno/0 ; hablemos/1 ; español/2
+f: Très bien/0 ; parlons/1 ; espagnol/2
+d: Wunderbar/0 ; sprechen wir/1 ; Spanisch/2
+n: Case closed.
+nt: 好 hɔu55 and 讲 gɔŋ55 are in Stephen Li's dictionary.

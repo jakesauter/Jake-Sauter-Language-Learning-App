@@ -1,0 +1,57 @@
+= 1257 What time did you ask for permission?
+vi: Mấy giờ/0 ; anh xin/1 ; phép vậy?/2
+ja: 何時に{nanji ni}/0 ; 許可を{kyoka o}/2 ; もらったの{moratta no}/1
+= 1258 My mom isn't here for me to ask.
+vi: Mẹ anh/0 ; không có ở đây/1 ; để xin phép/2
+ja: 許可をもらう{kyoka o morau}/2 ; 母さんが{kāsan ga}/0 ; いないんだよ{inain da yo}/1
+= 1259 You have to let me know.
+vi: Anh phải/0 ; báo em biết/1
+ja: ちゃんと{chanto}/0 ; 言ってよ{itte yo}/1
+= 1260 I come and go whenever I want.
+vi: Anh/0 ; ra vào/1 ; lúc nào anh muốn/2
+ja: 俺は{ore wa}/0 ; 好きな時に{suki na toki ni}/2 ; 出入りする{deiri suru}/1
+= 1261 When I go out, I'll just let you know.
+vi: Khi nào anh đi/0 ; thì/1 ; báo em/2
+ja: 出かける時は{dekakeru toki wa}/0 ; 言うだけ{iu dake}/1,2 ; にするよ{ni suru yo}/2
+= 1262 I'll be right back.
+vi: Anh/0 ; về liền/1
+ja: すぐ{sugu}/1 ; 戻る{modoru}/0
+= 1263 Just give me your blessing and wish me well.
+vi: Chỉ cần/0 ; chúc phúc cho anh/1 ; và mong anh mọi sự tốt lành/2
+ja: ただ{tada}/0 ; 祝福して{shukufuku shite}/1 ; 送り出してくれればいい{okuridashite kurereba ii}/2
+= 1264 Here, we speak Spanish.
+vi: Ở đây/0 ; nói/1 ; tiếng Tây Ban Nha/2
+ja: ここでは{koko de wa}/0 ; スペイン語を{supeingo o}/2 ; 話します{hanashimasu}/1
+= 1265 This is a show in Spanish.
+vi: Đây là/0 ; chương trình/1 ; tiếng Tây Ban Nha/2
+ja: これは{kore wa}/0 ; スペイン語の{supeingo no}/2 ; 番組です{bangumi desu}/1
+= 1266 Your name is Luna, not "Moon."
+vi: Tên cô là/0 ; Luna/1 ; không phải "Moon"/2
+ja: あなたの名前は{anata no namae wa}/0 ; ルナ{runa}/1 ; 「ムーン」じゃない{mūn ja nai}/2
+= 1267 Where are you from?
+vi: Cô/1 ; từ đâu tới?/0
+ja: どこ{doko}/0 ; 出身なの{shusshin na no}/1
+= 1268 Speak Spanish to me!
+vi: Nói/0 ; tiếng Tây Ban Nha/1 ; với tôi!/2
+ja: 私に{watashi ni}/2 ; スペイン語で{supeingo de}/1 ; 話しなさい{hanashinasai}/0
+= 1269 Do you understand me?
+vi: Cô/0 ; hiểu tôi nói không?/1
+ja: わかってる{wakatteru}/0,1 ; の{no}/0
+= 1270 Someone who speaks two languages is called bilingual.
+vi: Người nói/0 ; hai thứ tiếng/1 ; gọi là/2 ; song ngữ/3
+ja: 二つの言語を{futatsu no gengo o}/1 ; 話す人は{hanasu hito wa}/0 ; バイリンガル{bairingaru}/3 ; って言うの{tte iu no}/2
+= 1271 Someone who speaks three is called trilingual.
+vi: Người nói/0 ; ba thứ tiếng/1 ; gọi là/2 ; tam ngữ/3
+ja: 三つ{mittsu}/1 ; 話す人は{hanasu hito wa}/0 ; トリリンガル{toriringaru}/3 ; って言うの{tte iu no}/2
+= 1272 And someone who speaks one? American!
+vi: Còn người nói một thứ tiếng/0 ; gọi là gì?/1 ; Người Mỹ!/2
+ja: じゃあ一つだけ話す人は{jā hitotsu dake hanasu hito wa}/0 ; なんて言う？{nante iu}/1 ; アメリカ人！{amerikajin}/2
+= 1273 You're not American, you're Colombian.
+vi: Cô không phải/0 ; người Mỹ/1 ; cô là/2 ; người Colombia/3
+ja: あなたは{anata wa}/2 ; アメリカ人{amerikajin}/1 ; じゃなくて{ja nakute}/0 ; コロンビア人よ{koronbiajin yo}/3
+= 1274 Yes, ma'am.
+vi: Dạ vâng/0 ; thưa bà/1
+ja: はい{hai}/0 ; 奥様{okusama}/1
+= 1275 Great, let's speak Spanish!
+vi: Tốt lắm/0 ; mình nói/1 ; tiếng Tây Ban Nha đi/2
+ja: よし{yoshi}/0 ; スペイン語で{supeingo de}/2 ; 話しましょう{hanashimashō}/1
