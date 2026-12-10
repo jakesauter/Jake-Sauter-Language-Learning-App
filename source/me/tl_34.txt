@@ -1,0 +1,36 @@
+= 1232 Making the most of our Mexican culture!
+tl: Sinusulit/0 ; ang ating/1 ; kulturang/3 ; Mexicano/2
+= 1233 You, be quiet!
+tl: Ikaw/0 ; tumahimik ka/1
+= 1234 Auntie, you're dressed so nicely!
+tl: Tita/0 ; ang ganda/2 ; ng suot n'yo/1
+= 1235 There's still 10 km uphill.
+tl: May/1 ; 10 km pa/2 ; na paakyat/0
+= 1236 That sounds tough.
+tl: Mukhang/0 ; mahirap 'yan/1
+= 1237 I rode from Fuzhou, Fujian.
+tl: Nagbisikleta ako/0,1 ; mula/2 ; Fuzhou, Fujian/3
+= 1238 Take your time, then.
+tl: E di/1 ; dahan-dahan lang/0
+= 1239 What are you doing here?
+tl: Ano/0 ; pong ginagawa n'yo/1 ; dito?/2
+= 1240 My son and his family are in Wenzhou.
+tl: Ang anak ko at pamilya niya/0 ; ay nasa/1 ; Wenzhou/2
+= 1241 But you look so young!
+tl: Pero/0 ; ang bata/2 ; ng itsura n'yo/1
+= 1242 I'm almost seventy.
+tl: Malapit na/0 ; akong mag-sitenta/1
+= 1243 What do you do every day?
+tl: Ano pong ginagawa n'yo/0 ; araw-araw?/1
+= 1244 When I'm free, I just scroll on my phone.
+tl: Kapag wala akong ginagawa/0 ; nagsi-cellphone/2 ; lang ako/1
+= 1245 I'm a foreigner.
+tl: Dayuhan/1 ; ako/0
+= 1246 Is there a convenience store around here?
+tl: May/1 ; convenience store/2 ; ba malapit dito?/0
+= 1247 Here, I'll give it to you.
+tl: Sa iyo/1 ; na 'to/0
+= 1248 Seriously?!
+tl: Talaga?!/0
+= 1249 Take it slow!
+tl: Dahan-dahan/1 ; lang/0

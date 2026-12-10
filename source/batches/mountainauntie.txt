@@ -1,0 +1,175 @@
+@ Auntie on the Mountain Road | Auntie, you're dressed so nicely!
+g: auntie / you're dressed / so nicely
+y: 阿姨/aa3 ji1/0 ; 你著得/nei5 zoek3 dak1/1 ; 好靚/hou2 leng3/2
+m: 阿姨/ā yí/0 ; 你打扮得/nǐ dǎ bàn de/1 ; 很漂亮/hěn piào liang/2
+t: 阿姨/a33 yi21/0? ; 你打扮得/ni33 a55 ban32 ak55/1 ; 好靓/hɔu55 liaŋ33/2?
+s: Señora/0 ; qué bien/2 ; vestida está/1
+f: Madame/0 ; vous êtes/1 ; si bien habillée/2
+d: Tante/0 ; Sie sind/1 ; so schick angezogen/2
+n: From a reel of a foreign cyclist chatting with an auntie in a mountain village in Zhejiang, China. 阿姨 ā yí "auntie" is how you politely address an older woman.
+nt: 打扮 a55 ban32 "to dress up" is in Stephen Li's dictionary. 靓 is from 扮靓 ban32 liaŋ33; 阿姨 is not confirmed.
+
+@ Auntie on the Mountain Road | There's still 10 km uphill.
+g: uphill / there's still / 10 km
+y: 上斜/soeng5 ce3/0 ; 仲有/zung6 jau5/1 ; 十公里/sap6 gung1 lei5/2
+m: 上坡/shàng pō/0 ; 还有/hái yǒu/1 ; 十公里/shí gōng lǐ/2
+t: 上山/siaŋ33 san33/0 ; 重有/dzəŋ32 yiu33/1? ; 十公里/sip32 gəŋ33 li21/2
+s: Todavía quedan/1 ; 10 km/2 ; de subida/0
+f: Il reste encore/1 ; 10 km/2 ; de montée/0
+d: Es sind noch/1 ; 10 km/2 ; bergauf/0
+n: She warns him about the climb ahead. Cantonese says 上斜 "go up a slope" where Mandarin says 上坡.
+nt: 上 siaŋ33 "go up", 山 san33, 十 sip32 and 公里 gəŋ33 li21 "kilometer" are in Stephen Li's dictionary. 重有 "still have" is not confirmed.
+
+@ Auntie on the Mountain Road | That sounds tough.
+g: that sounds / tough
+y: 噉真係/gam2 zan1 hai6/0 ; 好辛苦/hou2 san1 fu2/1
+m: 那真是/nà zhēn shì/0 ; 有点辛苦/yǒu diǎn xīn kǔ/1
+t: 噉真系/gam55 dzin33 hai32/0? ; 好辛苦/hɔu55 ɬin33 fu55/1
+s: Eso suena/0 ; duro/1
+f: Ça a l'air/0 ; dur/1
+d: Das klingt/0 ; anstrengend/1
+n: 辛苦 "hard, exhausting" is the go-to word for anything tiring in both Cantonese and Mandarin.
+nt: 真系 dzin33 hai32 and 辛苦 ɬin33 fu55 "exhausting" are in Stephen Li's dictionary. 噉 is not confirmed.
+
+@ Auntie on the Mountain Road | I rode from Fuzhou, Fujian.
+g: I / rode / from / Fuzhou, Fujian
+y: 我/ngo5/0 ; 由福建福州/jau4 fuk1 gin3 fuk1 zau1/2,3 ; 踩車過嚟/caai2 ce1 gwo3 lei4/1
+m: 我/wǒ/0 ; 从福建福州/cóng fú jiàn fú zhōu/2,3 ; 骑过来/qí guò lái/1
+t: 我/ŋɔi33/0 ; 从福建福州/təŋ22 fuk55 gin33 fuk55 dziu33/2,3? ; 踩单车来/tsai55 an33 tsia335 lɔi22/1
+s: Yo/0 ; vine en bici/1 ; desde/2 ; Fuzhou, Fujian/3
+f: Je suis venu à vélo/0,1 ; de/2 ; Fuzhou, au Fujian/3
+d: Ich bin/0 ; aus Fuzhou in Fujian/2,3 ; hergeradelt/1
+n: Chinese puts the bigger place first: province, then city (福建福州 "Fujian Fuzhou").
+nt: 从 təŋ22 "from", 踩单车 tsai55 an33 tsia335 "ride a bike" and 来 lɔi22 are in Stephen Li's dictionary. The place names are not confirmed.
+
+@ Auntie on the Mountain Road | Take your time, then.
+g: take your time / then
+y: 噉你/gam2 nei5/1 ; 慢慢踩啦/maan6 maan6 caai2 laa1/0
+m: 那你/nà nǐ/1 ; 慢慢骑吧/màn màn qí ba/0
+t: 噉你/gam55 ni33/1? ; 慢慢踩/man32 man32 tsai55/0
+s: Entonces/1 ; ve con calma/0
+f: Alors/1 ; prends ton temps/0
+d: Dann/1 ; lass dir Zeit/0
+n: 慢慢 "slowly, slowly" is a warm goodbye: take it easy.
+nt: 慢 man32 "slow" and 踩 tsai55 "to pedal, step on" are in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | What are you doing here?
+g: what / are you doing / here
+y: 你/nei5/1 ; 喺呢度/hai2 ni1 dou6/2 ; 做乜嘢/zou6 mat1 je5/0,1
+m: 你/nǐ/1 ; 在这里/zài zhè lǐ/2 ; 做什么/zuò shén me/0,1
+t: 你/ni33/1 ; 喺该处/hai55 kɔi21 tsui55/2? ; 做乜嘢/du33 mɔt55 yia33/0,1
+s: ¿Qué/0 ; hace usted/1 ; aquí?/2
+f: Qu'est-ce que/0 ; vous faites/1 ; ici ?/2
+d: Was/0 ; machen Sie/1 ; hier?/2
+n: He asks the auntie; she says this is her old family home.
+nt: 该处 kɔi21 tsui55 "here", 做 du33, 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary. 喺 "at" is not confirmed.
+
+@ Auntie on the Mountain Road | My son and his family are in Wenzhou.
+g: my son and his family / are in / Wenzhou
+y: 我個仔佢哋/ngo5 go3 zai2 keoi5 dei6/0 ; 喺/hai2/1 ; 溫州/wan1 zau1/2
+m: 我儿子他们/wǒ ér zi tā men/0 ; 在/zài/1 ; 温州/wēn zhōu/2
+t: 我个仔佢地/ŋɔi33 gɔi33 dɔi55 kui33 ei32/0 ; 喺/hai55/1? ; 温州/vun33 dziu33/2?
+s: Mi hijo y su familia/0 ; están en/1 ; Wenzhou/2
+f: Mon fils et sa famille/0 ; sont à/1 ; Wenzhou/2
+d: Mein Sohn und seine Familie/0 ; sind in/1 ; Wenzhou/2
+n: 他们 / 佢哋 "they" after a person means "him and his family": 我儿子他们 "my son and them."
+nt: 仔 dɔi55 "son" and 佢地 kui33 ei32 "they" are in Stephen Li's dictionary. 温州 is not confirmed.
+
+@ Auntie on the Mountain Road | But you look so young!
+g: but / you look / so young
+y: 但係/daan6 hai6/0 ; 你睇落/nei5 tai2 lok6/1 ; 好後生/hou2 hau6 saang1/2
+m: 但是/dàn shì/0 ; 你看起来/nǐ kàn qǐ lai/1 ; 很年轻/hěn nián qīng/2
+t: 但系/an32 hai32/0 ; 你睇落/ni33 hai55 lɔk32/1? ; 好后生/hɔu55 həu22 baŋ215/2
+s: Pero/0 ; se ve usted/1 ; muy joven/2
+f: Mais/0 ; vous avez l'air/1 ; si jeune/2
+d: Aber/0 ; Sie sehen/1 ; so jung aus/2
+n: She's retired, and he's surprised. 后生 "young" is the everyday Cantonese word; Mandarin says 年轻.
+nt: 但系 an32 hai32, 睇 hai55 and 后生 həu22 baŋ215 "young" are in Stephen Li's dictionary. 落 in 睇落 "looks" is not confirmed.
+
+@ Auntie on the Mountain Road | I'm almost seventy.
+g: I'm almost / seventy
+y: 我就快/ngo5 zau6 faai3/0 ; 七十歲/cat1 sap6 seoi3/1
+m: 我快要/wǒ kuài yào/0 ; 七十岁/qī shí suì/1
+t: 我就快/ŋɔi33 diu32 fai33/0 ; 七十岁/tit55 sip32 ɬui33/1
+s: Ya casi tengo/0 ; setenta/1
+f: J'ai presque/0 ; soixante-dix ans/1
+d: Ich bin fast/0 ; siebzig/1
+n: (Then she admits she's 68.) 快 "soon" + age is how you say "almost X years old."
+nt: 就 diu32 "soon, about to", 快 fai33, 七 tit55, 十 sip32 and 岁 ɬui33 are in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | What do you do every day?
+g: what do you do / every day
+y: 你每日/nei5 mui5 jat6/1 ; 做乜嘢/zou6 mat1 je5/0
+m: 你每天/nǐ měi tiān/1 ; 做什么/zuò shén me/0
+t: 你日日/ni33 ŋit33 ŋit21/1 ; 做乜嘢/du33 mɔt55 yia33/0
+s: ¿Qué hace/0 ; todos los días?/1
+f: Qu'est-ce que vous faites/0 ; tous les jours ?/1
+d: Was machen Sie/0 ; jeden Tag?/1
+n: Asked once she says she has no fields to farm anymore.
+nt: 日日 ŋit33 ŋit21 "every day" is in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | When I'm free, I just scroll on my phone.
+g: when I'm free / just / scroll on my phone
+y: 得閒/dak1 haan4/0 ; 就/zau6/1 ; 碌手機/luk1 sau2 gei1/2
+m: 没事/méi shì/0 ; 就/jiù/1 ; 刷手机/shuā shǒu jī/2
+t: 得闲/ak55 han22/0? ; 就/diu32/1 ; 睇手机/hai55 siu55 gi33/2
+s: Cuando no tengo nada que hacer/0 ; solo/1 ; miro el celular/2
+f: Quand je n'ai rien à faire/0 ; je/1 ; scrolle sur mon téléphone/2
+d: Wenn ich nichts zu tun habe/0 ; scrolle ich/1 ; am Handy/2
+n: Even rural grandmas: 刷手机 "brush the phone" is Mandarin for scrolling. Cantonese says 碌手機 luk1.
+nt: 就 diu32, 睇 hai55 and 手机 siu55 gi33 "cell phone" are in Stephen Li's dictionary. 得闲 "free" is not confirmed.
+
+@ Auntie on the Mountain Road | I'm a foreigner.
+g: I'm / a foreigner
+y: 我係/ngo5 hai6/0 ; 外國人/ngoi6 gwok3 jan4/1
+m: 我是/wǒ shì/0 ; 外国人/wài guó rén/1
+t: 我系/ŋɔi33 hai32/0 ; 老番/lɔu55 fan335/1
+s: Soy/0 ; extranjero/1
+f: Je suis/0 ; étranger/1
+d: Ich bin/0 ; Ausländer/1
+n: Taishanese 老番 lɔu55 fan335 is the everyday word for a Westerner.
+nt: 老番 lɔu55 fan335 "Westerner, foreigner" is in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | Is there a convenience store around here?
+g: around here / is there / a convenience store
+y: 呢度附近/ni1 dou6 fu6 gan6/0 ; 有冇/jau5 mou5/1 ; 便利店/bin6 lei6 dim3/2
+m: 这边/zhè biān/0 ; 有没有/yǒu méi yǒu/1 ; 便利店/biàn lì diàn/2
+t: 附近/fu32 gin32/0 ; 有冇/yiu33 mɔu55/1 ; 士多铺/si21 dɔ55 pu335/2
+s: ¿Por aquí/0 ; hay/1 ; alguna tienda?/2
+f: Par ici/0 ; il y a/1 ; une supérette ?/2
+d: Gibt es/1 ; hier in der Nähe/0 ; einen Laden?/2
+n: He wants to buy water, and she just gives him a bottle instead.
+nt: 附近 fu32 gin32, 有冇 yiu33 mɔu55 and 士多铺 si21 dɔ55 pu335 "grocery store" (from English "store") are in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | Here, I'll give it to you.
+g: I'll give it / to you
+y: 我送/ngo5 sung3/0 ; 畀你/bei2 nei5/1
+m: 我送/wǒ sòng/0 ; 给你/gěi nǐ/1
+t: 我送/ŋɔi33 ɬəŋ33/0 ; 畀你/i55 ni33/1
+s: Te la regalo/0,1
+f: Je te/1 ; l'offre/0
+d: Ich schenke/0 ; sie dir/1
+n: 送 means "give as a gift": she won't take money for the water.
+nt: 送 ɬəŋ33 "to give (a gift)", 畀 i55 "to give to" and 你 ni33 are in Stephen Li's dictionary.
+
+@ Auntie on the Mountain Road | Seriously?!
+g: seriously
+y: 真定假㗎/zan1 ding6 gaa2 gaa3/0
+m: 真的假的/zhēn de jiǎ de/0
+t: 真定假/dzin33 ein32 ga55/0?
+s: ¿En serio?/0
+f: Sérieux ?/0
+d: Echt jetzt?/0
+n: Literally "real or fake?" It's how you react to a surprise or a kind gesture.
+nt: 真 dzin33 "real", 定系 ein32 hai32 "or" and 假 ga55 "false" are in Stephen Li's dictionary. Dropping 系 is not confirmed.
+
+@ Auntie on the Mountain Road | Take it slow!
+g: take it / slow
+y: 慢慢/maan6 maan6/1 ; 行啦/haang4 laa1/0
+m: 慢慢/màn màn/1 ; 走吧/zǒu ba/0
+t: 慢慢/man32 man32/1 ; 行/haŋ22/0
+s: Vaya/0 ; con calma/1
+f: Allez-y/0 ; doucement/1
+d: Machen Sie/0 ; langsam/1
+n: Her goodbye: 慢慢走 "walk slowly" means "take care, no rush."
+nt: 慢 man32 and 行 haŋ22 "to walk" are in Stephen Li's dictionary.

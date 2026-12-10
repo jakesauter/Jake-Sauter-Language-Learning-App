@@ -1,0 +1,54 @@
+= 1232 Making the most of our Mexican culture!
+vi: Phát huy tối đa/0 ; văn hóa/3 ; Mexico/2 ; của chúng ta/1
+ja: 僕らの{bokura no}/1 ; メキシコ{mekishiko}/2 ; 文化を{bunka o}/3 ; 存分に活かしてる{zonbun ni ikashiteru}/0
+= 1233 You, be quiet!
+vi: Con/0 ; im đi/1
+ja: あんたは{anta wa}/0 ; 黙ってて{damattete}/1
+= 1234 Auntie, you're dressed so nicely!
+vi: Cô ơi/0 ; cô mặc đồ/1 ; đẹp quá/2
+ja: おばさん{obasan}/0 ; すごく素敵な{sugoku suteki na}/2 ; 服装ですね{fukusō desu ne}/1
+= 1235 There's still 10 km uphill.
+vi: Còn/1 ; 10 km/2 ; đường dốc/0
+ja: 上り坂が{noborizaka ga}/0 ; まだ{mada}/1 ; 10キロある{jukkiro aru}/2
+= 1236 That sounds tough.
+vi: Nghe có vẻ/0 ; vất vả nhỉ/1
+ja: それは{sore wa}/0 ; 大変ですね{taihen desu ne}/1
+= 1237 I rode from Fuzhou, Fujian.
+vi: Tôi/0 ; đạp xe/1 ; từ/2 ; Phúc Châu, Phúc Kiến/3
+ja: 福建の福州から{fukken no fukushū kara}/2,3 ; 自転車で来ました{jitensha de kimashita}/0,1
+= 1238 Take your time, then.
+vi: Vậy thì/1 ; cứ đạp từ từ nhé/0
+ja: じゃあ{jā}/1 ; ゆっくりね{yukkuri ne}/0
+= 1239 What are you doing here?
+vi: Cô/1 ; làm gì/0 ; ở đây vậy?/2
+ja: ここで{koko de}/2 ; 何を{nani o}/0 ; してるんですか{shiterun desu ka}/1
+= 1240 My son and his family are in Wenzhou.
+vi: Con trai tôi và gia đình nó/0 ; ở/1 ; Ôn Châu/2
+ja: 息子の家族は{musuko no kazoku wa}/0 ; 温州に{onshū ni}/2 ; います{imasu}/1
+= 1241 But you look so young!
+vi: Nhưng/0 ; cô trông/1 ; trẻ lắm!/2
+ja: でも{demo}/0 ; すごく若く{sugoku wakaku}/2 ; 見えますね{miemasu ne}/1
+= 1242 I'm almost seventy.
+vi: Sắp/0 ; bảy mươi rồi/1
+ja: もうすぐ{mōsugu}/0 ; 70歳よ{nanajussai yo}/1
+= 1243 What do you do every day?
+vi: Mỗi ngày/1 ; cô làm gì?/0
+ja: 毎日{mainichi}/1 ; 何をしてるんですか{nani o shiterun desu ka}/0
+= 1244 When I'm free, I just scroll on my phone.
+vi: Rảnh thì/0 ; chỉ/1 ; lướt điện thoại/2
+ja: 暇なときは{hima na toki wa}/0 ; スマホを{sumaho o}/2 ; いじってるだけ{ijitteru dake}/1,2
+= 1245 I'm a foreigner.
+vi: Tôi là/0 ; người nước ngoài/1
+ja: 外国人{gaikokujin}/1 ; です{desu}/0
+= 1246 Is there a convenience store around here?
+vi: Gần đây/0 ; có/1 ; cửa hàng tiện lợi không?/2
+ja: この辺に{kono hen ni}/0 ; コンビニ{konbini}/2 ; ありますか{arimasu ka}/1
+= 1247 Here, I'll give it to you.
+vi: Cô cho/0 ; con đó/1
+ja: あげるよ{ageru yo}/0,1
+= 1248 Seriously?!
+vi: Thật hả?!/0
+ja: マジで？！{maji de?!}/0
+= 1249 Take it slow!
+vi: Đi/0 ; từ từ nhé!/1
+ja: ゆっくり{yukkuri}/1 ; 行ってね{itte ne}/0

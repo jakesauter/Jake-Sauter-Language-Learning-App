@@ -1,0 +1,162 @@
+= 1232 Making the most of our Mexican culture!
+pt: Aproveitando ao máximo/0 ; a nossa/1 ; cultura/3 ; mexicana/2
+fa: داریم از فرهنگ مکزیکیمون نهایت استفاده رو می‌کنیم!{dārim az farhang-e mekziki-mun nahāyat estefāde ro mikonim!}/0,1,2,3
+fw: داریم از فرهنگ مکزیکیمون نهایت استفاده رو می‌کنیم! || dārim az farhang-e mekziki-mun nahāyat estefāde ro mikonim!
+la: عم نستفيد للآخر من ثقافتنا المكسيكية!{'am nistfīd lal-ākher min thaqāfitna l-maksīkiyye!}/0,1,2,3
+eg: بنستغل ثقافتنا المكسيكية لآخر حد! || binistaghall saqafitna l-maksikiyya l-ākhir ḥadd!
+ms: نستفيد إلى أقصى حد من ثقافتنا المكسيكية! || nastafīdu ilā aqṣā ḥaddin min thaqāfatinā l-maksīkiyya!
+he: מנצלים עד הסוף את התרבות המקסיקנית שלנו!{menatslim ad hasof et hatarbut hameksikanit shelanu!}/0,1,2,3
+tr: Meksika/2 ; kültürümüzden/1,3 ; sonuna kadar yararlanıyoruz/0
+= 1233 You, be quiet!
+pt: Você/0 ; fica quieto/1
+fa: تو ساکت شو!{to sāket sho!}/0,1
+fw: تو ساکت شو! || to sāket sho!
+la: إنت اسكت!{inte skot!}/0,1
+eg: إنت اسكت! || inta uskut!
+ms: أنت، اسكت! || anta, uskut!
+he: אתה, שקט!{ata, sheket!}/0,1
+tr: Sen/0 ; sus/1
+= 1234 Auntie, you're dressed so nicely!
+pt: Tia/0 ; a senhora está/1 ; tão bem vestida/2
+fa: خاله، چه خوشگل لباس پوشیدین!{khāle, che khoshgel lebās pushidin!}/0,1,2
+fw: خاله، چه خوشگل لباس پوشیدین! || khāle, che khoshgel lebās pushidin!
+la: يا خالتي، شو حلوة لبستك!{ya khālti, shu ḥilwe lebstik!}/0,1,2
+eg: يا طنط، لبسك حلو قوي! || ya ṭanṭ, libsik ḥilw awi!
+ms: يا خالة، ملابسك جميلة جدًا! || yā khāla, malābisuki jamīla jiddan!
+he: דודה, את לבושה כל כך יפה!{doda, at levusha kol kach yafe!}/0,1,2
+tr: Teyze/0 ; çok güzel/2 ; giyinmişsiniz/1
+= 1235 There's still 10 km uphill.
+pt: Ainda faltam/1 ; 10 km/2 ; de subida/0
+fa: هنوز ده کیلومتر سربالایی مونده.{hanuz dah kilometr sarbālāyi munde.}/0,1,2
+fw: هنوز ده کیلومتر سربالایی مونده. || hanuz dah kilometr sarbālāyi munde.
+la: لسّا في عشرة كيلو طلعة.{lissa fī 'ashra kīlo ṭal'a.}/0,1,2
+eg: لسه فيه عشرة كيلو طالع. || lissa fīh 'ashara kīlo ṭāle'.
+ms: لا تزال هناك عشرة كيلومترات صعودًا. || lā tazālu hunāka 'asharatu kīlūmitrātin ṣu'ūdan.
+he: יש עוד עשרה קילומטר עלייה.{yesh od asara kilometer aliya.}/0,1,2
+tr: Daha/1 ; 10 km/2 ; yokuş var/0
+= 1236 That sounds tough.
+pt: Isso parece/0 ; puxado/1
+fa: خیلی سخت به نظر میاد.{kheyli sakht be nazar miyād.}/0,1
+fw: خیلی سخت به نظر میاد. || kheyli sakht be nazar miyād.
+la: شكلها صعبة.{shakla ṣa'be.}/0,1
+eg: شكلها صعبة. || shakl-aha ṣa'ba.
+ms: يبدو ذلك صعبًا. || yabdū dhālika ṣa'ban.
+he: נשמע קשה.{nishma kashe.}/0,1
+tr: Kulağa/0 ; zor geliyor/1
+= 1237 I rode from Fuzhou, Fujian.
+pt: Eu/0 ; vim de bicicleta/1 ; de/2 ; Fuzhou, Fujian/3
+fa: من از فوجوئو، فوجیان، با دوچرخه اومدم.{man az fuzhou, fujiyān, bā docharkhe umadam.}/0,1,2,3
+fw: من از فوجوئو، فوجیان، با دوچرخه اومدم. || man az fuzhou, fujiyān, bā docharkhe umadam.
+la: أنا جيت بالبسكليت من فوتشو بفوجيان.{ana jīt bil-bisiklēt min fūtshō b-fūjyān.}/0,1,2,3
+eg: أنا جيت بالعجلة من فوتشو في فوجيان. || ana gēt bil-'agala min futshu fi fujyan.
+ms: جئت بالدراجة من فوتشو في فوجيان. || ji'tu bid-darrāja min fūtshū fī fūjiyān.
+he: רכבתי מפוג'ואו שבפוג'יאן.{ravachti mi-fuzhou she-be-fujian.}/0,1,2,3
+tr: Fujian'ın Fuzhou şehrinden/2,3 ; bisikletle geldim/0,1
+= 1238 Take your time, then.
+pt: Então/1 ; vai com calma/0
+fa: پس آروم آروم برو.{pas ārum ārum boro.}/0,1
+fw: پس آروم آروم برو. || pas ārum ārum boro.
+la: طيب، على مهلك.{ṭayyeb, 'ala mahlak.}/0,1
+eg: خلاص، على مهلك. || khalāṣ, 'ala mahlak.
+ms: إذن خذ وقتك. || idhan khudh waqtak.
+he: אז סע לאט.{az sa le'at.}/0,1
+tr: O zaman/1 ; acele etme/0
+= 1239 What are you doing here?
+pt: O que/0 ; a senhora faz/1 ; aqui?/2
+fa: اینجا چیکار می‌کنین؟{injā chikār mikonin?}/0,1,2
+fw: اینجا چیکار می‌کنین؟ || injā chikār mikonin?
+la: شو عم تعملي هون؟{shu 'am ta'mli hōn?}/0,1,2
+eg: بتعملي إيه هنا؟ || bit'amli ēh hina?
+ms: ماذا تفعلين هنا؟ || mādhā taf'alīna hunā?
+he: מה את עושה פה?{ma at osa po?}/0,1,2
+tr: Burada/2 ; ne/0 ; yapıyorsunuz?/1
+= 1240 My son and his family are in Wenzhou.
+pt: Meu filho e a família dele/0 ; estão em/1 ; Wenzhou/2
+fa: پسرم و خانواده‌ش ونجو هستن.{pesaram o khānevāde-sh wenzhou hastan.}/0,1,2
+fw: پسرم و خانواده‌ش ونجو هستن. || pesaram o khānevāde-sh wenzhou hastan.
+la: إبني وعيلته بوينجو.{ibni w-'ēltu b-wenzhou.}/0,1,2
+eg: ابني وعيلته في وينجو. || ibni w-'ēltu fi wenzhou.
+ms: ابني وعائلته في وينتشو. || ibnī wa-'ā'ilatuhu fī wīntshū.
+he: הבן שלי והמשפחה שלו בוונג'ואו.{haben sheli vehamishpacha shelo be-wenzhou.}/0,1,2
+tr: Oğlum ve ailesi/0 ; Wenzhou'da/1,2
+= 1241 But you look so young!
+pt: Mas/0 ; a senhora parece/1 ; tão jovem/2
+fa: ولی خیلی جوون به نظر میاین!{vali kheyli javun be nazar miyāin!}/0,1,2
+fw: ولی خیلی جوون به نظر میاین! || vali kheyli javun be nazar miyāin!
+la: بس شكلك كتير صغيرة!{bass shaklik ktīr zghīre!}/0,1,2
+eg: بس شكلك صغيرة قوي! || bass shaklik ṣoghayyara awi!
+ms: لكنك تبدين شابة جدًا! || lākinnaki tabdīna shābba jiddan!
+he: אבל את נראית כל כך צעירה!{aval at nir'eit kol kach tse'ira!}/0,1,2
+tr: Ama/0 ; çok genç/2 ; görünüyorsunuz/1
+= 1242 I'm almost seventy.
+pt: Já tenho quase/0 ; setenta/1
+fa: نزدیک هفتاد سالمه.{nazdik-e haftād sālame.}/0,1
+fw: نزدیک هفتاد سالمه. || nazdik-e haftād sālame.
+la: صرت قريبة عالسبعين.{ṣirt 'arībe 'as-sab'īn.}/0,1
+eg: أنا قربت على السبعين. || ana orrabt 'ala s-sab'īn.
+ms: عمري قارب السبعين. || 'umrī qāraba s-sab'īn.
+he: אני כמעט בת שבעים.{ani kim'at bat shiv'im.}/0,1
+tr: Neredeyse/0 ; yetmiş yaşındayım/1
+= 1243 What do you do every day?
+pt: O que a senhora faz/0 ; todo dia?/1
+fa: هر روز چیکار می‌کنین؟{har ruz chikār mikonin?}/0,1
+fw: هر روز چیکار می‌کنین؟ || har ruz chikār mikonin?
+la: شو بتعملي كل يوم؟{shu bta'mli kill yōm?}/0,1
+eg: بتعملي إيه كل يوم؟ || bit'amli ēh kull yōm?
+ms: ماذا تفعلين كل يوم؟ || mādhā taf'alīna kulla yawm?
+he: מה את עושה כל יום?{ma at osa kol yom?}/0,1
+tr: Her gün/1 ; ne yapıyorsunuz?/0
+= 1244 When I'm free, I just scroll on my phone.
+pt: Quando não tenho nada pra fazer/0 ; só/1 ; fico no celular/2
+fa: وقتی بیکارم، فقط گوشی‌مو می‌گردم.{vaqti bikāram, faqat gushi-mo migardam.}/0,1,2
+fw: وقتی بیکارم، فقط گوشی‌مو می‌گردم. || vaqti bikāram, faqat gushi-mo migardam.
+la: لما بكون فاضية، بس بقلّب بالتلفون.{lamma bkūn fāḍye, bass b'alleb bit-telefōn.}/0,1,2
+eg: لما بكون فاضية، بقعد على الموبايل وبس. || lamma bakūn faḍya, ba'od 'ala l-mobāyl w-bass.
+ms: عندما أكون متفرغة، أتصفح هاتفي فقط. || 'indamā akūnu mutafarrigha, ataṣaffaḥu hātifī faqaṭ.
+he: כשאין לי מה לעשות, אני סתם גוללת בטלפון.{kshe'ein li ma la'asot, ani stam golelet ba'telefon.}/0,1,2
+tr: Boş olunca/0 ; sadece/1 ; telefonda geziniyorum/2
+= 1245 I'm a foreigner.
+pt: Sou/0 ; estrangeiro/1
+fa: من خارجی‌ام.{man khāreji-am.}/0,1
+fw: من خارجی‌ام. || man khāreji-am.
+la: أنا أجنبي.{ana ajnabi.}/0,1
+eg: أنا أجنبي. || ana agnabi.
+ms: أنا أجنبي. || ana ajnabī.
+he: אני זר.{ani zar.}/0,1
+tr: Ben/0 ; yabancıyım/1
+= 1246 Is there a convenience store around here?
+pt: Tem/1 ; alguma loja de conveniência/2 ; por aqui?/0
+fa: این اطراف سوپرمارکت هست؟{in atrāf supermārket hast?}/0,1,2
+fw: این اطراف سوپرمارکت هست؟ || in atrāf supermārket hast?
+la: في دكانة هون قريبة؟{fī dikkēne hōn 'arībe?}/0,1,2
+eg: فيه سوبر ماركت قريب من هنا؟ || fīh super market orayyeb min hina?
+ms: هل يوجد متجر قريب من هنا؟ || hal yūjadu matjarun qarībun min hunā?
+he: יש פה באזור מכולת?{yesh po ba'ezor makolet?}/0,1,2
+tr: Buralarda/0 ; bakkal/2 ; var mı?/1
+= 1247 Here, I'll give it to you.
+pt: Eu te dou/0 ; de presente/1
+fa: بیا، مال تو.{biyā, māl-e to.}/0,1
+fw: بیا، مال تو. || biyā, māl-e to.
+la: خود، هيدي إلك.{khod, hayde ilak.}/0,1
+eg: خد، دي ليك. || khod, di līk.
+ms: تفضل، هذه لك. || tafaḍḍal, hādhihi lak.
+he: קח, זה בשבילך.{kach, ze bishvilcha.}/0,1
+tr: Al/0 ; senin olsun/1
+= 1248 Seriously?!
+pt: Sério?!/0
+fa: جدی؟!{jeddi?!}/0
+fw: جدی؟! || jeddi?!
+la: عن جد؟!{'an jadd?!}/0
+eg: بجد؟! || bi-gadd?!
+ms: حقًا؟! || ḥaqqan?!
+he: ברצינות?!{bir'tsinut?!}/0
+tr: Ciddi misiniz?!/0
+= 1249 Take it slow!
+pt: Vai/0 ; devagar/1
+fa: آروم برو!{ārum boro!}/0,1
+fw: آروم برو! || ārum boro!
+la: على مهلك!{'ala mahlak!}/0,1
+eg: على مهلك! || 'ala mahlak!
+ms: على مهلك! || 'alā mahlik!
+he: סע לאט!{sa le'at!}/0,1
+tr: Yavaş/1 ; git/0
