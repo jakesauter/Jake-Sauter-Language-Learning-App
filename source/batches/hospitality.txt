@@ -1,0 +1,76 @@
+@ Noodle-Shop Kindness | Because we're foreigners, they want to treat us to a special dish.
+g: because we're foreigners / they want / to treat us / to a special dish
+y: 因為我哋係外國人/jan1 wai6 ngo5 dei6 hai6 ngoi6 gwok3 jan4/0 ; 佢哋想/keoi5 dei6 soeng2/1 ; 請我哋食/ceng2 ngo5 dei6 sik6/2 ; 一味特別嘅餸/jat1 mei6 dak6 bit6 ge3 sung3/3
+m: 因为我们是外国人/yīn wèi wǒ men shì wài guó rén/0 ; 他们想/tā men xiǎng/1 ; 请我们吃/qǐng wǒ men chī/2 ; 一道特别的菜/yí dào tè bié de cài/3
+t: 因为我地系老番/yin33 vi32 ŋɔi33 ei32 hai32 lɔu55 fan335/0? ; 佢地想/kui33 ei32 ɬiaŋ55/1 ; 请我地吃/tiaŋ55 ŋɔi33 ei32 hiak33/2 ; 一味特别个餸/yit55 mi32 ak32 bɛt32 gɔi33 ɬəŋ21/3?
+s: Como somos extranjeros/0 ; quieren/1 ; invitarnos/2 ; a un plato especial/3
+f: Comme on est étrangers/0 ; ils veulent/1 ; nous offrir/2 ; un plat spécial/3
+d: Weil wir Ausländer sind/0 ; wollen sie/1 ; uns/2 ; ein besonderes Gericht/3 ; spendieren/2
+n: From a reel at a noodle shop in China: the people at the next table pay for a special dish for two foreign travelers, then leave. 请 qǐng / ceng2 means "to treat someone" (pay for them).
+nt: 老番 lɔu55 fan335, 想 ɬiaŋ55, 请 tiaŋ55 "to invite, treat", 吃 hiak33, 特别 ak32 bɛt32 and 餸 ɬəŋ21 "dish" are in Stephen Li's dictionary. 因为 and 一味 are not confirmed.
+
+@ Noodle-Shop Kindness | No need, it's okay!
+g: no need / it's okay
+y: 唔使喇/m4 sai2 laa3/0 ; 唔緊要/m4 gan2 jiu3/1
+m: 不用了/bú yòng le/0 ; 没关系/méi guān xi/1
+t: 唔使/m22 sɔi55/0 ; 唔紧要/m22 gin55 yiau33/1
+s: No hace falta/0 ; está bien/1
+f: Pas besoin/0 ; ça va/1
+d: Nicht nötig/0 ; schon gut/1
+n: The polite refusal: in China you usually decline a treat once or twice before accepting.
+nt: 唔使 m22 sɔi55 "need not" and 唔紧要 m22 gin55 yiau33 "don't worry about it" are in Stephen Li's dictionary.
+
+@ Noodle-Shop Kindness | Chinese food is so delicious!
+g: Chinese food / is so / delicious
+y: 中國菜/zung1 gwok3 coi3/0 ; 真係好/zan1 hai6 hou2/1 ; 好食/hou2 sik6/2
+m: 中国菜/zhōng guó cài/0 ; 真的很/zhēn de hěn/1 ; 好吃/hǎo chī/2
+t: 唐餐/hɔŋ22 tan335/0 ; 真系/dzin33 hai32/1 ; 好吃/hɔu55 hiak33/2
+s: La comida china/0 ; es tan/1 ; rica/2
+f: La cuisine chinoise/0 ; est tellement/1 ; bonne/2
+d: Chinesisches Essen/0 ; ist so/1 ; lecker/2
+n: Taishanese says 唐餐 "Tang food" for Chinese food, from 唐人 "Tang people," the old word Chinese emigrants used for themselves.
+nt: 唐餐 hɔŋ22 tan335 "Chinese cuisine", 真系 dzin33 hai32 and 好吃 hɔu55 hiak33 "delicious" are in Stephen Li's dictionary.
+
+@ Noodle-Shop Kindness | The people here are so hospitable.
+g: the people here / are so / hospitable
+y: 呢度啲人/ni1 dou6 di1 jan4/0 ; 真係/zan1 hai6/1 ; 好熱情好客/hou2 jit6 cing4 hou3 haak3/2
+m: 这里的人/zhè lǐ de rén/0 ; 真的/zhēn de/1 ; 很热情好客/hěn rè qíng hào kè/2
+t: 该处个人/kɔi21 tsui55 gɔi33 ŋin22/0? ; 真系/dzin33 hai32/1 ; 好识招呼人/hɔu55 sɛt55 dziau33 fu33 ŋin22/2?
+s: La gente de aquí/0 ; es muy/1 ; hospitalaria/2
+f: Les gens d'ici/0 ; sont tellement/1 ; accueillants/2
+d: Die Leute hier/0 ; sind so/1 ; gastfreundlich/2
+n: 好客 hào kè "loves guests" means hospitable. Note 好 is read hào (4th tone) here, "to love," not hǎo "good."
+nt: 该处 kɔi21 tsui55 "here", 识 sɛt55 and 招呼 dziau33 fu33 "to host, entertain" are in Stephen Li's dictionary. 识招呼人 for "hospitable" is not confirmed.
+
+@ Noodle-Shop Kindness | They ordered this for us, and they'd only just met us!
+g: they ordered this / for us / and they'd only just / met us
+y: 佢哋叫咗呢個/keoi5 dei6 giu3 zo2 ni1 go3/0 ; 畀我哋/bei2 ngo5 dei6/1 ; 仲係啱啱先/zung6 hai6 ngaam1 ngaam1 sin1/2 ; 識我哋/sik1 ngo5 dei6/3
+m: 他们点了这个/tā men diǎn le zhè ge/0 ; 给我们/gěi wǒ men/1 ; 而且才刚刚/ér qiě cái gāng gāng/2 ; 认识我们/rèn shi wǒ men/3
+t: 佢地叫该个/kui33 ei32 giau33 kɔi21 gɔi33/0? ; 畀我地/i55 ŋɔi33 ei32/1 ; 啱啱/ŋam55 ŋam55/2 ; 识我地/sɛt55 ŋɔi33 ei32/3
+s: Pidieron esto/0 ; para nosotros/1 ; y apenas/2 ; nos conocían/3
+f: Ils ont commandé ça/0 ; pour nous/1 ; et ils venaient juste/2 ; de nous rencontrer/3
+d: Sie haben das/0 ; für uns/1 ; bestellt/0 ; und kannten uns/3 ; gerade erst/2
+n: 叫 "to call" also means "to order" food in Cantonese; Mandarin says 点 diǎn.
+nt: 畀 i55, 啱啱 ŋam55 ŋam55 "just now" and 识 sɛt55 "to know" are in Stephen Li's dictionary. 叫 "to order" is not confirmed.
+
+@ Noodle-Shop Kindness | Does this happen often?
+g: does this / happen / often
+y: 呢啲事/ni1 di1 si6/0 ; 成日/seng4 jat6/2 ; 發生㗎?/faat3 sang1 gaa3/1
+m: 这种事/zhè zhǒng shì/0 ; 经常/jīng cháng/2 ; 发生吗？/fā shēng ma/1
+t: 该啲事/kɔi21 ti55 si32/0? ; 时时/si22 si22/2 ; 发生呢？/fat55 saŋ33 nɛ55/1
+s: ¿Esto/0 ; pasa/1 ; seguido?/2
+f: Ça/0 ; arrive/1 ; souvent ?/2
+d: Passiert/1 ; das/0 ; oft?/2
+n: He asks a local.
+nt: 时时 si22 si22 "often", 发生 fat55 saŋ33 "to happen" and 呢 nɛ55 (question particle) are in Stephen Li's dictionary.
+
+@ Noodle-Shop Kindness | It happens a lot.
+g: it happens / a lot
+y: 成日/seng4 jat6/1 ; 都有/dou1 jau5/0
+m: 经常/jīng cháng/1 ; 发生/fā shēng/0
+t: 时时/si22 si22/1 ; 都有/du55 yiu33/0
+s: Pasa/0 ; muy seguido/1
+f: Ça arrive/0 ; souvent/1
+d: Das passiert/0 ; oft/1
+n: The answer: yes, all the time.
+nt: 时时 si22 si22, 都 du55 "also" and 有 yiu33 are in Stephen Li's dictionary.

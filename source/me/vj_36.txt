@@ -1,0 +1,21 @@
+= 1250 Because we're foreigners, they want to treat us to a special dish.
+vi: Vì chúng tôi là người nước ngoài/0 ; họ muốn/1 ; mời chúng tôi/2 ; một món đặc biệt/3
+ja: 僕たちが外国人だから{bokutachi ga gaikokujin da kara}/0 ; 特別な料理を{tokubetsu na ryōri o}/3 ; ごちそうして{gochisō shite}/2 ; くれるって{kurerutte}/1
+= 1251 No need, it's okay!
+vi: Không cần đâu/0 ; không sao/1
+ja: いいですよ{ii desu yo}/0 ; 大丈夫です{daijōbu desu}/1
+= 1252 Chinese food is so delicious!
+vi: Đồ ăn Trung Quốc/0 ; ngon/2 ; quá!/1
+ja: 中華料理は{chūka ryōri wa}/0 ; 本当に{hontō ni}/1 ; おいしい{oishii}/2
+= 1253 The people here are so hospitable.
+vi: Người ở đây/0 ; thật/1 ; hiếu khách/2
+ja: ここの人たちは{koko no hitotachi wa}/0 ; 本当に{hontō ni}/1 ; おもてなしの心がある{omotenashi no kokoro ga aru}/2
+= 1254 They ordered this for us, and they'd only just met us!
+vi: Họ gọi món này/0 ; cho chúng tôi/1 ; mà mới/2 ; quen chúng tôi thôi/3
+ja: さっき{sakki}/2 ; 会ったばかりなのに{atta bakari na noni}/3 ; 僕たちに{bokutachi ni}/1 ; これを頼んでくれた{kore o tanonde kureta}/0
+= 1255 Does this happen often?
+vi: Chuyện này/0 ; có hay/2 ; xảy ra không?/1
+ja: こういうこと{kō iu koto}/0 ; よく{yoku}/2 ; あるんですか{arun desu ka}/1
+= 1256 It happens a lot.
+vi: Hay/1 ; xảy ra lắm/0
+ja: よく{yoku}/1 ; ありますよ{arimasu yo}/0

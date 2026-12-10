@@ -1,0 +1,14 @@
+= 1250 Because we're foreigners, they want to treat us to a special dish.
+it: Siccome siamo stranieri/0 ; vogliono/1 ; offrirci/2 ; un piatto speciale/3
+= 1251 No need, it's okay!
+it: Non serve/0 ; va bene così/1
+= 1252 Chinese food is so delicious!
+it: Il cibo cinese/0 ; è così/1 ; buono/2
+= 1253 The people here are so hospitable.
+it: La gente qui/0 ; è così/1 ; ospitale/2
+= 1254 They ordered this for us, and they'd only just met us!
+it: Hanno ordinato questo/0 ; per noi/1 ; e ci avevano appena/2 ; conosciuti/3
+= 1255 Does this happen often?
+it: Succede/1 ; spesso/2 ; questo?/0
+= 1256 It happens a lot.
+it: Succede/0 ; spesso/1

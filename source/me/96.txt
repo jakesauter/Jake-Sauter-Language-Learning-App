@@ -1,0 +1,63 @@
+= 1250 Because we're foreigners, they want to treat us to a special dish.
+pt: Como somos estrangeiros/0 ; eles querem/1 ; nos pagar/2 ; um prato especial/3
+fa: چون خارجی هستیم، می‌خوان یه غذای مخصوص مهمونمون کنن.{chon khāreji hastim, mikhān ye ghazā-ye makhsus mehmun-emun konan.}/0,1,2,3
+fw: چون خارجی هستیم، می‌خوان یه غذای مخصوص مهمونمون کنن. || chon khāreji hastim, mikhān ye ghazā-ye makhsus mehmun-emun konan.
+la: لأنو نحنا أجانب، بدّن يعزمونا على أكلة مميزة.{la'innu niḥna ajānib, baddon ya'zmūna 'ala akle mumayyaze.}/0,1,2,3
+eg: عشان إحنا أجانب، عايزين يعزمونا على أكلة مميزة. || 'ashān iḥna agānib, 'ayzīn ye'zemūna 'ala akla mumayyaza.
+ms: لأننا أجانب، يريدون أن يدعونا إلى طبق مميز. || li'annanā ajānib, yurīdūna an yad'ūnā ilā ṭabaqin mumayyaz.
+he: כי אנחנו זרים, הם רוצים להזמין אותנו למנה מיוחדת.{ki anachnu zarim, hem rotsim lehazmin otanu le'mana meyuchedet.}/0,1,2,3
+tr: Yabancı olduğumuz için/0 ; bize/2 ; özel bir yemek/3 ; ısmarlamak istiyorlar/1,2
+= 1251 No need, it's okay!
+pt: Não precisa/0 ; tudo bem/1
+fa: لازم نیست، اشکالی نداره!{lāzem nist, eshkāli nadāre!}/0,1
+fw: لازم نیست، اشکالی نداره! || lāzem nist, eshkāli nadāre!
+la: ما في داعي، ما في مشكلة!{ma fī dā'i, ma fī mushkle!}/0,1
+eg: مالوش لزوم، مفيش مشكلة! || malūsh lozūm, mafīsh moshkela!
+ms: لا داعي، لا بأس! || lā dā'ī, lā ba's!
+he: לא צריך, זה בסדר!{lo tsarich, ze beseder!}/0,1
+tr: Gerek yok/0 ; sorun değil/1
+= 1252 Chinese food is so delicious!
+pt: A comida chinesa/0 ; é tão/1 ; gostosa/2
+fa: غذای چینی خیلی خوشمزه‌ست!{ghazā-ye chini kheyli khoshmaze-ast!}/0,1,2
+fw: غذای چینی خیلی خوشمزه‌ست! || ghazā-ye chini kheyli khoshmaze-ast!
+la: الأكل الصيني كتير طيّب!{l-akl iṣ-ṣīni ktīr ṭayyeb!}/0,1,2
+eg: الأكل الصيني جميل قوي! || il-akl iṣ-ṣīni gamīl awi!
+ms: الطعام الصيني لذيذ جدًا! || aṭ-ṭa'āmu ṣ-ṣīnī ladhīdhun jiddan!
+he: האוכל הסיני כל כך טעים!{ha'ochel hasini kol kach ta'im!}/0,1,2
+tr: Çin yemekleri/0 ; çok/1 ; lezzetli/2
+= 1253 The people here are so hospitable.
+pt: O pessoal daqui/0 ; é tão/1 ; acolhedor/2
+fa: مردم اینجا خیلی مهمون‌نوازن.{mardom-e injā kheyli mehmun-navāzan.}/0,1,2
+fw: مردم اینجا خیلی مهمون‌نوازن. || mardom-e injā kheyli mehmun-navāzan.
+la: الناس هون كتير مضيافين.{n-nās hōn ktīr miḍyāfīn.}/0,1,2
+eg: الناس هنا كرماء قوي. || in-nās hina kuramā' awi.
+ms: الناس هنا مضيافون جدًا. || an-nāsu hunā miḍyāfūna jiddan.
+he: האנשים פה כל כך מכניסי אורחים.{ha'anashim po kol kach machnisei orchim.}/0,1,2
+tr: Buradaki insanlar/0 ; çok/1 ; misafirperver/2
+= 1254 They ordered this for us, and they'd only just met us!
+pt: Eles pediram isso/0 ; pra gente/1 ; e tinham acabado/2 ; de nos conhecer/3
+fa: اینو برامون سفارش دادن، تازه همین الان باهامون آشنا شده بودن!{ino barā-mun sefāresh dādan, tāze hamin alān bā-hā-mun āshnā shode budan!}/0,1,2,3
+fw: اینو برامون سفارش دادن، تازه همین الان باهامون آشنا شده بودن! || ino barā-mun sefāresh dādan, tāze hamin alān bā-hā-mun āshnā shode budan!
+la: طلبولنا هيدا، وهنّي لسّا متعرفين علينا!{ṭalabūlna hayda, w-hinne lissa mit'arrfīn 'alēna!}/0,1,2,3
+eg: طلبولنا ده، وهما لسه عارفينا دلوقتي! || ṭalabulna da, w-humma lissa 'arfīnna dilwa'ti!
+ms: طلبوا هذا لنا، مع أنهم التقوا بنا للتو! || ṭalabū hādhā lanā, ma'a annahum iltaqaw binā lit-taww!
+he: הם הזמינו את זה בשבילנו, ורק עכשיו הכירו אותנו!{hem hizminu et ze bishvilenu, verak achshav hikiru otanu!}/0,1,2,3
+tr: Bunu/0 ; bizim için/1 ; sipariş ettiler/0 ; daha yeni/2 ; tanışmıştık/3
+= 1255 Does this happen often?
+pt: Isso/0 ; acontece/1 ; com frequência?/2
+fa: این زیاد پیش میاد؟{in ziyād pish miyād?}/0,1,2
+fw: این زیاد پیش میاد؟ || in ziyād pish miyād?
+la: هالشي بيصير كتير؟{hash-shi biṣīr ktīr?}/0,1,2
+eg: الحاجة دي بتحصل كتير؟ || il-ḥāga di bitḥaṣal ktīr?
+ms: هل يحدث هذا كثيرًا؟ || hal yaḥduthu hādhā kathīran?
+he: זה קורה הרבה?{ze kore harbe?}/0,1,2
+tr: Bu/0 ; sık sık/2 ; oluyor mu?/1
+= 1256 It happens a lot.
+pt: Acontece/0 ; muito/1
+fa: زیاد پیش میاد.{ziyād pish miyād.}/0,1
+fw: زیاد پیش میاد. || ziyād pish miyād.
+la: بيصير كتير.{biṣīr ktīr.}/0,1
+eg: بتحصل كتير. || bitḥaṣal ktīr.
+ms: يحدث كثيرًا. || yaḥduthu kathīran.
+he: זה קורה הרבה.{ze kore harbe.}/0,1
+tr: Çok/1 ; oluyor/0

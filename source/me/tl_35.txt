@@ -1,0 +1,14 @@
+= 1250 Because we're foreigners, they want to treat us to a special dish.
+tl: Dahil dayuhan kami/0 ; gusto nilang/1 ; ilibre kami/2 ; ng espesyal na ulam/3
+= 1251 No need, it's okay!
+tl: Hindi na kailangan/0 ; okay lang/1
+= 1252 Chinese food is so delicious!
+tl: Ang sarap/1,2 ; ng pagkaing Chinese!/0
+= 1253 The people here are so hospitable.
+tl: Ang mga tao rito/0 ; ay sobrang/1 ; mapagpatuloy/2
+= 1254 They ordered this for us, and they'd only just met us!
+tl: Inorder nila ito/0 ; para sa amin/1 ; e kakikilala/2 ; lang nila sa amin/3
+= 1255 Does this happen often?
+tl: Madalas/2 ; ba itong/0 ; mangyari?/1
+= 1256 It happens a lot.
+tl: Madalas/1 ; mangyari/0
