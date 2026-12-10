@@ -1,0 +1,12 @@
+= 1228 I know it's Monday, but it's not that big a deal.
+vi: Tôi biết/0 ; hôm nay thứ Hai/1 ; nhưng/2 ; có gì to tát đâu/3
+ja: 月曜日なのは{getsuyōbi na no wa}/1 ; わかってる{wakatteru}/0 ; けど{kedo}/2 ; そこまでじゃないよ{soko made ja nai yo}/3
+= 1229 Get out of the street, silly!
+vi: Tránh ra/0 ; khỏi đường/1 ; đồ ngốc/2
+ja: おバカさん{obaka-san}/2 ; 道路から{dōro kara}/1 ; どいて{doite}/0
+= 1230 That's it, little guy!
+vi: Đúng rồi/0 ; nhóc con/1
+ja: そうそう{sō sō}/0 ; おちびちゃん{ochibi-chan}/1
+= 1231 Okay, bye!
+vi: Thôi/0 ; tạm biệt/1
+ja: じゃあ{jā}/0 ; バイバイ{baibai}/1

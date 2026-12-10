@@ -1,0 +1,8 @@
+= 1228 I know it's Monday, but it's not that big a deal.
+tl: Alam ko/0 ; Lunes ngayon/1 ; pero/2 ; hindi naman ganoon kalala/3
+= 1229 Get out of the street, silly!
+tl: Umalis ka/0 ; sa kalsada/1 ; loko/2
+= 1230 That's it, little guy!
+tl: Ayan/0 ; bata/1
+= 1231 Okay, bye!
+tl: Sige/0 ; ba-bye/1

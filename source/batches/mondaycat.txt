@@ -1,0 +1,43 @@
+@ Monday Cat | I know it's Monday, but it's not that big a deal.
+g: I know / it's Monday / but / it's not that big a deal
+y: 我知/ngo5 zi1/0 ; 今日禮拜一/gam1 jat6 lai5 baai3 jat1/1 ; 但係/daan6 hai6/2 ; 冇乜大不了/mou5 mat1 daai6 bat1 liu5/3
+m: 我知道/wǒ zhī dào/0 ; 今天星期一/jīn tiān xīng qī yī/1 ; 但是/dàn shì/2 ; 没什么大不了/méi shén me dà bù liǎo/3
+t: 我知𡃴/ŋɔi33 i33 tui22/0 ; 今日星期一/gim33 ŋit21 ɬein33 ki22 yit55/1 ; 但系/an32 hai32/2 ; 冇乜大不了/mɔu33 mɔt55 ai32 bat55 liau55/3?
+s: Sé que/0 ; es lunes/1 ; pero/2 ; no es para tanto/3
+f: Je sais que/0 ; c'est lundi/1 ; mais/2 ; ce n'est pas si grave/3
+d: Ich weiß/0 ; es ist Montag/1 ; aber/2 ; so schlimm ist es nicht/3
+n: From a reel where a woman talks to a black cat sitting in the middle of the street on a Monday. "No es para tanto" means "it's not that serious."
+nt: 今日 gim33 ŋit21, 星期一 ɬein33 ki22 yit55, 冇 mɔu33, 乜 mɔt55 and 大 ai32 are in Stephen Li's dictionary. 大不了 as a phrase is not confirmed.
+
+@ Monday Cat | Get out of the street, silly!
+g: get out of / the street / silly
+y: 行開/haang4 hoi1/0 ; 唔好喺馬路度/m4 hou2 hai2 maa5 lou6 dou6/1 ; 傻仔/so4 zai2/2
+m: 走开/zǒu kāi/0 ; 别待在马路上/bié dāi zài mǎ lù shang/1 ; 傻瓜/shǎ guā/2
+t: 行开/haŋ22 hɔi33/0 ; 唔好企马路/m22 hɔu55 kei33 ma21 lu32/1? ; 傻仔/sɔ21 dɔi55/2
+s: Apártate/0 ; de la calle/1 ; bobo/2
+f: Pousse-toi/0 ; de la rue/1 ; nigaud/2
+d: Geh/0 ; von der Straße/1 ; du Dummerchen/2
+n: "Bobo" is a gentle "silly" in Spanish, said to pets and kids. Cantonese 傻仔 so4 zai2 "silly boy" works the same way.
+nt: 行开 haŋ22 hɔi33 "step aside, get out of the way", 马路 ma21 lu32 "road" and 傻仔 sɔ21 dɔi55 are in Stephen Li's dictionary (it glosses 傻仔 as "fool", so say it warmly). 企 "to stand" is not confirmed.
+
+@ Monday Cat | That's it, little guy!
+g: that's it / little guy
+y: 噉就啱喇/gam2 zau6 ngaam1 laa3/0 ; 細路/sai3 lou6/1
+m: 这就对了/zhè jiù duì le/0 ; 小家伙/xiǎo jiā huo/1
+t: 噉就啱/gam55 diu32 ŋam55/0? ; 细佬仔/ɬai21 lɔu55 dɔi55/1?
+s: Eso sí/0 ; muchachito/1
+f: C'est ça/0 ; mon petit/1
+d: Genau so/0 ; Kleiner/1
+n: Said as the cat finally moves to the curb. "Muchachito" is "little boy", using the diminutive -ito.
+nt: 就 diu32 and 啱 ŋam55 "correct" are in Stephen Li's dictionary. 噉 and 细佬仔 are not confirmed.
+
+@ Monday Cat | Okay, bye!
+g: okay / bye
+y: 好啦/hou2 laa1/0 ; 拜拜/baai1 baai3/1
+m: 好了/hǎo le/0 ; 拜拜/bài bài/1
+t: 好啦/hɔu55 la33/0? ; 拜拜/bai55 bai33/1
+s: Bueno/0 ; chao/1
+f: Bon/0 ; salut/1
+d: Na gut/0 ; tschüss/1
+n: "Chao" (from Italian "ciao") is a common Latin American goodbye.
+nt: 好 hɔu55 and the loanword 拜拜 bai55 bai33 are in Stephen Li's dictionary. 啦 is not confirmed.

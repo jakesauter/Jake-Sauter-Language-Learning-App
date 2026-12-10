@@ -1,0 +1,8 @@
+= 1228 I know it's Monday, but it's not that big a deal.
+it: Lo so che/0 ; è lunedì/1 ; ma/2 ; non è così grave/3
+= 1229 Get out of the street, silly!
+it: Togliti/0 ; dalla strada/1 ; sciocchino/2
+= 1230 That's it, little guy!
+it: Così/0 ; piccolino/1
+= 1231 Okay, bye!
+it: Va bene/0 ; ciao/1

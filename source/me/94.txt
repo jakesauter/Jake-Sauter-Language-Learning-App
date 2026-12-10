@@ -1,0 +1,36 @@
+= 1228 I know it's Monday, but it's not that big a deal.
+pt: Eu sei que/0 ; é segunda-feira/1 ; mas/2 ; não é para tanto/3
+fa: می‌دونم دوشنبه‌ست، ولی اونقدرام مهم نیست.{midunam doshanbe-ast, vali unqadar-ām mohem nist.}/0,1,2,3
+fw: می‌دونم دوشنبه‌ست، ولی اونقدرام مهم نیست. || midunam doshanbe-ast, vali unqadar-ām mohem nist.
+la: بعرف إنو اليوم الاتنين، بس مش هالقد.{ba'ref innu l-yom l-itnēn, bass mish hal-'add.}/0,1,2,3
+eg: عارف إن النهارده الاتنين، بس مش للدرجة دي. || 'āref in en-naharda l-itnēn, bass mish lid-daraga di.
+ms: أعرف أنه يوم الاثنين، لكن الأمر لا يستحق كل هذا. || a'rifu annahu yawmu l-ithnayn, lākinna l-amra lā yastaḥiqqu kulla hādhā.
+he: אני יודעת שזה יום שני, אבל זה לא כזה נורא.{ani yoda'at she'ze yom sheni, aval ze lo kaze nora.}/0,1,2,3
+tr: Pazartesi olduğunu/1 ; biliyorum/0 ; ama/2 ; o kadar da abartma/3
+= 1229 Get out of the street, silly!
+pt: Sai/0 ; da rua/1 ; bobinho/2
+fa: از تو خیابون برو کنار، خنگول!{az tu khiyābun boro kenār, khengul!}/0,1,2
+fw: از تو خیابون برو کنار، خنگول! || az tu khiyābun boro kenār, khengul!
+la: زيح عن الطريق يا هبيلة!{zīḥ 'an eṭ-ṭarī' ya habīle!}/0,1,2
+eg: ابعد عن الشارع يا عبيط! || ib'id 'an esh-shāre' ya 'abīṭ!
+ms: ابتعد عن الشارع يا سخيف! || ibta'id 'ani sh-shāri' yā sakhīf!
+he: זוז מהכביש, טיפשון!{zuz me'hakvish, tipshon!}/0,1,2
+tr: Yoldan/1 ; çekil/0 ; budala/2
+= 1230 That's it, little guy!
+pt: Isso mesmo/0 ; garotinho/1
+fa: آفرین، کوچولو!{āfarin, kuchulu!}/0,1
+fw: آفرین، کوچولو! || āfarin, kuchulu!
+la: هيك منيح يا صغير!{hēk mnīḥ ya zġīr!}/0,1
+eg: كده تمام يا صغنن! || kida tamām ya ṣoghannan!
+ms: أحسنت أيها الصغير! || aḥsanta ayyuhā ṣ-ṣaghīr!
+he: יופי, קטנצ'יק!{yofi, ktantchik!}/0,1
+tr: İşte böyle/0 ; ufaklık/1
+= 1231 Okay, bye!
+pt: Bom/0 ; tchau/1
+fa: خب، خداحافظ!{khob, khodāhāfez!}/0,1
+fw: خب، خداحافظ! || khob, khodāhāfez!
+la: يلا، باي!{yalla, bāy!}/0,1
+eg: طيب، سلام! || ṭayyeb, salām!
+ms: حسنًا، وداعًا! || ḥasanan, wadā'an!
+he: טוב, ביי!{tov, bay!}/0,1
+tr: Neyse/0 ; hoşça kal/1
