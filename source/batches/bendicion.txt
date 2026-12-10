@@ -1,0 +1,54 @@
+@ Asking for the Blessing | Look, this is my husband, Robert.
+g: look / this is / my husband, Robert
+y: 你睇/nei5 tai2/0 ; 呢個係/ni1 go3 hai6/1 ; 我老公Robert/ngo5 lou5 gung1 Robert/2
+m: 你看/nǐ kàn/0 ; 这是/zhè shì/1 ; 我老公Robert/wǒ lǎo gōng Robert/2
+t: 你睇/ni33 hai55/0 ; 该个系/kɔi21 gɔi33 hai32/1? ; 我老公Robert/ŋɔi33 lɔu55 gəŋ21 Robert/2
+s: Mira/0 ; ese es/1 ; mi esposo, Robert/2
+f: Regarde/0 ; c'est/1 ; mon mari, Robert/2
+d: Schau/0 ; das ist/1 ; mein Mann, Robert/2
+n: From a reel in the Dominican Republic: a woman's little niece greets her husband the Dominican way, by asking an elder for a blessing. He has no idea what's happening.
+nt: 睇 hai55, 系 hai32 and 老公 lɔu55 gəŋ21 "husband" are in Stephen Li's dictionary. 该个 "this one" is not confirmed.
+
+@ Asking for the Blessing | You say "God bless you."
+g: you say / "God bless you"
+y: 你講/nei5 gong2/0 ; 「上帝保佑你」/soeng6 dai3 bou2 jau6 nei5/1
+m: 你说/nǐ shuō/0 ; "上帝保佑你"/shàng dì bǎo yòu nǐ/1
+t: 你讲/ni33 gɔŋ55/0 ; 上帝保佑你/siaŋ32 ai33 bɔu55 yiu32 ni33/1
+s: Tú dices/0 ; "Dios te bendiga"/1
+f: Tu dis/0 ; « Que Dieu te bénisse »/1
+d: Du sagst/0 ; „Gott segne dich“/1
+n: She coaches him word by word: "Say Dios… te bendiga."
+nt: 讲 gɔŋ55, 上帝 siaŋ32 ai33 "God" and 保佑 bɔu55 yiu32 "to bless, protect" are in Stephen Li's dictionary.
+
+@ Asking for the Blessing | God bless you.
+g: God / bless you
+y: 上帝/soeng6 dai3/0 ; 保佑你/bou2 jau6 nei5/1
+m: 上帝/shàng dì/0 ; 保佑你/bǎo yòu nǐ/1
+t: 上帝/siaŋ32 ai33/0 ; 保佑你/bɔu55 yiu32 ni33/1
+s: Dios/0 ; te bendiga/1
+f: Que Dieu/0 ; te bénisse/1
+d: Gott/0 ; segne dich/1
+n: In Dominican families, children greet older relatives with "¡Bendición!" and the elder answers "Dios te bendiga".
+nt: 上帝 siaŋ32 ai33 and 保佑 bɔu55 yiu32 are in Stephen Li's dictionary.
+
+@ Asking for the Blessing | She's asking you for a blessing.
+g: she's asking you / for a blessing
+y: 佢問你/keoi5 man6 nei5/0 ; 攞祝福/lo2 zuk1 fuk1/1
+m: 她在向你/tā zài xiàng nǐ/0 ; 要祝福/yào zhù fú/1
+t: 佢问你/kui33 mun32 ni33/0 ; 攞祝福/hɔ55 dzək55 fək55/1
+s: Te está pidiendo/0 ; la bendición/1
+f: Elle te demande/0 ; ta bénédiction/1
+d: Sie bittet dich/0 ; um deinen Segen/1
+n: Pedir la bendición, "asking for the blessing", is a sign of respect toward elders across much of Latin America.
+nt: 佢 kui33, 问 mun32 "to ask", 攞 hɔ55 and 祝福 dzək55 fək55 "blessing" are in Stephen Li's dictionary.
+
+@ Asking for the Blessing | Oh, okay!
+g: oh / okay
+y: 哦/o4/0 ; 好啊！/hou2 aa3/1
+m: 哦/ó/0 ; 好的！/hǎo de/1
+t: 哦/ɔ22/0? ; 好呀！/hɔu55 a33/1?
+s: Ah/0 ; ¡está bien!/1
+f: Ah/0 ; d'accord !/1
+d: Ach so/0 ; okay!/1
+n: The moment it clicks. He gives the blessing.
+nt: 好 hɔu55 is in Stephen Li's dictionary. The particles 哦 and 呀 are not confirmed.

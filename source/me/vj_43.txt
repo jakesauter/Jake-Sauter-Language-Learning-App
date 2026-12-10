@@ -1,0 +1,15 @@
+= 1319 Look, this is my husband, Robert.
+vi: Nhìn này/0 ; đây là/1 ; chồng cô, Robert/2
+ja: ほら{hora}/0 ; これが{kore ga}/1 ; 夫のロバートよ{otto no robāto yo}/2
+= 1320 You say "God bless you."
+vi: Anh nói/0 ; "Chúa ban phước cho con"/1
+ja: 「神の祝福を」って{kami no shukufuku o tte}/1 ; 言うのよ{iu no yo}/0
+= 1321 God bless you.
+vi: Chúa/0 ; ban phước cho con/1
+ja: 神様が{kamisama ga}/0 ; あなたを祝福しますように{anata o shukufuku shimasu yō ni}/1
+= 1322 She's asking you for a blessing.
+vi: Con bé đang xin anh/0 ; lời chúc phúc/1
+ja: あなたに{anata ni}/0 ; 祝福をお願いしてるのよ{shukufuku o onegai shiteru no yo}/1
+= 1323 Oh, okay!
+vi: À/0 ; được rồi!/1
+ja: あ{a}/0 ; なるほど！{naruhodo}/1

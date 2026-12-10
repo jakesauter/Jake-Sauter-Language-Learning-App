@@ -1,0 +1,10 @@
+= 1319 Look, this is my husband, Robert.
+it: Guarda/0 ; questo è/1 ; mio marito, Robert/2
+= 1320 You say "God bless you."
+it: Devi dire/0 ; "Dio ti benedica"/1
+= 1321 God bless you.
+it: Dio/0 ; ti benedica/1
+= 1322 She's asking you for a blessing.
+it: Ti sta chiedendo/0 ; la benedizione/1
+= 1323 Oh, okay!
+it: Ah/0 ; ok!/1
