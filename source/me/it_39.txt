@@ -1,0 +1,6 @@
+= 1311 Foreigners, please enter that way.
+it: Gli stranieri/0 ; entrino, per favore/1 ; da quella parte/2
+= 1312 I'm trying to prove I love Thailand.
+it: Cerco/0 ; di dimostrare/1 ; che amo la Thailandia/2
+= 1313 I want to get Thai citizenship.
+it: Voglio/0 ; ottenere/1 ; la cittadinanza thailandese/2

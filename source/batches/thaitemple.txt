@@ -1,0 +1,32 @@
+@ Let Me In, I'm Thai! | Foreigners, please enter that way.
+g: foreigners / please enter / that way
+y: 外國人/ngoi6 gwok3 jan4/0 ; 請行/ceng2 haang4/1 ; 嗰邊呀/go2 bin1 aa3/2
+m: 外国人/wài guó rén/0 ; 请走/qǐng zǒu/1 ; 那边哦/nà biān o/2
+t: 老番/lɔu55 fan335/0 ; 请入去/tiaŋ55 yip32 hui33/1 ; 咛埞/nein21 tiaŋ215/2
+s: Los extranjeros/0 ; entren, por favor/1 ; por allá/2
+f: Les étrangers/0 ; entrez, s'il vous plaît/1 ; par là-bas/2
+d: Ausländer/0 ; bitte dort/2 ; hinein/1
+n: From a reel at a Bangkok temple: the ticket staff send a foreigner in traditional Thai dress to the foreigners' entrance (in Thai: ชาวต่างชาติเชิญด้านนู้นนะคะ). He tries to prove he's Thai anyway.
+nt: 老番 lɔu55 fan335 "foreigner", 请 tiaŋ55, 入去 yip32 hui33 "to go in" and 咛埞 nein21 tiaŋ215 "over there" are all in Stephen Li's dictionary.
+
+@ Let Me In, I'm Thai! | I'm trying to prove I love Thailand.
+g: I'm trying / to prove / I love Thailand
+y: 我盡力/ngo5 zeon6 lik6/0 ; 證明/zing3 ming4/1 ; 我愛泰國/ngo5 oi3 taai3 gwok3/2
+m: 我努力/wǒ nǔ lì/0 ; 证明/zhèng míng/1 ; 我爱泰国/wǒ ài tài guó/2
+t: 我尽力/ŋɔi33 dun32 lɛt32/0? ; 证明/dzein33 mein22/1? ; 我心赤暹罗/ŋɔi33 ɬim33 tiak32 tiam33 lɔ225/2
+s: Intento/0 ; demostrar/1 ; que amo Tailandia/2
+f: J'essaie/0 ; de prouver/1 ; que j'aime la Thaïlande/2
+d: Ich versuche/0 ; zu beweisen/1 ; dass ich Thailand liebe/2
+n: The reel's caption, in Thai: พยายามพิสูจน์ว่ารักประเทศไทย "trying to prove you love Thailand". His proof is singing.
+nt: 心赤 ɬim33 tiak32 "to love dearly" and 暹罗 tiam33 lɔ225, the old name for Thailand (Siam), are in Stephen Li's dictionary. 尽力 and 证明 are not confirmed.
+
+@ Let Me In, I'm Thai! | I want to get Thai citizenship.
+g: I want / to get / Thai citizenship
+y: 我想/ngo5 soeng2/0 ; 攞/lo2/1 ; 泰國國籍/taai3 gwok3 gwok3 zik6/2
+m: 我想/wǒ xiǎng/0 ; 拿到/ná dào/1 ; 泰国国籍/tài guó guó jí/2
+t: 我想/ŋɔi33 ɬiaŋ55/0 ; 攞/hɔ55/1 ; 暹罗公民/tiam33 lɔ225 gəŋ33 min22/2
+s: Quiero/0 ; obtener/1 ; la ciudadanía tailandesa/2
+f: Je veux/0 ; obtenir/1 ; la nationalité thaïlandaise/2
+d: Ich will/0 ; die thailändische Staatsbürgerschaft/2 ; bekommen/1
+n: The second half of the caption, in Thai: เพื่อขอสัญชาติไทย "to ask for Thai citizenship". The staff member ends up laughing.
+nt: 想 ɬiaŋ55, 攞 hɔ55 "to take" and 公民 gəŋ33 min22 "citizen" are in Stephen Li's dictionary.

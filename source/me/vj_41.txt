@@ -1,0 +1,9 @@
+= 1311 Foreigners, please enter that way.
+vi: Người nước ngoài/0 ; vui lòng vào/1 ; lối bên kia/2
+ja: 外国の方は{gaikoku no kata wa}/0 ; あちらから{achira kara}/2 ; お入りください{o-hairi kudasai}/1
+= 1312 I'm trying to prove I love Thailand.
+vi: Tôi đang cố/0 ; chứng minh/1 ; là tôi yêu Thái Lan/2
+ja: タイが大好きだと{tai ga daisuki da to}/2 ; 証明しようと{shōmei shiyō to}/1 ; している{shite iru}/0
+= 1313 I want to get Thai citizenship.
+vi: Tôi muốn/0 ; có được/1 ; quốc tịch Thái/2
+ja: タイの国籍を{tai no kokuseki o}/2 ; 取り{tori}/1 ; たい{tai}/0

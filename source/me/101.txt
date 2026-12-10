@@ -1,0 +1,27 @@
+= 1311 Foreigners, please enter that way.
+pt: Estrangeiros/0 ; entrem, por favor/1 ; por ali/2
+fa: خارجی‌ها لطفاً از اون طرف وارد بشن.{khāreji-hā lotfan az un taraf vāred beshan.}/0,1,2
+fw: خارجی‌ها لطفاً از اون طرف وارد بشن. || khāreji-hā lotfan az un taraf vāred beshan.
+la: الأجانب، تفضّلوا فوتوا من هونيك.{il-ajāneb, tfaḍḍalu fūtu min hōnīk.}/0,1,2
+eg: الأجانب، اتفضلوا ادخلوا من هناك. || il-agānib, itfaḍḍalu odkhulu min hināk.
+ms: الأجانب، تفضلوا بالدخول من هناك. || al-ajānib, tafaḍḍalū bid-dukhūli min hunāk.
+he: זרים, בבקשה להיכנס משם.{zarim, bevakasha lehikanes misham.}/0,1,2
+tr: Yabancılar/0 ; lütfen oradan/2 ; girin/1
+= 1312 I'm trying to prove I love Thailand.
+pt: Estou tentando/0 ; provar/1 ; que amo a Tailândia/2
+fa: دارم سعی می‌کنم ثابت کنم تایلند رو دوست دارم.{dāram sa'y mikonam sābet konam tāyland ro dust dāram.}/0,1,2
+fw: دارم سعی می‌کنم ثابت کنم تایلند رو دوست دارم. || dāram sa'y mikonam sābet konam tāyland ro dust dāram.
+la: عم حاول أثبت إني بحب تايلاند.{'am ḥāwel asbet enni bḥebb tāyland.}/0,1,2
+eg: بحاول أثبت إني بحب تايلاند. || baḥāwil asbit inni baḥebb tāyland.
+ms: أحاول أن أثبت أنني أحب تايلاند. || uḥāwilu an uthbita annanī uḥibbu tāylānd.
+he: אני מנסה להוכיח שאני אוהב את תאילנד.{ani menase lehochiach she-ani ohev et tailand.}/0,1,2
+tr: Tayland'ı sevdiğimi/2 ; kanıtlamaya/1 ; çalışıyorum/0
+= 1313 I want to get Thai citizenship.
+pt: Eu quero/0 ; conseguir/1 ; a cidadania tailandesa/2
+fa: می‌خوام تابعیت تایلند رو بگیرم.{mikhām tābe'iyyat-e tāyland ro begiram.}/0,1,2
+fw: می‌خوام تابعیت تایلند رو بگیرم. || mikhām tābe'iyyat-e tāyland ro begiram.
+la: بدّي آخد الجنسية التايلاندية.{baddi ākhod il-jinsiyye t-tāylandiyye.}/0,1,2
+eg: عايز آخد الجنسية التايلاندية. || 'āyez ākhod il-gensiyya t-tāylandiyya.
+ms: أريد أن أحصل على الجنسية التايلاندية. || urīdu an aḥṣula 'alā l-jinsiyyati t-tāylāndiyya.
+he: אני רוצה לקבל אזרחות תאילנדית.{ani rotse lekabel ezrachut tailandit.}/0,1,2
+tr: Tayland vatandaşlığı/2 ; almak/1 ; istiyorum/0
