@@ -1,0 +1,65 @@
+@ Two Words for Video | Do you like my videos?
+g: do you like / my videos
+y: 你鍾唔鍾意/nei5 zung1 m4 zung1 ji3/0 ; 我啲片?/ngo5 di1 pin2/1
+m: 你喜不喜欢/nǐ xǐ bù xǐ huan/0 ; 我的视频？/wǒ de shì pín/1
+t: 你中唔中意/ni33 dzəŋ33 m22 dzəŋ33 yi33/0 ; 我个影片?/ŋɔi33 gɔi33 yein55 pɛn335/1?
+s: ¿Te gustan/0 ; mis videos?/1
+f: Tu aimes/0 ; mes vidéos ?/1
+d: Magst du/0 ; meine Videos?/1
+n: From a reel where a Mandarin learner practices random questions with a language partner from Taiwan.
+nt: 中意 dzəŋ33 yi33 "to like" is in Stephen Li's dictionary. 影片 as a word is not confirmed.
+
+@ Two Words for Video | Is "shìpín" the word for "video"?
+g: is "shìpín" / the word for "video"
+y: 「視頻」/si6 pan4/0 ; 係唔係「video」?/hai6 m4 hai6 video/1
+m: "视频"/shì pín/0 ; 是不是"video"？/shì bu shì video/1
+t: 视频/si32 pin22/0? ; 系唔系video?/hai32 m22 hai32 video/1
+s: ¿"Shìpín"/0 ; significa "video"?/1
+f: « Shìpín »/0 ; ça veut dire « vidéo » ?/1
+d: Heißt „shìpín“/0 ; „Video“?/1
+n: 视频 shìpín is the usual mainland word for an online video.
+nt: 视频 is a newer word with no Taishanese entry, so its reading is not confirmed. 系 hai32 is in Stephen Li's dictionary.
+
+@ Two Words for Video | In Taiwan, we say "yǐngpiàn".
+g: in Taiwan / we say / "yǐngpiàn"
+y: 喺台灣/hai2 toi4 waan1/0 ; 我哋講/ngo5 dei6 gong2/1 ; 「影片」/jing2 pin2/2
+m: 在台湾/zài tái wān/0 ; 我们说/wǒ men shuō/1 ; "影片"/yǐng piàn/2
+t: 在台湾/dɔi32 hɔi22 van33/0? ; 我地讲/ŋɔi33 ei32 gɔŋ55/1? ; 影片/yein55 pɛn335/2?
+s: En Taiwán/0 ; decimos/1 ; "yǐngpiàn"/2
+f: À Taïwan/0 ; on dit/1 ; « yǐngpiàn »/2
+d: In Taiwan/0 ; sagen wir/1 ; „yǐngpiàn“/2
+n: Same thing, different word: 视频 on the mainland, 影片 in Taiwan. Cantonese speakers often just say 片.
+nt: 台湾 hɔi22 van33 and 讲 gɔŋ55 are in Stephen Li's dictionary. 影 yein55 is too, but 影片 as a word is not confirmed.
+
+@ Two Words for Video | Have you ever had a power outage at home?
+g: at your home / have you ever had / a power outage
+y: 你屋企/nei5 uk1 kei2/0 ; 有冇試過/jau5 mou5 si3 gwo3/1 ; 停電?/ting4 din6/2
+m: 你家/nǐ jiā/0 ; 有没有/yǒu méi yǒu/1 ; 停过电？/tíng guo diàn/2
+t: 你屋企/ni33 ək55 ki55/0 ; 有冇试过/yiu33 mɔu55 si33 gɔ33/1? ; 停电?/hein22 ein32/2
+s: ¿En tu casa/0 ; alguna vez/1 ; se ha ido la luz?/2
+f: Chez toi/0 ; il y a déjà eu/1 ; une coupure de courant ?/2
+d: Hattet ihr zu Hause/0 ; schon mal/1 ; einen Stromausfall?/2
+n: A random-question drill. The subtitle shows 家停过电吗: "home, stop, (ever), electricity?"
+nt: 屋企 ək55 ki55, 有冇 yiu33 mɔu55 and 停电 hein22 ein32 "power outage" are in Stephen Li's dictionary. 试 si33 is not confirmed.
+
+@ Two Words for Video | My house has never had a power outage.
+g: my house / has never / had a power outage
+y: 我屋企/ngo5 uk1 kei2/0 ; 從來冇/cung4 loi4 mou5/1 ; 停過電/ting4 gwo3 din6/2
+m: 我家/wǒ jiā/0 ; 从来没/cóng lái méi/1 ; 停过电/tíng guo diàn/2
+t: 我屋企/ŋɔi33 ək55 ki55/0 ; 从来冇/təŋ22 lɔi22 mɔu33/1 ; 停过电/hein22 gɔ33 ein32/2
+s: En mi casa/0 ; nunca/1 ; se ha ido la luz/2
+f: Chez moi/0 ; il n'y a jamais eu/1 ; de coupure de courant/2
+d: Bei mir zu Hause/0 ; gab es noch nie/1 ; einen Stromausfall/2
+n: 过 after a verb means "have ever done"; 没 + verb + 过 means "have never done".
+nt: 从来 təŋ22 lɔi22 "all along", 冇 mɔu33, 过 gɔ33 and 停电 are in Stephen Li's dictionary.
+
+@ Two Words for Video | I think electricity is pretty useful.
+g: I think / electricity / is pretty useful
+y: 我覺得/ngo5 gok3 dak1/0 ; 電/din6/1 ; 幾有用/gei2 jau5 jung6/2
+m: 我觉得/wǒ jué de/0 ; 电/diàn/1 ; 还挺有用的/hái tǐng yǒu yòng de/2
+t: 我估/ŋɔi33 gu55/0 ; 电/ein32/1 ; 几有用/gi55 yiu33 yəŋ32/2
+s: Creo que/0 ; la electricidad/1 ; es bastante útil/2
+f: Je trouve que/0 ; l'électricité/1 ; c'est plutôt utile/2
+d: Ich finde/0 ; Strom/1 ; ziemlich nützlich/2
+n: The punchline: asked about power outages, he declares that electricity is useful.
+nt: 估 gu55 "to reckon", 电 ein32 "electricity", 几 gi55 "quite" and 有用 yiu33 yəŋ32 "useful" are in Stephen Li's dictionary.

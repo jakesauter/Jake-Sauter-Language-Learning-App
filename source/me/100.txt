@@ -1,0 +1,108 @@
+= 1299 Do you like my videos?
+pt: Você gosta/0 ; dos meus vídeos?/1
+fa: ویدیوهامو دوست داری؟{vide'ohāmo dust dāri?}/0,1
+fw: ویدیوهامو دوست داری؟ || vide'ohāmo dust dāri?
+la: بتحب فيديوهاتي؟{bethebb vīdyohāti?}/0,1
+eg: بتحب الفيديوهات بتاعتي؟ || bitḥebb il-vidyohāt bitā'ti?
+ms: هل تحب مقاطع الفيديو الخاصة بي؟ || hal tuḥibbu maqāṭi'a l-fīdyū l-khāṣṣata bī?
+he: אתה אוהב את הסרטונים שלי?{ata ohev et ha-sirtonim sheli?}/0,1
+tr: Videolarımı/1 ; beğeniyor musun?/0
+= 1300 Is "shìpín" the word for "video"?
+pt: "Shìpín"/0 ; quer dizer "vídeo"?/1
+fa: «شی‌پین» یعنی «ویدیو»؟{"shipin" ya'ni "vide'o"?}/0,1
+fw: «شی‌پین» یعنی «ویدیو»؟ || "shipin" ya'ni "vide'o"?
+la: «شيبين» يعني «فيديو»؟{"shipin" ya'ni "vīdyo"?}/0,1
+eg: «شيبين» يعني «فيديو»؟ || "shipin" ya'ni "vidyo"?
+ms: هل «شيبين» تعني «فيديو»؟ || hal "shipin" ta'nī "fīdyū"?
+he: "שיפין" זה "סרטון"?{"shipin" ze "sirton"?}/0,1
+tr: "Shìpín"/0 ; "video" mu demek?/1
+= 1301 In Taiwan, we say "yǐngpiàn".
+pt: Em Taiwan/0 ; a gente fala/1 ; "yǐngpiàn"/2
+fa: تو تایوان می‌گیم «یینگ‌پیِن».{tu tāyvān migim "yingpien".}/0,1,2
+fw: تو تایوان می‌گیم «یینگ‌پیِن». || tu tāyvān migim "yingpien".
+la: بتايوان منقول «يينغبيان».{b-tāywān mn'ūl "yingpyen".}/0,1,2
+eg: في تايوان بنقول «يينغبيان». || fi tāywān bin'ūl "yingpyen".
+ms: في تايوان نقول «يينغبيان». || fī tāywān naqūlu "yingpyen".
+he: בטייוואן אומרים "יינגפיאן".{be-taivan omrim "yingpyen".}/0,1,2
+tr: Tayvan'da/0 ; "yǐngpiàn"/2 ; deriz/1
+= 1302 Have you ever had a power outage at home?
+pt: Na sua casa/0 ; já/1 ; faltou luz?/2
+fa: تا حالا خونه‌تون برق رفته؟{tā hālā khune-tun bargh rafte?}/0,1,2
+fw: تا حالا خونه‌تون برق رفته؟ || tā hālā khune-tun bargh rafte?
+la: صار عندكن بالبيت انقطاع كهربا؟{ṣār 'andkon bil-bēt in'ṭā' kahraba?}/0,1,2
+eg: حصل عندكم في البيت إن النور قطع قبل كده؟ || ḥaṣal 'andukum fil-bēt inn in-nūr 'aṭa' 'abl kida?
+ms: هل انقطعت الكهرباء في بيتكم من قبل؟ || hal inqaṭa'at al-kahrabā'u fī baytikum min qabl?
+he: היתה אצלכם פעם הפסקת חשמל בבית?{hayta etslechem pa'am hafsakat chashmal ba-bayit?}/0,1,2
+tr: Evinizde/0 ; hiç/1 ; elektrik kesildi mi?/2
+= 1303 My house has never had a power outage.
+pt: Na minha casa/0 ; nunca/1 ; faltou luz/2
+fa: خونه‌ی ما هیچ‌وقت برق نرفته.{khune-ye mā hichvaght bargh narafte.}/0,1,2
+fw: خونه‌ی ما هیچ‌وقت برق نرفته. || khune-ye mā hichvaght bargh narafte.
+la: ببيتنا ما صار ولا مرة انقطاع كهربا.{b-bētna mā ṣār wala marra in'ṭā' kahraba.}/0,1,2
+eg: عمر النور ما قطع عندنا في البيت. || 'umr in-nūr ma 'aṭa' 'andina fil-bēt.
+ms: لم تنقطع الكهرباء في بيتنا أبداً. || lam tanqaṭi' al-kahrabā'u fī baytinā abadan.
+he: אצלנו בבית אף פעם לא היתה הפסקת חשמל.{etslenu ba-bayit af pa'am lo hayta hafsakat chashmal.}/0,1,2
+tr: Bizim evde/0 ; hiç/1 ; elektrik kesilmedi/2
+= 1304 I think electricity is pretty useful.
+pt: Eu acho que/0 ; a eletricidade/1 ; é bem útil/2
+fa: به نظرم برق خیلی به‌دردبخوره.{be nazaram bargh kheyli be-dard-bokhore.}/0,1,2
+fw: به نظرم برق خیلی به‌دردبخوره. || be nazaram bargh kheyli be-dard-bokhore.
+la: بفكّر إنو الكهربا كتير مفيدة.{bfakker ennu l-kahraba ktīr mfīde.}/0,1,2
+eg: أنا شايف إن الكهربا مفيدة جداً. || ana shāyef inn il-kahraba mufīda giddan.
+ms: أظن أن الكهرباء مفيدة جداً. || aẓunnu anna l-kahrabā'a mufīdatun jiddan.
+he: אני חושב שחשמל די שימושי.{ani choshev she-chashmal day shimushi.}/0,1,2
+tr: Bence/0 ; elektrik/1 ; epey faydalı/2
+= 1305 Look, look!
+pt: Olha, olha!/0
+fa: ببین، ببین!{bebin, bebin!}/0
+fw: ببین، ببین! || bebin, bebin!
+la: شوف، شوف!{shūf, shūf!}/0
+eg: بص، بص! || boṣṣ, boṣṣ!
+ms: انظر، انظر! || unẓur, unẓur!
+he: תראה, תראה!{tir'e, tir'e!}/0
+tr: Bak, bak!/0
+= 1306 A kitten eating a little Christmas tree.
+pt: Um gatinho/0 ; comendo/1 ; uma arvorezinha de Natal/2
+fa: یه بچه‌گربه داره یه درخت کریسمس کوچولو رو می‌خوره.{ye bachche-gorbe dāre ye derakht-e kerismas-e kuchulu ro mikhore.}/0,1,2
+fw: یه بچه‌گربه داره یه درخت کریسمس کوچولو رو می‌خوره. || ye bachche-gorbe dāre ye derakht-e kerismas-e kuchulu ro mikhore.
+la: بسّين صغير عم ياكل شجرة ميلاد صغيرة.{bsēn zghīr 'am yākol shajret mīlād zghīre.}/0,1,2
+eg: قط صغير بياكل شجرة كريسماس صغيرة. || 'oṭṭ ṣoghayyar biyākol shagarit krismas ṣoghayyara.
+ms: قطٌّ صغير يأكل شجرة عيد ميلاد صغيرة. || qiṭṭun ṣaghīrun ya'kulu shajarata 'īdi mīlādin ṣaghīra.
+he: חתלתול אוכל עץ חג מולד קטן.{chataltul ochel ets chag molad katan.}/0,1,2
+tr: Bir yavru kedi/0 ; küçük bir Noel ağacını/2 ; yiyor/1
+= 1307 Don't eat the poor little Christmas tree!
+pt: Não come/0 ; a coitadinha da/1 ; árvore de Natal!/2
+fa: درخت کریسمس بیچاره رو نخور!{derakht-e kerismas-e bichāre ro nakhor!}/0,1,2
+fw: درخت کریسمس بیچاره رو نخور! || derakht-e kerismas-e bichāre ro nakhor!
+la: لا تاكل شجرة الميلاد المسكينة!{lā tākol shajret il-mīlād il-meskīne!}/0,1,2
+eg: ما تاكلش شجرة الكريسماس الغلبانة! || ma takulsh shagarit il-krismas il-ghalbāna!
+ms: لا تأكل شجرة الميلاد المسكينة! || lā ta'kul shajarata l-mīlādi l-miskīna!
+he: אל תאכל את עץ החג המסכן!{al tochal et ets ha-chag ha-misken!}/0,1,2
+tr: Zavallı/1 ; küçük Noel ağacını/2 ; yeme!/0
+= 1308 Hey, did you hear me?
+pt: Ei/0 ; você me ouviu?/1,2
+fa: هی، شنیدی چی گفتم؟{hey, shenidi chi goftam?}/0,1,2
+fw: هی، شنیدی چی گفتم؟ || hey, shenidi chi goftam?
+la: هيه، سمعتني؟{hē, smi'tni?}/0,1,2
+eg: إيه، سمعتني؟ || ēh, simi'tni?
+ms: هيه، هل سمعتني؟ || hēh, hal sami'tanī?
+he: היי, שמעת אותי?{hey, shamata oti?}/0,1,2
+tr: Hey/0 ; beni/2 ; duydun mu?/1
+= 1309 Easy, little guy.
+pt: Calma/0 ; pequenininho/1
+fa: آروم باش، کوچولو.{ārum bāsh, kuchulu.}/0,1
+fw: آروم باش، کوچولو. || ārum bāsh, kuchulu.
+la: على مهلك يا صغير.{'ala mahlak yā zghīr.}/0,1
+eg: براحة يا صغنن. || berāḥa ya ṣoghannan.
+ms: على مهلك يا صغيري. || 'alā mahlika yā ṣaghīrī.
+he: תירגע, קטנצ'יק.{tiraga, katanchik.}/0,1
+tr: Sakin ol/0 ; ufaklık/1
+= 1310 Get down!
+pt: Desce!/0
+fa: بیا پایین!{biā pāyin!}/0
+fw: بیا پایین! || biā pāyin!
+la: انزل!{inzal!}/0
+eg: انزل! || inzil!
+ms: انزل! || inzil!
+he: תרד!{tered!}/0
+tr: İn aşağı!/0

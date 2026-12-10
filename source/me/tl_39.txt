@@ -1,0 +1,24 @@
+= 1299 Do you like my videos?
+tl: Gusto mo ba/0 ; ang mga video ko?/1
+= 1300 Is "shìpín" the word for "video"?
+tl: Ang "shìpín"/0 ; ba ay "video"?/1
+= 1301 In Taiwan, we say "yǐngpiàn".
+tl: Sa Taiwan/0 ; ang sinasabi namin ay/1 ; "yǐngpiàn"/2
+= 1302 Have you ever had a power outage at home?
+tl: Sa bahay ninyo/0 ; nakaranas na ba kayo/1 ; ng brownout?/2
+= 1303 My house has never had a power outage.
+tl: Sa bahay namin/0 ; hindi pa kailanman/1 ; nag-brownout/2
+= 1304 I think electricity is pretty useful.
+tl: Sa tingin ko/0 ; ang kuryente/1 ; ay medyo kapaki-pakinabang/2
+= 1305 Look, look!
+tl: Tingnan mo, tingnan mo!/0
+= 1306 A kitten eating a little Christmas tree.
+tl: Isang kuting/0 ; na kumakain/1 ; ng maliit na Christmas tree/2
+= 1307 Don't eat the poor little Christmas tree!
+tl: Huwag mong kainin/0 ; ang kawawang/1 ; maliit na Christmas tree!/2
+= 1308 Hey, did you hear me?
+tl: Hoy/0 ; narinig mo ba/1 ; ako?/2
+= 1309 Easy, little guy.
+tl: Kalma lang/0 ; munti/1
+= 1310 Get down!
+tl: Bumaba ka!/0

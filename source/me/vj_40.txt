@@ -1,0 +1,36 @@
+= 1299 Do you like my videos?
+vi: Bạn có thích/0 ; video của mình không?/1
+ja: 私の動画{watashi no dōga}/1 ; 好き？{suki}/0
+= 1300 Is "shìpín" the word for "video"?
+vi: "Shìpín"/0 ; nghĩa là "video" à?/1
+ja: 「シーピン」って{shīpin tte}/0 ; 「ビデオ」のこと？{bideo no koto}/1
+= 1301 In Taiwan, we say "yǐngpiàn".
+vi: Ở Đài Loan/0 ; bọn mình nói/1 ; "yǐngpiàn"/2
+ja: 台湾では{taiwan de wa}/0 ; 「インピエン」って{inpien tte}/2 ; 言うよ{iu yo}/1
+= 1302 Have you ever had a power outage at home?
+vi: Nhà bạn/0 ; đã bao giờ/1 ; bị cúp điện chưa?/2
+ja: 家で{ie de}/0 ; 停電したこと{teiden shita koto}/2 ; ある？{aru}/1
+= 1303 My house has never had a power outage.
+vi: Nhà mình/0 ; chưa bao giờ/1 ; bị cúp điện/2
+ja: うちは{uchi wa}/0 ; 一度も{ichido mo}/1 ; 停電したことがない{teiden shita koto ga nai}/2
+= 1304 I think electricity is pretty useful.
+vi: Mình thấy/0 ; điện/1 ; cũng khá hữu ích/2
+ja: 電気って{denki tte}/1 ; けっこう役に立つと{kekkō yaku ni tatsu to}/2 ; 思う{omou}/0
+= 1305 Look, look!
+vi: Nhìn kìa, nhìn kìa!/0
+ja: 見て、見て！{mite, mite}/0
+= 1306 A kitten eating a little Christmas tree.
+vi: Một chú mèo con/0 ; đang ăn/1 ; cây thông Noel nhỏ/2
+ja: 子猫が{koneko ga}/0 ; 小さなクリスマスツリーを{chiisana kurisumasu tsurī o}/2 ; 食べてる{tabeteru}/1
+= 1307 Don't eat the poor little Christmas tree!
+vi: Đừng ăn/0 ; cây thông Noel/2 ; tội nghiệp/1
+ja: かわいそうな{kawaisō na}/1 ; クリスマスツリーを{kurisumasu tsurī o}/2 ; 食べないで！{tabenaide}/0
+= 1308 Hey, did you hear me?
+vi: Này/0 ; có nghe/1 ; tôi nói không?/2
+ja: ねえ{nē}/0 ; 聞いてる？{kiiteru}/1,2
+= 1309 Easy, little guy.
+vi: Bình tĩnh nào/0 ; nhóc con/1
+ja: 落ち着いて{ochitsuite}/0 ; おチビちゃん{ochibi-chan}/1
+= 1310 Get down!
+vi: Xuống đi!/0
+ja: 降りて！{orite}/0

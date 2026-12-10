@@ -1,0 +1,65 @@
+@ Kitten vs. Christmas Tree | Look, look!
+g: look, look
+y: 睇吓，睇吓！/tai2 haa5 tai2 haa5/0
+m: 看看，看看！/kàn kan kàn kan/0
+t: 睇下，睇下！/hai55 ha21 hai55 ha21/0
+s: ¡Mira, mira!/0
+f: Regarde, regarde !/0
+d: Schau mal, schau mal!/0
+n: From a reel where someone catches their kitten, Archie, chewing on the Christmas tree.
+nt: 睇 hai55 "to see" is in Stephen Li's dictionary.
+
+@ Kitten vs. Christmas Tree | A kitten eating a little Christmas tree.
+g: a kitten / eating / a little Christmas tree
+y: 一隻貓仔/jat1 zek3 maau1 zai2/0 ; 食緊/sik6 gan2/1 ; 細細棵聖誕樹/sai3 sai3 po1 sing3 daan3 syu6/2
+m: 一只小猫/yì zhī xiǎo māo/0 ; 在吃/zài chī/1 ; 小圣诞树/xiǎo shèng dàn shù/2
+t: 一只猫仔/yit55 dzɛk33 miu55 dɔi55/0? ; 吃紧/hiak33 gin55/1? ; 圣诞树仔/sein33 an33 si32 dɔi55/2?
+s: Un gatito/0 ; comiendo/1 ; un arbolito de Navidad/2
+f: Un chaton/0 ; qui mange/1 ; un petit sapin de Noël/2
+d: Ein Kätzchen/0 ; frisst/1 ; ein Weihnachtsbäumchen/2
+n: Spanish loves little words: gato becomes gatito, árbol becomes arbolito.
+nt: 猫 miu55 "cat", 仔 dɔi55, 吃 hiak33 and 树 si32 "tree" are in Stephen Li's dictionary. 只, 紧 and 圣诞 are not confirmed.
+
+@ Kitten vs. Christmas Tree | Don't eat the poor little Christmas tree!
+g: don't eat / the poor little / Christmas tree
+y: 唔好食/m4 hou2 sik6/0 ; 可憐嘅/ho2 lin4 ge3/1 ; 聖誕樹仔啦！/sing3 daan3 syu6 zai2 laa1/2
+m: 别吃/bié chī/0 ; 可怜的/kě lián de/1 ; 小圣诞树！/xiǎo shèng dàn shù/2
+t: 唔好吃/mɔu55 hiak33/0 ; 可怜个/hɔ55 lein22 gɔi33/1 ; 圣诞树仔！/sein33 an33 si32 dɔi55/2?
+s: ¡No te comas/0 ; el pobrecito/1 ; arbolito de Navidad!/2
+f: Ne mange pas/0 ; le pauvre petit/1 ; sapin de Noël !/2
+d: Friss nicht/0 ; das arme kleine/1 ; Weihnachtsbäumchen!/2
+n: In Spanish, comerse ("to eat oneself") means to eat something all up.
+nt: 唔好 mɔu55 "don't", 可怜 hɔ55 lein22 "pitiful" and 吃 hiak33 are in Stephen Li's dictionary.
+
+@ Kitten vs. Christmas Tree | Hey, did you hear me?
+g: hey / did you hear / me
+y: 喂/wai3/0 ; 你聽唔聽到/nei5 teng1 m4 teng1 dou2/1 ; 我講嘢?/ngo5 gong2 je5/2
+m: 喂/wèi/0 ; 你听到/nǐ tīng dào/1 ; 我说话了吗？/wǒ shuō huà le ma/2
+t: 喂/vai33/0? ; 你听唔听到/ni33 hiaŋ33 m22 hiaŋ33 au55/1? ; 我讲嘢?/ŋɔi33 gɔŋ55 yia33/2
+s: Oye/0 ; ¿me escuchaste?/1,2
+f: Hé/0 ; tu m'as entendu ?/1,2
+d: Hey/0 ; hast du mich gehört?/1,2
+n: The kitten does not appear to be listening.
+nt: 讲 gɔŋ55 "to speak" and 嘢 yia33 are in Stephen Li's dictionary. 喂, 听 and 到 are not confirmed.
+
+@ Kitten vs. Christmas Tree | Easy, little guy.
+g: easy / little guy
+y: 淡定啲/daam6 ding6 di1/0 ; 細路/sai3 lou6/1
+m: 淡定点/dàn dìng diǎn/0 ; 小家伙/xiǎo jiā huo/1
+t: 淡定/am32 ein32/0 ; 细仔/ɬai33 dɔi55/1?
+s: Tranquilo/0 ; chiquito/1
+f: Doucement/0 ; mon petit/1
+d: Ganz ruhig/0 ; Kleiner/1
+n: Chiquito means "little one", from chico plus -ito.
+nt: 淡定 am32 ein32 "calm" is in Stephen Li's dictionary. 细仔 is not confirmed.
+
+@ Kitten vs. Christmas Tree | Get down!
+g: get down
+y: 落嚟！/lok6 lai4/0
+m: 下来！/xià lai/0
+t: 落来！/lɔk32 lɔi22/0
+s: ¡Bájate!/0
+f: Descends !/0
+d: Komm runter!/0
+n: Bájate is bajar ("to go down") plus te, "get yourself down".
+nt: 落 lɔk32 "to go down" and 来 lɔi22 are in Stephen Li's dictionary.
