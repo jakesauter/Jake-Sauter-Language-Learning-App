@@ -1,0 +1,76 @@
+@ Christmas Market | Today we went to an East Asian Christmas market.
+g: today / we went to / an East Asian / Christmas market
+y: 今日/gam1 jat6/0 ; 我哋去咗/ngo5 dei6 heoi3 zo2/1 ; 一個東亞/jat1 go3 dung1 aa3/2 ; 聖誕市集/sing3 daan3 si5 zaap6/3
+m: 今天/jīn tiān/0 ; 我们去了/wǒ men qù le/1 ; 一个东亚/yí gè dōng yà/2 ; 圣诞市集/shèng dàn shì jí/3
+t: 今日/gim33 ŋit21/0 ; 我去诶/ŋɔi21 hui33 ə33/1 ; 一个东亚/yit55 gɔi33 əŋ33 a33/2? ; 圣诞墟/sen33 an33 hui21/3?
+s: Hoy/0 ; fuimos a/1 ; un mercado navideño/3 ; asiático/2
+f: Aujourd'hui/0 ; on est allés à/1 ; un marché de Noël/3 ; est-asiatique/2
+d: Heute/0 ; waren wir auf/1 ; einem ostasiatischen/2 ; Weihnachtsmarkt/3
+n: From a reel: a woman learning Cantonese memorized this sentence from Google Translate earlier in the day, then said it to her Hong Kong boyfriend. 市集 si5 zaap6 is "market" or "fair". The more everyday word for a market is 街市 gaai1 si5.
+nt: 今日 gim33 ŋit21, 我 ŋɔi21 "we", 去 hui33, the done-marker 诶 ə33 and 墟 hui21 "market" are in Stephen Li's dictionary. 东亚 and 圣诞 are not confirmed.
+
+@ Christmas Market | Is that right?
+g: is that / right
+y: 係唔係/hai6 m4 hai6/0 ; 咁講呀?/gam2 gong2 aa3/1
+m: 是不是/shì bu shì/0 ; 这样说?/zhè yàng shuō/1
+t: 系唔系/hai32 mai32/0 ; 咛讲啊?/nein21 gɔŋ55 a33/1?
+s: ¿Se dice/1 ; así?/0
+f: C'est/0 ; comme ça qu'on dit ?/1
+d: Sagt man/1 ; das so?/0
+n: 係唔係 hai6 m4 hai6, "is or isn't", turns any sentence into a yes-or-no question.
+nt: 系唔系 hai32 mai32 "is it true that…?" and 讲 gɔŋ55 are in Stephen Li's dictionary. 咛 "like this" is not confirmed.
+
+@ Christmas Market | That's so good!
+g: that's / so good
+y: 好犀利呀！/hou2 sai1 lei6 aa3/0,1
+m: 太厉害了！/tài lì hai le/0,1
+t: 好犀利啊！/hɔu55 ɬai33 li32 a33/0,1?
+s: ¡Qué/0 ; bien!/1
+f: C'est/0 ; trop bien !/1
+d: Das ist/0 ; so gut!/1
+n: 犀利 sai1 lei6 is "impressive, amazing". His reaction: "That's crazy!"
+nt: 好 hɔu55 "very" is in Stephen Li's dictionary. 犀利 is not confirmed.
+
+@ Christmas Market | I didn't even teach her.
+g: I / haven't even / taught her
+y: 我/ngo5/0 ; 都未/dou1 mei6/1 ; 教過佢/gaau3 gwo3 keoi5/2
+m: 我/wǒ/0 ; 都还没/dōu hái méi/1 ; 教过她/jiāo guo tā/2
+t: 我/ŋɔi33/0 ; 都冇/u33 mɔu33/1? ; 教过佢/gau33 kɔ33 kui33/2?
+s: Ni siquiera/1 ; le enseñé/2
+f: Je/0 ; ne lui ai même pas/1 ; appris/2
+d: Ich/0 ; hab ihr das nicht mal/1 ; beigebracht/2
+n: 未 mei6 is "not yet", 過 gwo3 marks "ever". 佢 keoi5 is he, she or it.
+nt: 冇 mɔu33, 教 gɔu33 and 佢 kui33 are in Stephen Li's dictionary. The 教 reading here and 过 are not confirmed.
+
+@ Christmas Market | I learned it from Google Translate.
+g: I / learned it / from Google Translate
+y: 我/ngo5/0 ; 喺Google翻譯/hai2 Google faan1 jik6/2 ; 學返嚟嘅/hok6 faan1 lai4 ge3/1
+m: 我/wǒ/0 ; 是从谷歌翻译/shì cóng gǔ gē fān yì/2 ; 学来的/xué lái de/1
+t: 我/ŋɔi33/0 ; 喺Google翻译/hai55 Google fan33 yɛt32/2? ; 学返来/hɔk32 fan33 lɔi22/1?
+s: Lo aprendí/0,1 ; en Google Translate/2
+f: Je l'ai appris/0,1 ; sur Google Traduction/2
+d: Ich hab's/0 ; bei Google Übersetzer/2 ; gelernt/1
+n: Hong Kong speakers usually say the English name, Google; 谷歌 gǔ gē is the Mainland name.
+nt: 学 hɔk32 "to learn" and 翻译 fan33 yɛt32 "translation" are in Stephen Li's dictionary. 喺 and 返来 are not confirmed.
+
+@ Christmas Market | Does this mean you don't need me anymore?
+g: does this mean / you / don't need me / anymore
+y: 咁即係/gam2 zik1 hai6/0 ; 你/nei5/1 ; 唔使我/m4 sai2 ngo5/2 ; 喇?/laa3/3
+m: 那是不是说/nà shì bu shì shuō/0 ; 你/nǐ/1 ; 不需要我/bù xū yào wǒ/2 ; 了?/le/3
+t: 咁即系/kɔi21 dɛt55 hai32/0? ; 你/ni33/1 ; 唔使我/m22 sɔi55 ŋɔi33/2 ; 啦?/la33/3?
+s: ¿O sea que/0 ; ya/3 ; no me necesitas?/1,2
+f: Ça veut dire que/0 ; tu n'as plus/1,3 ; besoin de moi ?/2
+d: Heißt das/0 ; du brauchst mich/1,2 ; nicht mehr?/3
+n: He jokes that she won't need him as a translator now.
+nt: 即系 dɛt55 hai32 "that is" and 使 sɔi55 "to need" are in Stephen Li's dictionary.
+
+@ Christmas Market | Robots are coming for all our jobs!
+g: robots / are coming to take / all our jobs
+y: 機械人/gei1 haai6 jan4/0 ; 嚟搶/lai4 coeng2/1 ; 我哋所有人嘅工！/ngo5 dei6 so2 jau5 jan4 ge3 gung1/2
+m: 机器人/jī qì rén/0 ; 要来抢/yào lái qiǎng/1 ; 我们所有人的工作！/wǒ men suǒ yǒu rén de gōng zuò/2
+t: 机械人/gi33 hai32 ŋin22/0? ; 来抢/lɔi22 tiaŋ55/1 ; 我所有人个工作！/ŋɔi21 sɔ55 yiu21 ŋin22 gɔi33 gəŋ33 dɔk55/2
+s: ¡Los robots/0 ; vienen a quitarnos/1 ; todos los trabajos!/2
+f: Les robots/0 ; vont nous prendre/1 ; tous nos boulots !/2
+d: Roboter/0 ; nehmen uns/1 ; alle Jobs weg!/2
+n: In the reel she says "AI is coming for all our jobs, even yours." 機械人 gei1 haai6 jan4 is "machine person", a robot.
+nt: 抢 tiaŋ55 "to grab", 所有 sɔ55 yiu21 "all" and 工作 gəŋ33 dɔk55 "work" are in Stephen Li's dictionary. 机械人 is not confirmed.

@@ -1,0 +1,21 @@
+= 1338 Today we went to an East Asian Christmas market.
+vi: Hôm nay/0 ; tụi mình đi/1 ; chợ Giáng sinh/3 ; Đông Á/2
+ja: 今日{kyō}/0 ; 東アジアの{higashi ajia no}/2 ; クリスマスマーケットに{kurisumasu māketto ni}/3 ; 行ったよ{itta yo}/1
+= 1339 Is that right?
+vi: Nói vậy/1 ; đúng không?/0
+ja: これで{kore de}/1 ; 合ってる？{atteru}/0
+= 1340 That's so good!
+vi: Giỏi/1 ; quá!/0,1
+ja: すごい！{sugoi}/0,1
+= 1341 I didn't even teach her.
+vi: Anh/0 ; còn chưa/1 ; dạy cô ấy/2
+ja: 僕{boku}/0 ; 教えてもいないのに{oshiete mo inai noni}/1,2
+= 1342 I learned it from Google Translate.
+vi: Em học/0,1 ; từ Google Dịch/2
+ja: Google翻訳で{gūguru hon'yaku de}/2 ; 覚えたの{oboeta no}/0,1
+= 1343 Does this mean you don't need me anymore?
+vi: Vậy là/0 ; em/1 ; không cần anh/2 ; nữa à?/3
+ja: ってことは{tte koto wa}/0 ; もう{mō}/3 ; 僕は要らないの？{boku wa iranai no}/1,2
+= 1344 Robots are coming for all our jobs!
+vi: Robot/0 ; sắp cướp/1 ; hết việc của chúng ta!/2
+ja: ロボットが{robotto ga}/0 ; 僕らの仕事を全部{bokura no shigoto o zenbu}/2 ; 奪いに来る！{ubai ni kuru}/1

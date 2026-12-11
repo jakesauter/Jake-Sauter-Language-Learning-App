@@ -1,0 +1,14 @@
+= 1338 Today we went to an East Asian Christmas market.
+tl: Ngayon/0 ; pumunta kami/1 ; sa isang Christmas market/3 ; ng East Asia/2
+= 1339 Is that right?
+tl: Tama ba/1 ; 'yon?/0
+= 1340 That's so good!
+tl: Ang galing!/0,1
+= 1341 I didn't even teach her.
+tl: Hindi ko pa nga/0,1 ; siya tinuturuan/2
+= 1342 I learned it from Google Translate.
+tl: Natutunan ko/0,1 ; sa Google Translate/2
+= 1343 Does this mean you don't need me anymore?
+tl: Ibig sabihin ba/0 ; hindi mo na/1,3 ; ako kailangan?/2
+= 1344 Robots are coming for all our jobs!
+tl: Kukunin/1 ; ng mga robot/0 ; ang lahat ng trabaho natin!/2

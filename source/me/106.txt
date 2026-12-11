@@ -1,0 +1,63 @@
+= 1338 Today we went to an East Asian Christmas market.
+pt: Hoje/0 ; a gente foi a/1 ; um mercado de Natal/3 ; do Leste Asiático/2
+fa: امروز رفتیم یه بازار کریسمس شرق آسیایی.{emruz raftim ye bāzār-e kerismas-e sharq-āsiyāyi.}/0,1,2,3
+fw: امروز رفتیم یه بازار کریسمس شرق آسیایی. || emruz raftim ye bāzār-e kerismas-e sharq-āsiyāyi.
+la: اليوم رحنا عسوق ميلاد شرق آسيوي.{il-yōm reḥna 'a-sū' mīlād shar' āsyawi.}/0,1,2,3
+eg: النهارده رُحنا سوق كريسماس شرق آسيوي. || in-naharda roḥna sū' krismas shar' asyawi.
+ms: اليوم ذهبنا إلى سوق ميلاد شرق آسيوي. || al-yawma dhahabnā ilā sūqi mīlādin sharq āsyawī.
+he: היום הלכנו לשוק חג מולד מזרח אסייתי.{ha-yom halachnu le-shuk chag molad mizrach asyati.}/0,1,2,3
+tr: Bugün/0 ; Doğu Asya/2 ; Noel pazarına/3 ; gittik/1
+= 1339 Is that right?
+pt: É assim/1 ; que se diz?/0
+fa: درسته این‌جوری گفتم؟{doroste injuri goftam?}/0,1
+fw: درسته این‌جوری گفتم؟ || doroste injuri goftam?
+la: هيك بينقال؟{hēk byin'āl?}/0,1
+eg: كده صح؟ || keda ṣaḥḥ?
+ms: هل هذا صحيح؟ || hal hādhā ṣaḥīḥ?
+he: ככה אומרים?{kacha omrim?}/0,1
+tr: Böyle mi/1 ; deniyor?/0
+= 1340 That's so good!
+pt: Muito/1 ; bom!/0,1
+fa: چه عالی!{che āli!}/0,1
+fw: چه عالی! || che āli!
+la: كتير منيح!{ktīr mnīḥ!}/0,1
+eg: حلو أوي! || ḥelw awi!
+ms: هذا رائع جداً! || hādhā rā'i'un jiddan!
+he: איזה יופי!{eize yofi!}/0,1
+tr: Çok/1 ; iyi!/0,1
+= 1341 I didn't even teach her.
+pt: Eu/0 ; nem/1 ; ensinei ela/2
+fa: من اصلاً بهش یاد ندادم.{man aslan behesh yād nadādam.}/0,1,2
+fw: من اصلاً بهش یاد ندادم. || man aslan behesh yād nadādam.
+la: أنا ما علّمتها حتى.{ana ma 'allamta ḥatta.}/0,1,2
+eg: أنا حتى ما علّمتهاش. || ana ḥatta ma 'allimtahāsh.
+ms: لم أعلّمها حتى. || lam u'allimhā ḥattā.
+he: אפילו לא לימדתי אותה.{afilu lo limadeti ota.}/0,1,2
+tr: Ben/0 ; ona/2 ; öğretmedim bile/1,2
+= 1342 I learned it from Google Translate.
+pt: Aprendi/0,1 ; no Google Tradutor/2
+fa: از گوگل ترنسلیت یاد گرفتم.{az gugel teranslet yād gereftam.}/0,1,2
+fw: از گوگل ترنسلیت یاد گرفتم. || az gugel teranslet yād gereftam.
+la: تعلّمتها من غوغل ترانسليت.{t'allamta men google translate.}/0,1,2
+eg: اتعلّمتها من جوجل ترانسليت. || it'allimtaha min google translate.
+ms: تعلّمتها من ترجمة جوجل. || ta'allamtuhā min tarjamat jūjil.
+he: למדתי את זה מגוגל טרנסלייט.{lamadeti et ze mi-google translate.}/0,1,2
+tr: Google Çeviri'den/2 ; öğrendim/0,1
+= 1343 Does this mean you don't need me anymore?
+pt: Quer dizer que/0 ; você não precisa mais/1,3 ; de mim?/2
+fa: یعنی دیگه به من احتیاج نداری؟{ya'ni dige be man ehtiyāj nadāri?}/0,1,2,3
+fw: یعنی دیگه به من احتیاج نداری؟ || ya'ni dige be man ehtiyāj nadāri?
+la: يعني ما عاد بدّك ياني؟{ya'ni ma 'ād baddik yāni?}/0,1,2,3
+eg: يعني مش محتاجاني تاني؟ || ya'ni mish meḥtagāni tāni?
+ms: هل يعني هذا أنكِ لم تعودي بحاجة إليّ؟ || hal ya'nī hādhā annaki lam ta'ūdī bi-ḥāja ilayya?
+he: זאת אומרת שאת כבר לא צריכה אותי?{zot omeret she-at kvar lo tsricha oti?}/0,1,2,3
+tr: Yani/0 ; artık/3 ; bana ihtiyacın/1,2 ; yok mu?/2
+= 1344 Robots are coming for all our jobs!
+pt: Os robôs/0 ; vão roubar/1 ; todos os nossos empregos!/2
+fa: رباتا دارن همه‌ی شغلامونو می‌گیرن!{robātā dāran hame-ye shoghlāmuno migiran!}/0,1,2
+fw: رباتا دارن همه‌ی شغلامونو می‌گیرن! || robātā dāran hame-ye shoghlāmuno migiran!
+la: الروبوتات جايين ياخدوا كل شغلاتنا!{ir-robotāt jāyīn yākhdu kell shaghlātna!}/0,1,2
+eg: الروبوتات جايين ياخدوا كل شغلنا! || ir-robotāt gayyīn yakhdu koll shoghlena!
+ms: الروبوتات قادمة لتأخذ كل وظائفنا! || ar-rūbūtāt qādima li-ta'khudha kulla waẓā'ifinā!
+he: הרובוטים באים לקחת לנו את כל העבודות!{ha-robotim ba'im lakachat lanu et kol ha-avodot!}/0,1,2
+tr: Robotlar/0 ; bütün işlerimizi/2 ; almaya geliyor!/1
