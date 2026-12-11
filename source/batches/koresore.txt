@@ -1,0 +1,87 @@
+@ This, That, Which | Good morning.
+g: good morning
+y: 早晨。/zou2 san4/0
+m: 早上好。/zǎo shang hǎo/0
+t: 早晨。/dɔu55 sin22/0
+s: Buenos días./0
+f: Bonjour./0
+d: Guten Morgen./0
+n: From a reel: a Japanese lesson skit at a police stop where the officer and driver argue about which bottle is which. Japanese: おはようございます ohayō gozaimasu, the polite form.
+nt: 早晨 dɔu55 sin22 "good morning" is in Stephen Li's dictionary.
+
+@ This, That, Which | What's that?
+g: that / what is it
+y: 嗰個/go2 go3/0 ; 係乜嘢?/hai6 mat1 je5/1
+m: 那个/nà ge/0 ; 是什么?/shì shén me/1
+t: 咛个/nein21 gɔi33/0 ; 系乜嘢?/hai32 mɔt55 yia33/1
+s: ¿Qué/1 ; es eso?/0
+f: Qu'est-ce que/1 ; c'est, ça ?/0
+d: Was/1 ; ist das?/0
+n: Japanese それは何ですか sore wa nan desu ka. それ sore = "that, near you". The officer points at something by the driver.
+nt: 咛个 nein21 gɔi33 "that one", 系 hai32, 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ This, That, Which | Which one?
+g: which one
+y: 邊個呀?/bin1 go3 aa3/0
+m: 哪个?/nǎ ge/0
+t: 哪个啊?/nai21 gɔi33 a33/0
+s: ¿Cuál?/0
+f: Lequel ?/0
+d: Welches?/0
+n: Japanese どれですか dore desu ka. The ko-so-a-do set: これ kore (this), それ sore (that, near you), あれ are (that, over there), どれ dore (which).
+nt: 哪个 nai21 gɔi33 "which one?" is in Stephen Li's dictionary.
+
+@ This, That, Which | That one.
+g: that one
+y: 嗰個。/go2 go3/0
+m: 那个。/nà ge/0
+t: 咛个。/nein21 gɔi33/0
+s: Ese./0
+f: Celui-là./0
+d: Das da./0
+n: Japanese それです sore desu.
+nt: 咛个 nein21 gɔi33 "that one" is in Stephen Li's dictionary.
+
+@ This, That, Which | This one?
+g: this one
+y: 呢個?/ni1 go3/0
+m: 这个?/zhè ge/0
+t: 该个?/kɔi21 gɔi33/0
+s: ¿Este?/0
+f: Celui-ci ?/0
+d: Das hier?/0
+n: Japanese これ? kore: "this, near me". He holds up his drink.
+nt: 该个 kɔi21 gɔi33 "this one" is in Stephen Li's dictionary. Taishanese 该 kɔi21 is "this", where Cantonese says 呢 ni1.
+
+@ This, That, Which | No, not that one.
+g: no / not that one
+y: 唔係/m4 hai6/0 ; 唔係嗰個/m4 hai6 go2 go3/1
+m: 不是/bú shì/0 ; 不是那个/bú shì nà ge/1
+t: 唔系/m22 hai32/0 ; 唔系咛个/m22 hai32 nein21 gɔi33/1
+s: No/0 ; ese no/1
+f: Non/0 ; pas celui-là/1
+d: Nein/0 ; nicht das/1
+n: Japanese いいえ、それじゃないです iie, sore ja nai desu. じゃない ja nai = "is not".
+nt: 系 hai32 and 咛个 nein21 gɔi33 are in Stephen Li's dictionary.
+
+@ This, That, Which | Yes, that one.
+g: yes / that one
+y: 係/hai6/0 ; 嗰個/go2 go3/1
+m: 对/duì/0 ; 那个/nà ge/1
+t: 系/hai32/0 ; 咛个/nein21 gɔi33/1
+s: Sí/0 ; ese/1
+f: Oui/0 ; celui-là/1
+d: Ja/0 ; das/1
+n: Japanese はい、それです hai, sore desu.
+nt: 系 hai32 "yes, right" and 咛个 nein21 gɔi33 are in Stephen Li's dictionary.
+
+@ This, That, Which | That one over there?
+g: that one over there
+y: 嗰邊嗰個?/go2 bin1 go2 go3/0
+m: 那边那个?/nà biān nà ge/0
+t: 𠴛个?/kəŋ21 gɔi33/0
+s: ¿Aquel?/0
+f: Celui-là, là-bas ?/0
+d: Das da drüben?/0
+n: Japanese あれ? are: "that, far from both of us". Spanish has the same three steps: este, ese, aquel.
+nt: 𠴛个 kəŋ21 gɔi33 "that (other) one" is in Stephen Li's dictionary. Like Japanese and Spanish, Taishanese has three steps: 该个 this, 咛个 that, 𠴛个 that one further away.

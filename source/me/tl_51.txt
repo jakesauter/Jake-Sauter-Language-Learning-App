@@ -1,0 +1,16 @@
+= 1382 Good morning.
+tl: Magandang umaga./0
+= 1383 What's that?
+tl: Ano/1 ; iyan?/0
+= 1384 Which one?
+tl: Alin?/0
+= 1385 That one.
+tl: Iyan./0
+= 1386 This one?
+tl: Ito?/0
+= 1387 No, not that one.
+tl: Hindi/0 ; hindi iyan/1
+= 1388 Yes, that one.
+tl: Oo/0 ; iyan/1
+= 1389 That one over there?
+tl: Iyon?/0

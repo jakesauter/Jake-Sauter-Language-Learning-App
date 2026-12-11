@@ -1,0 +1,72 @@
+= 1382 Good morning.
+pt: Bom dia./0
+fa: صبح بخیر.{sobh bekheyr.}/0
+fw: صبح بخیر. || sobh bekheyr.
+la: صباح الخير.{ṣabāḥ il-khēr.}/0
+eg: صباح الخير. || ṣabāḥ il-khēr.
+ms: صباح الخير. || ṣabāḥu l-khayr.
+he: בוקר טוב.{boker tov.}/0
+tr: Günaydın./0
+= 1383 What's that?
+pt: O que/1 ; é isso?/0
+fa: اون چیه؟{un chiye?}/0,1
+fw: اون چیه؟ || un chiye?
+la: شو هيدا؟{shu hayda?}/0,1
+eg: إيه ده؟ || ēh da?
+ms: ما ذلك؟ || mā dhālik?
+he: מה זה?{ma ze?}/0,1
+tr: O/0 ; ne?/1
+= 1384 Which one?
+pt: Qual?/0
+fa: کدوم؟{kodum?}/0
+fw: کدوم؟ || kodum?
+la: أيّا واحد؟{ayya wāḥed?}/0
+eg: أنهي واحد؟ || anhi wāḥed?
+ms: أيّها؟ || ayyuhā?
+he: איזה?{eize?}/0
+tr: Hangisi?/0
+= 1385 That one.
+pt: Esse./0
+fa: اون.{un.}/0
+fw: اون. || un.
+la: هيداك.{haydāk.}/0
+eg: ده. || da.
+ms: ذلك. || dhālik.
+he: את זה.{et ze.}/0
+tr: O./0
+= 1386 This one?
+pt: Este?/0
+fa: این؟{in?}/0
+fw: این؟ || in?
+la: هيدا؟{hayda?}/0
+eg: ده؟ || da?
+ms: هذا؟ || hādhā?
+he: זה?{ze?}/0
+tr: Bu mu?/0
+= 1387 No, not that one.
+pt: Não/0 ; esse não/1
+fa: نه، اون نه.{na, un na.}/0,1
+fw: نه، اون نه. || na, un na.
+la: لا، مش هيدا.{la, mish hayda.}/0,1
+eg: لأ، مش ده. || la', mesh da.
+ms: لا، ليس ذلك. || lā, laysa dhālik.
+he: לא, לא זה.{lo, lo ze.}/0,1
+tr: Hayır/0 ; o değil/1
+= 1388 Yes, that one.
+pt: Sim/0 ; esse/1
+fa: آره، همون.{āre, hamun.}/0,1
+fw: آره، همون. || āre, hamun.
+la: إي، هيدا.{ē, hayda.}/0,1
+eg: أيوه، ده. || aywa, da.
+ms: نعم، ذلك. || na'am, dhālik.
+he: כן, זה.{ken, ze.}/0,1
+tr: Evet/0 ; o/1
+= 1389 That one over there?
+pt: Aquele?/0
+fa: اونی که اونجاست؟{uni ke unjāst?}/0
+fw: اونی که اونجاست؟ || uni ke unjāst?
+la: هيداك يلّي هونيك؟{haydāk yalli hōnīk?}/0
+eg: اللي هناك ده؟ || illi henāk da?
+ms: ذلك الذي هناك؟ || dhālika lladhī hunāk?
+he: ההוא שם?{hahu sham?}/0
+tr: Şu mu?/0

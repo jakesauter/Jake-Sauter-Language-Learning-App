@@ -1,0 +1,24 @@
+= 1382 Good morning.
+vi: Chào buổi sáng./0
+ja: おはようございます。{ohayō gozaimasu}/0
+= 1383 What's that?
+vi: Cái đó/0 ; là gì?/1
+ja: それは{sore wa}/0 ; 何ですか？{nan desu ka}/1
+= 1384 Which one?
+vi: Cái nào?/0
+ja: どれですか？{dore desu ka}/0
+= 1385 That one.
+vi: Cái đó./0
+ja: それです。{sore desu}/0
+= 1386 This one?
+vi: Cái này?/0
+ja: これ？{kore}/0
+= 1387 No, not that one.
+vi: Không/0 ; không phải cái đó/1
+ja: いいえ{iie}/0 ; それじゃないです{sore ja nai desu}/1
+= 1388 Yes, that one.
+vi: Vâng/0 ; cái đó/1
+ja: はい{hai}/0 ; それです{sore desu}/1
+= 1389 That one over there?
+vi: Cái kia?/0
+ja: あれ？{are}/0
