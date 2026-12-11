@@ -1,0 +1,98 @@
+@ Pineapple Eyes | I need to ask you a question.
+g: I want to ask you / a question
+y: 我想問你/ngo5 soeng2 man6 nei5/0 ; 一個問題/jat1 go3 man6 tai4/1
+m: 我想问你/wǒ xiǎng wèn nǐ/0 ; 一个问题/yí gè wèn tí/1
+t: 我想问你/ŋɔi33 ɬiaŋ55 mun32 ni33/0? ; 一个问题/yit55 gɔi33 mun32 hai22/1
+s: Necesito/0 ; hacerte una pregunta/1
+f: J'ai une question/1 ; à te poser/0
+d: Ich muss dich/0 ; was fragen/1
+n: From a reel: a son peeling a pineapple video-calls his Thai mom, who is busy cooking, with a very silly question. She answers in Thai.
+nt: 问 mun32, 你 ni33, 一个 yit55 gɔi33 and 问题 mun32 hai22 "question" are in Stephen Li's dictionary. 想 ɬiaŋ55 is not confirmed.
+
+@ Pineapple Eyes | Do I have to cut these off the pineapple?
+g: the holes in the pineapple / do I have to / cut them off
+y: 菠蘿啲窿/bo1 lo4 di1 lung1/0 ; 使唔使/sai2 m4 sai2/1 ; 切走佢?/cit3 zau2 keoi5/2
+m: 菠萝上的洞/bō luó shàng de dòng/0 ; 要不要/yào bu yào/1 ; 切掉?/qiē diào/2
+t: 菠萝尼孔/bɔ33 lɔ225 nai55 kəŋ55/0 ; 使唔使/sɔi55 m22 sɔi55/1 ; 切走佢?/tɛt33 dau55 kui33/2?
+s: ¿Tengo que/1 ; quitarle estos agujeros/2 ; a la piña?/0
+f: Je dois/1 ; enlever ces trous/2 ; de l'ananas ?/0
+d: Muss ich/1 ; diese Löcher/0 ; aus der Ananas schneiden?/2
+n: 使唔使 sai2 m4 sai2 "need or not need" is how Cantonese asks "do I have to?".
+nt: 菠萝 bɔ33 lɔ225 "pineapple", 孔 kəŋ55 "hole", 切 tɛt33 "to cut" and 佢 kui33 are in Stephen Li's dictionary. 走 dau55 here is not confirmed.
+
+@ Pineapple Eyes | Those are called pineapple eyes.
+g: those / are called / pineapple eyes
+y: 嗰啲/go2 di1/0 ; 叫做/giu3 zou6/1 ; 菠蘿眼/bo1 lo4 ngaan5/2
+m: 那些/nà xiē/0 ; 叫做/jiào zuò/1 ; 菠萝眼/bō luó yǎn/2
+t: 宁尼/nein21 nai55/0 ; 喊做/ham33 du33/1 ; 菠萝眼/bɔ33 lɔ225 ŋan55/2
+s: Esos/0 ; se llaman/1 ; ojos de piña/2
+f: Ça/0 ; s'appelle/1 ; des yeux d'ananas/2
+d: Die/0 ; heißen/1 ; Ananasaugen/2
+n: Thai says the same thing: ตาสับปะรด taa sàp-bpà-rót, "pineapple eyes".
+nt: 宁尼 nein21 nai55 "those", 喊做 ham33 du33 "is called", 菠萝 and 眼 ŋan55 "eye" are in Stephen Li's dictionary.
+
+@ Pineapple Eyes | Last time I left them on, and it hurt my mouth.
+g: last time / I didn't cut them / my mouth hurt
+y: 上次/soeng6 ci3/0 ; 我冇切/ngo5 mou5 cit3/1 ; 個口好痛/go3 hau2 hou2 tung3/2
+m: 上次/shàng cì/0 ; 我没切/wǒ méi qiē/1 ; 嘴巴好痛/zuǐ ba hǎo tòng/2
+t: 上次/siaŋ32 ɬu33/0 ; 我冇切/ŋɔi33 mɔu33 tɛt33/1 ; 个嘴好赤/gɔi33 dui55 hɔu55 tiak33/2?
+s: La última vez/0 ; no los quité/1 ; y me dolió la boca/2
+f: La dernière fois/0 ; je les ai laissés/1 ; et j'ai eu mal à la bouche/2
+d: Letztes Mal/0 ; hab ich sie drangelassen/1 ; und mir tat der Mund weh/2
+n: "No wonder!" he says. Pineapple eyes are tough and prickly.
+nt: 上次 siaŋ32 ɬu33 "last time", 冇 mɔu33, 嘴 dui55 "mouth" and 赤 tiak33 "painful" are in Stephen Li's dictionary. Using 赤 for a sore mouth is not confirmed.
+
+@ Pineapple Eyes | It's common sense, you can't eat that.
+g: this is common sense / that / can't be eaten
+y: 呢啲係常識/ni1 di1 hai6 soeng4 sik1/0 ; 嗰啲/go2 di1/1 ; 食唔得㗎/sik6 m4 dak1 gaa3/2
+m: 这是常识/zhè shì cháng shí/0 ; 那个/nà ge/1 ; 不能吃的/bù néng chī de/2
+t: 该系常识/kɔi21 hai32 siaŋ22 sɛt55/0? ; 宁尼/nein21 nai55/1 ; 吃唔得嘅/hiak33 m22 ak55 kɛ33/2?
+s: Es de sentido común/0 ; eso/1 ; no se come/2
+f: C'est du bon sens/0 ; ça/1 ; ça ne se mange pas/2
+d: Das weiß doch jeder/0 ; das/1 ; kann man nicht essen/2
+n: 食唔得 sik6 m4 dak1 "eat-not-can" means "not edible".
+nt: 系 hai32, 识 sɛt55 and 吃 hiak33 "to eat" are in Stephen Li's dictionary. 常 siaŋ22 and the ending 嘅 are not confirmed.
+
+@ Pineapple Eyes | Don't make me worry about you.
+g: don't / make me / worry about you
+y: 唔好/m4 hou2/0 ; 搞到我/gaau2 dou3 ngo5/1 ; 擔心你/daam1 sam1 nei5/2
+m: 别/bié/0 ; 让我/ràng wǒ/1 ; 担心你/dān xīn nǐ/2
+t: 唔好/mɔu55/0 ; 搞到我/gau55 ɔu33 ŋɔi33/1? ; 担心你/am33 ɬim33 ni33/2
+s: No/0 ; me hagas/1 ; preocuparme por ti/2
+f: Ne/0 ; me fais pas/1 ; m'inquiéter pour toi/2
+d: Mach/1 ; mir keine Sorgen/0,2
+n: Mom's half joking, half serious.
+nt: 唔好 mɔu55 "don't" and 担心 am33 ɬim33 "to worry" are in Stephen Li's dictionary. 搞到 is not confirmed.
+
+@ Pineapple Eyes | Do you miss me, Mom?
+g: Mom / do you miss me
+y: 媽咪/maa1 mi4/0 ; 你有冇掛住我?/nei5 jau5 mou5 gwaa3 zyu6 ngo5/1
+m: 妈妈/mā ma/0 ; 你有没有想我?/nǐ yǒu méi yǒu xiǎng wǒ/1
+t: 阿妈/a33 ma55/0 ; 你有冇念我?/ni33 yiu33 mɔu55 niam32 ŋɔi33/1
+s: Mamá/0 ; ¿me extrañas?/1
+f: Maman/0 ; je te manque ?/1
+d: Mama/0 ; vermisst du mich?/1
+n: 掛住 gwaa3 zyu6 is "keep hanging (on my mind)". Her answer: "Of course!"
+nt: 妈 ma55 and 有冇 yiu33 mɔu55 are in Stephen Li's dictionary. 念 niam32 "to miss" follows the "I miss you all" card.
+
+@ Pineapple Eyes | Have you exercised today?
+g: today / have you exercised
+y: 你今日/nei5 gam1 jat6/0 ; 有冇做運動?/jau5 mou5 zou6 wan6 dung6/1
+m: 你今天/nǐ jīn tiān/0 ; 有没有运动?/yǒu méi yǒu yùn dòng/1
+t: 你今日/ni33 gim33 ŋit21/0 ; 有冇做运动?/yiu33 mɔu55 du33 vun32 əŋ32/1
+s: ¿Hoy/0 ; hiciste ejercicio?/1
+f: Tu as fait du sport/1 ; aujourd'hui ?/0
+d: Hast du heute/0 ; Sport gemacht?/1
+n: 做運動 zou6 wan6 dung6, "do sports", is everyday Cantonese for working out.
+nt: 今日 gim33 ŋit21 "today", 做 du33 and 运动 vun32 əŋ32 "sports" are in Stephen Li's dictionary.
+
+@ Pineapple Eyes | I'm so busy!
+g: I / am so busy
+y: 我/ngo5/0 ; 好忙呀!/hou2 mong4 aa3/1
+m: 我/wǒ/0 ; 好忙啊!/hǎo máng a/1
+t: 我/ŋɔi33/0 ; 好忙啊!/hɔu55 mɔŋ22 a33/1
+s: ¡Estoy/0 ; súper ocupada!/1
+f: Je suis/0 ; débordée !/1
+d: Ich hab/0 ; total viel zu tun!/1
+n: She's getting ready for the Thanksgiving buffet, so the call ends fast: "Okay, bye!"
+nt: 好 hɔu55 "very" and 忙 mɔŋ22 "busy" are in Stephen Li's dictionary.

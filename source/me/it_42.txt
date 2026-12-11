@@ -1,0 +1,18 @@
+= 1324 I need to ask you a question.
+it: Ti devo/0 ; fare una domanda/1
+= 1325 Do I have to cut these off the pineapple?
+it: Devo/1 ; togliere questi buchi/2 ; all'ananas?/0
+= 1326 Those are called pineapple eyes.
+it: Quelli/0 ; si chiamano/1 ; occhi dell'ananas/2
+= 1327 Last time I left them on, and it hurt my mouth.
+it: L'ultima volta/0 ; li ho lasciati/1 ; e mi ha fatto male la bocca/2
+= 1328 It's common sense, you can't eat that.
+it: È buon senso/0 ; quello/1 ; non si mangia/2
+= 1329 Don't make me worry about you.
+it: Non/0 ; farmi/1 ; preoccupare per te/2
+= 1330 Do you miss me, Mom?
+it: Mamma/0 ; ti manco?/1
+= 1331 Have you exercised today?
+it: Hai fatto sport/1 ; oggi?/0
+= 1332 I'm so busy!
+it: Sono/0 ; impegnatissima!/1

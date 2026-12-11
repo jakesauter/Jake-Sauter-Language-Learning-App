@@ -1,0 +1,18 @@
+= 1324 I need to ask you a question.
+tl: May itatanong ako/0 ; sa iyo/1
+= 1325 Do I have to cut these off the pineapple?
+tl: Kailangan ko bang/1 ; tanggalin ang mga butas na ito/2 ; sa pinya?/0
+= 1326 Those are called pineapple eyes.
+tl: Ang tawag diyan/0,1 ; ay mata ng pinya/2
+= 1327 Last time I left them on, and it hurt my mouth.
+tl: Noong huli/0 ; iniwan ko sila/1 ; at sumakit ang bibig ko/2
+= 1328 It's common sense, you can't eat that.
+tl: Common sense 'yan/0 ; hindi 'yan/1 ; kinakain/2
+= 1329 Don't make me worry about you.
+tl: Huwag mo/0 ; akong/1 ; pag-alalahanin/2
+= 1330 Do you miss me, Mom?
+tl: Ma/0 ; nami-miss mo ba ako?/1
+= 1331 Have you exercised today?
+tl: Nag-ehersisyo ka ba/1 ; ngayon?/0
+= 1332 I'm so busy!
+tl: Ang busy ko!/0,1

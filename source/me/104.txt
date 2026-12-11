@@ -1,0 +1,81 @@
+= 1324 I need to ask you a question.
+pt: Preciso/0 ; te fazer uma pergunta/1
+fa: باید یه سؤال ازت بپرسم.{bāyad ye so'āl azet beporsam.}/0,1
+fw: باید یه سؤال ازت بپرسم. || bāyad ye so'āl azet beporsam.
+la: بدّي إسألِك سؤال.{baddi is'alik su'āl.}/0,1
+eg: عايز أسألِك سؤال. || 'āyez as'alik so'āl.
+ms: أريد أن أسألكِ سؤالاً. || urīdu an as'alaki su'ālan.
+he: אני צריך לשאול אותך שאלה.{ani tsarich lish'ol otach she'ela.}/0,1
+tr: Sana bir soru/1 ; sormam lazım/0
+= 1325 Do I have to cut these off the pineapple?
+pt: Eu tenho que/1 ; tirar esses buracos/2 ; do abacaxi?/0
+fa: باید این سوراخ‌های آناناس رو ببُرم؟{bāyad in surākhā-ye ānānās ro bebboram?}/0,1,2
+fw: باید این سوراخ‌های آناناس رو ببُرم؟ || bāyad in surākhā-ye ānānās ro bebboram?
+la: لازم قُصّ هالجُوَر من الأناناس؟{lāzem 'oṣṣ hal-juwar men il-anānās?}/0,1,2
+eg: لازم أقطع الخُرم دي من الأناناس؟ || lāzem a'ṭa' il-khurum di min il-anānās?
+ms: هل يجب أن أقطع هذه الثقوب من الأناناس؟ || hal yajibu an aqṭa'a hādhihi th-thuqūb mina l-anānās?
+he: אני צריך לחתוך את החורים האלה מהאננס?{ani tsarich lachtoch et ha-chorim ha-ele me-ha-ananas?}/0,1,2
+tr: Ananasın/0 ; bu deliklerini/2 ; kesmem gerekiyor mu?/1
+= 1326 Those are called pineapple eyes.
+pt: Isso/0 ; se chama/1 ; olho do abacaxi/2
+fa: به اینا می‌گن چشم آناناس.{be inā migan cheshm-e ānānās.}/0,1,2
+fw: به اینا می‌گن چشم آناناس. || be inā migan cheshm-e ānānās.
+la: هَوْدي اسمُن عيون الأناناس.{hawdi ismon 'yūn il-anānās.}/0,1,2
+eg: دول اسمهم عيون الأناناس. || dōl ismuhum 'uyūn il-anānās.
+ms: هذه تُسمّى عيون الأناناس. || hādhihi tusammā 'uyūn al-anānās.
+he: אלה נקראים עיני אננס.{ele nikra'im einei ananas.}/0,1,2
+tr: Onlara/0 ; ananas gözü/2 ; denir/1
+= 1327 Last time I left them on, and it hurt my mouth.
+pt: Da última vez/0 ; eu deixei/1 ; e machucou minha boca/2
+fa: دفعه‌ی قبل نبُریدمشون، دهنم درد گرفت.{daf'e-ye qabl naboridameshun, dahanam dard gereft.}/0,1,2
+fw: دفعه‌ی قبل نبُریدمشون، دهنم درد گرفت. || daf'e-ye qabl naboridameshun, dahanam dard gereft.
+la: آخر مرّة تركتُن ووجعولي تمّي.{ākher marra taraktun w waja'ūli temmi.}/0,1,2
+eg: آخر مرّة سِبتهم وبُقّي وجعني. || ākher marra sebtohom we bo''i waga'ni.
+ms: في المرة الماضية تركتُها فآلمت فمي. || fi l-marra l-māḍiya taraktuhā fa-ālamat famī.
+he: בפעם הקודמת השארתי אותם וכאב לי בפה.{ba-pa'am ha-kodemet hish'arti otam ve-ka'av li ba-pe.}/0,1,2
+tr: Geçen sefer/0 ; bırakmıştım/1 ; ağzım acıdı/2
+= 1328 It's common sense, you can't eat that.
+pt: É bom senso/0 ; isso/1 ; não dá pra comer/2
+fa: عقل سلیمه دیگه، اونو نمی‌شه خورد.{'aql-e salime dige, uno nemishe khord.}/0,1,2
+fw: عقل سلیمه دیگه، اونو نمی‌شه خورد. || 'aql-e salime dige, uno nemishe khord.
+la: هيدا شي بديهي، هيدا ما بيِنّاكل.{hayda shi badīhi, hayda ma byinnākal.}/0,1,2
+eg: دي حاجة بديهية، دي ما تتاكلش. || di ḥāga badihiyya, di ma tetaklesh.
+ms: هذا أمر بديهي، لا يمكن أكلها. || hādhā amrun badīhī, lā yumkinu akluhā.
+he: זה שכל ישר, את זה לא אוכלים.{ze sechel yashar, et ze lo ochlim.}/0,1,2
+tr: Bu sağduyu meselesi/0 ; o/1 ; yenmez/2
+= 1329 Don't make me worry about you.
+pt: Não/0 ; me deixa/1 ; preocupada com você/2
+fa: نذار نگرانت بشم.{nazār negarānet besham.}/0,1,2
+fw: نذار نگرانت بشم. || nazār negarānet besham.
+la: لا تخلّيني إحمل همّك.{lā tkhallīni iḥmol hammak.}/0,1,2
+eg: ما تخلّينيش أقلق عليك. || ma tkhallinīsh a'la' 'alēk.
+ms: لا تجعلني أقلق عليك. || lā taj'alnī aqlaqu 'alayk.
+he: אל תדאיג אותי.{al tad'ig oti.}/0,1,2
+tr: Beni/1 ; senin için/2 ; endişelendirme/0
+= 1330 Do you miss me, Mom?
+pt: Mãe/0 ; tá com saudade de mim?/1
+fa: مامان، دلت برام تنگ شده؟{māmān, delet barām tang shode?}/0,1
+fw: مامان، دلت برام تنگ شده؟ || māmān, delet barām tang shode?
+la: ماما، اشتقتيلي؟{māma, shta'tīli?}/0,1
+eg: ماما، وحشتِك؟ || māma, waḥashtik?
+ms: أمي، هل اشتقتِ إليّ؟ || ummī, hal ishtaqti ilayya?
+he: אמא, התגעגעת אליי?{ima, hitga'ga'at elai?}/0,1
+tr: Anne/0 ; beni özledin mi?/1
+= 1331 Have you exercised today?
+pt: Você fez exercício/1 ; hoje?/0
+fa: امروز ورزش کردی؟{emruz varzesh kardi?}/0,1
+fw: امروز ورزش کردی؟ || emruz varzesh kardi?
+la: عملتي رياضة اليوم؟{'milti riyāḍa il-yōm?}/0,1
+eg: عملتي رياضة النهارده؟ || 'amalti riyāḍa in-naharda?
+ms: هل مارستِ الرياضة اليوم؟ || hal mārasti r-riyāḍata l-yawm?
+he: עשית היום ספורט?{asit ha-yom sport?}/0,1
+tr: Bugün/0 ; spor yaptın mı?/1
+= 1332 I'm so busy!
+pt: Tô/0 ; muito ocupada!/1
+fa: خیلی سرم شلوغه!{kheyli saram sholughe!}/0,1
+fw: خیلی سرم شلوغه! || kheyli saram sholughe!
+la: أنا كتير مشغولة!{ana ktīr mashghūle!}/0,1
+eg: أنا مشغولة جداً! || ana mashghūla gedan!
+ms: أنا مشغولة جداً! || ana mashghūlatun jiddan!
+he: אני ממש עסוקה!{ani mamash asuka!}/0,1
+tr: Çok meşgulüm!/0,1
