@@ -13,12 +13,12 @@ nt: 问 mun32, 你 ni33, 一个 yit55 gɔi33 and 问题 mun32 hai22 "question" a
 g: the holes in the pineapple / do I have to / cut them off
 y: 菠蘿啲窿/bo1 lo4 di1 lung1/0 ; 使唔使/sai2 m4 sai2/1 ; 切走佢?/cit3 zau2 keoi5/2
 m: 菠萝上的洞/bō luó shàng de dòng/0 ; 要不要/yào bu yào/1 ; 切掉?/qiē diào/2
-t: 菠萝尼孔/bɔ33 lɔ225 nai55 kəŋ55/0 ; 使唔使/sɔi55 m22 sɔi55/1 ; 切走佢?/tɛt33 dau55 kui33/2?
+t: 菠萝尼孔/bɔ33 lɔ225 nai55 kəŋ55/0 ; 使唔使/sɔi55 m22 sɔi55/1 ; 切走佢?/tɛt33 dəu55 kui33/2?
 s: ¿Tengo que/1 ; quitarle estos agujeros/2 ; a la piña?/0
 f: Je dois/1 ; enlever ces trous/2 ; de l'ananas ?/0
 d: Muss ich/1 ; diese Löcher/0 ; aus der Ananas schneiden?/2
 n: 使唔使 sai2 m4 sai2 "need or not need" is how Cantonese asks "do I have to?".
-nt: 菠萝 bɔ33 lɔ225 "pineapple", 孔 kəŋ55 "hole", 切 tɛt33 "to cut" and 佢 kui33 are in Stephen Li's dictionary. 走 dau55 here is not confirmed.
+nt: 菠萝 bɔ33 lɔ225 "pineapple", 孔 kəŋ55 "hole", 切 tɛt33 "to cut" and 佢 kui33 are in Stephen Li's dictionary. 走 dəu55 "to go away" is also in it; using it after 切 is not confirmed.
 
 @ Pineapple Eyes | Those are called pineapple eyes.
 g: those / are called / pineapple eyes

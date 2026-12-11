@@ -1,0 +1,45 @@
+= 1333 A kitty and a little squirrel!
+pt: Um gatinho/0 ; e/1 ; um esquilinho!/2
+fa: یه گربه کوچولو و یه سنجاب کوچولو!{ye gorbe kuchulu va ye sanjāb kuchulu!}/0,1,2
+fw: یه گربه کوچولو و یه سنجاب کوچولو! || ye gorbe kuchulu va ye sanjāb kuchulu!
+la: بسّينة وسنجاب زغير!{bsayne w sinjāb zghīr!}/0,1,2
+eg: قطة صغيرة وسنجاب صغير! || oṭṭa ṣoghayyara we sengāb ṣoghayyar!
+ms: قطة صغيرة وسنجاب صغير! || qiṭṭa ṣaghīra wa sinjāb ṣaghīr!
+he: חתלתול וסנאי קטן!{chataltul ve-sna'i katan!}/0,1,2
+tr: Bir kedicik/0 ; ve/1 ; bir sincapçık!/2
+= 1334 I can't believe it!
+pt: Não acredito!/0,1
+fa: باورم نمی‌شه!{bāvaram nemishe!}/0,1
+fw: باورم نمی‌شه! || bāvaram nemishe!
+la: مش مصدّقة!{mish mṣadd'a!}/0,1
+eg: مش مصدّقة! || mish meṣadda'a!
+ms: لا أصدّق! || lā uṣaddiq!
+he: אני לא מאמינה!{ani lo ma'amina!}/0,1
+tr: İnanamıyorum!/0,1
+= 1335 We have a Wild West showdown!
+pt: Temos/0 ; um duelo/2 ; de faroeste!/1
+fa: یه دوئل غرب وحشی داریم!{ye du'el-e gharb-e vahshi dārim!}/0,1,2
+fw: یه دوئل غرب وحشی داریم! || ye du'el-e gharb-e vahshi dārim!
+la: عنّا مبارزة متل أفلام الكاوبوي!{'anna mbāraze metl aflām il-kawboy!}/0,1,2
+eg: عندنا مبارزة زي أفلام الكاوبوي! || 'andena mubarza zayy aflām il-kawboy!
+ms: لدينا مبارزة كأفلام الغرب الأمريكي! || ladaynā mubāraza ka-aflām al-gharb al-amrīkī!
+he: יש לנו דו־קרב כמו במערב הפרוע!{yesh lanu du-krav kmo ba-ma'arav ha-pra!}/0,1,2
+tr: Vahşi Batı/1 ; düellosu/2 ; var!/0
+= 1336 Run, run, run!
+pt: Corre/0 ; corre/1 ; corre!/2
+fa: بدو، بدو، بدو!{bedo, bedo, bedo!}/0,1,2
+fw: بدو، بدو، بدو! || bedo, bedo, bedo!
+la: ركوض، ركوض، ركوض!{rkoḍ, rkoḍ, rkoḍ!}/0,1,2
+eg: اجري، اجري، اجري! || igri, igri, igri!
+ms: اركض، اركض، اركض! || urkuḍ, urkuḍ, urkuḍ!
+he: רוץ, רוץ, רוץ!{ruts, ruts, ruts!}/0,1,2
+tr: Koş/0 ; koş/1 ; koş!/2
+= 1337 No, no, no!
+pt: Não/0 ; não/1 ; não!/2
+fa: نه، نه، نه!{na, na, na!}/0,1,2
+fw: نه، نه، نه! || na, na, na!
+la: لا، لا، لا!{la, la, la!}/0,1,2
+eg: لا، لا، لا! || la', la', la'!
+ms: لا، لا، لا! || lā, lā, lā!
+he: לא, לא, לא!{lo, lo, lo!}/0,1,2
+tr: Hayır/0 ; hayır/1 ; hayır!/2

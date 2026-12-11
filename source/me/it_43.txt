@@ -1,0 +1,10 @@
+= 1333 A kitty and a little squirrel!
+it: Un gattino/0 ; e/1 ; uno scoiattolino!/2
+= 1334 I can't believe it!
+it: Non ci credo!/0,1
+= 1335 We have a Wild West showdown!
+it: Abbiamo/0 ; un duello/2 ; da Far West!/1
+= 1336 Run, run, run!
+it: Corri/0 ; corri/1 ; corri!/2
+= 1337 No, no, no!
+it: No/0 ; no/1 ; no!/2

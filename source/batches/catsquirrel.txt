@@ -1,0 +1,54 @@
+@ Cat vs. Squirrel | A kitty and a little squirrel!
+g: a kitty / and / a little squirrel
+y: 一隻貓仔/jat1 zek3 maau1 zai2/0 ; 同/tung4/1 ; 一隻松鼠仔！/jat1 zek3 cung4 syu2 zai2/2
+m: 一只小猫/yì zhī xiǎo māo/0 ; 和/hé/1 ; 一只小松鼠！/yì zhī xiǎo sōng shǔ/2
+t: 一只猫仔/yit55 dziak55 miu55 dɔi55/0? ; 同/həŋ22/1? ; 一只松鼠仔！/yit55 dziak55 tsəŋ22 si55 dɔi55/2?
+s: ¡Un gatito/0 ; y/1 ; una ardillita!/2
+f: Un petit chat/0 ; et/1 ; un petit écureuil !/2
+d: Ein Kätzchen/0 ; und/1 ; ein kleines Eichhörnchen!/2
+n: From a reel: a woman films her cat meeting a squirrel on the patio, narrating in Spanish. Spanish -ito/-ita makes things little and cute: gato → gatito, ardilla → ardillita.
+nt: 猫 miu55 "cat" is in Stephen Li's dictionary. 只, 仔, 同 and 松鼠 "squirrel" are not confirmed.
+
+@ Cat vs. Squirrel | I can't believe it!
+g: I / can't believe it
+y: 我/ngo5/0 ; 唔信呀！/m4 seon3 aa3/1
+m: 我/wǒ/0 ; 不敢相信！/bù gǎn xiāng xìn/1
+t: 我/ŋɔi33/0 ; 唔信啊！/m22 ɬin33 a33/1
+s: ¡No puedo creerlo!/0,1
+f: Je/0 ; n'y crois pas !/1
+d: Ich/0 ; glaub's nicht!/1
+n: Spanish speakers also say "¡No lo puedo creer!" Both are common.
+nt: 信 ɬin33 "to believe" is in Stephen Li's dictionary; 唔 m22 follows other cards.
+
+@ Cat vs. Squirrel | We have a Wild West showdown!
+g: we have / a Wild West / showdown
+y: 我哋有/ngo5 dei6 jau5/0 ; 一場西部片/jat1 coeng4 sai1 bou6 pin2/1 ; 決鬥！/kyut3 dau3/2
+m: 我们来了/wǒ men lái le/0 ; 一场西部片/yì chǎng xī bù piàn/1 ; 决斗！/jué dòu/2
+t: 我有/ŋɔi21 yiu33/0 ; 一场西部片/yit55 tsiaŋ22 ɬai33 bu32 pɛn335/1? ; 决斗！/kut33 əu33/2?
+s: ¡Tenemos/0 ; un duelo/2 ; del viejo oeste!/1
+f: On a/0 ; un duel/2 ; du Far West !/1
+d: Wir haben/0 ; ein Wildwest-/1 ; Duell!/2
+n: The cat and the squirrel freeze and stare at each other, like a cowboy duel. 西部片 sai1 bou6 pin2 is a "Western" movie.
+nt: 我 ŋɔi21 "we", 有 yiu33 and 场 tsiaŋ22 are in Stephen Li's dictionary. 西部片 and 决斗 are not confirmed.
+
+@ Cat vs. Squirrel | Run, run, run!
+g: run / run / run
+y: 走/zau2/0 ; 走/zau2/1 ; 走！/zau2/2
+m: 跑/pǎo/0 ; 跑/pǎo/1 ; 跑！/pǎo/2
+t: 走/dəu55/0 ; 走/dəu55/1 ; 走！/dəu55/2
+s: ¡Corre/0 ; corre/1 ; corre!/2
+f: Cours/0 ; cours/1 ; cours !/2
+d: Lauf/0 ; lauf/1 ; lauf!/2
+n: In Cantonese and Taishanese, 走 means "run" or "get away". In Mandarin, 走 means "walk", so Mandarin uses 跑 pǎo.
+nt: 走 dəu55 "to run, to flee" is in Stephen Li's dictionary.
+
+@ Cat vs. Squirrel | No, no, no!
+g: no / no / no
+y: 唔好/m4 hou2/0 ; 唔好/m4 hou2/1 ; 唔好！/m4 hou2/2
+m: 不要/bú yào/0 ; 不要/bú yào/1 ; 不要！/bú yào/2
+t: 唔好/mɔu55/0 ; 唔好/mɔu55/1 ; 唔好！/mɔu55/2
+s: ¡No/0 ; no/1 ; no!/2
+f: Non/0 ; non/1 ; non !/2
+d: Nein/0 ; nein/1 ; nein!/2
+n: The cat chases, the squirrel escapes, and she calls her kitty back: "¡Gatito!"
+nt: 唔好 mɔu55 "don't" is in Stephen Li's dictionary.
