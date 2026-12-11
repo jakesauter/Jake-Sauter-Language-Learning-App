@@ -1,0 +1,14 @@
+= 1356 Hey, buddy!
+it: Ehi/0 ; amico!/1
+= 1357 We're from Cuba.
+it: Noi/0 ; siamo di/1 ; Cuba/2
+= 1358 I don't want any trouble.
+it: Io/0 ; non voglio/1 ; guai/2
+= 1359 I want to get out of this mess.
+it: Voglio/0 ; uscire/1 ; da questo pasticcio/2
+= 1360 I'm not getting into that.
+it: Io non/0 ; mi immischio/1 ; lì/2
+= 1361 I'm not crazy!
+it: Io/0 ; non sono/1 ; matto!/2
+= 1362 And that's the difference.
+it: E/0 ; questa è/1 ; la differenza/2

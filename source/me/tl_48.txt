@@ -1,0 +1,14 @@
+= 1356 Hey, buddy!
+tl: Uy/0 ; pare!/1
+= 1357 We're from Cuba.
+tl: Taga-Cuba/1,2 ; kami/0
+= 1358 I don't want any trouble.
+tl: Ayoko/0,1 ; ng gulo/2
+= 1359 I want to get out of this mess.
+tl: Gusto kong/0 ; lumabas/1 ; sa gulong ito/2
+= 1360 I'm not getting into that.
+tl: Hindi ako/0 ; makikialam/1 ; diyan/2
+= 1361 I'm not crazy!
+tl: Hindi/1 ; ako/0 ; baliw!/2
+= 1362 And that's the difference.
+tl: At/0 ; iyan ang/1 ; pagkakaiba/2

@@ -1,0 +1,21 @@
+= 1356 Hey, buddy!
+vi: Ê/0 ; ông bạn!/1
+ja: おい{oi}/0 ; 兄ちゃん！{nīchan}/1
+= 1357 We're from Cuba.
+vi: Chúng tôi/0 ; đến từ/1 ; Cuba/2
+ja: 私たちは{watashitachi wa}/0 ; キューバ{kyūba}/2 ; から来ました{kara kimashita}/1
+= 1358 I don't want any trouble.
+vi: Tôi/0 ; không muốn/1 ; rắc rối/2
+ja: 私は{watashi wa}/0 ; 面倒は{mendō wa}/2 ; ごめんだ{gomen da}/1
+= 1359 I want to get out of this mess.
+vi: Tôi muốn/0 ; thoát khỏi/1 ; chuyện rắc rối này/2
+ja: この面倒から{kono mendō kara}/2 ; 抜け出し{nukedashi}/1 ; たい{tai}/0
+= 1360 I'm not getting into that.
+vi: Tôi không/0 ; dính vào/1 ; chuyện đó/2
+ja: それには{sore ni wa}/2 ; 関わら{kakawara}/1 ; ないよ{nai yo}/0
+= 1361 I'm not crazy!
+vi: Tôi/0 ; đâu có/1 ; điên!/2
+ja: 私は{watashi wa}/0 ; 変じゃ{hen ja}/2 ; ないよ！{nai yo}/1
+= 1362 And that's the difference.
+vi: Và/0 ; đó là/1 ; sự khác biệt/2
+ja: それが{sore ga}/0,1 ; 違いです{chigai desu}/2

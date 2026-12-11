@@ -1,0 +1,76 @@
+@ Cuban vs. Dominican | Hey, buddy!
+g: hey / buddy
+y: 喂/wai3/0 ; 兄弟！/hing1 dai6/1
+m: 喂/wèi/0 ; 兄弟！/xiōng dì/1
+t: 喂/vai33/0? ; 兄弟！/hein33 ai32/1
+s: ¡Oye/0 ; chico!/1
+f: Hé/0 ; mon pote !/1
+d: Hey/0 ; Kumpel!/1
+n: From a reel: a podcast guest compares Cuban and Dominican Spanish. "¡Oye, chico!" is the classic Cuban way to start a sentence. Chico literally means "boy", but here it's like "man" or "buddy".
+nt: 兄弟 hein33 ai32 "brothers" is in Stephen Li's dictionary. 喂 as "hey" is not confirmed (the dictionary's 喂 vi33 means "to feed").
+
+@ Cuban vs. Dominican | We're from Cuba.
+g: we / are from / Cuba
+y: 我哋/ngo5 dei6/0 ; 係嚟自/hai6 lai4 zi6/1 ; 古巴嘅/gu2 baa1 ge3/2
+m: 我们/wǒ men/0 ; 是从/shì cóng/1 ; 古巴来的/gǔ bā lái de/2
+t: 我/ŋɔi21/0 ; 系/hai32/1 ; 古巴来个/gu55 ba21 lɔi22 gɔi33/2?
+s: Nosotros/0 ; somos de/1 ; Cuba/2
+f: Nous/0 ; sommes de/1 ; Cuba/2
+d: Wir/0 ; sind aus/1 ; Kuba/2
+n: Cubans tend to soften or drop the s at the end of words, so "somos de Cuba" can sound like "somo' de Cuba".
+nt: 我 ŋɔi21 "we", 系 hai32 "to be" and 古巴 gu55 ba21 "Cuba" are in Stephen Li's dictionary. 来个 here is not confirmed.
+
+@ Cuban vs. Dominican | I don't want any trouble.
+g: I / don't want / any trouble
+y: 我/ngo5/0 ; 唔想/m4 soeng2/1 ; 有麻煩/jau5 maa4 faan4/2
+m: 我/wǒ/0 ; 不想/bù xiǎng/1 ; 有麻烦/yǒu má fan/2
+t: 我/ŋɔi33/0 ; 唔想/m22 liaŋ55/1 ; 有问题/yiu33 mun32 hai22/2
+s: Yo/0 ; no quiero/1 ; problemas/2
+f: Je/0 ; ne veux pas/1 ; d'histoires/2
+d: Ich/0 ; will/1 ; keinen Ärger/2
+n: The Dominican attitude, he says: no trouble if there's no trouble.
+nt: 唔想 m22 liaŋ55 "not willing to", 有 yiu33 and 问题 mun32 hai22 "problem" are in Stephen Li's dictionary.
+
+@ Cuban vs. Dominican | I want to get out of this mess.
+g: I want to / get out of / this mess
+y: 我想/ngo5 soeng2/0 ; 走出/zau2 ceot1/1 ; 呢單嘢/ni1 daan1 je5/2
+m: 我想/wǒ xiǎng/0 ; 走出/zǒu chū/1 ; 这件事/zhè jiàn shì/2
+t: 我想/ŋɔi33 liaŋ55/0 ; 走出/dəu55 tsut55/1 ; 尼单嘢/nai55 an33 ya33/2?
+s: Yo me quiero/0 ; salir/1 ; del problema/2
+f: Je veux/0 ; sortir/1 ; de ce problème/2
+d: Ich will/0 ; raus/1 ; aus dem Schlamassel/2
+n: "Salirse de" means to get yourself out of something. The me in "me quiero salir" shows you're doing it to yourself.
+nt: 想 liaŋ55, 走 dəu55 "to leave" and 出 tsut55 "to go out" are in Stephen Li's dictionary. 尼单嘢 "this matter" is not confirmed.
+
+@ Cuban vs. Dominican | I'm not getting into that.
+g: I'm not / getting into / that
+y: 我唔會/ngo5 m4 wui5/0 ; 搞/gaau2/1 ; 嗰啲嘢/go2 di1 je5/2
+m: 我不会/wǒ bú huì/0 ; 掺和/chān huo/1 ; 那种事/nà zhǒng shì/2
+t: 我唔会/ŋɔi33 m22 voi32/0? ; 搞/gɔu55/1 ; 个尼嘢/kɔi55 nai55 ya33/2?
+s: Yo no/0 ; me meto/1 ; ahí/2
+f: Je ne/0 ; me mêle pas/1 ; de ça/2
+d: Da/2 ; misch ich mich/1 ; nicht ein/0
+n: "Meterse en algo" means to get mixed up in something. "Yo no me meto ahí": I'm staying out of it.
+nt: 搞 gɔu55 "to do, to mess with" is in Stephen Li's dictionary. 唔会 and 个尼嘢 "those things" are not confirmed.
+
+@ Cuban vs. Dominican | I'm not crazy!
+g: I'm / not / crazy
+y: 我/ngo5/0 ; 又唔係/jau6 m4 hai6/1 ; 癲嘅！/din1 ge3/2
+m: 我/wǒ/0 ; 又不是/yòu bú shì/1 ; 疯子！/fēng zi/2
+t: 我/ŋɔi33/0 ; 又唔系/yiu32 m22 hai32/1 ; 癫个！/ɛn33 gɔi33/2?
+s: ¡Yo/0 ; no estoy/1 ; loco!/2
+f: Je/0 ; ne suis pas/1 ; fou !/2
+d: Ich/0 ; bin doch nicht/1 ; verrückt!/2
+n: He jokes: "I might do a couple of little things wrong, but I'm not crazy!" Cositas, "little things", is the -ito ending again.
+nt: 又 yiu32 and 系 hai32 are in Stephen Li's dictionary. 癫 "crazy" is not confirmed.
+
+@ Cuban vs. Dominican | And that's the difference.
+g: and / that's / the difference
+y: 噉/gam2/0 ; 呢個就係/ni1 go3 zau6 hai6/1 ; 分別/fan1 bit6/2
+m: 所以/suǒ yǐ/0 ; 这就是/zhè jiù shì/1 ; 区别/qū bié/2
+t: 咁/gam55/0? ; 尼个就系/nai55 gɔi33 diu32 hai32/1? ; 分别/fun33 bɛt32/2
+s: Y/0 ; esa es/1 ; la diferencia/2
+f: Et/0 ; c'est ça/1 ; la différence/2
+d: Und/0 ; das ist/1 ; der Unterschied/2
+n: Cuban Spanish, he says, is slower and rounder; Dominican Spanish is a little higher and faster.
+nt: 分别 fun33 bɛt32 "difference" and 系 hai32 are in Stephen Li's dictionary. 咁 and 尼个 are not confirmed.
