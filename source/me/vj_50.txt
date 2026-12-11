@@ -1,0 +1,24 @@
+= 1363 Is this bike worth 100,000 yuan?
+vi: Xe này/0 ; có đáng/1 ; một trăm nghìn tệ không?/2
+ja: このバイク{kono baiku}/0 ; 十万元{jūman gen}/2 ; するの？{suru no}/1
+= 1364 I don't understand.
+vi: Không hiểu/0
+ja: わからない{wakaranai}/0
+= 1365 33,000?
+vi: Ba mươi ba nghìn?/0
+ja: 三万三千？{sanman sanzen}/0
+= 1366 But without all these accessories.
+vi: Nhưng/0 ; không có/1 ; mấy đồ này/2
+ja: でも{demo}/0 ; これ全部{kore zenbu}/2 ; なしで{nashi de}/1
+= 1367 Can it reach 200?
+vi: Chạy được/0 ; hai trăm không?/1
+ja: 二百{nihyaku}/1 ; 出る？{deru}/0
+= 1368 Riding all by yourself?
+vi: Một mình/0 ; đi xe máy à?/1
+ja: 一人で{hitori de}/0 ; バイクで行くの？{baiku de iku no}/1
+= 1369 Everyone has their own habits.
+vi: Mỗi người/0 ; mỗi/1 ; thói quen/2
+ja: 人それぞれ{hito sorezore}/0,1 ; 習慣が違う{shūkan ga chigau}/2
+= 1370 Okay, I'm off. Bye!
+vi: Thôi/0 ; tôi đi đây/1 ; tạm biệt!/2
+ja: じゃあ{jā}/0 ; 行くね{iku ne}/1 ; バイバイ！{baibai}/2

@@ -1,0 +1,16 @@
+= 1363 Is this bike worth 100,000 yuan?
+tl: Ang motor na ito/0 ; ba ay nagkakahalaga/1 ; ng isandaang libong yuan?/2
+= 1364 I don't understand.
+tl: Hindi ko maintindihan/0
+= 1365 33,000?
+tl: Tatlumpu't tatlong libo?/0
+= 1366 But without all these accessories.
+tl: Pero/0 ; wala/1 ; ang lahat ng gamit na ito/2
+= 1367 Can it reach 200?
+tl: Kaya bang umabot/0 ; ng dalawandaan?/1
+= 1368 Riding all by yourself?
+tl: Mag-isa/0 ; ka lang sa motor?/1
+= 1369 Everyone has their own habits.
+tl: Bawat tao/0 ; ay may sariling/1 ; gawi/2
+= 1370 Okay, I'm off. Bye!
+tl: Sige/0 ; aalis na ako/1 ; bye!/2

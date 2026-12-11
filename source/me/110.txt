@@ -1,0 +1,72 @@
+= 1363 Is this bike worth 100,000 yuan?
+pt: Essa moto/0 ; vale/1 ; cem mil iuanes?/2
+fa: این موتور صد هزار یوان می‌ارزه؟{in motor sad hezār yuān miarze?}/0,1,2
+fw: این موتور صد هزار یوان می‌ارزه؟ || in motor sad hezār yuān miarze?
+la: هالموتور بيسوى مية ألف يوان؟{hal-motor bisewa miyyet alf yuān?}/0,1,2
+eg: الموتوسيكل ده يسوى مية ألف يوان؟ || il-motosikl da yeswa meet alf yuān?
+ms: هل تساوي هذه الدراجة مئة ألف يوان؟ || hal tusāwī hādhihi d-darrāja mi'at alf yuān?
+he: האופנוע הזה שווה מאה אלף יואן?{ha-ofano'a ha-ze shave me'a elef yuan?}/0,1,2
+tr: Bu motor/0 ; yüz bin yuan/2 ; eder mi?/1
+= 1364 I don't understand.
+pt: Não entendi/0
+fa: نمی‌فهمم.{nemifahmam.}/0
+fw: نمی‌فهمم. || nemifahmam.
+la: ما فهمت.{ma fhemt.}/0
+eg: مش فاهم. || mesh fāhem.
+ms: لا أفهم. || lā afham.
+he: אני לא מבין.{ani lo mevin.}/0
+tr: Anlamadım/0
+= 1365 33,000?
+pt: Trinta e três mil?/0
+fa: سی و سه هزار؟{si-o se hezār?}/0
+fw: سی و سه هزار؟ || si-o se hezār?
+la: تلاتة وتلاتين ألف؟{tlēte w tlētīn alf?}/0
+eg: تلاتة وتلاتين ألف؟ || talāta w talatīn alf?
+ms: ثلاثة وثلاثون ألفاً؟ || thalātha wa thalāthūn alfan?
+he: שלושים ושלושה אלף?{shloshim ve-shlosha elef?}/0
+tr: Otuz üç bin mi?/0
+= 1366 But without all these accessories.
+pt: Mas/0 ; sem/1 ; todos esses acessórios/2
+fa: ولی بدون این همه وسایل.{vali bedun-e in hame vasāyel.}/0,1,2
+fw: ولی بدون این همه وسایل. || vali bedun-e in hame vasāyel.
+la: بس بلا كل هالأغراض.{bass bala kell hal-aghrāḍ.}/0,1,2
+eg: بس من غير الحاجات دي كلها. || bass min gheir il-ḥagāt di kollaha.
+ms: لكن من دون كل هذه الإكسسوارات. || lākin min dūni kulli hādhihi l-iksisswārāt.
+he: אבל בלי כל האביזרים האלה.{aval bli kol ha-avizarim ha-ele.}/0,1,2
+tr: Ama/0 ; bu aksesuarlar/2 ; olmadan/1
+= 1367 Can it reach 200?
+pt: Chega/0 ; a duzentos?/1
+fa: به دویست می‌رسه؟{be devist mirese?}/0,1
+fw: به دویست می‌رسه؟ || be devist mirese?
+la: بيوصل عالميتين؟{byūṣal 'al-mitēn?}/0,1
+eg: يوصل لمتين؟ || yewṣal le-meteen?
+ms: هل تصل إلى مئتين؟ || hal taṣilu ilā mi'atayn?
+he: הוא מגיע למאתיים?{hu magi'a le-matayim?}/0,1
+tr: İki yüze/1 ; çıkar mı?/0
+= 1368 Riding all by yourself?
+pt: Sozinho/0 ; de moto?/1
+fa: تنهایی با موتور؟{tanhāyi bā motor?}/0,1
+fw: تنهایی با موتور؟ || tanhāyi bā motor?
+la: لحالك عالموتور؟{la-ḥālak 'al-motor?}/0,1
+eg: لوحدك على الموتوسيكل؟ || le-waḥdak 'ala l-motosikl?
+ms: وحدك على الدراجة النارية؟ || waḥdaka 'alā d-darrāja n-nāriyya?
+he: לבד על אופנוע?{levad al ofano'a?}/0,1
+tr: Tek başına/0 ; motorla mı?/1
+= 1369 Everyone has their own habits.
+pt: Cada um/0 ; tem seus/1 ; costumes/2
+fa: هر کسی عادت‌های خودشو داره.{har kasi ādat-hā-ye khodesho dāre.}/0,1,2
+fw: هر کسی عادت‌های خودشو داره. || har kasi ādat-hā-ye khodesho dāre.
+la: كل واحد إلو عاداتو.{kell wāḥed elo 'ādāto.}/0,1,2
+eg: كل واحد وله عاداته. || koll wāḥed w-lo 'adātu.
+ms: لكلّ شخص عاداته. || li-kulli shakhṣin 'ādātuh.
+he: לכל אחד יש את ההרגלים שלו.{le-chol echad yesh et ha-hergelim shelo.}/0,1,2
+tr: Herkesin/0 ; kendi/1 ; alışkanlıkları var/2
+= 1370 Okay, I'm off. Bye!
+pt: Bom/0 ; tô indo/1 ; tchau!/2
+fa: خب، من رفتم. خداحافظ!{khob, man raftam. khodāhāfez!}/0,1,2
+fw: خب، من رفتم. خداحافظ! || khob, man raftam. khodāhāfez!
+la: يلّا، أنا ماشي. باي!{yalla, ana māshi. bāy!}/0,1,2
+eg: طيب، أنا ماشي. باي! || ṭayyib, ana māshi. bāy!
+ms: حسناً، سأذهب الآن. وداعاً! || ḥasanan, sa-adhhabu l-ān. wadā'an!
+he: טוב, אני זז. ביי!{tov, ani zaz. bay!}/0,1,2
+tr: Tamam/0 ; ben gidiyorum/1 ; görüşürüz!/2

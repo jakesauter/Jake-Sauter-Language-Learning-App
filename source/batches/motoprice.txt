@@ -1,0 +1,87 @@
+@ Motorbike Talk | Is this bike worth 100,000 yuan?
+g: this bike / worth / 100,000 yuan
+y: 呢架車/ni1 gaa3 ce1/0 ; 值唔值/zik6 m4 zik6/1 ; 十萬蚊呀?/sap6 maan6 man1 aa3/2
+m: 这台车/zhè tái chē/0 ; 要不要/yào bu yào/1 ; 十万块啊?/shí wàn kuài a/2
+t: 尼架车/nai55 ga33 tsia33/0? ; 值唔值/dzɛt32 m22 dzɛt32/1 ; 十万蚊啊?/sip32 man32 mun55 a33/2?
+s: ¿Esta moto/0 ; vale/1 ; cien mil yuanes?/2
+f: Cette moto/0 ; vaut/1 ; cent mille yuans ?/2
+d: Ist dieses Motorrad/0 ; 100.000 Yuan/2 ; wert?/1
+n: From a reel: a traveler riding a motorbike across southern China quizzes locals on his bike's price. In Mandarin, 要不要 yào bu yào can mean "does it cost?" as well as "do you want?". 100,000 yuan is about $14,000.
+nt: 值 dzɛt32 "to be worth", 车 tsia33 and 万 man32 are in Stephen Li's dictionary. 尼架 "this (vehicle)" and 蚊 for yuan are not confirmed.
+
+@ Motorbike Talk | I don't understand.
+g: I don't understand
+y: 聽唔明/teng1 m4 ming4/0
+m: 听不懂/tīng bu dǒng/0
+t: 听唔明/hɛŋ33 m22 mein22/0?
+s: No entiendo/0
+f: Je ne comprends pas/0
+d: Ich verstehe nicht/0
+n: Literally "hear, not understand": 听不懂 is what you say when you heard the words but didn't get them. The local really just couldn't hear over the engine.
+nt: 明 mein22 "to understand" is in Stephen Li's dictionary. 听 hɛŋ33 is not confirmed.
+
+@ Motorbike Talk | 33,000?
+g: 33,000
+y: 三萬三？/saam1 maan6 saam1/0
+m: 三万三？/sān wàn sān/0
+t: 三万三？/łam33 man32 łam33/0?
+s: ¿Treinta y tres mil?/0
+f: Trente-trois mille ?/0
+d: Dreiunddreißigtausend?/0
+n: Chinese counts in 万 (10,000), so 33,000 is "three wàn three". The last 三 means three thousand: the next unit down is understood.
+nt: 万 man32 "ten thousand" is in Stephen Li's dictionary. 三 łam33 is not confirmed here.
+
+@ Motorbike Talk | But without all these accessories.
+g: but / without / all these
+y: 但係/daan6 hai6/0 ; 唔連/m4 lin4/1 ; 呢啲嘢/ni1 di1 je5/2
+m: 但是/dàn shì/0 ; 不带/bú dài/1 ; 这些/zhè xiē/2
+t: 但系/an32 hai32/0 ; 唔带/m22 ai33/1? ; 尼尼嘢/nai55 nai55 ya33/2?
+s: Pero/0 ; sin/1 ; todos estos accesorios/2
+f: Mais/0 ; sans/1 ; tous ces accessoires/2
+d: Aber/0 ; ohne/1 ; das ganze Zubehör/2
+n: He points at his bags and boxes. 带 dài, "to carry along", is how you say "comes with" in Chinese.
+nt: 但系 an32 hai32 "but" and 带 ai33 "to carry along" are in Stephen Li's dictionary. 尼尼嘢 "these things" is not confirmed.
+
+@ Motorbike Talk | Can it reach 200?
+g: can it reach / 200
+y: 跑唔跑得到/paau2 m4 paau2 dak1 dou3/0 ; 二百呀?/ji6 baak3 aa3/1
+m: 跑得到/pǎo de dào/0 ; 两百吗?/liǎng bǎi ma/1
+t: 走唔走得到/dəu55 m22 dəu55 ak55 au33/0? ; 二百啊?/ŋei32 bak33 a33/1?
+s: ¿Llega/0 ; a doscientos?/1
+f: Elle monte/0 ; à deux cents ?/1
+d: Schafft es/0 ; zweihundert?/1
+n: The local means 200 km/h on the highway. 跑 pǎo, "to run", is also used for vehicles.
+nt: 走 dəu55 "to run" and 到 au33 "to reach" are in Stephen Li's dictionary. The whole question is not confirmed.
+
+@ Motorbike Talk | Riding all by yourself?
+g: all by yourself / riding a motorbike
+y: 一個人/jat1 go3 jan4/0 ; 揸電單車去呀?/zaa1 din6 daan1 ce1 heoi3 aa3/1
+m: 一个人/yí gè rén/0 ; 坐摩托车去啊?/zuò mó tuō chē qù a/1
+t: 一个人/yit55 gɔi33 ŋin22/0? ; 揸电单车去啊?/dza33 ɛn32 an33 tsia33 hui33 a33/1?
+s: ¿Tú solo/0 ; en moto?/1
+f: Tout seul/0 ; à moto ?/1
+d: Ganz allein/0 ; mit dem Motorrad?/1
+n: He rode all the way from Hainan. In Cantonese a motorbike is 电单车 din6 daan1 ce1, and you 揸 zaa1 "grab" (drive) it.
+nt: 去 hui33 "to go" and 车 tsia33 are in Stephen Li's dictionary. 揸电单车 is not confirmed.
+
+@ Motorbike Talk | Everyone has their own habits.
+g: everyone / has their own / habits
+y: 個個人/go3 go3 jan4/0 ; 嘅習慣都唔同/ge3 zaap6 gwaan3 dou1 m4 tung4/1,2
+m: 每个人的/měi gè rén de/0 ; 习惯/xí guàn/2 ; 不一样/bù yí yàng/1
+t: 个个/gɔi33 gɔi33/0 ; 个习惯/gɔi33 dip32 gan33/2 ; 都唔同/du55 m22 hoŋ22/1?
+s: Cada uno/0 ; tiene sus/1 ; costumbres/2
+f: Chacun/0 ; a ses/1 ; habitudes/2
+d: Jeder/0 ; hat seine/1 ; Gewohnheiten/2
+n: The local suggests riding with a group. The traveler shrugs: each to their own.
+nt: 个个 gɔi33 gɔi33 "everyone", 习惯 dip32 gan33 and 都 du55 are in Stephen Li's dictionary. 唔同 here is not confirmed.
+
+@ Motorbike Talk | Okay, I'm off. Bye!
+g: okay / I'm off / bye
+y: 好啦/hou2 laa1/0 ; 我走先/ngo5 zau2 sin1/1 ; 拜拜！/baai1 baai3/2
+m: 好的/hǎo de/0 ; 我走了/wǒ zǒu le/1 ; 拜拜！/bài bai/2
+t: 好啦/hɔu55 la33/0? ; 我走先/ŋɔi33 dəu55 ɬein33/1 ; 拜拜！/bai55 bai33/2
+s: Bueno/0 ; me voy/1 ; ¡chao!/2
+f: Bon/0 ; j'y vais/1 ; salut !/2
+d: Okay/0 ; ich fahr los/1 ; tschüss!/2
+n: Cantonese says 我走先, literally "I leave first": the 先 goes at the end.
+nt: 走 dəu55 "to leave", 先 ɬein33 and 拜拜 bai55 bai33 are in Stephen Li's dictionary.

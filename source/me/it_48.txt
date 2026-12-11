@@ -1,0 +1,16 @@
+= 1363 Is this bike worth 100,000 yuan?
+it: Questa moto/0 ; vale/1 ; centomila yuan?/2
+= 1364 I don't understand.
+it: Non capisco/0
+= 1365 33,000?
+it: Trentatremila?/0
+= 1366 But without all these accessories.
+it: Ma/0 ; senza/1 ; tutti questi accessori/2
+= 1367 Can it reach 200?
+it: Arriva/0 ; a duecento?/1
+= 1368 Riding all by yourself?
+it: Tutto solo/0 ; in moto?/1
+= 1369 Everyone has their own habits.
+it: Ognuno/0 ; ha le sue/1 ; abitudini/2
+= 1370 Okay, I'm off. Bye!
+it: Bene/0 ; io vado/1 ; ciao!/2
