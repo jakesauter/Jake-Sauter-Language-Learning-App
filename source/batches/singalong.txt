@@ -1,0 +1,54 @@
+@ Family Sing-Along | My wife is learning my language.
+g: my wife / is learning / my language
+y: 我老婆/ngo5 lou5 po4/0 ; 學緊/hok6 gan2/1 ; 我嘅話/ngo5 ge3 waa2/2
+m: 我老婆/wǒ lǎo po/0 ; 在学/zài xué/1 ; 我的语言/wǒ de yǔ yán/2
+t: 我老婆/ŋɔi33 lɔu55 pɔ21/0 ; 学紧/hɔk32 gin55/1? ; 我个话/ŋɔi33 gɔi33 va325/2
+s: Mi esposa/0 ; está aprendiendo/1 ; mi idioma/2
+f: Ma femme/0 ; apprend/1 ; ma langue/2
+d: Meine Frau/0 ; lernt/1 ; meine Sprache/2
+n: From a reel: an Italian dad sings a kids' song in the car, and his wife and baby repeat each line after him. The caption: "When my wife and my baby are both learning my language at the same time."
+nt: 老婆 lɔu55 pɔ21 "wife", 学 hɔk32 "to learn" and 话 va325 "spoken language" are in Stephen Li's dictionary. 紧 as the "-ing" ending is not confirmed.
+
+@ Family Sing-Along | My baby is learning it too.
+g: my baby / is also / learning it
+y: 我BB/ngo5 bi4 bi1/0 ; 都/dou1/1 ; 學緊/hok6 gan2/2
+m: 我的宝宝/wǒ de bǎo bao/0 ; 也/yě/1 ; 在学/zài xué/2
+t: 我个细佬哥/ŋɔi33 gɔi33 ɬai33 lau55 gɔ55/0 ; 都/du55/1 ; 学紧/hɔk32 gin55/2?
+s: Mi bebé/0 ; también/1 ; lo está aprendiendo/2
+f: Mon bébé/0 ; l'apprend/2 ; aussi/1
+d: Mein Baby/0 ; lernt sie/2 ; auch/1
+n: Cantonese parents often just say BB (bi4 bi1) for "baby".
+nt: 细佬哥 ɬai33 lau55 gɔ55 "kid" and 都 du55 "also" are in Stephen Li's dictionary. 紧 as the "-ing" ending is not confirmed.
+
+@ Family Sing-Along | At the same time!
+g: at the same time
+y: 同一時間！/tung4 jat1 si4 gaan3/0
+m: 同时！/tóng shí/0
+t: 同一时间！/hoŋ22 yit55 si22 gan33/0?
+s: ¡Al mismo tiempo!/0
+f: En même temps !/0
+d: Gleichzeitig!/0
+n: Two learners, one teacher: Mom and baby both learn the dad's language together.
+nt: 时间 si22 gan33 "time" is in Stephen Li's dictionary. 同一 is not confirmed.
+
+@ Family Sing-Along | Repeat after me!
+g: repeat / after me
+y: 跟住我/gan1 zyu6 ngo5/1 ; 講！/gong2/0
+m: 跟着我/gēn zhe wǒ/1 ; 说！/shuō/0
+t: 跟我/gin33 ŋɔi33/1 ; 讲！/gɔŋ55/0
+s: ¡Repite/0 ; conmigo!/1
+f: Répète/0 ; après moi !/1
+d: Sprich/0 ; mir nach!/1
+n: He sings a line, then they sing it back. Call and response is a classic way to learn a language.
+nt: 跟 gin33 "to follow" and 讲 gɔŋ55 "to say" are in Stephen Li's dictionary.
+
+@ Family Sing-Along | Let's sing together!
+g: let's / sing / together
+y: 我哋/ngo5 dei6/0 ; 一齊/jat1 cai4/2 ; 唱歌啦！/coeng3 go1 laa1/1
+m: 我们/wǒ men/0 ; 一起/yì qǐ/2 ; 唱歌吧！/chàng gē ba/1
+t: 我/ŋɔi21/0 ; 一齐/yit55 tai22/2 ; 唱歌啦！/tsiaŋ33 gɔ215 la33/1?
+s: ¡Cantemos/0,1 ; juntos!/2
+f: Chantons/0,1 ; ensemble !/2
+d: Lass uns/0 ; zusammen/2 ; singen!/1
+n: Singing is a great way to remember new words.
+nt: 我 ŋɔi21 "we", 一齐 yit55 tai22 "together" and 唱歌 tsiaŋ33 gɔ215 "to sing" are in Stephen Li's dictionary. 啦 is not confirmed.

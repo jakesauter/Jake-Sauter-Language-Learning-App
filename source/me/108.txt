@@ -1,0 +1,45 @@
+= 1351 My wife is learning my language.
+pt: Minha esposa/0 ; está aprendendo/1 ; a minha língua/2
+fa: زنم داره زبونم رو یاد می‌گیره.{zanam dāre zabunam ro yād migire.}/0,1,2
+fw: زنم داره زبونم رو یاد می‌گیره. || zanam dāre zabunam ro yād migire.
+la: مرتي عم تتعلّم لغتي.{marti 'am tit'allam lughti.}/0,1,2
+eg: مراتي بتتعلّم لغتي. || mrāti btit'allim lughti.
+ms: زوجتي تتعلّم لغتي. || zawjatī tata'allamu lughatī.
+he: אשתי לומדת את השפה שלי.{ishti lomedet et ha-safa sheli.}/0,1,2
+tr: Karım/0 ; dilimi/2 ; öğreniyor/1
+= 1352 My baby is learning it too.
+pt: Meu bebê/0 ; também/1 ; está aprendendo/2
+fa: بچه‌مم داره یاد می‌گیره.{bachchamam dāre yād migire.}/0,1,2
+fw: بچه‌مم داره یاد می‌گیره. || bachchamam dāre yād migire.
+la: وكمان البيبي تبعي عم يتعلّمها.{w kamān il-bēbi taba'i 'am yit'allamha.}/0,1,2
+eg: والبيبي بتاعي كمان بيتعلّمها. || wil-bēbi bitā'i kamān biyit'allimha.
+ms: وطفلي يتعلّمها أيضاً. || wa ṭiflī yata'allamuhā ayḍan.
+he: גם התינוק שלי לומד אותה.{gam ha-tinok sheli lomed ota.}/0,1,2
+tr: Bebeğim/0 ; de/1 ; öğreniyor/2
+= 1353 At the same time!
+pt: Ao mesmo tempo!/0
+fa: هم‌زمان!{hamzamān!}/0
+fw: هم‌زمان! || hamzamān!
+la: بنفس الوقت!{b-nafs il-wa't!}/0
+eg: في نفس الوقت! || fi nafs il-wa't!
+ms: في الوقت نفسه! || fī l-waqti nafsihi!
+he: באותו זמן!{be-oto zman!}/0
+tr: Aynı anda!/0
+= 1354 Repeat after me!
+pt: Repita/0 ; comigo!/1
+fa: با من تکرار کن!{bā man tekrār kon!}/0,1
+fw: با من تکرار کن! || bā man tekrār kon!
+la: عيدوا ورايي!{'īdu warāyi!}/0,1
+eg: كرّروا ورايا! || karraru warāya!
+ms: كرّروا بعدي! || karrirū ba'dī!
+he: תחזרו אחריי!{tachzeru acharay!}/0,1
+tr: Benden/1 ; sonra tekrarla!/0
+= 1355 Let's sing together!
+pt: Vamos/0 ; cantar/1 ; juntos!/2
+fa: بیاید با هم بخونیم!{biyāyd bā ham bekhunim!}/0,1,2
+fw: بیاید با هم بخونیم! || biyāyd bā ham bekhunim!
+la: يلّا نغنّي سوا!{yalla nghanni sawa!}/0,1,2
+eg: يلّا نغنّي مع بعض! || yalla nghanni ma'a ba'd!
+ms: هيا نغنِّ معاً! || hayyā nughanni ma'an!
+he: בואו נשיר ביחד!{bou nashir be-yachad!}/0,1,2
+tr: Hadi/0 ; birlikte/2 ; şarkı söyleyelim!/1

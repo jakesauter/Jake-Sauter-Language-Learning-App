@@ -1,0 +1,10 @@
+= 1351 My wife is learning my language.
+it: Mia moglie/0 ; sta imparando/1 ; la mia lingua/2
+= 1352 My baby is learning it too.
+it: Anche/1 ; il mio bambino/0 ; la sta imparando/2
+= 1353 At the same time!
+it: Nello stesso momento!/0
+= 1354 Repeat after me!
+it: Ripetete/0 ; dopo di me!/1
+= 1355 Let's sing together!
+it: Cantiamo/0,1 ; insieme!/2

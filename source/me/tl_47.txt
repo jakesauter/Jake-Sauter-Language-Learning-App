@@ -1,0 +1,10 @@
+= 1351 My wife is learning my language.
+tl: Nag-aaral/1 ; ang asawa ko/0 ; ng wika ko/2
+= 1352 My baby is learning it too.
+tl: Nag-aaral/2 ; din/1 ; ang baby ko/0
+= 1353 At the same time!
+tl: Sabay!/0
+= 1354 Repeat after me!
+tl: Ulitin ninyo/0 ; pagkatapos ko!/1
+= 1355 Let's sing together!
+tl: Tara/0 ; kumanta/1 ; tayo nang sabay!/2

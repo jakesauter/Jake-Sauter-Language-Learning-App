@@ -1,0 +1,15 @@
+= 1351 My wife is learning my language.
+vi: Vợ tôi/0 ; đang học/1 ; tiếng của tôi/2
+ja: 妻が{tsuma ga}/0 ; 私の言葉を{watashi no kotoba o}/2 ; 習っています{naratte imasu}/1
+= 1352 My baby is learning it too.
+vi: Con tôi/0 ; cũng/1 ; đang học/2
+ja: 赤ちゃん{akachan}/0 ; も{mo}/1 ; 習っています{naratte imasu}/2
+= 1353 At the same time!
+vi: Cùng một lúc!/0
+ja: 同時に！{dōji ni}/0
+= 1354 Repeat after me!
+vi: Nói theo/0 ; tôi nhé!/1
+ja: 私の後に{watashi no ato ni}/1 ; 繰り返して！{kurikaeshite}/0
+= 1355 Let's sing together!
+vi: Mình/0 ; cùng/2 ; hát nào!/1
+ja: 一緒に{issho ni}/2 ; 歌おう！{utaō}/0,1
