@@ -1,0 +1,33 @@
+= 1371 We meet again!
+vi: Lại/1 ; gặp nhau rồi!/0
+ja: また{mata}/1 ; 会ったね！{atta ne}/0
+= 1372 Did you buy anything?
+vi: Mua gì/1 ; chưa?/0
+ja: 何か{nanika}/1 ; 買った？{katta}/0
+= 1373 How about we go together? My treat.
+vi: Hay là/0 ; mình đi cùng nhau?/1 ; Cô mời/2
+ja: 一緒に{issho ni}/1 ; 行かない？{ikanai}/0 ; おごるよ{ogoru yo}/2
+= 1374 I want to practice my Cantonese.
+vi: Tôi muốn/0 ; luyện/1 ; tiếng Quảng của tôi/2
+ja: 広東語を{kantongo o}/2 ; 練習し{renshū shi}/1 ; たいです{tai desu}/0
+= 1375 I don't get many chances to speak Cantonese at home.
+vi: Ở nhà/0 ; tôi không có nhiều cơ hội/1 ; nói tiếng Quảng/2
+ja: 家では{ie de wa}/0 ; 広東語を話す{kantongo o hanasu}/2 ; 機会があまりありません{kikai ga amari arimasen}/1
+= 1376 So I try to make some friends.
+vi: Nên/0 ; tôi thử/1 ; kết bạn/2
+ja: だから{dakara}/0 ; 友達を作ろうと{tomodachi o tsukurō to}/2 ; しています{shite imasu}/1
+= 1377 He can even speak Cantonese!
+vi: Cậu ấy/0 ; còn biết/1 ; nói tiếng Quảng nữa!/2
+ja: この子{kono ko}/0 ; 広東語も{kantongo mo}/2 ; 話せるのよ！{hanaseru no yo}/1
+= 1378 Go buy yourself some good food.
+vi: Đi mua/0 ; chút/1 ; đồ ăn ngon nhé/2
+ja: おいしいもの{oishii mono}/2 ; 買って{katte}/0 ; 食べなさい{tabenasai}/1
+= 1379 I'll go have dim sum!
+vi: Tôi đi/0 ; ăn dim sum!/1
+ja: 飲茶に{yamucha ni}/1 ; 行きます！{ikimasu}/0
+= 1380 Have fun!
+vi: Chơi vui nhé!/0
+ja: 楽しんでね！{tanoshinde ne}/0
+= 1381 She's so cute.
+vi: Cô ấy/0 ; dễ thương quá/1
+ja: とっても{tottemo}/1 ; かわいい人{kawaii hito}/0,1

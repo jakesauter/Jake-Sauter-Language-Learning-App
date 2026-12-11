@@ -1,0 +1,99 @@
+= 1371 We meet again!
+pt: Nos vemos/0 ; de novo!/1
+fa: دوباره همدیگه رو دیدیم!{dobāre hamdigaro didim!}/0,1
+fw: دوباره همدیگه رو دیدیم! || dobāre hamdigaro didim!
+la: رجعنا التقينا!{rje'na tla'ēna!}/0,1
+eg: اتقابلنا تاني! || et'ābelna tāni!
+ms: التقينا مرة أخرى! || iltaqaynā marratan ukhrā!
+he: שוב נפגשנו!{shuv nifgashnu!}/0,1
+tr: Yine/1 ; karşılaştık!/0
+= 1372 Did you buy anything?
+pt: Você comprou/0 ; alguma coisa?/1
+fa: چیزی خریدی؟{chizi kharidi?}/0,1
+fw: چیزی خریدی؟ || chizi kharidi?
+la: اشتريت شي؟{shtarēt shi?}/0,1
+eg: اشتريت حاجة؟ || eshtarēt ḥāga?
+ms: هل اشتريتَ شيئاً؟ || hal ishtarayta shay'an?
+he: קנית משהו?{kanita mashehu?}/0,1
+tr: Bir şey/1 ; aldın mı?/0
+= 1373 How about we go together? My treat.
+pt: Que tal/0 ; a gente ir junto?/1 ; Eu pago/2
+fa: چطوره با هم بریم؟ مهمون من.{chetore bā ham berim? mehmun-e man.}/0,1,2
+fw: چطوره با هم بریم؟ مهمون من. || chetore bā ham berim? mehmun-e man.
+la: شو رأيك نروح سوا؟ عليّ.{shu ra'yak nrūḥ sawa? 'alayy.}/0,1,2
+eg: إيه رأيك نروح سوا؟ عليّا. || ēh ra'yak nrūḥ sawa? 'alayya.
+ms: ما رأيك أن نذهب معاً؟ على حسابي. || mā ra'yuka an nadhhaba ma'an? 'alā ḥisābī.
+he: אולי נלך ביחד? אני מזמין.{ulay nelech be-yachad? ani mazmin.}/0,1,2
+tr: Ne dersin/0 ; beraber gidelim mi?/1 ; Benden/2
+= 1374 I want to practice my Cantonese.
+pt: Eu quero/0 ; praticar/1 ; meu cantonês/2
+fa: می‌خوام کانتونی‌مو تمرین کنم.{mikhām kāntonimo tamrin konam.}/0,1,2
+fw: می‌خوام کانتونی‌مو تمرین کنم. || mikhām kāntonimo tamrin konam.
+la: بدّي اتمرّن عالكانتونية تبعي.{baddi itmarran 'al-kantoniyye taba'i.}/0,1,2
+eg: عايز أتمرّن على الكانتونيز بتاعي. || 'āyez atmarran 'ala l-kantonīz bitā'i.
+ms: أريد أن أتدرّب على لغتي الكانتونية. || urīdu an atadarraba 'alā lughatī l-kāntūniyya.
+he: אני רוצה לתרגל את הקנטונזית שלי.{ani rotse letargel et ha-kantonezit sheli.}/0,1,2
+tr: Kantoncamı/2 ; geliştirmek/1 ; istiyorum/0
+= 1375 I don't get many chances to speak Cantonese at home.
+pt: Em casa/0 ; não tenho muitas chances/1 ; de falar cantonês/2
+fa: خونه زیاد فرصت نمی‌کنم کانتونی حرف بزنم.{khune ziyād forsat nemikonam kāntoni harf bezanam.}/0,1,2
+fw: خونه زیاد فرصت نمی‌کنم کانتونی حرف بزنم. || khune ziyād forsat nemikonam kāntoni harf bezanam.
+la: بالبيت ما في كتير فرص إحكي كانتوني.{bil-bēt ma fi ktīr furaṣ iḥki kantoni.}/0,1,2
+eg: في البيت مفيش فرص كتير أتكلم كانتونيز. || fil-bēt mafīsh foraṣ ketīr atkallem kantonīz.
+ms: في البيت ليس لديّ فرص كثيرة للتحدث بالكانتونية. || fī l-bayt laysa ladayya furaṣun kathīra lit-taḥadduthi bil-kāntūniyya.
+he: בבית אין לי הרבה הזדמנויות לדבר קנטונזית.{ba-bayit ein li harbe hizdamnuyot ledaber kantonezit.}/0,1,2
+tr: Evde/0 ; Kantonca konuşma/2 ; fırsatım pek olmuyor/1
+= 1376 So I try to make some friends.
+pt: Então/0 ; eu tento/1 ; fazer amigos/2
+fa: واسه همین سعی می‌کنم دوست پیدا کنم.{vāse hamin sa'y mikonam dust peydā konam.}/0,1,2
+fw: واسه همین سعی می‌کنم دوست پیدا کنم. || vāse hamin sa'y mikonam dust peydā konam.
+la: فبحاول اتعرّف على أصحاب.{fa-bḥāwel it'arraf 'ala aṣḥāb.}/0,1,2
+eg: فبحاول أتعرّف على صحاب. || fa-baḥāwel at'arraf 'ala ṣoḥāb.
+ms: لذلك أحاول أن أكوّن صداقات. || li-dhālika uḥāwilu an ukawwina ṣadāqāt.
+he: אז אני מנסה להכיר חברים.{az ani menase lehakir chaverim.}/0,1,2
+tr: O yüzden/0 ; arkadaş edinmeye/2 ; çalışıyorum/1
+= 1377 He can even speak Cantonese!
+pt: Ele/0 ; até sabe/1 ; falar cantonês!/2
+fa: کانتونی هم بلده!{kāntoni ham balade!}/0,1,2
+fw: کانتونی هم بلده! || kāntoni ham balade!
+la: حتى بيعرف يحكي كانتوني!{ḥatta bya'ref yiḥki kantoni!}/0,1,2
+eg: ده كمان بيعرف يتكلم كانتونيز! || da kamān bye'raf yetkallem kantonīz!
+ms: إنه يتكلم الكانتونية أيضاً! || innahu yatakallamu l-kāntūniyya ayḍan!
+he: הוא אפילו מדבר קנטונזית!{hu afilu medaber kantonezit!}/0,1,2
+tr: O/0 ; Kantonca bile/2 ; konuşabiliyor!/1
+= 1378 Go buy yourself some good food.
+pt: Vai comprar/0 ; alguma/1 ; coisa gostosa pra comer/2
+fa: برو یه چیز خوشمزه بخر بخور.{boro ye chiz-e khoshmaze bekhar bokhor.}/0,1,2
+fw: برو یه چیز خوشمزه بخر بخور. || boro ye chiz-e khoshmaze bekhar bokhor.
+la: روح اشتريلك شي طيّب تاكله.{rūḥ shtarīlak shi ṭayyeb tēklo.}/0,1,2
+eg: روح اشتريلك حاجة حلوة تاكلها. || rūḥ eshtarīlak ḥāga ḥelwa takolha.
+ms: اذهب واشترِ لنفسك طعاماً لذيذاً. || idhhab washtari li-nafsika ṭa'āman ladhīdhan.
+he: לך תקנה לעצמך משהו טעים.{lech tikne le-atsmecha mashehu ta'im.}/0,1,2
+tr: Git kendine/0 ; güzel/2 ; bir şeyler/1 ; al ye/0
+= 1379 I'll go have dim sum!
+pt: Vou/0 ; comer dim sum!/1
+fa: می‌رم دیم‌سام بخورم!{miram dimsām bokhoram!}/0,1
+fw: می‌رم دیم‌سام بخورم! || miram dimsām bokhoram!
+la: رح روح آكل ديم سام!{raḥ rūḥ ēkol dim sam!}/0,1
+eg: هروح آكل ديم سام! || harūḥ ākol dim sam!
+ms: سأذهب لتناول الديم سام! || sa-adhhabu li-tanāwuli d-dīm sām!
+he: אני הולך לאכול דים סאם!{ani holech le'echol dim sam!}/0,1
+tr: Dim sum/1 ; yemeye gidiyorum!/0
+= 1380 Have fun!
+pt: Divirta-se!/0
+fa: خوش بگذره!{khosh begzare!}/0
+fw: خوش بگذره! || khosh begzare!
+la: انبسط!{inbsoṭ!}/0
+eg: انبسط! || enbeseṭ!
+ms: استمتع! || istamti'!
+he: תהנה!{tehane!}/0
+tr: İyi eğlenceler!/0
+= 1381 She's so cute.
+pt: Ela/0 ; é uma graça/1
+fa: خیلی نازه.{kheyli nāze.}/0,1
+fw: خیلی نازه. || kheyli nāze.
+la: كتير مهضومة.{ktīr mahḍūme.}/0,1
+eg: هي عسولة أوي. || heyya 'asūla awi.
+ms: إنها لطيفة جداً. || innahā laṭīfa jiddan.
+he: היא כל כך חמודה.{hi kol kach chamuda.}/0,1
+tr: Çok/1 ; tatlı/1 ; biri/0

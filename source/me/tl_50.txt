@@ -1,0 +1,22 @@
+= 1371 We meet again!
+tl: Nagkita/0 ; ulit tayo!/1
+= 1372 Did you buy anything?
+tl: May binili/0 ; ka ba?/1
+= 1373 How about we go together? My treat.
+tl: Bakit hindi/0 ; tayo sabay na pumunta?/1 ; Libre ko/2
+= 1374 I want to practice my Cantonese.
+tl: Gusto kong/0 ; sanayin/1 ; ang Cantonese ko/2
+= 1375 I don't get many chances to speak Cantonese at home.
+tl: Sa bahay/0 ; wala akong masyadong pagkakataon/1 ; na mag-Cantonese/2
+= 1376 So I try to make some friends.
+tl: Kaya/0 ; sinusubukan kong/1 ; makipagkaibigan/2
+= 1377 He can even speak Cantonese!
+tl: Marunong/1 ; pa siyang/0 ; mag-Cantonese!/2
+= 1378 Go buy yourself some good food.
+tl: Bumili ka/0 ; ng/1 ; masarap na pagkain/2
+= 1379 I'll go have dim sum!
+tl: Kakain ako/0 ; ng dim sum!/1
+= 1380 Have fun!
+tl: Mag-enjoy ka!/0
+= 1381 She's so cute.
+tl: Ang cute/1 ; niya/0

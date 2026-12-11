@@ -1,0 +1,120 @@
+@ Chinatown Auntie | We meet again!
+g: we meet / again
+y: 又/jau6/1 ; 見面啦！/gin3 min6 laa1/0
+m: 我们又/wǒ men yòu/1 ; 见面了！/jiàn miàn le/0
+t: 又/yiu32/1 ; 见面啦！/gian33 min32 la33/0?
+s: ¡Nos vemos/0 ; otra vez!/1
+f: On se revoit/0 ; encore !/1
+d: Wir sehen uns/0 ; wieder!/1
+n: From a reel: a young man practicing Cantonese runs into the same auntie twice in San Francisco's Chinatown, and she instantly adopts him. Cantonese puts 又 jau6 "again" before the verb.
+nt: 又 yiu32 "again, also" is in Stephen Li's dictionary. 见面 here is not confirmed.
+
+@ Chinatown Auntie | Did you buy anything?
+g: did you buy / anything
+y: 你買咗/nei5 maai5 zo2/0 ; 嘢未呀?/je5 mei6 aa3/1
+m: 你买了/nǐ mǎi le/0 ; 东西吗?/dōng xi ma/1
+t: 你买了/ni33 mai33 liau55/0? ; 嘢未啊?/yia33 mi32 a33/1?
+s: ¿Compraste/0 ; algo?/1
+f: Tu as acheté/0 ; quelque chose ?/1
+d: Hast du/0 ; was gekauft?/0,1
+n: 嘢 je5 "stuff, things" is one of the most useful words in Cantonese. 未 mei6 at the end turns it into "yet?".
+nt: 买 mai33 "to buy" and 嘢 yia33 "things" are in Stephen Li's dictionary. The endings are not confirmed.
+
+@ Chinatown Auntie | How about we go together? My treat.
+g: how about / we go together / my treat
+y: 不如/bat1 jyu4/0 ; 我哋一齊去/ngo5 dei6 jat1 cai4 heoi3/1 ; 我請你/ngo5 ceng2 nei5/2
+m: 不如/bù rú/0 ; 我们一起去/wǒ men yì qǐ qù/1 ; 我请你/wǒ qǐng nǐ/2
+t: 不如/bat55 yi22/0? ; 我一齐去/ŋɔi21 yit55 tai22 hui33/1 ; 我请你/ŋɔi33 tiaŋ55 ni33/2
+s: ¿Por qué no/0 ; vamos juntos?/1 ; Yo te invito/2
+f: Et si/0 ; on y allait ensemble ?/1 ; Je t'invite/2
+d: Wie wär's/0 ; wenn wir zusammen gehen?/1 ; Ich lade dich ein/2
+n: 我请你 ngo5 ceng2 nei5, "I invite you", means "I'm paying". Expect a friendly fight over the bill.
+nt: 一齐 yit55 tai22 "together", 去 hui33 and 请 tiaŋ55 "to invite" are in Stephen Li's dictionary. 不如 is not confirmed.
+
+@ Chinatown Auntie | I want to practice my Cantonese.
+g: I want to / practice / my Cantonese
+y: 我想/ngo5 soeng2/0 ; 練習/lin6 zaap6/1 ; 我嘅廣東話/ngo5 ge3 gwong2 dung1 waa2/2
+m: 我想/wǒ xiǎng/0 ; 练习/liàn xí/1 ; 我的广东话/wǒ de guǎng dōng huà/2
+t: 我想/ŋɔi33 liaŋ55/0 ; 练习/lein32 dip32/1 ; 我个广东话/ŋɔi33 gɔi33 gɔŋ55 uŋ33 va325/2?
+s: Quiero/0 ; practicar/1 ; mi cantonés/2
+f: Je veux/0 ; pratiquer/1 ; mon cantonais/2
+d: Ich will/0 ; mein Kantonesisch/2 ; üben/1
+n: This is why he's chatting with strangers on Grant Avenue.
+nt: 想 liaŋ55, 练习 lein32 dip32 "to practice" and 话 va325 "language" are in Stephen Li's dictionary. 广东 here is not confirmed.
+
+@ Chinatown Auntie | I don't get many chances to speak Cantonese at home.
+g: at home / I don't get many chances / to speak Cantonese
+y: 我喺屋企/ngo5 hai2 uk1 kei2/0 ; 冇乜機會/mou5 mat1 gei1 wui6/1 ; 講廣東話/gong2 gwong2 dung1 waa2/2
+m: 我在家里/wǒ zài jiā lǐ/0 ; 没有很多机会/méi yǒu hěn duō jī huì/1 ; 说广东话/shuō guǎng dōng huà/2
+t: 我在屋企/ŋɔi33 dɔi32 ək55 ki55/0? ; 冇乜机会/mɔu33 mɔt55 gi33 vɔi32/1 ; 讲广东话/gɔŋ55 gɔŋ55 uŋ33 va325/2?
+s: En casa/0 ; no tengo muchas oportunidades/1 ; de hablar cantonés/2
+f: À la maison/0 ; je n'ai pas souvent l'occasion/1 ; de parler cantonais/2
+d: Zu Hause/0 ; habe ich kaum Gelegenheit/1 ; Kantonesisch zu sprechen/2
+n: 冇乜 mou5 mat1, "not much of", softens it: not "no chances", just "not many".
+nt: 屋企 ək55 ki55 "home", 冇 mɔu33, 乜 mɔt55, 机会 gi33 vɔi32 "chance" and 讲 gɔŋ55 are in Stephen Li's dictionary. 在 dɔi32 here is not confirmed.
+
+@ Chinatown Auntie | So I try to make some friends.
+g: so / I try to / make some friends
+y: 所以/so2 ji5/0 ; 我想/ngo5 soeng2/1 ; 識啲朋友/sik1 di1 pang4 jau5/2
+m: 所以/suǒ yǐ/0 ; 我想/wǒ xiǎng/1 ; 交些朋友/jiāo xiē péng you/2
+t: 所以/sɔ55 yi21/0 ; 我想/ŋɔi33 liaŋ55/1 ; 识尼朋友/sɛt55 nai55 paŋ22 yiu21/2
+s: Así que/0 ; intento/1 ; hacer amigos/2
+f: Alors/0 ; j'essaie de/1 ; me faire des amis/2
+d: Also/0 ; versuche ich/1 ; Freunde zu finden/2
+n: Cantonese "makes" friends with 识 sik1, "to know": 识朋友 = get to know friends.
+nt: 所以 sɔ55 yi21, 识 sɛt55, 尼 nai55 "some" and 朋友 paŋ22 yiu21 are in Stephen Li's dictionary.
+
+@ Chinatown Auntie | He can even speak Cantonese!
+g: he / can even / speak Cantonese
+y: 佢/keoi5/0 ; 仲識/zung6 sik1/1 ; 講廣東話！/gong2 gwong2 dung1 waa2/2
+m: 他/tā/0 ; 还会/hái huì/1 ; 说广东话！/shuō guǎng dōng huà/2
+t: 佢/kui33/0 ; 仲识/dzuŋ32 sɛt55/1? ; 讲广东话！/gɔŋ55 gɔŋ55 uŋ33 va325/2?
+s: ¡Él/0 ; hasta sabe/1 ; hablar cantonés!/2
+f: Il/0 ; sait même/1 ; parler cantonais !/2
+d: Er/0 ; kann sogar/1 ; Kantonesisch!/2
+n: The auntie tells her husband about her new friend. 仲 zung6 means "even, also, still".
+nt: 佢 kui33, 识 sɛt55 and 讲 gɔŋ55 are in Stephen Li's dictionary. 仲 is not confirmed.
+
+@ Chinatown Auntie | Go buy yourself some good food.
+g: go buy / some / good food
+y: 去買/heoi3 maai5/0 ; 啲/di1/1 ; 好嘢食啦/hou2 je5 sik6 laa1/2
+m: 去买/qù mǎi/0 ; 些/xiē/1 ; 好吃的吧/hǎo chī de ba/2
+t: 去买/hui33 mai33/0 ; 尼/nai55/1 ; 好嘢吃啦/hɔu55 yia33 hiak33 la33/2?
+s: Ve a comprarte/0 ; algo/1 ; rico de comer/2
+f: Va t'acheter/0 ; quelque chose/1 ; de bon à manger/2
+d: Kauf dir/0 ; was/1 ; Leckeres zu essen/2
+n: The auntie gives him a little money for food, the classic way aunties show love.
+nt: 去 hui33, 买 mai33, 尼 nai55, 好嘢 hɔu55 yia33 "good stuff" and 吃 hiak33 are in Stephen Li's dictionary. 啦 is not confirmed.
+
+@ Chinatown Auntie | I'll go have dim sum!
+g: I'll go / have dim sum
+y: 我去/ngo5 heoi3/0 ; 飲茶！/jam2 caa4/1
+m: 我去/wǒ qù/0 ; 喝早茶！/hē zǎo chá/1
+t: 我去/ŋɔi33 hui33/0 ; 饮茶！/ŋim55 tsa22/1
+s: ¡Voy a/0 ; comer dim sum!/1
+f: Je vais/0 ; manger des dim sum !/1
+d: Ich gehe/0 ; Dim Sum essen!/1
+n: 饮茶 jam2 caa4, "drink tea", is how Cantonese speakers say "go for dim sum".
+nt: 饮茶 ŋim55 tsa22 "to go for dim sum" is in Stephen Li's dictionary.
+
+@ Chinatown Auntie | Have fun!
+g: have fun
+y: 玩得開心啲！/waan2 dak1 hoi1 sam1 di1/0
+m: 玩得开心！/wán de kāi xīn/0
+t: 玩得开心尼！/van55 ak55 hɔi33 ɬim33 nai55/0?
+s: ¡Diviértete!/0
+f: Amuse-toi bien !/0
+d: Viel Spaß!/0
+n: Literally "play happily". Cantonese adds 啲 di1, "a bit more".
+nt: 开心 hɔi33 ɬim33 "happy" is in Stephen Li's dictionary. 玩 here is not confirmed.
+
+@ Chinatown Auntie | She's so cute.
+g: she's / so cute
+y: 佢/keoi5/0 ; 好可愛/hou2 ho2 oi3/1
+m: 她/tā/0 ; 好可爱/hǎo kě ài/1
+t: 佢/kui33/0 ; 好可爱/hɔu55 hɔ55 ɔi33/1?
+s: Ella/0 ; es un amor/1
+f: Elle/0 ; est trop mignonne/1
+d: Sie/0 ; ist so süß/1
+n: Cantonese uses 好 hou2 "very" where English says "so".
+nt: 佢 kui33 and 好 hɔu55 are in Stephen Li's dictionary. 可爱 is not confirmed.

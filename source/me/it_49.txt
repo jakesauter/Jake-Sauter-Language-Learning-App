@@ -1,0 +1,22 @@
+= 1371 We meet again!
+it: Ci rivediamo/0 ; di nuovo!/1
+= 1372 Did you buy anything?
+it: Hai comprato/0 ; qualcosa?/1
+= 1373 How about we go together? My treat.
+it: Perché non/0 ; andiamo insieme?/1 ; Offro io/2
+= 1374 I want to practice my Cantonese.
+it: Voglio/0 ; esercitare/1 ; il mio cantonese/2
+= 1375 I don't get many chances to speak Cantonese at home.
+it: A casa/0 ; non ho molte occasioni/1 ; di parlare cantonese/2
+= 1376 So I try to make some friends.
+it: Quindi/0 ; cerco di/1 ; farmi degli amici/2
+= 1377 He can even speak Cantonese!
+it: Lui/0 ; sa perfino/1 ; parlare cantonese!/2
+= 1378 Go buy yourself some good food.
+it: Vai a comprarti/0 ; qualcosa/1 ; di buono da mangiare/2
+= 1379 I'll go have dim sum!
+it: Vado/0 ; a mangiare dim sum!/1
+= 1380 Have fun!
+it: Divertiti!/0
+= 1381 She's so cute.
+it: È/0 ; così carina/1
