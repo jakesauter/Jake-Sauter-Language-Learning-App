@@ -1,0 +1,18 @@
+= 1345 Hello, good afternoon!
+vi: Xin chào/0 ; chào buổi chiều!/1
+ja: こんにちは！{konnichiwa}/0,1
+= 1346 Later tonight.
+vi: Lát nữa/0 ; tối nay/1
+ja: 今夜{kon'ya}/1 ; あとで{ato de}/0
+= 1347 I want the breakfast you made me the other day.
+vi: Cho tôi/0 ; bữa sáng/1 ; cô làm cho tôi/2 ; hôm trước/3
+ja: この前{kono mae}/3 ; 作ってくれた{tsukutte kureta}/2 ; 朝ごはんを{asagohan o}/1 ; ください{kudasai}/0
+= 1348 Is that okay?
+vi: Vậy/0 ; được không?/1
+ja: これで{kore de}/0 ; いいですか？{ii desu ka}/1
+= 1349 Just plain, yes.
+vi: Ừ/2 ; cứ để/0 ; nguyên vậy/1
+ja: はい{hai}/2 ; そのままで{sono mama de}/0,1
+= 1350 Yes, please!
+vi: Dạ/0 ; vâng ạ!/1
+ja: はい{hai}/0 ; お願いします！{onegai shimasu}/1

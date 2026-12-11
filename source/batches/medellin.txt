@@ -1,0 +1,65 @@
+@ Day in Medellín | Hello, good afternoon!
+g: hello / good afternoon
+y: 哈囉/haa1 lou2/0 ; 午安！/ng5 on1/1
+m: 你好/nǐ hǎo/0 ; 下午好！/xià wǔ hǎo/1
+t: 哈啰/ha33 lɔ55/0? ; 晏昼好！/an33 dziu21 hɔu55/1?
+s: Hola/0 ; ¡buenas!/1
+f: Bonjour/0,1
+d: Hallo/0 ; guten Tag!/1
+n: From a reel: an Englishman's day in Medellín, Colombia, all in short, friendly Spanish. Colombians greet shops with "¡Hola, buenas!", short for buenos días, buenas tardes or buenas noches, so it works any time of day.
+nt: 晏昼 an33 dziu21 "afternoon" and 好 hɔu55 are in Stephen Li's dictionary. Saying 晏昼好 as a greeting, and 哈啰, are not confirmed.
+
+@ Day in Medellín | Later tonight.
+g: later / tonight
+y: 遲啲/ci4 di1/0 ; 今晚/gam1 maan5/1
+m: 晚点/wǎn diǎn/0 ; 今晚/jīn wǎn/1
+t: 迟尼/tsi22 nai55/0? ; 今晚/gim33 man21/1
+s: Ahorita/0 ; en la noche/1
+f: Plus tard/0 ; ce soir/1
+d: Später/0 ; heute Abend/1
+n: Asked when he'll come, he says "ahorita en la noche". In Colombia and Mexico, ahorita can mean "right now" or "a bit later", depending on the tone.
+nt: 今晚 gim33 man21 "tonight" is in Stephen Li's dictionary. 迟尼 "later" is not confirmed.
+
+@ Day in Medellín | I want the breakfast you made me the other day.
+g: I want / the breakfast / you made me / the other day
+y: 我要/ngo5 jiu3/0 ; 你前幾日/nei5 cin4 gei2 jat6/3 ; 整畀我嗰個/zing2 bei2 ngo5 go2 go3/2 ; 早餐/zou2 caan1/1
+m: 我要/wǒ yào/0 ; 你前几天/nǐ qián jǐ tiān/3 ; 给我做的那个/gěi wǒ zuò de nà ge/2 ; 早餐/zǎo cān/1
+t: 我要/ŋɔi33 yiau33/0? ; 你前几日/ni33 tɛn22 gi55 ŋit21/3? ; 整畀我个/dzein55 i55 ŋɔi33 gɔi33/2 ; 早餐/dɔu55 tan335/1
+s: Quiero/0 ; el desayuno/1 ; que me hizo/2 ; el otro día/3
+f: Je voudrais/0 ; le petit-déjeuner/1 ; que vous m'avez fait/2 ; l'autre jour/3
+d: Ich möchte/0 ; das Frühstück/1 ; das Sie mir gemacht haben/2 ; neulich/3
+n: He orders by pointing to a photo of eggs and arepa on his phone. He uses usted, "que me hizo", the polite "you", which Colombians use a lot, even with friends.
+nt: 整 dzein55 "to make", 畀 i55 "to give, for" and 早餐 dɔu55 tan335 "breakfast" are in Stephen Li's dictionary. 要 and 前几日 are not confirmed.
+
+@ Day in Medellín | Is that okay?
+g: is that / okay
+y: 咁/gam2/0 ; 得唔得呀?/dak1 m4 dak1 aa3/1
+m: 这样/zhè yàng/0 ; 可以吗?/kě yǐ ma/1
+t: 咛/nein21/0? ; 得唔得啊?/ak55 m22 ak55 a33/1?
+s: ¿Está/0 ; bien?/1
+f: C'est/0 ; bon ?/1
+d: Ist das/0 ; okay?/1
+n: The answer is the same words without the question: "Está bien." In Cantonese: 得 dak1, "can do".
+nt: 得 ak55 follows Stephen Li's 得 ak335 "only have"; 得唔得 as "is it okay?" is not confirmed.
+
+@ Day in Medellín | Just plain, yes.
+g: just / plain / yes
+y: 淨係/zing6 hai6/0 ; 咁食就得/gam2 sik6 zau6 dak1/1 ; 係/hai6/2
+m: 就/jiù/0 ; 这样就好/zhè yàng jiù hǎo/1 ; 对/duì/2
+t: 净系/dzeŋ32 hai32/0? ; 咛吃就得/nein21 hiak33 diu32 ak55/1? ; 系/hai32/2
+s: Así/1 ; solito/0 ; sí/2
+f: Juste/0 ; nature/1 ; oui/2
+d: Einfach/0 ; pur/1 ; ja/2
+n: At the fruit stand they ask if he wants salt or lime on his mango. "Así solito" means "just like that, on its own". Colombians love -ito: solo → solito.
+nt: 吃 hiak33, 就 diu32 and 系 hai32 are in Stephen Li's dictionary. 净 here is not confirmed.
+
+@ Day in Medellín | Yes, please!
+g: yes / please
+y: 好呀/hou2 aa3/0 ; 唔該！/m4 goi1/1
+m: 好的/hǎo de/0 ; 谢谢！/xiè xie/1
+t: 好啊/hɔu55 a33/0 ; 唔该！/m22 gɔi33/1
+s: Sí/0 ; ¡porfa!/1
+f: Oui/0 ; s'il te plaît !/1
+d: Ja/0 ; bitte!/1
+n: Porfa is the casual, friendly short form of por favor.
+nt: 好 hɔu55 and 唔该 m22 gɔi33 "please, thank you" are in Stephen Li's dictionary.

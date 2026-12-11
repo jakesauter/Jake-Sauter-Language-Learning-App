@@ -1,0 +1,54 @@
+= 1345 Hello, good afternoon!
+pt: Olá/0 ; boa tarde!/1
+fa: سلام، عصر بخیر!{salām, asr bekheyr!}/0,1
+fw: سلام، عصر بخیر! || salām, asr bekheyr!
+la: مرحبا، مسا الخير!{marḥaba, masa l-khēr!}/0,1
+eg: أهلاً، مسا الخير! || ahlan, masa l-khēr!
+ms: مرحباً، مساء الخير! || marḥaban, masā'u l-khayr!
+he: שלום, צהריים טובים!{shalom, tsohorayim tovim!}/0,1
+tr: Merhaba/0 ; tünaydın!/1
+= 1346 Later tonight.
+pt: Mais tarde/0 ; hoje à noite/1
+fa: امشب یه کم دیرتر.{emshab ye kam dirtar.}/0,1
+fw: امشب یه کم دیرتر. || emshab ye kam dirtar.
+la: بعدين بالليل.{ba'dēn bil-lēl.}/0,1
+eg: بعدين بالليل. || ba'dēn bil-lēl.
+ms: لاحقاً هذه الليلة. || lāḥiqan hādhihi l-layla.
+he: אחר כך בערב.{achar kach ba-erev.}/0,1
+tr: Bu akşam/1 ; biraz sonra/0
+= 1347 I want the breakfast you made me the other day.
+pt: Eu quero/0 ; o café da manhã/1 ; que a senhora fez pra mim/2 ; outro dia/3
+fa: همون صبحونه‌ای رو می‌خوام که اون روز برام درست کردید.{hamun sobhune-i ro mikhām ke un ruz barām dorost kardid.}/0,1,2,3
+fw: همون صبحونه‌ای رو می‌خوام که اون روز برام درست کردید. || hamun sobhune-i ro mikhām ke un ruz barām dorost kardid.
+la: بدّي الترويقة اللي عملتيلي ياها من كم يوم.{baddi it-trwī'a illi 'miltīli yāha men kam yōm.}/0,1,2,3
+eg: عايز الفطار اللي عملتيهولي من كام يوم. || 'āyez il-fiṭār illi 'amaltihūli min kām yōm.
+ms: أريد الفطور الذي أعددتِه لي ذلك اليوم. || urīdu l-fuṭūra lladhī a'dadtihi lī dhālika l-yawm.
+he: אני רוצה את ארוחת הבוקר שהכנת לי לפני כמה ימים.{ani rotse et aruchat ha-boker she-hechant li lifnei kama yamim.}/0,1,2,3
+tr: Geçen gün/3 ; bana yaptığınız/2 ; kahvaltıyı/1 ; istiyorum/0
+= 1348 Is that okay?
+pt: Tá/0 ; bom?/1
+fa: خوبه؟{khube?}/0,1
+fw: خوبه؟ || khube?
+la: هيك منيح؟{hēk mnīḥ?}/0,1
+eg: كده تمام؟ || keda tamām?
+ms: هل هذا جيد؟ || hal hādhā jayyid?
+he: זה בסדר?{ze beseder?}/0,1
+tr: Böyle/0 ; olur mu?/1
+= 1349 Just plain, yes.
+pt: Só/0 ; puro/1 ; sim/2
+fa: آره، همین‌جوری خالی.{āre, haminjuri khāli.}/0,1,2
+fw: آره، همین‌جوری خالی. || āre, haminjuri khāli.
+la: إي، هيك سادة.{ē, hēk sāde.}/0,1,2
+eg: أيوه، كده سادة. || aywa, keda sāda.
+ms: نعم، سادة فقط. || na'am, sāda faqaṭ.
+he: כן, ככה סתם, בלי כלום.{ken, kacha stam, bli klum.}/0,1,2
+tr: Sade/1 ; olsun/0 ; evet/2
+= 1350 Yes, please!
+pt: Sim/0 ; por favor!/1
+fa: آره، لطفاً!{āre, lotfan!}/0,1
+fw: آره، لطفاً! || āre, lotfan!
+la: إي، إذا بتريد!{ē, iza btrīd!}/0,1
+eg: أيوه، لو سمحت! || aywa, law samaḥt!
+ms: نعم، من فضلك! || na'am, min faḍlik!
+he: כן, בבקשה!{ken, bevakasha!}/0,1
+tr: Evet/0 ; lütfen!/1
