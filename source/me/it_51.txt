@@ -1,0 +1,16 @@
+= 1390 What?
+it: Cosa?/0
+= 1391 Can I get the device?
+it: Posso/0 ; prendere/1 ; il dispositivo?/2
+= 1392 You have to ask me in Tagalog.
+it: Devi/0 ; chiedermelo/1 ; in tagalog./2
+= 1393 Fine.
+it: Va bene./0
+= 1394 My butt stinks.
+it: Il mio sedere/0 ; puzza./1
+= 1395 Again?
+it: Di nuovo?/0
+= 1396 Okay.
+it: D'accordo./0
+= 1397 Yes!
+it: Sì!/0

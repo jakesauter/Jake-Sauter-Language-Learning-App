@@ -1,0 +1,87 @@
+@ Ask in Tagalog | What?
+g: what
+y: 乜嘢/mat1 je5/0 ; 呀?/aa3/-
+m: 什么/shénme/0 ; 啊?/a/-
+t: 乜/mɔt55/0 ; 啊?/a33/-
+s: ¿Qué?/0
+f: Quoi ?/0
+d: Was?/0
+n: From a reel: a boy asks his mom, lying on the couch, if he can get the device. She says he has to ask in Tagalog.
+nt: 乜 mɔt55 "what" and the question particle 啊 a33 are in Stephen Li's dictionary.
+
+@ Ask in Tagalog | Can I get the device?
+g: can I / get / the device
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/0 ; 攞/lo2/1 ; 部機/bou6 gei1/2 ; 呀?/aa3/-
+m: 我/wǒ/0 ; 可不可以/kě bu kě yǐ/0 ; 拿/ná/1 ; 那个设备?/nà ge shè bèi/2
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 攞/hɔ55/1? ; 部机/bu32 gi33/2? ; 啊?/a33/-
+s: ¿Puedo/0 ; agarrar/1 ; el aparato?/2
+f: Je peux/0 ; prendre/1 ; l'appareil ?/2
+d: Darf ich/0 ; das Gerät/2 ; haben?/1
+n: In Cantonese 部機 bou6 gei1 "the machine" is the everyday word for a phone or tablet.
+nt: 我 ŋɔi33, 可以 hɔ55 yi21, 唔 m22 and 部 bu32 are in Stephen Li's dictionary. 攞 there means "to accept"; using it for "get" and 机 gi33 alone are not confirmed.
+
+@ Ask in Tagalog | You have to ask me in Tagalog.
+g: you have to / ask me / in Tagalog
+y: 你/nei5/0 ; 要/jiu3/0 ; 用他加祿話/jung6 taa1 gaa1 luk6 waa2/2 ; 問我/man6 ngo5/1
+m: 你/nǐ/0 ; 要/yào/0 ; 用他加禄语/yòng tā jiā lù yǔ/2 ; 问我/wèn wǒ/1
+t: 你/ni33/0 ; 使/sɔi55/0 ; 用他加禄话/yəŋ32 ha33 ga33 luk32 va325/2? ; 问我/mun32 ŋɔi33/1
+s: Tienes que/0 ; preguntarme/1 ; en tagalo./2
+f: Tu dois/0 ; me le demander/1 ; en tagalog./2
+d: Du musst/0 ; mich/1 ; auf Tagalog/2 ; fragen./1
+n: Chinese puts "in Tagalog" (用…話, "using … language") before the verb: 用他加祿話問我 "using Tagalog ask me".
+nt: 使 sɔi55 "to have to", 用 yəŋ32 "to use" and 问 mun32 "to ask" are in Stephen Li's dictionary; 他加禄话 is not.
+
+@ Ask in Tagalog | Fine.
+g: fine
+y: 好啦。/hou2 laa1/0
+m: 好吧。/hǎo ba/0
+t: 好啦。/hɔu55 la55/0
+s: Bueno./0
+f: Bon./0
+d: Na gut./0
+n: The boy agrees, a little too quickly. Tagalog "Sige na nga" is a grudging "fine, then".
+nt: 好 hɔu55 "good" is in Stephen Li's dictionary.
+
+@ Ask in Tagalog | My butt stinks.
+g: my butt / stinks
+y: 我個屁股/ngo5 go3 pei3 gu2/0 ; 好臭/hou2 cau3/1
+m: 我的屁股/wǒ de pì gu/0 ; 好臭/hǎo chòu/1
+t: 我个屎臀/ŋɔi33 gɔi33 si55 hun22/0 ; 好臭/hɔu55 tsiu33/1
+s: Mi trasero/0 ; apesta./1
+f: Mes fesses/0 ; puent./1
+d: Mein Po/0 ; stinkt./1
+n: The joke: what the boy says in Tagalog is "Mabaho ang pwet ko" (mabaho = smelly, pwet = butt). His mom doesn't catch it and says okay.
+nt: 屎臀 si55 hun22 "buttocks", 好 hɔu55 and 臭 tsiu33 "stink" are in Stephen Li's dictionary.
+
+@ Ask in Tagalog | Again?
+g: say it again
+y: 再講一次?/zoi3 gong2 jat1 ci3/0
+m: 再说一遍?/zài shuō yí biàn/0
+t: 再讲一次?/dɔi33 gɔŋ55 yit55 tu33/0?
+s: ¿Otra vez?/0
+f: Encore ?/0
+d: Noch mal?/0
+n: Mom asks him to say it again, and he does, adding "please".
+nt: 再 dɔi33 "again" and 讲 gɔŋ55 "to say" are in Stephen Li's dictionary; 一次 is not confirmed.
+
+@ Ask in Tagalog | Okay.
+g: okay
+y: 好呀。/hou2 aa3/0
+m: 好啊。/hǎo a/0
+t: 好啊。/hɔu55 a33/0
+s: Vale./0
+f: D'accord./0
+d: Okay./0
+n: Mom says yes, and the boy gets his device.
+nt: 好 hɔu55 and 啊 a33 are in Stephen Li's dictionary.
+
+@ Ask in Tagalog | Yes!
+g: yes, yay
+y: 好嘢!/hou2 je5/0
+m: 耶!/yē/0
+t: 好嘢!/hɔu55 yia33/0?
+s: ¡Sí!/0
+f: Ouais !/0
+d: Ja!/0
+n: Cantonese 好嘢 hou2 je5 "good thing!" is how kids cheer "yay!".
+nt: 好 hɔu55 and 嘢 yia33 "thing" are in Stephen Li's dictionary; 好嘢 as a cheer is not confirmed.

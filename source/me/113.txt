@@ -1,0 +1,72 @@
+= 1390 What?
+pt: O quê?/0
+fa: چی؟{chi?}/0
+fw: چی؟ || chi?
+la: شو؟{shu?}/0
+eg: إيه؟ || ēh?
+ms: ماذا؟ || mādhā?
+he: מה?{ma?}/0
+tr: Ne?/0
+= 1391 Can I get the device?
+pt: Posso/0 ; pegar/1 ; o aparelho?/2
+fa: می‌تونم{mitunam}/0 ; دستگاه رو{dastgāh ro}/2 ; بگیرم؟{begiram?}/1
+fw: می‌تونم دستگاه رو بگیرم؟ || mitunam dastgāh ro begiram?
+la: فيني{fīni}/0 ; آخد{ākhod}/1 ; الجهاز؟{ij-jhāz?}/2
+eg: ممكن آخد الجهاز؟ || mumkin ākhod ig-gihāz?
+ms: هل يمكنني أن آخذ الجهاز؟ || hal yumkinunī an ākhudha l-jihāz?
+he: אפשר{efshar}/0 ; לקחת{lakachat}/1 ; את המכשיר?{et ha-machshir?}/2
+tr: Cihazı/2 ; alabilir miyim?/0,1
+= 1392 You have to ask me in Tagalog.
+pt: Você tem que/0 ; me perguntar/1 ; em tagalo./2
+fa: باید{bāyad}/0 ; به تاگالوگ{be tāgālog}/2 ; ازم بپرسی.{azam beporsi.}/1
+fw: باید به تاگالوگ ازم بپرسی. || bāyad be tāgālog azam beporsi.
+la: لازم{lāzem}/0 ; تسألني{tes'alni}/1 ; بالتاغالوغ.{bit-tagalog.}/2
+eg: لازم تسألني بالتاجالوج. || lāzem tes'alni bit-tagalog.
+ms: يجب أن تسألني بالتاغالوغية. || yajibu an tas'alanī bit-tāghālūghiyya.
+he: אתה צריך{ata tsarich}/0 ; לשאול אותי{lishol oti}/1 ; בטגלוג.{be-tagalog.}/2
+tr: Bana/1 ; Tagalogca/2 ; sorman lazım./0,1
+= 1393 Fine.
+pt: Tá bom./0
+fa: باشه.{bāshe.}/0
+fw: باشه. || bāshe.
+la: ماشي.{māshi.}/0
+eg: ماشي. || māshi.
+ms: لا بأس. || lā ba's.
+he: נו, טוב.{nu, tov.}/0
+tr: Peki./0
+= 1394 My butt stinks.
+pt: Meu bumbum/0 ; está fedendo./1
+fa: باسنم{bāsanam}/0 ; بو میده.{bu mide.}/1
+fw: باسنم بو میده. || bāsanam bu mide.
+la: مؤخرتي{mu'akhkharti}/0 ; ريحتها طالعة.{rīḥta ṭāl'a.}/1
+eg: مؤخرتي ريحتها وحشة. || mu'akhkharti riḥetha weḥsha.
+ms: مؤخرتي كريهة الرائحة. || mu'akhkharatī karīhatu r-rā'iḥa.
+he: הטוסיק שלי{ha-tusik sheli}/0 ; מסריח.{masriach.}/1
+tr: Popom/0 ; kokuyor./1
+= 1395 Again?
+pt: De novo?/0
+fa: دوباره؟{dobāre?}/0
+fw: دوباره؟ || dobāre?
+la: كمان مرة؟{kamān marra?}/0
+eg: تاني؟ || tāni?
+ms: مرة أخرى؟ || marratan ukhrā?
+he: שוב?{shuv?}/0
+tr: Tekrar?/0
+= 1396 Okay.
+pt: Ok./0
+fa: اوکی.{okey.}/0
+fw: اوکی. || okey.
+la: طيب.{ṭayyeb.}/0
+eg: حاضر. || ḥāḍer.
+ms: حسنًا. || ḥasanan.
+he: אוקיי.{okey.}/0
+tr: Tamam./0
+= 1397 Yes!
+pt: Isso!/0
+fa: آره!{āre!}/0
+fw: آره! || āre!
+la: إيه!{ē!}/0
+eg: أيوه! || aywa!
+ms: نعم! || na'am!
+he: יש!{yesh!}/0
+tr: Evet!/0

@@ -1,0 +1,16 @@
+= 1390 What?
+tl: Ano?/0
+= 1391 Can I get the device?
+tl: Puwede ko bang/0 ; makuha/1 ; ang device?/2
+= 1392 You have to ask me in Tagalog.
+tl: Kailangan mo/0 ; akong tanungin/1 ; sa Tagalog./2
+= 1393 Fine.
+tl: Sige na nga./0
+= 1394 My butt stinks.
+tl: Mabaho/1 ; ang pwet ko./0
+= 1395 Again?
+tl: Ulit?/0
+= 1396 Okay.
+tl: Sige./0
+= 1397 Yes!
+tl: Ayos!/0
