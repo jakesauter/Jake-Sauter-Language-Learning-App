@@ -1,0 +1,20 @@
+= 1434 What should I get?
+tl: Ano kaya ang oorderin ko?/0
+= 1435 Are you Japanese?
+tl: Hapon/1 ; ka ba?/0
+= 1436 Any recommendations?
+tl: May rekomendasyon ka ba?/0
+= 1437 You might love the pistachio.
+tl: Ang pistachio/0 ; baka/1 ; sobrang sarap./2
+= 1438 The biggest one costs a bit more.
+tl: Ang pinakamalaki/0 ; ay/1 ; medyo mas mahal./2
+= 1439 Is that okay?
+tl: Okay lang ba?/0
+= 1440 Do you want to customize it?
+tl: Gusto mo bang/0 ; baguhin?/1
+= 1441 Do you have almond milk?
+tl: Mayroon ba kayong/0 ; almond milk?/1
+= 1442 Sorry, PayPay doesn't work here.
+tl: Pasensya na,/0 ; ang PayPay/1 ; ay hindi gumagana dito./2
+= 1443 Card, then.
+tl: Sige,/0 ; card na lang./1

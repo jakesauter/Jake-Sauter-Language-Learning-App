@@ -1,0 +1,14 @@
+= 1427 I really hope to see you guys soon.
+it: Spero tanto/0 ; di vedervi/2 ; presto./1
+= 1428 I'd really like you to stay in Hong Kong.
+it: Vorrei tanto/0 ; che voi/1 ; restaste a Hong Kong./2
+= 1429 Seeing the two of you with the same smile makes me so happy.
+it: Vedervi/0 ; tutti e due/1 ; con lo stesso sorriso/2 ; mi rende felicissima./3
+= 1430 About the same height.
+it: Più o meno/0 ; la stessa altezza./1
+= 1431 Jacob's a bit taller, though.
+it: Però Jacob/0 ; è un po' più alto./1
+= 1432 Andrew, you're too skinny.
+it: Andrew,/0 ; sei/1 ; troppo magro./2
+= 1433 You'd look better with a bit more muscle.
+it: Con un po' più di muscoli/0 ; staresti meglio./1

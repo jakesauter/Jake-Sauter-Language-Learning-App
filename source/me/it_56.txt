@@ -1,0 +1,20 @@
+= 1434 What should I get?
+it: Cosa prendo?/0
+= 1435 Are you Japanese?
+it: Sei/0 ; giapponese?/1
+= 1436 Any recommendations?
+it: Qualche consiglio?/0
+= 1437 You might love the pistachio.
+it: Quello al pistacchio/0 ; potrebbe essere/1 ; buonissimo./2
+= 1438 The biggest one costs a bit more.
+it: Il più grande/0 ; costa/1 ; un po' di più./2
+= 1439 Is that okay?
+it: Va bene?/0
+= 1440 Do you want to customize it?
+it: Vuoi/0 ; cambiare qualcosa?/1
+= 1441 Do you have almond milk?
+it: Avete/0 ; latte di mandorla?/1
+= 1442 Sorry, PayPay doesn't work here.
+it: Scusa,/0 ; PayPay/1 ; qui non funziona./2
+= 1443 Card, then.
+it: Allora/0 ; con la carta./1

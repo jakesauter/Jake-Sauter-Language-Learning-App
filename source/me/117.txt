@@ -1,0 +1,63 @@
+= 1427 I really hope to see you guys soon.
+pt: Espero muito/0 ; ver vocês/2 ; em breve./1
+fa: خیلی امیدوارم زود ببینمتون.{kheyli omidvāram zud bebinametun.}/0,1,2
+fw: خیلی امیدوارم زود ببینمتون. || kheyli omidvāram zud bebinametun.
+la: كتير بتمنّى شوفكن قريبًا.{ktīr bitmanna shūfkon ʾarīban.}/0,1,2
+eg: نفسي أشوفكم قريب. || nifsi ashūfkum ʾurayyib.
+ms: أتمنّى أن أراكم قريبًا. || atamannā an arākum qarīban.
+he: אני ממש מקווה לראות אתכם בקרוב.{ani mamash mekava lirot etchem bekarov.}/0,1,2
+tr: Sizi/2 ; yakında/1 ; görmeyi çok umuyorum./0,2
+= 1428 I'd really like you to stay in Hong Kong.
+pt: Eu queria muito/0 ; que vocês/1 ; ficassem em Hong Kong./2
+fa: خیلی دلم می‌خواد تو هنگ‌کنگ بمونید.{kheyli delam mikhād tu hong-kong bemunid.}/0,1,2
+fw: خیلی دلم می‌خواد تو هنگ‌کنگ بمونید. || kheyli delam mikhād tu hong-kong bemunid.
+la: كتير بحبّ تضلّو بهونغ كونغ.{ktīr bḥebb tḍallu b-hong kong.}/0,1,2
+eg: نفسي تفضلوا في هونج كونج. || nifsi tifḍalu fi hong kong.
+ms: أتمنّى لو بقيتم في هونغ كونغ. || atamannā law baqītum fī hūng kūng.
+he: הייתי ממש רוצה שתישארו בהונג קונג.{hayiti mamash rotsa she-tisha'aru be-hong kong.}/0,1,2
+tr: Hong Kong'ta/2 ; kalmanızı/1 ; çok isterdim./0
+= 1429 Seeing the two of you with the same smile makes me so happy.
+pt: Ver/0 ; vocês dois/1 ; com o mesmo sorriso/2 ; me deixa muito feliz./3
+fa: دیدن شما دو تا با یه لبخند، خیلی خوشحالم می‌کنه.{didan-e shomā do tā bā ye labkhand, kheyli khoshhālam mikone.}/0,1,2,3
+fw: دیدن شما دو تا با یه لبخند، خیلی خوشحالم می‌کنه. || didan-e shomā do tā bā ye labkhand, kheyli khoshhālam mikone.
+la: لمّا بشوفكن انتو التنين بنفس الضحكة، بنبسط كتير.{lamma bshūfkon intu t-tnēn b-nafs iḍ-ḍiḥke, bimbsiṭ ktīr.}/0,1,2,3
+eg: لمّا بشوفكم انتو الاتنين بنفس الضحكة، بفرح أوي. || lamma bashufkum intu l-itnēn bi-nafs iḍ-ḍiḥka, bafraḥ awi.
+ms: رؤيتكما بالابتسامة نفسها تسعدني كثيرًا. || ruʾyatukumā bil-ibtisāmati nafsihā tusʿidunī kathīran.
+he: לראות את שניכם עם אותו חיוך משמח אותי מאוד.{lirot et shneichem im oto chiyuch mesame'ach oti me'od.}/0,1,2,3
+tr: İkinizi/1 ; aynı gülümsemeyle/2 ; görmek/0 ; beni çok mutlu ediyor./3
+= 1430 About the same height.
+pt: Quase/0 ; da mesma altura./1
+fa: تقریباً هم‌قد.{taqriban ham-qad.}/0,1
+fw: تقریباً هم‌قد. || taqriban ham-qad.
+la: تقريبًا نفس الطول.{taʾrīban nafs iṭ-ṭūl.}/0,1
+eg: تقريبًا نفس الطول. || taʾrīban nafs iṭ-ṭūl.
+ms: تقريبًا بالطول نفسه. || taqrīban biṭ-ṭūli nafsih.
+he: בערך באותו גובה.{be-erech be-oto gova.}/0,1
+tr: Aşağı yukarı/0 ; aynı boyda./1
+= 1431 Jacob's a bit taller, though.
+pt: Mas o Jacob/0 ; é um pouco mais alto./1
+fa: ولی جیکوب یه کم بلندتره.{vali jeykob ye kam bolandtare.}/0,1
+fw: ولی جیکوب یه کم بلندتره. || vali jeykob ye kam bolandtare.
+la: بس جيكوب أطول شوي.{bass jēkob aṭwal shway.}/0,1
+eg: بس جيكوب أطول شوية. || bass jēkob aṭwal shwayya.
+ms: لكن جيكوب أطول قليلًا. || lākin jaykūb aṭwalu qalīlan.
+he: אבל ג'ייקוב קצת יותר גבוה.{aval jeikob ktsat yoter gavoha.}/0,1
+tr: Ama Jacob/0 ; biraz daha uzun./1
+= 1432 Andrew, you're too skinny.
+pt: Andrew,/0 ; você está/1 ; magro demais./2
+fa: اندرو، خیلی لاغری.{andru, kheyli lāghari.}/0,1,2
+fw: اندرو، خیلی لاغری. || andru, kheyli lāghari.
+la: أندرو، إنت كتير ضعيف.{andrū, inte ktīr ḍʿīf.}/0,1,2
+eg: أندرو، إنت رفيع أوي. || andrū, inta rufayyaʿ awi.
+ms: أندرو، أنت نحيف جدًّا. || andrū, anta naḥīfun jiddan.
+he: אנדרו, אתה רזה מדי.{andru, ata raze midai.}/0,1,2
+tr: Andrew,/0 ; sen/1 ; çok zayıfsın./2
+= 1433 You'd look better with a bit more muscle.
+pt: Com um pouco mais de músculo/0 ; você ficaria mais bonito./1
+fa: یه کم عضله داشته باشی خوش‌تیپ‌تر می‌شی.{ye kam azole dāshte bāshi khoshtiptar mishi.}/0,1
+fw: یه کم عضله داشته باشی خوش‌تیپ‌تر می‌شی. || ye kam azole dāshte bāshi khoshtiptar mishi.
+la: إذا بتصير مضلّع شوي بتطلع أحلى.{iza btṣīr mʿaḍḍal shway btiṭlaʿ aḥla.}/0,1
+eg: لو تعمل عضلات شوية هتبقى أحلى. || law tiʿmil ʿaḍalāt shwayya hatibʾa aḥla.
+ms: لو اكتسبت بعض العضلات لبدوت أجمل. || law iktasabta baʿḍa l-ʿaḍalāti la-badawta ajmal.
+he: עם קצת יותר שרירים היית נראה יותר טוב.{im ktsat yoter shririm hayita nir'e yoter tov.}/0,1
+tr: Biraz kas yapsan/0 ; daha iyi görünürsün./1

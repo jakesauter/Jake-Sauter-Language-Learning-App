@@ -1,0 +1,30 @@
+= 1434 What should I get?
+vi: Gọi món gì đây?/0
+ja: どれにしようかなぁ。{dore ni shiyō ka nā}/0
+= 1435 Are you Japanese?
+vi: Bạn là/0 ; người Nhật à?/1
+ja: 日本の方{nihon no kata}/1 ; ですか？{desu ka}/0
+= 1436 Any recommendations?
+vi: Có món nào gợi ý không?/0
+ja: おすすめは？{osusume wa}/0
+= 1437 You might love the pistachio.
+vi: Vị hạt dẻ cười/0 ; chắc là/1 ; ngon lắm./2
+ja: ピスタチオとか{pisutachio toka}/0 ; すごい美味しい{sugoi oishii}/2 ; かも。{kamo}/1
+= 1438 The biggest one costs a bit more.
+vi: Cỡ lớn nhất/0 ; thì/1 ; đắt hơn một chút./2
+ja: 一番大きいのだと{ichiban ōkii no da to}/0 ; ちょっと{chotto}/2 ; 高くなっちゃう。{takaku nacchau}/1
+= 1439 Is that okay?
+vi: Được không?/0
+ja: 大丈夫かな？{daijōbu ka na}/0
+= 1440 Do you want to customize it?
+vi: Bạn muốn/0 ; đổi gì không?/1
+ja: 何か{nanika}/1 ; 変えちゃう？{kaechau}/0,1
+= 1441 Do you have almond milk?
+vi: Có/0 ; sữa hạnh nhân không?/1
+ja: アーモンドミルクとか{āmondo miruku toka}/1 ; ありますか？{arimasu ka}/0
+= 1442 Sorry, PayPay doesn't work here.
+vi: Xin lỗi,/0 ; PayPay/1 ; không dùng được ở đây./2
+ja: ごめんなさい、{gomen nasai}/0 ; PayPayは{peipei wa}/1 ; 使えないんです。{tsukaenai n desu}/2
+= 1443 Card, then.
+vi: Vậy thì/0 ; trả bằng thẻ./1
+ja: じゃあ{jā}/0 ; カードで。{kādo de}/1

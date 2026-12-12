@@ -1,0 +1,90 @@
+= 1434 What should I get?
+pt: O que eu peço?/0
+fa: چی سفارش بدم؟{chi sefāresh bedam?}/0
+fw: چی سفارش بدم؟ || chi sefāresh bedam?
+la: شو بطلب؟{shu boṭlob?}/0
+eg: أطلب إيه؟ || aṭlub ēh?
+ms: ماذا أطلب؟ || mādhā aṭlub?
+he: מה להזמין?{ma lehazmin?}/0
+tr: Ne alsam?/0
+= 1435 Are you Japanese?
+pt: Você é/0 ; japonês?/1
+fa: ژاپنی هستی؟{zhāponi hasti?}/0,1
+fw: ژاپنی هستی؟ || zhāponi hasti?
+la: إنت ياباني؟{inte yābāni?}/0,1
+eg: إنت ياباني؟ || inta yabāni?
+ms: هل أنت ياباني؟ || hal anta yābānī?
+he: אתה יפני?{ata yapani?}/0,1
+tr: Japon/1 ; musun?/0
+= 1436 Any recommendations?
+pt: Alguma recomendação?/0
+fa: پیشنهادی داری؟{pishnahādi dāri?}/0
+fw: پیشنهادی داری؟ || pishnahādi dāri?
+la: عندك شي اقتراح؟{ʿandak shi ʾtirāḥ?}/0
+eg: عندك اقتراح؟ || ʿandak iʾtirāḥ?
+ms: هل لديك توصية؟ || hal ladayka tawṣiya?
+he: יש לך המלצה?{yesh lecha hamlatsa?}/0
+tr: Önerin var mı?/0
+= 1437 You might love the pistachio.
+pt: O de pistache/0 ; talvez seja/1 ; muito bom./2
+fa: پسته‌ای شاید خیلی خوشمزه باشه.{peste-i shāyad kheyli khoshmaze bāshe.}/0,1,2
+fw: پسته‌ای شاید خیلی خوشمزه باشه. || peste-i shāyad kheyli khoshmaze bāshe.
+la: يمكن الفستق يكون كتير طيّب.{yimkin il-fistuʾ ykūn ktīr ṭayyeb.}/0,1,2
+eg: يمكن الفستق يطلع حلو أوي. || yimkin il-fuzdoʾ yiṭlaʿ ḥilw awi.
+ms: ربّما يعجبك الفستق كثيرًا. || rubbamā yuʿjibuka l-fustuqu kathīran.
+he: אולי פיסטוק יהיה ממש טעים.{ulai fistuk yihye mamash ta'im.}/0,1,2
+tr: Fıstıklı olan/0 ; çok lezzetli/2 ; olabilir./1
+= 1438 The biggest one costs a bit more.
+pt: O maior/0 ; custa/1 ; um pouco mais./2
+fa: بزرگ‌ترینش یه کم گرون‌تره.{bozorgtarinesh ye kam gerun-tare.}/0,1,2
+fw: بزرگ‌ترینش یه کم گرون‌تره. || bozorgtarinesh ye kam gerun-tare.
+la: الأكبر بيكلّف شوي أكتر.{il-akbar bikallef shway aktar.}/0,1,2
+eg: الأكبر بيتكلّف شوية زيادة. || il-akbar biyitkallif shwayya ziyāda.
+ms: الأكبر يكلّف أكثر قليلًا. || al-akbaru yukallifu akthara qalīlan.
+he: הגדול ביותר עולה קצת יותר.{ha-gadol beyoter ole ktsat yoter.}/0,1,2
+tr: En büyüğü/0 ; biraz daha/2 ; pahalı./1
+= 1439 Is that okay?
+pt: Tudo bem?/0
+fa: اشکالی نداره؟{eshkāli nadāre?}/0
+fw: اشکالی نداره؟ || eshkāli nadāre?
+la: ماشي؟{māshi?}/0
+eg: ماشي؟ || māshi?
+ms: هل هذا مناسب؟ || hal hādhā munāsib?
+he: זה בסדר?{ze beseder?}/0
+tr: Sorun olur mu?/0
+= 1440 Do you want to customize it?
+pt: Você quer/0 ; mudar alguma coisa?/1
+fa: می‌خوای چیزی رو عوض کنی؟{mikhāy chizi ro avaz koni?}/0,1
+fw: می‌خوای چیزی رو عوض کنی؟ || mikhāy chizi ro avaz koni?
+la: بدّك تغيّر شي؟{baddak tghayyer shi?}/0,1
+eg: عايز تغيّر حاجة؟ || ʿāyez tighayyar ḥāga?
+ms: هل تريد أن تغيّر شيئًا؟ || hal turīdu an tughayyira shayʾan?
+he: רוצה לשנות משהו?{rotse leshanot mashehu?}/0,1
+tr: Bir şey/1 ; değiştirmek ister misin?/0,1
+= 1441 Do you have almond milk?
+pt: Vocês têm/0 ; leite de amêndoa?/1
+fa: شیر بادوم دارید؟{shir-e bādum dārid?}/0,1
+fw: شیر بادوم دارید؟ || shir-e bādum dārid?
+la: عندكن حليب لوز؟{ʿandkon ḥalīb lōz?}/0,1
+eg: عندكم لبن لوز؟ || ʿandukum laban lōz?
+ms: هل لديكم حليب اللوز؟ || hal ladaykum ḥalību l-lawz?
+he: יש לכם חלב שקדים?{yesh lachem chalav shkedim?}/0,1
+tr: Badem sütünüz/1 ; var mı?/0
+= 1442 Sorry, PayPay doesn't work here.
+pt: Desculpa,/0 ; o PayPay/1 ; não funciona aqui./2
+fa: ببخشید، پی‌پی اینجا کار نمی‌کنه.{bebakhshid, peypey injā kār nemikone.}/0,1,2
+fw: ببخشید، پی‌پی اینجا کار نمی‌کنه. || bebakhshid, peypey injā kār nemikone.
+la: آسف، PayPay ما بيمشي هون.{āsef, peypey mā bimshi hōn.}/0,1,2
+eg: آسف، PayPay مش شغّال هنا. || āsif, peypey mish shaghghāl hina.
+ms: آسف، PayPay لا يعمل هنا. || āsif, peypey lā yaʿmalu hunā.
+he: סליחה, PayPay לא עובד פה.{slicha, peipei lo oved po.}/0,1,2
+tr: Kusura bakma,/0 ; PayPay/1 ; burada çalışmıyor./2
+= 1443 Card, then.
+pt: Então/0 ; no cartão./1
+fa: پس با کارت.{pas bā kārt.}/0,1
+fw: پس با کارت. || pas bā kārt.
+la: طيب بالكرت.{ṭayyeb bil-kart.}/0,1
+eg: طب بالكارت. || ṭab bil-kart.
+ms: إذن بالبطاقة. || idhan bil-biṭāqa.
+he: אז בכרטיס.{az be-kartis.}/0,1
+tr: O zaman/0 ; kartla./1

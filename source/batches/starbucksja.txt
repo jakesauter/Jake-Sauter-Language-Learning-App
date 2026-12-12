@@ -1,0 +1,109 @@
+@ Japanese at Starbucks | What should I get?
+g: what should I get
+y: 揀邊樣好呢?/gaan2 bin1 joeng6 hou2 ne1/0
+m: 选哪个好呢?/xuǎn nǎ ge hǎo ne/0
+t: 拣哪个好呢?/gan55 nai215 gɔi33 hɔu55 ni55/0?
+s: ¿Qué pido?/0
+f: Qu'est-ce que je prends ?/0
+d: Was nehme ich?/0
+n: From a reel at a Starbucks in Australia: the customer and the barista both turn out to speak Japanese. どれにしようかなぁ dore ni shiyō ka nā "which one shall I go with...".
+nt: 哪个 nai215 gɔi33 "which one" and 好 hɔu55 are in Stephen Li's dictionary; 拣 and 呢 are not confirmed.
+
+@ Japanese at Starbucks | Are you Japanese?
+g: you / are Japanese
+y: 你係/nei5 hai6/0 ; 日本人?/jat6 bun2 jan4/1
+m: 你是/nǐ shì/0 ; 日本人?/rì běn rén/1
+t: 你系/ni33 hai32/0 ; 日本人?/ŋip32 bɔn55 ŋin22/1
+s: ¿Eres/0 ; japonés?/1
+f: Tu es/0 ; japonais ?/1
+d: Bist du/0 ; Japaner?/1
+n: The barista blurts out 日本の方!? nihon no kata, a polite "someone from Japan?".
+nt: 系 hai32 and 日本 ŋip32 bɔn55 "Japan" are in Stephen Li's dictionary.
+
+@ Japanese at Starbucks | Any recommendations?
+g: any recommendations
+y: 有冇推介?/jau5 mou5 teoi1 gaai3/0
+m: 有什么推荐?/yǒu shén me tuī jiàn/0
+t: 有冇推荐?/yiu33 mɔu33 hui33 dzin33/0?
+s: ¿Alguna recomendación?/0
+f: Tu as une recommandation ?/0
+d: Hast du eine Empfehlung?/0
+n: Japanese おすすめ? osusume "recommendation?". Cantonese says 推介, Mandarin 推荐.
+nt: 有 yiu33 and 冇 mɔu33 are in Stephen Li's dictionary; 推荐 is not.
+
+@ Japanese at Starbucks | You might love the pistachio.
+g: the pistachio / might be / really good
+y: 開心果/hoi1 sam1 gwo2/0 ; 可能/ho2 nang4/1 ; 好好飲。/hou2 hou2 jam2/2
+m: 开心果的/kāi xīn guǒ de/0 ; 可能/kě néng/1 ; 很好喝。/hěn hǎo hē/2
+t: 开心果/hɔi33 ɬim33 gɔ55/0? ; 可能/hɔ55 naŋ22/1? ; 好好饮。/hɔu55 hɔu55 ŋim55/2?
+s: El de pistacho/0 ; puede que esté/1 ; buenísimo./2
+f: Celui à la pistache/0 ; est peut-être/1 ; super bon./2
+d: Pistazie/0 ; ist vielleicht/1 ; richtig lecker./2
+n: Chinese 开心果 "happy fruit" = pistachio: the shell splits open like a smile.
+nt: 开心 hɔi33 ɬim33 "happy" is in Stephen Li's dictionary; 开心果, 可能 and 饮 are not confirmed.
+
+@ Japanese at Starbucks | The biggest one costs a bit more.
+g: the biggest one / costs / a bit more
+y: 最大嗰杯/zeoi3 daai6 go2 bui1/0 ; 要/jiu3/1 ; 貴少少。/gwai3 siu2 siu2/2
+m: 最大的那杯/zuì dà de nà bēi/0 ; 会/huì/1 ; 贵一点。/guì yì diǎn/2
+t: 最大咛杯/dui33 ai32 nein21 bui33/0? ; 会/vɔi21/1 ; 贵滴。/gi33 nit55/2
+s: El más grande/0 ; cuesta/1 ; un poco más./2
+f: Le plus grand/0 ; coûte/1 ; un peu plus./2
+d: Der größte/0 ; kostet/1 ; etwas mehr./2
+n: Japanese 一番大きいのだと…ちょっとコストがかかっちゃう ichiban ōkii no da to… "if it's the biggest one, it costs a bit".
+nt: 大 ai32 "big", 贵 gi33 "expensive", 滴 nit55 and 会 vɔi21 are in Stephen Li's dictionary; 最大咛杯 is not confirmed.
+
+@ Japanese at Starbucks | Is that okay?
+g: is that okay
+y: 得唔得?/dak1 m4 dak1/0
+m: 可以吗?/kě yǐ ma/0
+t: 得唔得?/ak33 m22 ak33/0?
+s: ¿Está bien?/0
+f: Ça te va ?/0
+d: Ist das okay?/0
+n: Japanese 大丈夫かな? daijōbu ka na "is that alright?".
+nt: 唔 m22 is in Stephen Li's dictionary; 得唔得 is not confirmed.
+
+@ Japanese at Starbucks | Do you want to customize it?
+g: do you want / to change anything
+y: 你想唔想/nei5 soeng2 m4 soeng2/0 ; 改啲嘢?/goi2 di1 je5/1
+m: 你想不想/nǐ xiǎng bu xiǎng/0 ; 改一下?/gǎi yí xià/1
+t: 你想唔想/ni33 ɬiaŋ55 m22 ɬiaŋ55/0? ; 改下?/gɔi55 ha21/1
+s: ¿Quieres/0 ; cambiar algo?/1
+f: Tu veux/0 ; changer quelque chose ?/1
+d: Willst du/0 ; etwas ändern?/1
+n: Japanese 変えちゃう? kaechau "gonna change it?", casual.
+nt: 改 gɔi55 "to change" is in Stephen Li's dictionary; 想唔想 is not confirmed.
+
+@ Japanese at Starbucks | Do you have almond milk?
+g: do you have / almond milk
+y: 有冇/jau5 mou5/0 ; 杏仁奶?/hang6 jan4 naai5/1
+m: 有没有/yǒu méi yǒu/0 ; 杏仁奶?/xìng rén nǎi/1
+t: 有冇/yiu33 mɔu33/0 ; 杏仁奶?/hɛn32 yin22 nai33/1?
+s: ¿Tienen/0 ; leche de almendra?/1
+f: Vous avez/0 ; du lait d'amande ?/1
+d: Habt ihr/0 ; Mandelmilch?/1
+n: Japanese アーモンドとかあるんですか? āmondo toka aru n desu ka.
+nt: 有 yiu33 and 冇 mɔu33 are in Stephen Li's dictionary; 杏仁奶 is not.
+
+@ Japanese at Starbucks | Sorry, PayPay doesn't work here.
+g: sorry / PayPay / doesn't work
+y: 唔好意思,/m4 hou2 ji3 si1/0 ; PayPay/PayPay/1 ; 用唔到。/jung6 m4 dou2/2
+m: 不好意思,/bù hǎo yì si/0 ; PayPay/PayPay/1 ; 用不了。/yòng bu liǎo/2
+t: 对唔住,/ui33 m22 dzi32/0 ; PayPay/PayPay/1 ; 用唔到。/yəŋ32 m22 ɔu55/2?
+s: Lo siento,/0 ; PayPay/1 ; no funciona aquí./2
+f: Désolé,/0 ; PayPay/1 ; ne marche pas ici./2
+d: Sorry,/0 ; PayPay/1 ; geht hier nicht./2
+n: The joke: PayPay is a Japanese phone-payment app, so of course it doesn't work in Australia.
+nt: 对唔住 ui33 m22 dzi32 "sorry" and 用 yəŋ32 are in Stephen Li's dictionary; 用唔到 is not confirmed.
+
+@ Japanese at Starbucks | Card, then.
+g: then / by card
+y: 噉/gam2/0 ; 碌卡啦。/luk1 kaat1 laa1/1
+m: 那/nà/0 ; 刷卡吧。/shuā kǎ ba/1
+t: 该/kɔi21/0? ; 用卡啦。/yəŋ32 ka55 la55/1
+s: Entonces/0 ; con tarjeta./1
+f: Alors/0 ; par carte./1
+d: Dann/0 ; mit Karte./1
+n: Cantonese 碌卡 luk1 kaat1 "roll the card", Mandarin 刷卡 "swipe the card". Japanese カードで kādo de.
+nt: 用 yəŋ32 and 卡 ka55 "card" are in Stephen Li's dictionary.

@@ -1,0 +1,21 @@
+= 1427 I really hope to see you guys soon.
+vi: Mẹ rất mong/0 ; sớm/1 ; gặp hai con./2
+ja: 早く{hayaku}/1 ; 会えるのを{aeru no o}/2 ; 楽しみにしてるよ。{tanoshimi ni shiteru yo}/0
+= 1428 I'd really like you to stay in Hong Kong.
+vi: Mẹ rất muốn/0 ; các con/1 ; ở lại Hồng Kông./2
+ja: 香港に{honkon ni}/2 ; いてほしいなあ。{ite hoshii nā}/0,1
+= 1429 Seeing the two of you with the same smile makes me so happy.
+vi: Thấy/0 ; hai con/1 ; cười giống nhau,/2 ; mẹ vui lắm./3
+ja: 二人の{futari no}/1 ; 同じ笑顔を{onaji egao o}/2 ; 見て{mite}/0 ; とても嬉しい。{totemo ureshii}/3
+= 1430 About the same height.
+vi: Gần như/0 ; cao bằng nhau./1
+ja: だいたい{daitai}/0 ; 同じ背の高さ。{onaji se no takasa}/1
+= 1431 Jacob's a bit taller, though.
+vi: Nhưng Jacob/0 ; cao hơn một chút./1
+ja: でもJacobの方が{demo jeikobu no hō ga}/0 ; ちょっと高いね。{chotto takai ne}/1
+= 1432 Andrew, you're too skinny.
+vi: Andrew,/0 ; con/1 ; gầy quá./2
+ja: Andrew、{andoryū}/0 ; 痩せすぎだよ。{yasesugi da yo}/1,2
+= 1433 You'd look better with a bit more muscle.
+vi: Có thêm chút cơ bắp/0 ; thì sẽ đẹp hơn./1
+ja: もう少し筋肉つけたら{mō sukoshi kinniku tsuketara}/0 ; かっこよくなるよ。{kakkoyoku naru yo}/1

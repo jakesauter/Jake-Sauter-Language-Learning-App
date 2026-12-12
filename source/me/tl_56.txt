@@ -1,0 +1,14 @@
+= 1427 I really hope to see you guys soon.
+tl: Sana/0 ; makita ko kayo/2 ; agad./1
+= 1428 I'd really like you to stay in Hong Kong.
+tl: Gusto ko sana/0 ; na kayo ay/1 ; manatili sa Hong Kong./2
+= 1429 Seeing the two of you with the same smile makes me so happy.
+tl: Ang makita/0 ; kayong dalawa/1 ; na pareho ang ngiti/2 ; ay napakasaya ko./3
+= 1430 About the same height.
+tl: Halos/0 ; magkasingtangkad./1
+= 1431 Jacob's a bit taller, though.
+tl: Pero si Jacob/0 ; ay medyo mas matangkad./1
+= 1432 Andrew, you're too skinny.
+tl: Andrew,/0 ; ikaw ay/1 ; masyadong payat./2
+= 1433 You'd look better with a bit more muscle.
+tl: Kung medyo mas maskulado ka,/0 ; mas guwapo ka./1

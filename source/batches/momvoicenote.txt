@@ -1,0 +1,76 @@
+@ Mom's Voice Note | I really hope to see you guys soon.
+g: I really hope / soon / to see you guys
+y: 我好希望/ngo5 hou2 hei1 mong6/0 ; 快啲/faai3 di1/1 ; 見到你哋/gin3 dou2 nei5 dei6/2
+m: 我很希望/wǒ hěn xī wàng/0 ; 快点/kuài diǎn/1 ; 见到你们/jiàn dào nǐ men/2
+t: 我好希望/ŋɔi33 hɔu55 hi33 mɔŋ32/0? ; 快滴/fai33 nit55/1 ; 见到偌/gein33 au33 niak21/2
+s: Ojalá/0 ; verlos/2 ; pronto./1
+f: J'espère vraiment/0 ; vous voir/2 ; bientôt./1
+d: Ich hoffe sehr,/0 ; euch/2 ; bald/1 ; zu sehen./2
+n: From a reel: a producer who left Hong Kong 12 years ago plays his mom's WhatsApp voice note about a photo of him and his brother.
+nt: 快 fai33, 滴 nit55 "a little", 见 gein33 and 偌 niak21 "you (plural)" are in Stephen Li's dictionary; 希望 is not.
+
+@ Mom's Voice Note | I'd really like you to stay in Hong Kong.
+g: I'd really like / you / to stay in Hong Kong
+y: 我都幾想/ngo5 dou1 gei2 soeng2/0 ; 你哋/nei5 dei6/1 ; 留喺香港。/lau4 hai2 hoeng1 gong2/2
+m: 我真想/wǒ zhēn xiǎng/0 ; 你们/nǐ men/1 ; 留在香港。/liú zài xiāng gǎng/2
+t: 我都几想/ŋɔi33 u33 gi55 ɬiaŋ55/0? ; 偌/niak21/1 ; 留在香港。/liu22 dɔi32 hiaŋ33 kɔŋ55/2
+s: Me gustaría mucho/0 ; que ustedes/1 ; se quedaran en Hong Kong./2
+f: J'aimerais tant/0 ; que vous/1 ; restiez à Hong Kong./2
+d: Ich wünschte,/0 ; ihr/1 ; würdet in Hongkong bleiben./2
+n: Cantonese 幾想 "quite want" is a gentle, heartfelt "I'd really like".
+nt: 留 liu22 "to stay" and 香港 hiaŋ33 kɔŋ55 are in Stephen Li's dictionary; 几想 and 在 dɔi32 are not confirmed.
+
+@ Mom's Voice Note | Seeing the two of you with the same smile makes me so happy.
+g: seeing / the two of you / with the same smile / makes me so happy
+y: 我睇到/ngo5 tai2 dou2/0 ; 你兩個/nei5 loeng5 go3/1 ; 笑容一樣,/siu3 jung4 jat1 joeng6/2 ; 好開心。/hou2 hoi1 sam1/3
+m: 我看到/wǒ kàn dào/0 ; 你们两个/nǐ men liǎng ge/1 ; 笑容一样,/xiào róng yí yàng/2 ; 好开心。/hǎo kāi xīn/3
+t: 我睇到/ŋɔi33 hai55 au33/0? ; 偌两个/niak21 liaŋ55 gɔi33/1 ; 笑容一样,/ɬiau33 yəŋ22 yit55 yaŋ32/2? ; 好开心。/hɔu55 hɔi33 ɬim33/3
+s: Verlos/0 ; a los dos/1 ; con la misma sonrisa/2 ; me hace muy feliz./3
+f: Vous voir/0 ; tous les deux/1 ; avec le même sourire,/2 ; ça me rend si heureuse./3
+d: Euch/1 ; beide/1 ; mit demselben Lächeln/2 ; zu sehen,/0 ; macht mich so glücklich./3
+n: Chinese simply lists it: "I see your two, smiles same, very happy".
+nt: 一样 yit55 yaŋ32 "same" and 开心 hɔi33 ɬim33 "happy" are in Stephen Li's dictionary; 睇 and 笑容 are not confirmed.
+
+@ Mom's Voice Note | About the same height.
+g: about / the same height
+y: 差唔多/caa1 m4 do1/0 ; 高。/gou1/1
+m: 差不多/chà bu duō/0 ; 高。/gāo/1
+t: 差唔多/tsaŋ33 m22 ɔ335/0 ; 高。/gɔu33/1
+s: Casi/0 ; igual de altos./1
+f: À peu près/0 ; la même taille./1
+d: Ungefähr/0 ; gleich groß./1
+n: 差唔多高 "differ-not-much tall" = about the same height.
+nt: 差唔多 tsaŋ33 m22 ɔ335 and 高 gɔu33 "tall" are in Stephen Li's dictionary.
+
+@ Mom's Voice Note | Jacob's a bit taller, though.
+g: Jacob / is a bit taller
+y: 都係/dou1 hai6/- ; Jacob/Jacob/0 ; 高少少。/gou1 siu2 siu2/1
+m: 还是/hái shi/- ; Jacob/Jacob/0 ; 高一点。/gāo yì diǎn/1
+t: 都系/u33 hai32/- ; Jacob/Jacob/0 ; 高滴。/gɔu33 nit55/1
+s: Aunque Jacob/0 ; es un poco más alto./1
+f: Mais Jacob/0 ; est un peu plus grand./1
+d: Aber Jacob/0 ; ist ein bisschen größer./1
+n: Cantonese puts "a little" after the adjective: 高少少 "tall a-little" = a bit taller.
+nt: 高 gɔu33 and 滴 nit55 "a little bit" are in Stephen Li's dictionary.
+
+@ Mom's Voice Note | Andrew, you're too skinny.
+g: Andrew / you're / too skinny
+y: Andrew,/Andrew/0 ; 你/nei5/1 ; 太瘦喇。/taai3 sau3 laa3/2
+m: Andrew,/Andrew/0 ; 你/nǐ/1 ; 太瘦了。/tài shòu le/2
+t: Andrew,/Andrew/0 ; 你/ni33/1 ; 太瘦啦。/hai33 səu33 la55/2?
+s: Andrew,/0 ; estás/1 ; demasiado flaco./2
+f: Andrew,/0 ; tu es/1 ; trop maigre./2
+d: Andrew,/0 ; du bist/1 ; zu dünn./2
+n: In the voice note she uses his Chinese name; a classic mom comment.
+nt: 瘦 səu33 "skinny" is in Stephen Li's dictionary; 太 hai33 is not confirmed.
+
+@ Mom's Voice Note | You'd look better with a bit more muscle.
+g: a bit more muscle / and you'd look better
+y: 大隻少少/daai6 zek3 siu2 siu2/0 ; 就好睇啲。/zau6 hou2 tai2 di1/1
+m: 壮一点/zhuàng yì diǎn/0 ; 就好看了。/jiù hǎo kàn le/1
+t: 大只滴/ai32 dziak33 nit55/0 ; 就好睇啦。/diu32 hɔu55 hai55 la55/1
+s: Con un poco más de músculo/0 ; te verías mejor./1
+f: Avec un peu plus de muscles,/0 ; tu serais plus beau./1
+d: Mit etwas mehr Muskeln/0 ; sähst du besser aus./1
+n: Cantonese 大隻 "big-bodied" = muscular. He laughs at this one.
+nt: 大只 ai32 dziak33 "strong, physical", 就 diu32 and 好睇 hɔu55 hai55 "good-looking" are in Stephen Li's dictionary.
