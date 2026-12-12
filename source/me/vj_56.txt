@@ -1,0 +1,30 @@
+= 1417 What's that one?
+vi: Cái đó/0 ; là gì vậy?/1
+ja: あれは{are wa}/0 ; 何？{nani}/1
+= 1418 Sugar cane?
+vi: Mía hả?/0
+ja: サトウキビ？{satōkibi}/0
+= 1419 It's okay, I'll buy one.
+vi: Không sao,/0 ; tôi mua/1 ; một cái./2
+ja: いいよ、{ii yo}/0 ; 一つ{hitotsu}/2 ; 買います。{kaimasu}/1
+= 1420 How much for one?
+vi: Một cái/0 ; bao nhiêu?/1
+ja: 一つ{hitotsu}/0 ; いくら？{ikura}/1
+= 1421 This one?
+vi: Cái này hả?/0
+ja: これ？{kore}/0
+= 1422 Wow, so cheap!
+vi: Trời,/0 ; rẻ quá!/1
+ja: わあ、{wā}/0 ; 安い！{yasui}/1
+= 1423 Thank you.
+vi: Cảm ơn./0
+ja: ありがとう。{arigatō}/0
+= 1424 Let's try it out.
+vi: Mình/0 ; thử xem nào./1
+ja: 食べて{tabete}/1 ; みよう。{miyō}/0,1
+= 1425 Delicious!
+vi: Ngon quá!/0
+ja: おいしい！{oishii}/0
+= 1426 But I have no idea what it is, I forgot.
+vi: Nhưng/0 ; tôi không biết/1 ; nó là gì,/2 ; tôi quên rồi./3
+ja: でも{demo}/0 ; 何か{nani ka}/2 ; わからない、{wakaranai}/1 ; 忘れちゃった。{wasurechatta}/3

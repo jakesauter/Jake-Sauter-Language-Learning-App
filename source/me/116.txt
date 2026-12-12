@@ -1,0 +1,90 @@
+= 1417 What's that one?
+pt: E aquilo,/0 ; o que é?/1
+fa: اون چیه؟{un chiye?}/0,1
+fw: اون چیه؟ || un chiye?
+la: شو هيدا؟{shu hayda?}/0,1
+eg: إيه ده؟ || ēh da?
+ms: ما ذلك؟ || mā dhālik?
+he: מה זה?{ma ze?}/0,1
+tr: O/0 ; ne?/1
+= 1418 Sugar cane?
+pt: Cana-de-açúcar?/0
+fa: نیشکر؟{neyshekar?}/0
+fw: نیشکر؟ || neyshekar?
+la: قصب سكّر؟{ʾaṣab sukkar?}/0
+eg: قصب؟ || ʾaṣab?
+ms: قصب السكّر؟ || qaṣabu s-sukkar?
+he: קני סוכר?{knei sukar?}/0
+tr: Şeker kamışı mı?/0
+= 1419 It's okay, I'll buy one.
+pt: Tudo bem,/0 ; eu compro/1 ; um./2
+fa: اشکال نداره، یکی می‌خرم.{eshkāl nadāre, yeki mikharam.}/0,1,2
+fw: اشکال نداره، یکی می‌خرم. || eshkāl nadāre, yeki mikharam.
+la: ما في مشكلة، باخد وحدة.{mā fī mushkle, bākhod waḥde.}/0,1,2
+eg: مفيش مشكلة، هاخد واحدة. || mafīsh mushkila, hākhud waḥda.
+ms: لا بأس، سأشتري واحدة. || lā baʾs, sa-ashtarī wāḥida.
+he: זה בסדר, אני אקנה אחד.{ze beseder, ani ekne echad.}/0,1,2
+tr: Sorun değil,/0 ; bir tane/2 ; alayım./1
+= 1420 How much for one?
+pt: Quanto/1 ; custa um?/0,1
+fa: یکی چنده؟{yeki chande?}/0,1
+fw: یکی چنده؟ || yeki chande?
+la: قدّيش الوحدة؟{ʾaddēsh il-waḥde?}/0,1
+eg: الواحدة بكام؟ || il-waḥda bi-kām?
+ms: بكم الواحدة؟ || bikam al-wāḥida?
+he: כמה עולה אחד?{kama ole echad?}/0,1
+tr: Bir tanesi/0 ; kaç para?/1
+= 1421 This one?
+pt: Este?/0
+fa: این یکی؟{in yeki?}/0
+fw: این یکی؟ || in yeki?
+la: هيدا؟{hayda?}/0
+eg: ده؟ || da?
+ms: هذا؟ || hādhā?
+he: זה?{ze?}/0
+tr: Bu mu?/0
+= 1422 Wow, so cheap!
+pt: Nossa,/0 ; que barato!/1
+fa: وای، چه ارزون!{vāy, che arzun!}/0,1
+fw: وای، چه ارزون! || vāy, che arzun!
+la: واو، كتير رخيص!{wāw, ktīr rkhīṣ!}/0,1
+eg: واو، رخيص أوي! || wāw, rikhīṣ awi!
+ms: واو، رخيص جدًّا! || wāw, rakhīṣun jiddan!
+he: וואו, כמה זול!{wow, kama zol!}/0,1
+tr: Vay,/0 ; çok ucuz!/1
+= 1423 Thank you.
+pt: Obrigado./0
+fa: ممنون.{mamnun.}/0
+fw: ممنون. || mamnun.
+la: شكرًا.{shukran.}/0
+eg: شكرًا. || shukran.
+ms: شكرًا. || shukran.
+he: תודה.{toda.}/0
+tr: Teşekkürler./0
+= 1424 Let's try it out.
+pt: Vamos/0 ; provar./1
+fa: بیا امتحانش کنیم.{biā emtehānesh konim.}/0,1
+fw: بیا امتحانش کنیم. || biā emtehānesh konim.
+la: يلّا نجرّبها.{yalla njarrebha.}/0,1
+eg: يلّا نجرّبها. || yalla ngarrabha.
+ms: هيّا نجرّبها. || hayyā nujarribuhā.
+he: בוא ננסה.{bo nenase.}/0,1
+tr: Hadi/0 ; deneyelim./1
+= 1425 Delicious!
+pt: Delicioso!/0
+fa: خوشمزه‌ست!{khoshmazast!}/0
+fw: خوشمزه‌ست! || khoshmazast!
+la: طيّب كتير!{ṭayyeb ktīr!}/0
+eg: حلو أوي! || ḥilw awi!
+ms: لذيذ! || ladhīdh!
+he: טעים!{ta'im!}/0
+tr: Çok lezzetli!/0
+= 1426 But I have no idea what it is, I forgot.
+pt: Mas/0 ; não faço ideia/1 ; do que é,/2 ; esqueci./3
+fa: ولی نمی‌دونم چیه، یادم رفت.{vali nemidunam chiye, yādam raft.}/0,1,2,3
+fw: ولی نمی‌دونم چیه، یادم رفت. || vali nemidunam chiye, yādam raft.
+la: بس ما بعرف شو هي، نسيت.{bass mā baʿref shu hiyye, nsīt.}/0,1,2,3
+eg: بس معرفش هي إيه، نسيت. || bass maʿrafsh hiya ēh, nisīt.
+ms: لكن لا أعرف ما هي، نسيت. || lākin lā aʿrifu mā hiya, nasītu.
+he: אבל אין לי מושג מה זה, שכחתי.{aval ein li musag ma ze, shachachti.}/0,1,2,3
+tr: Ama/0 ; ne olduğunu/2 ; bilmiyorum,/1 ; unuttum./3

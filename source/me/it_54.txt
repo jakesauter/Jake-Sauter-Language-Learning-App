@@ -1,0 +1,20 @@
+= 1417 What's that one?
+it: E quello,/0 ; cos'è?/1
+= 1418 Sugar cane?
+it: Canna da zucchero?/0
+= 1419 It's okay, I'll buy one.
+it: Va bene,/0 ; ne compro/1 ; uno./2
+= 1420 How much for one?
+it: Quanto/1 ; costa uno?/0,1
+= 1421 This one?
+it: Questo?/0
+= 1422 Wow, so cheap!
+it: Wow,/0 ; che economico!/1
+= 1423 Thank you.
+it: Grazie./0
+= 1424 Let's try it out.
+it: Proviamo/0,1 ; un po'./1
+= 1425 Delicious!
+it: Buonissimo!/0
+= 1426 But I have no idea what it is, I forgot.
+it: Ma/0 ; non ho idea/1 ; di cosa sia,/2 ; l'ho dimenticato./3

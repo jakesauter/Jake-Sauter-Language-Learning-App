@@ -1,0 +1,109 @@
+@ Mystery Snack in Cambodia | What's that one?
+g: that one / what is it
+y: 嗰個/go2 go3/0 ; 係乜嘢?/hai6 mat1 je5/1
+m: 那个/nà ge/0 ; 是什么?/shì shén me/1
+t: 咛个/nein21 gɔi33/0 ; 系乜嘢?/hai32 mɔt55 yia33/1
+s: Y eso,/0 ; ¿qué es?/1
+f: Et ça,/0 ; c'est quoi ?/1
+d: Was ist/1 ; das da?/0
+n: From a reel: a traveler stops a vendor on a motorbike in a Cambodian stilt village and buys a 25-cent mystery snack.
+nt: 咛个 nein21 gɔi33 "that one", 系 hai32, 乜 mɔt55 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | Sugar cane?
+g: sugar cane
+y: 甘蔗?/gam1 ze3/0
+m: 甘蔗?/gān zhe/0
+t: 蔗?/dzia215/0
+s: ¿Caña de azúcar?/0
+f: De la canne à sucre ?/0
+d: Zuckerrohr?/0
+n: His guess. The bags hold peeled pale-yellow chunks, and he never finds out what they are.
+nt: 蔗 dzia215 "sugarcane" is in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | It's okay, I'll buy one.
+g: it's okay / I'll buy / one
+y: 唔緊要,/m4 gan2 jiu3/0 ; 我買/ngo5 maai5/1 ; 一個。/jat1 go3/2
+m: 没关系,/méi guān xi/0 ; 我买/wǒ mǎi/1 ; 一个。/yí ge/2
+t: 冇问题,/mɔu33 mun32 hai22/0? ; 我买/ŋɔi33 mai33/1 ; 一个。/yit55 gɔi33/2
+s: Está bien,/0 ; compro/1 ; uno./2
+f: C'est bon,/0 ; j'en achète/1 ; un./2
+d: Schon gut,/0 ; ich kaufe/1 ; eins./2
+n: Cantonese 唔緊要 "not important" = "it's fine, never mind".
+nt: 买 mai33 "to buy" and 个 gɔi33 are in Stephen Li's dictionary; 冇问题 is not confirmed.
+
+@ Mystery Snack in Cambodia | How much for one?
+g: one / how much
+y: 一個/jat1 go3/0 ; 幾錢呀?/gei2 cin2 aa3/1
+m: 一个/yí ge/0 ; 多少钱?/duō shao qián/1
+t: 一个/yit55 gɔi33/0 ; 几多钱?/gi55 ɔ33 tein225/1
+s: ¿Cuánto/1 ; cuesta uno?/0,1
+f: C'est combien/1 ; pour un ?/0
+d: Wie viel/1 ; kostet eins?/0,1
+n: In Khmer he asks "muoy ponman?" (មួយប៉ុន្មាន), literally "one how much?", the same order as Chinese.
+nt: 几多钱 gi55 ɔ33 tein225 "how much?" is in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | This one?
+g: this one
+y: 呢個?/ni1 go3/0
+m: 这个?/zhè ge/0
+t: 该个?/kɔi21 gɔi33/0
+s: ¿Este?/0
+f: Celui-ci ?/0
+d: Das hier?/0
+n: He holds out a 1,000-riel note (about $0.25).
+nt: 该个 kɔi21 gɔi33 "this one" is in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | Wow, so cheap!
+g: wow / so cheap
+y: 嘩,/waa3/0 ; 好平呀!/hou2 peng4 aa3/1
+m: 哇,/wa/0 ; 好便宜!/hǎo pián yi/1
+t: 哗,/va33/0? ; 好平啊!/hɔu55 piaŋ22 a33/1
+s: ¡Guau,/0 ; qué barato!/1
+f: Waouh,/0 ; pas cher du tout !/1
+d: Wow,/0 ; so billig!/1
+n: Cantonese and Taishanese 平 (literally "flat") means cheap; Mandarin says 便宜.
+nt: 平 piaŋ22 "cheap" is in Stephen Li's dictionary; 哗 is not.
+
+@ Mystery Snack in Cambodia | Thank you.
+g: thank you
+y: 多謝。/do1 ze6/0
+m: 谢谢。/xiè xie/0
+t: 多谢。/ɔ33 dia32/0
+s: Gracias./0
+f: Merci./0
+d: Danke./0
+n: Khmer "thank you" is អរគុណ (or kun).
+nt: 多谢 ɔ33 dia32 "thank you" is in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | Let's try it out.
+g: let's / try it
+y: 我哋/ngo5 dei6/0 ; 試吓先。/si3 haa5 sin1/1
+m: 我们/wǒ men/0 ; 试试看。/shì shi kàn/1
+t: 我/ŋɔi21/0 ; 试下。/si33 ha21/1
+s: Vamos a/0 ; probarlo./1
+f: On/0 ; goûte./1
+d: Lass es uns/0 ; probieren./1
+n: Mandarin doubles the verb, 试试看 "try-try-see", for "give it a try".
+nt: 我 ŋɔi21 "we" (low tone) and 试下 si33 ha21 "to try" are in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | Delicious!
+g: delicious
+y: 好好食!/hou2 hou2 sik6/0
+m: 好吃!/hǎo chī/0
+t: 好吃!/hɔu55 hiak33/0
+s: ¡Qué rico!/0
+f: Délicieux !/0
+d: Lecker!/0
+n: The vendor teaches him Khmer ឆ្ងាញ់ chhnganh "delicious", said twice: chhnganh chhnganh.
+nt: 好吃 hɔu55 hiak33 "tasty, delicious" is in Stephen Li's dictionary.
+
+@ Mystery Snack in Cambodia | But I have no idea what it is, I forgot.
+g: but / I don't know / what it is / I forgot
+y: 但係/daan6 hai6/0 ; 我唔知/ngo5 m4 zi1/1 ; 係乜嘢,/hai6 mat1 je5/2 ; 我唔記得咗。/ngo5 m4 gei3 dak1 zo2/3
+m: 但是/dàn shì/0 ; 我不知道/wǒ bù zhī dào/1 ; 是什么,/shì shén me/2 ; 我忘了。/wǒ wàng le/3
+t: 但系/an32 hai32/0 ; 我唔知/ŋɔi33 mi33/1 ; 系乜嘢,/hai32 mɔt55 yia33/2 ; 我唔记得啦。/ŋɔi33 m22 gi33 ak33 la55/3
+s: Pero/0 ; no tengo idea/1 ; de qué es,/2 ; se me olvidó./3
+f: Mais/0 ; je ne sais pas/1 ; ce que c'est,/2 ; j'ai oublié./3
+d: Aber/0 ; ich weiß nicht,/1 ; was es ist,/2 ; ich hab's vergessen./3
+n: Cantonese 唔記得 "not remember" is the everyday way to say "forgot".
+nt: 但系 an32 hai32, 唔知 mi33 "don't know" and 唔记得 m22 gi33 ak33 "to forget" are in Stephen Li's dictionary.
