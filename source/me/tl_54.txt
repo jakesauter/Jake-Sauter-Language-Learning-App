@@ -1,0 +1,6 @@
+= 1414 I know how to swim.
+tl: Marunong/1 ; akong/0 ; lumangoy./2
+= 1415 I can't swim today.
+tl: Hindi/2 ; ako/0 ; puwedeng lumangoy/2,3 ; ngayon./1
+= 1416 I know how to swim, but I can't swim today.
+tl: Marunong akong lumangoy,/0 ; pero/1 ; hindi ako puwede ngayon./2

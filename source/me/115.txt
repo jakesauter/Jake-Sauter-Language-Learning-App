@@ -1,0 +1,27 @@
+= 1414 I know how to swim.
+pt: Eu/0 ; sei/1 ; nadar./2
+fa: من شنا بلدم.{man shenā baladam.}/0,1,2
+fw: من شنا بلدم. || man shenā baladam.
+la: أنا بعرف إسبح.{ana baʿref esbaḥ.}/0,1,2
+eg: أنا بعرف أعوم. || ana baʿraf ʿūm.
+ms: أنا أعرف السباحة. || anā aʿrifu s-sibāḥa.
+he: אני יודע לשחות.{ani yode'a lischot.}/0,1,2
+tr: Yüzmeyi/2 ; biliyorum./0,1
+= 1415 I can't swim today.
+pt: Hoje/1 ; eu não posso/0,2 ; nadar./3
+fa: امروز نمی‌تونم شنا کنم.{emruz nemitunam shenā konam.}/0,1,2,3
+fw: امروز نمی‌تونم شنا کنم. || emruz nemitunam shenā konam.
+la: اليوم ما فيني إسبح.{il-yōm mā fīni esbaḥ.}/0,1,2,3
+eg: النهارده مش هقدر أعوم. || innaharda mish haʾdar ʿūm.
+ms: لا أستطيع السباحة اليوم. || lā astaṭīʿu s-sibāḥata l-yawm.
+he: היום אני לא יכול לשחות.{hayom ani lo yachol lischot.}/0,1,2,3
+tr: Bugün/1 ; yüzemem./0,2,3
+= 1416 I know how to swim, but I can't swim today.
+pt: Eu sei nadar,/0 ; mas/1 ; hoje não posso./2
+fa: شنا بلدم، ولی امروز نمی‌تونم.{shenā baladam, vali emruz nemitunam.}/0,1,2
+fw: شنا بلدم، ولی امروز نمی‌تونم. || shenā baladam, vali emruz nemitunam.
+la: بعرف إسبح، بس اليوم ما فيني.{baʿref esbaḥ, bass il-yōm mā fīni.}/0,1,2
+eg: أنا بعرف أعوم، بس النهارده مش هقدر. || ana baʿraf ʿūm, bass innaharda mish haʾdar.
+ms: أعرف السباحة، لكن لا أستطيع اليوم. || aʿrifu s-sibāḥa, lākin lā astaṭīʿu l-yawm.
+he: אני יודע לשחות, אבל היום אני לא יכול.{ani yode'a lischot, aval hayom ani lo yachol.}/0,1,2
+tr: Yüzmeyi biliyorum/0 ; ama/1 ; bugün yüzemem./2

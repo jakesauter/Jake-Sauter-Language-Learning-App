@@ -1,0 +1,32 @@
+@ Two Ways to Say Can | I know how to swim.
+g: I / know how to / swim
+y: 我/ngo5/0 ; 識/sik1/1 ; 游水。/jau4 seoi2/2
+m: 我/wǒ/0 ; 会/huì/1 ; 游泳。/yóu yǒng/2
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 游水。/yiu22 sui55/2
+s: Yo/0 ; sé/1 ; nadar./2
+f: Je/0 ; sais/1 ; nager./2
+d: Ich/0 ; kann/1 ; schwimmen./2
+n: From a Mandarin lesson post. 会 huì "can" = a skill you have learned. Cantonese and Taishanese say 識 "know (how)".
+nt: 识 sɛt55 "know how to" and 游水 yiu22 sui55 "to swim" are in Stephen Li's dictionary.
+
+@ Two Ways to Say Can | I can't swim today.
+g: I / today / can't / swim
+y: 我/ngo5/0 ; 今日/gam1 jat6/1 ; 游唔到水。/jau4 m4 dou2 seoi2/2,3
+m: 我/wǒ/0 ; 今天/jīn tiān/1 ; 不能/bù néng/2 ; 游泳。/yóu yǒng/3
+t: 我/ŋɔi33/0 ; 今日/gim33 ŋit21/1 ; 游唔到水。/yiu22 m22 ɔu55 sui55/2,3?
+s: Hoy/1 ; no puedo/0,2 ; nadar./3
+f: Je/0 ; ne peux pas/2 ; nager/3 ; aujourd'hui./1
+d: Ich/0 ; kann heute/1,2 ; nicht schwimmen./2,3
+n: 能 néng "can" = possible in the situation (the pool is closed). Cantonese puts 唔到 "can't manage" inside the verb: 游唔到水.
+nt: 今日 gim33 ŋit21 "today", 游水 yiu22 sui55 and 唔 m22 are in Stephen Li's dictionary; 到 ɔu55 as "manage to" is a particle there, but 游唔到水 is not confirmed.
+
+@ Two Ways to Say Can | I know how to swim, but I can't swim today.
+g: I know how to swim / but / today I can't
+y: 我識游水，/ngo5 sik1 jau4 seoi2/0 ; 但係/daan6 hai6/1 ; 今日游唔到。/gam1 jat6 jau4 m4 dou2/2
+m: 我会游泳，/wǒ huì yóu yǒng/0 ; 但是/dàn shì/1 ; 今天不能游。/jīn tiān bù néng yóu/2
+t: 我识游水，/ŋɔi33 sɛt55 yiu22 sui55/0 ; 但系/an32 hai32/1 ; 今日游唔到。/gim33 ŋit21 yiu22 m22 ɔu55/2?
+s: Sé nadar,/0 ; pero/1 ; hoy no puedo./2
+f: Je sais nager,/0 ; mais/1 ; aujourd'hui je ne peux pas./2
+d: Ich kann schwimmen,/0 ; aber/1 ; heute geht es nicht./2
+n: Both "cans" in one sentence: 会 (skill) and 能 (situation).
+nt: 但系 an32 hai32 "but" is in Stephen Li's dictionary.

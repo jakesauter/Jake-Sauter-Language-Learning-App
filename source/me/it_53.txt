@@ -1,0 +1,6 @@
+= 1414 I know how to swim.
+it: So/0,1 ; nuotare./2
+= 1415 I can't swim today.
+it: Oggi/1 ; non posso/0,2 ; nuotare./3
+= 1416 I know how to swim, but I can't swim today.
+it: So nuotare,/0 ; ma/1 ; oggi non posso./2

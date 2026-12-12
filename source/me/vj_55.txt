@@ -1,0 +1,9 @@
+= 1414 I know how to swim.
+vi: Tôi/0 ; biết/1 ; bơi./2
+ja: 私は{watashi wa}/0 ; 泳げます。{oyogemasu}/1,2
+= 1415 I can't swim today.
+vi: Hôm nay/1 ; tôi/0 ; không bơi được./2,3
+ja: 今日は{kyō wa}/1 ; 泳げません。{oyogemasen}/0,2,3
+= 1416 I know how to swim, but I can't swim today.
+vi: Tôi biết bơi,/0 ; nhưng/1 ; hôm nay không bơi được./2
+ja: 泳げるけど、{oyogeru kedo}/0,1 ; 今日は泳げません。{kyō wa oyogemasen}/2
