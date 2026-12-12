@@ -1,0 +1,175 @@
+@ A Zhuang Family Meal | Do you want to eat?
+g: you / want to eat
+y: 你/nei5/0 ; 仲食唔食呀?/zung6 sik6 m4 sik6 aa3/1
+m: 你/nǐ/0 ; 还吃不吃?/hái chī bu chī/1
+t: 你/ni33/0 ; 还吃唔吃啊?/van21 hiak33 m22 hiak33 a33/1
+s: ¿Quieres/0 ; comer?/1
+f: Tu veux/0 ; manger ?/1
+d: Willst du/0 ; was essen?/1
+n: From a reel: an American cycling through rural Guangxi stops for water at a Zhuang family's house, and they insist on feeding him. "吃不吃" (eat-not-eat) is how Chinese asks yes/no questions.
+nt: 还 van21 "still", 吃 hiak33 "to eat", 唔 m22 and 啊 a33 are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Just eat a little.
+g: eat / a little
+y: 食/sik6/0 ; 少少/siu2 siu2/1
+m: 吃/chī/0 ; 一点点/yì diǎn diǎn/1
+t: 吃/hiak33/0 ; 一尼/yit55 nai55/1
+s: Come/0 ; un poquito./1
+f: Mange/0 ; un petit peu./1
+d: Iss/0 ; ein bisschen./1
+n: She offers rice and to cook some vegetables on the side (另煮菜 lìng zhǔ cài).
+nt: 吃 hiak33 and 一尼 yit55 nai55 "a little bit" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | I don't care. You're hungry.
+g: I don't care / you're / hungry
+y: 我唔理。/ngo5 m4 lei5/0 ; 你/nei5/1 ; 肚餓呀。/tou5 ngo6 aa3/2
+m: 我不管。/wǒ bù guǎn/0 ; 你/nǐ/1 ; 饿。/è/2
+t: 我唔理。/ŋɔi33 m22 li21/0 ; 你/ni33/1 ; 肚饥啊。/u55 gi33 a33/2
+s: No me importa./0 ; Tienes/1 ; hambre./2
+f: Peu importe./0 ; Tu as/1 ; faim./2
+d: Egal./0 ; Du hast/1 ; Hunger./2
+n: The line the reel is named after: he says not to trouble them, and she won't hear it.
+nt: 唔理 m22 li21 "do not care" and 肚饥 u55 gi33 "hungry" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Then sit down.
+g: then / sit down
+y: 噉你/gam2 nei5/0 ; 坐低啦/co5 dai1 laa1/1
+m: 那你/nà nǐ/0 ; 坐下来吧/zuò xià lái ba/1
+t: 该你/kɔi21 ni33/0? ; 坐啦/tɔ33 la55/1
+s: Entonces/0 ; siéntate./1
+f: Alors/0 ; assieds-toi./1
+d: Dann/0 ; setz dich./1
+n: Mandarin 坐下来 "sit down" (sit-down-come); Cantonese says 坐低 "sit low".
+nt: 坐 tɔ33 "to sit" is in Stephen Li's dictionary; 该 for "then" is not confirmed.
+
+@ A Zhuang Family Meal | Thank you for cooking for me.
+g: thank you / for cooking / for me
+y: 多謝你哋/do1 ze6 nei5 dei6/0 ; 幫我/bong1 ngo5/2 ; 煮飯/zyu2 faan6/1
+m: 谢谢你们/xiè xie nǐ men/0 ; 给我/gěi wǒ/2 ; 做饭/zuò fàn/1
+t: 多谢偌/ɔ33 dia32 niak21/0 ; 帮我/bɔŋ33 ŋɔi33/2 ; 煮饭/dzi55 fan32/1
+s: Gracias/0 ; por cocinar/1 ; para mí./2
+f: Merci/0 ; de cuisiner/1 ; pour moi./2
+d: Danke,/0 ; dass ihr für mich/2 ; kocht./1
+n: 做饭 zuò fàn "make rice" means to cook a meal.
+nt: 多谢 ɔ33 dia32 "thank you", 偌 niak21 "you (plural)", 帮 bɔŋ33 "to help" and 煮饭 dzi55 fan32 "to cook rice" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Where's your hometown?
+g: your hometown / where
+y: 你鄉下/nei5 hoeng1 haa2/0 ; 喺邊度呀?/hai2 bin1 dou6 aa3/1
+m: 你老家/nǐ lǎo jiā/0 ; 在哪里?/zài nǎ lǐ/1
+t: 你乡下/ni33 hiaŋ33 ha325/0 ; 在哪啊?/dɔi32 nai215 a33/1?
+s: ¿Dónde/1 ; es tu tierra?/0
+f: Ta ville natale,/0 ; c'est où ?/1
+d: Wo/1 ; ist deine Heimat?/0
+n: Mandarin 老家 "old home"; Cantonese and Taishanese say 鄉下 "the countryside" for your family's home village.
+nt: 乡下 hiaŋ33 ha325 and 哪 nai215 "where" are in Stephen Li's dictionary; 在 dɔi32 is not confirmed.
+
+@ A Zhuang Family Meal | Which country?
+g: which country
+y: 邊個國家?/bin1 go3 gwok3 gaa1/0
+m: 哪个国家?/nǎ ge guó jiā/0
+t: 哪个国家?/nai215 gɔi33 gɔk55 ga33/0
+s: ¿Qué país?/0
+f: Quel pays ?/0
+d: Welches Land?/0
+n: He first says "a foreign country" (外国), so they ask which one.
+nt: 哪 nai215 "which" and 国家 gɔk55 ga33 "country" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Next time you can come to America.
+g: next time / you can / come to America
+y: 下次/haa6 ci3/0 ; 你可以/nei5 ho2 ji5/1 ; 嚟美國/lei4 mei5 gwok3/2
+m: 下次/xià cì/0 ; 你可以/nǐ kě yǐ/1 ; 来美国/lái měi guó/2
+t: 下次/ha32 ɬu33/0 ; 你可以/ni33 hɔ55 yi21/1 ; 来美国/lɔi22 mi21 gɔk55/2
+s: La próxima vez/0 ; puedes/1 ; venir a Estados Unidos./2
+f: La prochaine fois,/0 ; tu peux/1 ; venir en Amérique./2
+d: Nächstes Mal/0 ; kannst du/1 ; nach Amerika kommen./2
+n: The grandfather laughs: 不行了, he is too old now.
+nt: 下次 ha32 ɬu33, 可以 hɔ55 yi21, 来 lɔi22 and 美国 mi21 gɔk55 are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Come to my house, I'll treat you to a meal.
+g: come to my house / I'll treat you / to a meal
+y: 嚟我屋企/lei4 ngo5 uk1 kei2/0 ; 我請你/ngo5 ceng2 nei5/1 ; 食飯/sik6 faan6/2
+m: 来我家/lái wǒ jiā/0 ; 我请你/wǒ qǐng nǐ/1 ; 吃饭/chī fàn/2
+t: 来我屋企/lɔi22 ŋɔi33 ək55 ki55/0 ; 我请你/ŋɔi33 tiaŋ55 ni33/1 ; 吃饭/hiak33 fan32/2
+s: Ven a mi casa,/0 ; te invito/1 ; a comer./2
+f: Viens chez moi,/0 ; je t'invite/1 ; à manger./2
+d: Komm zu mir nach Hause,/0 ; ich lade dich/1 ; zum Essen ein./2
+n: 请你吃饭 "invite you to eat" means "my treat".
+nt: 屋企 ək55 ki55 "home", 请 tiaŋ55 "to invite" and 吃饭 hiak33 fan32 are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Almost 80 years old.
+g: almost / 80 years old
+y: 差唔多/caa1 m4 do1/0 ; 八十歲喇/baat3 sap6 seoi3 laa3/1
+m: 差不多/chà bu duō/0 ; 八十岁了/bā shí suì le/1
+t: 差唔多/tsaŋ33 m22 ɔ335/0 ; 八十岁啦/bat33 sip32 ɬui33 la55/1
+s: Casi/0 ; ochenta años./1
+f: Presque/0 ; quatre-vingts ans./1
+d: Fast/0 ; achtzig Jahre alt./1
+n: Asked how old they are, the grandfather says almost 80; then "seventy-nine".
+nt: 差唔多 tsaŋ33 m22 ɔ335, 八 bat33, 十 sip32 and 岁 ɬui33 are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Have you lived here all your life?
+g: you / all your life / lived here
+y: 你/nei5/0 ; 一世/jat1 sai3/1 ; 都住喺度呀?/dou1 zyu6 hai2 dou6 aa3/2
+m: 你/nǐ/0 ; 一辈子/yí bèi zi/1 ; 住在这里吗?/zhù zài zhè lǐ ma/2
+t: 你/ni33/0 ; 成世/siaŋ22 sai33/1 ; 都住该埞啊?/u33 dzi32 kɔi21 tiaŋ215 a33/2
+s: ¿Has vivido/0,2 ; aquí/2 ; toda tu vida?/1
+f: Tu as vécu/0,2 ; ici/2 ; toute ta vie ?/1
+d: Hast du/0 ; dein ganzes Leben/1 ; hier gewohnt?/2
+n: Mandarin 一辈子 yí bèi zi "one lifetime".
+nt: 成世 siaŋ22 sai33 "all one's life", 都 u33, 住 dzi32 and 该埞 kɔi21 tiaŋ215 "here" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Was it poor here before?
+g: before / here / was it poor
+y: 以前/ji5 cin4/0 ; 呢度/ni1 dou6/1 ; 好窮㗎?/hou2 kung4 gaa3/2
+m: 之前/zhī qián/0 ; 这里/zhè lǐ/1 ; 很穷吗?/hěn qióng ma/2
+t: 旧时/giu32 si215/0 ; 该埞/kɔi21 tiaŋ215/1 ; 好穷啊?/hɔu55 kəŋ22 a33/2
+s: ¿Antes/0 ; aquí/1 ; era muy pobre?/2
+f: Avant,/0 ; c'était très pauvre/2 ; ici ?/1
+d: War es/2 ; hier/1 ; früher/0 ; sehr arm?/2
+n: "Very poor," they say. Cars couldn't get through: there was no road until recently.
+nt: 旧时 giu32 si215 "formerly", 该埞 kɔi21 tiaŋ215 "here" and 穷 kəŋ22 "poor" are in Stephen Li's dictionary.
+
+@ A Zhuang Family Meal | Did you grow these vegetables yourselves?
+g: these vegetables / you yourselves / grew
+y: 呢啲菜/ni1 di1 coi3/0 ; 係你哋自己/hai6 nei5 dei6 zi6 gei2/1 ; 種㗎?/zung3 gaa3/2
+m: 这个蔬菜/zhè ge shū cài/0 ; 是你们自己/shì nǐ men zì jǐ/1 ; 种的?/zhòng de/2
+t: 该啲菜/kɔi21 nit55 tɔi33/0? ; 系偌自己/hai32 niak21 du32 gi55/1 ; 种个?/dzəŋ33 gɔi33/2?
+s: ¿Estas verduras/0 ; las cultivaron ustedes/1,2 ; mismos?/1
+f: Ces légumes,/0 ; vous les avez cultivés/1,2 ; vous-mêmes ?/1
+d: Habt ihr/1 ; das Gemüse/0 ; selbst/1 ; angebaut?/2
+n: The 是…的 frame (shì … de) stresses who did it: "it was you yourselves who grew it".
+nt: 菜 tɔi33, 系 hai32, 偌 niak21 and 自己 du32 gi55 are in Stephen Li's dictionary; 该啲 "these" and 种 dzəŋ33 alone (from 种树) are not confirmed.
+
+@ A Zhuang Family Meal | Where did you learn Mandarin?
+g: you all / where / learned Mandarin
+y: 你哋/nei5 dei6/0 ; 喺邊度/hai2 bin1 dou6/1 ; 學普通話㗎?/hok6 pou2 tung1 waa2 gaa3/2
+m: 你们/nǐ men/0 ; 在哪里/zài nǎ lǐ/1 ; 学普通话?/xué pǔ tōng huà/2
+t: 偌/niak21/0 ; 在哪/dɔi32 nai215/1? ; 学普通话啊?/hɔk32 pu55 həŋ33 va325 a33/2
+s: ¿Dónde/1 ; aprendieron mandarín?/0,2
+f: Où/1 ; avez-vous appris le mandarin ?/0,2
+d: Wo/1 ; habt ihr/0 ; Mandarin gelernt?/2
+n: Self-taught, from TV: they grew up speaking Zhuang, and there was no standard Mandarin when they were young.
+nt: 偌 niak21, 哪 nai215, 学 hɔk32 and 普通话 pu55 həŋ33 va325 "Mandarin" are in Stephen Li's dictionary; 在 dɔi32 is not confirmed.
+
+@ A Zhuang Family Meal | You still speak better than me.
+g: you / still speak / better than me
+y: 你哋/nei5 dei6/0 ; 仲講得/zung6 gong2 dak1/1 ; 好過我/hou2 gwo3 ngo5/2
+m: 你们/nǐ men/0 ; 还说得/hái shuō de/1 ; 比我好/bǐ wǒ hǎo/2
+t: 偌/niak21/0 ; 还讲得/van21 gɔŋ55 ak33/1? ; 好过我/hɔu55 gɔ33 ŋɔi33/2
+s: Ustedes/0 ; todavía hablan/1 ; mejor que yo./2
+f: Vous/0 ; parlez quand même/1 ; mieux que moi./2
+d: Ihr/0 ; sprecht trotzdem/1 ; besser als ich./2
+n: Mandarin compares with 比 (A 比 B 好); Cantonese and Taishanese use 過 after the adjective: 好過我 "good-past-me".
+nt: 偌 niak21, 讲 gɔŋ55, 好 hɔu55 and 过 gɔ33 "more (comparative)" are in Stephen Li's dictionary; 讲得 is not confirmed.
+
+@ A Zhuang Family Meal | I'm so happy to have met you.
+g: so happy / to have met / you all
+y: 好開心/hou2 hoi1 sam1/0 ; 識到/sik1 dou2/1 ; 你哋/nei5 dei6/2
+m: 非常开心/fēi cháng kāi xīn/0 ; 认识/rèn shi/1 ; 你们/nǐ men/2
+t: 好开心/hɔu55 hɔi33 ɬim33/0 ; 识到/sɛt55 au33/1? ; 偌/niak21/2
+s: Estoy muy feliz/0 ; de haberlos conocido./1,2
+f: Je suis très content/0 ; de vous avoir/2 ; rencontrés./1
+d: Ich freue mich so,/0 ; euch/2 ; kennengelernt zu haben./1
+n: He leaves them a bag of tea as thanks before riding on.
+nt: 开心 hɔi33 ɬim33 "happy", 识 sɛt55 "to know" and 偌 niak21 are in Stephen Li's dictionary; 识到 is not confirmed.

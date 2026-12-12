@@ -1,0 +1,32 @@
+= 1398 Do you want to eat?
+it: Vuoi/0 ; mangiare?/1
+= 1399 Just eat a little.
+it: Mangia/0 ; un pochino./1
+= 1400 I don't care. You're hungry.
+it: Non importa./0 ; Hai/1 ; fame./2
+= 1401 Then sit down.
+it: Allora/0 ; siediti./1
+= 1402 Thank you for cooking for me.
+it: Grazie/0 ; di cucinare/1 ; per me./2
+= 1403 Where's your hometown?
+it: Di dove/1 ; sei?/0
+= 1404 Which country?
+it: Quale paese?/0
+= 1405 Next time you can come to America.
+it: La prossima volta/0 ; puoi/1 ; venire in America./2
+= 1406 Come to my house, I'll treat you to a meal.
+it: Vieni a casa mia,/0 ; ti offro/1 ; da mangiare./2
+= 1407 Almost 80 years old.
+it: Quasi/0 ; ottant'anni./1
+= 1408 Have you lived here all your life?
+it: Hai/0 ; vissuto qui/2 ; tutta la vita?/1
+= 1409 Was it poor here before?
+it: Prima/0 ; qui/1 ; era molto povero?/2
+= 1410 Did you grow these vegetables yourselves?
+it: Queste verdure/0 ; le avete coltivate/1,2 ; voi?/1
+= 1411 Where did you learn Mandarin?
+it: Dove/1 ; avete/0 ; imparato il mandarino?/2
+= 1412 You still speak better than me.
+it: Voi/0 ; parlate comunque/1 ; meglio di me./2
+= 1413 I'm so happy to have met you.
+it: Sono felicissimo/0 ; di avervi/2 ; conosciuto./1

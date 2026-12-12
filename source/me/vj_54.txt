@@ -1,0 +1,48 @@
+= 1398 Do you want to eat?
+vi: Con/0 ; ăn không?/1
+ja: 食べる？{taberu}/0,1
+= 1399 Just eat a little.
+vi: Ăn/0 ; một chút thôi./1
+ja: 少しだけ{sukoshi dake}/1 ; 食べて。{tabete}/0
+= 1400 I don't care. You're hungry.
+vi: Mặc kệ./0 ; Con/1 ; đói rồi./2
+ja: いいから。{ii kara}/0 ; お腹すいてるでしょ。{onaka suiteru desho}/1,2
+= 1401 Then sit down.
+vi: Vậy thì/0 ; ngồi xuống đi./1
+ja: じゃあ{jā}/0 ; 座って。{suwatte}/1
+= 1402 Thank you for cooking for me.
+vi: Cảm ơn/0 ; mọi người đã nấu ăn/1 ; cho con./2
+ja: 料理してくれて{ryōri shite kurete}/1,2 ; ありがとう。{arigatō}/0
+= 1403 Where's your hometown?
+vi: Quê con/0 ; ở đâu?/1
+ja: ふるさとは{furusato wa}/0 ; どこ？{doko}/1
+= 1404 Which country?
+vi: Nước nào?/0
+ja: どこの国？{doko no kuni}/0
+= 1405 Next time you can come to America.
+vi: Lần sau/0 ; bác có thể/1 ; sang Mỹ./2
+ja: 今度{kondo}/0 ; アメリカに来て{amerika ni kite}/2 ; ください。{kudasai}/1
+= 1406 Come to my house, I'll treat you to a meal.
+vi: Đến nhà con,/0 ; con mời bác/1 ; ăn cơm./2
+ja: うちに来て。{uchi ni kite}/0 ; ご飯を{gohan o}/2 ; ごちそうします。{gochisō shimasu}/1
+= 1407 Almost 80 years old.
+vi: Gần/0 ; tám mươi tuổi rồi./1
+ja: もうすぐ{mō sugu}/0 ; 80歳です。{hachijussai desu}/1
+= 1408 Have you lived here all your life?
+vi: Bác/0 ; sống ở đây/2 ; cả đời à?/1
+ja: ずっと{zutto}/1 ; ここに住んでいるんですか？{koko ni sunde iru n desu ka}/0,2
+= 1409 Was it poor here before?
+vi: Trước đây/0 ; ở đây/1 ; nghèo lắm à?/2
+ja: 昔は{mukashi wa}/0 ; ここは{koko wa}/1 ; 貧しかったですか？{mazushikatta desu ka}/2
+= 1410 Did you grow these vegetables yourselves?
+vi: Rau này/0 ; mọi người tự/1 ; trồng à?/2
+ja: この野菜は{kono yasai wa}/0 ; 自分たちで{jibun-tachi de}/1 ; 育てたんですか？{sodateta n desu ka}/2
+= 1411 Where did you learn Mandarin?
+vi: Mọi người/0 ; học tiếng Phổ thông/2 ; ở đâu?/1
+ja: どこで{doko de}/1 ; 中国語を{chūgokugo o}/2 ; 覚えたんですか？{oboeta n desu ka}/0,2
+= 1412 You still speak better than me.
+vi: Mọi người/0 ; vẫn nói/1 ; giỏi hơn con./2
+ja: それでも{soredemo}/1 ; 私より{watashi yori}/2 ; 上手ですよ。{jōzu desu yo}/0,2
+= 1413 I'm so happy to have met you.
+vi: Con rất vui/0 ; được gặp/1 ; mọi người./2
+ja: 皆さんに{minasan ni}/2 ; 会えて{aete}/1 ; 本当にうれしいです。{hontō ni ureshii desu}/0

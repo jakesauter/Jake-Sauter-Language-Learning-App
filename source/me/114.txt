@@ -1,0 +1,144 @@
+= 1398 Do you want to eat?
+pt: Você/0 ; quer comer?/1
+fa: می‌خوای چیزی بخوری؟{mikhāy chizi bokhori?}/0,1
+fw: می‌خوای چیزی بخوری؟ || mikhāy chizi bokhori?
+la: بدّك تاكل؟{baddak tākol?}/0,1
+eg: عايز تاكل؟ || ʿāyez tākol?
+ms: هل تريد أن تأكل؟ || hal turīdu an taʾkul?
+he: רוצה לאכול?{rotse le'echol?}/0,1
+tr: Yemek/1 ; ister misin?/0,1
+= 1399 Just eat a little.
+pt: Come/0 ; só um pouquinho./1
+fa: یه کم بخور.{ye kam bokhor.}/0,1
+fw: یه کم بخور. || ye kam bokhor.
+la: كول شوي.{kōl shway.}/0,1
+eg: كل حاجة بسيطة. || kol ḥāga basīṭa.
+ms: كُل قليلًا. || kul qalīlan.
+he: תאכל קצת.{tochal ktsat.}/0,1
+tr: Biraz/1 ; ye./0
+= 1400 I don't care. You're hungry.
+pt: Não importa./0 ; Você está/1 ; com fome./2
+fa: مهم نیست. گرسنه‌ای.{mohem nist. gorosneh-i.}/0,1,2
+fw: مهم نیست. گرسنه‌ای. || mohem nist. gorosneh-i.
+la: ما بيهمّني. إنت جوعان.{mā bihimmni. inte jūʿān.}/0,1,2
+eg: مش مهم. إنت جعان. || mish muhimm. inta gaʿān.
+ms: لا يهمّني. أنت جائع. || lā yuhimmunī. anta jāʾiʿ.
+he: לא אכפת לי. אתה רעב.{lo ichpat li. ata ra'ev.}/0,1,2
+tr: Umurumda değil./0 ; Sen/1 ; açsın./2
+= 1401 Then sit down.
+pt: Então/0 ; senta aí./1
+fa: پس بشین.{pas beshin.}/0,1
+fw: پس بشین. || pas beshin.
+la: طيب اقعد.{ṭayyeb ʾʿod.}/0,1
+eg: طب اقعد. || ṭab oʾʿod.
+ms: إذن اجلس. || idhan ijlis.
+he: אז שב.{az shev.}/0,1
+tr: O zaman/0 ; otur./1
+= 1402 Thank you for cooking for me.
+pt: Obrigado/0 ; por cozinhar/1 ; para mim./2
+fa: ممنون که برام غذا درست می‌کنید.{mamnun ke barām ghazā dorost mikonid.}/0,1,2
+fw: ممنون که برام غذا درست می‌کنید. || mamnun ke barām ghazā dorost mikonid.
+la: شكرًا إنكن عم تطبخولي.{shukran innkon ʿam tṭabkhūli.}/0,1,2
+eg: شكرًا إنكم بتطبخولي. || shukran innukum bitṭabakhūli.
+ms: شكرًا لأنكم تطبخون لي. || shukran li-annakum taṭbukhūna lī.
+he: תודה שאתם מבשלים לי.{toda she-atem mevashlim li.}/0,1,2
+tr: Bana/2 ; yemek yaptığınız için/1 ; teşekkürler./0
+= 1403 Where's your hometown?
+pt: Onde/1 ; é a sua terra?/0
+fa: اهل کجایی؟{ahl-e kojāi?}/0,1
+fw: اهل کجایی؟ || ahl-e kojāi?
+la: من وين أصلك؟{min wēn aṣlak?}/0,1
+eg: إنت منين أصلًا؟ || inta minēn aṣlan?
+ms: من أين أنت؟ || min ayna anta?
+he: מאיפה אתה?{me-eifo ata?}/0,1
+tr: Memleketin/0 ; nerede?/1
+= 1404 Which country?
+pt: Que país?/0
+fa: کدوم کشور؟{kodum keshvar?}/0
+fw: کدوم کشور؟ || kodum keshvar?
+la: أيّ بلد؟{ayya balad?}/0
+eg: أنهي بلد؟ || anhi balad?
+ms: أيّ بلد؟ || ayyu balad?
+he: איזו מדינה?{eizo medina?}/0
+tr: Hangi ülke?/0
+= 1405 Next time you can come to America.
+pt: Da próxima vez/0 ; você pode/1 ; vir aos Estados Unidos./2
+fa: دفعهٔ بعد می‌تونید بیاید آمریکا.{dafʿe-ye baʿd mitunid biāyd āmrikā.}/0,1,2
+fw: دفعهٔ بعد می‌تونید بیاید آمریکا. || dafʿe-ye baʿd mitunid biāyd āmrikā.
+la: المرّة الجاية فيك تجي على أميركا.{il-marra l-jāye fīk tiji ʿa amērka.}/0,1,2
+eg: المرّة الجاية ممكن تيجي أمريكا. || il-marra g-gayya mumkin tīgi amrīka.
+ms: في المرّة القادمة يمكنك أن تأتي إلى أمريكا. || fi l-marra l-qādima yumkinuka an taʾtiya ilā amrīkā.
+he: בפעם הבאה אתה יכול לבוא לאמריקה.{ba-pa'am haba'a ata yachol lavo le-amerika.}/0,1,2
+tr: Bir dahaki sefere/0 ; Amerika'ya gelebilirsin./1,2
+= 1406 Come to my house, I'll treat you to a meal.
+pt: Venha à minha casa,/0 ; eu te convido/1 ; para comer./2
+fa: بیا خونهٔ من، مهمون من باش.{biā khune-ye man, mehmun-e man bāsh.}/0,1,2
+fw: بیا خونهٔ من، مهمون من باش. || biā khune-ye man, mehmun-e man bāsh.
+la: تعا لعندي عالبيت، أنا بعزمك عالأكل.{taʿa la-ʿindi ʿal-bēt, ana baʿzmak ʿal-akel.}/0,1,2
+eg: تعالى بيتي، أنا عازمك على الأكل. || taʿāla bēti, ana ʿāzmak ʿala l-akl.
+ms: تعال إلى بيتي، أدعوك إلى الطعام. || taʿāla ilā baytī, adʿūka ilā ṭ-ṭaʿām.
+he: בוא אליי הביתה, אני מזמין אותך לאכול.{bo elai habayta, ani mazmin otcha le'echol.}/0,1,2
+tr: Evime gel,/0 ; sana/1 ; yemek ısmarlayayım./1,2
+= 1407 Almost 80 years old.
+pt: Quase/0 ; oitenta anos./1
+fa: نزدیک هشتاد سال.{nazdik-e hashtād sāl.}/0,1
+fw: نزدیک هشتاد سال. || nazdik-e hashtād sāl.
+la: تقريبًا تمانين سنة.{taʾrīban tamānīn sine.}/0,1
+eg: تقريبًا تمانين سنة. || taʾrīban tamanīn sana.
+ms: تقريبًا ثمانون عامًا. || taqrīban thamānūna ʿāman.
+he: כמעט שמונים.{kim'at shmonim.}/0,1
+tr: Neredeyse/0 ; seksen yaşında./1
+= 1408 Have you lived here all your life?
+pt: Você/0 ; morou aqui/2 ; a vida toda?/1
+fa: همهٔ عمرت اینجا زندگی کردی؟{hame-ye omret injā zendegi kardi?}/0,1,2
+fw: همهٔ عمرت اینجا زندگی کردی؟ || hame-ye omret injā zendegi kardi?
+la: عشت هون كل عمرك؟{ʿisht hōn kill ʿumrak?}/0,1,2
+eg: عشت هنا طول عمرك؟ || ʿisht hina ṭūl ʿumrak?
+ms: هل عشت هنا طوال حياتك؟ || hal ʿishta hunā ṭiwāla ḥayātik?
+he: גרת פה כל החיים?{garta po kol ha-chayim?}/0,1,2
+tr: Bütün/1 ; ömrün boyunca/1 ; burada mı yaşadın?/0,2
+= 1409 Was it poor here before?
+pt: Antes/0 ; era muito pobre/2 ; aqui?/1
+fa: قبلاً اینجا خیلی فقیر بود؟{qablan injā kheyli faqir bud?}/0,1,2
+fw: قبلاً اینجا خیلی فقیر بود؟ || qablan injā kheyli faqir bud?
+la: قبل كان هون فقير كتير؟{abel kān hōn faʾīr ktīr?}/0,1,2
+eg: زمان كان هنا فقير أوي؟ || zamān kān hina faʾīr awi?
+ms: هل كان المكان فقيرًا هنا من قبل؟ || hal kāna l-makānu faqīran hunā min qabl?
+he: פעם היה פה עני?{pa'am haya po ani?}/0,1,2
+tr: Eskiden/0 ; burası/1 ; çok fakir miydi?/2
+= 1410 Did you grow these vegetables yourselves?
+pt: Essas verduras/0 ; vocês mesmos/1 ; plantaram?/2
+fa: این سبزی رو خودتون کاشتید؟{in sabzi ro khodetun kāshtid?}/0,1,2
+fw: این سبزی رو خودتون کاشتید؟ || in sabzi ro khodetun kāshtid?
+la: هالخضرة إنتو زرعتوها؟{hal-khuḍra intu zaraʿtūha?}/0,1,2
+eg: الخضار ده إنتو زرعتوه بنفسكم؟ || il-khuḍār da intu zaraʿtūh bi-nafsukum?
+ms: هل زرعتم هذه الخضار بأنفسكم؟ || hal zaraʿtum hādhihi l-khuḍār bi-anfusikum?
+he: את הירקות האלה גידלתם בעצמכם?{et ha-yerakot ha-ele gidaltem be-atsmechem?}/0,1,2
+tr: Bu sebzeyi/0 ; kendiniz mi/1 ; yetiştirdiniz?/2
+= 1411 Where did you learn Mandarin?
+pt: Onde/1 ; vocês/0 ; aprenderam mandarim?/2
+fa: ماندارین رو کجا یاد گرفتید؟{māndārin ro kojā yād gereftid?}/0,1,2
+fw: ماندارین رو کجا یاد گرفتید؟ || māndārin ro kojā yād gereftid?
+la: وين تعلّمتو الصيني؟{wēn tʿallamtu ṣ-ṣīni?}/0,1,2
+eg: اتعلّمتوا الصيني فين؟ || itʿallimtu ṣ-ṣīni fēn?
+ms: أين تعلّمتم الماندرين؟ || ayna taʿallamtumu l-māndarīn?
+he: איפה למדתם סינית?{eifo lemadetem sinit?}/0,1,2
+tr: Mandarin'i/2 ; nerede/1 ; öğrendiniz?/0,2
+= 1412 You still speak better than me.
+pt: Vocês/0 ; ainda falam/1 ; melhor do que eu./2
+fa: باز هم شما از من بهتر حرف می‌زنید.{bāz ham shomā az man behtar harf mizanid.}/0,1,2
+fw: باز هم شما از من بهتر حرف می‌زنید. || bāz ham shomā az man behtar harf mizanid.
+la: إنتو بعدكن بتحكو أحسن منّي.{intu baʿdkon btiḥku aḥsan minni.}/0,1,2
+eg: إنتو برضه بتتكلّموا أحسن منّي. || intu barḍu bititkallimu aḥsan minni.
+ms: ما زلتم تتكلّمون أفضل منّي. || mā ziltum tatakallamūna afḍala minnī.
+he: אתם עדיין מדברים יותר טוב ממני.{atem adayin medabrim yoter tov mimeni.}/0,1,2
+tr: Siz/0 ; yine de/1 ; benden iyi konuşuyorsunuz./1,2
+= 1413 I'm so happy to have met you.
+pt: Estou muito feliz/0 ; de ter conhecido/1 ; vocês./2
+fa: خیلی خوشحالم که با شما آشنا شدم.{kheyli khoshhālam ke bā shomā āshnā shodam.}/0,1,2
+fw: خیلی خوشحالم که با شما آشنا شدم. || kheyli khoshhālam ke bā shomā āshnā shodam.
+la: كتير مبسوط إنّي تعرّفت عليكن.{ktīr mabsūṭ inni tʿarraft ʿalēkon.}/0,1,2
+eg: مبسوط أوي إنّي اتعرّفت عليكم. || mabsūṭ awi inni itʿarraft ʿalēkum.
+ms: أنا سعيد جدًّا بلقائكم. || anā saʿīdun jiddan bi-liqāʾikum.
+he: אני כל כך שמח שהכרתי אתכם.{ani kol kach same'ach she-hikarti etchem.}/0,1,2
+tr: Sizinle/2 ; tanıştığıma/1 ; çok sevindim./0

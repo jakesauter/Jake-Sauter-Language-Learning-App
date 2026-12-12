@@ -1,0 +1,32 @@
+= 1398 Do you want to eat?
+tl: Kakain/1 ; ka?/0
+= 1399 Just eat a little.
+tl: Kumain ka/0 ; kahit kaunti./1
+= 1400 I don't care. You're hungry.
+tl: Wala akong pakialam./0 ; Gutom/2 ; ka./1
+= 1401 Then sit down.
+tl: O sige,/0 ; umupo ka./1
+= 1402 Thank you for cooking for me.
+tl: Salamat/0 ; sa pagluluto/1 ; para sa akin./2
+= 1403 Where's your hometown?
+tl: Taga-saan/1 ; ka?/0
+= 1404 Which country?
+tl: Anong bansa?/0
+= 1405 Next time you can come to America.
+tl: Sa susunod,/0 ; puwede kang/1 ; pumunta sa Amerika./2
+= 1406 Come to my house, I'll treat you to a meal.
+tl: Pumunta ka sa bahay ko,/0 ; ililibre kita/1 ; ng pagkain./2
+= 1407 Almost 80 years old.
+tl: Halos/0 ; walumpung taon na./1
+= 1408 Have you lived here all your life?
+tl: Dito ka na ba/0,2 ; tumira buong buhay mo?/1,2
+= 1409 Was it poor here before?
+tl: Mahirap ba/2 ; dito/1 ; dati?/0
+= 1410 Did you grow these vegetables yourselves?
+tl: Kayo/1 ; ba mismo ang nagtanim/1,2 ; ng gulay na ito?/0
+= 1411 Where did you learn Mandarin?
+tl: Saan/1 ; kayo/0 ; natuto ng Mandarin?/2
+= 1412 You still speak better than me.
+tl: Mas magaling/2 ; pa rin kayong magsalita/0,1 ; kaysa sa akin./2
+= 1413 I'm so happy to have met you.
+tl: Masayang-masaya ako/0 ; na nakilala/1 ; ko kayo./2
