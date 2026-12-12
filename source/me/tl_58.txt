@@ -1,0 +1,6 @@
+= 1444 Whose song is this?
+tl: Kanino/0 ; ang kantang ito?/1
+= 1445 Nobody's singing it? Give it to her.
+tl: Walang kakanta?/0 ; Ibigay sa kanya./1
+= 1446 Can you sing it?
+tl: Marunong ka/0 ; bang kumanta nito?/1

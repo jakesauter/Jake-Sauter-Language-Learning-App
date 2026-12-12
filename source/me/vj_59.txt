@@ -1,0 +1,9 @@
+= 1444 Whose song is this?
+vi: Bài này/1 ; của ai vậy?/0
+ja: 誰の{dare no}/0 ; 曲？{kyoku}/1
+= 1445 Nobody's singing it? Give it to her.
+vi: Không ai hát à?/0 ; Đưa cho cô ấy hát./1
+ja: 誰も歌わないの？{daremo utawanai no}/0 ; 彼女に歌ってもらおう。{kanojo ni utatte moraō}/1
+= 1446 Can you sing it?
+vi: Bạn/0 ; hát được không?/1
+ja: 歌える？{utaeru}/0,1

@@ -1,0 +1,32 @@
+@ Karaoke Night | Whose song is this?
+g: whose / song
+y: 邊個點嘅/bin1 go3 dim2 ge3/0 ; 歌呀?/go1 aa3/1
+m: 谁的/shéi de/0 ; 歌?/gē/1
+t: 谁个/sui55 gɔi33/0 ; 歌啊?/gɔ215 a33/1
+s: ¿De quién/0 ; es esta canción?/1
+f: C'est la chanson/1 ; de qui ?/0
+d: Wessen/0 ; Lied ist das?/1
+n: From a reel at a KTV (karaoke) party: a song comes up that nobody picked, so a guy hands the mic to the waitress. Cantonese asks "who picked (點) this song?".
+nt: 谁 sui55 "who", 个 gɔi33 (possessive) and 歌 gɔ215 "song" are in Stephen Li's dictionary.
+
+@ Karaoke Night | Nobody's singing it? Give it to her.
+g: nobody's singing it / give it to her
+y: 冇人唱?/mou5 jan4 coeng3/0 ; 畀佢唱啦。/bei2 keoi5 coeng3 laa1/1
+m: 没人唱?/méi rén chàng/0 ; 给她唱了。/gěi tā chàng le/1
+t: 冇人唱?/mɔu33 ŋin22 tsiaŋ33/0 ; 畀佢唱啦。/i55 kui33 tsiaŋ33 la55/1
+s: ¿Nadie la canta?/0 ; Que la cante ella./1
+f: Personne ne la chante ?/0 ; Donne-la-lui./1
+d: Keiner singt?/0 ; Dann soll sie singen./1
+n: 给她唱 "give her (to) sing" = let her sing it. Cantonese uses 畀 bei2 the same way.
+nt: 冇 mɔu33, 唱 tsiaŋ33 "to sing", 畀 i55 "to give, to let" and 佢 kui33 are in Stephen Li's dictionary.
+
+@ Karaoke Night | Can you sing it?
+g: can you / sing it
+y: 你識唔識/nei5 sik1 m4 sik1/0 ; 唱呀?/coeng3 aa3/1
+m: 会/huì/0 ; 唱吗?/chàng ma/1
+t: 你识唔识/ni33 sɛt55 m22 sɛt55/0 ; 唱啊?/tsiaŋ33 a33/1
+s: ¿Sabes/0 ; cantarla?/1
+f: Tu sais/0 ; la chanter ?/1
+d: Kannst du/0 ; das singen?/1
+n: 会 huì again: "can" as a learned skill. She can, and sings the whole song (not included here).
+nt: 识 sɛt55 "know how to" and 唱 tsiaŋ33 are in Stephen Li's dictionary.

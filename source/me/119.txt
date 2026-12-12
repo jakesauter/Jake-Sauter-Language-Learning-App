@@ -1,0 +1,27 @@
+= 1444 Whose song is this?
+pt: De quem/0 ; é essa música?/1
+fa: این آهنگ کیه؟{in āhang-e kiye?}/0,1
+fw: این آهنگ کیه؟ || in āhang-e kiye?
+la: لمين هالغنية؟{la-mīn hal-ghinniyye?}/0,1
+eg: الأغنية دي بتاعة مين؟ || il-ughniya di btāʿit mīn?
+ms: لمن هذه الأغنية؟ || li-man hādhihi l-ughniya?
+he: של מי השיר הזה?{shel mi ha-shir haze?}/0,1
+tr: Bu şarkı/1 ; kimin?/0
+= 1445 Nobody's singing it? Give it to her.
+pt: Ninguém vai cantar?/0 ; Dá pra ela./1
+fa: کسی نمی‌خونه؟ بدید اون بخونه.{kasi nemikhune? bedid un bekhune.}/0,1
+fw: کسی نمی‌خونه؟ بدید اون بخونه. || kasi nemikhune? bedid un bekhune.
+la: ما حدا عم يغنّي؟ خلّيها هي تغنّي.{mā ḥada ʿam yghanni? khallīha hiyye tghanni.}/0,1
+eg: محدّش بيغنّي؟ خلّيها هي تغنّي. || maḥaddish biyghanni? khallīha hiya tghanni.
+ms: لا أحد يغنّي؟ دعها تغنّي. || lā aḥada yughannī? daʿhā tughannī.
+he: אף אחד לא שר? תנו לה.{af echad lo shar? tnu la.}/0,1
+tr: Kimse söylemiyor mu?/0 ; Ona ver./1
+= 1446 Can you sing it?
+pt: Você sabe/0 ; cantar?/1
+fa: بلدی بخونی؟{baladi bekhuni?}/0,1
+fw: بلدی بخونی؟ || baladi bekhuni?
+la: بتعرفي تغنّيها؟{btaʿrfi tghannīha?}/0,1
+eg: تعرفي تغنّيها؟ || tiʿrafi tghannīha?
+ms: هل تعرفين غناءها؟ || hal taʿrifīna ghināʾahā?
+he: את יודעת לשיר את זה?{at yodaat lashir et ze?}/0,1
+tr: Söyleyebilir/1 ; misin?/0

@@ -1,0 +1,6 @@
+= 1444 Whose song is this?
+it: Di chi/0 ; è questa canzone?/1
+= 1445 Nobody's singing it? Give it to her.
+it: Nessuno la canta?/0 ; Dalla a lei./1
+= 1446 Can you sing it?
+it: Sai/0 ; cantarla?/1
