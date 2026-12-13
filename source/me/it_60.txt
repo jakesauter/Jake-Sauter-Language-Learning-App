@@ -1,0 +1,4 @@
+= 1452 Why the long face?
+it: Perché/0 ; quel muso lungo?/1
+= 1453 Did work go badly today?
+it: Oggi/0 ; al lavoro/1 ; non è andata bene?/2

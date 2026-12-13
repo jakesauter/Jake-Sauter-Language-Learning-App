@@ -1,0 +1,6 @@
+= 1452 Why the long face?
+vi: Sao/0 ; mặt mày cau có vậy?/1
+ja: なんで{nande}/0 ; ふくれっ面してるの？{fukurettsura shiteru no}/1
+= 1453 Did work go badly today?
+vi: Hôm nay/0 ; đi làm/1 ; không suôn sẻ à?/2
+ja: 今日{kyō}/0 ; 仕事{shigoto}/1 ; うまくいかなかった？{umaku ikanakatta}/2

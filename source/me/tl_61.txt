@@ -1,0 +1,4 @@
+= 1452 Why the long face?
+tl: Bakit/0 ; nakasimangot ka?/1
+= 1453 Did work go badly today?
+tl: Hindi ba maganda/2 ; ang trabaho/1 ; ngayon?/0

@@ -1,0 +1,18 @@
+= 1452 Why the long face?
+pt: Por que/0 ; essa cara fechada?/1
+fa: چرا اخمات تو همه؟{cherā akhmāt tu hame?}/0,1
+fw: چرا اخمات تو همه؟ || cherā akhmāt tu hame?
+la: ليش مبوّز؟{lēsh mbawwez?}/0,1
+eg: مالك مكشّر كده ليه؟ || mālak mkashshar kida lēh?
+ms: لماذا أنت عابس؟ || li-mādhā anta ʿābis?
+he: למה הפרצוף הזה?{lama ha-partsuf haze?}/0,1
+tr: Neden/0 ; suratın asık?/1
+= 1453 Did work go badly today?
+pt: Hoje/0 ; o trabalho/1 ; não foi bem?/2
+fa: امروز سر کار خوب پیش نرفت؟{emruz sar-e kār khub pish naraft?}/0,1,2
+fw: امروز سر کار خوب پیش نرفت؟ || emruz sar-e kār khub pish naraft?
+la: اليوم الشغل ما مشي منيح؟{l-yōm esh-shoghl mā meshi mnīḥ?}/0,1,2
+eg: الشغل النهارده ما مشيش كويس؟ || ish-shughl in-naharda ma-mshīsh kwayyis?
+ms: ألم يسر العمل جيداً اليوم؟ || a-lam yasiri l-ʿamalu jayyidan al-yawm?
+he: היום בעבודה לא הלך טוב?{ha-yom ba-avoda lo halakh tov?}/0,1,2
+tr: Bugün/0 ; iş/1 ; iyi geçmedi mi?/2
