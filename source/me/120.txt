@@ -1,0 +1,9 @@
+= 1447 Actually, what's so scary about rain?
+pt: Na verdade,/0 ; o que tem de/2 ; tão assustador/3 ; na chuva?/1
+fa: اصلاً بارون چه ترسی داره؟{asalan bārun che tarsi dāre?}/0,1,2,3
+fw: اصلاً بارون چه ترسی داره؟ || asalan bārun che tarsi dāre?
+la: أصلاً شو المخيف بالشتي؟{aṣlan shu l-mukhīf bish-shiti?}/0,1,2,3
+eg: هو المطر فيه إيه يخوّف أصلاً؟ || huwwa l-maṭar fīh ēh yikhawwif aṣlan?
+ms: في الحقيقة، ما المخيف في المطر؟ || fī l-ḥaqīqa, mā l-mukhīf fī l-maṭar?
+he: בעצם, מה מפחיד בגשם?{be-etsem, ma mafchid ba-geshem?}/0,1,2,3
+tr: Aslında/0 ; yağmurun/1 ; nesi/2 ; korkunç ki?/3
