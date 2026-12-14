@@ -1,0 +1,45 @@
+= 1460 Hong Kong-style afternoon tea set
+pt: Combo/2 ; de chá da tarde/1 ; estilo Hong Kong/0
+fa: ست عصرانه به سبک هنگ‌کنگی{set-e asrāne be sabk-e hongkongi}/0,1,2
+fw: ست عصرانه به سبک هنگ‌کنگی || set-e asrāne be sabk-e hongkongi
+la: عصرونية على الطريقة الهونغ كونغية{ʿaṣrūniyye ʿala ṭ-ṭarīʾa l-hong kongiyye}/0,1,2
+eg: وجبة شاي العصر على طريقة هونج كونج || wagbit shāy il-ʿaṣr ʿala ṭarīʾit hong kong
+ms: وجبة شاي العصر على طريقة هونغ كونغ || wajbatu shāyi l-ʿaṣr ʿalā ṭarīqati hūnġ kūnġ
+he: סט תה של אחר הצהריים בסגנון הונג קונג{set te shel akhar ha-tsohorayim be-signon hong kong}/0,1,2
+tr: Hong Kong usulü/0 ; ikindi çayı/1 ; menüsü/2
+= 1461 Hong Kong-style French toast
+pt: Rabanada/1 ; estilo Hong Kong/0
+fa: نان تست فرانسوی هنگ‌کنگی{nān-e tost-e farānsavi-ye hongkongi}/0,1
+fw: نان تست فرانسوی هنگ‌کنگی || nān-e tost-e farānsavi-ye hongkongi
+la: توست فرنسي عالطريقة الهونغ كونغية{tost faransi ʿa-ṭ-ṭarīʾa l-hong kongiyye}/0,1
+eg: فرنش توست على طريقة هونج كونج || french tost ʿala ṭarīʾit hong kong
+ms: خبز محمص فرنسي على طريقة هونغ كونغ || khubzun muḥammaṣun faransiyyun ʿalā ṭarīqati hūnġ kūnġ
+he: פרנץ' טוסט בסגנון הונג קונג{french tost be-signon hong kong}/0,1
+tr: Hong Kong usulü/0 ; yumurtalı ekmek/1
+= 1462 Today I had a really tasty lunch.
+pt: Hoje/0 ; comi/1 ; um almoço/3 ; delicioso./2
+fa: امروز یه ناهار خیلی خوشمزه خوردم.{emruz ye nāhār-e kheyli khoshmaze khordam.}/0,1,2,3
+fw: امروز یه ناهار خیلی خوشمزه خوردم. || emruz ye nāhār-e kheyli khoshmaze khordam.
+la: اليوم أكلت غدا كتير طيّب.{l-yōm akalt ghada ktīr ṭayyeb.}/0,1,2,3
+eg: النهارده أكلت غدا حلو قوي. || in-naharda akalt ghada ḥilw awi.
+ms: اليوم تناولت غداءً لذيذاً جداً. || al-yawma tanāwaltu ghadāʾan ladhīdhan jiddan.
+he: היום אכלתי ארוחת צהריים טעימה מאוד.{ha-yom akhalti arukhat tsohorayim teima meod.}/0,1,2,3
+tr: Bugün/0 ; çok lezzetli/2 ; bir öğle yemeği/3 ; yedim./1
+= 1463 Don't be mad! I just want to help!
+pt: Não fica bravo!/0,1 ; Só quero/2 ; te ajudar!/3
+fa: ناراحت نشو! فقط می‌خوام کمکت کنم!{nārāhat nasho! faqat mikhām komaket konam!}/0,1,2,3
+fw: ناراحت نشو! فقط می‌خوام کمکت کنم! || nārāhat nasho! faqat mikhām komaket konam!
+la: لا تزعل! بدي ساعدك بس!{lā tizʿal! baddi sāʿdak bass!}/0,1,2,3
+eg: ما تزعلش! أنا بس عايز أساعدك! || ma tizʿalsh! ana bass ʿāyez asaʿdak!
+ms: لا تغضب! أريد فقط أن أساعدك! || lā taghḍab! urīdu faqaṭ an usāʿidak!
+he: אל תכעס! אני רק רוצה לעזור לך!{al tikh'as! ani rak rotse laazor lekha!}/0,1,2,3
+tr: Kızma!/0,1 ; Sadece yardım etmek istiyorum!/2,3
+= 1464 Just hold back the K sound.
+pt: É só/2 ; segurar/1 ; o som do K./0
+fa: فقط صدای «ک» رو نگه دار.{faqat sedā-ye "k" ro negah dār.}/0,1,2
+fw: فقط صدای «ک» رو نگه دار. || faqat sedā-ye "k" ro negah dār.
+la: بس امسك صوت الـK.{bass imsik ṣōt el-K.}/0,1,2
+eg: بس امسك صوت الـK. || bass imsik ṣōt il-K.
+ms: فقط احبس صوت الكاف. || faqaṭ iḥbis ṣawta l-kāf.
+he: פשוט תעצור את הצליל K.{pashut taatsor et ha-tslil K.}/0,1,2
+tr: K sesini/0 ; tutman/1 ; yeterli./2

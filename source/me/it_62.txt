@@ -1,0 +1,10 @@
+= 1460 Hong Kong-style afternoon tea set
+it: Menù/2 ; tè del pomeriggio/1 ; alla Hong Kong/0
+= 1461 Hong Kong-style French toast
+it: French toast/1 ; alla Hong Kong/0
+= 1462 Today I had a really tasty lunch.
+it: Oggi/0 ; ho mangiato/1 ; un pranzo/3 ; buonissimo./2
+= 1463 Don't be mad! I just want to help!
+it: Non arrabbiarti!/0,1 ; Voglio solo/2 ; aiutarti!/3
+= 1464 Just hold back the K sound.
+it: Trattieni/1 ; il suono K,/0 ; e basta./2

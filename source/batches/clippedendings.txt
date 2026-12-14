@@ -1,0 +1,54 @@
+@ Clipped Endings | Hong Kong-style afternoon tea set
+g: Hong Kong-style / afternoon tea / set
+y: 港式/gong2 sik1/0 ; 下午茶/haa6 ng5 caa4/1 ; 餐/caan1/2
+m: 港式/gǎng shì/0 ; 下午茶/xià wǔ chá/1 ; 套餐/tào cān/2
+t: 港式/kɔŋ55 sek55/0? ; 下昼茶/ha32 dziu33 tsa22/1? ; 餐/tan33/2
+s: Menú/2 ; de merienda/1 ; al estilo de Hong Kong/0
+f: Formule/2 ; goûter/1 ; à la hongkongaise/0
+d: Nachmittagstee-/1 ; Menü/2 ; nach Hongkonger Art/0
+n: From a reel by a Cantonese tutor about the most common pronunciation mistake. 式 sik1 ends in a held k: close your throat but let no puff of air out. Saying "sik-kuh" sounds foreign. A 下午茶餐 at a cha chaan teng comes with a drink and a snack.
+nt: 餐 tan33 "meal" and 茶 tsa22 "tea" are in Stephen Li's dictionary; 港式 and 下昼 "afternoon" are not confirmed here.
+
+@ Clipped Endings | Hong Kong-style French toast
+g: Hong Kong-style / French toast
+y: 港式/gong2 sik1/0 ; 西多士/sai1 do1 si2/1
+m: 港式/gǎng shì/0 ; 西多士/xī duō shì/1
+t: 港式/kɔŋ55 sek55/0? ; 西多士/ɬai33 dɔ55 si215/1
+s: Tostada francesa/1 ; al estilo de Hong Kong/0
+f: Pain perdu/1 ; à la hongkongaise/0
+d: French Toast/1 ; nach Hongkonger Art/0
+n: 西多士 sai1 do1 si2, "Western toast" from English "toast": deep-fried bread with peanut butter, butter and syrup. The tutor's tip: the k in 式 is held, not popped. Mandarin outside Hong Kong says 法式吐司 fǎ shì tǔ sī.
+nt: 西 ɬai33 "west" and 多士 dɔ55 si215 "toast" are in Stephen Li's dictionary.
+
+@ Clipped Endings | Today I had a really tasty lunch.
+g: today / I ate / a really tasty / lunch
+y: 今日/gam1 jat6/0 ; 我食咗/ngo5 sik6 zo2/1 ; 個好好食嘅/go3 hou2 hou2 sik6 ge3/2 ; 午餐/ng5 caan1/3
+m: 今天/jīn tiān/0 ; 我吃了/wǒ chī le/1 ; 一顿很好吃的/yí dùn hěn hǎo chī de/2 ; 午餐/wǔ cān/3
+t: 今日/gim33 ŋit21/0 ; 我食啊/ŋɔi33 sek32 a33/1? ; 个好好食嘅/gɔi33 hɔu55 hɔu55 sek32 kɛ33/2? ; 晏昼/an33 dziu33/3?
+s: Hoy/0 ; comí/1 ; un almuerzo/3 ; buenísimo./2
+f: Aujourd'hui,/0 ; j'ai mangé/1 ; un déjeuner/3 ; super bon./2
+d: Heute/0 ; hatte ich/1 ; ein richtig leckeres/2 ; Mittagessen./3
+n: The tutor's example: 日 jat6 and 食 sik6 end in a held t and k. Drop them completely and it sounds Mandarin-accented; pop them and it sounds foreign. In the reel he says "lunch" in English, as many Hong Kongers do.
+nt: 今日 gim33 ŋit21, 个 gɔi33 and 好 hɔu55 are in Stephen Li's dictionary; 食 sek32 and 晏昼 "lunch" are not confirmed.
+
+@ Clipped Endings | Don't be mad! I just want to help!
+g: don't / be mad / I just want / to help you
+y: 唔好/m4 hou2/0 ; 嬲!/nau1/1 ; 我想/ngo5 soeng2/2 ; 幫你咋!/bong1 nei5 zaa3/3
+m: 别/bié/0 ; 生气!/shēng qì/1 ; 我只是想/wǒ zhǐ shì xiǎng/2 ; 帮你!/bāng nǐ/3
+t: 唔好/mɔu55/0 ; 嬲!/nəu33/1 ; 我想/ŋɔi33 ɬiaŋ55/2 ; 帮你咋!/bɔŋ33 ni33 tsa33/3?
+s: ¡No te enojes!/0,1 ; ¡Solo quiero/2 ; ayudarte!/3
+f: Ne te fâche pas !/0,1 ; Je veux juste/2 ; t'aider !/3
+d: Sei nicht sauer!/0,1 ; Ich will/2 ; dir nur helfen!/3
+n: The reel's caption, to the learner he corrected. 咋 zaa3 at the end means "only", so 我想幫你咋 = "I only want to help you". 嬲 nau1 is everyday Cantonese for "angry".
+nt: 唔好 mɔu55, 嬲 nəu33, 想 ɬiaŋ55 and 帮 bɔŋ33 are in Stephen Li's dictionary; the ending 咋 tsa33 is not confirmed.
+
+@ Clipped Endings | Just hold back the K sound.
+g: the K sound / hold it back / that's all
+y: 個K音/go3 kei1 jam1/0 ; 收住/sau1 zyu6/1 ; 就得/zau6 dak1/2
+m: 那个K音/nà ge K yīn/0 ; 收住/shōu zhù/1 ; 就行/jiù xíng/2
+t: 个K音/gɔi33 kei33 yim33/0? ; 收住/siu33 tsi32/1? ; 就得/tiu32 ak55/2?
+s: Basta con/2 ; retener/1 ; el sonido K./0
+f: Il suffit/2 ; de retenir/1 ; le son K./0
+d: Den K-Laut/0 ; einfach/2 ; zurückhalten./1
+n: The reel's tip. Syllables ending in p, t or k (入聲 "entering tones") are held, not released: close your lips or throat and stop. The same is true in Taishanese.
+nt: 个 gɔi33 is in Stephen Li's dictionary; the rest of this line is not confirmed.
