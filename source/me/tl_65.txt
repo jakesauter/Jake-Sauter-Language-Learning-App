@@ -1,0 +1,12 @@
+= 1471 Are you comfortable?
+tl: Komportable/1 ; ka ba?/0
+= 1472 I'm OK.
+tl: Okay/1 ; lang ako./0
+= 1473 Come try it yourself!
+tl: Halika,/0 ; subukan mo/1 ; mismo!/2
+= 1474 Do you like your job?
+tl: Gusto mo ba/0,1 ; ang trabaho mo?/2
+= 1475 I really like my job.
+tl: Gustong-gusto ko/0,1 ; ang trabaho ko./2
+= 1476 Your job is so cool!
+tl: Ang astig/1 ; ng trabaho mo!/0

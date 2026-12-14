@@ -1,0 +1,65 @@
+@ Cliff Walk Chat | Are you comfortable?
+g: you / comfortable?
+y: 你/nei5/0 ; 舒唔舒服呀?/syu1 m4 syu1 fuk6 aa3/1
+m: 你/nǐ/0 ; 舒服吗?/shū fu ma/1
+t: 你/ni33/0 ; 舒唔舒服啊?/si33 m22 si33 fək32 a33/1?
+s: ¿Estás/0 ; cómodo?/1
+f: Tu es/0 ; à l'aise ?/1
+d: Ist es/0 ; bequem?/1
+n: From a reel of a learner practicing Mandarin on a cliffside walkway, chatting with a worker sitting on the rail. He asks 你舒服吗 nǐ shū fu ma. Cantonese asks with "A-not-A": 舒唔舒服 "comfortable or not".
+nt: 舒服 si33 fək32 is not confirmed in Stephen Li's dictionary.
+
+@ Cliff Walk Chat | I'm OK.
+g: pretty / good
+y: 都/dou1/0 ; 幾好/gei2 hou2/1
+m: 还/hái/0 ; 好/hǎo/1
+t: 都/u33/0 ; 几好/gi55 hɔu55/1
+s: Estoy/0 ; bien./1
+f: Ça va/0 ; bien./1
+d: Geht/0 ; schon./1
+n: The worker's first answer: 还好 hái hǎo, "not bad, I'm OK". Later he admits it's 不舒服 bù shū fu, uncomfortable. Cantonese says 都幾好 dou1 gei2 hou2, "pretty good".
+nt: 都 u33 and 几好 gi55 hɔu55 are in Stephen Li's dictionary.
+
+@ Cliff Walk Chat | Come try it yourself!
+g: come / try it / yourself
+y: 你自己/nei5 zi6 gei2/2 ; 嚟/lai4/0 ; 試吓!/si3 haa5/1
+m: 你自己/nǐ zì jǐ/2 ; 来/lái/0 ; 感受一下!/gǎn shòu yí xià/1
+t: 你自己/ni33 du32 gi55/2 ; 来/lɔi22/0 ; 试下!/si33 ha21/1
+s: ¡Ven/0 ; a probarlo/1 ; tú mismo!/2
+f: Viens/0 ; essayer/1 ; toi-même !/2
+d: Komm/0 ; und probier's/1 ; selbst!/2
+n: Asked why it's uncomfortable, the worker laughs: 你来感受一下，你也不舒服 "come feel it yourself, you'd be uncomfortable too." 一下 yí xià (Cantonese 吓 haa5) softens a verb: "have a go".
+nt: 自己 du32 gi55 and 来 lɔi22 are in Stephen Li's dictionary; 试下 si33 ha21 matches earlier cards.
+
+@ Cliff Walk Chat | Do you like your job?
+g: you / like / your job?
+y: 你/nei5/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 你份工呀?/nei5 fan6 gung1 aa3/2
+m: 你/nǐ/0 ; 喜不喜欢/xǐ bu xǐ huan/1 ; 你的工作?/nǐ de gōng zuò/2
+t: 你/ni33/0 ; 钟唔钟意/dzəŋ33 m22 dzəŋ33 yi33/1 ; 你份工啊?/ni33 fun32 gəŋ33 a33/2?
+s: ¿Te/0 ; gusta/1 ; tu trabajo?/2
+f: Tu aimes/0,1 ; ton travail ?/2
+d: Magst du/0,1 ; deine Arbeit?/2
+n: The reel asks 你喜欢你的工作吗 nǐ xǐ huan nǐ de gōng zuò ma; the worker says 对 duì, "yes". Cantonese counts a job with 份 fan6: 份工 "a job".
+nt: 钟意 dzəŋ33 yi33 is in Stephen Li's dictionary; 份工 fun32 gəŋ33 is not confirmed.
+
+@ Cliff Walk Chat | I really like my job.
+g: I / really like / my job
+y: 我/ngo5/0 ; 好鍾意/hou2 zung1 ji3/1 ; 我份工/ngo5 fan6 gung1/2
+m: 我/wǒ/0 ; 非常喜欢/fēi cháng xǐ huan/1 ; 我的工作/wǒ de gōng zuò/2
+t: 我/ŋɔi33/0 ; 好钟意/hɔu55 dzəŋ33 yi33/1 ; 我份工/ŋɔi33 fun32 gəŋ33/2?
+s: Me/0 ; gusta mucho/1 ; mi trabajo./2
+f: J'aime/0 ; beaucoup/1 ; mon travail./2
+d: Ich mag/0 ; meine Arbeit/2 ; sehr./1
+n: The worker's answer: 我非常喜欢我的工作 wǒ fēi cháng xǐ huan wǒ de gōng zuò. 非常 fēi cháng "extremely" is a step up from 很 hěn.
+nt: 钟意 dzəŋ33 yi33 is in Stephen Li's dictionary; 份工 fun32 gəŋ33 is not confirmed.
+
+@ Cliff Walk Chat | Your job is so cool!
+g: your job / is so cool!
+y: 你份工/nei5 fan6 gung1/0 ; 好型呀!/hou2 jing4 aa3/1
+m: 你的工作/nǐ de gōng zuò/0 ; 很酷!/hěn kù/1
+t: 你份工/ni33 fun32 gəŋ33/0? ; 好型啊!/hɔu55 yein22 a33/1
+s: ¡Tu trabajo/0 ; es genial!/1
+f: Ton travail/0 ; est trop cool !/1
+d: Dein Job/0 ; ist so cool!/1
+n: The reel ends with 哈哈你的工作很酷 "haha, your job is cool!" 酷 kù is borrowed from English "cool"; Cantonese says 型 jing4 instead.
+nt: 型 yein22 "cool, stylish" is in Stephen Li's dictionary; 份工 fun32 gəŋ33 is not confirmed.

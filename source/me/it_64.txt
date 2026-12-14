@@ -1,0 +1,12 @@
+= 1471 Are you comfortable?
+it: Stai/0 ; comodo?/1
+= 1472 I'm OK.
+it: Sto/0 ; bene./1
+= 1473 Come try it yourself!
+it: Vieni/0 ; a provare/1 ; tu stesso!/2
+= 1474 Do you like your job?
+it: Ti piace/0,1 ; il tuo lavoro?/2
+= 1475 I really like my job.
+it: Mi piace/0 ; molto/1 ; il mio lavoro./2
+= 1476 Your job is so cool!
+it: Il tuo lavoro/0 ; è fichissimo!/1
