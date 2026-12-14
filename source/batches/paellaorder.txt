@@ -1,0 +1,65 @@
+@ Ordering Paella | Could you give us paella for five people?
+g: could you give us / paella / for five people?
+y: 唔該畀我哋/m4 goi1 bei2 ngo5 dei6/0 ; 五個人嘅/ng5 go3 jan4 ge3/2 ; 海鮮飯/hoi2 sin1 faan6/1
+m: 请给我们/qǐng gěi wǒ men/0 ; 五个人的/wǔ gè rén de/2 ; 海鲜饭/hǎi xiān fàn/1
+t: 唔该畀我地/m22 gɔi33 i55 ŋɔi33 ei32/0 ; 五个人嘅/m55 gɔi33 ŋin22 kɛ33/2 ; 海鲜饭/hɔi55 ɬein33 fan32/1?
+s: ¿Nos das/0 ; paella/1 ; para cinco personas?/2
+f: Vous pouvez nous donner/0 ; une paella/1 ; pour cinq personnes ?/2
+d: Könnt ihr uns/0 ; Paella/1 ; für fünf Personen geben?/2
+n: From a reel of a learner ordering in Spanish for family friends at a restaurant in Spain. She opens with ¿Nos das paella para 5 personas? "Will you give us paella for 5?" Spain uses the friendly tú form even with waiters. Paella is a Spanish rice dish; Chinese calls it 海鲜饭 "seafood rice".
+nt: 畀 i55, 五 m55 and 饭 fan32 are in Stephen Li's dictionary; 海鲜饭 as one word is not confirmed.
+
+@ Ordering Paella | And also spicy potatoes, please.
+g: and also / spicy potatoes / please
+y: 仲要/zung6 jiu3/0 ; 辣薯仔/laat6 syu4 zai2/1 ; 唔該/m4 goi1/2
+m: 还要/hái yào/0 ; 辣土豆/là tǔ dòu/1 ; 谢谢/xiè xie/2
+t: 都要/du55 yiau33/0 ; 辣薯仔/lat32 si22 dɔi55/1 ; 唔该/m22 gɔi33/2
+s: Y también/0 ; patatas bravas,/1 ; por favor./2
+f: Et aussi/0 ; des patatas bravas,/1 ; s'il vous plaît./2
+d: Und auch/0 ; Patatas bravas,/1 ; bitte./2
+n: Next she adds y también patatas bravas, por favor. Patatas bravas are fried potato chunks with a spicy sauce, a classic Spanish tapa. Cantonese 唔該 m4 goi1 is the "please / thanks" for asking someone to do something.
+nt: 辣 lat32, 薯仔 si22 dɔi55 and 唔该 m22 gɔi33 are in Stephen Li's dictionary.
+
+@ Ordering Paella | Do you have squid?
+g: do you have / squid?
+y: 有冇/jau5 mou5/0 ; 魷魚呀?/jau4 jyu2 aa3/1
+m: 有/yǒu/0 ; 鱿鱼吗?/yóu yú ma/1
+t: 有冇/yiu33 mɔu55/0 ; 鱿鱼啊?/yiu22 ŋui22 a33/1?
+s: ¿Tenéis/0 ; calamares?/1
+f: Vous avez/0 ; des calamars ?/1
+d: Habt ihr/0 ; Calamari?/1
+n: She asks ¿Tenéis calamares a la andaluza? "Do you have Andalusian-style squid?" Tenéis is the Spain-only "you all have". Cantonese asks with 有冇 "have or not".
+nt: 有冇 yiu33 mɔu55 is in Stephen Li's dictionary; 鱿鱼 yiu22 ŋui22 is not confirmed (炒鱿鱼 is listed).
+
+@ Ordering Paella | Yes, we'd like to try them.
+g: yes / we'd like / to try them
+y: 係呀,/hai6 aa3/0 ; 我哋想/ngo5 dei6 soeng2/1 ; 試吓/si3 haa5/2
+m: 对,/duì/0 ; 我们想/wǒ men xiǎng/1 ; 试一下/shì yí xià/2
+t: 系啊,/hai32 a33/0 ; 我地想/ŋɔi33 ei32 ɬiaŋ55/1 ; 试下/si33 ha21/2
+s: Sí,/0 ; nos gustaría/1 ; probarlos./2
+f: Oui,/0 ; on aimerait/1 ; les goûter./2
+d: Ja,/0 ; wir möchten/1 ; sie probieren./2
+n: The waiter says they have southern-style squid instead, and she answers Sí, nos gustaría probarlos, "yes, we'd like to try them". Nos gustaría is the polite "we would like".
+nt: 想 ɬiaŋ55 appears in Stephen Li's dictionary (想攞); 我地 and 试下 match earlier cards.
+
+@ Ordering Paella | And to drink, three Cokes.
+g: and to drink / three Cokes
+y: 飲嘢就要/jam2 je5 zau6 jiu3/0 ; 三支可樂/saam1 zi1 ho2 lok6/1
+m: 喝的要/hē de yào/0 ; 三瓶可乐/sān píng kě lè/1
+t: 饮嘅要/ŋim55 kɛ33 yiau33/0 ; 三支可乐/ɬam33 dzi33 hɔ55 lɔk32/1
+s: Y para tomar,/0 ; tres Coca-Colas./1
+f: Et à boire,/0 ; trois Coca./1
+d: Und zu trinken/0 ; drei Cola./1
+n: For drinks: y para tomar nos das… tres Coca-Colas originales. In Spain tomar "take" is the everyday word for having a drink. Cantonese counts bottles with 支 zi1, the classifier for long, thin things.
+nt: 饮 ŋim55, 三 ɬam33, 支 dzi33 and 可乐 hɔ55 lɔk32 are in Stephen Li's dictionary.
+
+@ Ordering Paella | Lemon or orange?
+g: lemon / or / orange?
+y: 檸檬/ning4 mung1/0 ; 定係/ding6 hai6/1 ; 橙呀?/caang2 aa3/2
+m: 柠檬/níng méng/0 ; 还是/hái shi/1 ; 橙子?/chéng zi/2
+t: 柠檬/nein22 məŋ55/0 ; 定系/ein32 hai32/1? ; 橙啊?/tsaŋ225 a33/2
+s: ¿Limón/0 ; o/1 ; naranja?/2
+f: Citron/0 ; ou/1 ; orange ?/2
+d: Zitrone/0 ; oder/1 ; Orange?/2
+n: Someone asks which Fanta flavor: ¿Limón o naranja? and the answer is ¡Naranja! In a question, Cantonese "or" is 定係 ding6 hai6, Mandarin 还是 hái shi.
+nt: 柠檬 nein22 məŋ55 and 橙 tsaŋ225 are in Stephen Li's dictionary; 定系 ein32 hai32 is not confirmed.

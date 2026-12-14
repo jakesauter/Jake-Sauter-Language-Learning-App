@@ -1,0 +1,54 @@
+= 1477 Could you give us paella for five people?
+pt: Pode nos dar/0 ; uma paella/1 ; para cinco pessoas?/2
+fa: میشه یه پائلا برای پنج نفر بهمون بدین؟{mishe ye pāelā barāye panj nafar behemun bedin?}/0,1,2
+fw: میشه یه پائلا برای پنج نفر بهمون بدین؟ || mishe ye pāelā barāye panj nafar behemun bedin?
+la: فيك تعطينا باييا لخمس أشخاص؟{fīk taʿṭīna bāyēlla la-khams ashkhāṣ?}/0,1,2
+eg: ممكن تدّينا باييلا لخمس أشخاص؟ || momken teddīna bāyēlla li-khamas ashkhāṣ?
+ms: هل يمكنك أن تعطينا باييا لخمسة أشخاص؟ || hal yumkinuka an tuʿṭiyanā bāyēlla li-khamsati ashkhāṣ?
+he: אפשר לקבל פאייה לחמישה אנשים?{efshar lekabel paella le-khamisha anashim?}/0,1,2
+tr: Beş kişilik/2 ; paella/1 ; verir misiniz?/0
+= 1478 And also spicy potatoes, please.
+pt: E também/0 ; batatas bravas,/1 ; por favor./2
+fa: و سیب‌زمینی تند هم، لطفاً.{va sibzamini-ye tond ham, lotfan.}/0,1,2
+fw: و سیب‌زمینی تند هم، لطفاً. || va sibzamini-ye tond ham, lotfan.
+la: وكمان بطاطا حرّة، من فضلك.{w kamān baṭāṭa ḥarra, min faḍlak.}/0,1,2
+eg: وكمان بطاطس حرّاقة، لو سمحت. || wi kamān baṭāṭes ḥarrāʾa, law samaḥt.
+ms: وأيضاً بطاطا حارة، من فضلك. || wa-ayḍan baṭāṭā ḥārra, min faḍlik.
+he: וגם תפוחי אדמה חריפים, בבקשה.{ve-gam tapukhey adama kharifim, bevakasha.}/0,1,2
+tr: Bir de/0 ; acılı patates,/1 ; lütfen./2
+= 1479 Do you have squid?
+pt: Vocês têm/0 ; lula?/1
+fa: کالاماری دارین؟{kālāmāri dārin?}/0,1
+fw: کالاماری دارین؟ || kālāmāri dārin?
+la: عندكن حبّار؟{ʿandkon ḥabbār?}/0,1
+eg: عندكم كاليماري؟ || ʿandokom kalimāri?
+ms: هل لديكم حبّار؟ || hal ladaykum ḥabbār?
+he: יש לכם קלמרי?{yesh lakhem kalamari?}/0,1
+tr: Kalamar/1 ; var mı?/0
+= 1480 Yes, we'd like to try them.
+pt: Sim,/0 ; a gente gostaria/1 ; de experimentar./2
+fa: آره، دوست داریم امتحانش کنیم.{āre, dust dārim emtehānesh konim.}/0,1,2
+fw: آره، دوست داریم امتحانش کنیم. || āre, dust dārim emtehānesh konim.
+la: إيه، منحب نجرّبن.{ē, mnḥebb njarrebon.}/0,1,2
+eg: أيوه، نحب نجرّبها. || aywa, neḥebb negarrabha.
+ms: نعم، نودّ أن نجرّبها. || naʿam, nawaddu an nujarribahā.
+he: כן, נשמח לטעום.{ken, nismakh litom.}/0,1,2
+tr: Evet,/0 ; denemek/2 ; isteriz./1
+= 1481 And to drink, three Cokes.
+pt: E pra beber,/0 ; três Coca-Colas./1
+fa: برای نوشیدنی هم سه تا کوکا.{barāye nushidani ham se tā kokā.}/0,1
+fw: برای نوشیدنی هم سه تا کوکا. || barāye nushidani ham se tā kokā.
+la: وللشرب، تلات كوكا.{w lal-shurb, tlēt kōka.}/0,1
+eg: وللشرب، تلاتة كوكاكولا. || wi lel-shorb, talāta koka-kola.
+ms: وللشرب، ثلاث كوكاكولا. || wa-lil-shurb, thalāthu kōkākōlā.
+he: ולשתות, שלוש קוקה-קולה.{u-lishtot, shalosh koka-kola.}/0,1
+tr: İçecek olarak da/0 ; üç kola./1
+= 1482 Lemon or orange?
+pt: Limão/0 ; ou/1 ; laranja?/2
+fa: لیمو یا پرتقال؟{limu yā porteghāl?}/0,1,2
+fw: لیمو یا پرتقال؟ || limu yā porteghāl?
+la: ليمون ولّا برتقان؟{laymūn walla burd'ān?}/0,1,2
+eg: لمون ولّا برتقان؟ || lamūn walla borto'ān?
+ms: ليمون أم برتقال؟ || laymūn am burtuqāl?
+he: לימון או תפוז?{limon o tapuz?}/0,1,2
+tr: Limon/0 ; mu/1 ; portakal mı?/2
