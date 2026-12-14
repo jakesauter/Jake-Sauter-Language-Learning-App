@@ -1,0 +1,65 @@
+@ Palm Sugar Stand | Auntie, what are you selling?
+g: auntie / you sell / what?
+y: 阿姨/aa3 ji1/0 ; 你賣/nei5 maai6/1 ; 乜嘢呀?/mat1 je5 aa3/2
+m: 阿姨/ā yí/0 ; 你卖/nǐ mài/1 ; 什么呀?/shén me ya/2
+t: 阿姨/a33 yi21/0? ; 你卖/ni33 mai32/1 ; 乜嘢啊?/mɔt55 yia33 a33/2
+s: Señora,/0 ; ¿qué/2 ; vende?/1
+f: Madame,/0 ; vous vendez/1 ; quoi ?/2
+d: Tante,/0 ; was/2 ; verkaufen Sie?/1
+n: From a reel where a traveler buys palm sugar at a roadside stand in the Mekong Delta, Vietnam. Vietnamese: "Cô bán gì?" Cô, like Cantonese 阿姨 aa3 ji1, is a warm way to address a woman about your parents' age.
+nt: 卖 mai32 "to sell" is in Stephen Li's dictionary; 阿姨 a33 yi21 matches earlier cards but is not confirmed.
+
+@ Palm Sugar Stand | It's palm sugar.
+g: it's / palm sugar
+y: 係/hai6/0 ; 棕櫚糖/zung1 leoi4 tong4/1
+m: 是/shì/0 ; 棕榈糖/zōng lǘ táng/1
+t: 系/hai32/0 ; 棕榈糖/dzəŋ33 lui22 hɔŋ22/1?
+s: Es/0 ; azúcar de palma./1
+f: C'est/0 ; du sucre de palme./1
+d: Das ist/0 ; Palmzucker./1
+n: Vietnamese: "đường thốt nốt", sugar boiled down from the sap of the sugar palm and sold in little cakes. 糖 tong4 / táng is "sugar" in all three Chinese languages.
+nt: 系 hai32 and 糖 hɔŋ22 "sugar" are in Stephen Li's dictionary; 棕榈 "palm" is not.
+
+@ Palm Sugar Stand | That's the tree people make sugar from.
+g: that tree / people use it / to make sugar
+y: 嗰棵樹/go2 po1 syu6/0 ; 人哋用嚟/jan4 dei6 jung6 lai4/1 ; 整糖㗎/zing2 tong4 gaa3/2
+m: 那棵树/nà kē shù/0 ; 人家用来/rén jiā yòng lái/1 ; 做糖的/zuò táng de/2
+t: 阿樖树/a33 pɔ33 si32/0? ; 人家用来/ŋin22 ka33 yəŋ32 lɔi22/1? ; 整糖嘅/dzein55 hɔŋ22 kɛ33/2?
+s: De ese árbol/0 ; la gente/1 ; saca el azúcar./2
+f: C'est avec cet arbre/0 ; que les gens/1 ; font le sucre./2
+d: Aus diesem Baum/0 ; machen die Leute Zucker./1,2
+n: Vietnamese: "Cây đó người ta làm đường á." 人哋 jan4 dei6 / 人家 rén jiā "other people" is the everyday way to say "people" in general.
+nt: 树 si32 "tree", 用 yəŋ32 "to use", 整 dzein55 "to make" and 糖 hɔŋ22 are in Stephen Li's dictionary; "that" 阿 and the classifier 樖 are not confirmed.
+
+@ Palm Sugar Stand | Yes, just scan the code.
+g: yes / just scan / the code
+y: 係呀/hai6 aa3/0 ; 掃/sou3/1 ; 個碼就得/go3 maa5 zau6 dak1/2
+m: 对呀/duì ya/0 ; 扫/sǎo/1 ; 个码就行/gè mǎ jiù xíng/2
+t: 系啊/hai32 a33/0 ; 扫/ɬɔu33/1 ; 个码就得/gɔi33 ma21 tiu32 ak55/2?
+s: Sí,/0 ; escanee/1 ; el código./2
+f: Oui,/0 ; scannez/1 ; le code./2
+d: Ja,/0 ; scannen Sie/1 ; einfach den Code./2
+n: Vietnamese: "Đúng rồi, quét mã." Even small village stands in Vietnam take QR-code payments. Chinese also says 扫码 "sweep the code" for scanning.
+nt: 扫 ɬɔu33 "to sweep" and 个 gɔi33 are in Stephen Li's dictionary; 码 ma21 for a payment code and 就得 are not confirmed.
+
+@ Palm Sugar Stand | What did you give her earlier?
+g: earlier / you gave her / what?
+y: 頭先/tau4 sin1/0 ; 你俾咗佢/nei5 bei2 zo2 keoi5/1 ; 乜嘢呀?/mat1 je5 aa3/2
+m: 刚才/gāng cái/0 ; 你给了她/nǐ gěi le tā/1 ; 什么呀?/shén me ya/2
+t: 头先/həu22 ɬein335/0 ; 你畀啊佢/ni33 i55 a33 kui33/1? ; 乜嘢啊?/mɔt55 yia33 a33/2
+s: ¿Qué/2 ; le diste/1 ; hace un rato?/0
+f: Tu lui as donné/1 ; quoi/2 ; tout à l'heure ?/0
+d: Was/2 ; hast du ihr vorhin gegeben?/0,1
+n: Asked by a group of village aunties. Vietnamese: "Hồi nãy cháu cho gì người ta?" They call him cháu, "grandchild", the way older people address someone young.
+nt: 头先 həu22 ɬein335 "just a while ago", 畀 i55 "to give" and 佢 kui33 are in Stephen Li's dictionary; 啊 a33 as the past marker is not confirmed.
+
+@ Palm Sugar Stand | Can I try it once?
+g: I / try once / OK?
+y: 我/ngo5/0 ; 試一次/si3 jat1 ci3/1 ; 得唔得?/dak1 m4 dak1/2
+m: 我/wǒ/0 ; 试一次/shì yí cì/1 ; 行不行?/xíng bù xíng/2
+t: 我/ŋɔi33/0 ; 试一次/si33 yit55 ɬu33/1 ; 得唔得?/ak55 m22 ak55/2?
+s: ¿Puedo/0,2 ; probar una vez?/1
+f: Je peux/0,2 ; essayer une fois ?/1
+d: Darf ich/0,2 ; es einmal versuchen?/1
+n: Vietnamese: "Em làm một lần", literally "I do one time." Ending with 得唔得 / 行不行 "OK or not?" is a friendly way to ask permission.
+nt: 试 si33 "to try", 一 yit55 and 次 ɬu33 are in Stephen Li's dictionary; 得唔得 matches earlier cards but is not confirmed.

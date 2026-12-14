@@ -1,0 +1,12 @@
+= 1454 Auntie, what are you selling?
+tl: Manang,/0 ; ano po/2 ; ang tinda ninyo?/1
+= 1455 It's palm sugar.
+tl: Ito ay/0 ; asukal mula sa palma./1
+= 1456 That's the tree people make sugar from.
+tl: Ang punong iyon/0 ; ang ginagamit ng mga tao/1 ; sa paggawa ng asukal./2
+= 1457 Yes, just scan the code.
+tl: Oo,/0 ; i-scan mo lang/1 ; ang code./2
+= 1458 What did you give her earlier?
+tl: Ano/2 ; ang ibinigay mo sa kanya/1 ; kanina?/0
+= 1459 Can I try it once?
+tl: Puwede ko bang/0,2 ; subukan nang isang beses?/1

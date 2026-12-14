@@ -1,0 +1,12 @@
+= 1454 Auntie, what are you selling?
+it: Signora,/0 ; cosa/2 ; vende?/1
+= 1455 It's palm sugar.
+it: È/0 ; zucchero di palma./1
+= 1456 That's the tree people make sugar from.
+it: Da quell'albero/0 ; la gente/1 ; fa lo zucchero./2
+= 1457 Yes, just scan the code.
+it: Sì,/0 ; scansioni/1 ; il codice./2
+= 1458 What did you give her earlier?
+it: Cosa/2 ; le hai dato/1 ; prima?/0
+= 1459 Can I try it once?
+it: Posso/0,2 ; provare una volta?/1
