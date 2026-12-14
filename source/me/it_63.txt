@@ -1,0 +1,12 @@
+= 1465 We bought a house.
+it: Abbiamo comprato/0,1 ; una casa./2
+= 1466 It's a bit of a mess, but it's no big deal.
+it: È un po'/0 ; un disastro,/1 ; ma/2 ; non fa niente./3
+= 1467 Look, our fridge has no food!
+it: Guarda,/0 ; nel nostro frigo/1 ; non c'è/2 ; cibo!/3
+= 1468 I don't know how to say it.
+it: Non so/0,1 ; come si dice./2
+= 1469 A new chapter!
+it: Un nuovo/0 ; capitolo!/1
+= 1470 Have a good day!
+it: Buona/1 ; giornata!/0,2

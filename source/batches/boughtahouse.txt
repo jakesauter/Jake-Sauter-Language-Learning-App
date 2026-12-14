@@ -1,0 +1,65 @@
+@ We Bought a House | We bought a house.
+g: we / bought / a house
+y: 我哋/ngo5 dei6/0 ; 買咗/maai5 zo2/1 ; 間屋/gaan1 uk1/2
+m: 我们/wǒ men/0 ; 买了/mǎi le/1 ; 一间房子/yì jiān fáng zi/2
+t: 我地/ŋɔi33 ei32/0 ; 买咗/mai33 dɔ55/1? ; 间屋/gan33 ək55/2
+s: Compramos/0,1 ; una casa./2
+f: On a acheté/0,1 ; une maison./2
+d: Wir haben/0 ; ein Haus/2 ; gekauft./1
+n: From a reel by a couple showing off their new home: he practices Spanish, she corrects him. "Compramos una casa" = "We bought a house." Cantonese 屋 uk1 is "house, home"; 間 gaan1 is its counter word.
+nt: 屋 ək55, 买 mai33 and 间 gan33 (in 大间屋 "big house") are in Stephen Li's dictionary; 咗 dɔ55 is not confirmed.
+
+@ We Bought a House | It's a bit of a mess, but it's no big deal.
+g: a bit / messy / but / no big deal
+y: 有啲/jau5 di1/0 ; 亂/lyun6/1 ; 但係/daan6 hai6/2 ; 唔緊要/m4 gan2 jiu3/3
+m: 有点/yǒu diǎn/0 ; 乱/luàn/1 ; 但是/dàn shì/2 ; 没关系/méi guān xi/3
+t: 有啲/yiu33 nit55/0? ; 乱/lɔn32/1 ; 但系/an32 hai32/2 ; 唔紧要/m22 gin55 yiau33/3
+s: Es un poco/0 ; desastre,/1 ; pero/2 ; no pasa nada./3
+f: C'est un peu/0 ; le bazar,/1 ; mais/2 ; c'est pas grave./3
+d: Es ist ein bisschen/0 ; chaotisch,/1 ; aber/2 ; nicht schlimm./3
+n: He walks through a kitchen full of moving boxes: "Es un poco… desastre, pero no pasa nada." 唔緊要 m4 gan2 jiu3 is the everyday "no worries, it doesn't matter".
+nt: 乱 lɔn32 is in Stephen Li's dictionary; 但系 and 唔紧要 match earlier cards; 有啲 yiu33 nit55 is not confirmed.
+
+@ We Bought a House | Look, our fridge has no food!
+g: look / our fridge / has no / food
+y: 睇吓/tai2 haa5/0 ; 我哋個雪櫃/ngo5 dei6 go3 syut3 gwai6/1 ; 冇/mou5/2 ; 嘢食!/je5 sik6/3
+m: 你看/nǐ kàn/0 ; 我们的冰箱/wǒ men de bīng xiāng/1 ; 没有/méi yǒu/2 ; 吃的!/chī de/3
+t: 睇下/hai55 ha21/0 ; 我地个雪柜/ŋɔi33 ei32 gɔi33 ɬut55 gi32/1 ; 冇/mɔu33/2 ; 嘢食!/yia33 sek32/3?
+s: Mira,/0 ; nuestra nevera/1 ; no tiene/2 ; comida./3
+f: Regarde,/0 ; notre frigo/1 ; n'a rien/2 ; à manger !/3
+d: Schau,/0 ; unser Kühlschrank/1 ; hat kein/2 ; Essen!/3
+n: "Mira, nuestra nevera… No hay comida, pero no pasa nada." Spain says nevera; much of Latin America says refrigerador or heladera. Cantonese 雪櫃 syut3 gwai6 is literally "snow cabinet".
+nt: 睇 hai55, 雪柜 ɬut55 gi32 and 冇 mɔu33 are in Stephen Li's dictionary; 嘢食 yia33 sek32 is not confirmed.
+
+@ We Bought a House | I don't know how to say it.
+g: I / don't know / how to say it
+y: 我/ngo5/0 ; 唔知/m4 zi1/1 ; 點講/dim2 gong2/2
+m: 我/wǒ/0 ; 不知道/bù zhī dào/1 ; 怎么说/zěn me shuō/2
+t: 我/ŋɔi33/0 ; 唔知/mi33/1 ; 几何讲/ŋi55 hɔu215 gɔŋ55/2
+s: No sé/0,1 ; cómo se dice./2
+f: Je ne sais pas/0,1 ; comment on dit./2
+d: Ich weiß nicht,/0,1 ; wie man das sagt./2
+n: He asks "¿Cómo se dice?" and later "no sé la palabra" when he can't find lavadora (washing machine). A handy line for any learner.
+nt: 唔知 mi33 and 几何讲 ŋi55 hɔu215 gɔŋ55 ("how should I put it?") are in Stephen Li's dictionary.
+
+@ We Bought a House | A new chapter!
+g: a new / chapter
+y: 新嘅/san1 ge3/0 ; 一章!/jat1 zoeng1/1
+m: 新的/xīn de/0 ; 一章!/yì zhāng/1
+t: 新嘅/ɬin33 kɛ33/0? ; 一章!/yit55 dziaŋ33/1
+s: ¡Un nuevo/0 ; capítulo!/1
+f: Un nouveau/0 ; chapitre !/1
+d: Ein neues/0 ; Kapitel!/1
+n: He trips on "capito…" and she corrects him: capítulo. Cantonese often says 人生新一章 jan4 sang1 san1 jat1 zoeng1, "a new chapter of life".
+nt: 新 ɬin33 and 章 dziaŋ33 (in 文章) are in Stephen Li's dictionary; 嘅 kɛ33 is not confirmed.
+
+@ We Bought a House | Have a good day!
+g: wishing you / a happy / day
+y: 祝你/zuk1 nei5/0 ; 今日/gam1 jat6/2 ; 開心!/hoi1 sam1/1
+m: 祝你/zhù nǐ/0 ; 今天/jīn tiān/2 ; 开心!/kāi xīn/1
+t: 祝你/dzək55 ni33/0 ; 今日/gim33 ŋit21/2 ; 开心!/hɔi33 ɬim33/1
+s: ¡Que tengas/0 ; un buen/1 ; día!/2
+f: Passe une/0 ; bonne/1 ; journée !/2
+d: Einen schönen/0,1 ; Tag noch!/2
+n: The reel's sign-off: "Que tengas un buen día. Adiós." Cantonese usually wishes you a 開心 "happy" day rather than a "good" one.
+nt: 祝 dzək55, 今日 gim33 ŋit21 and 开心 hɔi33 ɬim33 are in Stephen Li's dictionary.

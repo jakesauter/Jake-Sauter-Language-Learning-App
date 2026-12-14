@@ -1,0 +1,54 @@
+= 1465 We bought a house.
+pt: Compramos/0,1 ; uma casa./2
+fa: یه خونه خریدیم.{ye khune kharidim.}/0,1,2
+fw: یه خونه خریدیم. || ye khune kharidim.
+la: اشترينا بيت.{ishtarēna bēt.}/0,1,2
+eg: اشترينا بيت. || ishtarēna bēt.
+ms: اشترينا بيتاً. || ishtaraynā baytan.
+he: קנינו בית.{kaninu bayit.}/0,1,2
+tr: Bir ev/2 ; aldık./0,1
+= 1466 It's a bit of a mess, but it's no big deal.
+pt: Está um pouco/0 ; bagunçado,/1 ; mas/2 ; não tem problema./3
+fa: یه کم به‌هم‌ریخته‌ست، ولی اشکال نداره.{ye kam beham-rikhte-st, vali eshkāl nadāre.}/0,1,2,3
+fw: یه کم به‌هم‌ریخته‌ست، ولی اشکال نداره. || ye kam beham-rikhte-st, vali eshkāl nadāre.
+la: شوي مبهدلة، بس مش مشكلة.{shway mbahdale, bass mish mushkle.}/0,1,2,3
+eg: هي مكركبة شوية، بس مش مشكلة. || hiya mkarkiba shwayya, bass mish mushkila.
+ms: إنها فوضوية قليلاً، لكن لا بأس. || innahā fawḍawiyyatun qalīlan, lākin lā baʾs.
+he: זה קצת בלגן, אבל זה לא נורא.{ze ktsat balagan, aval ze lo nora.}/0,1,2,3
+tr: Biraz/0 ; dağınık/1 ; ama/2 ; sorun değil./3
+= 1467 Look, our fridge has no food!
+pt: Olha,/0 ; nossa geladeira/1 ; não tem/2 ; comida!/3
+fa: ببین، یخچالمون هیچی غذا نداره!{bebin, yakhchālemun hichi ghazā nadāre!}/0,1,2,3
+fw: ببین، یخچالمون هیچی غذا نداره! || bebin, yakhchālemun hichi ghazā nadāre!
+la: شوف، برّادنا ما فيه أكل!{shūf, barrādna ma fī akl!}/0,1,2,3
+eg: بص، التلاجة بتاعتنا مفيهاش أكل! || buṣṣ, it-tallāga btaʿitna mafihāsh akl!
+ms: انظر، ثلاجتنا ليس فيها طعام! || unẓur, thallājatunā laysa fīhā ṭaʿām!
+he: תראה, במקרר שלנו אין אוכל!{tire, ba-mekarer shelanu ein okhel!}/0,1,2,3
+tr: Bak,/0 ; buzdolabımızda/1 ; hiç yemek/3 ; yok!/2
+= 1468 I don't know how to say it.
+pt: Não sei/0,1 ; como se diz./2
+fa: نمی‌دونم چطوری بگم.{nemidunam chetori begam.}/0,1,2
+fw: نمی‌دونم چطوری بگم. || nemidunam chetori begam.
+la: ما بعرف كيف بقولها.{ma baʿref kīf baʾūla.}/0,1,2
+eg: مش عارف أقولها إزاي. || mish ʿāref aʾulha izzāy.
+ms: لا أعرف كيف أقولها. || lā aʿrifu kayfa aqūluhā.
+he: אני לא יודע איך אומרים את זה.{ani lo yodea eikh omrim et ze.}/0,1,2
+tr: Nasıl söyleneceğini/2 ; bilmiyorum./0,1
+= 1469 A new chapter!
+pt: Um novo/0 ; capítulo!/1
+fa: یه فصل جدید!{ye fasl-e jadid!}/0,1
+fw: یه فصل جدید! || ye fasl-e jadid!
+la: فصل جديد!{faṣl jdīd!}/0,1
+eg: فصل جديد! || faṣl gidīd!
+ms: فصلٌ جديد! || faṣlun jadīd!
+he: פרק חדש!{perek khadash!}/0,1
+tr: Yeni bir/0 ; sayfa!/1
+= 1470 Have a good day!
+pt: Tenha/0 ; um bom/1 ; dia!/2
+fa: روز خوبی داشته باشی!{ruz-e khubi dāshte bāshi!}/0,1,2
+fw: روز خوبی داشته باشی! || ruz-e khubi dāshte bāshi!
+la: نهارك سعيد!{nhārak saʿīd!}/0,1,2
+eg: يومك سعيد! || yōmak saʿīd!
+ms: أتمنى لك يوماً سعيداً! || atamannā laka yawman saʿīdan!
+he: שיהיה לך יום טוב!{she-yihye lekha yom tov!}/0,1,2
+tr: İyi/1 ; günler!/0,2

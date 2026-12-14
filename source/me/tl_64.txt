@@ -1,0 +1,12 @@
+= 1465 We bought a house.
+tl: Bumili kami/0,1 ; ng bahay./2
+= 1466 It's a bit of a mess, but it's no big deal.
+tl: Medyo/0 ; magulo,/1 ; pero/2 ; okay lang./3
+= 1467 Look, our fridge has no food!
+tl: Tingnan mo,/0 ; walang/2 ; pagkain/3 ; ang ref namin!/1
+= 1468 I don't know how to say it.
+tl: Hindi ko alam/0,1 ; kung paano sabihin./2
+= 1469 A new chapter!
+tl: Bagong/0 ; kabanata!/1
+= 1470 Have a good day!
+tl: Magandang/1 ; araw/2 ; sa iyo!/0
