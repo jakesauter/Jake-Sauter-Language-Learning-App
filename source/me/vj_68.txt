@@ -1,0 +1,18 @@
+= 1483 How do you say Russia in Vietnamese?
+vi: Trong tiếng Việt,/2 ; "Russia"/1 ; nói thế nào?/0
+ja: ロシアは{roshia wa}/1 ; ベトナム語で{betonamu-go de}/2 ; 何と言いますか？{nan to iimasu ka}/0
+= 1484 How do you say China?
+vi: "China"/1 ; nói thế nào?/0
+ja: 中国は{chūgoku wa}/1 ; 何と言いますか？{nan to iimasu ka}/0
+= 1485 How do you say France?
+vi: "France"/1 ; nói thế nào?/0
+ja: フランスは{furansu wa}/1 ; 何と言いますか？{nan to iimasu ka}/0
+= 1486 How do you say Germany?
+vi: "Germany"/1 ; nói thế nào?/0
+ja: ドイツは{doitsu wa}/1 ; 何と言いますか？{nan to iimasu ka}/0
+= 1487 How do you say Australia?
+vi: "Australia"/1 ; nói thế nào?/0
+ja: オーストラリアは{ōsutoraria wa}/1 ; 何と言いますか？{nan to iimasu ka}/0
+= 1488 It doesn't matter.
+vi: Không/0 ; sao đâu./1
+ja: 大丈夫。{daijōbu}/0,1

@@ -1,0 +1,65 @@
+@ Countries in Vietnamese | How do you say Russia in Vietnamese?
+g: how do you say / Russia / in Vietnamese?
+y: 俄羅斯/ngo4 lo4 si1/1 ; 越南話/jyut6 naam4 waa2/2 ; 點講呀?/dim2 gong2 aa3/0
+m: 俄罗斯/é luó sī/1 ; 越南话/yuè nán huà/2 ; 怎么说?/zěn me shuō/0
+t: 俄国/ŋɔ22 gɔk55/1 ; 越南话/yɔt32 nam22 va325/2? ; 几何讲啊?/ŋi55 hɔu215 gɔŋ55 a33/0
+s: ¿Cómo se dice/0 ; Rusia/1 ; en vietnamita?/2
+f: Comment on dit/0 ; « Russie »/1 ; en vietnamien ?/2
+d: Wie sagt man/0 ; Russland/1 ; auf Vietnamesisch?/2
+n: From a reel of a Spanish speaker quizzing his Vietnamese friend on country names on a snowy night. The answer: Nga. Vietnamese names many countries from old Chinese readings: Nga comes from 俄 (Mandarin é).
+nt: 俄国 ŋɔ22 gɔk55 is in Stephen Li's dictionary (俄罗斯 is not); 越南话 matches an earlier card and is not confirmed.
+
+@ Countries in Vietnamese | How do you say China?
+g: how do you say / China?
+y: 中國/zung1 gwok3/1 ; 點講呀?/dim2 gong2 aa3/0
+m: 中国/zhōng guó/1 ; 怎么说?/zěn me shuō/0
+t: 中国/dzəŋ33 gɔk55/1 ; 几何讲啊?/ŋi55 hɔu215 gɔŋ55 a33/0
+s: ¿Cómo se dice/0 ; China?/1
+f: Comment on dit/0 ; « Chine » ?/1
+d: Wie sagt man/0 ; China?/1
+n: The friend answers Trung Quốc, which is simply 中国 read the Vietnamese way: Trung = 中 "middle", Quốc = 国 "country".
+nt: 中国 dzəŋ33 gɔk55 is in Stephen Li's dictionary.
+
+@ Countries in Vietnamese | How do you say France?
+g: how do you say / France?
+y: 法國/faat3 gwok3/1 ; 點講呀?/dim2 gong2 aa3/0
+m: 法国/fǎ guó/1 ; 怎么说?/zěn me shuō/0
+t: 法国/fat55 gɔk55/1 ; 几何讲啊?/ŋi55 hɔu215 gɔŋ55 a33/0
+s: ¿Cómo se dice/0 ; Francia?/1
+f: Comment on dit/0 ; « France » ?/1
+d: Wie sagt man/0 ; Frankreich?/1
+n: Vietnamese says Pháp, from 法 (Cantonese faat3), the same first syllable as Chinese 法国.
+nt: 法国 fat55 gɔk55 is in Stephen Li's dictionary.
+
+@ Countries in Vietnamese | How do you say Germany?
+g: how do you say / Germany?
+y: 德國/dak1 gwok3/1 ; 點講呀?/dim2 gong2 aa3/0
+m: 德国/dé guó/1 ; 怎么说?/zěn me shuō/0
+t: 德国/ak55 gɔk55/1 ; 几何讲啊?/ŋi55 hɔu215 gɔŋ55 a33/0
+s: ¿Cómo se dice/0 ; Alemania?/1
+f: Comment on dit/0 ; « Allemagne » ?/1
+d: Wie sagt man/0 ; Deutschland?/1
+n: The friend says Đức, from 德 (Cantonese dak1). Chinese 德国 is short for 德意志 "Deutsch".
+nt: 德国 ak55 gɔk55 is in Stephen Li's dictionary.
+
+@ Countries in Vietnamese | How do you say Australia?
+g: how do you say / Australia?
+y: 澳洲/ou3 zau1/1 ; 點講呀?/dim2 gong2 aa3/0
+m: 澳洲/ào zhōu/1 ; 怎么说?/zěn me shuō/0
+t: 澳洲/ɔu33 dziu33/1? ; 几何讲啊?/ŋi55 hɔu215 gɔŋ55 a33/0
+s: ¿Cómo se dice/0 ; Australia?/1
+f: Comment on dit/0 ; « Australie » ?/1
+d: Wie sagt man/0 ; Australien?/1
+n: Vietnamese says Úc, from 澳 in 澳洲. Mandarin also says 澳大利亚 ào dà lì yà. The video opens with the USA: Mỹ, from 美 in 美国 "beautiful country".
+nt: 澳洲 ɔu33 dziu33 is not confirmed in Stephen Li's dictionary.
+
+@ Countries in Vietnamese | It doesn't matter.
+g: it doesn't / matter
+y: 唔緊要/m4 gan2 jiu3/0,1
+m: 没关系/méi guān xi/0,1
+t: 唔紧要/m22 gin55 yiau33/0,1
+s: No es/0 ; importante./1
+f: Ce n'est pas/0 ; grave./1
+d: Das ist/0 ; nicht schlimm./1
+n: He tells viewers: No es importante si hoy no conoces algo de vietnamita, "it doesn't matter if you don't know any Vietnamese today", the next friend will teach you.
+nt: 唔紧要 m22 gin55 yiau33 is in Stephen Li's dictionary.

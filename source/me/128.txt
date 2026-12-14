@@ -1,0 +1,54 @@
+= 1483 How do you say Russia in Vietnamese?
+pt: Como se diz/0 ; Rússia/1 ; em vietnamita?/2
+fa: «روسیه» رو به ویتنامی چطوری می‌گن؟{"rusiye" ro be vietnāmi chetori migan?}/0,1,2
+fw: «روسیه» رو به ویتنامی چطوری می‌گن؟ || "rusiye" ro be vietnāmi chetori migan?
+la: كيف بتقول «روسيا» بالفيتنامي؟{kīf bt'ūl "rūsya" bil-fītnāmi?}/0,1,2
+eg: إزاي تقول «روسيا» بالفيتنامي؟ || izzāy t'ūl "rusya" bil-fitnāmi?
+ms: كيف تقول «روسيا» بالفيتنامية؟ || kayfa taqūlu "rūsyā" bil-fiyitnāmiyya?
+he: איך אומרים «רוסיה» בווייטנאמית?{eikh omrim "rusya" be-vietnamit?}/0,1,2
+tr: Vietnamcada/2 ; "Rusya"/1 ; nasıl denir?/0
+= 1484 How do you say China?
+pt: Como se diz/0 ; China?/1
+fa: «چین» رو چطوری می‌گن؟{"chin" ro chetori migan?}/0,1
+fw: «چین» رو چطوری می‌گن؟ || "chin" ro chetori migan?
+la: كيف بتقول «الصين»؟{kīf bt'ūl "iṣ-ṣīn"?}/0,1
+eg: إزاي تقول «الصين»؟ || izzāy t'ūl "iṣ-ṣīn"?
+ms: كيف تقول «الصين»؟ || kayfa taqūlu "aṣ-ṣīn"?
+he: איך אומרים «סין»?{eikh omrim "sin"?}/0,1
+tr: "Çin"/1 ; nasıl denir?/0
+= 1485 How do you say France?
+pt: Como se diz/0 ; França?/1
+fa: «فرانسه» رو چطوری می‌گن؟{"farānse" ro chetori migan?}/0,1
+fw: «فرانسه» رو چطوری می‌گن؟ || "farānse" ro chetori migan?
+la: كيف بتقول «فرنسا»؟{kīf bt'ūl "faransa"?}/0,1
+eg: إزاي تقول «فرنسا»؟ || izzāy t'ūl "faransa"?
+ms: كيف تقول «فرنسا»؟ || kayfa taqūlu "faransā"?
+he: איך אומרים «צרפת»?{eikh omrim "tsarfat"?}/0,1
+tr: "Fransa"/1 ; nasıl denir?/0
+= 1486 How do you say Germany?
+pt: Como se diz/0 ; Alemanha?/1
+fa: «آلمان» رو چطوری می‌گن؟{"ālmān" ro chetori migan?}/0,1
+fw: «آلمان» رو چطوری می‌گن؟ || "ālmān" ro chetori migan?
+la: كيف بتقول «ألمانيا»؟{kīf bt'ūl "almānya"?}/0,1
+eg: إزاي تقول «ألمانيا»؟ || izzāy t'ūl "almānya"?
+ms: كيف تقول «ألمانيا»؟ || kayfa taqūlu "almānyā"?
+he: איך אומרים «גרמניה»?{eikh omrim "germanya"?}/0,1
+tr: "Almanya"/1 ; nasıl denir?/0
+= 1487 How do you say Australia?
+pt: Como se diz/0 ; Austrália?/1
+fa: «استرالیا» رو چطوری می‌گن؟{"ostorāliyā" ro chetori migan?}/0,1
+fw: «استرالیا» رو چطوری می‌گن؟ || "ostorāliyā" ro chetori migan?
+la: كيف بتقول «أستراليا»؟{kīf bt'ūl "ostrālya"?}/0,1
+eg: إزاي تقول «أستراليا»؟ || izzāy t'ūl "ostrālya"?
+ms: كيف تقول «أستراليا»؟ || kayfa taqūlu "usturālyā"?
+he: איך אומרים «אוסטרליה»?{eikh omrim "ostralya"?}/0,1
+tr: "Avustralya"/1 ; nasıl denir?/0
+= 1488 It doesn't matter.
+pt: Não/0 ; importa./1
+fa: مهم نیست.{mohem nist.}/0,1
+fw: مهم نیست. || mohem nist.
+la: مش مهم.{mish mhimm.}/0,1
+eg: مش مهم. || mish mohemm.
+ms: لا يهم. || lā yahumm.
+he: לא משנה.{lo meshane.}/0,1
+tr: Önemli/1 ; değil./0
