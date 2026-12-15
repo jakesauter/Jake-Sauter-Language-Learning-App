@@ -1,0 +1,18 @@
+= 1501 Can I take a boat out for lunch?
+vi: Em/0 ; đi thuyền/1 ; ăn trưa/2 ; được không ạ?/0
+ja: ボートで{bōto de}/1 ; お昼を食べに{ohiru o tabe ni}/2 ; 行けますか？{ikemasu ka}/0
+= 1502 I'm going alone.
+vi: Em/0 ; đi/1 ; một mình./2
+ja: 一人で{hitori de}/2 ; 行きます。{ikimasu}/0,1
+= 1503 Why is it difficult?
+vi: Sao/0 ; lại khó?/1
+ja: どうして{dōshite}/0 ; 難しいんですか？{muzukashii n desu ka}/1
+= 1504 That's a bit expensive.
+vi: Cũng/0 ; hơi/1 ; mắc ha./2
+ja: ちょっと{chotto}/1 ; 高いですね。{takai desu ne}/0,2
+= 1505 I'm at the entrance.
+vi: Em/0 ; đang đứng ở/1 ; lối vào./2
+ja: 入口に{iriguchi ni}/1,2 ; います。{imasu}/0
+= 1506 I'll give you a discount.
+vi: Em/0 ; bớt/2 ; cho anh./1
+ja: 安くして{yasuku shite}/2 ; あげます。{agemasu}/0,1

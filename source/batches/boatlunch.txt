@@ -1,0 +1,65 @@
+@ Boat Lunch | Can I take a boat out for lunch?
+g: can I / take a boat out / for lunch?
+y: 我/ngo5/0 ; 坐船/co5 syun4/1 ; 食晏/sik6 aan3/2 ; 得唔得呀?/dak1 m4 dak1 aa3/0
+m: 我/wǒ/0 ; 坐船/zuò chuán/1 ; 吃午饭/chī wǔ fàn/2 ; 可以吗?/kě yǐ ma/0
+t: 我/ŋɔi33/0 ; 坐船/tɔ33 sɔn22/1 ; 食晏/sek32 an33/2? ; 得唔得?/ak33 m22 ak33/0
+s: ¿Puedo/0 ; salir en barco/1 ; a almorzar?/2
+f: Je peux/0 ; faire un tour en bateau/1 ; pour déjeuner ?/2
+d: Kann ich/0 ; mit dem Boot rausfahren/1 ; zum Mittagessen?/2
+n: From a reel of a traveler in Vietnam phoning to book a boat lunch. He asks Em đi thuyền ăn trưa được không ạ? "I go boat, eat lunch, can or not?" Like Cantonese 得唔得, Vietnamese puts "can?" (được không) at the end; ạ makes it polite.
+nt: 坐船 tɔ33 sɔn22 and 得唔得 are in Stephen Li's dictionary; 食晏 sek32 an33 is not confirmed.
+
+@ Boat Lunch | I'm going alone.
+g: I'm / going / alone
+y: 我/ngo5/0 ; 自己一個人/zi6 gei2 jat1 go3 jan4/2 ; 去/heoi3/1
+m: 我/wǒ/0 ; 自己一个人/zì jǐ yí gè rén/2 ; 去/qù/1
+t: 我/ŋɔi33/0 ; 自己一个人/du32 gi55 yit55 gɔi33 ŋin22/2 ; 去/hui33/1
+s: Voy/0,1 ; solo./2
+f: J'y vais/0,1 ; seul./2
+d: Ich fahre/0,1 ; allein./2
+n: Em đi một mình: một mình "one body" means alone. The owner answers that one person is hard, since they charge by the boat.
+nt: 自己 du32 gi55 and 去 hui33 are in Stephen Li's dictionary.
+
+@ Boat Lunch | Why is it difficult?
+g: why / is it difficult?
+y: 點解/dim2 gaai2/0 ; 咁難呀?/gam3 naan4 aa3/1
+m: 为什么/wèi shén me/0 ; 这么难?/zhè me nán/1
+t: 做乜/du33 mɔt55/0 ; 咁难啊?/gam33 nan22 a33/1
+s: ¿Por qué/0 ; es difícil?/1
+f: Pourquoi/0 ; c'est difficile ?/1
+d: Warum/0 ; ist das schwierig?/1
+n: Sao mà khó? The answer: a boat trip costs 600,000 đồng (about $23), whether it's one person or a group.
+nt: 难 nan22 is in Stephen Li's dictionary; 咁 gam33 matches earlier cards.
+
+@ Boat Lunch | That's a bit expensive.
+g: that's / a bit / expensive
+y: 係/hai6/0 ; 有啲/jau5 di1/1 ; 貴/gwai3/2
+m: 是/shì/0 ; 有点/yǒu diǎn/1 ; 贵/guì/2
+t: 系/hai32/0 ; 有啲/yiu33 nit55/1 ; 贵/gi33/2
+s: Es/0 ; un poco/1 ; caro./2
+f: C'est/0 ; un peu/1 ; cher./2
+d: Das ist/0 ; ein bisschen/1 ; teuer./2
+n: Cũng hơi mắc ha. Mắc is southern Vietnamese for "expensive" (the north says đắt), and hơi means "a bit".
+nt: 贵 gi33 is in Stephen Li's dictionary; 有啲 matches an earlier card.
+
+@ Boat Lunch | I'm at the entrance.
+g: I'm / at / the entrance
+y: 我/ngo5/0 ; 喺/hai2/1 ; 門口/mun4 hau2/2
+m: 我/wǒ/0 ; 在/zài/1 ; 门口/mén kǒu/2
+t: 我/ŋɔi33/0 ; 喺/hai55/1 ; 门口/mɔn22 həu55/2
+s: Estoy/0,1 ; en la entrada./2
+f: Je suis/0 ; à/1 ; l'entrée./2
+d: Ich bin/0 ; am/1 ; Eingang./2
+n: Em đang đứng ở lối vào, "I'm standing at the entrance". Lối vào means "way in".
+nt: 喺 hai55 and 门口 mɔn22 həu55 match earlier cards.
+
+@ Boat Lunch | I'll give you a discount.
+g: I'll / give you / a discount
+y: 我/ngo5/0 ; 平啲/peng4 di1/2 ; 畀你/bei2 nei5/1
+m: 我/wǒ/0 ; 给你/gěi nǐ/1 ; 便宜点/pián yi diǎn/2
+t: 我/ŋɔi33/0 ; 平啲/piaŋ22 nit55/2 ; 畀你/i55 ni33/1
+s: Te/1 ; hago/0 ; un descuento./2
+f: Je/0 ; te fais/1 ; une réduction./2
+d: Ich/0 ; gebe dir/1 ; einen Rabatt./2
+n: Since he'd already arrived, the owner says Em bớt cho anh, em lấy 400 thôi: "I'll knock some off, I'll take just 400" (400,000 đồng). Bớt "reduce" is the haggling word. Cantonese 平啲 "a bit cheaper".
+nt: 平 piaŋ22 and 畀 i55 are in Stephen Li's dictionary.
