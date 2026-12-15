@@ -1,0 +1,65 @@
+@ Food Loanwords | McDonald's
+g: McDonald's
+y: 麥當勞/mak6 dong1 lou4/0
+m: 麦当劳/mài dāng láo/0
+t: 麦当劳/mak32 ɔŋ33 lɔu22/0?
+s: McDonald's/0
+f: McDonald's/0
+d: McDonald's/0
+n: From a reel on English words borrowed into Mandarin by sound. 麦当劳 mài dāng láo copies "McDonald's" syllable by syllable; Cantonese 麥當勞 mak6 dong1 lou4 sounds even closer.
+nt: 麦当劳 is not confirmed in Stephen Li's dictionary.
+
+@ Food Loanwords | Hamburger
+g: hamburger
+y: 漢堡包/hon3 bou2 baau1/0
+m: 汉堡/hàn bǎo/0
+t: 汉堡包/hɔn33 bɔu55 bɔu335/0?
+s: Hamburguesa/0
+f: Hamburger/0
+d: Hamburger/0
+n: 汉堡 hàn bǎo is "Hamburg" by sound. Cantonese adds 包 baau1 "bun": 漢堡包.
+nt: 包 bɔu335 "bun" is in Stephen Li's dictionary; 汉堡 is not confirmed.
+
+@ Food Loanwords | Salad
+g: salad
+y: 沙律/saa1 leot2/0
+m: 沙拉/shā lā/0
+t: 沙律/sa33 lut32/0?
+s: Ensalada/0
+f: Salade/0
+d: Salat/0
+n: Mandarin 沙拉 shā lā and Cantonese 沙律 saa1 leot2 both copy "salad"; Cantonese keeps the final d sound as a short -t.
+nt: 沙律 sa33 lut32 is not confirmed in Stephen Li's dictionary.
+
+@ Food Loanwords | Chocolate
+g: chocolate
+y: 朱古力/zyu1 gu1 lik1/0
+m: 巧克力/qiǎo kè lì/0
+t: 朱古力/dzi33 gu55 lɛt55/0
+s: Chocolate/0
+f: Chocolat/0
+d: Schokolade/0
+n: Mandarin 巧克力 qiǎo kè lì and Cantonese 朱古力 zyu1 gu1 lik1 are two separate borrowings of "chocolate".
+nt: 朱古力 dzi33 gu55 lɛt55 is in Stephen Li's dictionary.
+
+@ Food Loanwords | Cola
+g: cola
+y: 可樂/ho2 lok6/0
+m: 可乐/kě lè/0
+t: 可乐/hɔ55 lɔk32/0
+s: Refresco de cola/0
+f: Coca/0
+d: Cola/0
+n: 可乐 kě lè sounds like "cola" and means "can be happy", a famously clever loanword. Coca-Cola is 可口可乐 "tasty and fun".
+nt: 可乐 hɔ55 lɔk32 is in Stephen Li's dictionary.
+
+@ Food Loanwords | Pizza
+g: pizza
+y: 薄餅/bok6 beng2/0
+m: 披萨/pī sà/0
+t: 薄饼/pɔk32 biaŋ55/0?
+s: Pizza/0
+f: Pizza/0
+d: Pizza/0
+n: Mandarin borrows the sound: 披萨 pī sà. Cantonese usually describes it instead: 薄餅 bok6 beng2 "thin pancake" (Pizza Hut is 必勝客 "sure-win guest").
+nt: 饼 biaŋ55 is in Stephen Li's dictionary; 薄 pɔk32 is not confirmed.

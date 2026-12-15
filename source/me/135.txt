@@ -1,0 +1,54 @@
+= 1525 McDonald's
+pt: McDonald's/0
+fa: مک‌دونالد{mak-donāld}/0
+fw: مک‌دونالد || mak-donāld
+la: ماكدونالدز{makdonaldz}/0
+eg: ماكدونالدز || makdonaldz
+ms: ماكدونالدز || mākdūnāldz
+he: מקדונלד'ס{makdonalds}/0
+tr: McDonald's/0
+= 1526 Hamburger
+pt: Hambúrguer/0
+fa: همبرگر{hamberger}/0
+fw: همبرگر || hamberger
+la: همبرغر{hamburger}/0
+eg: هامبرجر || hamburger
+ms: هامبرغر || hāmburghar
+he: המבורגר{hamburger}/0
+tr: Hamburger/0
+= 1527 Salad
+pt: Salada/0
+fa: سالاد{sālād}/0
+fw: سالاد || sālād
+la: سلطة{salaṭa}/0
+eg: سلطة || salaṭa
+ms: سلطة || salaṭa
+he: סלט{salat}/0
+tr: Salata/0
+= 1528 Chocolate
+pt: Chocolate/0
+fa: شکلات{shokolāt}/0
+fw: شکلات || shokolāt
+la: شوكولا{shokola}/0
+eg: شوكولاتة || shokolāta
+ms: شوكولاتة || shūkūlāta
+he: שוקולד{shokolad}/0
+tr: Çikolata/0
+= 1529 Cola
+pt: Refrigerante de cola/0
+fa: نوشابه{nushābe}/0
+fw: نوشابه || nushābe
+la: كولا{kōla}/0
+eg: كولا || kōla
+ms: كولا || kūlā
+he: קולה{kola}/0
+tr: Kola/0
+= 1530 Pizza
+pt: Pizza/0
+fa: پیتزا{pitzā}/0
+fw: پیتزا || pitzā
+la: بيتزا{pītza}/0
+eg: بيتزا || bītza
+ms: بيتزا || bītzā
+he: פיצה{pitsa}/0
+tr: Pizza/0

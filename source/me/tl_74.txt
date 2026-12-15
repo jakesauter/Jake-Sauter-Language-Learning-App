@@ -1,0 +1,12 @@
+= 1525 McDonald's
+tl: McDonald's/0
+= 1526 Hamburger
+tl: Hamburger/0
+= 1527 Salad
+tl: Salad/0
+= 1528 Chocolate
+tl: Tsokolate/0
+= 1529 Cola
+tl: Cola/0
+= 1530 Pizza
+tl: Pizza/0
