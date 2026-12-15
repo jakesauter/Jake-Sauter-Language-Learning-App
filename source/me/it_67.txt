@@ -1,0 +1,12 @@
+= 1489 I want to buy fuel.
+it: Voglio comprare/0,1 ; benzina./2
+= 1490 What's your plate number?
+it: Qual è/0 ; la sua/1 ; targa?/2
+= 1491 What for?
+it: Per/1 ; cosa?/0
+= 1492 How much is the gas?
+it: Quanto/0 ; costa la benzina?/1
+= 1493 I've never had a problem.
+it: Non ho mai avuto/0,1 ; problemi./2
+= 1494 Buy it at the other station.
+it: La compri/0 ; all'altro/1 ; distributore./2

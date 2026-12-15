@@ -1,0 +1,65 @@
+@ Buying Fuel | I want to buy fuel.
+g: I / want to buy / fuel
+y: 我/ngo5/0 ; 想買/soeng2 maai5/1 ; 油/jau4/2
+m: 我/wǒ/0 ; 想买/xiǎng mǎi/1 ; 油/yóu/2
+t: 我/ŋɔi33/0 ; 想买/ɬiaŋ55 mai33/1 ; 油/yiu22/2
+s: Quiero comprar/0,1 ; combustible./2
+f: Je voudrais acheter/0,1 ; de l'essence./2
+d: Ich möchte/0,1 ; Benzin/2 ; kaufen./1
+n: From a reel of a traveler trying to fill up his tuk-tuk at a gas station in Venezuela. He opens with this, and the attendant answers Para combustible tiene que tener la placa, "for fuel you need your plate". Cantonese also says 入油 jap6 jau4 "put in fuel" for filling up.
+nt: 想 ɬiaŋ55, 买 mai33 and 油 yiu22 are in Stephen Li's dictionary.
+
+@ Buying Fuel | What's your plate number?
+g: what's / your / plate number?
+y: 你個/nei5 go3/1 ; 車牌/ce1 paai4/2 ; 幾多號呀?/gei2 do1 hou6 aa3/0
+m: 你的/nǐ de/1 ; 车牌/chē pái/2 ; 是多少号?/shì duō shao hào/0
+t: 你个/ni33 gɔi33/1 ; 车牌/tsia33 pai22/2 ; 几多号啊?/gi55 ɔ33 hɔu32 a33/0
+s: ¿Qué/0 ; placa/2 ; tiene?/1
+f: C'est quoi/0 ; votre/1 ; plaque ?/2
+d: Was ist/0 ; Ihr/1 ; Kennzeichen?/2
+n: The attendant asks ¿Qué placa tiene? Fuel there is rationed by the plate's number, so only some plates can fill up that day. Placa is Latin American for a license plate; Spain says matrícula.
+nt: 车牌 tsia33 pai22, 几多 and 号 hɔu32 are in Stephen Li's dictionary.
+
+@ Buying Fuel | What for?
+g: what / for?
+y: 做乜嘢?/zou6 mat1 je5/0,1
+m: 做什么?/zuò shén me/0,1
+t: 做乜嘢?/du33 mɔt55 yia33/0,1
+s: ¿Para/1 ; qué?/0
+f: Pour/1 ; quoi ?/0
+d: Wofür?/0,1
+n: Told his plate has to start with 3 or 4, he asks ¿Para qué? "what for?" Spanish puts "for" first: para qué. Cantonese 做乜嘢 is literally "doing what".
+nt: 做乜嘢 du33 mɔt55 yia33 matches earlier cards.
+
+@ Buying Fuel | How much is the gas?
+g: how much / is the gas?
+y: 汽油/hei3 jau4/1 ; 幾多錢呀?/gei2 do1 cin2 aa3/0
+m: 汽油/qì yóu/1 ; 多少钱?/duō shao qián/0
+t: 汽油/hi33 yiu22/1? ; 几多钱啊?/gi55 ɔ33 tein225 a33/0
+s: ¿Cuánto/0 ; cuesta la gasolina?/1
+f: Combien/0 ; coûte l'essence ?/1
+d: Wie viel/0 ; kostet das Benzin?/1
+n: A man nearby offers fuel and he asks the price: Un dólar, "one dollar" per liter. Chinese puts the thing first and the question last: 汽油几多钱 "gas, how much money?"
+nt: 汽 hi33 is guessed from 汽水 hi33 sui55; 油 yiu22 and 几多钱 are in Stephen Li's dictionary.
+
+@ Buying Fuel | I've never had a problem.
+g: I / have never had / a problem
+y: 我/ngo5/0 ; 從來冇/cung4 loi4 mou5/1 ; 問題/man6 tai4/2
+m: 我/wǒ/0 ; 从来没有/cóng lái méi yǒu/1 ; 问题/wèn tí/2
+t: 我/ŋɔi33/0 ; 从来冇/təŋ22 lɔi22 mɔu33/1 ; 问题/mun32 hai22/2
+s: Nunca he tenido/0,1 ; problemas./2
+f: Je n'ai jamais eu/0,1 ; de problème./2
+d: Ich hatte/0 ; nie/1 ; ein Problem./2
+n: He says he wants to buy it at the station, adding Siempre en Venezuela estoy comprando sin problemas, "I'm always buying in Venezuela without problems."
+nt: 从来 təŋ22 lɔi22, 冇 mɔu33 and 问题 mun32 hai22 are in Stephen Li's dictionary.
+
+@ Buying Fuel | Buy it at the other station.
+g: buy it / at the other / station
+y: 去第二間/heoi3 dai6 ji6 gaan1/1 ; 油站/jau4 zaam6/2 ; 買啦/maai5 laa1/0
+m: 去别的/qù bié de/1 ; 加油站/jiā yóu zhàn/2 ; 买吧/mǎi ba/0
+t: 去第二间/hui33 ai32 ŋi32 gan33/1? ; 油站/yiu22 dzam32/2? ; 买啦/mai33 la33/0
+s: Cómprela/0 ; en la otra/1 ; estación./2
+f: Achetez-la/0 ; à l'autre/1 ; station./2
+d: Kaufen Sie es/0 ; an der anderen/1 ; Tankstelle./2
+n: The attendant's final answer: buy it up the road, at the other station. Cantonese 第二 dai6 ji6 means both "second" and "another".
+nt: 去 hui33, 间 gan33 and 买 mai33 are in Stephen Li's dictionary; 第二 and 油站 are not confirmed.

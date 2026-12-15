@@ -1,0 +1,12 @@
+= 1489 I want to buy fuel.
+tl: Gusto kong/0,1 ; bumili ng gasolina./1,2
+= 1490 What's your plate number?
+tl: Ano/0 ; ang plate number/2 ; mo?/1
+= 1491 What for?
+tl: Para/1 ; saan?/0
+= 1492 How much is the gas?
+tl: Magkano/0 ; ang gasolina?/1
+= 1493 I've never had a problem.
+tl: Hindi pa ako/0,1 ; nagkaproblema kahit kailan./1,2
+= 1494 Buy it at the other station.
+tl: Bumili ka/0 ; sa kabilang/1 ; gasolinahan./2
