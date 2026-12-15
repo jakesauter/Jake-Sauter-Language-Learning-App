@@ -1,0 +1,65 @@
+@ Cambodian Market | I can't leave without a sugarcane juice.
+g: I can't leave / without / a sugarcane juice
+y: 唔飲/m4 jam2/1 ; 杯蔗水/bui1 ze3 seoi2/2 ; 我唔走得/ngo5 m4 zau2 dak1/0
+m: 不喝/bù hē/1 ; 杯甘蔗汁/bēi gān zhe zhī/2 ; 我走不了/wǒ zǒu bù liǎo/0
+t: 唔饮/m22 ŋim55/1 ; 杯蔗水/bɔi33 dzia21 sui55/2 ; 我唔走得/ŋɔi33 m22 dəu55 ak55/0?
+s: No me puedo ir/0 ; sin/1 ; un jugo de caña./2
+f: Je ne peux pas partir/0 ; sans/1 ; un jus de canne à sucre./2
+d: Ich kann nicht gehen/0 ; ohne/1 ; einen Zuckerrohrsaft./2
+n: From a reel at a Khmer-owned market in Seattle's White Center. Fresh-pressed sugarcane juice is a street-stall favorite from Cambodia to Hong Kong. Cantonese says it backwards: "not drink a cup of cane juice, I can't leave".
+nt: 饮 ŋim55 and 蔗水 dzia21 sui55 "sugarcane juice" are in Stephen Li's dictionary; 走得 is not confirmed.
+
+@ Cambodian Market | I'll take this.
+g: I'll take / this
+y: 我要/ngo5 jiu3/0 ; 呢個/ni1 go3/1
+m: 我要/wǒ yào/0 ; 这个/zhè ge/1
+t: 我要/ŋɔi33 yiau33/0 ; 该个/kɔi21 gɔi33/1
+s: Me llevo/0 ; esto./1
+f: Je prends/0 ; ça./1
+d: Ich nehme/0 ; das./1
+n: The handiest shopping phrase there is: point and say 我要呢個 ngo5 jiu3 ni1 go3.
+nt: 我 ŋɔi33, 要 yiau33 and 该 kɔi21 "this" are in Stephen Li's dictionary.
+
+@ Cambodian Market | They have egg rolls here too.
+g: they have / egg rolls / here too
+y: 呢度都/ni1 dou6 dou1/2 ; 有/jau5/0 ; 春卷/ceon1 gyun2/1
+m: 这里也/zhè lǐ yě/2 ; 有/yǒu/0 ; 春卷/chūn juǎn/1
+t: 该都/kɔi215 u33/2? ; 有/yiu33/0 ; 春卷/tsun33 gun55/1
+s: También tienen/0 ; rollitos de huevo/1 ; aquí./2
+f: Ils ont aussi/0 ; des nems/1 ; ici./2
+d: Hier gibt es auch/2 ; Frühlingsrollen./1
+n: Cambodian egg rolls (ចាក់ហ្គីយ chaa yor) are small, crispy and dipped in sweet fish sauce. In Chinese they're 春卷 "spring rolls".
+nt: 该 kɔi215 "here" and 有 yiu33 are in Stephen Li's dictionary; 该都 as "here too" is not confirmed.
+
+@ Cambodian Market | You've got everything here!
+g: you've got / everything / here
+y: 呢度/ni1 dou6/2 ; 乜都/mat1 dou1/1 ; 有！/jau5/0
+m: 这里/zhè lǐ/2 ; 什么都/shén me dōu/1 ; 有！/yǒu/0
+t: 该/kɔi215/2 ; 乜都/mɔt55 u33/1 ; 有！/yiu33/0
+s: ¡Aquí/2 ; tienen/0 ; de todo!/1
+f: Ici,/2 ; vous avez/0 ; de tout !/1
+d: Hier/2 ; gibt es/0 ; alles!/1
+n: Toys, fabric, tiger blankets, pots, dried fish: "you get everything, man." 乜都有 mat1 dou1 jau5 "whatever, all have" is the classic way to say a shop has it all.
+nt: 该 kɔi215 "here", 乜 mɔt55 and 有 yiu33 are in Stephen Li's dictionary.
+
+@ Cambodian Market | Busy store, uncle!
+g: busy store / uncle
+y: 好多人客呀，/hou2 do1 jan4 haak3 aa3/0 ; 阿叔！/aa3 suk1/1
+m: 好多客人啊，/hǎo duō kè rén a/0 ; 叔叔！/shū shu/1
+t: 好多人客啊，/hɔu55 ɔ33 ŋin22 hak33 a33/0 ; 阿叔！/a33 sək55/1?
+s: ¡Mucha clientela,/0 ; tío!/1
+f: Beaucoup de clients,/0 ; tonton !/1
+d: Viel los,/0 ; Onkel!/1
+n: Shopkeepers are called "uncle" and "auntie" out of respect. 人客 jan4 haak3 "customers" is the old-school Cantonese word, and Taishanese uses it too.
+nt: 人客 ŋin22 hak33 "customer" and 叔 sək55 are in Stephen Li's dictionary; 阿叔 is not confirmed.
+
+@ Cambodian Market | Bye, uncle!
+g: bye / uncle
+y: 拜拜，/baai1 baai3/0 ; 阿叔！/aa3 suk1/1
+m: 拜拜，/bāi bāi/0 ; 叔叔！/shū shu/1
+t: 拜拜，/bai55 bai33/0 ; 阿叔！/a33 sək55/1?
+s: ¡Adiós,/0 ; tío!/1
+f: Au revoir,/0 ; tonton !/1
+d: Tschüss,/0 ; Onkel!/1
+n: On his way out he calls "Goodbye, Bu!" Bu is Khmer ពូ pu, "uncle". 拜拜 baai1 baai3 comes from English "bye-bye".
+nt: 叔 sək55 is in Stephen Li's dictionary; 拜拜 bai55 bai33 matches earlier cards.

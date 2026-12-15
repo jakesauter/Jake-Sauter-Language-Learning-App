@@ -1,0 +1,18 @@
+= 1537 I can't leave without a sugarcane juice.
+vi: Không thể về/0 ; mà không có/1 ; ly nước mía./2
+ja: サトウキビジュース{satōkibi jūsu}/2 ; なしでは{nashi de wa}/1 ; 帰れない。{kaerenai}/0
+= 1538 I'll take this.
+vi: Tôi lấy/0 ; cái này./1
+ja: これ、{kore}/1 ; ください。{kudasai}/0
+= 1539 They have egg rolls here too.
+vi: Ở đây cũng/2 ; có/0 ; chả giò./1
+ja: ここには{koko ni wa}/2 ; 春巻きも{harumaki mo}/1 ; ある。{aru}/0
+= 1540 You've got everything here!
+vi: Ở đây/2 ; cái gì cũng/1 ; có!/0
+ja: ここは{koko wa}/2 ; 何でも{nan demo}/1 ; あるね！{aru ne}/0
+= 1541 Busy store, uncle!
+vi: Tiệm đông khách quá,/0 ; chú ơi!/1
+ja: 繁盛してますね、{hanjō shitemasu ne}/0 ; おじさん！{ojisan}/1
+= 1542 Bye, uncle!
+vi: Tạm biệt/0 ; chú!/1
+ja: バイバイ、{baibai}/0 ; おじさん！{ojisan}/1
