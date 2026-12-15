@@ -1,0 +1,18 @@
+= 1519 Do you have water?
+vi: Có/0 ; nước không?/1
+ja: 水{mizu}/1 ; ありますか？{arimasu ka}/0
+= 1520 There's no water.
+vi: Không có/0 ; nước./1
+ja: 水は{mizu wa}/1 ; ないです。{nai desu}/0
+= 1521 Juice or something?
+vi: Nước ép/0 ; hay gì đó?/1
+ja: ジュース{jūsu}/0 ; とか？{toka}/1
+= 1522 How many?
+vi: Mấy cái?/0
+ja: いくつ？{ikutsu}/0
+= 1523 How much is it?
+vi: Bao nhiêu/0 ; tiền?/1
+ja: いくら{ikura}/0 ; ですか？{desu ka}/1
+= 1524 Can you help me, please?
+vi: Làm ơn/2 ; giúp tôi/1 ; được không?/0
+ja: ちょっと{chotto}/2 ; 手伝って{tetsudatte}/1 ; もらえますか？{moraemasu ka}/0

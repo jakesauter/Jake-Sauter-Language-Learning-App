@@ -1,0 +1,65 @@
+@ Corner Shop | Do you have water?
+g: do you have / water?
+y: 有冇/jau5 mou5/0 ; 水呀?/seoi2 aa3/1
+m: 有/yǒu/0 ; 水吗?/shuǐ ma/1
+t: 有冇/yiu33 mɔu55/0 ; 水啊?/sui55 a33/1
+s: ¿Tienes/0 ; agua?/1
+f: Vous avez/0 ; de l'eau ?/1
+d: Haben Sie/0 ; Wasser?/1
+n: From a reel of a traveler at a tiny corner shop high in the hills of Medellín, Colombia. He greets with Buenas ("good day") and asks ¿Tienes agua? Colombians often use tú even with shopkeepers.
+nt: 有冇 yiu33 mɔu55 and 水 sui55 are in Stephen Li's dictionary.
+
+@ Corner Shop | There's no water.
+g: there's no / water
+y: 冇/mou5/0 ; 水/seoi2/1
+m: 没有/méi yǒu/0 ; 水/shuǐ/1
+t: 冇/mɔu33/0 ; 水/sui55/1
+s: No hay/0 ; agua./1
+f: Il n'y a pas/0 ; d'eau./1
+d: Es gibt/0 ; kein Wasser./0,1
+n: The shopkeeper: No hay agua, pero hay gaseositas, "no water, but there are sodas." Gaseosa is Latin American for soda; -ita makes it friendly and small.
+nt: 冇 mɔu33 and 水 sui55 are in Stephen Li's dictionary.
+
+@ Corner Shop | Juice or something?
+g: juice / or something?
+y: 果汁/gwo2 zap1/0 ; 或者乜嘢?/waak6 ze2 mat1 je5/1
+m: 果汁/guǒ zhī/0 ; 或者别的?/huò zhě bié de/1
+t: 果汁/kɔ55 dziap55/0? ; 或者乜嘢?/vak32 dzɛ55 mɔt55 yia33/1
+s: ¿Jugo/0 ; o algo?/1
+f: Du jus/0 ; ou autre chose ?/1
+d: Saft/0 ; oder so?/1
+n: He asks ¿Jugo o algo? and ends up with a little orange juice (juguito de naranja). Latin America says jugo; Spain says zumo.
+nt: 或者 vak32 dzɛ55 matches an earlier card; 果汁 is not confirmed.
+
+@ Corner Shop | How many?
+g: how many?
+y: 幾多個?/gei2 do1 go3/0
+m: 几个?/jǐ gè/0
+t: 几多个?/gi55 ɔ33 gɔi33/0
+s: ¿Cuántos?/0
+f: Combien ?/0
+d: Wie viele?/0
+n: ¿Cuántos? "how many?" He answers Uno, porfa, "one, please." Porfa is casual short for por favor.
+nt: 几多 and 个 gɔi33 are in Stephen Li's dictionary.
+
+@ Corner Shop | How much is it?
+g: how much / is it?
+y: 幾多錢呀?/gei2 do1 cin2 aa3/0,1
+m: 多少钱?/duō shao qián/0,1
+t: 几多钱啊?/gi55 ɔ33 tein225 a33/0,1
+s: ¿Cuánto/0 ; es?/1
+f: C'est/1 ; combien ?/0
+d: Wie viel/0 ; kostet das?/1
+n: ¿Cuánto es? The answer: dos mil, 2,000 Colombian pesos (about 50 cents).
+nt: 几多钱 gi55 ɔ33 tein225 matches earlier cards.
+
+@ Corner Shop | Can you help me, please?
+g: can you / help me / please?
+y: 唔該/m4 goi1/2 ; 你可唔可以/nei5 ho2 m4 ho2 ji5/0 ; 幫下我呀?/bong1 haa5 ngo5 aa3/1
+m: 麻烦/má fan/2 ; 你可以/nǐ kě yǐ/0 ; 帮我一下吗?/bāng wǒ yí xià ma/1
+t: 唔该/m22 gɔi33/2 ; 你/ni33/0 ; 帮下我得唔得?/bɔŋ33 ha21 ŋɔi33 ak33 m22 ak33/0,1
+s: ¿Puedes/0 ; ayudarme,/1 ; porfa?/2
+f: Tu peux/0 ; m'aider,/1 ; s'il te plaît ?/2
+d: Kannst du/0 ; mir helfen,/1 ; bitte?/2
+n: He only has a 5,000 note and asks ¿Puedes ayudarme, porfa? She says "not so much, a little" and pours a bit. Leaving: Muchas gracias, nos vemos, "thanks a lot, see you."
+nt: 帮 bɔŋ33 and 唔该 m22 gɔi33 are in Stephen Li's dictionary.

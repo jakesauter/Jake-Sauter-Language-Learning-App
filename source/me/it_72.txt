@@ -1,0 +1,12 @@
+= 1519 Do you have water?
+it: Hai/0 ; acqua?/1
+= 1520 There's no water.
+it: Non c'è/0 ; acqua./1
+= 1521 Juice or something?
+it: Un succo/0 ; o qualcosa?/1
+= 1522 How many?
+it: Quanti?/0
+= 1523 How much is it?
+it: Quanto/0 ; costa?/1
+= 1524 Can you help me, please?
+it: Mi puoi/0 ; aiutare,/1 ; per favore?/2
