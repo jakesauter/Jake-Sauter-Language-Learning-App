@@ -1,0 +1,65 @@
+@ Cantonese Beginner | I just started learning Cantonese.
+g: I / just started / learning Cantonese
+y: 我/ngo5/0 ; 啱啱開始/ngaam1 ngaam1 hoi1 ci2/1 ; 學廣東話/hok6 gwong2 dung1 waa2/2
+m: 我/wǒ/0 ; 刚开始/gāng kāi shǐ/1 ; 学广东话/xué guǎng dōng huà/2
+t: 我/ŋɔi33/0 ; 啱啱开始/ŋam55 ŋam55 hɔi33 tsi55/1 ; 学广东话/hɔk32 gɔŋ55 əŋ33 va325/2
+s: Acabo de empezar/0,1 ; a aprender cantonés./2
+f: Je viens de commencer/0,1 ; à apprendre le cantonais./2
+d: Ich habe gerade angefangen,/0,1 ; Kantonesisch zu lernen./2
+n: From a reel titled "POV: you just started learning Cantonese" (廣東話初學者). A Korean learner introduces himself with everything he knows. 啱啱 ngaam1 ngaam1 means "just now".
+nt: 啱啱 ŋam55 ŋam55, 开始 hɔi33 tsi55 and 学 hɔk32 are in Stephen Li's dictionary.
+
+@ Cantonese Beginner | I'm Korean.
+g: I / am / Korean
+y: 我/ngo5/0 ; 係/hai6/1 ; 韓國人/hon4 gwok3 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 韩国人/hán guó rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 韩国人/hɔn22 gɔk55 ŋin22/2?
+s: Soy/0,1 ; coreano./2
+f: Je suis/0,1 ; coréen./2
+d: Ich bin/0,1 ; Koreaner./2
+n: 我係Eugene，我係韓國人 "I'm Eugene, I'm Korean." Cantonese 係 hai6 does the job of Mandarin 是 shì.
+nt: 国 gɔk55 and 人 ŋin22 match earlier cards; 韩 hɔn22 is not confirmed.
+
+@ Cantonese Beginner | I like to eat cart noodles.
+g: I / like to eat / cart noodles
+y: 我/ngo5/0 ; 鍾意食/zung1 ji3 sik6/1 ; 車仔麵/ce1 zai2 min6/2
+m: 我/wǒ/0 ; 喜欢吃/xǐ huan chī/1 ; 车仔面/chē zǎi miàn/2
+t: 我/ŋɔi33/0 ; 钟意食/dzəŋ33 yi33 sek32/1 ; 车仔面/tsia33 dɔi55 mein32/2
+s: Me gusta comer/0,1 ; fideos de carrito./2
+f: J'aime manger/0,1 ; des nouilles de charrette./2
+d: Ich esse gern/0,1 ; Wagennudeln./2
+n: 車仔麵 ce1 zai2 min6 "little-cart noodles": you pick your own toppings. It's Hong Kong street food that began at pushcarts.
+nt: 车仔 tsia33 dɔi55 and 面 mein32 "noodle" are in Stephen Li's dictionary.
+
+@ Cantonese Beginner | And shrimp dumplings!
+g: and / shrimp dumplings!
+y: 同埋/tung4 maai4/0 ; 蝦餃!/haa1 gaau2/1
+m: 还有/hái yǒu/0 ; 虾饺!/xiā jiǎo/1
+t: 同埋/həŋ22 mɔi22/0 ; 虾饺!/ha215 gau55/1?
+s: ¡Y/0 ; empanadillas de gamba!/1
+f: Et/0 ; des raviolis aux crevettes !/1
+d: Und/0 ; Garnelenteigtaschen!/1
+n: 蝦餃 haa1 gaau2 (har gow) are the see-through shrimp dumplings of dim sum.
+nt: 虾 ha215 and 同埋 həŋ22 mɔi22 are in Stephen Li's dictionary; 饺 gau55 is not confirmed.
+
+@ Cantonese Beginner | And Hong Kong diners!
+g: and / Hong Kong diners!
+y: 仲有/zung6 jau5/0 ; 茶餐廳!/caa4 caan1 teng1/1
+m: 还有/hái yǒu/0 ; 茶餐厅!/chá cān tīng/1
+t: 仲有/dzəŋ32 yiu33/0? ; 茶餐厅!/tsa22 tsan33 hiaŋ33/1?
+s: ¡Y/0 ; las cafeterías de Hong Kong!/1
+f: Et/0 ; les cafés hongkongais !/1
+d: Und/0 ; Hongkonger Cafés!/1
+n: 茶餐廳 caa4 caan1 teng1 "tea restaurant": the classic Hong Kong diner with milk tea, French toast and macaroni soup.
+nt: 茶 tsa22 is in Stephen Li's dictionary; 仲有 and 餐厅 are not confirmed.
+
+@ Cantonese Beginner | Better to have raised char siu than you!
+g: having a lump of char siu / is better than / having you!
+y: 生嚿叉燒/saang1 gau6 caa1 siu1/0 ; 好過/hou2 gwo3/1 ; 生你!/saang1 nei5/2
+m: 生一块叉烧/shēng yí kuài chā shāo/0 ; 好过/hǎo guò/1 ; 生你!/shēng nǐ/2
+t: 生嚿叉烧/saŋ33 gɔu32 tsa33 siau335/0 ; 好过/hɔu55 gɔ33/1 ; 生你!/saŋ33 ni33/2
+s: ¡Mejor/1 ; haber tenido un trozo de cerdo asado/0 ; que a ti!/2
+f: Mieux valait/1 ; mettre au monde un morceau de porc laqué/0 ; que toi !/2
+d: Lieber/1 ; ein Stück Schweinebraten bekommen/0 ; als dich!/2
+n: The punchline: 生嚿叉燒好過生你! "Giving birth to a lump of char siu would've been better than you!" It's the classic half-joking scold from Cantonese parents: at least the barbecued pork would be tasty. Learners often know it before anything else.
+nt: 嚿 gɔu32, 叉烧 tsa33 siau335 and 好过 hɔu55 gɔ33 are in Stephen Li's dictionary.

@@ -1,0 +1,54 @@
+= 1513 I just started learning Cantonese.
+pt: Acabei de começar/0,1 ; a aprender cantonês./2
+fa: تازه شروع کردم کانتونی یاد بگیرم.{tāze shoruʿ kardam kāntoni yād begiram.}/0,1,2
+fw: تازه شروع کردم کانتونی یاد بگیرم. || tāze shoruʿ kardam kāntoni yād begiram.
+la: هلّق بلّشت اتعلّم كانتوني.{halla' ballasht itʿallam kāntūni.}/0,1,2
+eg: لسه بادئ أتعلم كانتوني. || lessa bādeʾ atʿallem kantōni.
+ms: بدأت للتو بتعلم الكانتونية. || badaʾtu lit-tawwi bi-taʿallum al-kantūniyya.
+he: הרגע התחלתי ללמוד קנטונזית.{ha-rega hitkhalti lilmod kantonezit.}/0,1,2
+tr: Kantonca/2 ; öğrenmeye yeni başladım./0,1
+= 1514 I'm Korean.
+pt: Sou/0,1 ; coreano./2
+fa: کره‌ای‌ام.{kore-i-am.}/0,1,2
+fw: کره‌ای‌ام. || kore-i-am.
+la: أنا كوري.{ana kūri.}/0,1,2
+eg: أنا كوري. || ana kōri.
+ms: أنا كوري. || anā kūrī.
+he: אני קוריאני.{ani koreani.}/0,1,2
+tr: Koreliyim./0,1,2
+= 1515 I like to eat cart noodles.
+pt: Eu gosto de comer/0,1 ; macarrão de carrinho./2
+fa: دوست دارم نودل گاری بخورم.{dust dāram nudel-e gāri bokhoram.}/0,1,2
+fw: دوست دارم نودل گاری بخورم. || dust dāram nudel-e gāri bokhoram.
+la: بحب آكل نودلز العربيّة.{bḥebb ākol nūdelz il-ʿarabiyye.}/0,1,2
+eg: بحب آكل نودلز العربية. || baḥebb ākol nudelz il-ʿarabiyya.
+ms: أحب أكل نودلز العربة. || uḥibbu akla nūdilz al-ʿaraba.
+he: אני אוהב לאכול אטריות עגלה.{ani ohev le-ekhol itriyot agala.}/0,1,2
+tr: Araba eriştesi/2 ; yemeyi severim./0,1
+= 1516 And shrimp dumplings!
+pt: E/0 ; dumplings de camarão!/1
+fa: و دامپلینگ میگو!{va dāmpling-e meygu!}/0,1
+fw: و دامپلینگ میگو! || va dāmpling-e meygu!
+la: وزلابية القريدس!{w zlābiyyit il-ʾreydis!}/0,1
+eg: وفطاير الجمبري! || wi faṭāyer ig-gambari!
+ms: وزلابية الروبيان! || wa-zalābiyat ar-rūbyān!
+he: וכיסוני שרימפס!{ve-kisoney shrimps!}/0,1
+tr: Bir de/0 ; karidesli mantı!/1
+= 1517 And Hong Kong diners!
+pt: E/0 ; os cafés de Hong Kong!/1
+fa: و کافه‌های هنگ‌کنگی!{va kāfe-hā-ye hong-kongi!}/0,1
+fw: و کافه‌های هنگ‌کنگی! || va kāfe-hā-ye hong-kongi!
+la: والمطاعم الهونغ كونغيّة!{w il-maṭāʿem il-hong-kongiyye!}/0,1
+eg: والمطاعم بتاعة هونج كونج! || wil-maṭāʿem betāʿet hong kong!
+ms: ومطاعم هونغ كونغ! || wa-maṭāʿim hūng kūng!
+he: ובתי הקפה של הונג קונג!{u-vatey ha-kafe shel hong kong!}/0,1
+tr: Bir de/0 ; Hong Kong kafeleri!/1
+= 1518 Better to have raised char siu than you!
+pt: Melhor/1 ; ter tido um pedaço de porco assado/0 ; do que você!/2
+fa: کاش به جای تو یه تیکه گوشت کبابی به دنیا آورده بودم!{kāsh be jā-ye to ye tike gusht-e kabābi be donyā āvarde budam!}/0,1,2
+fw: کاش به جای تو یه تیکه گوشت کبابی به دنیا آورده بودم! || kāsh be jā-ye to ye tike gusht-e kabābi be donyā āvarde budam!
+la: لو خلّفت شقفة لحم مشوي كان أحسن منك!{law khallaft sha'fit laḥm mishwi kān aḥsan minnak!}/0,1,2
+eg: لو كنت خلفت حتة لحمة مشوية كان أحسن منك! || law kunt khallift ḥetta laḥma mashwiyya kān aḥsan mennak!
+ms: لو أنجبت قطعة لحم مشوي لكان أفضل منك! || law anjabtu qiṭʿata laḥmin mashwiyyin la-kāna afḍala minka!
+he: עדיף היה ללדת חתיכת בשר צלוי מאשר אותך!{adif haya laledet khatikhat basar tsaluy me-asher otkha!}/0,1,2
+tr: Seni doğuracağıma/2 ; bir parça kızarmış et doğursaydım/0 ; daha iyiydi!/1

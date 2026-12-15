@@ -1,0 +1,18 @@
+= 1513 I just started learning Cantonese.
+vi: Tôi/0 ; mới bắt đầu/1 ; học tiếng Quảng Đông./2
+ja: 広東語を{kantongo o}/2 ; 習い始めたばかりです。{naraihajimeta bakari desu}/0,1
+= 1514 I'm Korean.
+vi: Tôi/0 ; là/1 ; người Hàn Quốc./2
+ja: 韓国人{kankokujin}/2 ; です。{desu}/0,1
+= 1515 I like to eat cart noodles.
+vi: Tôi/0 ; thích ăn/1 ; mì xe đẩy./2
+ja: 車仔麺が{chējaimin ga}/2 ; 好きです。{suki desu}/0,1
+= 1516 And shrimp dumplings!
+vi: Và/0 ; há cảo tôm!/1
+ja: それと{sore to}/0 ; エビ餃子！{ebi gyōza}/1
+= 1517 And Hong Kong diners!
+vi: Và/0 ; quán trà Hồng Kông!/1
+ja: それと{sore to}/0 ; 香港の喫茶食堂！{honkon no kissa shokudō}/1
+= 1518 Better to have raised char siu than you!
+vi: Đẻ ra miếng xá xíu/0 ; còn hơn/1 ; đẻ ra mày!/2
+ja: あんたを産むより{anta o umu yori}/2 ; チャーシューを産んだ方が{chāshū o unda hō ga}/0 ; ましだった！{mashi datta}/1

@@ -1,0 +1,12 @@
+= 1513 I just started learning Cantonese.
+tl: Kakasimula ko lang/0,1 ; mag-aral ng Cantonese./2
+= 1514 I'm Korean.
+tl: Koreano/2 ; ako./0,1
+= 1515 I like to eat cart noodles.
+tl: Gusto kong kumain/0,1 ; ng cart noodles./2
+= 1516 And shrimp dumplings!
+tl: At/0 ; hakaw!/1
+= 1517 And Hong Kong diners!
+tl: At/0 ; mga kainang Hong Kong!/1
+= 1518 Better to have raised char siu than you!
+tl: Mas mabuti pang/1 ; nanganak ako ng char siu/0 ; kaysa sa iyo!/2
