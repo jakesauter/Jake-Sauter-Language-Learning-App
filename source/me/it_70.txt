@@ -1,0 +1,12 @@
+= 1507 What's your specialty?
+it: Qual è/0 ; la vostra specialità?/1
+= 1508 What is it?
+it: Che/0 ; cos'è?/1
+= 1509 Avocado?
+it: Avocado?/0
+= 1510 It's a smoothie blended with kale.
+it: È un frullato/0 ; fatto/1 ; con il cavolo riccio./2
+= 1511 This one is cold.
+it: Questo/0 ; è/1 ; freddo./2
+= 1512 Then I'll have a cup of that.
+it: Allora/0 ; prendo/1 ; un bicchiere/2 ; di quello./3

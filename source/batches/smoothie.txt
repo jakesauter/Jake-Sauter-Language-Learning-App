@@ -1,0 +1,65 @@
+@ Ordering a Smoothie | What's your specialty?
+g: what's / your specialty?
+y: 你哋/nei5 dei6/1 ; 招牌/ziu1 paai4/1 ; 係乜嘢呀?/hai6 mat1 je5 aa3/0
+m: 你们的/nǐ men de/1 ; 招牌/zhāo pái/1 ; 是什么?/shì shén me/0
+t: 偌/niak21/1 ; 招牌/dziau33 pai22/1 ; 系乜嘢啊?/hai32 mɔt55 yia33 a33/0
+s: ¿Cuál es/0 ; su especialidad?/1
+f: C'est quoi/0 ; votre spécialité ?/1
+d: Was ist/0 ; eure Spezialität?/1
+n: From a reel of an American-born Chinese woman ordering at a smoothie shop, and getting lost fast. She asks 那个招牌是什么? 招牌 zhāo pái is literally a shop sign; on a menu it means the signature item.
+nt: 招牌 dziau33 pai22 is in Stephen Li's dictionary; 偌 niak21 "you all" matches earlier cards.
+
+@ Ordering a Smoothie | What is it?
+g: what / is it?
+y: 係乜嘢呀?/hai6 mat1 je5 aa3/0,1
+m: 是什么?/shì shén me/0,1
+t: 系乜嘢啊?/hai32 mɔt55 yia33 a33/0,1
+s: ¿Qué/0 ; es?/1
+f: C'est/1 ; quoi ?/0
+d: Was/0 ; ist das?/1
+n: The worker rattles off the name and she asks 是什么? "what is it?" The question word stays where the answer would go: 是 + 什么 "is + what".
+nt: 系乜嘢 hai32 mɔt55 yia33 matches earlier cards.
+
+@ Ordering a Smoothie | Avocado?
+g: avocado?
+y: 牛油果?/ngau4 jau4 gwo2/0
+m: 牛油果?/niú yóu guǒ/0
+t: 牛油果?/ŋau22 yiu22 kɔ55/0?
+s: ¿Aguacate?/0
+f: De l'avocat ?/0
+d: Avocado?/0
+n: The answer: 牛油果 niú yóu guǒ, literally "butter fruit", which is avocado in mainland China and Hong Kong. Taiwan says 酪梨 lào lí.
+nt: 牛油果 ŋau22 yiu22 kɔ55 is not confirmed in Stephen Li's dictionary.
+
+@ Ordering a Smoothie | It's a smoothie blended with kale.
+g: it's a smoothie / blended / with kale
+y: 係同羽衣甘藍/hai6 tung4 jyu5 ji1 gam1 laam4/2 ; 打嘅/daa2 ge3/1 ; 冰沙/bing1 saa1/0
+m: 是跟羽衣甘蓝/shì gēn yǔ yī gān lán/2 ; 打的/dǎ de/1 ; 冰沙/bīng shā/0
+t: 系同羽衣甘蓝/hai32 həŋ22 yi21 yi33 gam33 lam22/2? ; 打嘅/a55 kɛ33/1 ; 冰沙/bein33 sa33/0?
+s: Es un batido/0 ; hecho/1 ; con kale./2
+f: C'est un smoothie/0 ; fait/1 ; avec du chou kale./2
+d: Ein Smoothie/0 ; gemixt/1 ; mit Grünkohl./2
+n: 跟羽衣甘蓝打的冰沙 "a smoothie blended with kale". 打 dǎ "hit" also means "blend" for drinks. 冰沙 bīng shā "ice sand" is a smoothie; 羽衣甘蓝 "feather-coat cabbage" is kale.
+nt: 打 a55 and 冰 bein33 are in Stephen Li's dictionary; 羽衣甘蓝 and 冰沙 are not confirmed.
+
+@ Ordering a Smoothie | This one is cold.
+g: this one / is / cold
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 凍嘅/dung3 ge3/2
+m: 这个/zhè ge/0 ; 是/shì/1 ; 冰的/bīng de/2
+t: 该个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 冻嘅/əŋ33 kɛ33/2
+s: Este/0 ; está/1 ; frío./2
+f: Celui-ci/0 ; est/1 ; froid./2
+d: Das hier/0 ; ist/1 ; kalt./2
+n: The worker adds 这个是冰的 "this one is iced". Chinese drink shops always ask hot or cold; Cantonese says 凍 dung3 for cold drinks.
+nt: 该个 kɔi21 gɔi33 and 冻 əŋ33 match earlier cards.
+
+@ Ordering a Smoothie | Then I'll have a cup of that.
+g: then / I'll have / a cup / of that
+y: 咁/gam2/0 ; 我要/ngo5 jiu3/1 ; 一杯/jat1 bui1/2 ; 嗰個/go2 go3/3
+m: 那/nà/0 ; 我要/wǒ yào/1 ; 一杯/yì bēi/2 ; 那个/nà ge/3
+t: 咁/gam33/0 ; 我要/ŋɔi33 yiau33/1 ; 一杯/yit55 bɔi335/2 ; 该个/kɔi21 gɔi33/3
+s: Entonces/0 ; quiero/1 ; un vaso/2 ; de eso./3
+f: Alors/0 ; je prends/1 ; un verre/2 ; de ça./3
+d: Dann/0 ; nehme ich/1 ; einen Becher/2 ; davon./3
+n: "Just go with whatever she says": OK好，那可以要一杯那个 "OK, then can I get a cup of that?" A safe order when you missed the name.
+nt: 一杯 yit55 bɔi335 and 要 yiau33 match earlier cards.

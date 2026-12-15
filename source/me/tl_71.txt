@@ -1,0 +1,12 @@
+= 1507 What's your specialty?
+tl: Ano/0 ; ang specialty ninyo?/1
+= 1508 What is it?
+tl: Ano/0 ; iyon?/1
+= 1509 Avocado?
+tl: Abukado?/0
+= 1510 It's a smoothie blended with kale.
+tl: Smoothie ito/0 ; na binlend/1 ; sa kale./2
+= 1511 This one is cold.
+tl: Malamig/2 ; ito./0,1
+= 1512 Then I'll have a cup of that.
+tl: Sige,/0 ; isang baso/2 ; niyan/3 ; na lang./1

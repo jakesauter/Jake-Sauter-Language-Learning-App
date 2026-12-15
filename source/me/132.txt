@@ -1,0 +1,54 @@
+= 1507 What's your specialty?
+pt: Qual é/0 ; a especialidade da casa?/1
+fa: نوشیدنی مخصوصتون چیه؟{nushidani-ye makhsusetun chiye?}/0,1
+fw: نوشیدنی مخصوصتون چیه؟ || nushidani-ye makhsusetun chiye?
+la: شو الصنف المميّز عندكن؟{shu iṣ-ṣanf il-mumayyaz ʿandkon?}/0,1
+eg: إيه أشهر حاجة عندكم؟ || ēh ashhar ḥāga ʿandokom?
+ms: ما هو طبقكم المميز؟ || mā huwa ṭabaqukum al-mumayyaz?
+he: מה המנה המיוחדת שלכם?{ma ha-mana ha-meyukhedet shelakhem?}/0,1
+tr: Spesiyaliteniz/1 ; ne?/0
+= 1508 What is it?
+pt: O que/0 ; é?/1
+fa: چیه؟{chiye?}/0,1
+fw: چیه؟ || chiye?
+la: شو هيدا؟{shu hayda?}/0,1
+eg: ده إيه؟ || da ēh?
+ms: ما هذا؟ || mā hādhā?
+he: מה זה?{ma ze?}/0,1
+tr: Ne/0 ; o?/1
+= 1509 Avocado?
+pt: Abacate?/0
+fa: آووکادو؟{āvokādo?}/0
+fw: آووکادو؟ || āvokādo?
+la: أفوكادو؟{afokādo?}/0
+eg: أفوكادو؟ || avokādo?
+ms: أفوكادو؟ || afūkādū?
+he: אבוקדו?{avokado?}/0
+tr: Avokado?/0
+= 1510 It's a smoothie blended with kale.
+pt: É um smoothie/0 ; batido/1 ; com couve./2
+fa: اسموتیه که با کلم کیل درست شده.{esmutie ke bā kalam-e keyl dorost shode.}/0,1,2
+fw: اسموتیه که با کلم کیل درست شده. || esmutie ke bā kalam-e keyl dorost shode.
+la: سموذي معمول مع كيل.{smūdhi maʿmūl maʿ kēl.}/0,1,2
+eg: سموذي معمول بالكيل. || smūdhi maʿmūl bil-kēl.
+ms: إنه سموذي مخفوق مع الكرنب. || innahu smūdhī makhfūq maʿa al-kurunb.
+he: זה שייק שטחנו עם קייל.{ze sheyk she-takhanu im keyl.}/0,1,2
+tr: Kara lahanayla/2 ; yapılmış/1 ; bir smoothie./0
+= 1511 This one is cold.
+pt: Este/0 ; é/1 ; gelado./2
+fa: این یکی سرده.{in yeki sarde.}/0,1,2
+fw: این یکی سرده. || in yeki sarde.
+la: هيدا بارد.{hayda bārid.}/0,1,2
+eg: ده ساقع. || da sāʾeʿ.
+ms: هذا بارد. || hādhā bārid.
+he: זה קר.{ze kar.}/0,1,2
+tr: Bu/0 ; soğuk./1,2
+= 1512 Then I'll have a cup of that.
+pt: Então/0 ; vou querer/1 ; um copo/2 ; disso./3
+fa: پس یه لیوان از اون می‌خوام.{pas ye livān az un mikhām.}/0,1,2,3
+fw: پس یه لیوان از اون می‌خوام. || pas ye livān az un mikhām.
+la: طيب بدّي كاسة من هيداك.{ṭayyeb baddi kēse min haydāk.}/0,1,2,3
+eg: خلاص هاخد كوباية من ده. || khalāṣ hākhod kobbāya min da.
+ms: إذن سآخذ كوباً من ذلك. || idhan sa-ākhudhu kūban min dhālik.
+he: אז אני אקח כוס מזה.{az ani ekakh kos mi-ze.}/0,1,2,3
+tr: O zaman/0 ; ondan/3 ; bir bardak/2 ; alayım./1
