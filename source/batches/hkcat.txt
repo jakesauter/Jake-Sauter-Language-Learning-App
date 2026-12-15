@@ -1,0 +1,65 @@
+@ Hong Kong with My Cat | A bowl of wonton noodles, no green onions.
+g: a bowl of / wonton noodles / no green onions
+y: 一碗/jat1 wun2/0 ; 細蓉/sai3 jung4/1 ; 走青/zau2 ceng1/2
+m: 一碗/yì wǎn/0 ; 云吞面/yún tūn miàn/1 ; 不要葱/bú yào cōng/2
+t: 一碗/yit55 vɔn55/0 ; 云吞面/vun22 hun33 mein32/1 ; 走青/dəu55 tiaŋ33/2?
+s: Un plato de/0 ; sopa de wontón con fideos/1 ; sin cebollino./2
+f: Un bol de/0 ; nouilles aux wontons/1 ; sans oignons verts./2
+d: Eine Schüssel/0 ; Wantan-Nudeln/1 ; ohne Frühlingszwiebeln./2
+n: From an animated reel, "me and my cat in Hong Kong", full of diner slang. 細蓉 sai3 jung4 "little lotus" is a small bowl of wonton noodles, and 走青 zau2 ceng1 "send the green away" means no green onions.
+nt: 碗 vɔn55 and 云吞面 vun22 hun33 mein32 are in Stephen Li's dictionary; 走青 is not confirmed.
+
+@ Hong Kong with My Cat | Another iced lemon tea.
+g: another / iced lemon tea
+y: 再嚟杯/zoi3 lai4 bui1/0 ; 凍檸茶/dung3 ning2 caa4/1
+m: 再来一杯/zài lái yì bēi/0 ; 冰柠檬茶/bīng níng méng chá/1
+t: 再来杯/dɔi33 lɔi22 bɔi335/0 ; 冻柠檬茶/əŋ33 nein22 məŋ55 tsa22/1
+s: Otro/0 ; té helado con limón./1
+f: Encore un/0 ; thé glacé au citron./1
+d: Noch einen/0 ; Eistee mit Zitrone./1
+n: 凍檸茶 dung3 ning2 caa4 is the Hong Kong diner classic. You order with 嚟 lai4 "come": 嚟杯 "bring me a cup".
+nt: 再 dɔi33, 来 lɔi22, 杯, 柠檬 and 茶 tsa22 are in Stephen Li's dictionary.
+
+@ Hong Kong with My Cat | No sugar, no ice.
+g: no sugar / no ice
+y: 飛沙/fei1 saa1/0 ; 走石/zau2 sek6/1
+m: 不要糖/bú yào táng/0 ; 不要冰/bú yào bīng/1
+t: 走糖/dəu55 hɔŋ22/0 ; 走冰/dəu55 bein33/1
+s: Sin azúcar,/0 ; sin hielo./1
+f: Sans sucre,/0 ; sans glaçons./1
+d: Ohne Zucker,/0 ; ohne Eis./1
+n: 飛沙走石 fei1 saa1 zau2 sek6 "flying sand, running stones" is an idiom for a sandstorm. Diners reuse it as code: sand = sugar, stones = ice cubes. The Taishanese line says it plainly: 走糖走冰.
+nt: 走 dəu55, 糖 hɔŋ22 and 冰 bein33 are in Stephen Li's dictionary.
+
+@ Hong Kong with My Cat | Stop ahead, please.
+g: stop / ahead / please
+y: 前面/cin4 min6/1 ; 有落/jau5 lok6/0 ; 唔該/m4 goi1/2
+m: 前面/qián miàn/1 ; 停一下/tíng yí xià/0 ; 谢谢/xiè xie/2
+t: 前便/tein22 bein32/1 ; 有落/yiu33 lɔk32/0 ; 唔该/m22 gɔi33/2
+s: Pare/0 ; más adelante,/1 ; por favor./2
+f: Arrêtez-vous/0 ; devant,/1 ; s'il vous plaît./2
+d: Halten Sie/0 ; da vorne,/1 ; bitte./2
+n: Hong Kong minibuses have no stop button, so you call out 前面有落，唔該! 有落 jau5 lok6 is literally "someone's getting off".
+nt: 有落 yiu33 lɔk32 "next stop, please!" and 前便 tein22 bein32 are in Stephen Li's dictionary.
+
+@ Hong Kong with My Cat | You're so cute!
+g: you're / so / cute!
+y: 你/nei5/0 ; 好/hou2/1 ; 得意呀!/dak1 ji3 aa3/2
+m: 你/nǐ/0 ; 好/hǎo/1 ; 可爱啊!/kě ài a/2
+t: 你/ni33/0 ; 好/hɔu55/1 ; 得意啊!/ak55 yi33 a33/2
+s: ¡Eres/0 ; muy/1 ; lindo!/2
+f: Tu es/0 ; trop/1 ; mignon !/2
+d: Du bist/0 ; so/1 ; süß!/2
+n: Said to a cat in a dried-seafood shop. Careful: Cantonese 得意 dak1 ji3 means "cute", but Mandarin 得意 dé yì means "smug". Mandarin says 可爱 kě ài.
+nt: 得意 ak55 yi33 "(children) cute" is in Stephen Li's dictionary.
+
+@ Hong Kong with My Cat | Why is my room so small?
+g: why / is my room / so small?
+y: 點解/dim2 gaai2/0 ; 我間房/ngo5 gaan1 fong2/1 ; 咁細嘅?/gam3 sai3 ge3/2
+m: 为什么/wèi shén me/0 ; 我的房间/wǒ de fáng jiān/1 ; 这么小?/zhè me xiǎo/2
+t: 做乜/du33 mɔt55/0 ; 我间房/ŋɔi33 gan33 fɔŋ215/1 ; 咁细嘅?/gam33 ɬai33 kɛ33/2
+s: ¿Por qué/0 ; mi habitación/1 ; es tan pequeña?/2
+f: Pourquoi/0 ; ma chambre/1 ; est si petite ?/2
+d: Warum/0 ; ist mein Zimmer/1 ; so klein?/2
+n: At the hotel he groans 點解我間房咁細嘅? about Hong Kong's famously tiny rooms. 間 gaan1 is the counter for rooms.
+nt: 房 fɔŋ215 and 细 ɬai33 are in Stephen Li's dictionary.
