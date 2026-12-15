@@ -1,0 +1,65 @@
+@ Sunday Night | Yesterday I chatted with my Chinese friends.
+g: yesterday / I / chatted / with my Chinese friends
+y: 琴日/kam4 jat6/0 ; 我/ngo5/1 ; 同我啲中國朋友/tung4 ngo5 di1 zung1 gwok3 pang4 jau5/3 ; 傾偈/king1 gai2/2
+m: 昨天/zuó tiān/0 ; 我/wǒ/1 ; 和我的中国朋友们/hé wǒ de zhōng guó péng you men/3 ; 聊天了/liáo tiān le/2
+t: 昨日/dɔu21 ŋit215/0 ; 我/ŋɔi33/1 ; 同我啲中国朋友/həŋ22 ŋɔi33 nit55 dzəŋ33 gɔk55 paŋ22 yiu21/3? ; 倾偈/kein33 gai325/2
+s: Ayer/0 ; charlé/1,2 ; con mis amigos chinos./3
+f: Hier,/0 ; j'ai discuté/1,2 ; avec mes amis chinois./3
+d: Gestern/0 ; habe ich/1 ; mit meinen chinesischen Freunden/3 ; gequatscht./2
+n: From day 104 of an American learner's "Chinese diary" (中文日记 zhōng wén rì jì). Chinese puts "with whom" before the verb: 和朋友聊天 "with friends chat". 们 men makes 朋友 plural.
+nt: 昨日 dɔu21 ŋit215, 朋友 paŋ22 yiu21 and 倾偈 kein33 gai325 are in Stephen Li's dictionary; 啲 nit55 is not confirmed.
+
+@ Sunday Night | It's 11 PM now.
+g: it's / 11 PM / now
+y: 而家/ji4 gaa1/2 ; 係/hai6/0 ; 夜晚十一點/je6 maan5 sap6 jat1 dim2/1
+m: 现在/xiàn zài/2 ; 是/shì/0 ; 晚上十一点/wǎn shang shí yī diǎn/1
+t: 而家/yi22 ga33/2 ; 系/hai32/0 ; 夜晚十一点/yia21 man215 sip32 yit55 iam55/1?
+s: Ahora/2 ; son/0 ; las once de la noche./1
+f: Il est/0 ; onze heures du soir/1 ; maintenant./2
+d: Es ist/0 ; jetzt/2 ; elf Uhr abends./1
+n: A friend points out 在美国现在是晚上十一点 "in America it's 11 PM now". Chinese says the time of day before the hour: 晚上 "evening" + 十一点 "eleven o'clock".
+nt: 夜晚 yia21 man215 and 十一 sip32 yit55 are in Stephen Li's dictionary; 点 iam55 for "o'clock" is not confirmed.
+
+@ Sunday Night | Why aren't you asleep yet?
+g: why / aren't you / asleep yet?
+y: 你/nei5/1 ; 點解/dim2 gaai2/0 ; 仲未瞓呀?/zung6 mei6 fan3 aa3/1,2
+m: 你/nǐ/1 ; 为什么/wèi shén me/0 ; 还没睡?/hái méi shuì/1,2
+t: 你/ni33/1 ; 做乜/du33 mɔt55/0 ; 未曾瞓啊?/miaŋ21 fun33 a33/1,2
+s: ¿Por qué/0 ; no te has dormido/1,2 ; todavía?/2
+f: Pourquoi/0 ; tu ne dors pas/1,2 ; encore ?/2
+d: Warum/0 ; schläfst du/1 ; noch nicht?/1,2
+n: The friend's question: 你为什么还没睡? 还没 hái méi means "still not, not yet". Cantonese says 仲未 zung6 mei6, and 瞓 fan3 is the everyday word for sleep.
+nt: 做乜 du33 mɔt55, 未曾 miaŋ21 and 瞓 fun33 are in Stephen Li's dictionary.
+
+@ Sunday Night | Tomorrow is Monday.
+g: tomorrow / is / Monday
+y: 聽日/ting1 jat6/0 ; 係/hai6/1 ; 禮拜一/lai5 baai3 jat1/2
+m: 明天/míng tiān/0 ; 是/shì/1 ; 周一/zhōu yī/2
+t: 明日/meŋ22 ŋit32/0? ; 系/hai32/1 ; 星期一/ɬein33 ki22 yit55/2
+s: Mañana/0 ; es/1 ; lunes./2
+f: Demain,/0 ; c'est/1 ; lundi./2
+d: Morgen/0 ; ist/1 ; Montag./2
+n: His answer: in America it's Sunday, and 明天是周一 "tomorrow is Monday". Chinese weekdays are just numbers: 周一 "week-one" is Monday, 周二 Tuesday. Cantonese says 禮拜一 "worship-week one".
+nt: 星期一 ɬein33 ki22 yit55 is in Stephen Li's dictionary; 明日 meŋ22 ŋit32 is not confirmed.
+
+@ Sunday Night | I don't like Mondays.
+g: I / don't like / Mondays
+y: 我/ngo5/0 ; 唔鍾意/m4 zung1 ji3/1 ; 禮拜一/lai5 baai3 jat1/2
+m: 我/wǒ/0 ; 不喜欢/bù xǐ huan/1 ; 周一/zhōu yī/2
+t: 我/ŋɔi33/0 ; 唔钟意/m22 dzəŋ33 yi33/1 ; 星期一/ɬein33 ki22 yit55/2
+s: No me gustan/0,1 ; los lunes./2
+f: Je n'aime pas/0,1 ; les lundis./2
+d: Ich mag/0,1 ; keine Montage./1,2
+n: He says it twice: 我不喜欢周一. Chinese nouns don't change for plural, so 周一 covers "Monday" and "Mondays".
+nt: 钟意 dzəŋ33 yi33 and 星期一 are in Stephen Li's dictionary.
+
+@ Sunday Night | So I don't want to sleep.
+g: so / I / don't want / to sleep
+y: 所以/so2 ji5/0 ; 我/ngo5/1 ; 唔想/m4 soeng2/2 ; 瞓覺/fan3 gaau3/3
+m: 所以/suǒ yǐ/0 ; 我/wǒ/1 ; 不想/bù xiǎng/2 ; 睡觉/shuì jiào/3
+t: 所以/sɔ55 yi21/0 ; 我/ŋɔi33/1 ; 唔想/m22 liaŋ55/2 ; 瞓觉/fun33 gɔu33/3
+s: Así que/0 ; no quiero/1,2 ; dormir./3
+f: Donc/0 ; je ne veux pas/1,2 ; dormir./3
+d: Also/0 ; will ich/1,2 ; nicht schlafen./2,3
+n: The punchline: 所以我不想睡觉, then 谢谢，再见 "thanks, bye". 睡觉 shuì jiào is "go to sleep"; Cantonese 瞓覺 fan3 gaau3 is the same pair.
+nt: 所以 sɔ55 yi21, 唔想 m22 liaŋ55 and 瞓觉 fun33 gɔu33 are in Stephen Li's dictionary.

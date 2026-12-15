@@ -1,0 +1,54 @@
+= 1495 Yesterday I chatted with my Chinese friends.
+pt: Ontem/0 ; eu conversei/1,2 ; com meus amigos chineses./3
+fa: دیروز با دوستای چینیم گپ زدم.{diruz bā dustā-ye chiniyam gap zadam.}/0,1,2,3
+fw: دیروز با دوستای چینیم گپ زدم. || diruz bā dustā-ye chiniyam gap zadam.
+la: مبارح حكيت مع رفقاتي الصينيين.{mbāreḥ ḥakēt maʿ rfʾāti iṣ-ṣīniyyīn.}/0,1,2,3
+eg: امبارح دردشت مع صحابي الصينيين. || imbāreḥ dardesht maʿ ṣoḥābi iṣ-ṣiniyyīn.
+ms: أمس تحدّثت مع أصدقائي الصينيين. || ams taḥaddathtu maʿa aṣdiqāʾī aṣ-ṣīniyyīn.
+he: אתמול דיברתי עם החברים הסינים שלי.{etmol dibarti im ha-khaverim ha-sinim sheli.}/0,1,2,3
+tr: Dün/0 ; Çinli arkadaşlarımla/3 ; sohbet ettim./1,2
+= 1496 It's 11 PM now.
+pt: Agora/2 ; são/0 ; onze da noite./1
+fa: الان ساعت یازده شبه.{alān sāʿat yāzdah shabe.}/0,1,2
+fw: الان ساعت یازده شبه. || alān sāʿat yāzdah shabe.
+la: هلّق الساعة حدعش بالليل.{halla' is-sēʿa ḥdaʿsh bil-lēl.}/0,1,2
+eg: دلوقتي الساعة حداشر بالليل. || dilwaʾti is-sāʿa ḥdāshar bil-lēl.
+ms: الساعة الآن الحادية عشرة ليلاً. || as-sāʿa al-āna al-ḥādiya ʿashrata laylan.
+he: עכשיו אחת עשרה בלילה.{akhshav akhat esre ba-layla.}/0,1,2
+tr: Şu an/2 ; gece on bir./0,1
+= 1497 Why aren't you asleep yet?
+pt: Por que/0 ; você ainda não/1,2 ; dormiu?/2
+fa: چرا هنوز نخوابیدی؟{cherā hanuz nakhābidi?}/0,1,2
+fw: چرا هنوز نخوابیدی؟ || cherā hanuz nakhābidi?
+la: ليش بعدك ما نمت؟{lēsh baʿdak ma nimt?}/0,1,2
+eg: ليه لسه ما نمتش؟ || lēh lessa ma nimtesh?
+ms: لماذا لم تنم بعد؟ || limādhā lam tanam baʿd?
+he: למה אתה עוד לא ישן?{lama ata od lo yashen?}/0,1,2
+tr: Neden/0 ; hâlâ/2 ; uyumadın?/1
+= 1498 Tomorrow is Monday.
+pt: Amanhã/0 ; é/1 ; segunda./2
+fa: فردا دوشنبه‌ست.{fardā doshanbe-st.}/0,1,2
+fw: فردا دوشنبه‌ست. || fardā doshanbe-st.
+la: بكرا الاتنين.{bukra l-tanēn.}/0,1,2
+eg: بكرة الاتنين. || bukra l-itnēn.
+ms: غداً يوم الاثنين. || ghadan yawmu al-ithnayn.
+he: מחר יום שני.{makhar yom sheni.}/0,1,2
+tr: Yarın/0 ; pazartesi./1,2
+= 1499 I don't like Mondays.
+pt: Eu não gosto/0,1 ; de segunda-feira./2
+fa: از دوشنبه‌ها خوشم نمیاد.{az doshanbe-hā khosham nemiyād.}/0,1,2
+fw: از دوشنبه‌ها خوشم نمیاد. || az doshanbe-hā khosham nemiyād.
+la: ما بحب يوم الاتنين.{ma bḥebb yōm l-tanēn.}/0,1,2
+eg: مش بحب يوم الاتنين. || mish baḥebb yōm il-itnēn.
+ms: لا أحب يوم الاثنين. || lā uḥibbu yawma al-ithnayn.
+he: אני לא אוהב ימי שני.{ani lo ohev yemey sheni.}/0,1,2
+tr: Pazartesileri/2 ; sevmiyorum./0,1
+= 1500 So I don't want to sleep.
+pt: Então/0 ; eu não quero/1,2 ; dormir./3
+fa: برای همین نمی‌خوام بخوابم.{barāye hamin nemikhām bekhābam.}/0,1,2,3
+fw: برای همین نمی‌خوام بخوابم. || barāye hamin nemikhām bekhābam.
+la: فما بدّي نام.{fa-ma baddi nām.}/0,1,2,3
+eg: عشان كده مش عايز أنام. || ʿashān kida mish ʿāyez anām.
+ms: لذلك لا أريد أن أنام. || lidhālika lā urīdu an anām.
+he: אז אני לא רוצה לישון.{az ani lo rotse lishon.}/0,1,2,3
+tr: O yüzden/0 ; uyumak/3 ; istemiyorum./1,2

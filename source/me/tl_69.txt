@@ -1,0 +1,12 @@
+= 1495 Yesterday I chatted with my Chinese friends.
+tl: Kahapon,/0 ; nakipagkuwentuhan ako/1,2 ; sa mga kaibigan kong Chinese./3
+= 1496 It's 11 PM now.
+tl: Alas-onse na/0,1 ; ng gabi ngayon./1,2
+= 1497 Why aren't you asleep yet?
+tl: Bakit/0 ; gising ka pa?/1,2
+= 1498 Tomorrow is Monday.
+tl: Lunes/2 ; na/1 ; bukas./0
+= 1499 I don't like Mondays.
+tl: Ayoko/0,1 ; ng Lunes./2
+= 1500 So I don't want to sleep.
+tl: Kaya/0 ; ayokong/1,2 ; matulog./3
