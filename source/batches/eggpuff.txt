@@ -1,0 +1,54 @@
+@ Fresh Egg Waffle | This egg waffle is fresh out of the oven.
+g: this egg waffle / is / fresh out of the oven
+y: 呢個雞蛋仔/ni1 go3 gai1 daan6 zai2/0 ; 係/hai6/1 ; 新鮮出爐嘅/san1 sin1 ceot1 lou4 ge3/2
+m: 这个鸡蛋仔/zhè ge jī dàn zǎi/0 ; 是/shì/1 ; 新鲜出炉的/xīn xiān chū lú de/2
+t: 该个鸡蛋仔/kɔi21 gɔi33 gai33 an325 dɔi55/0? ; 系/hai32/1 ; 新鲜出炉/ɬin33 ɬein33 tsut55 lu22/2?
+s: Este waffle de huevo/0 ; está/1 ; recién salido del horno./2
+f: Cette gaufre aux œufs/0 ; est/1 ; toute chaude sortie du four./2
+d: Diese Eierwaffel/0 ; ist/1 ; frisch aus dem Ofen./2
+n: From a reel where someone guesses the meaning of Cantonese phrases by "vibes" while eating a 雞蛋仔 gai1 daan6 zai2, the Hong Kong bubble waffle ("little egg"). 新鮮出爐 "fresh out of the oven" also describes anything brand new, like news.
+nt: 该个 kɔi21 gɔi33, 鸡蛋 gai33 an325, 系 hai32, 出 tsut55 and 炉 lu22 are in Stephen Li's dictionary; 新鲜 (from 新 ɬin33 and 鲜 ɬein33) and 鸡蛋仔 are not confirmed.
+
+@ Fresh Egg Waffle | Fresh out of the oven and piping hot!
+g: fresh out of the oven / piping hot
+y: 新鮮出爐/san1 sin1 ceot1 lou4/0 ; 熱辣辣！/jit6 laat6 laat6/1
+m: 新鲜出炉/xīn xiān chū lú/0 ; 热辣辣！/rè là là/1
+t: 新鲜出炉/ɬin33 ɬein33 tsut55 lu22/0? ; 热辣辣！/ŋɛt32 lat32 lat32/1
+s: ¡Recién salido del horno/0 ; y calentito!/1
+f: Tout juste sorti du four/0 ; et brûlant !/1
+d: Frisch aus dem Ofen/0 ; und glühend heiß!/1
+n: 熱辣辣 "hot-spicy-spicy" just means piping hot. The guesser in the video heard 辣 laat6 as "ooh la la", which isn't far off.
+nt: 热辣 ŋɛt32 lat32 "hot" is in Stephen Li's dictionary.
+
+@ Fresh Egg Waffle | It's so hot, I can't hold it!
+g: so hot / I can't hold it
+y: 好熱，/hou2 jit6/0 ; 我揸唔住！/ngo5 zaa1 m4 zyu6/1
+m: 好烫，/hǎo tàng/0 ; 我拿不住！/wǒ ná bù zhù/1
+t: 好热，/hɔu55 ŋɛt32/0 ; 我揸唔住！/ŋɔi33 dza33 m22 dzi32/1?
+s: ¡Quema tanto/0 ; que no lo puedo sostener!/1
+f: C'est tellement chaud/0 ; que je n'arrive pas à le tenir !/1
+d: So heiß,/0 ; ich kann es nicht halten!/1
+n: 揸 zaa1 means "hold in your hand". Add 唔住 m4 zyu6 after a verb for "can't keep doing it".
+nt: 热 ŋɛt32, 我 ŋɔi33 and 揸 dza33 "hold" are in Stephen Li's dictionary; 唔住 m22 dzi32 appears in 顶唔住, but 揸唔住 is not confirmed.
+
+@ Fresh Egg Waffle | Is it good?
+g: is it good?
+y: 好唔好食呀？/hou2 m4 hou2 sik6 aa3/0
+m: 好不好吃？/hǎo bù hǎo chī/0
+t: 好唔好吃？/hɔu55 m22 hɔu55 hiak33/0?
+s: ¿Está rico?/0
+f: C'est bon ?/0
+d: Schmeckt's?/0
+n: Cantonese eats with 食 sik6; Taishanese uses 吃 hiak33 like Mandarin 吃 chī.
+nt: 好 hɔu55, 唔 m22 and 吃 hiak33 (in 你吃啊饭唔曾) are in Stephen Li's dictionary; the whole phrase is not confirmed.
+
+@ Fresh Egg Waffle | So good!
+g: so good!
+y: 好食！/hou2 sik6/0
+m: 好吃！/hǎo chī/0
+t: 好吃！/hɔu55 hiak33/0?
+s: ¡Qué rico!/0
+f: C'est trop bon !/0
+d: Lecker!/0
+n: 好食 "good to eat" is Cantonese for delicious; Mandarin says 好吃 hǎo chī.
+nt: 好 hɔu55 and 吃 hiak33 are in Stephen Li's dictionary; 好吃 as one word is not confirmed.
