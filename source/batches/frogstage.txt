@@ -1,0 +1,54 @@
+@ Frog Sings on Stage | Drums bang on the stage.
+g: drums bang / on the stage
+y: 舞台上面/mou5 toi4 soeng6 min6/1 ; 打大鼓/daa2 daai6 gu2/0
+m: 舞台上面/wǔ tái shàng miàn/1 ; 敲大鼓/qiāo dà gǔ/0
+t: 戏台上面/hi33 hɔi22 siaŋ32 mein32/1 ; 打大鼓/a55 ai32 gu55/0
+s: Los tambores suenan/0 ; en el escenario./1
+f: Les tambours résonnent/0 ; sur la scène./1
+d: Auf der Bühne/1 ; dröhnen die Trommeln./0
+n: From a kids' rhyme reel teaching Mandarin with a frog and a pig. Mandarin 敲 qiāo means "knock, tap"; Cantonese and Taishanese just "hit" (打) the drum.
+nt: 戏台 hi33 hɔi22 "stage", 上面 siaŋ32 mein32, 打鼓 a55 gu55 and 大 ai32 are in Stephen Li's dictionary.
+
+@ Frog Sings on Stage | The frog sings and scares the little pig.
+g: the frog sings / and scares / the little pig
+y: 青蛙唱歌/ceng1 waa1 coeng3 go1/0 ; 嚇/haak3/1 ; 豬仔/zyu1 zai2/2
+m: 青蛙唱歌/qīng wā chàng gē/0 ; 吓/xià/1 ; 小猪/xiǎo zhū/2
+t: 田鸡唱歌/hein22 gai335 tsiaŋ33 gɔ215/0 ; 吓/hak33/1 ; 猪仔/dzi33 dɔi55/2?
+s: La rana canta/0 ; y asusta/1 ; al cerdito./2
+f: La grenouille chante/0 ; et fait peur/1 ; au petit cochon./2
+d: Der Frosch singt/0 ; und erschreckt/1 ; das Schweinchen./2
+n: The video's key word: 青蛙 qīng wā "frog". Taishanese (and a lot of Cantonese) calls a frog 田鸡 "field chicken". Cantonese puts 仔 after the animal for "little": 豬仔 "piglet".
+nt: 田鸡 hein22 gai335 "frog", 唱歌 tsiaŋ33 gɔ215 and 吓 hak33 "scare" are in Stephen Li's dictionary; 猪仔 for "piglet" is not confirmed.
+
+@ Frog Sings on Stage | Lightning flashes in the dark clouds.
+g: lightning flashes / in the dark clouds
+y: 烏雲入面/wu1 wan4 jap6 min6/1 ; 有閃電/jau5 sim2 din6/0
+m: 乌云里面/wū yún lǐ miàn/1 ; 闪电亮/shǎn diàn liàng/0
+t: 乌云入面/vu33 vun22 yip32 mein32/1 ; 有闪电/yiu33 siam55 ein32/0
+s: Los relámpagos brillan/0 ; en las nubes oscuras./1
+f: Les éclairs brillent/0 ; dans les nuages noirs./1
+d: In den dunklen Wolken/1 ; blitzt es./0
+n: 乌云 wū yún is literally "crow-black cloud". Mandarin says 里面 lǐ miàn "inside"; Cantonese and Taishanese say 入面.
+nt: 云 vun22, 入面 yip32 mein32 and 闪电 siam55 ein32 "lightning" are in Stephen Li's dictionary; 乌 is vu33 in 乌豆 and 乌龙.
+
+@ Frog Sings on Stage | Covers his ears, opens an umbrella.
+g: covers his ears / opens an umbrella
+y: 揞住耳仔/am2 zyu6 ji5 zai2/0 ; 開遮/hoi1 ze1/1
+m: 捂住耳朵/wǔ zhù ěr duo/0 ; 撑雨伞/chēng yǔ sǎn/1
+t: 揞住耳/am55 dzi32 ŋi55/0 ; 开遮/hɔi33 dzia335/1
+s: Se tapa los oídos,/0 ; abre un paraguas./1
+f: Il se bouche les oreilles,/0 ; ouvre un parapluie./1
+d: Er hält sich die Ohren zu,/0 ; spannt einen Schirm auf./1
+n: Umbrella is 雨伞 yǔ sǎn in Mandarin but 遮 "cover" in Cantonese and Taishanese, so "open an umbrella" is just 開遮 hoi1 ze1.
+nt: 揞 am55 "cover with the hand", 耳 ŋi55 and 开遮 hɔi33 dzia335 "open the umbrella" are in Stephen Li's dictionary.
+
+@ Frog Sings on Stage | Does it sound good?
+g: does it sound good?
+y: 好唔好聽呀？/hou2 m4 hou2 teng1 aa3/0
+m: 好听吗？/hǎo tīng ma/0
+t: 好唔好听？/hɔu55 m22 hɔu55 hiaŋ33/0?
+s: ¿Suena bien?/0
+f: C'est joli ?/0
+d: Klingt das gut?/0
+n: 好听 "good to listen to" is how you say something sounds nice. Cantonese asks with "good-not-good": 好唔好聽.
+nt: 好 hɔu55, 唔 m22 and 听 hiaŋ33 are in Stephen Li's dictionary; the whole phrase is not confirmed.

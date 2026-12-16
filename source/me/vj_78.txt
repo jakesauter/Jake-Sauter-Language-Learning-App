@@ -1,0 +1,15 @@
+= 1543 Drums bang on the stage.
+vi: Trống vang/0 ; trên sân khấu./1
+ja: ステージで{sutēji de}/1 ; 太鼓が鳴る。{taiko ga naru}/0
+= 1544 The frog sings and scares the little pig.
+vi: Ếch hát/0 ; dọa/1 ; heo con./2
+ja: カエルが歌って{kaeru ga utatte}/0 ; 子ブタを{kobuta o}/2 ; 驚かす。{odorokasu}/1
+= 1545 Lightning flashes in the dark clouds.
+vi: Chớp lóe/0 ; trong mây đen./1
+ja: 黒い雲の中で{kuroi kumo no naka de}/1 ; 稲妻が光る。{inazuma ga hikaru}/0
+= 1546 Covers his ears, opens an umbrella.
+vi: Bịt tai lại,/0 ; bung dù ra./1
+ja: 耳をふさいで、{mimi o fusaide}/0 ; 傘を開く。{kasa o hiraku}/1
+= 1547 Does it sound good?
+vi: Nghe hay không?/0
+ja: いい歌でしょ？{ii uta desho}/0
