@@ -1,0 +1,65 @@
+@ Choclo in Cusco | Is this choclo with cheese?
+g: is this / choclo / with cheese
+y: 呢個係唔係/ni1 go3 hai6 m4 hai6/0 ; 秘魯粟米/bei3 lou5 suk1 mai5/1 ; 配芝士？/pui3 zi1 si2/2
+m: 这个是不是/zhè ge shì bu shì/0 ; 秘鲁玉米/bì lǔ yù mǐ/1 ; 配奶酪？/pèi nǎi lào/2
+t: 该个系唔系/kɔi21 gɔi33 hai32 mai32/0 ; 秘鲁粟米/bi33 lu33 ɬək55 mai55/1? ; 配芝士？/pui33 dzi33 si32/2?
+s: ¿Es/0 ; choclo/1 ; con queso?/2
+f: C'est du choclo/0,1 ; au fromage ?/2
+d: Ist das Choclo/0,1 ; mit Käse?/2
+n: From a reel at a street cart in Cusco, Peru. Choclo is the giant white Andean corn with big, chewy, not-very-sweet kernels, served warm with a slab of salty fresh cheese.
+nt: 该个 kɔi21 gɔi33, 系唔系 hai32 mai32 "is it…?" and 粟米 ɬək55 mai55 "corn" are in Stephen Li's dictionary; 秘鲁 and 芝士 are not.
+
+@ Choclo in Cusco | And how do you eat it?
+g: and / how / do you eat it
+y: 噉/gam2/0 ; 點樣/dim2 joeng2/1 ; 食㗎？/sik6 gaa3/2
+m: 那/nà/0 ; 怎么/zěn me/1 ; 吃呢？/chī ne/2
+t: 噉/gam55/0? ; 几何/gi55 hɔu215/1? ; 吃啊？/hiak33 a33/2?
+s: ¿Y/0 ; cómo/1 ; se come?/2
+f: Et/0 ; comment/1 ; ça se mange ?/2
+d: Und/0 ; wie/1 ; isst man das?/2
+n: Spanish uses "se" for "one/you in general": ¿Cómo se come? "How is it eaten?"
+nt: 几何 gi55 hɔu215 "how" and 吃 hiak33 are in Stephen Li's dictionary; the sentence as a whole is not confirmed.
+
+@ Choclo in Cusco | You hold the choclo like this.
+g: you hold / the choclo / like this
+y: 粟米/suk1 mai5/1 ; 要噉樣/jiu3 gam2 joeng2/2 ; 揸/zaa1/0
+m: 玉米/yù mǐ/1 ; 要这样/yào zhè yàng/2 ; 拿/ná/0
+t: 粟米/ɬək55 mai55/1 ; 要该何/yiau33 kɔu215/2? ; 揸/dza33/0
+s: El choclo/1 ; lo agarras/0 ; así./2
+f: Tu tiens/0 ; le choclo/1 ; comme ça./2
+d: Du hältst/0 ; den Choclo/1 ; so./2
+n: The vendor shows how to hold it: by the husk, peeled back like a handle. Agarrar "to grab, hold" is everyday Latin American Spanish.
+nt: 粟米 ɬək55 mai55 and 揸 dza33 "hold" are in Stephen Li's dictionary; 该何 kɔu215 "like this" appears in 搞成该(何), but 要该何揸 is not confirmed.
+
+@ Choclo in Cusco | One, please. It's my first time!
+g: one, please / it's my first time
+y: 唔該，一個，/m4 goi1, jat1 go3/0 ; 我第一次食㗎！/ngo5 dai6 jat1 ci3 sik6 gaa3/1
+m: 请给我一个，/qǐng gěi wǒ yí ge/0 ; 我第一次吃！/wǒ dì yī cì chī/1
+t: 唔该，一个，/m22 gɔi33, yit55 gɔi33/0 ; 我第一次吃！/ŋɔi33 ai32 yit55 ɬu33 hiak33/1
+s: Uno, por favor./0 ; ¡Es mi primera vez!/1
+f: Un, s'il vous plaît./0 ; C'est ma première fois !/1
+d: Einen, bitte./0 ; Das ist mein erstes Mal!/1
+n: Telling a vendor it's your first time usually gets you a quick lesson, like in the video.
+nt: 唔该 m22 gɔi33, 一 yit55, 我 ŋɔi33 and 第一次 ai32 yit55 ɬu33 "the first time" are in Stephen Li's dictionary.
+
+@ Choclo in Cusco | What's your favorite typical Cusco dish?
+g: what's / your favorite / typical Cusco dish
+y: 你最鍾意/nei5 zeoi3 zung1 ji3/1 ; 邊樣/bin1 joeng6/0 ; 庫斯科地道菜？/fu3 si1 fo1 dei6 dou6 coi3/2
+m: 你最喜欢/nǐ zuì xǐ huan/1 ; 哪道/nǎ dào/0 ; 库斯科特色菜？/kù sī kē tè sè cài/2
+t: 你最钟意/ni33 dui33 dzəŋ33 yi33/1 ; 乜嘢/mɔt55 ye33/0? ; 库斯科菜？/fu33 ɬu33 fɔ33 tɔi33/2?
+s: ¿Cuál es/0 ; tu plato típico cusqueño/2 ; favorito?/1
+f: Quel est/0 ; ton plat typique de Cusco/2 ; préféré ?/1
+d: Was ist/0 ; dein Lieblingsgericht/1 ; aus Cusco?/2
+n: Her answer: chiri uchu, a festival platter of cold chicken, guinea pig, sausage, a corn fritter, toasted corn, cheese and seaweed, made "para compartir", for sharing. Cusqueño means "from Cusco".
+nt: 你 ni33, 最 dui33, 钟意 dzəŋ33 yi33 "like" and 菜 tɔi33 are in Stephen Li's dictionary; 乜嘢 and the place name are not confirmed.
+
+@ Choclo in Cusco | It's for sharing.
+g: it's for / sharing
+y: 係用嚟/hai6 jung6 lai4/0 ; 分享嘅/fan1 hoeng2 ge3/1
+m: 是用来/shì yòng lái/0 ; 分享的/fēn xiǎng de/1
+t: 系用来/hai32 yəŋ32 lɔi22/0? ; 分享/fun33 hiaŋ55/1
+s: Es para/0 ; compartir./1
+f: C'est pour/0 ; partager./1
+d: Das ist/0 ; zum Teilen./1
+n: Para + a verb means "for doing": para compartir "for sharing", para llevar "to go".
+nt: 系 hai32, 用 yəŋ32 and 分享 fun33 hiaŋ55 "to share" are in Stephen Li's dictionary; 来 lɔi22 here is not confirmed.

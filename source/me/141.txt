@@ -1,0 +1,54 @@
+= 1559 Is this choclo with cheese?
+pt: Isso é/0 ; choclo/1 ; com queijo?/2
+fa: این چوکلو با پنیره؟{in choklo bā panire?}/0,1,2
+fw: این چوکلو با پنیره؟ || in choklo bā panire?
+la: هل هذا تشوكلو بالجبن؟{hal hādhā chōklo bil-jubn?}/0,1,2
+eg: ده تشوكلو بالجبنة؟ || da choklo bil-gibna?
+ms: هذا تشوكلو بالجبن؟ || hādha choklo bil-jibin?
+he: זה צ'וקלו עם גבינה?{ze choklo im gvina?}/0,1,2
+tr: Bu/0 ; peynirli/2 ; choclo mu?/1
+= 1560 And how do you eat it?
+pt: E/0 ; como/1 ; se come?/2
+fa: حالا چطوری می‌خورنش؟{hālā chetori mikhorenesh?}/0,1,2
+fw: حالا چطوری می‌خورنش؟ || hālā chetori mikhorenesh?
+la: وكيف يُؤكل؟{wa-kayfa yuʾkal?}/0,1,2
+eg: وبيتاكل إزاي؟ || w-biyitākil izzāy?
+ms: وشلون ينأكل؟ || w-shlōn yinʾakil?
+he: ואיך אוכלים את זה?{ve-ekh okhlim et ze?}/0,1,2
+tr: Peki/0 ; nasıl/1 ; yeniyor?/2
+= 1561 You hold the choclo like this.
+pt: Você segura/0 ; o choclo/1 ; assim./2
+fa: چوکلو رو این‌جوری می‌گیری.{choklo ro injuri migiri.}/0,1,2
+fw: چوکلو رو این‌جوری می‌گیری. || choklo ro injuri migiri.
+la: تمسك التشوكلو هكذا.{tamsik at-chōklo hākadhā.}/0,1,2
+eg: تمسك التشوكلو كده. || timsik it-choklo kida.
+ms: تمسك التشوكلو جذي. || timsik it-choklo chidhi.
+he: מחזיקים את הצ'וקלו ככה.{makhzikim et ha-choklo kakha.}/0,1,2
+tr: Choclo'yu/1 ; böyle/2 ; tutuyorsun./0
+= 1562 One, please. It's my first time!
+pt: Um, por favor./0 ; É a minha primeira vez!/1
+fa: یکی لطفاً. اولین بارمه!{yeki lotfan. avvalin bārame!}/0,1
+fw: یکی لطفاً. اولین بارمه! || yeki lotfan. avvalin bārame!
+la: واحداً من فضلك. إنها مرتي الأولى!{wāḥidan min faḍlik. innahā marratī al-ūlā!}/0,1
+eg: واحد لو سمحتي. دي أول مرة ليا! || wāḥid law samaḥti. di awwil marra liyya!
+ms: وحدة لو سمحتي. هذي أول مرة لي! || waḥda law samaḥti. hādhi awwal marra li!
+he: אחד, בבקשה. זו הפעם הראשונה שלי!{ekhad, bevakasha. zo ha-paam ha-rishona sheli!}/0,1
+tr: Bir tane lütfen./0 ; İlk defa yiyorum!/1
+= 1563 What's your favorite typical Cusco dish?
+pt: Qual é/0 ; o seu prato típico de Cusco/2 ; favorito?/1
+fa: غذای محلی مورد علاقه‌ت تو کوسکو چیه؟{ghazā-ye mahalli-ye mored-e alāqat tu kusko chiye?}/0,1,2
+fw: غذای محلی مورد علاقه‌ت تو کوسکو چیه؟ || ghazā-ye mahalli-ye mored-e alāqat tu kusko chiye?
+la: ما هو طبقك المفضّل من أطباق كوسكو التقليدية؟{mā huwa ṭabaquki al-mufaḍḍal min aṭbāq kusko at-taqlīdiyya?}/0,1,2
+eg: إيه أكلتك المفضلة من أكل كوسكو؟ || ēh aklitik il-mufaḍḍala min akl kusko?
+ms: شنو أكلتج المفضلة من أكل كوسكو؟ || shinu aklatich il-mufaḍḍala min akl kusko?
+he: מה המנה הקוסקואית האהובה עלייך?{ma ha-mana ha-kuskoit ha-ahuva alayikh?}/0,1,2
+tr: En sevdiğin/1 ; Cusco yemeği/2 ; hangisi?/0
+= 1564 It's for sharing.
+pt: É para/0 ; compartilhar./1
+fa: برای تقسیم کردنه.{barā-ye taqsim kardane.}/0,1
+fw: برای تقسیم کردنه. || barā-ye taqsim kardane.
+la: إنه للمشاركة.{innahu lil-mushāraka.}/0,1
+eg: ده للمشاركة. || da lil-mushārka.
+ms: هذا للمشاركة. || hādha lil-mushāraka.
+he: זה לחלוק.{ze lakhlok.}/0,1
+tr: Paylaşmak/1 ; için./0

@@ -1,0 +1,12 @@
+= 1559 Is this choclo with cheese?
+it: È/0 ; choclo/1 ; con formaggio?/2
+= 1560 And how do you eat it?
+it: E/0 ; come/1 ; si mangia?/2
+= 1561 You hold the choclo like this.
+it: Tieni/0 ; il choclo/1 ; così./2
+= 1562 One, please. It's my first time!
+it: Uno, per favore./0 ; È la mia prima volta!/1
+= 1563 What's your favorite typical Cusco dish?
+it: Qual è/0 ; il tuo piatto tipico di Cusco/2 ; preferito?/1
+= 1564 It's for sharing.
+it: È da/0 ; condividere./1
