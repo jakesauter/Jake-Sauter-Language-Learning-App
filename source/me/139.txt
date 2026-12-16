@@ -1,0 +1,54 @@
+= 1548 This is roast goose over rice.
+pt: Este é/0 ; ganso assado/1 ; com arroz./2
+fa: این غاز کبابی با برنجه.{in ghāz-e kabābi bā berenje.}/0,1,2
+fw: این غاز کبابی با برنجه. || in ghāz-e kabābi bā berenje.
+la: هذا إوزّ مشوي مع الرز.{hādhā iwazz mashwī maʿa ar-ruz.}/0,1,2
+eg: ده وز مشوي بالرز. || da wizz mashwi bir-rozz.
+ms: هذا وز مشوي مع عيش. || hādha wizz mashwi maʿ ʿēsh.
+he: זה אווז צלוי עם אורז.{ze avaz tsaluy im orez.}/0,1,2
+tr: Bu/0 ; pilav üstü/2 ; kızarmış kaz./1
+= 1549 Paper-wrapped spare ribs.
+pt: Costelinha/1 ; embrulhada no papel./0
+fa: دنده‌ی پیچیده توی کاغذ.{dande-ye pichide tu-ye kāghaz.}/0,1
+fw: دنده‌ی پیچیده توی کاغذ. || dande-ye pichide tu-ye kāghaz.
+la: ضلوع ملفوفة بالورق.{ḍulūʿ malfūfa bil-waraq.}/0,1
+eg: ريش ملفوفة في ورق. || rayyash malfūfa fi waraʾ.
+ms: ريش ملفوفة بالورق. || rayyash malfūfa bil-warag.
+he: צלעות עטופות בנייר.{tsla'ot atufot be-neyar.}/0,1
+tr: Kâğıda sarılı/0 ; kaburga./1
+= 1550 Baby abalone over rice.
+pt: Abalone pequeno/0 ; com arroz./1
+fa: صدف آبالون کوچیک با برنج.{sadaf-e ābālon-e kuchik bā berenj.}/0,1
+fw: صدف آبالون کوچیک با برنج. || sadaf-e ābālon-e kuchik bā berenj.
+la: أذن البحر الصغيرة مع الرز.{udhun al-baḥr aṣ-ṣaghīra maʿa ar-ruz.}/0,1
+eg: أذن البحر الصغيرة بالرز. || widn il-baḥr iṣ-ṣughayyara bir-rozz.
+ms: أذن البحر الصغيرة مع عيش. || idhn il-baḥr iṣ-ṣaghīra maʿ ʿēsh.
+he: אבלון קטן עם אורז.{abalon katan im orez.}/0,1
+tr: Pilav üstü/1 ; küçük deniz kulağı./0
+= 1551 White-cut chicken over rice.
+pt: Frango cozido/0 ; com arroz./1
+fa: مرغ آب‌پز با برنج.{morgh-e āb-paz bā berenj.}/0,1
+fw: مرغ آب‌پز با برنج. || morgh-e āb-paz bā berenj.
+la: دجاج مسلوق مع الرز.{dajāj maslūq maʿa ar-ruz.}/0,1
+eg: فراخ مسلوقة بالرز. || firākh maslūʾa bir-rozz.
+ms: دجاج مسلوق مع عيش. || diyāy maslūg maʿ ʿēsh.
+he: עוף מבושל עם אורז.{of mevushal im orez.}/0,1
+tr: Pilav üstü/1 ; haşlanmış tavuk./0
+= 1552 And this signature mantis shrimp.
+pt: E/0 ; este/1 ; tamarutaca/3 ; da casa./2
+fa: و این میگوی آخوندکی مخصوص.{va in meygu-ye ākhundaki-ye makhsus.}/0,1,2,3
+fw: و این میگوی آخوندکی مخصوص. || va in meygu-ye ākhundaki-ye makhsus.
+la: وهذا الجمبري السرعوفي، طبق البيت.{wa-hādhā al-jambarī as-surʿūfī, ṭabaq al-bayt.}/0,1,2,3
+eg: وكمان ده الجمبري السرعوفي، طبق البيت. || w-kamān da il-gambari is-surʿūfi, ṭabaʾ il-bēt.
+ms: وبعد هذا الربيان السرعوفي، طبق المحل. || w-baʿad hādha ir-ribyān is-surʿūfi, ṭabag il-maḥall.
+he: ועוד שרימפס גמל שלמה, המנה של הבית.{ve-od shrimps gamal shlomo, ha-mana shel ha-bayit.}/0,1,2,3
+tr: Bir de/0 ; bu/1 ; meşhur/2 ; peygamber karidesi./3
+= 1553 Here's your food, enjoy!
+pt: Tá servido,/0 ; bom apetite!/1,2
+fa: غذا اومد، نوش جان!{ghazā umad, nush-e jān!}/0,1,2
+fw: غذا اومد، نوش جان! || ghazā umad, nush-e jān!
+la: تفضّلوا الطعام، بالهناء والشفاء!{tafaḍḍalū aṭ-ṭaʿām, bil-hanāʾ wash-shifāʾ!}/0,1,2
+eg: الأكل وصل، بالهنا والشفا! || il-akl wiṣil, bil-hana wish-shifa!
+ms: تفضلوا الأكل، بالعافية! || tfaḍḍalaw il-akil, bil-ʿāfya!
+he: האוכל הגיע, בתיאבון!{ha-okhel higia, be-te'avon!}/0,1,2
+tr: Yemekler geldi,/0 ; afiyet olsun!/1,2

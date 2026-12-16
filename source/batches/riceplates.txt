@@ -1,0 +1,65 @@
+@ Rice Plate Feast | This is roast goose over rice.
+g: this is / roast goose / over rice
+y: 呢個係/ni1 go3 hai6/0 ; 燒鵝/siu1 ngo4/1 ; 撈飯/lou1 faan6/2
+m: 这是/zhè shì/0 ; 烧鹅/shāo é/1 ; 捞饭/lāo fàn/2
+t: 该个系/kɔi21 gɔi33 hai32/0 ; 烧鹅/siau33 ŋɔ225/1 ; 捞饭/lɔu33 fan32/2?
+s: Esto es/0 ; ganso asado/1 ; con arroz./2
+f: Voici/0 ; de l'oie rôtie/1 ; sur du riz./2
+d: Das ist/0 ; Gänsebraten/1 ; auf Reis./2
+n: From a reel at a Cantonese rice-plate restaurant, where a server lists each dish as he brings out the tray. 撈飯 lou1 faan6 is rice with the dish's sauce mixed in ("scooped rice").
+nt: 该个 kɔi21 gɔi33, 系 hai32, 烧鹅 siau33 ŋɔ225 and 饭 fan32 are in Stephen Li's dictionary; 捞 lɔu33 is listed as "to mix", but 捞饭 as a dish name is not confirmed.
+
+@ Rice Plate Feast | Paper-wrapped spare ribs.
+g: paper-wrapped / spare ribs
+y: 紙包/zi2 baau1/0 ; 排骨/paai4 gwat1/1
+m: 纸包/zhǐ bāo/0 ; 排骨/pái gǔ/1
+t: 纸包/dzi55 bɔu33/0 ; 排骨/pai22 gut55/1
+s: Costillas/1 ; envueltas en papel./0
+f: Travers de porc/1 ; en papillote./0
+d: In Papier gegarte/0 ; Spareribs./1
+n: Ribs wrapped in paper and fried so they stay juicy. You unwrap them at the table.
+nt: 纸 dzi55, 包 bɔu33 "to wrap" and 排骨 pai22 gut55 are in Stephen Li's dictionary.
+
+@ Rice Plate Feast | Baby abalone over rice.
+g: baby abalone / over rice
+y: 鮑魚仔/baau1 jyu4 zai2/0 ; 撈飯/lou1 faan6/1
+m: 小鲍鱼/xiǎo bào yú/0 ; 捞饭/lāo fàn/1
+t: 鲍鱼仔/bau33 ŋui22 dɔi55/0? ; 捞饭/lɔu33 fan32/1?
+s: Abulón pequeño/0 ; con arroz./1
+f: Petits ormeaux/0 ; sur du riz./1
+d: Kleine Abalonen/0 ; auf Reis./1
+n: Cantonese adds 仔 zai2 after a noun for "little": 鮑魚仔 "little abalone". Mandarin puts 小 xiǎo in front.
+nt: 鲍鱼 bau33 ŋui22 "abalone" is in Stephen Li's dictionary; adding 仔 dɔi55 here is not confirmed.
+
+@ Rice Plate Feast | White-cut chicken over rice.
+g: white-cut chicken / over rice
+y: 白切雞/baak6 cit3 gai1/0 ; 撈飯/lou1 faan6/1
+m: 白切鸡/bái qiē jī/0 ; 捞饭/lāo fàn/1
+t: 白切鸡/bak32 tɛt33 gai33/0 ; 捞饭/lɔu33 fan32/1?
+s: Pollo hervido/0 ; con arroz./1
+f: Poulet blanc/0 ; sur du riz./1
+d: Weißes Huhn/0 ; auf Reis./1
+n: 白切雞 "white-cut chicken" is poached chicken served cold with ginger-scallion oil, a classic at Cantonese family banquets.
+nt: 白 bak32, 切 tɛt33 "to cut" and 鸡 gai33 are in Stephen Li's dictionary.
+
+@ Rice Plate Feast | And this signature mantis shrimp.
+g: and / this / signature / mantis shrimp
+y: 仲有/zung6 jau5/0 ; 呢個/ni1 go3/1 ; 招牌/ziu1 paai4/2 ; 瀨尿蝦/laai6 niu6 haa1/3
+m: 还有/hái yǒu/0 ; 这个/zhè ge/1 ; 招牌/zhāo pái/2 ; 皮皮虾/pí pí xiā/3
+t: 还有/van21 yiu33/0 ; 该个/kɔi21 gɔi33/1 ; 招牌/dziau33 pai22/2 ; 濑尿虾/lai32 niau32 ha215/3?
+s: Y/0 ; esta/1 ; galera/3 ; de la casa./2
+f: Et/0 ; cette/1 ; squille/3 ; maison./2
+d: Und/0 ; diese/1 ; Spezialität des Hauses:/2 ; Fangschreckenkrebse./3
+n: 招牌 "shop sign" also means "signature dish". The server says the Mandarin 皮皮蝦; in Hong Kong the mantis shrimp is 瀨尿蝦 "pee shrimp", because it squirts water when caught.
+nt: 招牌 dziau33 pai22, 濑尿 lai32 niau32 and 虾 ha215 are in Stephen Li's dictionary; 濑尿虾 as one word is not confirmed.
+
+@ Rice Plate Feast | Here's your food, enjoy!
+g: here's your food / please / enjoy
+y: 上菜喇，/seung5 coi3 laa3/0 ; 請/ceng2/1 ; 慢用！/maan6 jung6/2
+m: 上菜啦，/shàng cài la/0 ; 请/qǐng/1 ; 慢用！/màn yòng/2
+t: 上菜啦，/siaŋ33 tɔi33 la33/0? ; 请/tiaŋ55/1 ; 慢用！/man32 yəŋ32/2
+s: ¡Aquí está la comida,/0 ; buen provecho!/1,2
+f: Voilà les plats,/0 ; bon appétit !/1,2
+d: Das Essen ist da,/0 ; guten Appetit!/1,2
+n: 請慢用 "please use slowly" is what servers say as they set food down: take your time and enjoy.
+nt: 请 tiaŋ55, 慢 man32 and 用 yəŋ32 are in Stephen Li's dictionary; 上菜 as "serve the food" is not confirmed.
