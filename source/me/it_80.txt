@@ -1,0 +1,14 @@
+= 1565 Excuse me, do you have Chinese snacks?
+it: Scusi,/0 ; avete/1 ; degli snack cinesi?/2
+= 1566 I speak a little.
+it: Parlo/0 ; un pochino./1
+= 1567 You can take a look.
+it: Può/0 ; dare un'occhiata./1
+= 1568 Sweet and sour dried plums.
+it: Prugne secche/1 ; agrodolci./0
+= 1569 Not blueberry!
+it: Non è/0 ; mirtillo!/1
+= 1570 But it looks kind of hard to eat.
+it: Ma/0 ; sembra/1 ; un po' difficile da mangiare./2
+= 1571 Here in Chinatown, everyone speaks Cantonese.
+it: Qui a Chinatown/0 ; tutti/1 ; parlano cantonese./2

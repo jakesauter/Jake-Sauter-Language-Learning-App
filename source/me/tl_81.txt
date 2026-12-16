@@ -1,0 +1,14 @@
+= 1565 Excuse me, do you have Chinese snacks?
+tl: Excuse me po,/0 ; may/1 ; Chinese snacks ba kayo?/2
+= 1566 I speak a little.
+tl: Marunong ako/0 ; nang kaunti./1
+= 1567 You can take a look.
+tl: Puwede kang/0 ; tumingin-tingin./1
+= 1568 Sweet and sour dried plums.
+tl: Pinatuyong plum/1 ; na matamis-maasim./0
+= 1569 Not blueberry!
+tl: Hindi/0 ; blueberry!/1
+= 1570 But it looks kind of hard to eat.
+tl: Pero/0 ; mukhang/1 ; medyo mahirap kainin./2
+= 1571 Here in Chinatown, everyone speaks Cantonese.
+tl: Dito sa Chinatown,/0 ; lahat/1 ; nagsasalita ng Cantonese./2

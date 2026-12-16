@@ -1,0 +1,76 @@
+@ Dried Plums in Chinatown | Excuse me, do you have Chinese snacks?
+g: excuse me / do you have / Chinese snacks
+y: 唔該，/m4 goi1/0 ; 你哋有冇/nei5 dei6 jau5 mou5/1 ; 中國零食呀？/zung1 gwok3 ling4 sik6 aa3/2
+m: 请问，/qǐng wèn/0 ; 你们有没有/nǐ men yǒu méi yǒu/1 ; 中国零食？/zhōng guó líng shí/2
+t: 唔该，/m22 gɔi33/0 ; 你有冇/ni33 yiu33 mɔu55/1 ; 中国零食啊？/dzəŋ33 gɔk55 liaŋ22 sɛt32 a33/2?
+s: Disculpe,/0 ; ¿tienen/1 ; botanas chinas?/2
+f: Excusez-moi,/0 ; vous avez/1 ; des snacks chinois ?/2
+d: Entschuldigung,/0 ; haben Sie/1 ; chinesische Snacks?/2
+n: From a reel by a learner with three years of Cantonese, shopping in an old herbal shop in San Francisco's Chinatown. 有冇 "have-not-have" is how Cantonese asks "do you have…?".
+nt: 唔该 m22 gɔi33, 有冇 yiu33 mɔu55 and 中国 dzəŋ33 gɔk55 are in Stephen Li's dictionary; 零食 "snacks" is not.
+
+@ Dried Plums in Chinatown | I speak a little.
+g: I speak / a little
+y: 我識講/ngo5 sik1 gong2/0 ; 少少。/siu2 siu2/1
+m: 我会说/wǒ huì shuō/0 ; 一点点。/yì diǎn diǎn/1
+t: 我识讲/ŋɔi33 sɛt55 gɔŋ55/0 ; 少少。/siau55 siau55/1
+s: Hablo/0 ; un poquito./1
+f: Je parle/0 ; un petit peu./1
+d: Ich spreche/0 ; ein bisschen./1
+n: 識 sik1 means "know how to". Cantonese says 識講 "know-speak" where Mandarin says 会说.
+nt: 识 sɛt55 "know how to", 讲 gɔŋ55 and 少少 siau55 siau55 (in 好少少) are in Stephen Li's dictionary.
+
+@ Dried Plums in Chinatown | You can take a look.
+g: you can / take a look
+y: 你可以/nei5 ho2 ji5/0 ; 睇下。/tai2 haa5/1
+m: 你可以/nǐ kě yǐ/0 ; 看看。/kàn kan/1
+t: 你可以/ni33 hɔ55 yi21/0 ; 睇下。/hai55 ha32/1?
+s: Puede/0 ; echar un vistazo./1
+f: Vous pouvez/0 ; jeter un œil./1
+d: Sie können/0 ; sich umschauen./1
+n: Adding 下 haa5 after a verb softens it to "a bit, a quick…": 睇下 "take a look".
+nt: 可以 hɔ55 yi21 and 睇 hai55 "to see" are in Stephen Li's dictionary; 下 ha32 after the verb is not confirmed.
+
+@ Dried Plums in Chinatown | Sweet and sour dried plums.
+g: sweet and sour / dried plums
+y: 酸酸甜甜嘅/syun1 syun1 tim4 tim4 ge3/0 ; 話梅/waa6 mui2/1
+m: 酸酸甜甜的/suān suān tián tián de/0 ; 话梅/huà méi/1
+t: 甜酸/hiam22 ɬɔn33/0 ; 话梅/va32 mɔi225/1?
+s: Ciruelas secas/1 ; agridulces./0
+f: Des prunes séchées/1 ; aigres-douces./0
+d: Süßsaure/0 ; Trockenpflaumen./1
+n: 話梅 waa6 mui2 are salty-sweet-sour dried plums, a classic Hong Kong snack. Doubling adjectives (酸酸甜甜) makes them softer and cuter: "kinda sour, kinda sweet".
+nt: 甜酸 hiam22 ɬɔn33 "sweet and sour" (note: sweet first) and 梅 mɔi225 "plum" are in Stephen Li's dictionary; 话梅 is not confirmed.
+
+@ Dried Plums in Chinatown | Not blueberry!
+g: not / blueberry
+y: 唔係/m4 hai6/0 ; 藍莓呀！/laam4 mui4 aa3/1
+m: 不是/bú shì/0 ; 蓝莓！/lán méi/1
+t: 唔系/m22 hai32/0 ; 蓝莓！/lam22 mɔi22/1?
+s: ¡No es/0 ; arándano!/1
+f: Ce n'est pas/0 ; de la myrtille !/1
+d: Nicht/0 ; Blaubeere!/1
+n: The joke of the reel: he heard 梅 mui "berry/plum" and guessed 話梅 was blueberry, 藍莓 laam4 mui4 "blue berry". The shopkeeper laughs: 唔係 "no!"
+nt: 唔系 m22 hai32, 蓝 lam22 "blue" and 梅 mɔi22 are in Stephen Li's dictionary; 蓝莓 is not.
+
+@ Dried Plums in Chinatown | But it looks kind of hard to eat.
+g: but / it looks / kind of hard to eat
+y: 但係/daan6 hai6/0 ; 睇落/tai2 lok6/1 ; 有啲難食。/jau5 di1 naan4 sik6/2
+m: 但是/dàn shì/0 ; 看起来/kàn qǐ lái/1 ; 有点难吃。/yǒu diǎn nán chī/2
+t: 但系/an32 hai32/0 ; 睇落/hai55 lɔk32/1? ; 有啲难吃。/yiu33 nit55 nan22 hiak33/2?
+s: Pero/0 ; parece/1 ; un poco difícil de comer./2
+f: Mais/0 ; ça a l'air/1 ; un peu dur à manger./2
+d: Aber/0 ; es sieht/1 ; etwas schwer zu essen aus./2
+n: Careful: 難食 naan4 sik6 usually means "tastes bad", not "hard to eat". The shopkeeper heard "it looks gross" and laughed.
+nt: 但系 an32 hai32, 啲 nit55 "a bit" and 难 nan22 are in Stephen Li's dictionary; 睇落 and 难吃 are not confirmed.
+
+@ Dried Plums in Chinatown | Here in Chinatown, everyone speaks Cantonese.
+g: here in Chinatown / everyone / speaks Cantonese
+y: 喺唐人街呢度，/hai2 tong4 jan4 gaai1 ni1 dou6/0 ; 大家都/daai6 gaa1 dou1/1 ; 講廣東話。/gong2 gwong2 dung1 waa2/2
+m: 在唐人街这里，/zài táng rén jiē zhè lǐ/0 ; 大家都/dà jiā dōu/1 ; 说广东话。/shuō guǎng dōng huà/2
+t: 喺唐人街该，/hai55 hɔŋ22 ŋin22 gai21 kɔi215/0 ; 大家都/ai32 ga33 u33/1? ; 讲广东话。/gɔŋ55 kɔŋ55 əŋ33 va32/2?
+s: Aquí en el Barrio Chino/0 ; todos/1 ; hablan cantonés./2
+f: Ici, dans le quartier chinois,/0 ; tout le monde/1 ; parle cantonais./2
+d: Hier in Chinatown/0 ; sprechen alle/1 ; Kantonesisch./2
+n: 唐人街 "Tang people's street" is Chinatown. Old Chinatowns in the US were settled largely by Taishanese speakers, and Cantonese and Taishanese are still heard there.
+nt: 喺 hai55, 唐人街 hɔŋ22 ŋin22 gai21 "Chinatown" and 该 kɔi215 "here" are in Stephen Li's dictionary; 大家 and 广东话 are not confirmed.
