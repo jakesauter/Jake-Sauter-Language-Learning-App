@@ -1,0 +1,54 @@
+= 1572 Give me a spoon and a fork.
+pt: Me dá/0 ; uma colher/1 ; e/2 ; um garfo./3
+fa: یه قاشق و یه چنگال بده من.{ye ghāshogh o ye changāl bede man.}/0,1,2,3
+fw: یه قاشق و یه چنگال بده من. || ye ghāshogh o ye changāl bede man.
+la: أعطني ملعقة وشوكة.{aʿṭinī milʿaqa wa-shawka.}/0,1,2,3
+eg: اديني معلقة وشوكة. || iddīni maʿlaʾa w-shōka.
+ms: عطيني معلقة وشوكة. || ʿaṭīni maʿlaga w-shōka.
+he: תן לי כף ומזלג.{ten li kaf u-mazleg.}/0,1,2,3
+tr: Bana/0 ; bir kaşık/1 ; ve/2 ; bir çatal/3 ; ver./0
+= 1573 Where is the knife?
+pt: Cadê/1 ; a faca?/0
+fa: چاقو کجاست؟{chāghu kojāst?}/0,1
+fw: چاقو کجاست؟ || chāghu kojāst?
+la: أين السكين؟{ayna s-sikkīn?}/0,1
+eg: فين السكينة؟ || fēn is-sikkīna?
+ms: وين السكين؟ || wēn is-sikkīn?
+he: איפה הסכין?{eifo ha-sakin?}/0,1
+tr: Bıçak/0 ; nerede?/1
+= 1574 Put the plate on the tray.
+pt: Coloca/0 ; o prato/1 ; na bandeja./2
+fa: بشقاب رو بذار تو سینی.{boshghāb ro bezār tu sini.}/0,1,2
+fw: بشقاب رو بذار تو سینی. || boshghāb ro bezār tu sini.
+la: ضع الطبق على الصينية.{ḍaʿ aṭ-ṭabaq ʿalā ṣ-ṣīniyya.}/0,1,2
+eg: حط الطبق على الصينية. || ḥuṭṭ iṭ-ṭabaʾ ʿala ṣ-ṣeneyya.
+ms: حط الصحن على الصينية. || ḥuṭṭ iṣ-ṣaḥin ʿala ṣ-ṣīniyya.
+he: שים את הצלחת על המגש.{sim et ha-tsalakhat al ha-magash.}/0,1,2
+tr: Tabağı/1 ; tepsiye/2 ; koy./0
+= 1575 The pot and the pan are on the stove.
+pt: A panela/0 ; e/1 ; a frigideira/2 ; estão no fogão./3
+fa: قابلمه و ماهیتابه روی گازن.{ghāblame o māhitābe ru-ye gāzan.}/0,1,2,3
+fw: قابلمه و ماهیتابه روی گازن. || ghāblame o māhitābe ru-ye gāzan.
+la: القدر والمقلاة على الموقد.{al-qidr wa-l-miqlāh ʿalā l-mawqid.}/0,1,2,3
+eg: الحلة والطاسة على البوتجاز. || il-ḥalla wi-ṭ-ṭāsa ʿala l-butagāz.
+ms: الجدر والمقلاة على الغاز. || ij-jidir wil-miglāh ʿala l-ghāz.
+he: הסיר והמחבת על הכיריים.{ha-sir ve-ha-makhvat al ha-kirayim.}/0,1,2,3
+tr: Tencere/0 ; ve/1 ; tava/2 ; ocağın üstünde./3
+= 1576 Pass me the salt and pepper.
+pt: Me passa/0,3 ; o sal/1 ; e a pimenta./2
+fa: نمک و فلفل رو بده من.{namak o felfel ro bede man.}/0,1,2,3
+fw: نمک و فلفل رو بده من. || namak o felfel ro bede man.
+la: ناولني الملح والفلفل.{nāwilnī l-milḥ wa-l-filfil.}/0,1,2,3
+eg: ناولني الملح والفلفل. || nawilni il-malḥ wil-filfil.
+ms: ناولني الملح والفلفل. || nāwilni il-milḥ wil-filfil.
+he: תעביר לי את המלח והפלפל.{taavir li et ha-melakh ve-ha-pilpel.}/0,1,2,3
+tr: Tuzu/1 ; ve biberi/2 ; uzatır mısın?/0,3
+= 1577 I'll make tea in the teapot.
+pt: Vou fazer chá/0,1 ; no bule./2
+fa: تو قوری چای دم می‌کنم.{tu ghuri chāy dam mikonam.}/0,1,2
+fw: تو قوری چای دم می‌کنم. || tu ghuri chāy dam mikonam.
+la: سأعدّ الشاي في الإبريق.{saʾuʿiddu sh-shāy fī l-ibrīq.}/0,1,2
+eg: هعمل شاي في البراد. || haʿmil shāy fil-barrād.
+ms: راح أسوي شاي بالإبريق. || rāḥ asawwi shāy bil-ibrīg.
+he: אני אכין תה בקומקום.{ani akhin te ba-kumkum.}/0,1,2
+tr: Demlikte/2 ; çay demleyeceğim./0,1

@@ -1,0 +1,12 @@
+= 1572 Give me a spoon and a fork.
+it: Dammi/0 ; un cucchiaio/1 ; e/2 ; una forchetta./3
+= 1573 Where is the knife?
+it: Dov'è/1 ; il coltello?/0
+= 1574 Put the plate on the tray.
+it: Metti/0 ; il piatto/1 ; sul vassoio./2
+= 1575 The pot and the pan are on the stove.
+it: La pentola/0 ; e/1 ; la padella/2 ; sono sul fornello./3
+= 1576 Pass me the salt and pepper.
+it: Passami/0,3 ; il sale/1 ; e il pepe./2
+= 1577 I'll make tea in the teapot.
+it: Faccio il tè/0,1 ; nella teiera./2

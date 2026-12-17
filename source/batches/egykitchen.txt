@@ -1,0 +1,65 @@
+@ Egyptian Kitchen | Give me a spoon and a fork.
+g: give me / a spoon / and / a fork
+y: 畀我/bei2 ngo5/0 ; 匙羹/ci4 gang1/1 ; 同埋/tung4 maai4/2 ; 叉。/caa1/3
+m: 给我/gěi wǒ/0 ; 勺子/sháo zi/1 ; 和/hé/2 ; 叉子。/chā zi/3
+t: 畀我/i55 ŋɔi33/0 ; 匙羹/si22 gaŋ335/1 ; 同埋/həŋ22 mɔi22/2 ; 叉。/tsa215/3
+s: Dame/0 ; una cuchara/1 ; y/2 ; un tenedor./3
+f: Donne-moi/0 ; une cuillère/1 ; et/2 ; une fourchette./3
+d: Gib mir/0 ; einen Löffel/1 ; und/2 ; eine Gabel./3
+n: From a reel where an Egyptian-American learner names things around her family's kitchen. Egyptian Arabic: معلقة maʿlaʾa "spoon" and شوكة shōka "fork".
+nt: 畀我 i55 ŋɔi33 "give me", 匙羹 si22 gaŋ335 "spoon", 同埋 həŋ22 mɔi22 "and" and 叉 tsa215 "fork" are in Stephen Li's dictionary.
+
+@ Egyptian Kitchen | Where is the knife?
+g: the knife / is where?
+y: 把刀/baa2 dou1/0 ; 喺邊度？/hai2 bin1 dou6/1
+m: 刀/dāo/0 ; 在哪里？/zài nǎ lǐ/1
+t: 刀/ɔu335/0 ; 到哪？/ɔu33 nai215/1?
+s: ¿Dónde está/1 ; el cuchillo?/0
+f: Où est/1 ; le couteau ?/0
+d: Wo ist/1 ; das Messer?/0
+n: Egyptian Arabic سكينة sikkīna "knife". Cairo Arabic asks "where" with فين fēn.
+nt: 刀 ɔu335 "knife", 到 ɔu33 "to be at" and 哪 nai215 "where" are in Stephen Li's dictionary; the question as a whole is not confirmed.
+
+@ Egyptian Kitchen | Put the plate on the tray.
+g: put / the plate / on the tray
+y: 放/fong3/0 ; 隻碟/zek3 dip2/1 ; 喺托盤上面。/hai2 tok3 pun2 soeng6 min6/2
+m: 把盘子/bǎ pán zi/1 ; 放/fàng/0 ; 在托盘上。/zài tuō pán shàng/2
+t: 放/fɔŋ33/0 ; 个碟/gɔi33 iap325/1 ; 到个盘面顶。/ɔu33 gɔi33 pɔn335 mein32 iaŋ55/2?
+s: Pon/0 ; el plato/1 ; en la bandeja./2
+f: Mets/0 ; l'assiette/1 ; sur le plateau./2
+d: Stell/0 ; den Teller/1 ; aufs Tablett./2
+n: Egyptian Arabic طبق ṭabaʾ "plate" and صينية ṣeneyya "tray". In Cairo the letter ق is said as a catch in the throat, so ṭabaq becomes ṭabaʾ.
+nt: 放 fɔŋ33 "to put", 碟 iap325 "plate", 盘 pɔn335 "dish" and 面顶 mein32 iaŋ55 "on top" are in Stephen Li's dictionary; 盘 for "tray" is not confirmed.
+
+@ Egyptian Kitchen | The pot and the pan are on the stove.
+g: the pot / and / the pan / are on the stove
+y: 個煲/go3 bou1/0 ; 同埋/tung4 maai4/1 ; 個鑊/go3 wok6/2 ; 喺爐頭度。/hai2 lou4 tau4 dou6/3
+m: 锅/guō/0 ; 和/hé/1 ; 平底锅/píng dǐ guō/2 ; 在炉子上。/zài lú zi shàng/3
+t: 个罉/gɔi33 tsaŋ335/0 ; 同埋/həŋ22 mɔi22/1 ; 个镬/gɔi33 vɔk21/2 ; 到灶面顶。/ɔu33 dɔu21 mein32 iaŋ55/3?
+s: La olla/0 ; y/1 ; la sartén/2 ; están en la estufa./3
+f: La casserole/0 ; et/1 ; la poêle/2 ; sont sur la cuisinière./3
+d: Der Topf/0 ; und/1 ; die Pfanne/2 ; stehen auf dem Herd./3
+n: Egyptian Arabic حلة ḥalla "pot" and طاسة ṭāsa "frying pan".
+nt: 罉 tsaŋ335 "pot", 同埋 həŋ22 mɔi22 "and", 镬 vɔk21 "wok, frying pan" and 灶 dɔu21 "stove" are in Stephen Li's dictionary; 到…面顶 for "on" is not confirmed.
+
+@ Egyptian Kitchen | Pass me the salt and pepper.
+g: pass / the salt / and pepper / to me
+y: 遞/dai6/0 ; 啲鹽/di1 jim4/1 ; 同埋胡椒粉/tung4 maai4 wu4 ziu1 fan2/2 ; 畀我。/bei2 ngo5/3
+m: 递给我/dì gěi wǒ/0,3 ; 盐/yán/1 ; 和胡椒。/hé hú jiāo/2
+t: 递/ai32/0 ; 盐/yiam22/1 ; 同埋古月粉/həŋ22 mɔi22 gu55 ŋut32 fun55/2 ; 畀我。/i55 ŋɔi33/3?
+s: Pásame/0,3 ; la sal/1 ; y la pimienta./2
+f: Passe-moi/0,3 ; le sel/1 ; et le poivre./2
+d: Reich mir/0,3 ; das Salz/1 ; und den Pfeffer./2
+n: Egyptian Arabic ملح malḥ "salt" and فلفل filfil "pepper". Taishanese calls ground pepper 古月粉 gu55 ŋut32 fun55: 古月 is the character 胡 split into its two halves.
+nt: 递 ai32 "to hand over", 盐 yiam22 "salt", 同埋 həŋ22 mɔi22 and 古月粉 "pepper powder" are in Stephen Li's dictionary; 畀我 at the end as "to me" is not confirmed.
+
+@ Egyptian Kitchen | I'll make tea in the teapot.
+g: I'll / make tea / in the teapot
+y: 我/ngo5/0 ; 用茶壺/jung6 caa4 wu2/2 ; 沖茶。/cung1 caa4/1
+m: 我/wǒ/0 ; 用茶壶/yòng chá hú/2 ; 泡茶。/pào chá/1
+t: 我/ŋɔi33/0 ; 用茶壶/yəŋ32 tsa22 vu225/2? ; 冲茶。/tsəŋ33 tsa22/1
+s: Voy a hacer té/0,1 ; en la tetera./2
+f: Je vais faire du thé/0,1 ; dans la théière./2
+d: Ich mache Tee/0,1 ; in der Teekanne./2
+n: Egyptian Arabic براد barrād "teapot", the pot Egyptians use for strong, sweet black tea. The reel's last word was صينية ṣeneyya "tray", the one you carry the tea glasses on.
+nt: 我 ŋɔi33, 茶壶 tsa22 vu225 "teapot" and 冲茶 tsəŋ33 tsa22 "to infuse tea" are in Stephen Li's dictionary; 用 "using" is not confirmed.
