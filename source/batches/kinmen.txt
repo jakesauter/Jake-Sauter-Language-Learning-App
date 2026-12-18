@@ -1,0 +1,76 @@
+@ Buddha Hand in Kinmen | This is seafood.
+g: this / is / seafood
+y: 呢啲/ni1 di1/0 ; 係/hai6/1 ; 海鮮。/hoi2 sin1/2
+m: 这/zhè/0 ; 是/shì/1 ; 海鲜。/hǎi xiān/2
+t: 尼个/nai55 gɔi33/0 ; 系/hai32/1 ; 海鲜。/hɔi55 ɬein33/2?
+s: Esto/0 ; es/1 ; marisco./2
+f: C'est/0,1 ; des fruits de mer./2
+d: Das/0 ; sind/1 ; Meeresfrüchte./2
+n: From a reel by a Dutch traveler eating 佛手 "Buddha hand" (gooseneck barnacles) with locals on Kinmen, a Taiwan-held island just off the Fujian coast. 海鲜 is literally "sea-fresh".
+nt: 尼个 nai55 gɔi33 "this" and 系 hai32 "is" are in Stephen Li's dictionary; 海鲜 appears there only inside 海鲜酱 hɔi55 ɬein33 diaŋ33 "hoisin sauce".
+
+@ Buddha Hand in Kinmen | It grows on rocks.
+g: it / grows / on rocks
+y: 佢/keoi5/0 ; 生/saang1/1 ; 喺石頭上面。/hai2 sek6 tau4 soeng6 min6/2
+m: 它/tā/0 ; 长/zhǎng/1 ; 在石头上。/zài shí tou shàng/2
+t: 佢/kui33/0 ; 生/saŋ33/1? ; 到石头面顶。/ɔu33 siak21 həu22 mein32 iaŋ55/2?
+s: Crece/0,1 ; en las rocas./2
+f: Ça pousse/0,1 ; sur les rochers./2
+d: Es wächst/0,1 ; auf Felsen./2
+n: In the reel: 它是一个长在岩石上面的 "it's a thing that grows on rocks." Gooseneck barnacles cling to rocks where the waves break.
+nt: 佢 kui33 "he, she, it", 石 siak21 "stone" and 面顶 mein32 iaŋ55 "on top" are in Stephen Li's dictionary; 生 for "to grow" and 到…面顶 for "on" are not confirmed.
+
+@ Buddha Hand in Kinmen | Is this meat?
+g: this / is it / meat?
+y: 呢啲/ni1 di1/0 ; 係唔係/hai6 m4 hai6/1 ; 肉？/juk6/2
+m: 这/zhè/0 ; 是/shì/1 ; 肉吗？/ròu ma/2
+t: 尼个/nai55 gɔi33/0 ; 係唔係/hai32 mai32/1 ; 肉？/ŋək21/2
+s: ¿Esto/0 ; es/1 ; carne?/2
+f: C'est/0,1 ; de la viande ?/2
+d: Ist das/0,1 ; Fleisch?/2
+n: In the reel: 这是肉吗？对，这个是肉，外面是皮 "Is this meat? Yes, this is the meat; the outside is skin." Cantonese and Taishanese ask with 係唔係 "is-not-is".
+nt: 尼个 nai55 gɔi33, 係唔係 hai32 mai32 "is it true that…?" and 肉 ŋək21 "flesh" are in Stephen Li's dictionary.
+
+@ Buddha Hand in Kinmen | You can't eat the outside, only the inside.
+g: the outside / can't be eaten / only eat / the inside
+y: 外面/ngoi6 min6/0 ; 唔食得，/m4 sik6 dak1/1 ; 淨係食/zing6 hai6 sik6/2 ; 入面。/jap6 min6/3
+m: 外面/wài miàn/0 ; 不能吃，/bù néng chī/1 ; 只吃/zhǐ chī/2 ; 里面的。/lǐ miàn de/3
+t: 外面/ŋɔi32 mein32/0 ; 唔食得，/m22 sɛt32 ak55/1? ; 只食/dzi55 sɛt32/2 ; 入面。/yip32 mein32/3
+s: Lo de afuera/0 ; no se come,/1 ; solo se come/2 ; lo de adentro./3
+f: L'extérieur/0 ; ne se mange pas,/1 ; on mange seulement/2 ; l'intérieur./3
+d: Das Äußere/0 ; kann man nicht essen,/1 ; man isst nur/2 ; das Innere./3
+n: In the reel: 这个不能吃，外面不能吃，就吃里面的. Cantonese puts 得 after the verb for "can": 食得 "can eat", 唔食得 "can't eat".
+nt: 外面 ŋɔi32 mein32 "outside", 入面 yip32 mein32 "inside", 只 dzi55 "only" and 食 sɛt32 "to eat" are in Stephen Li's dictionary; 唔食得 as a phrase is not confirmed.
+
+@ Buddha Hand in Kinmen | Turn it over and suck it out.
+g: turn it over / and / suck it
+y: 反轉佢，/faan2 zyun3 keoi5/0 ; 然後/jin4 hau6/1 ; 啜。/zyut3/2
+m: 翻过来，/fān guò lái/0 ; 然后/rán hòu/1 ; 吸。/xī/2
+t: 反转佢，/fan55 dzɔn55 kui33/0 ; 然后/yin22 həu32/1? ; 啜。/dɔt33/2
+s: Dale la vuelta/0 ; y/1 ; chúpalo./2
+f: Retourne-le/0 ; et/1 ; aspire./2
+d: Dreh es um/0 ; und/1 ; saug es aus./2
+n: In the reel the uncle coaches him: 用吸 "suck it", 再反过来 "turn it over again". Cantonese 啜 zyut3 is the slurping kind of suck; it can also mean "to kiss".
+nt: 反转 fan55 dzɔn55 "turn over", 佢 kui33 and 啜 dɔt33 "to suck up, to sip" are in Stephen Li's dictionary; 然后 is not.
+
+@ Buddha Hand in Kinmen | The bigger ones have more meat.
+g: the bigger ones / have more / meat
+y: 大隻啲嘅/daai6 zek3 di1 ge3/0 ; 肉多啲。/juk6 do1 di1/1,2
+m: 大一点的/dà yì diǎn de/0 ; 肉多。/ròu duō/1,2
+t: 大只滴个/ai32 dziak33 nit55 gɔi33/0 ; 肉多滴。/ŋək21 ɔ33 nit55/1,2?
+s: Los más grandes/0 ; tienen más/1 ; carne./2
+f: Les plus gros/0 ; ont plus/1 ; de chair./2
+d: Die größeren/0 ; haben mehr/1 ; Fleisch./2
+n: In the reel: 大一点的肉多 "the bigger ones have more meat". Cantonese 大隻 "big-bodied" is used for animals and creatures.
+nt: 大 ai32 "big", 只 dziak33 (classifier for animals), 滴 nit55 "a little bit", 肉 ŋək21 and 多 ɔ33 "much" are in Stephen Li's dictionary; 多滴 for "more" is not confirmed.
+
+@ Buddha Hand in Kinmen | Does it look like a hand?
+g: does it look like / a hand?
+y: 似唔似/ci5 m4 ci5/0 ; 一隻手？/jat1 zek3 sau2/1
+m: 像不像/xiàng bú xiàng/0 ; 一只手？/yì zhī shǒu/1
+t: 似唔似/ti21 m22 ti21/0? ; 一只手？/yit55 dziak33 siu55/1
+s: ¿Parece/0 ; una mano?/1
+f: Ça ressemble/0 ; à une main ?/1
+d: Sieht es aus/0 ; wie eine Hand?/1
+n: That's why it's called 佛手 "Buddha's hand": the shells sit together like fingers pressed in prayer. The uncle holds one up and says 阿弥陀佛 "Amitabha".
+nt: 似 ti21 "like", 唔 m22 "not", 一 yit55, 只 dziak33 and 手 siu55 "hand" are in Stephen Li's dictionary, and so is 阿弥陀佛 a33 li22 hɔ22 fut32; 似唔似 as a question is not confirmed.

@@ -1,0 +1,63 @@
+= 1578 This is seafood.
+pt: Isso/0 ; é/1 ; frutos do mar./2
+fa: این غذای دریاییه.{in ghazā-ye daryāyie.}/0,1,2
+fw: این غذای دریاییه. || in ghazā-ye daryāyie.
+la: هذا طعام بحري.{hādhā ṭaʿām baḥrī.}/0,1,2
+eg: ده سي فود. || da sī fūd.
+ms: هاد أكل بحري. || hād akil baḥri.
+he: זה פירות ים.{ze peirot yam.}/0,1,2
+tr: Bu/0 ; deniz ürünü./1,2
+= 1579 It grows on rocks.
+pt: Cresce/0,1 ; nas pedras./2
+fa: روی سنگ‌ها رشد می‌کنه.{ru-ye sang-hā roshd mikone.}/0,1,2
+fw: روی سنگ‌ها رشد می‌کنه. || ru-ye sang-hā roshd mikone.
+la: ينمو على الصخور.{yanmū ʿalā ṣ-ṣukhūr.}/0,1,2
+eg: بيطلع على الصخر. || biyiṭlaʿ ʿala ṣ-ṣakhr.
+ms: بيطلع عالصخر. || biyiṭlaʿ ʿa-ṣ-ṣakhir.
+he: זה גדל על סלעים.{ze gadel al sla'im.}/0,1,2
+tr: Kayaların üstünde/2 ; büyüyor./0,1
+= 1580 Is this meat?
+pt: Isso/0 ; é/1 ; carne?/2
+fa: این گوشته؟{in gushte?}/0,1,2
+fw: این گوشته؟ || in gushte?
+la: هل هذا لحم؟{hal hādhā laḥm?}/0,1,2
+eg: ده لحمة؟ || da laḥma?
+ms: هاد لحمة؟ || hād laḥme?
+he: זה בשר?{ze basar?}/0,1,2
+tr: Bu/0 ; et/2 ; mi?/1
+= 1581 You can't eat the outside, only the inside.
+pt: A parte de fora/0 ; não se come,/1 ; só se come/2 ; a de dentro./3
+fa: بیرونش خوردنی نیست، فقط داخلش رو می‌خورن.{birunesh khordani nist, faghat dākhelesh ro mikhoran.}/0,1,2,3
+fw: بیرونش خوردنی نیست، فقط داخلش رو می‌خورن. || birunesh khordani nist, faghat dākhelesh ro mikhoran.
+la: الخارج لا يؤكل، يؤكل الداخل فقط.{al-khārij lā yuʾkal, yuʾkal ad-dākhil faqaṭ.}/0,1,2,3
+eg: اللي برة مايتاكلش، بس اللي جوة. || illi barra mayitkalš, bass illi guwwa.
+ms: البرّاني ما بينوكل، بس الجوّاني. || il-barrāni mā binnokal, bass ij-juwwāni.
+he: את החוץ אי אפשר לאכול, רק את הפנים.{et ha-khuts i efshar le'ekhol, rak et ha-pnim.}/0,1,2,3
+tr: Dışı/0 ; yenmiyor,/1 ; sadece/2 ; içi yeniyor./3,2
+= 1582 Turn it over and suck it out.
+pt: Vira/0 ; e/1 ; chupa./2
+fa: برش گردون و بمکش.{bargardunesh o bemakesh.}/0,1,2
+fw: برش گردون و بمکش. || bargardunesh o bemakesh.
+la: اقلبه ثم مصّه.{iqlibhu thumma muṣṣahu.}/0,1,2
+eg: اقلبه ومصّه. || iʾlibu w-muṣṣu.
+ms: اقلبه ومصّه. || ʾlibo w-muṣṣo.
+he: תהפוך את זה ותמצוץ.{tahafokh et ze ve-timtsots.}/0,1,2
+tr: Ters çevir/0 ; ve/1 ; em./2
+= 1583 The bigger ones have more meat.
+pt: Os maiores/0 ; têm mais/1 ; carne./2
+fa: بزرگ‌ترها گوشتشون بیشتره.{bozorgtar-hā gushteshun bishtare.}/0,1,2
+fw: بزرگ‌ترها گوشتشون بیشتره. || bozorgtar-hā gushteshun bishtare.
+la: الأكبر فيها لحم أكثر.{al-akbar fīhā laḥm akthar.}/0,1,2
+eg: الكبار فيهم لحمة أكتر. || il-kubār fīhum laḥma aktar.
+ms: الكبار فيهن لحمة أكتر. || il-kbār fīhun laḥme aktar.
+he: לגדולים יש יותר בשר.{la-gdolim yesh yoter basar.}/0,1,2
+tr: Büyüklerin/0 ; eti/2 ; daha çok./1
+= 1584 Does it look like a hand?
+pt: Parece/0 ; uma mão?/1
+fa: شبیه دسته؟{shabih-e daste?}/0,1
+fw: شبیه دسته؟ || shabih-e daste?
+la: هل يشبه يداً؟{hal yushbihu yadan?}/0,1
+eg: شبه إيد؟ || šabah ʾīd?
+ms: بيشبه إيد؟ || biyišbah ʾīd?
+he: זה נראה כמו יד?{ze nir'e kmo yad?}/0,1
+tr: El/1 ; gibi mi görünüyor?/0

@@ -1,0 +1,21 @@
+= 1578 This is seafood.
+vi: Đây/0 ; là/1 ; hải sản./2
+ja: これは{kore wa}/0 ; 海鮮{kaisen}/2 ; だよ。{da yo}/1
+= 1579 It grows on rocks.
+vi: Nó/0 ; mọc/1 ; trên đá./2
+ja: 岩に{iwa ni}/2 ; くっついて生えてるの。{kuttsuite haeteru no}/0,1
+= 1580 Is this meat?
+vi: Cái này/0 ; là/1 ; thịt à?/2
+ja: これ{kore}/0 ; 身{mi}/2 ; なの？{na no}/1
+= 1581 You can't eat the outside, only the inside.
+vi: Bên ngoài/0 ; không ăn được,/1 ; chỉ ăn/2 ; bên trong thôi./3
+ja: 外側は{sotogawa wa}/0 ; 食べられない、{taberarenai}/1 ; 中だけ{naka dake}/3 ; 食べるの。{taberu no}/2
+= 1582 Turn it over and suck it out.
+vi: Lật lại/0 ; rồi/1 ; hút./2
+ja: ひっくり返して{hikkurikaeshite}/0,1 ; 吸って。{sutte}/2
+= 1583 The bigger ones have more meat.
+vi: Con to hơn/0 ; nhiều/1 ; thịt hơn./2
+ja: 大きいほうが{ōkii hō ga}/0 ; 身が{mi ga}/2 ; 多い。{ōi}/1
+= 1584 Does it look like a hand?
+vi: Trông có giống/0 ; một bàn tay không?/1
+ja: 手に{te ni}/1 ; 見える？{mieru}/0
