@@ -1,0 +1,43 @@
+@ Why Are You Crying? | I really love you so much.
+g: I / really / so much / love you
+y: 我/ngo5/0 ; 真係/zan1 hai6/1 ; 好/hou2/2 ; 愛你。/oi3 nei5/3
+m: 我/wǒ/0 ; 真的/zhēn de/1 ; 特别/tè bié/2 ; 爱你。/ài nǐ/3
+t: 我/ŋɔi33/0 ; 真系/dzin33 hai32/1 ; 好/hɔu55/2 ; 爱你。/ɔi33 ni33/3?
+s: Yo/0 ; de verdad/1 ; te quiero/3 ; mucho./2
+f: Je/0 ; t'aime/3 ; vraiment/1 ; beaucoup./2
+d: Ich/0 ; liebe dich/3 ; wirklich/1 ; sehr./2
+n: From a reel teaching the song 落泪 Luò Lèi "Falling Tears" by Kangxi & TOYOKI. 特别 tè bié is "especially": 特别爱你 "love you especially much". Cantonese just says 好 hou2 "very".
+nt: 真系 dzin33 hai32 "really" and 好 hɔu55 "very" are in Stephen Li's dictionary; 爱 ɔi33 "love" is used on other cards but not confirmed.
+
+@ Why Are You Crying? | Why are you crying?
+g: why / you / are crying
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 喊呀？/haam3 aa3/2
+m: 为什么/wèi shén me/0 ; 你/nǐ/1 ; 会落泪？/huì luò lèi/2
+t: 做乜/du33 mɔt55/0 ; 你/ni33/1 ; 哭啊？/hək33 a33/2
+s: ¿Por qué/0 ; estás llorando?/1,2
+f: Pourquoi/0 ; tu pleures ?/1,2
+d: Warum/0 ; weinst du?/1,2
+n: The song's hook. 落泪 luò lèi "drop tears" is poetic; in everyday Mandarin you'd say 你为什么哭 nǐ wèi shén me kū. Cantonese "cry" is 喊 haam3, the same word as "shout".
+nt: 做乜 du33 mɔt55 "why" and 哭 hək33 "to cry" are in Stephen Li's dictionary.
+
+@ Why Are You Crying? | Promise me you won't cry anymore.
+g: promise me / no more / crying
+y: 答應我/daap3 jing3 ngo5/0 ; 唔好再/m4 hou2 zoi3/1 ; 喊。/haam3/2
+m: 答应我/dā ying wǒ/0 ; 不再/bú zài/1 ; 流泪。/liú lèi/2
+t: 答应我/ap33 yein33 ŋɔi33/0? ; 唔好再/mɔu55 dɔi33/1 ; 哭。/hək33/2
+s: Prométeme/0 ; que no llorarás/2 ; más./1
+f: Promets-moi/0 ; de ne plus/1 ; pleurer./2
+d: Versprich mir,/0 ; nicht mehr/1 ; zu weinen./2
+n: 流泪 liú lèi is "to shed tears", literally "tears flow". 不再 bú zài means "no longer".
+nt: 唔好 mɔu55 "don't", 再 dɔi33 "again" and 哭 hək33 are in Stephen Li's dictionary; 答应 "to promise" is not confirmed.
+
+@ Why Are You Crying? | In this world, there isn't much time.
+g: in this world / there isn't much / time
+y: 喺呢個世界/hai2 ni1 go3 sai3 gaai3/0 ; 冇幾多/mou5 gei2 do1/1 ; 時間。/si4 gaan3/2
+m: 在这世界/zài zhè shì jiè/0 ; 没有多少的/méi yǒu duō shao de/1 ; 时间。/shí jiān/2
+t: 在尼个世界/dɔi32 nai55 gɔi33 sai33 gai33/0? ; 冇几多/mɔu33 gi55 ɔ33/1 ; 时间。/si22 gan33/2
+s: En este mundo/0 ; no hay mucho/1 ; tiempo./2
+f: Dans ce monde,/0 ; il n'y a pas beaucoup/1 ; de temps./2
+d: In dieser Welt/0 ; gibt es nicht viel/1 ; Zeit./2
+n: The full lyric continues 能让我对你思念 "for me to miss you": there isn't much time in this world to miss you.
+nt: 世界 sai33 gai33, 几多 gi55 ɔ33 and 时间 si22 gan33 are in Stephen Li's dictionary; 在 dɔi32 "in" is not confirmed.
