@@ -1,0 +1,10 @@
+= 1628 Cold rain rushes at me.
+it: La pioggia fredda/0 ; si getta/1 ; su di me./2
+= 1629 They laugh that I'm too wild.
+it: Ridono di me/0 ; perché sono troppo ribelle./1
+= 1630 I dare to show my true feelings. How is that shameful?
+it: Oso mostrare/0 ; i miei veri sentimenti./1 ; Che vergogna c'è?/2
+= 1631 Cars fly past me in the drizzle.
+it: Nella pioggerella,/0 ; accanto a me/1 ; sfrecciano le auto./2
+= 1632 Only you and I are left.
+it: Restiamo solo/0,1 ; io e te./2

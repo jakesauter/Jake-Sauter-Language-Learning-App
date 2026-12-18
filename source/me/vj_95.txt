@@ -1,0 +1,15 @@
+= 1628 Cold rain rushes at me.
+vi: Mưa lạnh/0 ; táp/1 ; vào tôi./2
+ja: 冷たい雨が{tsumetai ame ga}/0 ; 僕に{boku ni}/2 ; 吹きつける。{fukitsukeru}/1
+= 1629 They laugh that I'm too wild.
+vi: Họ cười tôi/0 ; ngông cuồng./1
+ja: 自由すぎると{jiyuu sugiru to}/1 ; 笑われる。{warawareru}/0
+= 1630 I dare to show my true feelings. How is that shameful?
+vi: Dám trao/0 ; chân tình,/1 ; có gì đáng xấu hổ?/2
+ja: 本気の想いを{honki no omoi o}/1 ; 見せる勇気。{miseru yuuki}/0 ; 何が恥ずかしい？{nani ga hazukashii}/2
+= 1631 Cars fly past me in the drizzle.
+vi: Trong mưa phùn,/0 ; bên cạnh tôi/1 ; xe cộ lao qua./2
+ja: 小雨の中、{kosame no naka}/0 ; そばを{soba o}/1 ; 車が飛ぶように過ぎる。{kuruma ga tobu you ni sugiru}/2
+= 1632 Only you and I are left.
+vi: Chỉ còn lại/0,1 ; anh và em./2
+ja: 残ったのは{nokotta no wa}/0 ; 僕と君{boku to kimi}/2 ; だけ。{dake}/1

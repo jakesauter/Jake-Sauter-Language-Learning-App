@@ -1,0 +1,54 @@
+@ Dare to Love | Cold rain rushes at me.
+g: cold rain / rushes / at me
+y: 冷雨/laang5 jyu5/0 ; 撲/pok3/1 ; 向我。/hoeng3 ngo5/2
+m: 冷雨/lěng yǔ/0 ; 扑/pū/1 ; 向我。/xiàng wǒ/2
+t: 冷雨/laŋ33 yi33/0? ; 扑/pɔk33/1 ; 向我。/hiaŋ33 ŋɔi33/2?
+s: La lluvia fría/0 ; se lanza/1 ; contra mí./2
+f: La pluie froide/0 ; se jette/1 ; sur moi./2
+d: Kalter Regen/0 ; stürzt/1 ; auf mich zu./2
+n: From a reel of two friends belting 敢愛敢做 "Dare to Love and Dare to Act", George Lam's 1980s Cantonese rock hit, with a bassist and drummer playing along. The next line: 點點紛飛 "drops scattering everywhere".
+nt: 冷 laŋ33 "cold" and 扑 pɔk33 "to rush at" are in Stephen Li's dictionary; 雨 and 向 are guesses.
+
+@ Dare to Love | They laugh that I'm too wild.
+g: laugh at me / (for being) wild
+y: 笑我/siu3 ngo5/0 ; 不羈。/bat1 gei1/1
+m: 笑我/xiào wǒ/0 ; 不羁。/bù jī/1
+t: 笑我/ɬiau33 ŋɔi33/0 ; 不羁。/but55 gi33/1?
+s: Se ríen de mí/0 ; por rebelde./1
+f: Ils se moquent de moi,/0 ; trop rebelle./1
+d: Sie lachen über mich,/0 ; weil ich wild bin./1
+n: 不羈 bat1 gei1 "unbridled", like a horse with no halter: free-spirited, untamed. 笑 here is "to laugh at, tease".
+nt: 笑 ɬiau33 "to tease" is in Stephen Li's dictionary; 不羁 is a guess.
+
+@ Dare to Love | I dare to show my true feelings. How is that shameful?
+g: dare to hand over / true feelings / how is that shameful
+y: 敢於交出/gam2 jyu1 gaau1 ceot1/0 ; 真情，/zan1 cing4/1 ; 哪算可鄙？/naa5 syun3 ho2 pei2/2
+m: 敢于交出/gǎn yú jiāo chū/0 ; 真情，/zhēn qíng/1 ; 哪算可鄙？/nǎ suàn kě bǐ/2
+t: 敢交出/gam55 gau33 tsut55/0? ; 真情，/dzin33 tein22/1? ; 哪算可鄙？/na33 ɬɔn33 hɔ55 pi55/2?
+s: Me atrevo a mostrar/0 ; mis sentimientos./1 ; ¿Qué tiene de vergonzoso?/2
+f: J'ose montrer/0 ; mes vrais sentiments./1 ; Où est la honte ?/2
+d: Ich wage, meine/0 ; wahren Gefühle zu zeigen./1 ; Was ist daran verwerflich?/2
+n: The song's message: loving openly is nothing to be ashamed of. 哪算 "how could that count as" is a rhetorical question.
+nt: 敢 gam55 "to dare" and 真 dzin33 "real" are in Stephen Li's dictionary; 交出, 情 and 可鄙 are guesses.
+
+@ Dare to Love | Cars fly past me in the drizzle.
+g: in the drizzle / beside me / cars fly past
+y: 微雨中/mei4 jyu5 zung1/0 ; 身邊/san1 bin1/1 ; 車輛飛過。/ce1 loeng6 fei1 gwo3/2
+m: 微雨中/wēi yǔ zhōng/0 ; 身边/shēn biān/1 ; 车辆飞过。/chē liàng fēi guò/2
+t: 微雨中/mi22 yi33 dzəŋ33/0? ; 身边/sin33 bein335/1? ; 车辆飞过。/tsia33 liaŋ32 fi33 gɔ33/2?
+s: Bajo la llovizna,/0 ; a mi lado/1 ; pasan volando los coches./2
+f: Sous la bruine,/0 ; à côté de moi,/1 ; les voitures filent./2
+d: Im Nieselregen/0 ; neben mir/1 ; rasen Autos vorbei./2
+n: 飛過 "fly past" is how Cantonese says cars whiz by. The verse goes on: 街裏路人走過，交通燈催促過 "people walk past on the street, the traffic lights hurry us along".
+nt: 车 tsia33 "car", 飞 fi33 "to fly", 过 gɔ33 and 边 bein335 are in Stephen Li's dictionary; 微雨, 身 and 辆 are guesses.
+
+@ Dare to Love | Only you and I are left.
+g: what's left / is only / me and you
+y: 剩下/zing6 haa6/0 ; 獨是/duk6 si6/1 ; 我跟你。/ngo5 gan1 nei5/2
+m: 剩下/shèng xià/0 ; 只是/zhǐ shì/1 ; 我跟你。/wǒ gēn nǐ/2
+t: 剩落/dzeŋ32 lɔk32/0? ; 只系/dzi55 hai32/1 ; 我跟你。/ŋɔi33 gin33 ni33/2
+s: Solo quedamos/0,1 ; tú y yo./2
+f: Il ne reste/0 ; que/1 ; toi et moi./2
+d: Übrig bleiben/0 ; nur/1 ; du und ich./2
+n: The big finish of the chorus. 獨是 duk6 si6 "solely" is song language; everyday Cantonese says 淨係 zing6 hai6.
+nt: 只 dzi55 "only", 系 hai32 and 跟 gin33 "to go with" are in Stephen Li's dictionary; 剩落 is a guess.

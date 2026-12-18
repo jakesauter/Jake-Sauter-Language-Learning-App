@@ -1,0 +1,10 @@
+= 1628 Cold rain rushes at me.
+tl: Ang malamig na ulan/0 ; ay sumusugod/1 ; sa akin./2
+= 1629 They laugh that I'm too wild.
+tl: Pinagtatawanan nila ako/0 ; dahil masyado akong ligaw./1
+= 1630 I dare to show my true feelings. How is that shameful?
+tl: Naglalakas-loob akong ipakita/0 ; ang tunay kong damdamin./1 ; Ano'ng nakakahiya roon?/2
+= 1631 Cars fly past me in the drizzle.
+tl: Sa ambon,/0 ; sa tabi ko/1 ; humahagibis ang mga sasakyan./2
+= 1632 Only you and I are left.
+tl: Tayo na lang/0,1 ; ikaw at ako./2
