@@ -1,0 +1,8 @@
+= 1590 Sorry, my Chinese is not good.
+tl: Pasensya na,/0 ; hindi magaling/2 ; ang Chinese ko./1
+= 1591 Sorry, sorry!
+tl: Sorry, sorry!/0
+= 1592 I don't know what you're saying.
+tl: Hindi ko alam/0 ; ang sinasabi mo./1
+= 1593 I just want to be your friend.
+tl: Gusto ko lang/0 ; maging kaibigan mo./1,2

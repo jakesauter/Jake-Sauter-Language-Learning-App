@@ -1,0 +1,43 @@
+@ My Chinese Is Not Good | Sorry, my Chinese is not good.
+g: sorry, / my Chinese / is not good
+y: 對唔住，/deoi3 m4 zyu6/0 ; 我嘅中文/ngo5 ge3 zung1 man2/1 ; 唔好。/m4 hou2/2
+m: 对不起，/duì bu qǐ/0 ; 我的中文/wǒ de zhōng wén/1 ; 不好。/bù hǎo/2
+t: 对唔住，/ui33 m22 dzi32/0 ; 我个中文/ŋɔi33 gɔi33 dzəŋ33 mun22/1 ; 唔好。/m22 hɔu55/2
+s: Lo siento,/0 ; mi chino/1 ; no es bueno./2
+f: Désolé,/0 ; mon chinois/1 ; n'est pas bon./2
+d: Entschuldigung,/0 ; mein Chinesisch/1 ; ist nicht gut./2
+n: From a reel of "that very first song in Chinese we all learned": 对不起，我的中文不好 by the band Transition. Cantonese and Taishanese say "sorry" as 對唔住 "I can't face you", not 對不起.
+nt: 对唔住 ui33 m22 dzi32 "sorry" and 好 hɔu55 "good" are in Stephen Li's dictionary.
+
+@ My Chinese Is Not Good | Sorry, sorry!
+g: sorry, sorry!
+y: 對唔住，對唔住！/deoi3 m4 zyu6 deoi3 m4 zyu6/0
+m: 对不起，对不起！/duì bu qǐ duì bu qǐ/0
+t: 对唔住，对唔住！/ui33 m22 dzi32 ui33 m22 dzi32/0
+s: ¡Perdón, perdón!/0
+f: Pardon, pardon !/0
+d: Entschuldigung, Entschuldigung!/0
+n: The chorus of the song. Saying it twice sounds sincere and a little flustered, just like in English.
+nt: 对唔住 ui33 m22 dzi32 is in Stephen Li's dictionary.
+
+@ My Chinese Is Not Good | I don't know what you're saying.
+g: I don't know / what you're saying
+y: 我唔知/ngo5 m4 zi1/0 ; 你講乜嘢。/nei5 gong2 mat1 je5/1
+m: 我不知道/wǒ bù zhī dào/0 ; 你说什么。/nǐ shuō shén me/1
+t: 我唔知/ŋɔi33 mi33/0 ; 你讲乜嘢。/ni33 gɔŋ55 mɔt55 yia33/1
+s: No sé/0 ; lo que dices./1
+f: Je ne sais pas/0 ; ce que tu dis./1
+d: Ich weiß nicht,/0 ; was du sagst./1
+n: Chinese needs no word for "what (that)": it is just "I don't know you say what". Taishanese squeezes 唔知 "don't know" into one syllable, mi33.
+nt: 唔知 mi33, 讲 gɔŋ55 and 乜 mɔt55 are in Stephen Li's dictionary; 乜嘢 mɔt55 yia33 is used on other cards.
+
+@ My Chinese Is Not Good | I just want to be your friend.
+g: I just want / with you / to be friends
+y: 我只係想/ngo5 zi2 hai6 soeng2/0 ; 同你/tung4 nei5/1 ; 做朋友。/zou6 pang4 jau5/2
+m: 我只是想/wǒ zhǐ shì xiǎng/0 ; 跟你/gēn nǐ/1 ; 做朋友。/zuò péng you/2
+t: 我只系想/ŋɔi33 dzi55 hai32 liaŋ55/0 ; 同你/həŋ22 ni33/1 ; 做朋友。/du33 paŋ22 yiu21/2
+s: Solo quiero/0 ; ser tu amigo./1,2
+f: Je veux juste/0 ; être ton ami./1,2
+d: Ich will nur/0 ; dein Freund sein./1,2
+n: Chinese says "be friends with you" rather than "be your friend". The song sings 我只想跟你当朋友; 做朋友 means the same and is what Cantonese and Taishanese use.
+nt: 只 dzi55 "only", 做朋友 du33 paŋ22 yiu21 and 同你 həŋ22 ni33 are in Stephen Li's dictionary or used on other cards.
