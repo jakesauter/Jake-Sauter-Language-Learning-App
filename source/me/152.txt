@@ -1,0 +1,36 @@
+= 1617 Snowflakes drift, the north wind howls.
+pt: Flocos de neve caem,/0 ; o vento norte uiva./1
+fa: برف می‌باره، باد شمال زوزه می‌کشه.{barf mibāre, bād-e shomāl zuze mikeshe.}/0,1
+fw: برف می‌باره، باد شمال زوزه می‌کشه. || barf mibāre, bād-e shomāl zuze mikeshe.
+la: تتطاير رقاقات الثلج، وتعوي ريح الشمال.{tataṭāyar ruqāqāt ath-thalj, wa taʿwī rīḥ ash-shamāl.}/0,1
+eg: التلج بيطير، وريح الشمال بتعوي. || it-talg biyṭīr, w rīḥ iš-šamāl bitʿawwi.
+ms: التلج عم يطير، وهوا الشمال عم يعوي. || it-talj ʿam yṭīr, w hawa š-šamāl ʿam yʿawwi.
+he: פתיתי שלג מתעופפים, רוח צפונית מייללת.{ptitey sheleg mitofefim, ru'akh tsfonit meyalelet.}/0,1
+tr: Kar taneleri uçuşuyor,/0 ; poyraz uğulduyor./1
+= 1618 Heaven and earth are a vast expanse.
+pt: Céu e terra/0 ; são uma vasta imensidão./1
+fa: زمین و آسمون یه پهنه‌ی بی‌کرانه.{zamin o āsemun ye pahne-ye bikarāne.}/0,1
+fw: زمین و آسمون یه پهنه‌ی بی‌کرانه. || zamin o āsemun ye pahne-ye bikarāne.
+la: السماء والأرض مساحة شاسعة.{as-samāʾ wal-arḍ masāḥa shāsiʿa.}/0,1
+eg: السما والأرض مساحة واسعة. || is-sama wil-arḍ masāḥa wasʿa.
+ms: السما والأرض وسيعة كتير. || is-sama wil-arḍ wsīʿa ktīr.
+he: שמיים וארץ הם מרחב אינסופי.{shamayim va-erets hem merkhav einsofi.}/0,1
+tr: Gök ve yer/0 ; uçsuz bucaksız./1
+= 1619 I love what I love, with no regrets.
+pt: Amo o que amo,/0 ; sem queixas nem arrependimentos./1
+fa: هرچی دوست دارم رو دوست دارم، بی هیچ پشیمونی.{harchi dust dāram ro dust dāram, bi hich pashimuni.}/0,1
+fw: هرچی دوست دارم رو دوست دارم، بی هیچ پشیمونی. || harchi dust dāram ro dust dāram, bi hich pashimuni.
+la: أحب ما أحب، بلا شكوى ولا ندم.{uḥibbu mā uḥibb, bilā shakwā wa lā nadam.}/0,1
+eg: بحب اللي بحبه، من غير شكوى ولا ندم. || baḥebb illi baḥebbu, min ġēr šakwa wala nadam.
+ms: بحب يلي بحبه، بلا شكوى ولا ندم. || bḥebb yalli bḥebbo, bala šakwa wala nadam.
+he: אני אוהב את מה שאני אוהב, בלי תלונות ובלי חרטות.{ani ohev et ma she-ani ohev, bli tlunot u-vli kharatot.}/0,1
+tr: Sevdiğimi severim,/0 ; şikâyetsiz, pişmanlıksız./1
+= 1620 This love stays in my heart forever.
+pt: Este amor/0 ; fica para sempre/1 ; no meu coração./2
+fa: این عشق برای همیشه توی دلم می‌مونه.{in eshgh barāye hamishe tuye delam mimune.}/0,1,2
+fw: این عشق برای همیشه توی دلم می‌مونه. || in eshq barāye hamishe tuye delam mimune.
+la: يبقى هذا الحب في قلبي إلى الأبد.{yabqā hādhā al-ḥubb fī qalbī ilā al-abad.}/0,1,2
+eg: الحب ده هيفضل في قلبي على طول. || il-ḥubb da hayifḍal fi ʾalbi ʿala ṭūl.
+ms: هالحب رح يضل بقلبي عطول. || hal-ḥubb raḥ yḍall bi-ʾalbi ʿaṭūl.
+he: האהבה הזאת נשארת בליבי לנצח.{ha-ahava ha-zot nish'eret be-libi la-netsakh.}/0,1,2
+tr: Bu aşk/0 ; kalbimde/2 ; sonsuza dek kalır./1

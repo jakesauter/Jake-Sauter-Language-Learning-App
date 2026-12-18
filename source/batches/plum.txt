@@ -1,0 +1,43 @@
+@ A Spray of Plum Blossoms | Snowflakes drift, the north wind howls.
+g: snowflakes drift / the north wind howls
+y: 雪花飄飄，/syut3 faa1 piu1 piu1/0 ; 北風蕭蕭。/bak1 fung1 siu1 siu1/1
+m: 雪花飘飘，/xuě huā piāo piāo/0 ; 北风萧萧。/běi fēng xiāo xiāo/1
+t: 雪花飘飘，/ɬut55 fa33 piau33 piau33/0? ; 北风萧萧。/bak55 fəŋ33 ɬiau33 ɬiau33/1?
+s: Caen copos de nieve,/0 ; aúlla el viento del norte./1
+f: Les flocons tombent,/0 ; le vent du nord hurle./1
+d: Schneeflocken wirbeln,/0 ; der Nordwind heult./1
+n: From a reel teaching 一剪梅 "A Spray of Plum Blossoms" (Fei Yu-ching, 1980s), a classic that became a meme in 2020. Doubled words like 飘飘 and 萧萧 paint sound and motion.
+nt: 雪 ɬut55 "snow" and 北风 bak55 fəŋ33 "north wind" are in Stephen Li's dictionary; 飘飘 and 萧萧 are guesses.
+
+@ A Spray of Plum Blossoms | Heaven and earth are a vast expanse.
+g: heaven and earth / a vast expanse
+y: 天地/tin1 dei6/0 ; 一片蒼茫。/jat1 pin3 cong1 mong4/1
+m: 天地/tiān dì/0 ; 一片苍茫。/yí piàn cāng máng/1
+t: 天地/hein33 i32/0 ; 一片苍茫。/yit55 pein33 tɔŋ33 mɔŋ22/1?
+s: Cielo y tierra/0 ; son una vasta extensión./1
+f: Le ciel et la terre/0 ; ne sont qu'une vaste étendue./1
+d: Himmel und Erde/0 ; sind eine weite Fläche./1
+n: 一片 "one sheet of" describes a whole field of view: 一片白 "all white". 苍茫 cāng máng is vast and hazy.
+nt: 天地 hein33 i32 "heaven and earth" is in Stephen Li's dictionary; 苍茫 is a guess.
+
+@ A Spray of Plum Blossoms | I love what I love, with no regrets.
+g: I love what I love / no complaints, no regrets
+y: 愛我所愛，/oi3 ngo5 so2 oi3/0 ; 無怨無悔。/mou4 jyun3 mou4 fui3/1
+m: 爱我所爱，/ài wǒ suǒ ài/0 ; 无怨无悔。/wú yuàn wú huǐ/1
+t: 爱我所爱，/ɔi33 ŋɔi33 sɔ55 ɔi33/0? ; 无怨无悔。/mu22 yɔn33 mu22 fui33/1?
+s: Amo lo que amo,/0 ; sin quejas ni remordimientos./1
+f: J'aime ce que j'aime,/0 ; sans plainte ni regret./1
+d: Ich liebe, was ich liebe,/0 ; ohne Klage, ohne Reue./1
+n: 无怨无悔 "no resentment, no regret" is a common four-character idiom on its own, used for devoted love or hard work.
+nt: None of these words are in Stephen Li's dictionary; the readings are guesses.
+
+@ A Spray of Plum Blossoms | This love stays in my heart forever.
+g: this love / stays forever / in my heart
+y: 此情/ci2 cing4/0 ; 長留/coeng4 lau4/1 ; 心間。/sam1 gaan1/2
+m: 此情/cǐ qíng/0 ; 长留/cháng liú/1 ; 心间。/xīn jiān/2
+t: 此情/tu55 tein22/0? ; 长留/tsiaŋ22 liu22/1 ; 心间。/ɬim33 gan33/2?
+s: Este amor/0 ; se queda para siempre/1 ; en mi corazón./2
+f: Cet amour/0 ; reste à jamais/1 ; dans mon cœur./2
+d: Diese Liebe/0 ; bleibt für immer/1 ; in meinem Herzen./2
+n: 此 cǐ is classical "this" (everyday 这 zhè). The song's middle lines: 一剪寒梅，傲立雪中，只为伊人飘香 "a spray of winter plum stands proud in the snow, giving its fragrance only for my love".
+nt: 长 tsiaŋ22 "long", 留 liu22 "to stay" and 心 ɬim33 "heart" are in Stephen Li's dictionary.

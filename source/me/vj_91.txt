@@ -1,0 +1,12 @@
+= 1613 Let's learn to meow together.
+vi: Mình/0 ; cùng nhau/1 ; học kêu meo meo nhé./2
+ja: 一緒に{issho ni}/1 ; 猫の鳴き声を練習しよう。{neko no nakigoe o renshuu shiyou}/0,2
+= 1614 I act cute in front of you.
+vi: Em làm nũng/1 ; trước mặt anh./0
+ja: 君の前で{kimi no mae de}/0 ; 甘えちゃう。{amaechau}/1
+= 1615 My heart is pounding.
+vi: Tim em/0 ; đập thình thịch./1
+ja: 心臓が{shinzou ga}/0 ; ドキドキしてる。{dokidoki shiteru}/1
+= 1616 If you don't say you love me, I'll just meow.
+vi: Nếu anh không nói yêu em,/0 ; em sẽ meo meo meo./1
+ja: 好きって言ってくれないなら、{suki tte itte kurenai nara}/0 ; ニャーニャー鳴くよ。{nyaa nyaa naku yo}/1

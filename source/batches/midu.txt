@@ -1,0 +1,43 @@
+@ Midu Mountain Song | Hill faces hill, cliff faces cliff.
+g: hill faces hill / cliff faces cliff
+y: 山對山嚟，/saan1 deoi3 saan1 lai4/0 ; 崖對崖。/ngaai4 deoi3 ngaai4/1
+m: 山对山来，/shān duì shān lái/0 ; 崖对崖。/yá duì yá/1
+t: 山对山来，/san33 ui33 san33 lɔi22/0 ; 崖对崖。/ŋai22 ui33 ŋai22/1?
+s: Monte frente a monte,/0 ; peña frente a peña./1
+f: Colline face à colline,/0 ; falaise face à falaise./1
+d: Berg gegenüber Berg,/0 ; Fels gegenüber Fels./1
+n: From a reel of a Zhangjiajie tour guide singing 弥渡山歌 "Midu Mountain Song", a folk song from Yunnan. 来 lái here is just a sung filler, common in folk songs.
+nt: 山 san33 "hill", 对 ui33 "facing" and 来 lɔi22 are in Stephen Li's dictionary; 崖 is a guess.
+
+@ Midu Mountain Song | Bees gather flowers deep in the mountains.
+g: bees gather flowers / deep in the mountains
+y: 蜜蜂採花/mat6 fung1 coi2 faa1/0 ; 深山裏嚟。/sam1 saan1 leoi5 lai4/1
+m: 蜜蜂采花/mì fēng cǎi huā/0 ; 深山里来。/shēn shān lǐ lái/1
+t: 蜜蜂摘花/mit32 fəŋ335 dzak32 fa335/0 ; 深山里来。/sim33 san33 li55 lɔi22/1?
+s: Las abejas liban flores/0 ; en lo hondo del monte./1
+f: Les abeilles butinent/0 ; au fond des montagnes./1
+d: Bienen sammeln Blüten/0 ; tief in den Bergen./1
+n: 采花 cǎi huā "pick flowers" is how bees gather nectar. 深山 shēn shān "deep mountains" means remote, wild hills.
+nt: 蜜蜂 mit32 fəŋ335 "bee", 摘 dzak32 "to pick", 花 fa335 and 深 sim33 are in Stephen Li's dictionary.
+
+@ Midu Mountain Song | Bees give their lives for the flowers.
+g: bees / are born to / die gathering flowers
+y: 蜜蜂/mat6 fung1/0 ; 本為/bun2 wai6/1 ; 採花死，/coi2 faa1 sei2/2
+m: 蜜蜂/mì fēng/0 ; 本为/běn wèi/1 ; 采花死，/cǎi huā sǐ/2
+t: 蜜蜂/mit32 fəŋ335/0 ; 本为/bun55 vi32/1? ; 摘花死，/dzak32 fa335 ɬi55/2
+s: Las abejas/0 ; mueren/1 ; por las flores./2
+f: Les abeilles/0 ; meurent/1 ; pour les fleurs./2
+d: Bienen/0 ; sterben/1 ; für die Blüten./2
+n: 本为 běn wèi "by nature, for the sake of". It sets up the next line: just as bees die for flowers, a lover gives everything for love.
+nt: 蜜蜂, 摘花 and 死 ɬi55 "to die" are in Stephen Li's dictionary; 本为 is a guess.
+
+@ Midu Mountain Song | Liang Shanbo lived for Zhu Yingtai.
+g: Liang Shanbo / for / Zhu Yingtai
+y: 梁山伯/loeng4 saan1 baak3/0 ; 為/wai6/1 ; 祝英台。/zuk1 jing1 toi4/2
+m: 梁山伯/liáng shān bó/0 ; 为/wèi/1 ; 祝英台。/zhù yīng tái/2
+t: 梁山伯/liaŋ22 san33 bak33/0? ; 为/vi32/1? ; 祝英台。/dzuk55 yeŋ33 hɔi22/2?
+s: Liang Shanbo/0 ; vivió por/1 ; Zhu Yingtai./2
+f: Liang Shanbo/0 ; vivait pour/1 ; Zhu Yingtai./2
+d: Liang Shanbo/0 ; lebte für/1 ; Zhu Yingtai./2
+n: Liang Shanbo and Zhu Yingtai are the "Butterfly Lovers", China's Romeo and Juliet: kept apart, they die and fly away together as two butterflies. Every Chinese listener knows the story.
+nt: Names are read character by character; 山 san33 is in Stephen Li's dictionary, the rest are guesses.

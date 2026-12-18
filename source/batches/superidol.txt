@@ -1,0 +1,32 @@
+@ Super Idol | Even a Super Idol's smile isn't as sweet as yours.
+g: Super Idol / 's smile / isn't as sweet as yours
+y: Super Idol/Super Idol/0 ; 嘅笑容，/ge3 siu3 jung4/1 ; 都冇你咁甜。/dou1 mou5 nei5 gam3 tim4/2
+m: Super Idol/Super Idol/0 ; 的笑容，/de xiào róng/1 ; 都没你的甜。/dōu méi nǐ de tián/2
+t: Super Idol/Super Idol/0 ; 个笑容，/gɔi33 ɬiau33 yuŋ22/1? ; 都冇你咁甜。/u33 mɔu33 ni33 gam33 hiam22/2?
+s: Ni la sonrisa/1 ; de un Super Idol/0 ; es tan dulce como la tuya./2
+f: Même le sourire/1 ; d'une Super Idol/0 ; n'est pas aussi doux que le tien./2
+d: Selbst das Lächeln/1 ; eines Super Idols/0 ; ist nicht so süß wie deins./2
+n: From a reel teaching 热爱105度的你 "Loving You at 105 Degrees" (2021), famous worldwide as the "Super Idol" meme. 都没你的甜 "all don't have your sweet": 都 dōu turns it into "not even".
+nt: 冇 mɔu33, 你 ni33 and 甜 hiam22 "sweet" are in Stephen Li's dictionary; 笑容 is a guess.
+
+@ Super Idol | Even the August noon sun isn't as dazzling as you.
+g: the August noon sun / isn't as dazzling as you
+y: 八月正午嘅陽光，/baat3 jyut6 zing3 ng5 ge3 joeng4 gwong1/0 ; 都冇你咁耀眼。/dou1 mou5 nei5 gam3 jiu6 ngaan5/1
+m: 八月正午的阳光，/bā yuè zhèng wǔ de yáng guāng/0 ; 都没你耀眼。/dōu méi nǐ yào yǎn/1
+t: 八月晏昼个阳光，/bat33 ŋut32 an33 dziu21 gɔi33 yiaŋ22 gɔŋ33/0? ; 都冇你咁耀眼。/u33 mɔu33 ni33 gam33 yiau32 ŋan55/1?
+s: Ni el sol de mediodía en agosto/0 ; brilla tanto como tú./1
+f: Même le soleil de midi en août/0 ; n'est pas aussi éclatant que toi./1
+d: Selbst die Augustsonne am Mittag/0 ; strahlt nicht so wie du./1
+n: 耀眼 yào yǎn is "dazzling", literally "shines in the eyes". 正午 zhèng wǔ is exactly noon.
+nt: 阳光 yiaŋ22 gɔŋ33 "sunlight", 眼 ŋan55 and 冇 mɔu33 are in Stephen Li's dictionary; 晏昼 an33 dziu21 is "afternoon", the closest confirmed word for midday.
+
+@ Super Idol | I love you, at 105 degrees!
+g: love / you at 105 degrees
+y: 熱愛/jit6 oi3/0 ; 一百零五度嘅你！/jat1 baak3 ling4 ng5 dou6 ge3 nei5/1
+m: 热爱/rè ài/0 ; 一百零五度的你！/yì bǎi líng wǔ dù de nǐ/1
+t: 热爱/ŋɛt32 ɔi33/0? ; 一百零五度个你！/yit55 bak33 lein22 m55 u32 gɔi33 ni33/1?
+s: ¡Te quiero/0 ; a 105 grados!/1
+f: Je t'aime/0 ; à 105 degrés !/1
+d: Ich liebe dich/0 ; bei 105 Grad!/1
+n: 热爱 rè ài "hot love" means to love passionately. The song started as an ad for distilled water, so it ends 滴滴清纯的蒸馏水 "pure as drops of distilled water"; 105 degrees is the water's boiling point in the factory. Say 105 as 一百零五: the 零 líng "zero" is required.
+nt: 热 ŋɛt32 "hot", 零 lein22, 五 m55 and 度 u32 "degree" are in Stephen Li's dictionary; 爱 ɔi33 is not confirmed.

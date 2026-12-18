@@ -1,0 +1,9 @@
+= 1621 Even a Super Idol's smile isn't as sweet as yours.
+vi: Nụ cười/1 ; của Super Idol/0 ; cũng không ngọt bằng em./2
+ja: スーパーアイドルの{suupaa aidoru no}/0 ; 笑顔も{egao mo}/1 ; 君ほど甘くない。{kimi hodo amaku nai}/2
+= 1622 Even the August noon sun isn't as dazzling as you.
+vi: Nắng trưa tháng Tám/0 ; cũng không rực rỡ bằng em./1
+ja: 八月の真昼の太陽も{hachigatsu no mahiru no taiyou mo}/0 ; 君ほど眩しくない。{kimi hodo mabushiku nai}/1
+= 1623 I love you, at 105 degrees!
+vi: Yêu em/0 ; ở 105 độ!/1
+ja: 105度の君が{hyakugo do no kimi ga}/1 ; 大好き！{daisuki}/0

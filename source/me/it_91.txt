@@ -1,0 +1,6 @@
+= 1621 Even a Super Idol's smile isn't as sweet as yours.
+it: Neanche il sorriso/1 ; di una Super Idol/0 ; è dolce come il tuo./2
+= 1622 Even the August noon sun isn't as dazzling as you.
+it: Neanche il sole di mezzogiorno d'agosto/0 ; è abbagliante come te./1
+= 1623 I love you, at 105 degrees!
+it: Ti amo/0 ; a 105 gradi!/1

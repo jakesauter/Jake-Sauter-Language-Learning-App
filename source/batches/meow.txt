@@ -1,0 +1,43 @@
+@ Learn to Meow | Let's learn to meow together.
+g: let's / together / learn to meow
+y: 我哋/ngo5 dei6/0 ; 一齊/jat1 cai4/1 ; 學貓叫。/hok6 maau1 giu3/2
+m: 我们/wǒ men/0 ; 一起/yì qǐ/1 ; 学猫叫。/xué māo jiào/2
+t: 我/ŋɔi21/0 ; 一齐/yit55 tai22/1 ; 学猫叫。/hɔk32 miu55 diu33/2
+s: Aprendamos/0 ; a maullar/2 ; juntos./1
+f: Apprenons/0 ; à miauler/2 ; ensemble./1
+d: Lass uns/0 ; zusammen/1 ; miauen lernen./2
+n: From a reel of a teacher singing 学猫叫 "Learn to Meow" (Xiao Panpan & Xiao Fengfeng, 2018), a huge Chinese viral hit. 猫叫 is "a cat's call": 叫 is any animal's cry.
+nt: 学 hɔk32, 猫 miu55, 叫 diu33 "to call out" and 一齐 yit55 tai22 "together" are in Stephen Li's dictionary. Taishanese 我 ŋɔi21 (low tone) means "we".
+
+@ Learn to Meow | I act cute in front of you.
+g: in front of you / act cute
+y: 喺你面前/hai2 nei5 min6 cin4/0 ; 撒嬌。/saat3 gaau1/1
+m: 在你面前/zài nǐ miàn qián/0 ; 撒个娇。/sā ge jiāo/1
+t: 在你面前/dɔi32 ni33 mein32 tein22/0? ; 撒娇。/sat33 giau33/1?
+s: Me hago el tierno/1 ; delante de ti./0
+f: Je fais le mignon/1 ; devant toi./0
+d: Ich bin süß/1 ; vor dir./0
+n: 撒娇 sā jiāo means acting cute or babyish to get affection, a very common word with no neat English match. The song follows it with 哎呦喵喵喵 "aiyo, meow meow meow".
+nt: 你 ni33 is in Stephen Li's dictionary; 面前 and 撒娇 are guesses.
+
+@ Learn to Meow | My heart is pounding.
+g: my heart / goes thump thump
+y: 我嘅心/ngo5 ge3 sam1/0 ; 卜卜跳。/bok1 bok1 tiu3/1
+m: 我的心脏/wǒ de xīn zàng/0 ; 怦怦跳。/pēng pēng tiào/1
+t: 我个心/ŋɔi33 gɔi33 ɬim33/0 ; 卜卜跳。/bɔk55 bɔk55 hiau33/1?
+s: Mi corazón/0 ; late a mil./1
+f: Mon cœur/0 ; bat la chamade./1
+d: Mein Herz/0 ; klopft wie wild./1
+n: Mandarin 怦怦 pēng pēng and Cantonese 卜卜 bok1 bok1 are both "thump thump", a heartbeat. 跳 "jump" is how a heart beats in Chinese.
+nt: 心 ɬim33 "heart" and 跳 hiau33 "to jump" are in Stephen Li's dictionary; 卜卜 is a guess.
+
+@ Learn to Meow | If you don't say you love me, I'll just meow.
+g: you don't say you love me / I'll just meow
+y: 你唔講愛我/nei5 m4 gong2 oi3 ngo5/0 ; 我就喵喵喵。/ngo5 zau6 miu1 miu1 miu1/1
+m: 你不说爱我/nǐ bù shuō ài wǒ/0 ; 我就喵喵喵。/wǒ jiù miāo miāo miāo/1
+t: 你唔讲爱我/ni33 m22 gɔŋ55 ɔi33 ŋɔi33/0? ; 我就喵喵喵。/ŋɔi33 diu32 miau55 miau55 miau55/1?
+s: Si no dices que me quieres,/0 ; solo haré miau./1
+f: Si tu ne dis pas que tu m'aimes,/0 ; je ferai juste miaou./1
+d: Wenn du nicht sagst, dass du mich liebst,/0 ; mache ich nur miau./1
+n: Chinese needs no "if": "you don't say love me, I then meow". 就 jiù links the condition to the result.
+nt: 讲 gɔŋ55 and 就 diu32 are in Stephen Li's dictionary; 爱 ɔi33 and 喵 are not confirmed.
