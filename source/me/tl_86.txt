@@ -1,0 +1,8 @@
+= 1594 By the river there's a goat.
+tl: Sa tabi ng ilog/0 ; may kambing./1
+= 1595 By the goat there's an elephant.
+tl: Sa tabi ng kambing/0 ; may elepante./1
+= 1596 By the elephant there's a little monkey.
+tl: Sa tabi ng elepante/0 ; may maliit na unggoy./1
+= 1597 It looks just like you!
+tl: Kamukhang-kamukha/0 ; mo!/1

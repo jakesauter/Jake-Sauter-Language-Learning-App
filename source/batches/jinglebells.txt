@@ -1,0 +1,43 @@
+@ Cantonese Jingle Bells | By the river there's a goat.
+g: by the river / there's a goat
+y: 河邊/ho4 bin1/0 ; 有隻羊，/jau5 zek3 joeng4/1
+m: 河边/hé biān/0 ; 有只羊，/yǒu zhī yáng/1
+t: 河边/hɔ22 bein335/0? ; 有只羊，/yiu33 dziak33 yiaŋ22/1?
+s: Junto al río/0 ; hay una cabra./1
+f: Au bord de la rivière/0 ; il y a une chèvre./1
+d: Am Fluss/0 ; steht eine Ziege./1
+n: From a reel of Hong Kong kids singing the Cantonese words to "Jingle Bells", a playground teasing rhyme. 羊 joeng4 covers both goat and sheep. 隻 zek3 is the counting word for animals.
+nt: 河 hɔ22 "river", 边 bein335 "side", 有 yiu33 and 只 dziak33 are in Stephen Li's dictionary; 羊 yiaŋ22 is not confirmed.
+
+@ Cantonese Jingle Bells | By the goat there's an elephant.
+g: by the goat / there's an elephant
+y: 羊邊/joeng4 bin1/0 ; 有隻象，/jau5 zek3 zoeng6/1
+m: 羊旁边/yáng páng biān/0 ; 有只大象，/yǒu zhī dà xiàng/1
+t: 羊边/yiaŋ22 bein335/0? ; 有只象，/yiu33 dziak33 diaŋ32/1
+s: Junto a la cabra/0 ; hay un elefante./1
+f: À côté de la chèvre/0 ; il y a un éléphant./1
+d: Neben der Ziege/0 ; steht ein Elefant./1
+n: Cantonese says just 象 zoeng6 for "elephant"; Mandarin usually says 大象 dà xiàng, "big elephant". Each line starts with the last animal: a chain rhyme.
+nt: 象 diaŋ32 "elephant" is in Stephen Li's dictionary; 羊 yiaŋ22 is not confirmed.
+
+@ Cantonese Jingle Bells | By the elephant there's a little monkey.
+g: by the elephant / there's a little monkey
+y: 象邊/zoeng6 bin1/0 ; 有隻馬騮仔，/jau5 zek3 maa5 lau1 zai2/1
+m: 大象旁边/dà xiàng páng biān/0 ; 有只小猴子，/yǒu zhī xiǎo hóu zi/1
+t: 象边/diaŋ32 bein335/0 ; 有只马骝仔，/yiu33 dziak33 ma33 ləu55 dɔi55/1
+s: Junto al elefante/0 ; hay un monito./1
+f: À côté de l'éléphant/0 ; il y a un petit singe./1
+d: Neben dem Elefanten/0 ; sitzt ein kleiner Affe./1
+n: 馬騮 maa5 lau1 is the Cantonese word for "monkey" (Mandarin 猴子 hóu zi). Adding 仔 zai2 makes it little and cute, like "-ie" in English.
+nt: 马骝 ma33 ləu55 "monkey" and 仔 dɔi55 are in Stephen Li's dictionary.
+
+@ Cantonese Jingle Bells | It looks just like you!
+g: it looks just like / you
+y: 好似/hou2 ci5/0 ; 你咁樣！/nei5 gam3 joeng2/1
+m: 好像/hǎo xiàng/0 ; 你这样！/nǐ zhè yàng/1
+t: 好似/hɔu55 ti215/0 ; 你咁样！/ni33 gam33 yiaŋ215/1?
+s: ¡Se parece/0 ; a ti!/1
+f: Il te/1 ; ressemble !/0
+d: Er sieht aus/0 ; wie du!/1
+n: The punchline: you point at a friend on "你" and everyone laughs. 好似…咁樣 hou2 ci5 … gam3 joeng2 means "just like …".
+nt: 好似 hɔu55 ti215 "to look like" and 样 yiaŋ215 "look" are in Stephen Li's dictionary; 咁 gam33 is not confirmed.

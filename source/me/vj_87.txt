@@ -1,0 +1,12 @@
+= 1594 By the river there's a goat.
+vi: Bên sông/0 ; có một con dê./1
+ja: 川のそばに{kawa no soba ni}/0 ; ヤギがいる。{yagi ga iru}/1
+= 1595 By the goat there's an elephant.
+vi: Bên con dê/0 ; có một con voi./1
+ja: ヤギのそばに{yagi no soba ni}/0 ; ゾウがいる。{zou ga iru}/1
+= 1596 By the elephant there's a little monkey.
+vi: Bên con voi/0 ; có một chú khỉ con./1
+ja: ゾウのそばに{zou no soba ni}/0 ; 小ザルがいる。{kozaru ga iru}/1
+= 1597 It looks just like you!
+vi: Trông giống/0 ; bạn y hệt!/1
+ja: まるで{marude}/0 ; 君みたい！{kimi mitai}/1
