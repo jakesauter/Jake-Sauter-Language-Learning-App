@@ -1,0 +1,15 @@
+= 1608 Of course I know it!
+vi: Tất nhiên/0 ; là biết rồi!/1
+ja: もちろん{mochiron}/0 ; 知ってるよ！{shitteru yo}/1
+= 1609 Even if I have dinner alone, I'll get used to it.
+vi: Dù/0 ; ăn tối một mình,/1 ; em sẽ quen thôi./2
+ja: 一人で晩ご飯を食べても{hitori de bangohan o tabete mo}/0,1 ; 慣れるよ。{nareru yo}/2
+= 1610 I know how to enjoy being alone.
+vi: Em biết/0 ; tận hưởng/1 ; sự cô đơn./2
+ja: 一人の時間を{hitori no jikan o}/2 ; 楽しめるよ。{tanoshimeru yo}/0,1
+= 1611 Even if I can't sleep late at night…
+vi: Dù/0 ; đêm khuya/1 ; mất ngủ…/2
+ja: 夜遅く{yoru osoku}/1 ; 眠れなくても…{nemurenakute mo}/0,2
+= 1612 I found the one I love.
+vi: Em đã tìm thấy/0 ; người mình yêu./1
+ja: 心から愛する人を{kokoro kara aisuru hito o}/1 ; 見つけた。{mitsuketa}/0

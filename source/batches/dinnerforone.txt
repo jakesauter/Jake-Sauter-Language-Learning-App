@@ -1,0 +1,54 @@
+@ Dinner for One | Of course I know it!
+g: of course / I know it
+y: 梗係/gang2 hai6/0 ; 知啦！/zi1 laa1/1
+m: 当然/dāng rán/0 ; 知道啊！/zhī dào a/1
+t: 梗系/gaŋ55 hai32/0 ; 知啦！/di33 la55/1?
+s: ¡Claro que/0 ; la conozco!/1
+f: Bien sûr/0 ; que je la connais !/1
+d: Na klar/0 ; kenn ich das!/1
+n: From a reel of two friends on a Hong Kong street at night: one strikes a pose and the other instantly knows the song, 一人晚餐 "Dinner for One" by Joyce Cheng (鍾嘉欣). 梗係 gang2 hai6 is the everyday Cantonese "of course".
+nt: 梗系 gaŋ55 hai32 is in Stephen Li's dictionary; 知 di33 "know" is used on other cards but not confirmed.
+
+@ Dinner for One | Even if I have dinner alone, I'll get used to it.
+g: even if / dinner alone / I'll get used to it
+y: 就算/zau6 syun3/0 ; 一人晚餐，/jat1 jan4 maan5 caan1/1 ; 我會習慣。/ngo5 wui5 zaap6 gwaan3/2
+m: 就算/jiù suàn/0 ; 一个人吃晚餐，/yí ge rén chī wǎn cān/1 ; 我会习惯。/wǒ huì xí guàn/2
+t: 就算/diu32 ɬɔn33/0 ; 一人食夜，/yit55 ŋin22 sɛk32 yia32/1? ; 我会习惯。/ŋɔi33 vɔi21 dip32 gan33/2
+s: Aunque/0 ; cene solo,/1 ; me acostumbraré./2
+f: Même si/0 ; je dîne seul,/1 ; je m'y habituerai./2
+d: Auch wenn/0 ; ich allein zu Abend esse,/1 ; gewöhne ich mich daran./2
+n: The opening line of the chorus: 就算一人晚餐，一人望海，我會習慣 "even if I eat dinner alone and gaze at the sea alone, I'll get used to it". 晚餐 maan5 caan1 is the song word; at home Cantonese says 食晚飯 sik6 maan5 faan6.
+nt: 就算 diu32 ɬɔn33, 会 vɔi21 and 习惯 dip32 gan33 are in Stephen Li's dictionary; 食夜 for "eat dinner" is not confirmed.
+
+@ Dinner for One | I know how to enjoy being alone.
+g: I / know how to enjoy / being alone
+y: 我/ngo5/0 ; 懂欣賞/dung2 jan1 soeng2/1 ; 孤與單。/gu1 jyu5 daan1/2
+m: 我/wǒ/0 ; 懂得欣赏/dǒng de xīn shǎng/1 ; 孤单。/gū dān/2
+t: 我/ŋɔi33/0 ; 识欣赏/sɛk55 hin33 siaŋ55/1? ; 孤单。/gu33 an33/2?
+s: Sé/0 ; disfrutar/1 ; de estar solo./2
+f: Je sais/0 ; apprécier/1 ; d'être seul./2
+d: Ich weiß/0 ; das Alleinsein/2 ; zu genießen./1
+n: 孤單 gu1 daan1 means "lonely, alone"; the song splits it into 孤與單 "alone and single" to fit the melody. 欣賞 jan1 soeng2 is "to appreciate, enjoy".
+nt: 欣赏 and 孤单 are not in Stephen Li's dictionary; these readings are guesses.
+
+@ Dinner for One | Even if I can't sleep late at night…
+g: even if / late at night / I can't sleep
+y: 就算/zau6 syun3/0 ; 深宵/sam1 siu1/1 ; 失眠…/sat1 min4/2
+m: 就算/jiù suàn/0 ; 深夜/shēn yè/1 ; 失眠…/shī mián/2
+t: 就算/diu32 ɬɔn33/0 ; 半夜/bɔn33 yia215/1 ; 失眠…/sit55 min22/2?
+s: Aunque/0 ; no pueda dormir/2 ; por la noche…/1
+f: Même si/0 ; je ne dors pas/2 ; tard dans la nuit…/1
+d: Auch wenn/0 ; ich spät nachts/1 ; nicht schlafen kann…/2
+n: The song goes on 寂寞彌漫，有些冰冷 "loneliness spreads, it feels a little cold". 深宵 sam1 siu1 "deep night" is a lyrical word; everyday Cantonese says 半夜 bun3 je2.
+nt: 就算 diu32 ɬɔn33 and 半夜 bɔn33 yia215 "midnight" are in Stephen Li's dictionary; 失眠 is not.
+
+@ Dinner for One | I found the one I love.
+g: I found / the one I love
+y: 尋到/cam4 dou2/0 ; 心中所愛。/sam1 zung1 so2 oi3/1
+m: 找到/zhǎo dào/0 ; 心中所爱。/xīn zhōng suǒ ài/1
+t: 揾到/vun55 ɔu55/0? ; 心中所爱。/ɬim33 dzəŋ33 sɔ55 ɔi33/1?
+s: Encontré/0 ; a quien amo./1
+f: J'ai trouvé/0 ; celui que j'aime./1
+d: Ich habe gefunden,/0 ; wen ich liebe./1
+n: 心中所愛 "what my heart loves" is a set phrase for "the love of my life". The next line: 從未多心想再揀 "I never thought of choosing anyone else".
+nt: 揾 vun55 "to find" is in Stephen Li's dictionary; 心中所爱 is a guess.
