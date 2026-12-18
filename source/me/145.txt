@@ -1,0 +1,45 @@
+= 1585 How do you say "dog"?
+pt: Como se diz/0 ; "cachorro"?/1
+fa: «سگ» رو چی می‌گن؟{"sag" ro chi migan?}/0,1
+fw: «سگ» رو چی می‌گن؟ || "sag" ro chi migan?
+la: كيف نقول «كلب»؟{kayfa naqūl "kalb"?}/0,1
+eg: إزاي نقول «كلب»؟ || izzāy niʾūl "kalb"?
+ms: كيف منقول «كلب»؟ || kīf minʾūl "kalb"?
+he: איך אומרים «כלב»?{eikh omrim "kelev"?}/0,1
+tr: "Köpek"/1 ; nasıl denir?/0
+= 1586 How do you say "horse"?
+pt: Como se diz/0 ; "cavalo"?/1
+fa: «اسب» رو چی می‌گن؟{"asb" ro chi migan?}/0,1
+fw: «اسب» رو چی می‌گن؟ || "asb" ro chi migan?
+la: كيف نقول «حصان»؟{kayfa naqūl "ḥiṣān"?}/0,1
+eg: إزاي نقول «حصان»؟ || izzāy niʾūl "ḥuṣān"?
+ms: كيف منقول «حصان»؟ || kīf minʾūl "ḥṣān"?
+he: איך אומרים «סוס»?{eikh omrim "sus"?}/0,1
+tr: "At"/1 ; nasıl denir?/0
+= 1587 Come here!
+pt: Vem cá!/0
+fa: بیا اینجا!{biā injā!}/0
+fw: بیا اینجا! || biā injā!
+la: تعال إلى هنا!{taʿāla ilā hunā!}/0
+eg: تعالى هنا! || taʿāla hina!
+ms: تعا لهون! || taʿa la-hōn!
+he: בוא הנה!{bo hena!}/0
+tr: Buraya gel!/0
+= 1588 They sound the same!
+pt: Parecem/0 ; iguais!/1
+fa: عین هم به نظر میان!{eyn-e ham be nazar miān!}/0,1
+fw: عین هم به نظر میان! || eyn-e ham be nazar miān!
+la: تبدو متشابهة!{tabdū mutashābiha!}/0,1
+eg: شكلهم زي بعض! || šakluhum zayy baʿḍ!
+ms: صوتهن متل بعض! || ṣōthun mitl baʿḍ!
+he: זה נשמע אותו דבר!{ze nishma oto davar!}/0,1
+tr: Aynı/1 ; gibi geliyor!/0
+= 1589 It's so difficult!
+pt: É tão/0 ; difícil!/1
+fa: خیلی سخته!{kheyli sakhte!}/0,1
+fw: خیلی سخته! || kheyli sakhte!
+la: إنه صعب جداً!{innahu ṣaʿb jiddan!}/0,1
+eg: صعب أوي! || ṣaʿb awi!
+ms: كتير صعب! || ktīr ṣaʿb!
+he: זה כל כך קשה!{ze kol kakh kashe!}/0,1
+tr: Çok/0 ; zor!/1

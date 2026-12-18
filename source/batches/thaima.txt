@@ -1,0 +1,54 @@
+@ Dog, Horse, Come | How do you say "dog"?
+g: how do you say / "dog"
+y: 「狗」/gau2/1 ; 點講？/dim2 gong2/0
+m: "狗"/gǒu/1 ; 怎么说？/zěn me shuō/0
+t: 狗/gəu55/1 ; 点讲？/iam55 gɔŋ55/0
+s: ¿Cómo se dice/0 ; "perro"?/1
+f: Comment on dit/0 ; « chien » ?/1
+d: Wie sagt man/0 ; „Hund"?/1
+n: From a reel of a first Thai lesson with a silver artisan in Thailand. Thai "dog" is หมา mǎa, said with a rising tone, like a question.
+nt: 狗 gəu55 "dog" and 讲 gɔŋ55 "to say" are in Stephen Li's dictionary.
+
+@ Dog, Horse, Come | How do you say "horse"?
+g: how do you say / "horse"
+y: 「馬」/maa5/1 ; 點講？/dim2 gong2/0
+m: "马"/mǎ/1 ; 怎么说？/zěn me shuō/0
+t: 马/ma21/1 ; 点讲？/iam55 gɔŋ55/0
+s: ¿Cómo se dice/0 ; "caballo"?/1
+f: Comment on dit/0 ; « cheval » ?/1
+d: Wie sagt man/0 ; „Pferd"?/1
+n: Thai "horse" is ม้า máa, with a high tone. Chinese has the same trap: Mandarin 妈 mā "mom" and 马 mǎ "horse" differ only by tone.
+nt: 马 ma21 "horse" is in Stephen Li's dictionary; Taishanese 妈 ma55 "mom" is the same syllable on a different tone.
+
+@ Dog, Horse, Come | Come here!
+g: come here!
+y: 過嚟！/gwo3 lai4/0
+m: 过来！/guò lái/0
+t: 过来！/gɔ33 lɔi22/0
+s: ¡Ven acá!/0
+f: Viens ici !/0
+d: Komm her!/0
+n: Thai "come" is มา maa, with a flat mid tone. So หมา mǎa, ม้า máa and มา maa (dog, horse, come) are one syllable on three tones.
+nt: 来 lɔi22 "to come" is in Stephen Li's dictionary, and 过来 gɔ33 lɔi22 is used on other cards.
+
+@ Dog, Horse, Come | They sound the same!
+g: they sound / the same!
+y: 聽落/teng1 lok6/0 ; 一樣㗎！/jat1 joeng6 gaa3/1
+m: 听起来/tīng qǐ lái/0 ; 一样！/yí yàng/1
+t: 听落/hɛŋ33 lɔk32/0? ; 一样！/yit55 yaŋ32/1
+s: ¡Suenan/0 ; igual!/1
+f: Ça sonne/0 ; pareil !/1
+d: Das klingt/0 ; gleich!/1
+n: In the reel the teacher laughs "same same", the Thai-English phrase for "the same". To a beginner the three words do sound alike; to a Thai ear they are as different as "dog" and "horse".
+nt: 一样 yit55 yaŋ32 "same" is in Stephen Li's dictionary; 听落 for "sounds" is not confirmed.
+
+@ Dog, Horse, Come | It's so difficult!
+g: it's so / difficult!
+y: 好/hou2/0 ; 難呀！/naan4 aa3/1
+m: 好/hǎo/0 ; 难啊！/nán a/1
+t: 好/hɔu55/0 ; 难啊！/nan22 a33/1
+s: ¡Es tan/0 ; difícil!/1
+f: C'est tellement/0 ; difficile !/1
+d: Das ist so/0 ; schwer!/1
+n: Thai has five tones; Mandarin has four, Cantonese six and Taishanese about seven. Thai "difficult" is ยาก yâak.
+nt: 好 hɔu55 "very", 难 nan22 "difficult" and 啊 a33 are in Stephen Li's dictionary.
