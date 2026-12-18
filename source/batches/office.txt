@@ -1,0 +1,65 @@
+@ Chinese Office Replies | Okay, sure.
+g: okay, sure
+y: 好嘅。/hou2 ge3/0
+m: 好的。/hǎo de/0
+t: 好啊。/hɔu55 a33/0
+s: Vale, claro./0
+f: D'accord, bien sûr./0
+d: Okay, klar./0
+n: From a "POV: you work in a Chinese office" reel: six replies you send your boss all day. A bare 好 hǎo can sound curt; 好的 hǎo de is softer and polite.
+nt: 好 hɔu55 and 啊 a33 are in Stephen Li's dictionary.
+
+@ Chinese Office Replies | Got it.
+g: got it
+y: 收到。/sau1 dou3/0
+m: 收到。/shōu dào/0
+t: 收到。/siu33 ɔu33/0?
+s: Recibido./0
+f: Bien reçu./0
+d: Angekommen./0
+n: Literally "received", like "copy that". It is the standard reply in work chats when the boss sends a task.
+nt: 收到 siu33 ɔu33 is not confirmed in Stephen Li's dictionary.
+
+@ Chinese Office Replies | That's right.
+g: that's right
+y: 啱嘅。/ngaam1 ge3/0
+m: 对的。/duì de/0
+t: 啱啊。/ŋam55 a33/0
+s: Así es./0
+f: C'est ça./0
+d: Genau./0
+n: Mandarin says 对 duì "correct"; Cantonese and Taishanese say 啱 ngaam1 / ŋam55. Adding 的 de or 嘅 ge3 makes it sound friendlier.
+nt: 啱 ŋam55 "correct" is in Stephen Li's dictionary.
+
+@ Chinese Office Replies | Understood.
+g: understood
+y: 明白。/ming4 baak6/0
+m: 明白。/míng bai/0
+t: 明白。/mein22 bak32/0
+s: Entendido./0
+f: Compris./0
+d: Verstanden./0
+n: 明白 means "clear, understood", literally "bright white". Often doubled for emphasis: 明白明白！
+nt: 明白 mein22 bak32 is in Stephen Li's dictionary.
+
+@ Chinese Office Replies | Right away.
+g: right away
+y: 即刻。/zik1 hak1/0
+m: 马上。/mǎ shàng/0
+t: 即刻。/dɛt55 hak55/0
+s: Enseguida./0
+f: Tout de suite./0
+d: Sofort./0
+n: 马上 mǎ shàng is literally "on horseback", as fast as a horse. Office joke: 马上 often means "sometime later". Cantonese says 即刻 zik1 hak1, "this very moment".
+nt: 即刻 dɛt55 hak55 and 马上 ma21 siaŋ32 "immediately" are both in Stephen Li's dictionary.
+
+@ Chinese Office Replies | No problem!
+g: no / problem
+y: 冇/mou5/0 ; 問題！/man6 tai4/1
+m: 没/méi/0 ; 问题！/wèn tí/1
+t: 冇/mɔu33/0 ; 问题！/mun32 hai22/1
+s: ¡Sin/0 ; problema!/1
+f: Pas de/0 ; problème !/1
+d: Kein/0 ; Problem!/1
+n: The all-purpose yes to the boss. Cantonese 冇 mou5 and Taishanese 冇 mɔu33 mean "don't have".
+nt: 冇 mɔu33 and 问题 mun32 hai22 are in Stephen Li's dictionary.

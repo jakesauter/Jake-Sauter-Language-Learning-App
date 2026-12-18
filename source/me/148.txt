@@ -1,0 +1,54 @@
+= 1598 Okay, sure.
+pt: Tá bom, claro./0
+fa: باشه، حتماً.{bāshe, hatman.}/0
+fw: باشه، حتماً. || bāshe, hatman.
+la: حسناً، بالتأكيد.{ḥasanan, bit-taʾkīd.}/0
+eg: ماشي، أكيد. || māši, akīd.
+ms: ماشي، أكيد. || māši, akīd.
+he: בסדר, בטח.{beseder, betakh.}/0
+tr: Tamam, tabii./0
+= 1599 Got it.
+pt: Recebido./0
+fa: گرفتم.{gereftam.}/0
+fw: گرفتم. || gereftam.
+la: وصلني.{waṣalanī.}/0
+eg: وصلني. || wiṣilni.
+ms: وصلني. || wiṣilni.
+he: קיבלתי.{kibalti.}/0
+tr: Anlaşıldı./0
+= 1600 That's right.
+pt: Isso mesmo./0
+fa: درسته.{doroste.}/0
+fw: درسته. || doroste.
+la: هذا صحيح.{hādhā ṣaḥīḥ.}/0
+eg: مظبوط. || maẓbūṭ.
+ms: مزبوط. || mazbūṭ.
+he: נכון.{nakhon.}/0
+tr: Doğru./0
+= 1601 Understood.
+pt: Entendido./0
+fa: متوجه شدم.{motevajjeh shodam.}/0
+fw: متوجه شدم. || motevajjeh shodam.
+la: مفهوم.{mafhūm.}/0
+eg: فاهم. || fāhim.
+ms: فهمت. || fhimt.
+he: הבנתי.{hevanti.}/0
+tr: Anladım./0
+= 1602 Right away.
+pt: Agora mesmo./0
+fa: همین الان.{hamin alān.}/0
+fw: همین الان. || hamin alān.
+la: فوراً.{fawran.}/0
+eg: حالاً. || ḥālan.
+ms: هلق. || halla'.
+he: מיד.{miyad.}/0
+tr: Hemen./0
+= 1603 No problem!
+pt: Sem/0 ; problema!/1
+fa: مشکلی نیست!{moshkeli nist!}/0,1
+fw: مشکلی نیست! || moshkeli nist!
+la: لا مشكلة!{lā mushkila!}/0,1
+eg: مفيش مشكلة! || mafīš muškila!
+ms: ما في مشكلة! || mā fī muškle!
+he: אין בעיה!{ein be'aya!}/0,1
+tr: Sorun/1 ; yok!/0
