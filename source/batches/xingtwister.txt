@@ -1,0 +1,98 @@
+@ The Xíng Tongue Twister | If you're capable, you succeed at any job you take on.
+g: a person / if / is capable, / does / one line of work / succeeds at / that line
+y: 人/jan4/0 ; 要係/jiu3 hai6/1 ; 行，/hang4/2 ; 做/zou6/3 ; 一行/jat1 hong4/4 ; 行/hang4/5 ; 一行。/jat1 hong4/6
+m: 人/rén/0 ; 要是/yào shi/1 ; 行，/xíng/2 ; 干/gàn/3 ; 一行/yì háng/4 ; 行/xíng/5 ; 一行。/yì háng/6
+t: 人/ŋin22/0 ; 要系/yiau33 hai32/1? ; 行，/haŋ22/2? ; 做/du33/3 ; 一行/yit55 hɔŋ22/4 ; 行/haŋ22/5? ; 一行。/yit55 hɔŋ22/6
+s: Si alguien/0,1 ; es capaz,/2 ; triunfa/5 ; en cualquier oficio/4,6 ; que haga./3
+f: Si on/0,1 ; est capable,/2 ; on réussit/5 ; dans tout métier/4,6 ; qu'on fait./3
+d: Wer/0,1 ; etwas kann,/2 ; schafft/5 ; jeden Beruf,/4,6 ; den er macht./3
+n: A famous tongue twister built on one character with two readings: 行 xíng "OK, capable, works" and 行 háng "a line of work, a trade". The on-screen pinyin shows which is which. 干 gàn "to do (work)" is everyday Mandarin; Cantonese says 做.
+nt: 行 hɔŋ22 "trade", 做 du33 and 人 are in Stephen Li's dictionary. 行 haŋ22 is his reading for "walk"; using it for "capable" is a guess.
+
+@ The Xíng Tongue Twister | Good at one line, good at every line.
+g: one line / good, / every line / good
+y: 一行/jat1 hong4/0 ; 行，/hang4/1 ; 行行/hong4 hong4/2 ; 行。/hang4/3
+m: 一行/yì háng/0 ; 行，/xíng/1 ; 行行/háng háng/2 ; 行。/xíng/3
+t: 一行/yit55 hɔŋ22/0 ; 行，/haŋ22/1? ; 行行/hɔŋ22 hɔŋ22/2 ; 行。/haŋ22/3?
+s: Bueno en un oficio,/0,1 ; bueno en todos./2,3
+f: Bon dans un métier,/0,1 ; bon dans tous./2,3
+d: Gut in einem Beruf,/0,1 ; gut in allen./2,3
+n: 行行 háng háng doubles "line of work" to mean "every line": doubling a measure-like word means "each, every", like 天天 "every day".
+nt: 行 hɔŋ22 "trade" is in Stephen Li's dictionary; 行 haŋ22 "capable" is a guess.
+
+@ The Xíng Tongue Twister | Good at every line, any job works for you.
+g: every line / good, / do / which line / all / good
+y: 行行/hong4 hong4/0 ; 行，/hang4/1 ; 做/zou6/2 ; 邊行/bin1 hong4/3 ; 都/dou1/4 ; 行。/hang4/5
+m: 行行/háng háng/0 ; 行，/xíng/1 ; 干/gàn/2 ; 哪行/nǎ háng/3 ; 都/dōu/4 ; 行。/xíng/5
+t: 行行/hɔŋ22 hɔŋ22/0 ; 行，/haŋ22/1? ; 做/du33/2 ; 哪行/nai215 hɔŋ22/3 ; 都/du55/4 ; 行。/haŋ22/5?
+s: Bueno en todos,/0,1 ; cualquier trabajo/2,3 ; te/4 ; sale bien./5
+f: Bon dans tous,/0,1 ; n'importe quel travail/2,3 ; te/4 ; réussit./5
+d: Gut in allen,/0,1 ; jeder Job/2,3 ; klappt/5 ; immer./4
+n: 哪行都行 "whichever line, all OK": question word + 都 means "any ... at all". Cantonese swaps 哪 for 邊 bin1.
+nt: 哪 nai215, 都 du55 and 做 du33 are in Stephen Li's dictionary.
+
+@ The Xíng Tongue Twister | If you're not capable, you fail at every job you try.
+g: a person / if / isn't capable, / does / one line / fails at / that line
+y: 人/jan4/0 ; 要係/jiu3 hai6/1 ; 唔行，/m4 hang4/2 ; 做/zou6/3 ; 一行/jat1 hong4/4 ; 唔行/m4 hang4/5 ; 一行。/jat1 hong4/6
+m: 人/rén/0 ; 要是/yào shi/1 ; 不行，/bù xíng/2 ; 干/gàn/3 ; 一行/yì háng/4 ; 不行/bù xíng/5 ; 一行。/yì háng/6
+t: 人/ŋin22/0 ; 要系/yiau33 hai32/1? ; 唔行，/m22 haŋ22/2? ; 做/du33/3 ; 一行/yit55 hɔŋ22/4 ; 唔行/m22 haŋ22/5? ; 一行。/yit55 hɔŋ22/6
+s: Si alguien/0,1 ; no es capaz,/2 ; fracasa/5 ; en cada oficio/4,6 ; que hace./3
+f: Si on/0,1 ; n'est pas capable,/2 ; on échoue/5 ; dans chaque métier/4,6 ; qu'on fait./3
+d: Wer/0,1 ; nichts kann,/2 ; scheitert/5 ; in jedem Beruf,/4,6 ; den er macht./3
+n: 不行 bù xíng "no good, won't work" is one of the most useful phrases in Mandarin: 這樣不行 "this won't do". Cantonese says 唔得 m4 dak1 in daily speech; 唔行 keeps the twister.
+nt: 唔 m22 is the Taishanese "not"; 唔行 for "not capable" is a guess.
+
+@ The Xíng Tongue Twister | Fail at one line, fail at every line.
+g: one line / no good, / every line / no good
+y: 一行/jat1 hong4/0 ; 唔行，/m4 hang4/1 ; 行行/hong4 hong4/2 ; 唔行。/m4 hang4/3
+m: 一行/yì háng/0 ; 不行，/bù xíng/1 ; 行行/háng háng/2 ; 不行。/bù xíng/3
+t: 一行/yit55 hɔŋ22/0 ; 唔行，/m22 haŋ22/1? ; 行行/hɔŋ22 hɔŋ22/2 ; 唔行。/m22 haŋ22/3?
+s: Malo en un oficio,/0,1 ; malo en todos./2,3
+f: Nul dans un métier,/0,1 ; nul dans tous./2,3
+d: Schlecht in einem Beruf,/0,1 ; schlecht in allen./2,3
+n: Same pattern as "good at one, good at all", flipped with 不 bù "not".
+nt: 行 hɔŋ22 "trade" is in Stephen Li's dictionary; 唔行 is a guess.
+
+@ The Xíng Tongue Twister | Bad at every line, no job will work out.
+g: every line / no good, / do / which line / all / no good
+y: 行行/hong4 hong4/0 ; 唔行，/m4 hang4/1 ; 做/zou6/2 ; 邊行/bin1 hong4/3 ; 都/dou1/4 ; 唔行。/m4 hang4/5
+m: 行行/háng háng/0 ; 不行，/bù xíng/1 ; 干/gàn/2 ; 哪行/nǎ háng/3 ; 都/dōu/4 ; 不行。/bù xíng/5
+t: 行行/hɔŋ22 hɔŋ22/0 ; 唔行，/m22 haŋ22/1? ; 做/du33/2 ; 哪行/nai215 hɔŋ22/3 ; 都/du55/4 ; 唔行。/m22 haŋ22/5?
+s: Malo en todos,/0,1 ; ningún trabajo/2,3 ; te/4 ; sale bien./5
+f: Nul dans tous,/0,1 ; aucun travail/2,3 ; ne/4 ; marche./5
+d: Schlecht in allen,/0,1 ; kein Job/2,3 ; klappt/5 ; je./4
+n: 哪行都不行 "whichever line, none works": 都 + negative means "none at all".
+nt: 哪 nai215 and 都 du55 are in Stephen Li's dictionary.
+
+@ The Xíng Tongue Twister | To be good at every line, first get good at one.
+g: want to / every line / be good, / first / one line / be good
+y: 想要/soeng2 jiu3/0 ; 行行/hong4 hong4/1 ; 行，/hang4/2 ; 首先/sau2 sin1/3 ; 一行/jat1 hong4/4 ; 行。/hang4/5
+m: 想要/xiǎng yào/0 ; 行行/háng háng/1 ; 行，/xíng/2 ; 首先/shǒu xiān/3 ; 一行/yì háng/4 ; 行。/xíng/5
+t: 想要/ɬiaŋ55 yiau33/0 ; 行行/hɔŋ22 hɔŋ22/1 ; 行，/haŋ22/2? ; 首先/siu55 ɬein33/3 ; 一行/yit55 hɔŋ22/4 ; 行。/haŋ22/5?
+s: Para ser bueno/0,2 ; en todo,/1 ; primero/3 ; sé bueno/5 ; en una cosa./4
+f: Pour être bon/0,2 ; partout,/1 ; d'abord/3 ; sois bon/5 ; dans un domaine./4
+d: Um in allem/1 ; gut zu sein,/0,2 ; sei zuerst/3 ; in einem/4 ; gut./5
+n: 首先 shǒu xiān "first of all" starts a list of steps: 首先…然後… "first ... then ...".
+nt: 首先 siu55 ɬein33 is in Stephen Li's dictionary (he also gives 先家 ɬein33 ga215).
+
+@ The Xíng Tongue Twister | Become an insider in your field, an expert in every field.
+g: become / the industry / inside / 's / expert, / every line / become / expert
+y: 成為/sing4 wai4/0 ; 行業/hong4 jip6/1 ; 內/noi6/2 ; 嘅/ge3/3 ; 內行，/noi6 hong4/4 ; 行行/hong4 hong4/5 ; 成/sing4/6 ; 內行。/noi6 hong4/7
+m: 成为/chéng wéi/0 ; 行业/háng yè/1 ; 内/nèi/2 ; 的/de/3 ; 内行，/nèi háng/4 ; 行行/háng háng/5 ; 成/chéng/6 ; 内行。/nèi háng/7
+t: 成为/sein22 vui22/0? ; 行业/hɔŋ22 ŋiap32/1? ; 内/nui32/2? ; 个/gɔi33/3 ; 内行，/nui32 hɔŋ22/4? ; 行行/hɔŋ22 hɔŋ22/5 ; 成/sein22/6 ; 内行。/nui32 hɔŋ22/7?
+s: Conviértete en/0 ; experto/4 ; dentro/2 ; de tu sector;/1,3 ; en cada oficio,/5 ; hazte/6 ; experto./7
+f: Deviens/0 ; un expert/4 ; de l'intérieur/2 ; de ton secteur ;/1,3 ; dans chaque métier,/5 ; deviens/6 ; expert./7
+d: Werde/0 ; ein Insider/4 ; in/2 ; deiner Branche;/1,3 ; in jedem Beruf/5 ; werde/6 ; zum Profi./7
+n: 内行 nèi háng "inside the trade" means an expert; its opposite 外行 wài háng "outside the trade" means an amateur. 行业 háng yè is "industry".
+nt: 成 sein22 and 行 hɔŋ22 are in Stephen Li's dictionary; 为, 业 and 内 are guesses. Taishanese uses 个 gɔi33 where Cantonese says 嘅.
+
+@ The Xíng Tongue Twister | Good at every line. So, does what I'm saying work for you?
+g: every line / good. / you say, / what I say / OK or not?
+y: 行行/hong4 hong4/0 ; 行。/hang4/1 ; 你話/nei5 waa6/2 ; 我講嘅/ngo5 gong2 ge3/3 ; 行唔行？/hang4 m4 hang4/4
+m: 行行/háng háng/0 ; 行。/xíng/1 ; 你说/nǐ shuō/2 ; 我说的/wǒ shuō de/3 ; 行不行？/xíng bu xíng/4
+t: 行行/hɔŋ22 hɔŋ22/0 ; 行。/haŋ22/1? ; 你话/ni33 va32/2 ; 我讲个/ŋɔi33 gɔŋ55 gɔi33/3 ; 行唔行？/haŋ22 m22 haŋ22/4?
+s: Bueno en todo./0,1 ; Dime,/2 ; ¿lo que digo/3 ; funciona o no?/4
+f: Bon partout./0,1 ; Dis-moi,/2 ; ce que je dis,/3 ; ça marche ou pas ?/4
+d: Gut in allem./0,1 ; Sag mal,/2 ; was ich sage,/3 ; passt das oder nicht?/4
+n: 行不行 xíng bu xíng "OK or not?" is the everyday way to ask if something works: 明天行不行？"Does tomorrow work?" 你說 nǐ shuō "you say" here means "tell me".
+nt: 话 va32, 讲 gɔŋ55, 你 and 我 are in Stephen Li's dictionary; 行唔行 is a guess.

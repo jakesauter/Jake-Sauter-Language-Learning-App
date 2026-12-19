@@ -1,0 +1,27 @@
+= 1661 If you're capable, you succeed at any job you take on.
+vi: Người/0 ; mà giỏi,/1,2 ; làm/3 ; nghề nào/4,6 ; thành nghề đó./5
+ja: 人は{hito wa}/0 ; できる{dekiru}/2 ; なら{nara}/1 ; どの仕事を{dono shigoto o}/4,6 ; やっても{yatte mo}/3 ; うまくいく。{umaku iku}/5
+= 1662 Good at one line, good at every line.
+vi: Giỏi một nghề,/0,1 ; giỏi mọi nghề./2,3
+ja: 一つの道で{hitotsu no michi de}/0 ; できれば、{dekireba}/1 ; どの道でも{dono michi demo}/2 ; できる。{dekiru}/3
+= 1663 Good at every line, any job works for you.
+vi: Giỏi mọi nghề,/0,1 ; làm/2 ; nghề nào/3 ; cũng/4 ; được./5
+ja: どの道でも{dono michi demo}/0 ; できれば、{dekireba}/1 ; 何を{nani o}/3 ; やっても{yatte mo}/2,4 ; うまくいく。{umaku iku}/5
+= 1664 If you're not capable, you fail at every job you try.
+vi: Người/0 ; mà dở,/1,2 ; làm/3 ; nghề nào/4,6 ; hỏng nghề đó./5
+ja: 人は{hito wa}/0 ; できない{dekinai}/2 ; なら{nara}/1 ; どの仕事を{dono shigoto o}/4,6 ; やっても{yatte mo}/3 ; うまくいかない。{umaku ikanai}/5
+= 1665 Fail at one line, fail at every line.
+vi: Dở một nghề,/0,1 ; dở mọi nghề./2,3
+ja: 一つの道で{hitotsu no michi de}/0 ; ダメなら、{dame nara}/1 ; どの道でも{dono michi demo}/2 ; ダメ。{dame}/3
+= 1666 Bad at every line, no job will work out.
+vi: Dở mọi nghề,/0,1 ; làm/2 ; nghề nào/3 ; cũng/4 ; hỏng./5
+ja: どの道でも{dono michi demo}/0 ; ダメなら、{dame nara}/1 ; 何を{nani o}/3 ; やっても{yatte mo}/2,4 ; うまくいかない。{umaku ikanai}/5
+= 1667 To be good at every line, first get good at one.
+vi: Muốn/0 ; giỏi/2 ; mọi nghề,/1 ; trước tiên/3 ; phải giỏi/5 ; một nghề./4
+ja: どの道でも{dono michi demo}/1 ; できるようになりたいなら、{dekiru yō ni naritai nara}/0,2 ; まず{mazu}/3 ; 一つの道で{hitotsu no michi de}/4 ; できるようになろう。{dekiru yō ni narō}/5
+= 1668 Become an insider in your field, an expert in every field.
+vi: Hãy trở thành/0 ; người trong nghề/4 ; trong/2 ; ngành của mình,/1,3 ; nghề nào/5 ; cũng thành/6 ; chuyên gia./7
+ja: 業界の{gyōkai no}/1,3 ; 中の{naka no}/2 ; 玄人に{kurōto ni}/4 ; なり、{nari}/0 ; どの道でも{dono michi demo}/5 ; 玄人に{kurōto ni}/7 ; なろう。{narō}/6
+= 1669 Good at every line. So, does what I'm saying work for you?
+vi: Giỏi mọi nghề./0,1 ; Bạn nói xem,/2 ; tôi nói vậy/3 ; được không?/4
+ja: どの道でもできる。{dono michi demo dekiru}/0,1 ; ねえ、{nē}/2 ; 僕の言ってること、{boku no itteru koto}/3 ; どう？{dō}/4

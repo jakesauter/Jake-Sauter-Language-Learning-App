@@ -1,0 +1,81 @@
+= 1661 If you're capable, you succeed at any job you take on.
+pt: Quem/0,1 ; é capaz,/2 ; se dá bem/5 ; em qualquer ofício/4,6 ; que faz./3
+fa: آدم اگه کاربلد باشه، هر کاری بکنه از پسش برمیاد.{ādam age kārbalad bāshe, har kāri bokone az pasash barmiyād.}/0,1,2,3,4,5,6
+fw: آدم اگه کاربلد باشه، هر کاری بکنه از پسش برمیاد. || ādam age kārbalad bāshe, har kāri bokone az pasash barmiyād.
+la: إذا كان المرء قادرًا، نجح في أي مهنة يعملها.{idhā kāna l-marʾu qādiran, najaḥa fī ayy mihna yaʿmaluhā.}/0,1,2,3,4,5,6
+eg: لو الواحد شاطر، ينجح في أي شغلانة يشتغلها. || law il-wāḥid šāṭir, yingaḥ fi ayy šuɣlāna yištaɣalha.
+ms: إذا الواحد شاطر، بينجح بأي شغلة بيشتغلها. || iza l-wāḥed šāṭer, byenjaḥ b-ayy šaɣle byeštaɣella.
+he: מי שמוכשר מצליח בכל מקצוע שהוא עושה.{mi she-mukhshar matsliakh be-khol miktsoa she-hu ose.}/0,1,2,3,4,5,6
+tr: İnsan/0 ; becerikliyse/1,2 ; yaptığı/3 ; her işte/4,6 ; başarılı olur./5
+= 1662 Good at one line, good at every line.
+pt: Bom num ofício,/0,1 ; bom em todos./2,3
+fa: یه کار رو بلد باشی، همه کار رو بلدی.{ye kār ro balad bāshi, hame kār ro baladi.}/0,1,2,3
+fw: یه کار رو بلد باشی، همه کار رو بلدی. || ye kār ro balad bāshi, hame kār ro baladi.
+la: إن أتقنت مهنة، أتقنت كل المهن.{in atqanta mihna, atqanta kull al-mihan.}/0,1,2,3
+eg: لو شاطر في شغلانة، تبقى شاطر في كله. || law šāṭir fi šuɣlāna, tib'a šāṭir fi kullu.
+ms: إذا شاطر بشغلة، بتصير شاطر بكلشي. || iza šāṭer b-šaɣle, btṣīr šāṭer b-kəll šī.
+he: טוב במקצוע אחד, טוב בכולם.{tov be-miktsoa ekhad, tov be-khulam.}/0,1,2,3
+tr: Bir işte iyiysen,/0,1 ; her işte iyisin./2,3
+= 1663 Good at every line, any job works for you.
+pt: Bom em todos,/0,1 ; qualquer trabalho/2,3 ; sempre/4 ; dá certo./5
+fa: همه کار رو بلد باشی، هر کاری بکنی جواب میده.{hame kār ro balad bāshi, har kāri bokoni javāb mide.}/0,1,2,3,4,5
+fw: همه کار رو بلد باشی، هر کاری بکنی جواب میده. || hame kār ro balad bāshi, har kāri bokoni javāb mide.
+la: إن أتقنت كل المهن، نجحت في أي عمل.{in atqanta kull al-mihan, najaḥta fī ayy ʿamal.}/0,1,2,3,4,5
+eg: لو شاطر في كله، أي شغلانة تمشي معاك. || law šāṭir fi kullu, ayy šuɣlāna timši maʿāk.
+ms: إذا شاطر بكلشي، أي شغلة بتمشي معك. || iza šāṭer b-kəll šī, ayy šaɣle btəmši maʿak.
+he: טוב בכולם, כל עבודה תצליח לך.{tov be-khulam, kol avoda tatsliakh lekha.}/0,1,2,3,4,5
+tr: Her işte iyiysen,/0,1 ; hangi işi/2,3 ; yapsan/4 ; olur./5
+= 1664 If you're not capable, you fail at every job you try.
+pt: Quem/0,1 ; não é capaz,/2 ; fracassa/5 ; em cada ofício/4,6 ; que faz./3
+fa: آدم اگه کاربلد نباشه، هر کاری بکنه خراب می‌کنه.{ādam age kārbalad nabāshe, har kāri bokone kharāb mikone.}/0,1,2,3,4,5,6
+fw: آدم اگه کاربلد نباشه، هر کاری بکنه خراب می‌کنه. || ādam age kārbalad nabāshe, har kāri bokone kharāb mikone.
+la: إذا لم يكن المرء قادرًا، فشل في كل مهنة يعملها.{idhā lam yakun il-marʾu qādiran, fashila fī kull mihna yaʿmaluhā.}/0,1,2,3,4,5,6
+eg: لو الواحد مش شاطر، يفشل في كل شغلانة يشتغلها. || law il-wāḥid miš šāṭir, yifšal fi kull šuɣlāna yištaɣalha.
+ms: إذا الواحد مش شاطر، بيفشل بكل شغلة بيشتغلها. || iza l-wāḥed miš šāṭer, byefšal b-kəll šaɣle byeštaɣella.
+he: מי שלא מוכשר נכשל בכל מקצוע שהוא עושה.{mi she-lo mukhshar nikhshal be-khol miktsoa she-hu ose.}/0,1,2,3,4,5,6
+tr: İnsan/0 ; beceriksizse/1,2 ; yaptığı/3 ; her işte/4,6 ; başarısız olur./5
+= 1665 Fail at one line, fail at every line.
+pt: Ruim num ofício,/0,1 ; ruim em todos./2,3
+fa: یه کار رو بلد نباشی، هیچ کاری رو بلد نیستی.{ye kār ro balad nabāshi, hich kāri ro balad nisti.}/0,1,2,3
+fw: یه کار رو بلد نباشی، هیچ کاری رو بلد نیستی. || ye kār ro balad nabāshi, hich kāri ro balad nisti.
+la: إن فشلت في مهنة، فشلت في كل المهن.{in fashilta fī mihna, fashilta fī kull al-mihan.}/0,1,2,3
+eg: لو فاشل في شغلانة، تبقى فاشل في كله. || law fāšil fi šuɣlāna, tib'a fāšil fi kullu.
+ms: إذا فاشل بشغلة، بتصير فاشل بكلشي. || iza fāšel b-šaɣle, btṣīr fāšel b-kəll šī.
+he: רע במקצוע אחד, רע בכולם.{ra be-miktsoa ekhad, ra be-khulam.}/0,1,2,3
+tr: Bir işte kötüysen,/0,1 ; her işte kötüsün./2,3
+= 1666 Bad at every line, no job will work out.
+pt: Ruim em todos,/0,1 ; nenhum trabalho/2,3 ; nunca/4 ; dá certo./5
+fa: همه کار رو بلد نباشی، هیچ کاری جواب نمیده.{hame kār ro balad nabāshi, hich kāri javāb nemide.}/0,1,2,3,4,5
+fw: همه کار رو بلد نباشی، هیچ کاری جواب نمیده. || hame kār ro balad nabāshi, hich kāri javāb nemide.
+la: إن فشلت في كل المهن، لن ينجح معك أي عمل.{in fashilta fī kull al-mihan, lan yanjaḥa maʿaka ayy ʿamal.}/0,1,2,3,4,5
+eg: لو فاشل في كله، ولا شغلانة هتمشي معاك. || law fāšil fi kullu, wala šuɣlāna hatimši maʿāk.
+ms: إذا فاشل بكلشي، ولا شغلة رح تمشي معك. || iza fāšel b-kəll šī, wala šaɣle raḥ təmši maʿak.
+he: רע בכולם, שום עבודה לא תצליח.{ra be-khulam, shum avoda lo tatsliakh.}/0,1,2,3,4,5
+tr: Her işte kötüysen,/0,1 ; hangi işi/2,3 ; yapsan/4 ; olmaz./5
+= 1667 To be good at every line, first get good at one.
+pt: Para ser bom/0,2 ; em tudo,/1 ; primeiro/3 ; seja bom/5 ; em uma coisa./4
+fa: اگه می‌خوای همه کار رو بلد باشی، اول یه کار رو یاد بگیر.{age mikhāy hame kār ro balad bāshi, avval ye kār ro yād begir.}/0,1,2,3,4,5
+fw: اگه می‌خوای همه کار رو بلد باشی، اول یه کار رو یاد بگیر. || age mikhāy hame kār ro balad bāshi, avval ye kār ro yād begir.
+la: إن أردت أن تتقن كل المهن، فأتقن مهنة واحدة أولًا.{in aradta an tutqina kull al-mihan, fa-atqin mihna wāḥida awwalan.}/0,1,2,3,4,5
+eg: لو عايز تبقى شاطر في كله، اتقن حاجة واحدة الأول. || law ʿāyiz tib'a šāṭir fi kullu, it'in ḥāga waḥda il-awwil.
+ms: إذا بدك تصير شاطر بكلشي، أول شي اتقن شغلة وحدة. || iza baddak tṣīr šāṭer b-kəll šī, awwal šī it'en šaɣle waḥde.
+he: כדי להיות טוב בהכול, קודם תהיה טוב בדבר אחד.{kedey lihyot tov ba-kol, kodem tihye tov be-davar ekhad.}/0,1,2,3,4,5
+tr: Her işte/1 ; iyi olmak istiyorsan,/0,2 ; önce/3 ; bir işte/4 ; iyi ol./5
+= 1668 Become an insider in your field, an expert in every field.
+pt: Torne-se/0 ; especialista/4 ; dentro/2 ; do seu setor;/1,3 ; em cada ofício,/5 ; vire/6 ; especialista./7
+fa: توی رشته‌ی خودت کاربلد شو، توی هر رشته‌ای استاد شو.{tu-ye reshte-ye khodet kārbalad sho, tu-ye har reshte-i ostād sho.}/0,1,2,3,4,5,6,7
+fw: توی رشته‌ی خودت کاربلد شو، توی هر رشته‌ای استاد شو. || tu-ye reshte-ye khodet kārbalad sho, tu-ye har reshte-i ostād sho.
+la: كن خبيرًا من داخل مجالك، وخبيرًا في كل مجال.{kun khabīran min dākhil majālik, wa-khabīran fī kull majāl.}/0,1,2,3,4,5,6,7
+eg: بقى خبير جوه مجالك، وخبير في كل مجال. || ib'a ḫabīr gowwa magālak, w ḫabīr fi kull magāl.
+ms: صير خبير جوّا مجالك، وخبير بكل مجال. || ṣīr ḫabīr juwwa majālak, w ḫabīr b-kəll majāl.
+he: תהיה מומחה מבפנים בתחום שלך, מומחה בכל תחום.{tihye mumkhe mi-bifnim ba-tkhum shelkha, mumkhe be-khol tkhum.}/0,1,2,3,4,5,6,7
+tr: Kendi sektörünün/1,3 ; içinden/2 ; bir uzman/4 ; ol,/0 ; her işte/5 ; uzman/7 ; ol./6
+= 1669 Good at every line. So, does what I'm saying work for you?
+pt: Bom em tudo./0,1 ; Me diz,/2 ; o que eu falo/3 ; funciona ou não?/4
+fa: همه کار رو بلدی. خب، به نظرت حرفم درسته؟{hame kār ro baladi. khob, be nazaret harfam doroste?}/0,1,2,3,4
+fw: همه کار رو بلدی. خب، به نظرت حرفم درسته؟ || hame kār ro baladi. khob, be nazaret harfam doroste?
+la: تتقن كل شيء. قل لي، هل كلامي صحيح؟{tutqinu kull shayʾ. qul lī, hal kalāmī ṣaḥīḥ?}/0,1,2,3,4
+eg: شاطر في كله. قولي، كلامي ينفع ولا لأ؟ || šāṭir fi kullu. ʾūlli, kalāmi yinfaʿ walla laʾ?
+ms: شاطر بكلشي. قلّي، حكيي بيمشي ولا لأ؟ || šāṭer b-kəll šī. ʾəlli, ḥaki byəmši walla laʾ?
+he: טוב בהכול. נו, מה שאני אומר עובד או לא?{tov ba-kol. nu, ma she-ani omer oved o lo?}/0,1,2,3,4
+tr: Her işte iyisin./0,1 ; Söyle,/2 ; dediğim/3 ; olur mu?/4
