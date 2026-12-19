@@ -1,0 +1,54 @@
+@ Sound Like a Spanish Speaker | I mean, I just don't know.
+g: I mean / I just / don't know
+y: 即係，/zik1 hai6/0 ; 我真係/ngo5 zan1 hai6/1 ; 唔知。/m4 zi1/2
+m: 就是，/jiù shì/0 ; 我真的/wǒ zhēn de/1 ; 不知道。/bù zhī dào/2
+t: 即系，/dɛt55 hai32/0 ; 我真系/ŋɔi33 dzin33 hai32/1 ; 唔知。/mi33/2
+s: O sea,/0 ; es que/1 ; no sé./2
+f: Enfin,/0 ; c'est que/1 ; je sais pas./2
+d: Also,/0 ; ich weiß/1 ; es einfach nicht./2
+n: From a Spanish teacher's joke "how to fake speaking Spanish". Rule 1: while you build your sentence, mumble o sea "I mean". The Cantonese filler is 即係 zik1 hai6 "that is"; Mandarin says 就是 jiù shì. 唔知 m4 zi1 "don't know" is one of the most useful words in Cantonese.
+nt: 即系 dɛt55 hai32 "that is, I mean", 真系 and 唔知 mi33 are all in Stephen Li's dictionary. Taishanese squeezes 唔知 into one syllable, mi33.
+
+@ Sound Like a Spanish Speaker | I mean, it's complicated.
+g: I mean / (it's) very / complicated
+y: 即係，/zik1 hai6/0 ; 好/hou2/1 ; 複雜。/fuk1 zaap6/2
+m: 就是，/jiù shì/0 ; 很/hěn/1 ; 复杂。/fù zá/2
+t: 即系，/dɛt55 hai32/0 ; 好/hɔu55/1 ; 复杂。/fək55 dap32/2
+s: O sea,/0 ; es/1 ; complicado./2
+f: Enfin,/0 ; c'est/1 ; compliqué./2
+d: Also,/0 ; es ist/1 ; kompliziert./2
+n: Chinese can't just say "it complicated": an adjective needs a word in front, and 好 hou2 "very" fills the gap even when you don't mean "very".
+nt: 即系, 好 and 复杂 fək55 dap32 "complicated" are in Stephen Li's dictionary.
+
+@ Sound Like a Spanish Speaker | I mean, could be.
+g: I mean / could be / (unsure ending)
+y: 即係，/zik1 hai6/0 ; 可能/ho2 nang4/1 ; 啩。/gwaa3/2
+m: 就是，/jiù shì/0 ; 可能/kě néng/1 ; 吧。/ba/2
+t: 即系，/dɛt55 hai32/0 ; 可能/hɔ55 naŋ22/1 ; 啊。/a33/2?
+s: O sea,/0 ; puede ser./1,2
+f: Enfin,/0 ; peut-être./1,2
+d: Also,/0 ; kann sein./1,2
+n: Rule 2: puede ser "could be" answers almost anything and sounds thoughtful. Cantonese adds 啩 gwaa3 to the end to sound unsure ("I guess"); Mandarin uses 吧 ba.
+nt: 即系 and 可能 hɔ55 naŋ22 "maybe" are in Stephen Li's dictionary; the ending 啊 is a guess.
+
+@ Sound Like a Spanish Speaker | I mean, it's important.
+g: I mean / (it's) very / important
+y: 即係，/zik1 hai6/0 ; 好/hou2/1 ; 重要。/zung6 jiu3/2
+m: 就是，/jiù shì/0 ; 很/hěn/1 ; 重要。/zhòng yào/2
+t: 即系，/dɛt55 hai32/0 ; 好/hɔu55/1 ; 重要。/dzəŋ32 yiau33/2
+s: O sea,/0 ; importante./1,2
+f: Enfin,/0 ; c'est important./1,2
+d: Also,/0 ; das ist wichtig./1,2
+n: Rule 3: English words ending in -ent or -ant usually become -ente and -ante in Spanish: different → diferente, important → importante. French keeps them as they are (important, différent).
+nt: 即系, 好 and 重要 dzəŋ32 yiau33 "important" are in Stephen Li's dictionary.
+
+@ Sound Like a Spanish Speaker | Well, bye!
+g: well / bye
+y: 好啦，/hou2 laa1/0 ; 拜拜！/baai1 baai3/1
+m: 好啦，/hǎo la/0 ; 拜拜！/bài bài/1
+t: 好啦，/hɔu55 la55/0 ; 拜拜！/bai55 bai33/1
+s: Bueno,/0 ; chao./1
+f: Bon,/0 ; salut !/1
+d: Na gut,/0 ; tschüss!/1
+n: Rule 4: wrap it up with a sigh and bueno "well, okay", then chao "bye" (from Italian ciao). Cantonese wraps up the same way: 好啦 hou2 laa1 "okay then", then the English loan 拜拜 baai1 baai3 "bye-bye".
+nt: 好啦 hɔu55 la55 and 拜拜 bai55 bai33 are in Stephen Li's dictionary.

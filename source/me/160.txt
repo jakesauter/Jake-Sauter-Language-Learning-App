@@ -1,0 +1,45 @@
+= 1656 I mean, I just don't know.
+pt: Tipo,/0 ; é que/1 ; não sei./2
+fa: یعنی، واقعاً نمی‌دونم.{yani, vāqe'an nemidunam.}/0,1,2
+fw: یعنی، واقعاً نمی‌دونم. || yani, vāqe'an nemidunam.
+la: أعني، أنا فقط لا أعرف.{aʿnī, anā faqaṭ lā aʿrif.}/0,1,2
+eg: يعني، بصراحة مش عارف. || yaʿni, bi-ṣarāḥa miš ʿārif.
+ms: يعني، والله ما بعرف. || yaʿni, wallah ma baʿref.
+he: כאילו, אני פשוט לא יודע.{keilu, ani pashut lo yodea.}/0,1,2
+tr: Yani,/0 ; açıkçası/1 ; bilmiyorum./2
+= 1657 I mean, it's complicated.
+pt: Tipo,/0 ; é/1 ; complicado./2
+fa: یعنی، پیچیده‌ست.{yani, pichidast.}/0,1,2
+fw: یعنی، پیچیده‌ست. || yani, pichidast.
+la: أعني، الأمر معقد.{aʿnī, al-amr muʿaqqad.}/0,1,2
+eg: يعني، الموضوع معقد. || yaʿni, il-mawḍūʿ miʿaʾʾad.
+ms: يعني، القصة معقدة. || yaʿni, il-ʾeṣṣa mʿaʾʾade.
+he: כאילו, זה מסובך.{keilu, ze mesubakh.}/0,1,2
+tr: Yani,/0 ; karışık/2 ; bir durum./1
+= 1658 I mean, could be.
+pt: Tipo,/0 ; pode ser./1,2
+fa: یعنی، شاید.{yani, shāyad.}/0,1,2
+fw: یعنی، شاید. || yani, shāyad.
+la: أعني، ربما.{aʿnī, rubbamā.}/0,1,2
+eg: يعني، ممكن. || yaʿni, mumkin.
+ms: يعني، يمكن. || yaʿni, yimken.
+he: כאילו, יכול להיות.{keilu, yakhol lihyot.}/0,1,2
+tr: Yani,/0 ; olabilir./1,2
+= 1659 I mean, it's important.
+pt: Tipo,/0 ; é importante./1,2
+fa: یعنی، مهمه.{yani, mohemme.}/0,1,2
+fw: یعنی، مهمه. || yani, mohemme.
+la: أعني، إنه مهم.{aʿnī, innahu muhimm.}/0,1,2
+eg: يعني، ده مهم. || yaʿni, da muhimm.
+ms: يعني، هاد مهم. || yaʿni, hād mhemm.
+he: כאילו, זה חשוב.{keilu, ze khashuv.}/0,1,2
+tr: Yani,/0 ; önemli./1,2
+= 1660 Well, bye!
+pt: Bom,/0 ; tchau!/1
+fa: خب، خداحافظ!{khob, khodāhāfez!}/0,1
+fw: خب، خداحافظ! || khob, khodāhāfez!
+la: حسنًا، مع السلامة!{ḥasanan, maʿa as-salāma!}/0,1
+eg: طيب، باي! || ṭayyib, bāy!
+ms: يلا، باي! || yalla, bāy!
+he: טוב, ביי!{tov, bay!}/0,1
+tr: Neyse,/0 ; görüşürüz!/1

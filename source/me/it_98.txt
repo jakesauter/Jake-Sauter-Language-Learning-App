@@ -1,0 +1,10 @@
+= 1656 I mean, I just don't know.
+it: Cioè,/0 ; è che/1 ; non lo so./2
+= 1657 I mean, it's complicated.
+it: Cioè,/0 ; è/1 ; complicato./2
+= 1658 I mean, could be.
+it: Cioè,/0 ; può darsi./1,2
+= 1659 I mean, it's important.
+it: Cioè,/0 ; è importante./1,2
+= 1660 Well, bye!
+it: Vabbè,/0 ; ciao!/1
