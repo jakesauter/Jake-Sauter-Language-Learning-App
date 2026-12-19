@@ -1,0 +1,65 @@
+@ Do You Speak Arabic? | Do you speak Arabic?
+g: you / can or not / speak / Arabic
+y: 你/nei5/0 ; 識唔識/sik1 m4 sik1/1 ; 講/gong2/2 ; 阿拉伯話？/aa3 laai1 baak3 waa2/3
+m: 你/nǐ/0 ; 会不会/huì bu huì/1 ; 说/shuō/2 ; 阿拉伯语？/ā lā bó yǔ/3
+t: 你/ni33/0 ; 识唔识/sɛt55 m22 sɛt55/1 ; 讲/gɔŋ55/2 ; 阿拉伯话？/a33 lai55 bak33 va325/3?
+s: ¿Hablas/0,1,2 ; árabe?/3
+f: Tu parles/0,1,2 ; arabe ?/3
+d: Sprichst du/0,1,2 ; Arabisch?/3
+n: From an ad for Takallam, an Arabic app whose name means "Speak!". Chinese asks yes/no questions as "can, not can": 識唔識 sik1 m4 sik1, Mandarin 会不会 huì bu huì.
+nt: 识唔识 and 讲 are on other Polylang cards and in Stephen Li's dictionary; 阿拉伯 is a guess.
+
+@ Do You Speak Arabic? | Yes, I know Arabic.
+g: yes / I / know / Arabic
+y: 係呀，/hai6 aa3/0 ; 我/ngo5/1 ; 識/sik1/2 ; 阿拉伯話。/aa3 laai1 baak3 waa2/3
+m: 是的，/shì de/0 ; 我/wǒ/1 ; 懂/dǒng/2 ; 阿拉伯语。/ā lā bó yǔ/3
+t: 系啊，/hai32 a33/0 ; 我/ŋɔi33/1 ; 识/sɛt55/2 ; 阿拉伯话。/a33 lai55 bak33 va325/3?
+s: Sí,/0 ; sé/1,2 ; árabe./3
+f: Oui,/0 ; je connais/1,2 ; l'arabe./3
+d: Ja,/0 ; ich kann/1,2 ; Arabisch./3
+n: In the reel, Simon answers نعم، أنا عارف العربية naʿam, ana ʿārif al-ʿarabiyya "Yes, I know Arabic". The tutor says it's technically correct, but native speakers just say "I speak Arabic" (next card).
+nt: 系 hai32 and 识 sɛt55 are in Stephen Li's dictionary; 阿拉伯 is a guess.
+
+@ Do You Speak Arabic? | I speak Arabic.
+g: I / speak / Arabic
+y: 我/ngo5/0 ; 識講/sik1 gong2/1 ; 阿拉伯話。/aa3 laai1 baak3 waa2/2
+m: 我/wǒ/0 ; 会说/huì shuō/1 ; 阿拉伯语。/ā lā bó yǔ/2
+t: 我/ŋɔi33/0 ; 识讲/sɛt55 gɔŋ55/1 ; 阿拉伯话。/a33 lai55 bak33 va325/2?
+s: Hablo/0,1 ; árabe./2
+f: Je parle/0,1 ; arabe./2
+d: Ich spreche/0,1 ; Arabisch./2
+n: The natural Arabic is أتكلم العربية atakallam al-ʿarabiyya "I speak Arabic". One word, أتكلم, holds both "I" and "speak". Chinese works the same way: "I know how to speak", not just "I know".
+nt: 识 sɛt55 and 讲 gɔŋ55 are in Stephen Li's dictionary; 阿拉伯 is a guess.
+
+@ Do You Speak Arabic? | Great job, Simon!
+g: great job / Simon
+y: 做得好，/zou6 dak1 hou2/0 ; Simon！/Simon/1
+m: 做得好，/zuò de hǎo/0 ; Simon！/Simon/1
+t: 做得好，/du33 ak335 hɔu55/0? ; Simon！/Simon/1
+s: ¡Buen trabajo,/0 ; Simon!/1
+f: Bravo,/0 ; Simon !/1
+d: Gut gemacht,/0 ; Simon!/1
+n: 做得好 "done well": 得 links a verb to how well it was done. Another common Cantonese one is 好叻呀 hou2 lek1 aa3 "so clever!"
+nt: 做 du33, 得 ak335 and 好 hɔu55 are each in Stephen Li's dictionary; together they are a guess.
+
+@ Do You Speak Arabic? | Thank you, but who are you?
+g: thank you / but / you / are / who
+y: 多謝，/do1 ze6/0 ; 不過/bat1 gwo3/1 ; 你/nei5/2 ; 係/hai6/3 ; 邊個？/bin1 go3/4
+m: 谢谢，/xiè xie/0 ; 不过/bú guò/1 ; 你/nǐ/2 ; 是/shì/3 ; 谁？/shéi/4
+t: 多谢，/ɔ33 dia32/0 ; 但系/an32 hai32/1 ; 你/ni33/2 ; 系/hai32/3 ; 谁？/sui55/4
+s: Gracias,/0 ; pero/1 ; ¿quién/4 ; eres?/2,3
+f: Merci,/0 ; mais/1 ; qui/4 ; es-tu ?/2,3
+d: Danke,/0 ; aber/1 ; wer/4 ; bist du?/2,3
+n: Chinese keeps the question word where the answer goes: "you are who?" Cantonese 邊個 bin1 go3 "which one" means "who".
+nt: 多谢, 但系 "but" and 谁 sui55 "who" are in Stephen Li's dictionary.
+
+@ Do You Speak Arabic? | Okay, I'll download your app then.
+g: okay / then / I / download / your / app
+y: 好啦，/hou2 laa1/0 ; 咁/gam2/1 ; 我/ngo5/2 ; 下載/haa6 zoi3/3 ; 你個/nei5 go3/4 ; app啦。/app laa1/5
+m: 好吧，/hǎo ba/0 ; 那/nà/1 ; 我/wǒ/2 ; 下载/xià zài/3 ; 你的/nǐ de/4 ; 应用吧。/yìng yòng ba/5
+t: 好啦，/hɔu55 la33/0? ; 噉/gam55/1? ; 我/ŋɔi33/2 ; 下载/ha32 dɔi33/3? ; 你个/ni33 gɔi33/4 ; app啦。/app la33/5?
+s: Vale,/0 ; entonces/1 ; descargo/2,3 ; tu/4 ; app./5
+f: D'accord,/0 ; alors/1 ; je télécharge/2,3 ; ton/4 ; appli./5
+d: Okay,/0 ; dann/1 ; lade ich/2,3 ; deine/4 ; App herunter./5
+n: Cantonese often just says "app"; 程式 cing4 sik1 is the formal word. 個 go3 does the job of "your" here: 你個app "you(r) app".
+nt: 我 and 个 are in Stephen Li's dictionary; the rest is a guess.

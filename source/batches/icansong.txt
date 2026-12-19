@@ -1,0 +1,87 @@
+@ I Can Jump | I can jump, I can crawl.
+g: I / can / jump / I can / crawl
+y: 我/ngo5/0 ; 識/sik1/1 ; 跳，/tiu3/2 ; 我識/ngo5 sik1/3 ; 爬。/paa4/4
+m: 我/wǒ/0 ; 会/huì/1 ; 跳，/tiào/2 ; 我会/wǒ huì/3 ; 爬。/pá/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 跳，/hiau33/2 ; 我识/ŋɔi33 sɛt55/3 ; 爬。/pa22/4?
+s: Sé saltar,/0,1,2 ; sé gatear./3,4
+f: Je sais sauter,/0,1,2 ; je sais ramper./3,4
+d: Ich kann springen,/0,1,2 ; ich kann krabbeln./3,4
+n: From "Chinese Playtime", a Mandarin kids' song: 我会 wǒ huì "I can", then an action word sung three times (我会跳跳跳). 会 huì is "can" for a skill you've learned. Cantonese says 識 sik1 "know how to" here (see the topic Three Ways to Say Can). 爬 is "crawl" for a baby and "climb" for a hill.
+nt: 识 sɛt55 and 跳 hiau33 "jump" are in Stephen Li's dictionary; 爬 is a guess.
+
+@ I Can Jump | I can walk, I can run.
+g: I / can / walk / I can / run
+y: 我/ngo5/0 ; 識/sik1/1 ; 行，/haang4/2 ; 我識/ngo5 sik1/3 ; 走。/zau2/4
+m: 我/wǒ/0 ; 会/huì/1 ; 走，/zǒu/2 ; 我会/wǒ huì/3 ; 跑。/pǎo/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 行，/haŋ22/2 ; 我识/ŋɔi33 sɛt55/3 ; 走。/dəu55/4
+s: Sé caminar,/0,1,2 ; sé correr./3,4
+f: Je sais marcher,/0,1,2 ; je sais courir./3,4
+d: Ich kann gehen,/0,1,2 ; ich kann rennen./3,4
+n: A classic trap: Mandarin 走 zǒu means "walk", but Cantonese 走 zau2 means "run" (or "leave"). Cantonese "walk" is 行 haang4, and Mandarin "run" is 跑 pǎo. Taishanese works like Cantonese.
+nt: 行 haŋ22 "walk" and 走 dəu55 "run" are in Stephen Li's dictionary.
+
+@ I Can Jump | I can sit, I can stand.
+g: I / can / sit / I can / stand
+y: 我/ngo5/0 ; 識/sik1/1 ; 坐，/co5/2 ; 我識/ngo5 sik1/3 ; 企。/kei5/4
+m: 我/wǒ/0 ; 会/huì/1 ; 坐，/zuò/2 ; 我会/wǒ huì/3 ; 站。/zhàn/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 坐，/tɔ33/2 ; 我识/ŋɔi33 sɛt55/3 ; 企。/ki33/4
+s: Sé sentarme,/0,1,2 ; sé ponerme de pie./3,4
+f: Je sais m'asseoir,/0,1,2 ; je sais me lever./3,4
+d: Ich kann sitzen,/0,1,2 ; ich kann stehen./3,4
+n: Mandarin "stand" is 站 zhàn; Cantonese and Taishanese use 企 kei5, an old word for standing on tiptoe. 企 also shows up in 企鵝 "penguin", the standing goose.
+nt: 坐 tɔ33 "sit" and 企 ki33 "stand" are in Stephen Li's dictionary.
+
+@ I Can Jump | I can eat, I can drink.
+g: I / can / eat / I can / drink
+y: 我/ngo5/0 ; 識/sik1/1 ; 食，/sik6/2 ; 我識/ngo5 sik1/3 ; 飲。/jam2/4
+m: 我/wǒ/0 ; 会/huì/1 ; 吃，/chī/2 ; 我会/wǒ huì/3 ; 喝。/hē/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 吃，/hiak33/2 ; 我识/ŋɔi33 sɛt55/3 ; 饮。/ŋim55/4
+s: Sé comer,/0,1,2 ; sé beber./3,4
+f: Je sais manger,/0,1,2 ; je sais boire./3,4
+d: Ich kann essen,/0,1,2 ; ich kann trinken./3,4
+n: Each language has its own "eat" and "drink": Cantonese 食 sik6 and 飲 jam2 (as in 飲茶 "yum cha"), Mandarin 吃 chī and 喝 hē. Taishanese says 吃 hiak33, like Mandarin's character but with its own sound.
+nt: 吃 hiak33 "eat" and 饮 ŋim55 "drink" are in Stephen Li's dictionary.
+
+@ I Can Jump | I can talk, I can listen.
+g: I / can / talk / I can / listen
+y: 我/ngo5/0 ; 識/sik1/1 ; 講，/gong2/2 ; 我識/ngo5 sik1/3 ; 聽。/teng1/4
+m: 我/wǒ/0 ; 会/huì/1 ; 说，/shuō/2 ; 我会/wǒ huì/3 ; 听。/tīng/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 讲，/gɔŋ55/2 ; 我识/ŋɔi33 sɛt55/3 ; 听。/hiaŋ33/4
+s: Sé hablar,/0,1,2 ; sé escuchar./3,4
+f: Je sais parler,/0,1,2 ; je sais écouter./3,4
+d: Ich kann sprechen,/0,1,2 ; ich kann zuhören./3,4
+n: Cantonese "talk" is 講 gong2 and Mandarin is 说 shuō. 聽 is teng1 in everyday Cantonese speech; the song sings Mandarin 听 tīng.
+nt: 讲 gɔŋ55 "speak" is in Stephen Li's dictionary; 听 hiaŋ33 is the reading used on other Polylang cards.
+
+@ I Can Jump | I can look, I can play.
+g: I / can / look / I can / play
+y: 我/ngo5/0 ; 識/sik1/1 ; 睇，/tai2/2 ; 我識/ngo5 sik1/3 ; 玩。/waan2/4
+m: 我/wǒ/0 ; 会/huì/1 ; 看，/kàn/2 ; 我会/wǒ huì/3 ; 玩。/wán/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 睇，/hai55/2 ; 我识/ŋɔi33 sɛt55/3 ; 玩。/van22/4?
+s: Sé mirar,/0,1,2 ; sé jugar./3,4
+f: Je sais regarder,/0,1,2 ; je sais jouer./3,4
+d: Ich kann schauen,/0,1,2 ; ich kann spielen./3,4
+n: Cantonese "look" is 睇 tai2; Mandarin is 看 kàn. 玩 "play" is shared: waan2 in Cantonese, wán in Mandarin.
+nt: 睇 hai55 "look" is in Stephen Li's dictionary; 玩 is a guess.
+
+@ I Can Jump | I can write, I can draw.
+g: I / can / write / I can / draw
+y: 我/ngo5/0 ; 識/sik1/1 ; 寫，/se2/2 ; 我識/ngo5 sik1/3 ; 畫。/waak6/4
+m: 我/wǒ/0 ; 会/huì/1 ; 写，/xiě/2 ; 我会/wǒ huì/3 ; 画。/huà/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 写，/ɬia55/2 ; 我识/ŋɔi33 sɛt55/3 ; 画。/vak32/4
+s: Sé escribir,/0,1,2 ; sé dibujar./3,4
+f: Je sais écrire,/0,1,2 ; je sais dessiner./3,4
+d: Ich kann schreiben,/0,1,2 ; ich kann malen./3,4
+n: 畫 has two Cantonese readings: waak6 for the verb "to draw" and waa2 for the noun "a picture". So "draw a picture" is 畫畫 waak6 waa2.
+nt: 画 vak32 "to draw" is in Stephen Li's dictionary; 写 ɬia55 is the reading used on other Polylang cards.
+
+@ I Can Jump | I can read, I can sing.
+g: I / can / read / I can / sing
+y: 我/ngo5/0 ; 識/sik1/1 ; 讀，/duk6/2 ; 我識/ngo5 sik1/3 ; 唱。/coeng3/4
+m: 我/wǒ/0 ; 会/huì/1 ; 读，/dú/2 ; 我会/wǒ huì/3 ; 唱。/chàng/4
+t: 我/ŋɔi33/0 ; 识/sɛt55/1 ; 读，/ək32/2 ; 我识/ŋɔi33 sɛt55/3 ; 唱。/tsiaŋ33/4
+s: Sé leer,/0,1,2 ; sé cantar./3,4
+f: Je sais lire,/0,1,2 ; je sais chanter./3,4
+d: Ich kann lesen,/0,1,2 ; ich kann singen./3,4
+n: 讀 is "read aloud, study": 讀書 duk6 syu1 "go to school". 唱 "sing" pairs with 歌 "song": 唱歌 coeng3 go1 "sing a song".
+nt: 读 ək32 and 唱 tsiaŋ33 are in Stephen Li's dictionary. Taishanese drops the d- of 读.

@@ -1,0 +1,54 @@
+= 1641 Do you speak Arabic?
+pt: Você fala/0,1,2 ; árabe?/3
+fa: عربی بلدی حرف بزنی؟{arabi baladi harf bezani?}/0,1,2,3
+fw: عربی بلدی حرف بزنی؟ || arabi baladi harf bezani?
+la: هل تتحدث العربية؟{hal tataḥaddathu al-ʿarabiyya?}/0,1,2,3
+eg: بتتكلم عربي؟ || bititkallim ʿarabi?
+ms: بتحكي عربي؟ || btiḥki ʿarabi?
+he: אתה מדבר ערבית?{ata medaber aravit?}/0,1,2,3
+tr: Arapça/3 ; konuşuyor musun?/0,1,2
+= 1642 Yes, I know Arabic.
+pt: Sim,/0 ; eu sei/1,2 ; árabe./3
+fa: آره، عربی بلدم.{āre, arabi baladam.}/0,1,2,3
+fw: آره، عربی بلدم. || āre, arabi baladam.
+la: نعم، أنا عارف العربية.{naʿam, anā ʿārif al-ʿarabiyya.}/0,1,2,3
+eg: أيوه، أنا عارف عربي. || aywa, ana ʿārif ʿarabi.
+ms: إي، بعرف عربي. || ē, baʿref ʿarabi.
+he: כן, אני יודע ערבית.{ken, ani yodea aravit.}/0,1,2,3
+tr: Evet,/0 ; Arapça/3 ; biliyorum./1,2
+= 1643 I speak Arabic.
+pt: Eu falo/0,1 ; árabe./2
+fa: عربی حرف می‌زنم.{arabi harf mizanam.}/0,1,2
+fw: عربی حرف می‌زنم. || arabi harf mizanam.
+la: أتكلم العربية.{atakallamu al-ʿarabiyya.}/0,1,2
+eg: بتكلم عربي. || batkallim ʿarabi.
+ms: بحكي عربي. || baḥki ʿarabi.
+he: אני מדבר ערבית.{ani medaber aravit.}/0,1,2
+tr: Arapça/2 ; konuşuyorum./0,1
+= 1644 Great job, Simon!
+pt: Muito bem,/0 ; Simon!/1
+fa: آفرین، سایمون!{āfarin, sāymon!}/0,1
+fw: آفرین، سایمون! || āfarin, sāymon!
+la: عمل جيد يا سايمون!{ʿamal jayyid yā sāymūn!}/0,1
+eg: برافو عليك يا سايمون! || brāvo ʿalēk ya sāymon!
+ms: يعطيك العافية يا سايمون! || yaʿṭīk il-ʿāfye ya sāymon!
+he: כל הכבוד, סיימון!{kol hakavod, saymon!}/0,1
+tr: Aferin,/0 ; Simon!/1
+= 1645 Thank you, but who are you?
+pt: Obrigado,/0 ; mas/1 ; quem/4 ; é você?/2,3
+fa: مرسی، ولی تو کی هستی؟{mersi, vali to ki hasti?}/0,1,2,3,4
+fw: مرسی، ولی تو کی هستی؟ || mersi, vali to ki hasti?
+la: شكرًا، لكن من أنت؟{shukran, lākin man anta?}/0,1,2,3,4
+eg: شكرًا، بس إنت مين؟ || šukran, bass inta mīn?
+ms: شكرًا، بس مين إنت؟ || šukran, bass mīn inte?
+he: תודה, אבל מי אתה?{toda, aval mi ata?}/0,1,2,3,4
+tr: Teşekkürler,/0 ; ama/1 ; sen/2 ; kimsin?/3,4
+= 1646 Okay, I'll download your app then.
+pt: Tá bom,/0 ; então/1 ; vou baixar/2,3 ; seu/4 ; app./5
+fa: باشه، پس اپتو دانلود می‌کنم.{bāshe, pas appeto dānlod mikonam.}/0,1,2,3,4,5
+fw: باشه، پس اپتو دانلود می‌کنم. || bāshe, pas appeto dānlod mikonam.
+la: حسنًا، سأحمّل تطبيقك إذن.{ḥasanan, sa-uḥammilu taṭbīqaka idhan.}/0,1,2,3,4,5
+eg: طيب، يبقى هنزّل الأبلكيشن بتاعك. || ṭayyib, yibʾa hanazzil il-ablikēšan btāʿak.
+ms: طيب، لكان بنزّل التطبيق تبعك. || ṭayyeb, lakān banazzel it-taṭbīʾ tabaʿak.
+he: אוקיי, אז אני אוריד את האפליקציה שלך.{okey, az ani orid et ha-aplikatsya shelkha.}/0,1,2,3,4,5
+tr: Tamam,/0 ; o zaman/1 ; uygulamanı/4,5 ; indireceğim./2,3

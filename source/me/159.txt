@@ -1,0 +1,45 @@
+= 1651 Do you have hand-grabbed pancakes?
+pt: Vocês têm/0 ; panqueca folhada?/1
+fa: پنکیک لایه‌لایه دارین؟{pankeyk-e lāye-lāye dārin?}/0,1
+fw: پنکیک لایه‌لایه دارین؟ || pankeyk-e lāye-lāye dārin?
+la: هل عندكم فطائر مورّقة؟{hal ʿindakum faṭāʾir muwarraqa?}/0,1
+eg: عندكم فطير مشلتت؟ || ʿandukum fiṭīr mišaltit?
+ms: في عندكن فطاير مورّقة؟ || fī ʿandkon faṭāyer mwarraʾa?
+he: יש לכם פנקייק עלים?{yesh lakhem pankeyk alim?}/0,1
+tr: Kat kat krep/1 ; var mı?/0
+= 1652 Yes, I'll make you one.
+pt: Tem,/0 ; eu/1 ; faço uma/3 ; pra você./2
+fa: آره، برات درست می‌کنم.{āre, barāt dorost mikonam.}/0,1,2,3
+fw: آره، برات درست می‌کنم. || āre, barāt dorost mikonam.
+la: نعم، سأصنع لك واحدة.{naʿam, sa-aṣnaʿu laka wāḥida.}/0,1,2,3
+eg: أيوه، هعملك واحدة. || aywa, haʿmillak waḥda.
+ms: إي، بعملك وحدة. || ē, baʿmellak waḥde.
+he: כן, אני אכין לך אחד.{ken, ani akhin lekha ekhad.}/0,1,2,3
+tr: Var,/0 ; sana/2 ; bir tane yapayım./1,3
+= 1653 Let me take a picture of you.
+pt: Deixa eu/0 ; tirar/2 ; uma/3 ; foto/4 ; sua./1
+fa: بذار ازت یه عکس بگیرم.{bezār azat ye aks begiram.}/0,1,2,3,4
+fw: بذار ازت یه عکس بگیرم. || bezār azat ye aks begiram.
+la: دعني ألتقط لك صورة.{daʿnī altaqiṭ laka ṣūra.}/0,1,2,3,4
+eg: خليني أصوّرك صورة. || ḫallīni aṣawwarak ṣūra.
+ms: خليني صوّرك صورة. || ḫallīni ṣawwrak ṣūra.
+he: בוא אצלם אותך.{bo atsalem otkha.}/0,1,2,3,4
+tr: Senin/1 ; bir/3 ; fotoğrafını/4 ; çekeyim./0,2
+= 1654 How much? Eight yuan.
+pt: Quanto é?/0 ; Oito/1 ; iuanes./2
+fa: چنده؟ هشت یوان.{chande? hasht yuān.}/0,1,2
+fw: چنده؟ هشت یوان. || chande? hasht yuān.
+la: بكم؟ ثمانية يوانات.{bikam? thamāniyat yuānāt.}/0,1,2
+eg: بكام؟ تمانية يوان. || bikām? tamanya yuān.
+ms: قديش؟ تمنة يوان. || ʾaddēš? tmane yuān.
+he: כמה? שמונה יואן.{kama? shmona yuan.}/0,1,2
+tr: Ne kadar?/0 ; Sekiz/1 ; yuan./2
+= 1655 Super tasty!
+pt: Super/0 ; gostoso!/1
+fa: خیلی خوشمزه‌ست!{kheyli khoshmazast!}/0,1
+fw: خیلی خوشمزه‌ست! || kheyli khoshmazast!
+la: لذيذ جدًا!{ladhīdh jiddan!}/0,1
+eg: حلو أوي! || ḥelw awi!
+ms: كتير طيب! || ktīr ṭayyeb!
+he: טעים ממש!{taim mamash!}/0,1
+tr: Süper/0 ; lezzetli!/1

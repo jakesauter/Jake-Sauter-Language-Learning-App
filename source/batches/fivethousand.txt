@@ -1,0 +1,43 @@
+@ Five Thousand Years | Years cross countless rivers and mountains.
+g: the years / cross / ten thousand rivers / a thousand mountains
+y: 歲月/seoi3 jyut6/0 ; 跨過/kwaa1 gwo3/1 ; 萬水/maan6 seoi2/2 ; 千山。/cin1 saan1/3
+m: 岁月/suì yuè/0 ; 跨过/kuà guò/1 ; 万水/wàn shuǐ/2 ; 千山。/qiān shān/3
+t: 岁月/ɬui33 ŋut32/0 ; 跨过/kua55 gɔ33/1? ; 万水/man32 sui55/2 ; 千山。/tein33 san33/3
+s: Los años/0 ; cruzan/1 ; mil ríos/2 ; y montañas./3
+f: Les années/0 ; traversent/1 ; mille rivières/2 ; et montagnes./3
+d: Die Jahre/0 ; ziehen über/1 ; tausend Flüsse/2 ; und Berge./3
+n: From a reel of children in Yi ethnic dress singing a Mandarin song with a guest singer. 萬水千山 "ten thousand waters, a thousand mountains" is a set phrase for a long, hard journey.
+nt: 岁月 ɬui33 ŋut32 "years", 万, 水, 千 and 山 are in Stephen Li's dictionary; 跨 is a guess.
+
+@ Five Thousand Years | Our culture flows quietly, without end.
+g: culture's veins / quietly / flow / without end
+y: 文脈/man4 mak6/0 ; 靜靜/zing6 zing6/1 ; 流淌/lau4 tong2/2 ; 不斷。/bat1 tyun5/3
+m: 文脉/wén mài/0 ; 静静/jìng jìng/1 ; 流淌/liú tǎng/2 ; 不断。/bú duàn/3
+t: 文脉/mun22 mak32/0 ; 静静/tein32 tein32/1? ; 流淌/liu22 hɔŋ55/2? ; 不断。/but55 hɔn33/3?
+s: Nuestra cultura/0 ; fluye/2 ; en silencio,/1 ; sin fin./3
+f: Notre culture/0 ; coule/2 ; en silence,/1 ; sans fin./3
+d: Unsere Kultur/0 ; fließt/2 ; still/1 ; und endlos./3
+n: 文脈 "culture's veins": 脈 is a pulse or vein, the lifeline of a tradition. Doubling an adjective (靜靜 "quiet-quiet") makes it gentle and descriptive: "quietly".
+nt: 文 (from 文化 "culture"), 脉 mak32 and 流 liu22 are in Stephen Li's dictionary; 静, 淌 and 断 are guesses.
+
+@ Five Thousand Years | Five thousand years are hidden in everyday life.
+g: five thousand years / hidden / in / smoke and fire (everyday life) / between
+y: 五千年/ng5 cin1 nin4/0 ; 藏/cong4/1 ; 在/zoi6/2 ; 煙火/jin1 fo2/3 ; 之間。/zi1 gaan1/4
+m: 五千年/wǔ qiān nián/0 ; 藏/cáng/1 ; 在/zài/2 ; 烟火/yān huǒ/3 ; 之间。/zhī jiān/4
+t: 五千年/m55 tein33 nein22/0 ; 藏/tɔŋ22/1? ; 在/dɔi32/2? ; 烟火/yian33 fɔ55/3 ; 之间。/dzi33 gan33/4?
+s: Cinco mil años/0 ; se esconden/1 ; en/2,4 ; la vida diaria./3
+f: Cinq mille ans/0 ; se cachent/1 ; dans/2,4 ; la vie de tous les jours./3
+d: Fünftausend Jahre/0 ; verbergen sich/1 ; im/2,4 ; Alltag./3
+n: 煙火 "smoke and fire" here is 人間煙火, the cooking smoke of ordinary homes: daily life. The same word also means "fireworks", so context matters. 之間 "between, among" is written style; speech says 喺…度.
+nt: 五 m55, 千, 年 and 烟火 yian33 fɔ55 are in Stephen Li's dictionary; 藏, 在 and 之 are guesses.
+
+@ Five Thousand Years | A tender thread has never broken.
+g: a vein (of) / tenderness / never / broken
+y: 一脈/jat1 mak6/0 ; 溫柔/wan1 jau4/1 ; 從未/cung4 mei6/2 ; 斷線。/tyun5 sin3/3
+m: 一脉/yí mài/0 ; 温柔/wēn róu/1 ; 从未/cóng wèi/2 ; 断线。/duàn xiàn/3
+t: 一脉/yit55 mak32/0 ; 温柔/vun33 yiu22/1? ; 从未/təŋ22 mi32/2? ; 断线。/hɔn33 ɬein33/3?
+s: Un hilo/0 ; de ternura/1 ; nunca/2 ; se ha roto./3
+f: Un fil/0 ; de tendresse/1 ; ne s'est jamais/2 ; rompu./3
+d: Ein zarter/1 ; Faden/0 ; ist nie/2 ; gerissen./3
+n: 斷線 "the line breaks" is used for kites and phone calls too. 從未 "never (so far)" is written style; Cantonese speech says 從來冇 cung4 loi4 mou5.
+nt: 一 yit55, 脉 mak32, 线 ɬein33 and 从 təŋ22 are in Stephen Li's dictionary; 温柔, 未 and 断 are guesses.

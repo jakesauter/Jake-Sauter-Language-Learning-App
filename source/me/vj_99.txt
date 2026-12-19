@@ -1,0 +1,15 @@
+= 1651 Do you have hand-grabbed pancakes?
+vi: Có/0 ; bánh kếp ngàn lớp không?/1
+ja: 手抓餅{shouzhuabin}/1 ; ありますか？{arimasu ka}/0
+= 1652 Yes, I'll make you one.
+vi: Có,/0 ; tôi/1 ; làm/3 ; cho bạn./2
+ja: ありますよ、{arimasu yo}/0 ; 作って{tsukutte}/1,3 ; あげます。{agemasu}/2
+= 1653 Let me take a picture of you.
+vi: Để tôi/0 ; chụp/2 ; cho bạn/1 ; một/3 ; tấm ảnh./4
+ja: 写真を{shashin o}/3,4 ; 撮って{totte}/0,2 ; あげるよ。{ageru yo}/1
+= 1654 How much? Eight yuan.
+vi: Bao nhiêu tiền?/0 ; Tám/1 ; tệ./2
+ja: いくら？{ikura}/0 ; 八{hachi}/1 ; 元。{gen}/2
+= 1655 Super tasty!
+vi: Siêu/0 ; ngon!/1
+ja: 超{chou}/0 ; うまい！{umai}/1

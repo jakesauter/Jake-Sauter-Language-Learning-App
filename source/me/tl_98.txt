@@ -1,0 +1,10 @@
+= 1651 Do you have hand-grabbed pancakes?
+tl: Mayroon ba kayong/0 ; patong-patong na pancake?/1
+= 1652 Yes, I'll make you one.
+tl: Mayroon,/0 ; igagawa/1,3 ; kita./2
+= 1653 Let me take a picture of you.
+tl: Kukunan/0,2 ; kita/1 ; ng isang/3 ; litrato./4
+= 1654 How much? Eight yuan.
+tl: Magkano?/0 ; Walong/1 ; yuan./2
+= 1655 Super tasty!
+tl: Sobrang/0 ; sarap!/1
