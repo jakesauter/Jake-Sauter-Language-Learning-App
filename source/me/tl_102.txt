@@ -1,0 +1,21 @@
+
+= 1680 Okay, let me give you something.
+tl: Sige,/0 ; hayaan mo akong/1 ; bigyan/2 ; ka/3 ; ng isang bagay./4
+= 1681 Look, take it.
+tl: Tingnan mo,/0 ; kunin mo./1
+= 1682 I'm giving it to you.
+tl: Ireregalo/1 ; ko/0 ; ito sa iyo./2
+= 1683 That's yours now.
+tl: Iyo na/1,2 ; iyan./0
+= 1684 Do you like my perfume?
+tl: Gusto mo ba/0,1 ; ang pabango/3 ; ko?/2
+= 1685 Yes, but him or it?
+tl: Oo,/0 ; pero/1 ; siya/2 ; o/3 ; iyon?/4
+= 1686 I don't like grammar.
+tl: Ayoko/0,1 ; ng gramatika./2
+= 1687 Oh, she's talking with the other woman.
+tl: Ay,/0 ; kausap/5 ; niya/1 ; ang/2 ; ibang/3 ; babae./4
+= 1688 Oh my goodness!
+tl: Ay,/0 ; Nanay ko!/1
+= 1689 Okay, let's start this over.
+tl: Sige,/0 ; magsimula/3 ; tayo/1 ; ulit./2

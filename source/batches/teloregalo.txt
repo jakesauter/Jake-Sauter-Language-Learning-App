@@ -1,0 +1,109 @@
+@ I'm Giving It to You | Okay, let me give you something.
+g: okay, / let me / give (as a gift) / you / something.
+y: 好，/hou2/0 ; 等我/dang2 ngo5/1 ; 送/sung3/2 ; 你/nei5/3 ; 啲嘢。/di1 je5/4
+m: 好，/hǎo/0 ; 让我/ràng wǒ/1 ; 送/sòng/2 ; 你/nǐ/3 ; 点东西。/diǎn dōng xi/4
+t: 好，/hɔu55/0 ; 畀我/i55 ŋɔi33/1 ; 送/ɬəŋ33/2 ; 你/ni33/3 ; 尼嘢。/nai55 yia33/4
+s: Ok,/0 ; déjame/1 ; darte/2,3 ; algo./4
+f: OK,/0 ; laisse-moi/1 ; te/3 ; donner/2 ; quelque chose./4
+d: Okay,/0 ; lass mich/1 ; dir/3 ; etwas/4 ; geben./2
+n: From a reel where a couple turns salsa lyrics into Spanish lessons. Darte = dar "to give" + te "to you", glued onto the end. 送 means "give as a gift" in all three Chinese languages.
+nt: 畀我 i55 ŋɔi33 "let me", 送 ɬəŋ33, 尼 nai55 "some" and 嘢 yia33 "thing" are in Stephen Li's dictionary.
+
+@ I'm Giving It to You | Look, take it.
+g: look, / take it.
+y: 睇吓，/tai2 haa5/0 ; 攞去啦。/lo2 heoi3 laa1/1
+m: 你看，/nǐ kàn/0 ; 拿去吧。/ná qù ba/1
+t: 睇，/hai55/0 ; 拎去啦。/nein55 hui33 la55/1?
+s: Mira,/0 ; toma./1
+f: Regarde,/0 ; tiens./1
+d: Schau,/0 ; nimm./1
+n: Mira and toma are commands: mirar "to look" and tomar "to take". Toma is what you say while holding something out to someone.
+nt: 睇 hai55 and 拎 nein55 "carry in the hand" are in Stephen Li's dictionary; 拎去啦 as "take it" is a guess.
+
+@ I'm Giving It to You | I'm giving it to you.
+g: I / give (as a gift) / to you (it).
+y: 我/ngo5/0 ; 送/sung3/1 ; 畀你。/bei2 nei5/2
+m: 我/wǒ/0 ; 送/sòng/1 ; 给你。/gěi nǐ/2
+t: 我/ŋɔi33/0 ; 送/ɬəŋ33/1 ; 畀你。/i55 ni33/2
+s: Yo/0 ; te lo/2 ; regalo./1
+f: Je/0 ; te l'/2 ; offre./1
+d: Ich/0 ; schenke/1 ; es dir./2
+n: The line from the song. Te = "to you", lo = "it", and both go before the verb, "to you" first. Regalar = "to give as a gift", and un regalo = "a gift". Chinese just leaves "it" out: 我送畀你.
+nt: 我 ŋɔi33, 送 ɬəŋ33 and 畀 i55 are in Stephen Li's dictionary.
+
+@ I'm Giving It to You | That's yours now.
+g: that / now / is yours.
+y: 嗰樣/go2 joeng6/0 ; 而家/ji4 gaa1/1 ; 係你嘅。/hai6 nei5 ge3/2
+m: 那个/nà ge/0 ; 现在/xiàn zài/1 ; 是你的了。/shì nǐ de le/2
+t: 咛个/nein21 gɔi33/0 ; 时下/si22 ha21/1 ; 系你个。/hai32 ni33 gɔi33/2
+s: Eso/0 ; es tuyo/2 ; ahora./1
+f: C'est/0 ; à toi/2 ; maintenant./1
+d: Das/0 ; gehört/2 ; jetzt/1 ; dir./2
+n: Tuyo "yours" stands alone after es. Mi/tu go before a noun (tu perfume), tuyo/mío stand alone (es tuyo).
+nt: 咛个 nein21 gɔi33 "that one", 时下 si22 ha21 "now", 系 hai32 and 你个 ni33 gɔi33 "yours" are all in Stephen Li's dictionary.
+
+@ I'm Giving It to You | Do you like my perfume?
+g: you / like or not / my / perfume?
+y: 你/nei5/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 我啲/ngo5 di1/2 ; 香水？/hoeng1 seoi2/3
+m: 你/nǐ/0 ; 喜不喜欢/xǐ bu xǐ huan/1 ; 我的/wǒ de/2 ; 香水？/xiāng shuǐ/3
+t: 你/ni33/0 ; 钟唔钟意/dzəŋ33 m22 dzəŋ33 yi33/1 ; 我个/ŋɔi33 gɔi33/2 ; 香水？/hiaŋ33 sui55/3
+s: ¿Te gusta/0,1 ; mi/2 ; perfume?/3
+f: Tu aimes/0,1 ; mon/2 ; parfum ?/3
+d: Magst du/0,1 ; mein/2 ; Parfüm?/3
+n: Gustar works backwards: te gusta = "it pleases you". El perfume is masculine, so "I'll give it to you" becomes te lo regalo. Chinese asks with "like-not-like": 鍾唔鍾意, 喜不喜欢.
+nt: 钟意 dzəŋ33 yi33, 唔 m22 and 香水 hiaŋ33 sui55 are in Stephen Li's dictionary.
+
+@ I'm Giving It to You | Yes, but him or it?
+g: yes, / but / is it him / or / that thing?
+y: 係，/hai6/0 ; 但係/daan6 hai6/1 ; 係佢/hai6 keoi5/2 ; 定係/ding6 hai6/3 ; 嗰樣嘢？/go2 joeng6 je5/4
+m: 对，/duì/0 ; 但是/dàn shì/1 ; 是他/shì tā/2 ; 还是/hái shì/3 ; 那个东西？/nà ge dōng xi/4
+t: 系，/hai32/0 ; 但系/an32 hai32/1 ; 系佢/hai32 kui33/2 ; 定系/ein32 hai32/3 ; 咛个嘢？/nein21 gɔi33 yia33/4
+s: Sí,/0 ; pero/1 ; ¿él/2 ; o/3 ; eso?/4
+f: Oui,/0 ; mais/1 ; lui/2 ; ou/3 ; ça ?/4
+d: Ja,/0 ; aber/1 ; er/2 ; oder/3 ; das?/4
+n: The confusion in the reel: lo means "him" or "it" (any masculine thing), so te lo regalo can sound like "I'm giving him to you". Cantonese 佢 has the same double meaning.
+nt: 系 hai32, 但系 an32 hai32, 佢 kui33 and 嘢 yia33 are in Stephen Li's dictionary.
+
+@ I'm Giving It to You | I don't like grammar.
+g: I / don't like / grammar.
+y: 我/ngo5/0 ; 唔鍾意/m4 zung1 ji3/1 ; 文法。/man4 faat3/2
+m: 我/wǒ/0 ; 不喜欢/bù xǐ huan/1 ; 语法。/yǔ fǎ/2
+t: 我/ŋɔi33/0 ; 唔钟意/m22 dzəŋ33 yi33/1 ; 文法。/mun22 fat55/2
+s: No me gusta/0,1 ; la gramática./2
+f: Je n'aime pas/0,1 ; la grammaire./2
+d: Ich mag/0,1 ; keine Grammatik./1,2
+n: No me gusta = "it doesn't please me". Cantonese and Taishanese say 文法 for grammar; Mandarin usually says 语法.
+nt: 唔 m22, 钟意 dzəŋ33 yi33 and 文法 mun22 fat55 are in Stephen Li's dictionary.
+
+@ I'm Giving It to You | Oh, she's talking with the other woman.
+g: oh, / she / with / the other / woman / is talking.
+y: 哦，/o4/0 ; 佢/keoi5/1 ; 同/tung4/2 ; 另一個/ling6 jat1 go3/3 ; 女人/neoi5 jan2/4 ; 講緊嘢。/gong2 gan2 je5/5
+m: 哦，/ó/0 ; 她/tā/1 ; 在跟/zài gēn/2 ; 另一个/lìng yí ge/3 ; 女人/nǚ rén/4 ; 说话。/shuō huà/5
+t: 哦，/ɔ22/0? ; 佢/kui33/1 ; 同/həŋ22/2 ; 𠴛个/kəŋ21 gɔi33/3 ; 女人/nui55 ŋin22/4? ; 讲紧嘢。/gɔŋ55 gin55 yia33/5
+s: Oh,/0 ; ella/1 ; está hablando/5 ; con/2 ; la otra/3 ; mujer./4
+f: Oh,/0 ; elle/1 ; parle/5 ; avec/2 ; l'autre/3 ; femme./4
+d: Oh,/0 ; sie/1 ; redet/5 ; mit/2 ; der anderen/3 ; Frau./4
+n: How he took te lo regalo: she was handing "him" to another woman. Está hablando = "is talking", estar + -ando, like Cantonese 緊 after a verb.
+nt: 佢 kui33, 𠴛个 kəŋ21 gɔi33 "that other one" and 讲 gɔŋ55 are in Stephen Li's dictionary; 女人 and 哦 are guesses.
+
+@ I'm Giving It to You | Oh my goodness!
+g: oh, / my mom!
+y: 哎呀，/ai1 jaa3/0 ; 我嘅媽呀！/ngo5 ge3 maa1 aa3/1
+m: 哎呀，/āi yā/0 ; 我的妈呀！/wǒ de mā ya/1
+t: 哎呀，/ai33 ya33/0? ; 我个妈呀！/ŋɔi33 gɔi33 ma55 a33/1?
+s: ¡Ay,/0 ; mi madre!/1
+f: Oh là là,/0 ; mon Dieu !/1
+d: Ach,/0 ; du meine Güte!/1
+n: Spanish, Cantonese and Mandarin all call out "my mom!" when shocked: ¡ay, mi madre!, 我嘅媽呀, 我的妈呀.
+nt: 妈 ma55 "mother" is in Stephen Li's dictionary; the whole exclamation is a guess.
+
+@ I'm Giving It to You | Okay, let's start this over.
+g: okay, / we / again / start.
+y: 好，/hou2/0 ; 我哋/ngo5 dei6/1 ; 重新/cung4 san1/2 ; 開始。/hoi1 ci2/3
+m: 好，/hǎo/0 ; 我们/wǒ men/1 ; 重新/chóng xīn/2 ; 开始。/kāi shǐ/3
+t: 好，/hɔu55/0 ; 我/ŋɔi21/1 ; 重新/tsəŋ22 ɬin33/2 ; 开始。/hɔi33 tsi55/3
+s: Ok,/0 ; vamos a/1 ; empezar/3 ; de nuevo./2
+f: OK,/0 ; on/1 ; recommence./2,3
+d: Okay,/0 ; wir/1 ; fangen/3 ; noch mal/2 ; an./3
+n: Vamos a + verb = "let's". De nuevo = "again". Taishanese says "we" by changing the tone of 我: ŋɔi33 "I", ŋɔi21 "we".
+nt: 重新 tsəŋ22 ɬin33 and 开始 hɔi33 tsi55 are in Stephen Li's dictionary.
