@@ -1,0 +1,72 @@
+= 1754 Sorry (for a small slip).
+pt: Desculpa./0
+fa: ببخشید.{bebakhshid.}/0
+fw: ببخشید. || bebakhshid.
+la: عذرًا.{ʿudhran.}/0
+eg: معلش. || maʿlesh.
+ms: عفوًا. || ʿafwan.
+he: סליחה.{slicha.}/0
+tr: Pardon./0
+= 1755 I'm sorry (for something serious).
+pt: Me perdoa./0
+fa: معذرت می‌خوام.{mazerat mikhām.}/0
+fw: معذرت می‌خوام. || mazerat mikhām.
+la: أنا آسف جدًا.{anā āsif jiddan.}/0
+eg: أنا آسف بجد. || ana āsif bi-gad.
+ms: أنا كتير آسف. || ana ktīr āsef.
+he: אני מצטער.{ani mitsta'er.}/0
+tr: Özür dilerim./0
+= 1756 Sorry, I'm ten minutes late.
+pt: Desculpa,/0 ; cheguei/1,2 ; dez minutos/3 ; atrasado./2
+fa: ببخشید، ده دقیقه دیر کردم.{bebakhshid, dah daqiqe dir kardam.}/0,1,2,3
+fw: ببخشید، ده دقیقه دیر کردم. || bebakhshid, dah daqiqe dir kardam.
+la: عذرًا، تأخرت عشر دقائق.{ʿudhran, taʾakhkhartu ʿashr daqāʾiq.}/0,1,2,3
+eg: معلش، اتأخرت عشر دقايق. || maʿlesh, itʾakhkhart ʿashar daʾāyeʾ.
+ms: عفوًا، تأخرت عشر دقايق. || ʿafwan, taʾakhkhart ʿashr daʾāyeʾ.
+he: סליחה, איחרתי בעשר דקות.{slicha, ichharti be-eser dakot.}/0,1,2,3
+tr: Pardon,/0 ; on dakika/3 ; geç kaldım./1,2
+= 1757 I'm sorry, I shouldn't have yelled at you.
+pt: Me desculpa,/0 ; eu não devia/1,2 ; ter gritado com você./3,4
+fa: معذرت می‌خوام، نباید سرت داد می‌زدم.{mazerat mikhām, nabāyad saret dād mizadam.}/0,1,2,3,4
+fw: معذرت می‌خوام، نباید سرت داد می‌زدم. || mazerat mikhām, nabāyad saret dād mizadam.
+la: أنا آسف، ما كان يجب أن أصرخ عليك.{anā āsif, mā kāna yajibu an aṣrukha ʿalayk.}/0,1,2,3,4
+eg: أنا آسف، ماكانش لازم أزعقلك. || ana āsif, makansh lāzim azʿaʾlak.
+ms: أنا آسف، ما كان لازم إصرخ عليك. || ana āsef, ma kān lāzem iṣrakh ʿalēk.
+he: אני מצטער, לא הייתי צריך לצעוק עליך.{ani mitsta'er, lo hayiti tsarich lits'ok alecha.}/0,1,2,3,4
+tr: Özür dilerim,/0 ; sana/4 ; bağırmamalıydım./1,2,3
+= 1758 Sorry, I bumped into you.
+pt: Desculpa,/0 ; esbarrei/1 ; em você./2
+fa: ببخشید، خوردم بهتون.{bebakhshid, khordam behetun.}/0,1,2
+fw: ببخشید، خوردم بهتون. || bebakhshid, khordam behetun.
+la: عذرًا، اصطدمت بك.{ʿudhran, iṣṭadamtu bik.}/0,1,2
+eg: معلش، خبطت فيك. || maʿlesh, khabaṭt fīk.
+ms: عفوًا، خبطت فيك. || ʿafwan, khabaṭt fīk.
+he: סליחה, נתקלתי בך.{slicha, nitkalti becha.}/0,1,2
+tr: Pardon,/0 ; size/2 ; çarptım./1
+= 1759 I'm sorry, I lost our wedding ring.
+pt: Me perdoa,/0 ; perdi/1,2 ; nossa/3 ; aliança./4,5
+fa: معذرت می‌خوام، حلقهٔ ازدواجمون رو گم کردم.{mazerat mikhām, halqe-ye ezdevājemun ro gom kardam.}/0,1,2,3,4,5
+fw: معذرت می‌خوام، حلقهٔ ازدواجمون رو گم کردم. || mazerat mikhām, halqe-ye ezdevājemun ro gom kardam.
+la: أنا آسف، أضعتُ خاتم زواجنا.{anā āsif, aḍaʿtu khātam zawājinā.}/0,1,2,3,4,5
+eg: أنا آسف، ضيّعت دبلة جوازنا. || ana āsif, ḍayyaʿt diblit gawazna.
+ms: أنا آسف، ضيّعت محبس جوازنا. || ana āsef, ḍayyaʿt maḥbas jawāzna.
+he: אני מצטער, איבדתי את טבעת הנישואין שלנו.{ani mitsta'er, ibadeti et taba'at ha-nisu'in shelanu.}/0,1,2,3,4,5
+tr: Özür dilerim,/0 ; alyansımızı/3,4,5 ; kaybettim./1,2
+= 1760 Sorry, I knocked your pen off.
+pt: Desculpa,/0 ; derrubei/1,2 ; sua/3 ; caneta./4
+fa: ببخشید، خودکارتون رو انداختم.{bebakhshid, khodkāretun ro andākhtam.}/0,1,2,3,4
+fw: ببخشید، خودکارتون رو انداختم. || bebakhshid, khodkāretun ro andākhtam.
+la: عذرًا، أوقعتُ قلمك.{ʿudhran, awqaʿtu qalamak.}/0,1,2,3,4
+eg: معلش، وقّعت قلمك. || maʿlesh, waʾʾaʿt ʾalamak.
+ms: عفوًا، وقّعت قلمك. || ʿafwan, waʾʾaʿt ʾalamak.
+he: סליחה, הפלתי לך את העט.{slicha, hipalti lecha et ha-et.}/0,1,2,3,4
+tr: Pardon,/0 ; kaleminizi/3,4 ; düşürdüm./1,2
+= 1761 I'm sorry, I cheated on you.
+pt: Me perdoa,/0 ; eu te/1,2 ; traí./3
+fa: معذرت می‌خوام، بهت خیانت کردم.{mazerat mikhām, behet khiyānat kardam.}/0,1,2,3
+fw: معذرت می‌خوام، بهت خیانت کردم. || mazerat mikhām, behet khiyānat kardam.
+la: أنا آسف، لقد خنتك.{anā āsif, laqad khuntuk.}/0,1,2,3
+eg: أنا آسف، خنتك. || ana āsif, khuntik.
+ms: أنا آسف، خنتك. || ana āsef, khuntik.
+he: אני מצטער, בגדתי בך.{ani mitsta'er, bagadeti bach.}/0,1,2,3
+tr: Özür dilerim,/0 ; seni/2 ; aldattım./1,3

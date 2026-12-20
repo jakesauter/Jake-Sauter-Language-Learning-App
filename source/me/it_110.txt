@@ -1,0 +1,16 @@
+= 1754 Sorry (for a small slip).
+it: Scusa./0
+= 1755 I'm sorry (for something serious).
+it: Mi dispiace tanto./0
+= 1756 Sorry, I'm ten minutes late.
+it: Scusa,/0 ; sono/1 ; in ritardo/2 ; di dieci minuti./3
+= 1757 I'm sorry, I shouldn't have yelled at you.
+it: Mi dispiace,/0 ; non avrei dovuto/1,2 ; urlarti contro./3,4
+= 1758 Sorry, I bumped into you.
+it: Mi scusi,/0 ; le sono/2 ; venuto addosso./1
+= 1759 I'm sorry, I lost our wedding ring.
+it: Mi dispiace,/0 ; ho perso/1,2 ; la nostra/3 ; fede nuziale./4,5
+= 1760 Sorry, I knocked your pen off.
+it: Scusa,/0 ; ti ho fatto cadere/1,2,3 ; la penna./4
+= 1761 I'm sorry, I cheated on you.
+it: Mi dispiace,/0 ; ti/2 ; ho tradito./1,3
