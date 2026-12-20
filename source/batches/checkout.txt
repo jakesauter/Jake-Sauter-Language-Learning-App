@@ -1,0 +1,197 @@
+@ Grocery Checkout | I bought a box of pears.
+g: I / bought / one box / pears.
+y: 我/ngo5/0 ; 買咗/maai5 zo2/1 ; 一箱/jat1 soeng1/2 ; 梨。/lei2/3
+m: 我/wǒ/0 ; 买了/mǎi le/1 ; 一箱/yì xiāng/2 ; 梨。/lí/3
+t: 我/ŋɔi33/0 ; 买了/mai33 liau55/1? ; 一箱/yit55 ɬiaŋ215/2 ; 梨。/li225/3
+s: Compré/0,1 ; una caja/2 ; de peras./3
+f: J'ai acheté/0,1 ; une caisse/2 ; de poires./3
+d: Ich habe/0 ; eine Kiste/2 ; Birnen/3 ; gekauft./1
+n: Your real checkout moment. 箱 is a box or crate; a small plastic box is 盒 (Cantonese hap6, Mandarin hé, Taishanese hap215).
+nt: 买 mai33, 箱 ɬiaŋ215, 盒 hap215 and 梨 li225 are in Stephen Li's dictionary; the past marker 了 is a guess.
+
+@ Grocery Checkout | Did you open it and check?
+g: you / have-or-not / open / looked?
+y: 你/nei5/0 ; 有冇/jau5 mou5/1 ; 打開/daa2 hoi1/2 ; 睇過？/tai2 gwo3/3
+m: 你/nǐ/0 ; 有没有/yǒu méiyǒu/1 ; 打开/dǎkāi/2 ; 看过？/kàn guo/3
+t: 你/ni33/0 ; 有冇/yiu33 mɔu33/1 ; 揭开/kɛt33 hɔi33/2 ; 睇过？/hai55 kɔ33/3?
+s: ¿La abriste/1,2 ; para revisarla?/3
+f: Tu l'as ouverte/1,2 ; pour vérifier ?/3
+d: Hast du sie/1 ; aufgemacht/2 ; und nachgeschaut?/3
+n: The question the cashier asked you. Listen for 有冇 jau5 mou5 "have or haven't" at the start: it means a yes/no question about something you did. Other words she might use: 拆開 caak3 hoi1 "unwrap/open up", 檢查 gim2 caa4 "inspect", 睇吓 tai2 haa5 "take a look".
+nt: 有, 冇, 揭开 "open a lid" and 睇 hai55 "look" are in Stephen Li's dictionary; 过 kɔ33 is a guess.
+
+@ Grocery Checkout | Did you check inside the box?
+g: you / looked / box / inside / not yet?
+y: 你/nei5/0 ; 睇咗/tai2 zo2/1 ; 個箱/go3 soeng1/2 ; 入面/jap6 min6/3 ; 未？/mei6/4
+m: 你/nǐ/0 ; 看了/kàn le/1 ; 箱子/xiāngzi/2 ; 里面/lǐmiàn/3 ; 没有？/méiyǒu/4
+t: 你/ni33/0 ; 睇了/hai55 liau55/1? ; 个箱/gɔi33 ɬiaŋ215/2 ; 入面/yip32 mein32/3 ; 未？/mi32/4?
+s: ¿Ya miraste/0,1,4 ; dentro de/3 ; la caja?/2
+f: Tu as déjà regardé/0,1,4 ; dans/3 ; la boîte ?/2
+d: Hast du schon/0,4 ; in die Kiste/2,3 ; geschaut?/1
+n: Another way to ask the same thing. A question ending in 未 mei6 / 没有 méiyǒu means "…yet?". Answer 睇咗 "looked already" or 未 "not yet".
+nt: 睇, 箱 and 入面 are in Stephen Li's dictionary; 了 and 未 are guesses.
+
+@ Grocery Checkout | Are the pears all OK?
+g: the pears / is-or-isn't / all / no problem?
+y: 啲梨/di1 lei2/0 ; 係咪/hai6 mai6/1 ; 全部/cyun4 bou6/2 ; 冇問題？/mou5 man6 tai4/3
+m: 梨/lí/0 ; 是不是/shì bu shì/1 ; 全部/quánbù/2 ; 没问题？/méi wèntí/3
+t: 梨/li225/0 ; 系唔系/hai32 m22 hai32/1 ; 全部/tun22 bu32/2 ; 冇问题？/mɔu33 mun32 hai22/3
+s: ¿Las peras/0 ; están/1 ; todas/2 ; bien?/3
+f: Les poires/0 ; sont/1 ; toutes/2 ; bonnes ?/3
+d: Sind/1 ; die Birnen/0 ; alle/2 ; in Ordnung?/3
+n: 係咪 hai6 mai6 "is it or not" turns a sentence into a yes/no question. 冇問題 "no problem" = fine, OK.
+nt: 系, 唔, 全部 tun22 bu32, 冇 and 问题 mun32 hai22 are in Stephen Li's dictionary.
+
+@ Grocery Checkout | Are any of them bad?
+g: have-or-not / rotten ones?
+y: 有冇/jau5 mou5/0 ; 爛嘅？/laan6 ge3/1
+m: 有没有/yǒu méiyǒu/0 ; 烂的？/làn de/1
+t: 有冇/yiu33 mɔu33/0 ; 烂个？/lan32 gɔi33/1?
+s: ¿Hay alguna/0 ; podrida?/1
+f: Il y en a/0 ; des abîmées ?/1
+d: Sind welche/0 ; faul?/1
+n: 爛 laan6 means rotten or damaged (also "broken"). For bruised fruit you may hear 撞瘀 zong6 jyu2 "bumped and bruised" or 壞 waai6 "gone bad".
+nt: 有, 冇 and 烂 lan32 "to rot" are in Stephen Li's dictionary; 个 for "ones" is a guess.
+
+@ Grocery Checkout | Do you want to check them first?
+g: you / want-or-not / look a bit / first?
+y: 你/nei5/0 ; 要唔要/jiu3 m4 jiu3/1 ; 睇吓/tai2 haa5/2 ; 先？/sin1/3
+m: 你/nǐ/0 ; 要不要/yào bu yào/1 ; 先/xiān/3 ; 看一下？/kàn yíxià/2
+t: 你/ni33/0 ; 要唔要/yiau33 m22 yiau33/1? ; 睇下/hai55 ha21/2? ; 先？/ɬein33/3
+s: ¿Quieres/0,1 ; revisarlas/2 ; primero?/3
+f: Tu veux/0,1 ; les vérifier/2 ; d'abord ?/3
+d: Willst du/0,1 ; sie zuerst/3 ; anschauen?/2
+n: Cantonese puts 先 "first" at the very end; Mandarin puts it before the verb. 要唔要 "want or not" is the yes/no form of 要.
+nt: 睇 and 先 ɬein33 are in Stephen Li's dictionary; 要 and 下 are guesses.
+
+@ Grocery Checkout | Yes, I checked.
+g: yes, / I / looked already.
+y: 有，/jau5/0 ; 我/ngo5/1 ; 睇咗喇。/tai2 zo2 laa3/2
+m: 有，/yǒu/0 ; 我/wǒ/1 ; 看过了。/kàn guo le/2
+t: 有，/yiu33/0 ; 我/ŋɔi33/1 ; 睇过了。/hai55 kɔ33 liau55/2?
+s: Sí,/0 ; ya/2 ; las revisé./1,2
+f: Oui,/0 ; j'ai/1 ; déjà vérifié./2
+d: Ja,/0 ; ich habe/1 ; schon nachgeschaut./2
+n: To answer a 有冇 question, repeat the verb part: 有 "yes (I did)" or 冇 "no (I didn't)". No word for "yes" needed.
+nt: 有 and 睇 are in Stephen Li's dictionary; 过了 is a guess.
+
+@ Grocery Checkout | No, I haven't checked yet.
+g: no, / I / not yet / looked.
+y: 冇，/mou5/0 ; 我/ngo5/1 ; 未/mei6/2 ; 睇。/tai2/3
+m: 没有，/méiyǒu/0 ; 我/wǒ/1 ; 还没/hái méi/2 ; 看。/kàn/3
+t: 冇，/mɔu33/0 ; 我/ŋɔi33/1 ; 未/mi32/2? ; 睇。/hai55/3
+s: No,/0 ; todavía no/2 ; las revisé./1,3
+f: Non,/0 ; je n'ai pas encore/1,2 ; vérifié./3
+d: Nein,/0 ; ich habe/1 ; noch nicht/2 ; nachgeschaut./3
+n: 未 mei6 "not yet" is softer than 冇 "didn't": it suggests you still could.
+nt: 冇 and 睇 are in Stephen Li's dictionary; 未 is a guess.
+
+@ Grocery Checkout | Let me check now.
+g: let me / now / look a bit.
+y: 等我/dang2 ngo5/0 ; 而家/ji4 gaa1/1 ; 睇吓。/tai2 haa5/2
+m: 让我/ràng wǒ/0 ; 现在/xiànzài/1 ; 看一下。/kàn yíxià/2
+t: 等我/aŋ55 ŋɔi33/0 ; 而家/yi22 ka33/1? ; 睇下。/hai55 ha21/2?
+s: Déjame/0 ; revisarlas/2 ; ahora./1
+f: Laisse-moi/0 ; vérifier/2 ; maintenant./1
+d: Lass mich/0 ; jetzt/1 ; nachschauen./2
+n: 等我 "let me" literally "wait for me". Useful whenever you need a second.
+nt: 等 aŋ55 "to let" is in Stephen Li's dictionary; 而家 and 下 are guesses.
+
+@ Grocery Checkout | They're all fine.
+g: all / also / no problem.
+y: 全部/cyun4 bou6/0 ; 都/dou1/1 ; 冇問題。/mou5 man6 tai4/2
+m: 全部/quánbù/0 ; 都/dōu/1 ; 没问题。/méi wèntí/2
+t: 全部/tun22 bu32/0 ; 都/u33/1 ; 冇问题。/mɔu33 mun32 hai22/2
+s: Todas/0 ; están/1 ; bien./2
+f: Elles sont/1 ; toutes/0 ; bonnes./2
+d: Alle/0 ; sind/1 ; in Ordnung./2
+n: 都 "all, also" always comes after 全部 "all": you say "all" twice in Chinese.
+nt: 全部, 都 u33, 冇 and 问题 are in Stephen Li's dictionary.
+
+@ Grocery Checkout | One is bad. Can I swap it?
+g: have one / rotten already, / can-or-can't / swap?
+y: 有個/jau5 go3/0 ; 爛咗，/laan6 zo2/1 ; 可唔可以/ho2 m4 ho2 ji5/2 ; 換？/wun6/3
+m: 有一个/yǒu yí ge/0 ; 烂了，/làn le/1 ; 可以/kěyǐ/2 ; 换吗？/huàn ma/3
+t: 有个/yiu33 gɔi33/0 ; 烂了，/lan32 liau55/1? ; 可唔可以/hɔ55 m22 hɔ55 yi21/2 ; 换？/vɔn32/3
+s: Hay una/0 ; mala./1 ; ¿Puedo/2 ; cambiarla?/3
+f: Il y en a une/0 ; abîmée./1 ; Je peux/2 ; l'échanger ?/3
+d: Eine ist/0 ; schlecht./1 ; Kann ich/2 ; sie umtauschen?/3
+n: 換 wun6 "swap, exchange". You could also say 換過個 wun6 gwo3 go3 "swap for another one".
+nt: 个, 烂, 可以 and 换 vɔn32 are in Stephen Li's dictionary; 了 is a guess.
+
+@ Grocery Checkout | Do you need a bag?
+g: want-or-not / plastic bag?
+y: 要唔要/jiu3 m4 jiu3/0 ; 膠袋？/gaau1 doi2/1
+m: 要不要/yào bu yào/0 ; 袋子？/dàizi/1
+t: 要唔要/yiau33 m22 yiau33/0? ; 胶袋？/gau33 ɔi325/1?
+s: ¿Necesitas/0 ; bolsa?/1
+f: Il vous faut/0 ; un sac ?/1
+d: Brauchen Sie/0 ; eine Tüte?/1
+n: The most common checkout question. 膠袋 "plastic bag"; bags often cost extra, so you may hear 袋要錢 "bags cost money".
+nt: 袋 ɔi325 is in Stephen Li's dictionary; 要 and 胶 are guesses.
+
+@ Grocery Checkout | No bag, thanks.
+g: no need / bag, / thanks.
+y: 唔使/m4 sai2/0 ; 袋，/doi2/1 ; 唔該。/m4 goi1/2
+m: 不用/búyòng/0 ; 袋子，/dàizi/1 ; 谢谢。/xièxie/2
+t: 唔使/m22 sɔi55/0 ; 袋，/ɔi325/1 ; 唔该。/m22 gɔi33/2
+s: No necesito/0 ; bolsa,/1 ; gracias./2
+f: Pas besoin/0 ; de sac,/1 ; merci./2
+d: Keine/0 ; Tüte,/1 ; danke./2
+n: 唔使 m4 sai2 "no need". Want one? Say 要一個，唔該 jiu3 jat1 go3, m4 goi1 "one, please". 唔該 is the "thanks" for a service.
+nt: 唔使 m22 sɔi55, 袋 and 唔该 m22 gɔi33 are in Stephen Li's dictionary.
+
+@ Grocery Checkout | Cash or card?
+g: cash / or / swipe card?
+y: 現金/jin6 gam1/0 ; 定/ding6/1 ; 碌卡？/luk1 kaat1/2
+m: 现金/xiànjīn/0 ; 还是/háishi/1 ; 刷卡？/shuākǎ/2
+t: 现金/yen32 gim33/0? ; 定/ten32/1? ; 碌卡？/luk55 ka55/2?
+s: ¿Efectivo/0 ; o/1 ; tarjeta?/2
+f: Espèces/0 ; ou/1 ; carte ?/2
+d: Bar/0 ; oder/1 ; mit Karte?/2
+n: 定 ding6 means "or" in a question. 碌卡 luk1 kaat1 "swipe card" (Mandarin 刷卡 shuākǎ). Card and phone pay are also 拍卡 paak3 kaat1 "tap card" / 用手機 "by phone".
+nt: 卡 ka55 "card" is in Stephen Li's dictionary; the rest is a guess.
+
+@ Grocery Checkout | Card, please.
+g: swipe card, / please.
+y: 碌卡，/luk1 kaat1/0 ; 唔該。/m4 goi1/1
+m: 刷卡，/shuākǎ/0 ; 谢谢。/xièxie/1
+t: 碌卡，/luk55 ka55/0? ; 唔该。/m22 gɔi33/1
+s: Con tarjeta,/0 ; por favor./1
+f: Par carte,/0 ; s'il vous plaît./1
+d: Mit Karte,/0 ; bitte./1
+n: For cash: 現金，唔該 jin6 gam1, m4 goi1.
+nt: 唔该 is in Stephen Li's dictionary; 碌卡 is a guess.
+
+@ Grocery Checkout | Do you have a membership card?
+g: you / have-or-not / member card?
+y: 你/nei5/0 ; 有冇/jau5 mou5/1 ; 會員卡？/wui6 jyun4 kaat1/2
+m: 你/nǐ/0 ; 有没有/yǒu méiyǒu/1 ; 会员卡？/huìyuán kǎ/2
+t: 你/ni33/0 ; 有冇/yiu33 mɔu33/1 ; 会员卡？/vui32 yen22 ka55/2?
+s: ¿Tienes/0,1 ; tarjeta de socio?/2
+f: Vous avez/0,1 ; une carte de fidélité ?/2
+d: Haben Sie/0,1 ; eine Kundenkarte?/2
+n: Answer 冇 mou5 "no" or 有 jau5 "yes" and hand it over. Again the 有冇 pattern.
+nt: 有 and 冇 are in Stephen Li's dictionary; 会员 is a guess.
+
+@ Grocery Checkout | Do you want the receipt?
+g: want-or-not / receipt?
+y: 要唔要/jiu3 m4 jiu3/0 ; 單？/daan1/1
+m: 要不要/yào bu yào/0 ; 小票？/xiǎopiào/1
+t: 要唔要/yiau33 m22 yiau33/0? ; 单？/an335/1
+s: ¿Quieres/0 ; el recibo?/1
+f: Vous voulez/0 ; le ticket ?/1
+d: Möchten Sie/0 ; den Beleg?/1
+n: Cantonese just says 單 daan1 "slip". Mandarin: 小票 xiǎopiào in shops (mainland), 发票 fāpiào in Taiwan. Reply 唔使 m4 sai2 "no need" or 要 jiu3 "yes".
+nt: 单 an335 "bill" is in Stephen Li's dictionary; 要 is a guess.
+
+@ Grocery Checkout | Sorry, I didn't understand. Could you say it slower?
+g: sorry, / I / hear not understand, / can-or-can't / say slower?
+y: 唔好意思，/m4 hou2 ji3 si1/0 ; 我/ngo5/1 ; 聽唔明，/teng1 m4 ming4/2 ; 可唔可以/ho2 m4 ho2 ji5/3 ; 講慢啲？/gong2 maan6 di1/4
+m: 不好意思，/bù hǎo yìsi/0 ; 我/wǒ/1 ; 听不懂，/tīng bu dǒng/2 ; 可以/kěyǐ/3 ; 说慢一点吗？/shuō màn yìdiǎn ma/4
+t: 唔好意思，/m22 hɔu55 yi33 ɬu33/0 ; 我/ŋɔi33/1 ; 听唔明，/heŋ33 m22 mein22/2? ; 可唔可以/hɔ55 m22 hɔ55 yi21/3 ; 讲慢啲？/gɔŋ55 man32 nit55/4?
+s: Perdón,/0 ; no/2 ; entendí./1,2 ; ¿Puedes/3 ; hablar más despacio?/4
+f: Pardon,/0 ; je n'ai pas/1,2 ; compris./2 ; Vous pouvez/3 ; parler plus lentement ?/4
+d: Entschuldigung,/0 ; ich habe/1 ; das nicht verstanden./2 ; Können Sie/3 ; langsamer sprechen?/4
+n: Your rescue line, so nothing is embarrassing. Shorter: 講多次 gong2 do1 ci3 "say it again", or 我淨係識少少 "I only know a little".
+nt: 唔好意思, 明 mein22 "understand", 讲 and 慢 man32 are in Stephen Li's dictionary; 听 and 啲 are guesses.
