@@ -1,0 +1,81 @@
+= 1745 After his class reunion, my husband dragged me to karaoke.
+pt: Depois da/3 ; reunião da turma,/1,2 ; meu marido/0 ; insistiu em/4 ; me levar/5 ; ao karaokê./6
+fa: شوهرم بعد از دورهمی هم‌کلاسی‌ها اصرار کرد منو ببره کارائوکه.{shoharam bad az dorhami-ye hamkelāsihā esrār kard mano bebare kārāoke.}/0,1,2,3,4,5,6
+fw: شوهرم بعد از دورهمی هم‌کلاسی‌ها اصرار کرد منو ببره کارائوکه. || shoharam bad az dorhami-ye hamkelāsihā esrār kard mano bebare kārāoke.
+la: بعد لقاء زملاء الدراسة، أصرّ زوجي على أخذي إلى الكاريوكي.{baʿd liqāʾ zumalāʾ ad-dirāsa, aṣarra zawjī ʿalā akhdhī ilā al-kārīyūkī.}/0,1,2,3,4,5,6
+eg: جوزي بعد لمّة الدفعة صمّم ياخدني كاريوكي. || gōzi baʿd lammit id-dufʿa ṣammim yakhudni karyōki.
+ms: جوزي بعد لمّة رفقات المدرسة أصرّ ياخدني ع الكاريوكي. || jōzi baʿd lammet rfaʾāt il-madrase aṣarr yākhedni ʿal-karyōki.
+he: אחרי מפגש המחזור, בעלי התעקש לגרור אותי לקריוקי.{acharei mifgash ha-machzor, ba'ali hit'akesh ligror oti le-karioki.}/0,1,2,3,4,5,6
+tr: Kocam/0 ; sınıf buluşmasından/1,2 ; sonra/3 ; beni/5 ; karaokeye/6 ; sürükledi./4,5
+= 1746 Bro, who did you see? Does it hurt that much?
+pt: Mano,/0 ; quem/2 ; você viu?/1,3 ; Dói/5 ; tanto assim?/4
+fa: داداش، کی رو دیدی؟ اینقدر درد داره؟{dādāsh, ki ro didi? inqadr dard dāre?}/0,1,2,3,4,5
+fw: داداش، کی رو دیدی؟ اینقدر درد داره؟ || dādāsh, ki ro didi? inqadr dard dāre?
+la: يا أخي، مَن رأيت؟ أيؤلمك إلى هذا الحد؟{yā akhī, man raʾayt? a-yuʾlimuka ilā hādhā al-ḥadd?}/0,1,2,3,4,5
+eg: يا عم، شفت مين؟ للدرجة دي واجعك؟ || ya ʿamm, shuft mīn? lid-daraga di wagʿak?
+ms: خيي، شو شفت مين؟ لهالدرجة بيوجعك؟ || khayyi, shift mīn? la-had-daraje byūjaʿak?
+he: אחי, את מי ראית? כואב לך כל כך?{achi, et mi ra'ita? ko'ev lecha kol kach?}/0,1,2,3,4,5
+tr: Abi,/0 ; kimi/2 ; gördün?/1,3 ; Bu kadar/4 ; acıyor mu?/5
+= 1747 As if I never had a first love.
+pt: Como se/0,1 ; eu/2 ; nunca tivesse tido/3 ; um primeiro amor./4
+fa: انگار من عشق اول نداشتم.{engār man eshq-e avval nadāshtam.}/0,1,2,3,4
+fw: انگار من عشق اول نداشتم. || engār man eshq-e avval nadāshtam.
+la: كأنني لم يكن لي حبّ أول.{kaʾannanī lam yakun lī ḥubb awwal.}/0,1,2,3,4
+eg: كأني ماكانش عندي حب أوّل. || kaʾinni makansh ʿandi ḥubb awwil.
+ms: كأنّو أنا ما كان عندي حب أوّل. || kaʾanno ana ma kān ʿandi ḥobb awwal.
+he: כאילו לי לא הייתה אהבה ראשונה.{ke'ilu li lo hayta ahava rishona.}/0,1,2,3,4
+tr: Sanki/0,1 ; benim/2 ; ilk aşkım/4 ; olmamış gibi./3
+= 1748 Later I had him by my side and a home behind me.
+pt: Depois/0 ; eu/1 ; tive ele/3 ; ao meu lado/2 ; e um lar/5 ; atrás de mim./4
+fa: بعدها او کنارم بود و خانه پشتم.{badhā u kenāram bud va khāne poshtam.}/0,1,2,3,4,5
+fw: بعدها اون کنارم بود و خونه پشتم. || badhā un kenāram bud o khune poshtam.
+la: لاحقًا صار هو بجانبي وبيتٌ خلفي.{lāḥiqan ṣāra huwa bi-jānibī wa-baytun khalfī.}/0,1,2,3,4,5
+eg: بعدين بقى هو جنبي وبيت ورايا. || baʿdēn baʾa huwwa gambi w bēt warāya.
+ms: بعدين صار هوّي حدّي وبيت ورايي. || baʿdēn ṣār huwwe ḥaddi w bēt warāyi.
+he: אחר כך היה לי אותו לצידי ובית מאחוריי.{achar kach haya li oto le-tsidi u-vayit me-achorai.}/0,1,2,3,4,5
+tr: Sonra/0 ; yanımda/2 ; o,/3 ; arkamda/4 ; bir yuvam vardı./1,5
+= 1749 But I only want to ask you one thing: did you ever love me?
+pt: Mas/0 ; eu só quero/1,2 ; te perguntar/3 ; uma coisa:/4 ; você/5 ; já me amou?/6,7
+fa: ولی فقط می‌خوام یه چیز ازت بپرسم: هیچ‌وقت دوستم داشتی؟{vali faqat mikhām ye chiz azat beporsam: hichvaqt dustam dāshti?}/0,1,2,3,4,5,6,7
+fw: ولی فقط می‌خوام یه چیز ازت بپرسم: هیچ‌وقت دوستم داشتی؟ || vali faqat mikhām ye chiz azat beporsam: hichvaqt dustam dāshti?
+la: لكنني أريد أن أسألك شيئًا واحدًا: هل أحببتني يومًا؟{lākinnanī urīd an asʾalaka shayʾan wāḥidan: hal aḥbabtanī yawman?}/0,1,2,3,4,5,6,7
+eg: بس عايزة أسألك سؤال واحد: حبّيتني قبل كده؟ || bass ʿayza asʾalak suʾāl wāḥid: ḥabbetni ʾabl kida?
+ms: بس بدي إسألك شغلة وحدة: حبّيتني شي مرّة؟ || bass baddi isʾalak shaghle waḥde: ḥabbētni shi marra?
+he: אבל אני רק רוצה לשאול אותך דבר אחד: אהבת אותי פעם?{aval ani rak rotsa lish'ol otcha davar echad: ahavta oti pa'am?}/0,1,2,3,4,5,6,7
+tr: Ama/0 ; sana/3 ; sadece/2 ; bir şey/4 ; sormak istiyorum:/1,2,3 ; beni/5 ; hiç sevdin mi?/6,7
+= 1750 I crossed mountains just to hold you, a fantasy.
+pt: Atravessei montanhas/0 ; só para/1 ; poder/2 ; te abraçar,/3,4 ; uma fantasia./5
+fa: از کوه‌ها گذشتم فقط تا بغلت کنم، یه خیال.{az kuhhā gozashtam faqat tā baghalet konam, ye khiyāl.}/0,1,2,3,4,5
+fw: از کوه‌ها گذشتم فقط تا بغلت کنم، یه خیال. || az kuhhā gozashtam faqat tā baghalet konam, ye khiyāl.
+la: عبرتُ الجبال فقط لأعانقك، وهمًا.{ʿabartu al-jibāl faqaṭ li-uʿāniqak, wahman.}/0,1,2,3,4,5
+eg: عدّيت الجبال بس عشان أحضنك، مجرد خيال. || ʿaddēt il-gibāl bass ʿashān aḥḍunak, mugarrad khayāl.
+ms: قطعت الجبال بس لإحضنك، خيال. || ʾaṭaʿt il-jbēl bass la-iḥḍnak, khayāl.
+he: חציתי הרים רק כדי לחבק אותך, פנטזיה.{chatsiti harim rak kedei lechabek otcha, fantazya.}/0,1,2,3,4,5
+tr: Dağları aştım/0 ; sadece/1 ; sana/3 ; sarılabilmek için,/2,4 ; bir hayal./5
+= 1751 Later you married your ideal, and I married a suitable match.
+pt: Depois/0 ; você/1 ; casou com/2 ; seu ideal,/3 ; e eu/4 ; casei com/5 ; um bom partido./6
+fa: بعدها تو با ایده‌آلت ازدواج کردی و من با یه وصلهٔ هم‌شأن.{badhā to bā ideālet ezdevāj kardi va man bā ye vasle-ye hamshaʾn.}/0,1,2,3,4,5,6
+fw: بعدش تو با ایده‌آلت ازدواج کردی، منم با یکی هم‌شأن خودم. || badesh to bā ideālet ezdevāj kardi, manam bā yeki hamshaʾn-e khodam.
+la: لاحقًا تزوّجتَ مثالك، وتزوّجتُ من يكافئني.{lāḥiqan tazawwajta mithālak, wa-tazawwajtu man yukāfiʾunī.}/0,1,2,3,4,5,6
+eg: بعدين إنت اتجوّزت حلمك، وأنا اتجوّزت حد من مستوايا. || baʿdēn inta itgawwizt ḥilmak, w ana itgawwizt ḥadd min mustawāya.
+ms: بعدين إنت تجوّزت حلمك، وأنا تجوّزت حدا من مستوايي. || baʿdēn inta tjawwazt ḥelmak, w ana tjawwazt ḥada min mestawāyi.
+he: אחר כך אתה התחתנת עם האידיאל שלך, ואני התחתנתי עם שידוך מתאים.{achar kach ata hitchatanta im ha-ide'al shelcha, va-ani hitchatanti im shiduch mat'im.}/0,1,2,3,4,5,6
+tr: Sonra/0 ; sen/1 ; idealinle/3 ; evlendin,/2 ; ben de/4 ; dengimle/6 ; evlendim./5
+= 1752 Love or not, what does it matter?
+pt: Amar/0 ; ou/1 ; não amar,/2 ; que importa?/3
+fa: عشق یا بی‌عشقی، چه فرقی می‌کنه؟{eshq yā bieshqi, che farqi mikone?}/0,1,2,3
+fw: عشق یا بی‌عشقی، چه فرقی می‌کنه؟ || eshq yā bieshqi, che farqi mikone?
+la: الحبّ أو عدمه، ما الضرر؟{al-ḥubb aw ʿadamuhu, mā aḍ-ḍarar?}/0,1,2,3
+eg: حب ولا مش حب، تفرق في إيه؟ || ḥubb walla mish ḥubb, tifraʾ fi ʾēh?
+ms: حب أو ما حب، شو بتفرق؟ || ḥobb aw ma ḥobb, shu btefreʾ?
+he: לאהוב או לא לאהוב, מה זה משנה?{le'ehov o lo le'ehov, ma ze meshane?}/0,1,2,3
+tr: Sevmek/0 ; ya da/1 ; sevmemek,/2 ; ne fark eder?/3
+= 1753 Same bed, different dreams.
+pt: Mesma cama,/0 ; sonhos diferentes./1
+fa: یک بستر، دو رؤیا.{yek bestar, do roʾyā.}/0,1
+fw: یه تخت، دو تا خواب. || ye takht, do tā khāb.
+la: سريرٌ واحد وأحلامٌ مختلفة.{sarīrun wāḥid wa-aḥlāmun mukhtalifa.}/0,1
+eg: سرير واحد وأحلام مختلفة. || sirīr wāḥid w aḥlām mukhtalifa.
+ms: تخت واحد وأحلام مختلفة. || takht wāḥed w aḥlām mekhtelfe.
+he: אותה מיטה, חלומות שונים.{ota mita, chalomot shonim.}/0,1
+tr: Aynı yatak,/0 ; farklı rüyalar./1

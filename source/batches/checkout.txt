@@ -13,12 +13,12 @@ nt: 买 mai33, 箱 ɬiaŋ215, 盒 hap215 and 梨 li225 are in Stephen Li's dicti
 g: you / have-or-not / open / looked?
 y: 你/nei5/0 ; 有冇/jau5 mou5/1 ; 打開/daa2 hoi1/2 ; 睇過？/tai2 gwo3/3
 m: 你/nǐ/0 ; 有没有/yǒu méiyǒu/1 ; 打开/dǎkāi/2 ; 看过？/kàn guo/3
-t: 你/ni33/0 ; 有冇/yiu33 mɔu33/1 ; 揭开/kɛt33 hɔi33/2 ; 睇过？/hai55 kɔ33/3?
+t: 你/ni33/0 ; 有冇/yiu33 mɔu33/1 ; 揭开/kɛt33 hɔi33/2 ; 睇过？/hai55 gɔ33/3
 s: ¿La abriste/1,2 ; para revisarla?/3
 f: Tu l'as ouverte/1,2 ; pour vérifier ?/3
 d: Hast du sie/1 ; aufgemacht/2 ; und nachgeschaut?/3
 n: The question the cashier asked you. Listen for 有冇 jau5 mou5 "have or haven't" at the start: it means a yes/no question about something you did. Other words she might use: 拆開 caak3 hoi1 "unwrap/open up", 檢查 gim2 caa4 "inspect", 睇吓 tai2 haa5 "take a look".
-nt: 有, 冇, 揭开 "open a lid" and 睇 hai55 "look" are in Stephen Li's dictionary; 过 kɔ33 is a guess.
+nt: 有, 冇, 揭开 "open a lid" and 睇 hai55 "look" are in Stephen Li's dictionary; 过 gɔ33 "pass" is in it too.
 
 @ Grocery Checkout | Did you check inside the box?
 g: you / looked / box / inside / not yet?
@@ -68,12 +68,12 @@ nt: 睇 and 先 ɬein33 are in Stephen Li's dictionary; 要 and 下 are guesses.
 g: yes, / I / looked already.
 y: 有，/jau5/0 ; 我/ngo5/1 ; 睇咗喇。/tai2 zo2 laa3/2
 m: 有，/yǒu/0 ; 我/wǒ/1 ; 看过了。/kàn guo le/2
-t: 有，/yiu33/0 ; 我/ŋɔi33/1 ; 睇过了。/hai55 kɔ33 liau55/2?
+t: 有，/yiu33/0 ; 我/ŋɔi33/1 ; 睇过了。/hai55 gɔ33 liau55/2?
 s: Sí,/0 ; ya/2 ; las revisé./1,2
 f: Oui,/0 ; j'ai/1 ; déjà vérifié./2
 d: Ja,/0 ; ich habe/1 ; schon nachgeschaut./2
 n: To answer a 有冇 question, repeat the verb part: 有 "yes (I did)" or 冇 "no (I didn't)". No word for "yes" needed.
-nt: 有 and 睇 are in Stephen Li's dictionary; 过了 is a guess.
+nt: 有 and 睇 are in Stephen Li's dictionary; 了 is a guess.
 
 @ Grocery Checkout | No, I haven't checked yet.
 g: no, / I / not yet / looked.

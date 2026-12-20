@@ -1,0 +1,98 @@
+@ Karaoke After the Reunion | After his class reunion, my husband dragged me to karaoke.
+g: husband / went to / class reunion / after, / insisted / drag me / to karaoke.
+y: 老公/lou5 gung1/0 ; 去完/heoi3 jyun4/1 ; 同學會/tung4 hok6 wui2/2 ; 之後，/zi1 hau6/3 ; 硬要/ngaang6 jiu3/4 ; 拉我/laai1 ngo5/5 ; 去唱K。/heoi3 coeng3 kei1/6
+m: 老公/lǎogōng/0 ; 参加完/cānjiā wán/1 ; 同学聚会/tóngxué jùhuì/2 ; 后，/hòu/3 ; 非要/fēi yào/4 ; 拉我/lā wǒ/5 ; 来KTV。/lái KTV/6
+t: 老公/lɔu55 gəŋ21/0 ; 去完/hui33 yen22/1? ; 同学聚会/həŋ22 hɔk32 dui32 vɔi32/2 ; 之后，/dzi33 həu32/3? ; 硬要/ŋaŋ32 yiau33/4? ; 拉我/lai33 ŋɔi33/5 ; 去唱K。/hui33 tsiaŋ33 kei33/6?
+s: Después de/3 ; su reunión de clase,/1,2 ; mi marido/0 ; se empeñó en/4 ; llevarme/5 ; al karaoke./6
+f: Après/3 ; sa réunion d'anciens élèves,/1,2 ; mon mari/0 ; a tenu à/4 ; m'emmener/5 ; au karaoké./6
+d: Nach/3 ; seinem Klassentreffen/1,2 ; wollte mein Mann/0,4 ; mich unbedingt/5 ; zum Karaoke schleppen./6
+n: From a karaoke reel: the wife sings a heartbreak song and side-eyes her husband, who's belting it like it's about his first love. 非要 fēi yào "absolutely must" = insisted. KTV is karaoke in Mandarin; Cantonese says 唱K coeng3 kei1 "sing K".
+nt: 老公, 同学, 聚会 and 拉 lai33 are in Stephen Li's dictionary; the rest is a guess.
+
+@ Karaoke After the Reunion | Bro, who did you see? Does it hurt that much?
+g: bro, / saw / who / ? / that / painful?
+y: 大佬，/daai6 lou2/0 ; 見到/gin3 dou2/1 ; 邊個/bin1 go3/2 ; 呀？/aa3/3 ; 咁/gam3/4 ; 痛咩？/tung3 me1/5
+m: 哥，/gē/0 ; 看到/kàn dào/1 ; 谁/shéi/2 ; 了啊？/le a/3 ; 这么/zhème/4 ; 痛吗？/tòng ma/5
+t: 大佬，/ai32 lɔu55/0? ; 见到/gein33 au33/1 ; 阿谁/a33 sui215/2 ; 啊？/a33/3? ; 咁/gam33/4? ; 赤？/tiak33/5
+s: Hermano,/0 ; ¿a quién/2 ; viste?/1,3 ; ¿Tanto/4 ; te duele?/5
+f: Frérot,/0 ; t'as vu/1,3 ; qui ?/2 ; Ça fait/4 ; si mal ?/5
+d: Bruder,/0 ; wen/2 ; hast du gesehen?/1,3 ; Tut es/5 ; so weh?/4
+n: Her caption teasing her husband. 哥 gē "big brother" is a casual way to address a guy. 见到 "saw (and ran into)".
+nt: 见到, 阿谁 "who" and 赤 tiak33 "painful" are in Stephen Li's dictionary.
+
+@ Karaoke After the Reunion | As if I never had a first love.
+g: as if / who / doesn't have / a first love / like.
+y: 搞到/gaau2 dou3/0 ; 好似/hou2 ci5/1 ; 邊個/bin1 go3/2 ; 冇/mou5/3 ; 初戀咁。/co1 lyun2 gam2/4
+m: 搞得/gǎo de/0 ; 谁/shéi/2 ; 还没/hái méi/3 ; 个初恋/ge chūliàn/4 ; 似的。/shìde/1
+t: 搞到/gau55 au33/0? ; 好似/hɔu55 ti21/1 ; 阿谁/a33 sui215/2 ; 冇/mɔu33/3 ; 初恋。/tsɔ33 lun215/4?
+s: Como si/0,1 ; yo/2 ; no hubiera tenido/3 ; un primer amor./4
+f: Comme si/0,1 ; je/2 ; n'avais jamais eu/3 ; de premier amour./4
+d: Als ob/0,1 ; ich/2 ; keine/3 ; erste Liebe gehabt hätte./4
+n: Her comeback: "you act like you're the only one who ever had a first love". 初恋 chūliàn "first love". 搞得…似的 "acting like…" is a handy sarcastic frame.
+nt: 好似, 阿谁 and 冇 are in Stephen Li's dictionary; 初恋 is a guess.
+
+@ Karaoke After the Reunion | Later I had him by my side and a home behind me.
+g: later / I / by my side / have him, / behind me / have home.
+y: 後來/hau6 loi4/0 ; 我/ngo5/1 ; 身邊/san1 bin1/2 ; 有佢，/jau5 keoi5/3 ; 身後/san1 hau6/4 ; 有家。/jau5 gaa1/5
+m: 后来/hòulái/0 ; 我/wǒ/1 ; 身边/shēnbiān/2 ; 有他，/yǒu tā/3 ; 身后/shēnhòu/4 ; 有家。/yǒu jiā/5
+t: 后尾/həu32 mi55/0 ; 我/ŋɔi33/1 ; 身边/sin33 pen33/2? ; 有佢，/yiu33 kui33/3 ; 身后/sin33 həu32/4? ; 有家。/yiu33 ga33/5
+s: Después/0 ; yo/1 ; lo tuve/3 ; a mi lado/2 ; y un hogar/5 ; detrás de mí./4
+f: Plus tard,/0 ; je/1 ; l'avais/3 ; à mes côtés/2 ; et un foyer/5 ; derrière moi./4
+d: Später/0 ; hatte ich/1 ; ihn/3 ; an meiner Seite/2 ; und ein Zuhause/5 ; hinter mir./4
+n: The song she sings back at him. 身边 "body-side" and 身后 "body-behind" mirror each other.
+nt: 后尾 "later", 有, 佢 and 家 ga33 are in Stephen Li's dictionary; 身边 and 身后 are guesses.
+
+@ Karaoke After the Reunion | But I only want to ask you one thing: did you ever love me?
+g: but / I / only want / ask you / one line: / you / loved / ?
+y: 但/daan6/0 ; 我/ngo5/1 ; 只想/zi2 soeng2/2 ; 問你/man6 nei5/3 ; 一句：/jat1 geoi3/4 ; 你/nei5/5 ; 愛過/oi3 gwo3/6 ; 冇？/mou5/7
+m: 但/dàn/0 ; 我/wǒ/1 ; 只想/zhǐ xiǎng/2 ; 问你/wèn nǐ/3 ; 一句：/yí jù/4 ; 你/nǐ/5 ; 爱过/ài guo/6 ; 吗？/ma/7
+t: 但/an32/0? ; 我/ŋɔi33/1 ; 只想/dzi55 ɬiaŋ55/2? ; 问你/mun32 ni33/3 ; 一句：/yit55 gui33/4? ; 你/ni33/5 ; 爱过/ɔi33 gɔ33/6? ; 冇？/mɔu33/7
+s: Pero/0 ; solo/2 ; quiero/1,2 ; preguntarte/3 ; una cosa:/4 ; ¿alguna vez/7 ; me amaste?/5,6
+f: Mais/0 ; je veux/1,2 ; juste te demander/3 ; une chose :/4 ; tu m'as/5 ; déjà aimée ?/6,7
+d: Aber/0 ; ich will/1,2 ; dich nur/3 ; eins fragen:/4 ; hast du/5 ; je geliebt?/6,7
+n: The famous line. 过 guo after a verb = "ever done it": 爱过 "have ever loved". 一句 "one sentence" = one thing.
+nt: 我, 问 mun32, 你, 过 gɔ33 and 冇 are in Stephen Li's dictionary; 爱 and 一句 are guesses.
+
+@ Karaoke After the Reunion | I crossed mountains just to hold you, a fantasy.
+g: cross mountains, climb ridges / only for / can / with you / embrace, / a fantasy.
+y: 翻山越嶺/faan1 saan1 jyut6 leng5/0 ; 只為/zi2 wai6/1 ; 可以/ho2 ji5/2 ; 同你/tung4 nei5/3 ; 擁抱/jung2 pou5/4 ; 一場幻想。/jat1 coeng4 waan6 soeng2/5
+m: 翻山越岭/fān shān yuè lǐng/0 ; 只为/zhǐ wèi/1 ; 能/néng/2 ; 与你/yǔ nǐ/3 ; 拥抱/yōngbào/4 ; 一场幻想。/yì chǎng huànxiǎng/5
+t: 翻山越岭/fan33 san33 yut32 liaŋ33/0? ; 只为/dzi55 vui32/1? ; 可以/hɔ55 yi21/2 ; 同你/həŋ22 ni33/3? ; 抱/pɔu21/4 ; 一场幻想。/yit55 tsiaŋ22 van32 ɬiaŋ55/5?
+s: Crucé montañas/0 ; solo para/1 ; poder/2 ; abrazarte/3,4 ; en un sueño./5
+f: J'ai franchi des montagnes/0 ; juste pour/1 ; pouvoir/2 ; t'enlacer/3,4 ; dans un rêve./5
+d: Ich zog über Berge,/0 ; nur um/1 ; dich/3 ; umarmen/4 ; zu können,/2 ; ein Traum./5
+n: 翻山越岭 "cross mountains, climb ridges" is a four-character idiom for going to great lengths.
+nt: 山 san33, 可以 and 抱 pɔu21 are in Stephen Li's dictionary; the idiom and 幻想 are guesses.
+
+@ Karaoke After the Reunion | Later you married your ideal, and I married a suitable match.
+g: later / you / married / ideal, / I / married / a suitable match.
+y: 後來/hau6 loi4/0 ; 你/nei5/1 ; 娶咗/ceoi2 zo2/2 ; 理想，/lei5 soeng2/3 ; 我/ngo5/4 ; 嫁咗俾/gaa3 zo2 bei2/5 ; 門當戶對。/mun4 dong1 wu6 deoi3/6
+m: 后来/hòulái/0 ; 你/nǐ/1 ; 娶了/qǔ le/2 ; 理想，/lǐxiǎng/3 ; 我/wǒ/4 ; 嫁给了/jià gěi le/5 ; 门当户对。/mén dāng hù duì/6
+t: 后尾/həu32 mi55/0 ; 你/ni33/1 ; 讨了/hu55 liau55/2? ; 理想，/li21 ɬiaŋ55/3 ; 我/ŋɔi33/4 ; 嫁了/ga33 liau55/5? ; 门当户对。/mun22 ɔŋ33 fu32 ui33/6?
+s: Después/0 ; tú/1 ; te casaste/2 ; con tu ideal,/3 ; y yo/4 ; me casé/5 ; con un buen partido./6
+f: Plus tard,/0 ; tu/1 ; as épousé/2 ; ton idéal,/3 ; et moi/4 ; j'ai épousé/5 ; un bon parti./6
+d: Später/0 ; hast du/1 ; dein Ideal/3 ; geheiratet,/2 ; und ich/4 ; heiratete/5 ; eine passende Partie./6
+n: Chinese has two verbs for "marry": a man 娶 qǔ "takes" a wife, a woman 嫁 jià "goes" to a husband. 门当户对 "doors match, households match" = a match of equal family status. The song even flips it to 户对门当 to rhyme.
+nt: 后尾, 讨 hu55 "take a wife", 嫁 ga33 and 理想 li21 ɬiaŋ55 are in Stephen Li's dictionary; the idiom's reading is a guess.
+
+@ Karaoke After the Reunion | Love or not, what does it matter?
+g: love / and / not love / what does it matter?
+y: 愛/oi3/0 ; 同/tung4/1 ; 唔愛/m4 oi3/2 ; 又何妨。/jau6 ho4 fong4/3
+m: 爱/ài/0 ; 与/yǔ/1 ; 不爱/bú ài/2 ; 又何妨。/yòu hé fáng/3
+t: 爱/ɔi33/0? ; 同/həŋ22/1? ; 唔爱/m22 ɔi33/2? ; 又何妨。/yiu32 hɔ22 fɔŋ22/3?
+s: Amar/0 ; o/1 ; no amar,/2 ; ¿qué importa?/3
+f: Aimer/0 ; ou/1 ; ne pas aimer,/2 ; qu'importe ?/3
+d: Lieben/0 ; oder/1 ; nicht lieben,/2 ; was macht das schon?/3
+n: The song's last line. 何妨 hé fáng "what harm" is literary; in speech you'd say 有咩所謂 jau5 me1 so2 wai6 (Cantonese) or 有什么关系 (Mandarin).
+nt: 唔 and 又 yiu32 are in Stephen Li's dictionary; the rest is a guess.
+
+@ Karaoke After the Reunion | Same bed, different dreams.
+g: same bed / different dreams.
+y: 同床/tung4 cong4/0 ; 異夢。/ji6 mung6/1
+m: 同床/tóng chuáng/0 ; 异梦。/yì mèng/1
+t: 同床/həŋ22 tsɔŋ22/0? ; 异梦。/yi32 məŋ32/1?
+s: Misma cama,/0 ; sueños distintos./1
+f: Même lit,/0 ; rêves différents./1
+d: Gleiches Bett,/0 ; andere Träume./1
+n: The caption's verdict on the couple: 同床异梦 is an idiom for partners (or allies) who share a bed but want different things.
+nt: 床 tsɔŋ22 and 梦 məŋ32 are in Stephen Li's dictionary; 同 and 异 are guesses.

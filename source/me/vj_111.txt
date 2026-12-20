@@ -1,0 +1,27 @@
+= 1745 After his class reunion, my husband dragged me to karaoke.
+vi: Sau/3 ; buổi họp lớp,/1,2 ; chồng tôi/0 ; nhất quyết/4 ; kéo tôi/5 ; đi karaoke./6
+ja: 夫は{otto wa}/0 ; 同窓会の{dōsōkai no}/1,2 ; 後、{ato}/3 ; どうしても{dōshitemo}/4 ; 私を{watashi o}/5 ; カラオケに連れて行った。{karaoke ni tsurete itta}/6
+= 1746 Bro, who did you see? Does it hurt that much?
+vi: Anh ơi,/0 ; gặp/1 ; ai/2 ; rồi?/3 ; Đau/5 ; đến thế à?/4
+ja: ねえ、{nē}/0 ; 誰に{dare ni}/2 ; 会ったの？{atta no}/1,3 ; そんなに{sonna ni}/4 ; 痛いの？{itai no}/5
+= 1747 As if I never had a first love.
+vi: Làm như/0,1 ; ai/2 ; chưa từng có/3 ; mối tình đầu./4
+ja: まるで{marude}/0 ; 私には{watashi ni wa}/2 ; 初恋が{hatsukoi ga}/4 ; なかったみたい。{nakatta mitai}/1,3
+= 1748 Later I had him by my side and a home behind me.
+vi: Sau này/0 ; tôi/1 ; có anh ấy/3 ; bên cạnh/2 ; và một mái nhà/5 ; phía sau./4
+ja: その後{sono go}/0 ; 私の{watashi no}/1 ; そばには彼、{soba ni wa kare}/2,3 ; 後ろには家族。{ushiro ni wa kazoku}/4,5
+= 1749 But I only want to ask you one thing: did you ever love me?
+vi: Nhưng/0 ; tôi/1 ; chỉ muốn/2 ; hỏi anh/3 ; một câu:/4 ; anh/5 ; đã từng yêu/6 ; chưa?/7
+ja: でも{demo}/0 ; 一つだけ{hitotsu dake}/2,4 ; 聞きたい：{kikitai}/1,3 ; 愛したこと、{aishita koto}/5,6 ; ある？{aru}/7
+= 1750 I crossed mountains just to hold you, a fantasy.
+vi: Vượt núi băng đèo/0 ; chỉ để/1 ; được/2 ; ôm anh,/3,4 ; một giấc mơ./5
+ja: 山を越えて{yama o koete}/0 ; ただ{tada}/1 ; あなたを{anata o}/3 ; 抱きしめたかった、{dakishimetakatta}/2,4 ; 幻だった。{maboroshi datta}/5
+= 1751 Later you married your ideal, and I married a suitable match.
+vi: Sau này/0 ; anh/1 ; cưới/2 ; lý tưởng,/3 ; còn tôi/4 ; lấy/5 ; người môn đăng hộ đối./6
+ja: その後{sono go}/0 ; あなたは{anata wa}/1 ; 理想と{risō to}/3 ; 結婚し、{kekkon shi}/2 ; 私は{watashi wa}/4 ; 釣り合う人に{tsuriau hito ni}/6 ; 嫁いだ。{totsuida}/5
+= 1752 Love or not, what does it matter?
+vi: Yêu/0 ; hay/1 ; không yêu,/2 ; có sao đâu./3
+ja: 愛しても{aishite mo}/0 ; 愛さなくても{aisanakute mo}/1,2 ; 構わない。{kamawanai}/3
+= 1753 Same bed, different dreams.
+vi: Đồng sàng/0 ; dị mộng./1
+ja: 同床{dōshō}/0 ; 異夢。{imu}/1
