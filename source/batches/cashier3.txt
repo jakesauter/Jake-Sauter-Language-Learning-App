@@ -1,0 +1,65 @@
+@ The Trilingual Cashier | Do you want a bag?
+g: you / want or not / bag?
+y: 你/nei5/0 ; 要唔要/jiu3 m4 jiu3/1 ; 袋？/doi2/2
+m: 你/nǐ/0 ; 要不要/yào bu yào/1 ; 袋子？/dàizi/2
+t: 你/ni33/0 ; 要唔要/yiau33 m22 yiau33/1? ; 袋？/ɔi325/2
+s: ¿Quieres/0,1 ; una bolsa?/2
+f: Vous voulez/0,1 ; un sac ?/2
+d: Möchten Sie/0,1 ; eine Tüte?/2
+n: The cashier's first line in the reel, in Spanish: "¿Quieres una bolsa?" 要唔要 jiu3 m4 jiu3 = "want or not want", the usual way to ask yes/no.
+nt: 袋 ɔi325 and 唔 m22 are in Stephen Li's dictionary; 要 yiau33 is a guess.
+
+@ The Trilingual Cashier | Do you speak English?
+g: you / know how or not / speak / English?
+y: 你/nei5/0 ; 識唔識/sik1 m4 sik1/1 ; 講/gong2/2 ; 英文？/jing1 man2/3
+m: 你/nǐ/0 ; 会不会/huì bu huì/1 ; 说/shuō/2 ; 英文？/Yīngwén/3
+t: 你/ni33/0 ; 识唔识/sɛt55 m22 sɛt55/1 ; 讲/gɔŋ55/2 ; 英文？/yein33 mun225/3
+s: ¿Hablas/0,1,2 ; inglés?/3
+f: Vous parlez/0,1,2 ; anglais ?/3
+d: Sprechen Sie/0,1,2 ; Englisch?/3
+n: 識 sik1 = know how to. 識唔識講 sik1 m4 sik1 gong2 = "can you speak".
+nt: 识 sɛt55, 讲 gɔŋ55 and 英文 yein33 mun225 are in Stephen Li's dictionary.
+
+@ The Trilingual Cashier | A little bit.
+g: know / a little.
+y: 識/sik1/0 ; 少少。/siu2 siu2/1
+m: 会/huì/0 ; 一点点。/yìdiǎndiǎn/1
+t: 识/sɛt55/0 ; 少少。/siau55 siau55/1?
+s: Un poquito./0,1
+f: Un petit peu./0,1
+d: Ein bisschen./0,1
+n: Reply to "do you speak English?": 識少少 sik1 siu2 siu2 = "I know a little".
+nt: 少 siau55 "few" is in Stephen Li's dictionary; doubling it is a guess.
+
+@ The Trilingual Cashier | Do you have something to change the direction of the AC?
+g: have or not / something / that can / change / AC / wind direction?
+y: 有冇/jau5 mou5/0 ; 啲嘢/di1 je5/1 ; 可以/ho2 ji5/2 ; 改變/goi2 bin3/3 ; 冷氣/laang5 hei3/4 ; 風向？/fung1 hoeng3/5
+m: 有没有/yǒu méiyǒu/0 ; 什么东西/shénme dōngxi/1 ; 可以/kěyǐ/2 ; 改变/gǎibiàn/3 ; 空调/kōngtiáo/4 ; 风向？/fēngxiàng/5
+t: 有冇/yiu33 mɔu55/0 ; 啲嘢/nit55 yia33/1? ; 可以/hɔ55 yi21/2 ; 改变/gɔi55 bein33/3 ; 冷气/laŋ21 hi33/4 ; 风向？/fəŋ33 hiaŋ33/5?
+s: ¿Tiene/0 ; algo/1 ; para/2 ; cambiar/3 ; la dirección del aire/5 ; del aire acondicionado?/4
+f: Vous avez/0 ; quelque chose/1 ; pour/2 ; changer/3 ; la direction de l'air/5 ; de la clim ?/4
+d: Haben Sie/0 ; etwas,/1 ; um/2 ; die Luftrichtung/5 ; der Klimaanlage/4 ; zu ändern?/3
+n: The customer's question: an air deflector that clips on the AC vent. Hong Kong says 冷氣 laang5 hei3 for AC; the reel's Mandarin says 空调 kōngtiáo.
+nt: 有冇, 嘢 yia33, 可以, 改变, 冷气 and 风 fəŋ33 are in Stephen Li's dictionary; 啲 and 向 are guesses.
+
+@ The Trilingual Cashier | Like a cover.
+g: like / a / cover / (sort of).
+y: 好似/hou2 ci5/0 ; 一個/jat1 go3/1 ; 套/tou3/2 ; 咁。/gam2/3
+m: 类似/lèisì/0 ; 一个/yí ge/1 ; 套子/tàozi/2 ; 一样。/yíyàng/3
+t: 似/ti21/0 ; 一个/yit55 gɔi33/1? ; 套/hɔu33/2 ; 一样。/yit55 yaŋ32/3
+s: Algo como/0,3 ; una/1 ; funda./2
+f: Un peu comme/0,3 ; une/1 ; housse./2
+d: So etwas wie/0,3 ; eine/1 ; Abdeckung./2
+n: In the reel she says 类似什么 funda 一样: Mandarin with the Spanish word funda (cover) dropped in. 好似…咁 hou2 ci5…gam2 = "like…".
+nt: 似 ti21, 套 hɔu33 and 一样 yit55 yaŋ32 are in Stephen Li's dictionary; 一个 is a guess.
+
+@ The Trilingual Cashier | But not a normal cover.
+g: but / not / ordinary / cover.
+y: 但係/daan6 hai6/0 ; 唔係/m4 hai6/1 ; 普通/pou2 tung1/2 ; 嘅套。/ge3 tou3/3
+m: 但是/dànshì/0 ; 不是/bú shì/1 ; 普通/pǔtōng/2 ; 的套子。/de tàozi/3
+t: 但系/an32 hai32/0 ; 唔系/m22 hai32/1 ; 普通/pu55 həŋ335/2 ; 个套。/gɔi33 hɔu33/3?
+s: Pero/0 ; no/1 ; una funda/3 ; normal./2
+f: Mais/0 ; pas/1 ; une housse/3 ; normale./2
+d: Aber/0 ; keine/1 ; normale/2 ; Abdeckung./3
+n: 普通 pou2 tung1 = ordinary, normal.
+nt: 但系, 系 hai32, 普通 pu55 həŋ335 and 套 are in Stephen Li's dictionary; 个 as "'s" is a guess.

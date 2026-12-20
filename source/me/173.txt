@@ -1,0 +1,54 @@
+= 1764 Do you want a bag?
+pt: Você quer/0,1 ; uma sacola?/2
+fa: کیسه می‌خوای؟{kise mikhāy?}/0,1,2
+fw: کیسه می‌خوای؟ || kise mikhāy?
+la: هل تريد كيسًا؟{hal turīd kīsan?}/0,1,2
+eg: عايز كيس؟ || ʿāyiz kīs?
+ms: بدك كيس؟ || baddak kīs?
+he: אתה רוצה שקית?{ata rotse sakit?}/0,1,2
+tr: Poşet/2 ; ister misiniz?/0,1
+= 1765 Do you speak English?
+pt: Você fala/0,1,2 ; inglês?/3
+fa: انگلیسی بلدی؟{engelisi baladi?}/0,1,2,3
+fw: انگلیسی بلدی؟ || engelisi baladi?
+la: هل تتكلم الإنجليزية؟{hal tatakallam al-injilīziyya?}/0,1,2,3
+eg: بتتكلم إنجليزي؟ || bititkallim ingilīzi?
+ms: بتحكي إنجليزي؟ || btiḥki inglīzi?
+he: אתה מדבר אנגלית?{ata medaber anglit?}/0,1,2,3
+tr: İngilizce/3 ; konuşuyor musunuz?/0,1,2
+= 1766 A little bit.
+pt: Um pouquinho./0,1
+fa: یه کم.{ye kam.}/0,1
+fw: یه کم. || ye kam.
+la: قليلًا.{qalīlan.}/0,1
+eg: شوية. || shwayya.
+ms: شوي. || shway.
+he: קצת.{ktsat.}/0,1
+tr: Biraz./0,1
+= 1767 Do you have something to change the direction of the AC?
+pt: Você tem/0 ; algo/1 ; para/2 ; mudar/3 ; a direção do vento/5 ; do ar-condicionado?/4
+fa: چیزی دارید که جهت باد کولر رو عوض کنه؟{chizi dārid ke jahat-e bād-e kuler ro avaz kone?}/0,1,2,3,4,5
+fw: چیزی دارید که جهت باد کولر رو عوض کنه؟ || chizi dārid ke jahat-e bād-e kuler ro avaz kone?
+la: هل لديكم شيء يغيّر اتجاه هواء المكيّف؟{hal ladaykum shayʾ yughayyir ittijāh hawāʾ al-mukayyif?}/0,1,2,3,4,5
+eg: عندكم حاجة تغيّر اتجاه هوا التكييف؟ || ʿandukum ḥāga tighayyar ittigāh hawa it-takyīf?
+ms: عندكن شي بغيّر اتجاه هوا المكيّف؟ || ʿandkon shi bighayyer ittijāh hawa l-mkayyef?
+he: יש לכם משהו שמשנה את כיוון האוויר של המזגן?{yesh lakhem mashehu she-meshane et kivun ha-avir shel ha-mazgan?}/0,1,2,3,4,5
+tr: Klimanın/4 ; hava yönünü/5 ; değiştirecek/2,3 ; bir şey/1 ; var mı?/0
+= 1768 Like a cover.
+pt: Tipo/0,3 ; uma/1 ; capa./2
+fa: یه چیزی مثل روکش.{ye chizi mesl-e rukesh.}/0,1,2,3
+fw: یه چیزی مثل روکش. || ye chizi mesl-e rukesh.
+la: مثل غطاء.{mithl ghiṭāʾ.}/0,1,2,3
+eg: زي غطا كده. || zayy ghaṭa kida.
+ms: متل غطا. || mitl ghaṭa.
+he: כמו כיסוי.{kmo kisuy.}/0,1,2,3
+tr: Kılıf/2 ; gibi bir şey./0,1,3
+= 1769 But not a normal cover.
+pt: Mas/0 ; não/1 ; uma capa/3 ; normal./2
+fa: ولی نه یه روکش معمولی.{vali na ye rukesh-e maamuli.}/0,1,2,3
+fw: ولی نه یه روکش معمولی. || vali na ye rukesh-e maamuli.
+la: لكن ليس غطاءً عاديًا.{lākin laysa ghiṭāʾan ʿādiyyan.}/0,1,2,3
+eg: بس مش غطا عادي. || bass mish ghaṭa ʿādi.
+ms: بس مش غطا عادي. || bas mish ghaṭa ʿādi.
+he: אבל לא כיסוי רגיל.{aval lo kisuy ragil.}/0,1,2,3
+tr: Ama/0 ; normal/2 ; bir kılıf/3 ; değil./1
