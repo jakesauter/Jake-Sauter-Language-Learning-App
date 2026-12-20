@@ -96,3 +96,25 @@ f: Même lit,/0 ; rêves différents./1
 d: Gleiches Bett,/0 ; andere Träume./1
 n: The caption's verdict on the couple: 同床异梦 is an idiom for partners (or allies) who share a bed but want different things.
 nt: 床 tsɔŋ22 and 梦 məŋ32 are in Stephen Li's dictionary; 同 and 异 are guesses.
+
+@ Karaoke After the Reunion | Back then, Mom told a lie.
+g: back then, / mom / told a lie.
+y: 從前，/cung4 cin4/0 ; 阿媽/aa3 maa1/1 ; 講大話。/gong2 daai6 waa6/2
+m: 从前的/cóngqián de/0 ; 妈妈/māma/1 ; 说谎。/shuōhuǎng/2
+t: 从前，/təŋ22 tein22/0 ; 阿妈/a33 ma55/1? ; 讲大话。/gɔŋ55 ai32 va32/2
+s: Antes,/0 ; mamá/1 ; mintió./2
+f: Autrefois,/0 ; maman/1 ; a menti./2
+d: Damals/0 ; hat Mama/1 ; gelogen./2
+n: Another lyric from the same karaoke song (a second take of the reel). Cantonese 講大話 gong2 daai6 waa6 "speak big words" = to lie; Mandarin 说谎 shuōhuǎng.
+nt: 从前, 妈 ma55 and 讲大话 "to lie" are in Stephen Li's dictionary; the 阿 prefix is a guess.
+
+@ Karaoke After the Reunion | I put on the red bridal dress.
+g: put on / red bridal dress.
+y: 披上/pei1 soeng5/0 ; 紅妝。/hung4 zong1/1
+m: 披上/pī shàng/0 ; 红妆。/hóngzhuāng/1
+t: 披上/pi33 siaŋ33/0? ; 红妆。/həŋ22 dzɔŋ33/1
+s: Me puse/0 ; el vestido rojo de novia./1
+f: J'ai revêtu/0 ; la robe rouge de mariée./1
+d: Ich zog/0 ; das rote Brautkleid an./1
+n: 紅妝 hung4 zong1 "red adornment" is the traditional red wedding outfit: a Chinese bride wears red, not white. In the song she marries someone else.
+nt: 红 həŋ22 and 妆 dzɔŋ33 (as in 嫁妆 "dowry") are in Stephen Li's dictionary; 披上 is a guess.
