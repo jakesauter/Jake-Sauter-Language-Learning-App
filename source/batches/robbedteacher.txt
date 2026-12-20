@@ -1,0 +1,76 @@
+@ Robbed by a Chinese Teacher | This is my bag, not your bag.
+g: this / is / my bag, / not / your bag.
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 我嘅袋，/ngo5 ge3 doi2/2 ; 唔係/m4 hai6/3 ; 你嘅袋。/nei5 ge3 doi2/4
+m: 这/zhè/0 ; 是/shì/1 ; 我的包，/wǒ de bāo/2 ; 不是/bú shì/3 ; 你的包。/nǐ de bāo/4
+t: 这个/dzia33 gɔi33/0? ; 系/hai32/1 ; 我个袋，/ŋɔi33 gɔi33 ɔi325/2? ; 唔系/m22 hai32/3 ; 你个袋。/ni33 gɔi33 ɔi325/4?
+s: Esta es/0,1 ; mi bolsa,/2 ; no/3 ; tu bolsa./4
+f: C'est/0,1 ; mon sac,/2 ; pas/3 ; ton sac./4
+d: Das ist/0,1 ; meine Tasche,/2 ; nicht/3 ; deine Tasche./4
+n: From a joke reel: a Chinese teacher getting robbed calmly teaches the robber vocabulary. "My" is 我 + a possessive word: Mandarin 的 de, Cantonese 嘅 ge3. Mandarin says 包 bāo for a bag; Cantonese and Taishanese say 袋.
+nt: 系, 唔, 我, 你 and 袋 ɔi325 are in Stephen Li's dictionary; possessive 个 gɔi33 and 这个 are guesses.
+
+@ Robbed by a Chinese Teacher | That's your bag.
+g: that / is / your bag.
+y: 嗰個/go2 go3/0 ; 係/hai6/1 ; 你嘅袋。/nei5 ge3 doi2/2
+m: 那/nà/0 ; 是/shì/1 ; 你的包。/nǐ de bāo/2
+t: 那个/na22 gɔi33/0? ; 系/hai32/1 ; 你个袋。/ni33 gɔi33 ɔi325/2?
+s: Esa es/0,1 ; tu bolsa./2
+f: Ça, c'est/0,1 ; ton sac./2
+d: Das ist/0,1 ; deine Tasche./2
+n: She points him to his own bag. Mandarin 这 zhè "this" vs 那 nà "that"; Cantonese 呢 ni1 vs 嗰 go2.
+nt: 那 na22 is formal in Stephen Li's dictionary; the everyday Taishanese "that" may differ.
+
+@ Robbed by a Chinese Teacher | There's no money in my bag.
+g: my bag / inside / not have / money.
+y: 我個袋/ngo5 go3 doi2/0 ; 入面/jap6 min6/1 ; 冇/mou5/2 ; 錢。/cin2/3
+m: 我的包/wǒ de bāo/0 ; 里面/lǐmiàn/1 ; 没有/méiyǒu/2 ; 钱。/qián/3
+t: 我个袋/ŋɔi33 gɔi33 ɔi325/0? ; 入面/yip32 mein32/1 ; 冇/mɔu33/2 ; 钱。/tein225/3
+s: No hay/2 ; dinero/3 ; en/1 ; mi bolsa./0
+f: Il n'y a pas/2 ; d'argent/3 ; dans/1 ; mon sac./0
+d: In/1 ; meiner Tasche/0 ; ist kein/2 ; Geld./3
+n: Chinese puts the place first: "my bag inside, not have money". Cantonese 冇 mou5 is one word for "don't have".
+nt: 入面, 冇 mɔu33 and 钱 tein225 are in Stephen Li's dictionary.
+
+@ Robbed by a Chinese Teacher | There's a power bank in my bag.
+g: my bag / inside / have / power bank.
+y: 我個袋/ngo5 go3 doi2/0 ; 入面/jap6 min6/1 ; 有/jau5/2 ; 尿袋。/niu6 doi2/3
+m: 我的包/wǒ de bāo/0 ; 里面/lǐmiàn/1 ; 有/yǒu/2 ; 充电宝。/chōngdiànbǎo/3
+t: 我个袋/ŋɔi33 gɔi33 ɔi325/0? ; 入面/yip32 mein32/1 ; 有/yiu33/2 ; 充电宝。/tsəŋ33 ein32 bɔu55/3?
+s: Hay/2 ; una batería portátil/3 ; en/1 ; mi bolsa./0
+f: Il y a/2 ; une batterie externe/3 ; dans/1 ; mon sac./0
+d: In/1 ; meiner Tasche/0 ; ist/2 ; eine Powerbank./3
+n: Mandarin 充电宝 "charging treasure". Hong Kong slang calls a power bank 尿袋 niu6 doi2, literally "urine bag", because it hangs off your phone like a catheter bag.
+nt: 入面 and 有 are in Stephen Li's dictionary; 充电宝 is a guess.
+
+@ Robbed by a Chinese Teacher | And tissues.
+g: also have / tissues.
+y: 仲有/zung6 jau5/0 ; 紙巾。/zi2 gan1/1
+m: 还有/hái yǒu/0 ; 纸巾。/zhǐjīn/1
+t: 还有/van21 yiu33/0 ; 纸巾。/dzi55 gin33/1?
+s: Y/0 ; pañuelos./1
+f: Et/0 ; des mouchoirs./1
+d: Und/0 ; Taschentücher./1
+n: 还有 / 仲有 "also have" is how you keep adding items to a list.
+nt: 还有 van21 yiu33 is in Stephen Li's dictionary; 纸巾 is a guess.
+
+@ Robbed by a Chinese Teacher | And earphones.
+g: also have / earphones.
+y: 仲有/zung6 jau5/0 ; 耳筒。/ji5 tung2/1
+m: 还有/hái yǒu/0 ; 耳机。/ěrjī/1
+t: 还有/van21 yiu33/0 ; 耳筒。/ŋi33 həŋ225/1?
+s: Y/0 ; auriculares./1
+f: Et/0 ; des écouteurs./1
+d: Und/0 ; Kopfhörer./1
+n: Mandarin 耳机 "ear machine"; Cantonese 耳筒 "ear tube".
+nt: 还有 is in Stephen Li's dictionary; 耳筒 is a guess.
+
+@ Robbed by a Chinese Teacher | That's all!
+g: not have / anymore!
+y: 冇/mou5/0 ; 喇！/laa3/1
+m: 没有/méiyǒu/0 ; 了！/le/1
+t: 冇/mɔu33/0 ; 了！/liau55/1?
+s: ¡Ya no/1 ; hay más!/0
+f: Il n'y a/0 ; plus rien !/1
+d: Das/1 ; war's!/0
+n: "Don't have" + the change particle 了/喇 = "there's nothing left", i.e. that's everything. Then she waves: 再见 zàijiàn, goodbye!
+nt: 冇 mɔu33 is in Stephen Li's dictionary; the final 了 is a guess.
