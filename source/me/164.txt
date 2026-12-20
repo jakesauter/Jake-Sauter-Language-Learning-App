@@ -1,0 +1,55 @@
+
+= 1690 Take him far away.
+pt: Leva ele/0,1 ; pra longe./2
+fa: ببرش یه جای دور.{bebaresh ye jā-ye dur.}/0,1,2
+fw: ببرش یه جای دور. || bebaresh ye jā-ye dur.
+la: خذه بعيدًا.{khudhhu baʿīdan.}/0,1,2
+eg: خديه بعيد. || khudīh biʿīd.
+ms: خديه لبعيد. || khdī la-bʿīd.
+he: קחי אותו רחוק.{kkhi oto rakhok.}/0,1,2
+tr: Onu/1 ; uzağa/2 ; götür./0
+= 1691 He is bad luck.
+pt: Ele/0 ; é/1 ; azar./2
+fa: اون بدشانسیه.{un badshānsiye.}/0,1,2
+fw: اون بدشانسیه. || un badshānsiye.
+la: إنه نحس.{innahu naḥs.}/0,1,2
+eg: ده نحس. || da naḥs.
+ms: هيدا نحس. || hayda naḥs.
+he: הוא מביא מזל רע.{hu mevi mazal ra.}/0,1,2
+tr: O/0 ; uğursuzluk/2 ; getirir./1
+= 1692 And I don't want him.
+pt: E/0 ; eu/1 ; não quero/2 ; ele./3
+fa: و من نمی‌خوامش.{va man nemikhāmesh.}/0,1,2,3
+fw: و من نمی‌خوامش. || va man nemikhāmesh.
+la: وأنا لا أريده.{wa-anā lā urīduh.}/0,1,2,3
+eg: وأنا مش عايزاه. || w-ana miš ʿayzāh.
+ms: وأنا ما بدّي ياه. || w-ana ma baddi yāh.
+he: ואני לא רוצה אותו.{va-ani lo rotsa oto.}/0,1,2,3
+tr: Ve/0 ; ben/1 ; onu/3 ; istemiyorum./2
+= 1693 My biggest revenge will be that you stay with him,
+pt: Minha/0 ; maior/1 ; vingança/2 ; será/3 ; que você/4 ; fique/6 ; com ele,/5
+fa: بزرگ‌ترین انتقامم اینه که باهاش بمونی،{bozorgtarin enteghāmam ine ke bāhāsh bemuni,}/0,1,2,3,4,5,6
+fw: بزرگ‌ترین انتقامم اینه که باهاش بمونی، || bozorgtarin enteghāmam ine ke bāhāsh bemuni,
+la: أكبر انتقام لي سيكون أن تبقي معه،{akbar intiqām lī sa-yakūn an tabqay maʿah,}/0,1,2,3,4,5,6
+eg: أكبر انتقام ليا إنك تفضلي معاه، || akbar intiqām liyya innik tifḍali maʿāh,
+ms: أكبر انتقام إلي إنك تضلّي معه، || akbar intiqām ili innik tḍalli maʿo,
+he: הנקמה הכי גדולה שלי תהיה שתישארי איתו,{ha-nekama hakhi gdola sheli tihye she-tishari ito,}/0,1,2,3,4,5,6
+tr: En büyük/1 ; intikamım/0,2 ; onunla/5 ; kalman/4,6 ; olacak,/3
+= 1694 that as the years go by, you find out he lied to you.
+pt: que com/0 ; o passar dos anos/1 ; você/2 ; descubra/3 ; a mentira/5 ; dele./4
+fa: که با گذشت سال‌ها بفهمی بهت دروغ گفته.{ke bā gozasht-e sālhā befahmi behet dorugh gofte.}/0,1,2,3,4,5
+fw: که با گذشت سال‌ها بفهمی بهت دروغ گفته. || ke bā gozasht-e sālhā befahmi behet dorugh gofte.
+la: أن تكتشفي مع مرور السنين أنه خدعك.{an taktashifī maʿa murūr as-sinīn annahu khadaʿaki.}/0,1,2,3,4,5
+eg: إنك مع السنين تكتشفي إنه ضحك عليكي. || innik maʿ is-sinīn tiktišfi innu ḍiḥik ʿalēki.
+ms: إنك مع السنين تكتشفي إنه كذب عليكي. || innik maʿ is-snīn tiktišfi inno kazab ʿalēki.
+he: שעם השנים תגלי שהוא שיקר לך.{she-im ha-shanim tegali she-hu shiker lakh.}/0,1,2,3,4,5
+tr: yıllar/1 ; geçtikçe/0 ; onun/4 ; sana yalan söylediğini/5 ; öğrenmen./2,3
+= 1695 It's really hard to sing.
+pt: É muito/0 ; difícil/1 ; de cantar./2
+fa: خوندنش خیلی سخته.{khundanesh kheyli sakhte.}/0,1,2
+fw: خوندنش خیلی سخته. || khundanesh kheyli sakhte.
+la: من الصعب جدًا غناؤها.{min aṣ-ṣaʿb jiddan ghināʾuhā.}/0,1,2
+eg: صعبة أوي في الغُنا. || ṣaʿba ʾawi fi l-ghuna.
+ms: كتير صعبة تنغنّى. || ktīr ṣaʿbe tinghanna.
+he: ממש קשה לשיר את זה.{mamash kashe lashir et ze.}/0,1,2
+tr: Söylemesi/2 ; çok/0 ; zor./1

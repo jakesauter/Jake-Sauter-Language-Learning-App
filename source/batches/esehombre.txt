@@ -1,0 +1,65 @@
+@ Take Him Far Away | Take him far away.
+g: take / him / far away.
+y: 帶/daai3/0 ; 佢/keoi5/1 ; 走遠啲。/zau2 jyun5 di1/2
+m: 带/dài/0 ; 他/tā/1 ; 走远点。/zǒu yuǎn diǎn/2
+t: 带/ai33/0 ; 佢/kui33/1 ; 走远尼。/dəu55 yɔn55 nai55/2?
+s: Llévatelo/0,1 ; lejos./2
+f: Emmène-le/0,1 ; loin./2
+d: Nimm ihn/0,1 ; weit weg mit./2
+n: From a reel of a couple translating La India's salsa song "Ese hombre" ("That Man"). Llévatelo is three words glued together: lleva "take" + te "for yourself" + lo "him".
+nt: 带 ai33 "to carry along", 佢 kui33, 走 dəu55 and 远 yɔn55 are in Stephen Li's dictionary; 尼 nai55 "a bit" on the end is a guess.
+
+@ Take Him Far Away | He is bad luck.
+g: he / is / a jinx.
+y: 佢/keoi5/0 ; 係/hai6/1 ; 衰神。/seoi1 san4/2
+m: 他/tā/0 ; 是/shì/1 ; 扫把星。/sào bǎ xīng/2
+t: 佢/kui33/0 ; 系/hai32/1 ; 衰神。/sui33 sin22/2?
+s: Él/0 ; es/1 ; mala suerte./2
+f: Il/0 ; porte/1 ; malheur./2
+d: Er/0 ; bringt/1 ; Unglück./2
+n: Spanish says a person "is bad luck". Cantonese calls a jinx 衰神 "bad-luck god"; Mandarin calls one 扫把星 "broom star", a comet.
+nt: 佢 kui33, 系 hai32 and 衰 sui33 "bad" are in Stephen Li's dictionary; 衰神 as a word is a guess.
+
+@ Take Him Far Away | And I don't want him.
+g: and / I / don't want / him.
+y: 而且/ji4 ce2/0 ; 我/ngo5/1 ; 唔要/m4 jiu3/2 ; 佢。/keoi5/3
+m: 而且/ér qiě/0 ; 我/wǒ/1 ; 不要/bú yào/2 ; 他。/tā/3
+t: 而且/yi22 tia55/0? ; 我/ŋɔi33/1 ; 唔要/m22 yiau33/2 ; 佢。/kui33/3
+s: Y/0 ; yo/1 ; no lo quiero./2,3
+f: Et/0 ; je/1 ; ne le veux pas./2,3
+d: Und/0 ; ich/1 ; will ihn/3 ; nicht./2
+n: Lo "him" goes before the verb: no lo quiero = "not him I want". Querer means both "to want" and "to love", so this also says "I don't love him".
+nt: 唔 m22, 要 yiau33 and 佢 kui33 match Stephen Li's dictionary and earlier cards; 而且 is a guess.
+
+@ Take Him Far Away | My biggest revenge will be that you stay with him,
+g: my / biggest / revenge / will be / you / with him / together.
+y: 我/ngo5/0 ; 最大嘅/zeoi3 daai6 ge3/1 ; 報復/bou3 fuk6/2 ; 就係/zau6 hai6/3 ; 你/nei5/4 ; 同佢/tung4 keoi5/5 ; 一齊。/jat1 cai4/6
+m: 我/wǒ/0 ; 最大的/zuì dà de/1 ; 报复/bào fù/2 ; 就是/jiù shì/3 ; 你/nǐ/4 ; 跟他/gēn tā/5 ; 在一起。/zài yì qǐ/6
+t: 我/ŋɔi33/0 ; 最大个/dui33 ai32 gɔi33/1? ; 报仇/bɔu33 siu22/2 ; 就系/diu32 hai32/3? ; 你/ni33/4 ; 跟佢/gin33 kui33/5 ; 一齐。/yit55 tai22/6
+s: Mi/0 ; mayor/1 ; venganza/2 ; será/3 ; que te quedes/4,6 ; con él,/5
+f: Ma/0 ; plus grande/1 ; vengeance/2 ; sera/3 ; que tu/4 ; restes/6 ; avec lui,/5
+d: Meine/0 ; größte/1 ; Rache/2 ; wird sein,/3 ; dass du/4 ; bei ihm/5 ; bleibst,/6
+n: Que te quedes "that you stay" uses the subjunctive: quedes, not quedas, because it's a wish, not a fact. In the reel she first heard "que te quieres".
+nt: 报仇 bɔu33 siu22 "revenge", 跟 gin33 "go with" and 一齐 yit55 tai22 "together" are in Stephen Li's dictionary; 最大 and 就系 are guesses.
+
+@ Take Him Far Away | that as the years go by, you find out he lied to you.
+g: pass / a few years, / you / find out / he / deceived you.
+y: 過咗/gwo3 zo2/0 ; 幾年，/gei2 nin4/1 ; 你/nei5/2 ; 發現/faat3 jin6/3 ; 佢/keoi5/4 ; 呃你。/ak1 nei5/5
+m: 过了/guò le/0 ; 几年，/jǐ nián/1 ; 你/nǐ/2 ; 发现/fā xiàn/3 ; 他/tā/4 ; 骗你。/piàn nǐ/5
+t: 过/gɔ33/0 ; 几年，/gi55 nein22/1 ; 你/ni33/2 ; 发现/fat55 yian32/3 ; 佢/kui33/4 ; 呃你。/ŋak55 ni33/5
+s: que al pasar/0 ; de los años/1 ; tú/2 ; descubras/3 ; su/4 ; engaño./5
+f: qu'avec/0 ; les années,/1 ; tu/2 ; découvres/3 ; ses/4 ; mensonges./5
+d: dass du/2 ; mit den Jahren/0,1 ; seine/4 ; Lügen/5 ; entdeckst./3
+n: Al pasar de los años = "with the passing of the years". Descubras is subjunctive again, and engaño means "deceit, cheating". Cantonese 呃 and Taishanese 呃 ŋak55 both mean "to cheat, to con".
+nt: 过 gɔ33, 几 gi55, 年 nein22, 发现 fat55 yian32 and 呃 ŋak55 are all in Stephen Li's dictionary.
+
+@ Take Him Far Away | It's really hard to sing.
+g: very / hard / to sing.
+y: 好/hou2/0 ; 難/naan4/1 ; 唱。/coeng3/2
+m: 很/hěn/0 ; 难/nán/1 ; 唱。/chàng/2
+t: 好/hɔu55/0 ; 难/nan22/1? ; 唱。/tsiaŋ33/2?
+s: Es muy/0 ; difícil/1 ; cantarlo./2
+f: C'est très/0 ; difficile/1 ; à chanter./2
+d: Das ist sehr/0 ; schwer/1 ; zu singen./2
+n: What she said before trying the song. Cantarlo = cantar "to sing" + lo "it". Chinese just says "very hard to sing": 好難唱, 很难唱.
+nt: 好 hɔu55 "very" is in Stephen Li's dictionary; 难 and 唱 are guesses.
