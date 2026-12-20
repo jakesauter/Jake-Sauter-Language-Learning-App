@@ -1,0 +1,65 @@
+@ Spice Levels | Not spicy.
+g: not / spicy.
+y: 唔/m4/0 ; 辣。/laat6/1
+m: 不/bù/0 ; 辣。/là/1
+t: 唔/m22/0 ; 辣。/lat32/1
+s: No/0 ; picante./1
+f: Pas/0 ; épicé./1
+d: Nicht/0 ; scharf./1
+n: From a reel on the spice levels Chinese restaurants offer. The first level: no chili at all. Mandarin says 不 bù "not"; Cantonese and Taishanese say 唔 m.
+nt: 唔 m22 and 辣 lat32 are in Stephen Li's dictionary.
+
+@ Spice Levels | Mildly spicy.
+g: little / spicy.
+y: 小/siu2/0 ; 辣。/laat6/1
+m: 微/wēi/0 ; 辣。/là/1
+t: 少/siau55/0 ; 辣。/lat32/1
+s: Poco/0 ; picante./1
+f: Légèrement/0 ; épicé./1
+d: Leicht/0 ; scharf./1
+n: Mainland menus say 微辣 wēi là "slightly spicy". Hong Kong menus say 小辣 siu2 laat6 "small spicy". The reel's joke: in Sichuan, even "mild" is brutal.
+nt: 少 siau55 "a little" and 辣 lat32 are in Stephen Li's dictionary; 少辣 as a menu word is a guess.
+
+@ Spice Levels | Medium spicy.
+g: middle / spicy.
+y: 中/zung1/0 ; 辣。/laat6/1
+m: 中/zhōng/0 ; 辣。/là/1
+t: 中/dzəŋ33/0 ; 辣。/lat32/1
+s: Picante/1 ; medio./0
+f: Moyennement/0 ; épicé./1
+d: Mittel/0 ; scharf./1
+n: 中 "middle" is the same word in all three. The same pattern gives 小 / 中 / 大 sizes on menus.
+nt: 中 dzəŋ33 (from 中间 "middle") and 辣 lat32 are in Stephen Li's dictionary.
+
+@ Spice Levels | Extra spicy.
+g: big / spicy.
+y: 大/daai6/0 ; 辣。/laat6/1
+m: 特/tè/0 ; 辣。/là/1
+t: 大/ai32/0 ; 辣。/lat32/1
+s: Muy/0 ; picante./1
+f: Très/0 ; épicé./1
+d: Extra/0 ; scharf./1
+n: Mandarin 特辣 tè là is "especially spicy". Cantonese menus say 大辣 daai6 laat6 "big spicy" (特辣 dak6 laat6 is also heard).
+nt: 大 ai32 and 辣 lat32 are in Stephen Li's dictionary.
+
+@ Spice Levels | Mildly spicy, please.
+g: want / little spicy, / thank you.
+y: 要/jiu3/0 ; 小辣，/siu2 laat6/1 ; 唔該。/m4 goi1/2
+m: 要/yào/0 ; 微辣，/wēi là/1 ; 谢谢。/xièxie/2
+t: 要/yiau33/0? ; 少辣，/siau55 lat32/1 ; 唔该。/m22 gɔi33/2?
+s: Poco picante,/0,1 ; por favor./2
+f: Légèrement épicé,/0,1 ; s'il vous plaît./2
+d: Leicht scharf,/0,1 ; bitte./2
+n: How to order it. 要 "want" + the level is all you need.
+nt: 要 and 唔该 are guesses.
+
+@ Spice Levels | In Sichuan, even mildly spicy will kill you.
+g: in / Sichuan, / little spicy / still / spicy-kills-you.
+y: 喺/hai2/0 ; 四川，/sei3 cyun1/1 ; 小辣/siu2 laat6/2 ; 都/dou1/3 ; 辣死你。/laat6 sei2 nei5/4
+m: 在/zài/0 ; 四川，/Sìchuān/1 ; 微辣/wēi là/2 ; 都/dōu/3 ; 辣死你。/là sǐ nǐ/4
+t: 在/dɔi32/0? ; 四川，/ɬi33 tsɔn33/1? ; 少辣/siau55 lat32/2 ; 都/du55/3 ; 辣死你。/lat32 ɬi55 ni33/4
+s: En/0 ; Sichuan,/1 ; hasta/3 ; lo poco picante/2 ; te mata./4
+f: Au/0 ; Sichuan,/1 ; même/3 ; le légèrement épicé/2 ; te tue./4
+d: In/0 ; Sichuan/1 ; bringt dich/4 ; sogar/3 ; leicht scharf/2 ; um./4
+n: The reel's punchline. 辣死你 "spicy-kill you" uses 死 "die" after a verb to mean "to death", like English "this is killing me".
+nt: 都 du55, 辣, 死 ɬi55 and 你 are in Stephen Li's dictionary; 在 and 四川 are guesses.
