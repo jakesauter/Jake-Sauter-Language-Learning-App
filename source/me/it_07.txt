@@ -188,13 +188,19 @@ it: Mi/1 ; ha dato buca/1 ; lui/0
 it: Questo lavoro/0 ; è davvero sfiancante/1
 = 796 I can't bear to watch.
 it: Non/1 ; ce la faccio/0,1 ; a guardare/1
-= 797 Starting today, I'm going to lose weight.
+= 797 He's a white card (totally unhinged).
+it: È/0,2 ; completamente fuori di testa./1
+= 798 He's an A0, he's never dated anyone.
+it: È/0,1 ; un A0:/2 ; non è mai/3 ; stato con nessuno./4
+= 799 The cop gave me beef jerky (a ticket).
+it: Il vigile/0 ; mi/1 ; ha fatto/2 ; la multa./3
+= 800 Starting today, I'm going to lose weight.
 it: Da/0 ; oggi/1 ; comincio/2,3,4 ; a dimagrire/5
-= 798 I'll go running every day.
+= 801 I'll go running every day.
 it: Andrò/0,1 ; a correre/4 ; tutti i giorni/2,3
-= 799 You can do it!
+= 802 You can do it!
 it: Forza!/0
-= 800 But I think...
+= 803 But I think...
 it: Ma/0 ; io/1 ; penso.../2
-= 801 Drinking hot milk tea in summer beats running.
+= 804 Drinking hot milk tea in summer beats running.
 it: D'estate/0 ; bere/1 ; il tè al latte caldo/2 ; è meglio che/3 ; correre/4

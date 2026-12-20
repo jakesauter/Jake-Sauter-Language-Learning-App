@@ -1,12 +1,12 @@
-= 1606 I really love you so much.
+= 1609 I really love you so much.
 vi: Anh/0 ; thật sự/1 ; rất/2 ; yêu em./3
 ja: 本当に{hontou ni}/1 ; 大好きだよ。{daisuki da yo}/0,2,3
-= 1607 Why are you crying?
+= 1610 Why are you crying?
 vi: Sao/0 ; em lại khóc?/1,2
 ja: どうして{doushite}/0 ; 泣いてるの？{naiteru no}/1,2
-= 1608 Promise me you won't cry anymore.
+= 1611 Promise me you won't cry anymore.
 vi: Hứa với anh/0 ; đừng khóc/2 ; nữa nhé./1
 ja: もう{mou}/1 ; 泣かないって{nakanai tte}/2 ; 約束して。{yakusoku shite}/0
-= 1609 In this world, there isn't much time.
+= 1612 In this world, there isn't much time.
 vi: Trên thế giới này/0 ; không có nhiều/1 ; thời gian./2
 ja: この世界には{kono sekai ni wa}/0 ; 時間が{jikan ga}/2 ; あまりない。{amari nai}/1

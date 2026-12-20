@@ -1,6 +1,6 @@
-= 1719 It's starting to snow.
+= 1722 It's starting to snow.
 tl: Nagsisimula/0,2 ; nang mag-snow./1
-= 1720 This scenery is wrapped in silver and white.
+= 1723 This scenery is wrapped in silver and white.
 tl: Ang tanawing ito/0,1 ; ay talagang/2 ; nababalot ng pilak at puti./3
-= 1721 I don't know what flower this is.
+= 1724 I don't know what flower this is.
 tl: Hindi ko alam/0 ; kung anong/2 ; bulaklak/3 ; ito./1

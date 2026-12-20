@@ -1,30 +1,30 @@
-= 1756 Back then, Mom told a lie.
+= 1759 Back then, Mom told a lie.
 vi: Ngày xưa,/0 ; mẹ/1 ; đã nói dối./2
 ja: 昔、{mukashi}/0 ; 母は{haha wa}/1 ; 嘘をついた。{uso o tsuita}/2
-= 1757 I put on the red bridal dress.
+= 1760 I put on the red bridal dress.
 vi: Em khoác lên/0 ; áo cưới đỏ./1
 ja: 赤い花嫁衣装を{akai hanayome ishō o}/1 ; まとった。{matotta}/0
-= 1758 Sorry (for a small slip).
+= 1761 Sorry (for a small slip).
 vi: Xin lỗi nhé./0
 ja: すみません。{sumimasen}/0
-= 1759 I'm sorry (for something serious).
+= 1762 I'm sorry (for something serious).
 vi: Anh thật sự xin lỗi./0
 ja: 本当にごめんなさい。{hontō ni gomen nasai}/0
-= 1760 Sorry, I'm ten minutes late.
+= 1763 Sorry, I'm ten minutes late.
 vi: Xin lỗi,/0 ; tôi/1 ; đến muộn/2 ; mười phút./3
 ja: すみません、{sumimasen}/0 ; 十分{juppun}/3 ; 遅れました。{okuremashita}/1,2
-= 1761 I'm sorry, I shouldn't have yelled at you.
+= 1764 I'm sorry, I shouldn't have yelled at you.
 vi: Xin lỗi,/0 ; anh/1 ; không nên/2 ; quát/3 ; em./4
 ja: ごめん、{gomen}/0 ; 君に{kimi ni}/4 ; 怒鳴るべきじゃなかった。{donaru beki ja nakatta}/1,2,3
-= 1762 Sorry, I bumped into you.
+= 1765 Sorry, I bumped into you.
 vi: Xin lỗi,/0 ; tôi va vào/1 ; bạn./2
 ja: すみません、{sumimasen}/0 ; ぶつかって{butsukatte}/1 ; しまって。{shimatte}/2
-= 1763 I'm sorry, I lost our wedding ring.
+= 1766 I'm sorry, I lost our wedding ring.
 vi: Anh xin lỗi,/0 ; anh/1 ; làm mất/2 ; nhẫn cưới/4,5 ; của mình rồi./3
 ja: ごめんなさい、{gomen nasai}/0 ; 私たちの{watashitachi no}/3 ; 結婚指輪を{kekkon yubiwa o}/4,5 ; なくしてしまった。{nakushite shimatta}/1,2
-= 1764 Sorry, I knocked your pen off.
+= 1767 Sorry, I knocked your pen off.
 vi: Xin lỗi,/0 ; tôi/1 ; làm rơi/2 ; bút/4 ; của bạn./3
 ja: すみません、{sumimasen}/0 ; ペンを{pen o}/3,4 ; 落としてしまいました。{otoshite shimaimashita}/1,2
-= 1765 I'm sorry, I cheated on you.
+= 1768 I'm sorry, I cheated on you.
 vi: Anh xin lỗi,/0 ; anh/1 ; đã phản bội/3 ; em./2
 ja: ごめんなさい、{gomen nasai}/0 ; 君を{kimi o}/2 ; 裏切って浮気した。{uragitte uwaki shita}/1,3

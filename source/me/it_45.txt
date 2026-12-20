@@ -1,12 +1,12 @@
-= 1347 Hello, good afternoon!
+= 1350 Hello, good afternoon!
 it: Salve/0 ; buon pomeriggio!/1
-= 1348 Later tonight.
+= 1351 Later tonight.
 it: Più tardi/0 ; stasera/1
-= 1349 I want the breakfast you made me the other day.
+= 1352 I want the breakfast you made me the other day.
 it: Vorrei/0 ; la colazione/1 ; che mi ha fatto/2 ; l'altro giorno/3
-= 1350 Is that okay?
+= 1353 Is that okay?
 it: Va/0 ; bene?/1
-= 1351 Just plain, yes.
+= 1354 Just plain, yes.
 it: Così/0 ; al naturale/1 ; sì/2
-= 1352 Yes, please!
+= 1355 Yes, please!
 it: Sì/0 ; grazie!/1

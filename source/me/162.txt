@@ -1,4 +1,4 @@
-= 1672 Later, I had him by my side and a family behind me.
+= 1675 Later, I had him by my side and a family behind me.
 pt: Depois,/0 ; eu/1 ; tive/3 ; ele/4 ; ao meu lado/2 ; e uma família/6,7 ; atrás de mim./5
 fa: بعدها اون کنارم بود و یه خانواده پشتم.{ba'dhā un kenāram bud va ye khānevāde poshtam.}/0,1,2,3,4,5,6,7
 fw: بعدها اون کنارم بود و یه خانواده پشتم. || ba'dhā un kenāram bud va ye khānevāde poshtam.
@@ -7,7 +7,7 @@ eg: بعدين بقى هو جنبي وورايا عيلة. || baʿdēn bi'i huww
 ms: بعدين صار هو حدّي ووراي عيلة. || baʿdēn ṣār huwwe ḥaddi w-warāy ʿēle.
 he: אחר כך היה לי אותו לצדי ומשפחה מאחוריי.{akhar kakh haya li oto le-tsidi u-mishpakha me-akhoray.}/0,1,2,3,4,5,6,7
 tr: Sonra/0 ; yanımda/1,2 ; o/4 ; vardı,/3 ; arkamda da/5 ; bir ailem./6,7
-= 1673 But I just want to ask you one thing: did you ever love me?
+= 1676 But I just want to ask you one thing: did you ever love me?
 pt: Mas/0 ; eu/1 ; só quero/2 ; te perguntar/3 ; uma coisa:/4 ; você/5 ; já me amou?/6
 fa: ولی فقط می‌خوام یه چیز ازت بپرسم: هیچ‌وقت دوستم داشتی؟{vali faghat mikhām ye chiz azat beporsam: hichvaght dustam dāshti?}/0,1,2,3,4,5,6
 fw: ولی فقط می‌خوام یه چیز ازت بپرسم: هیچ‌وقت دوستم داشتی؟ || vali faghat mikhām ye chiz azat beporsam: hichvaght dustam dāshti?
@@ -16,7 +16,7 @@ eg: بس أنا عايزة أسألك سؤال واحد: حبيتني قبل ك�
 ms: بس بدي إسألك سؤال واحد: حبيتني شي مرة؟ || bass baddi isʾalak suʾāl waḥad: ḥabbētni ši marra?
 he: אבל אני רק רוצה לשאול אותך דבר אחד: אהבת אותי פעם?{aval ani rak rotsa lishol otkha davar ekhad: ahavta oti paam?}/0,1,2,3,4,5,6
 tr: Ama/0 ; sana/3 ; sadece/2 ; bir şey/4 ; sormak istiyorum:/1,2,3 ; beni hiç/5 ; sevdin mi?/6
-= 1674 Back then, I lied to my mom,
+= 1677 Back then, I lied to my mom,
 pt: Naquela época,/0 ; eu mentia/3 ; para/1 ; minha mãe,/2
 fa: اون موقع به مامانم دروغ می‌گفتم،{un moghe be māmānam dorugh migoftam,}/0,1,2,3
 fw: اون موقع به مامانم دروغ می‌گفتم، || un moghe be māmānam dorugh migoftam,
@@ -25,7 +25,7 @@ eg: زمان كنت بكدب على ماما، || zamān kunt bakdib ʿala māma
 ms: زمان كنت إكذب على إمي، || zamān kənt ikzob ʿala immi,
 he: פעם שיקרתי לאמא שלי,{paam shikarti le-ima sheli,}/0,1,2,3
 tr: Eskiden/0 ; anneme/1,2 ; yalan söylerdim,/3
-= 1675 I crossed mountains and ridges, just to hold you.
+= 1678 I crossed mountains and ridges, just to hold you.
 pt: Atravessei montanhas/0 ; e serras/1 ; só para/2 ; poder/3 ; te abraçar./4,5
 fa: از کوه و کمر گذشتم، فقط برای اینکه بغلت کنم.{az kuh o kamar gozashtam, faghat barāye inke baghalet konam.}/0,1,2,3,4,5
 fw: از کوه و کمر گذشتم، فقط برای اینکه بغلت کنم. || az kuh o kamar gozashtam, faghat barāye inke baghalet konam.
@@ -34,7 +34,7 @@ eg: عدّيت جبال وتلال، بس عشان أقدر أحضنك. || ʿadd
 ms: قطعت جبال وتلال، بس لحتى إقدر إحضنك. || ʾaṭaʿt jbāl w-tlāl, bass la-ḥatta iʾdar iḥḍnak.
 he: חציתי הרים וגבעות, רק כדי לחבק אותך.{khatsiti harim u-gvaot, rak kedey lekhabek otkha.}/0,1,2,3,4,5
 tr: Dağları/0 ; tepeleri aştım,/1 ; sadece/2 ; sana/4 ; sarılabilmek için./3,5
-= 1676 A fantasy: putting on the red bridal dress.
+= 1679 A fantasy: putting on the red bridal dress.
 pt: Uma/0 ; fantasia:/1 ; vestir/2 ; o vestido vermelho de noiva./3
 fa: یه خیال: پوشیدن لباس سرخ عروسی.{ye khiyāl: pushidan-e lebās-e sorkh-e arusi.}/0,1,2,3
 fw: یه خیال: پوشیدن لباس سرخ عروسی. || ye khiyāl: pushidan-e lebās-e sorkh-e arusi.
@@ -43,7 +43,7 @@ eg: حلم: إني ألبس فستان الفرح الأحمر. || ḥilm: inni 
 ms: حلم: إني إلبس فستان العرس الأحمر. || ḥelm: inni ilbos fəstān il-ʿərs il-aḥmar.
 he: פנטזיה: ללבוש את שמלת הכלה האדומה.{fantazya: lilbosh et simlat ha-kala ha-aduma.}/0,1,2,3
 tr: Bir/0 ; hayal:/1 ; kırmızı gelinliği/3 ; giymek./2
-= 1677 Later you married your ideal, and I married a "suitable match."
+= 1680 Later you married your ideal, and I married a "suitable match."
 pt: Depois/0 ; você/1 ; casou com/2 ; seu ideal,/3 ; e eu/4 ; me casei com/5 ; um bom partido./6
 fa: بعدها تو با آرزوت ازدواج کردی و من با یه وصلهٔ هم‌شأن.{ba'dhā to bā ārezut ezdevāj kardi va man bā ye vasle-ye hamsha'n.}/0,1,2,3,4,5,6
 fw: بعدها تو با آرزوت ازدواج کردی و من با یه وصلهٔ هم‌شأن. || ba'dhā to bā ārezut ezdevāj kardi va man bā ye vasle-ye hamsha'n.
@@ -52,7 +52,7 @@ eg: بعدين إنت اتجوزت حلمك، وأنا اتجوزت عريس م�
 ms: بعدين إنت تجوّزت حلمك، وأنا تجوّزت عريس مناسب. || baʿdēn inta tjawwazt ḥəlmak, w-ana tjawwazt ʿarīs mnāseb.
 he: אחר כך אתה התחתנת עם האידיאל שלך, ואני התחתנתי עם שידוך מתאים.{akhar kakh ata hitkhatanta im ha-ideal shelkha, va-ani hitkhatanti im shiduch matim.}/0,1,2,3,4,5,6
 tr: Sonra/0 ; sen/1 ; idealinle/3 ; evlendin,/2 ; ben de/4 ; dengimle/6 ; evlendim./5
-= 1678 Love or no love, what does it matter now?
+= 1681 Love or no love, what does it matter now?
 pt: Amor/0 ; ou/1 ; sem amor,/2 ; que diferença faz?/3
 fa: عشق یا بی‌عشقی، چه فرقی می‌کنه؟{eshgh yā bi-eshghi, che farghi mikone?}/0,1,2,3
 fw: عشق یا بی‌عشقی، چه فرقی می‌کنه؟ || eshgh yā bi-eshghi, che farghi mikone?
@@ -61,7 +61,7 @@ eg: حب ولا مش حب، تفرق في إيه؟ || ḥubb walla miš ḥubb, 
 ms: حب ولا مش حب، شو بتفرق؟ || ḥəbb walla miš ḥəbb, šu btəfreʾ?
 he: אהבה או לא אהבה, מה זה משנה?{ahava o lo ahava, ma ze meshane?}/0,1,2,3
 tr: Aşk/0 ; ya da/1 ; aşksızlık,/2 ; ne fark eder?/3
-= 1679 Who did you see? Does it hurt that much?
+= 1682 Who did you see? Does it hurt that much?
 pt: Você viu/0 ; quem,/1 ; hein?/2 ; Dói/4 ; tanto assim?/3
 fa: کی رو دیدی؟ اینقدر دردت اومد؟{ki ro didi? inghadr dardet umad?}/0,1,2,3,4
 fw: کی رو دیدی؟ اینقدر دردت اومد؟ || ki ro didi? inghadr dardet umad?
@@ -70,7 +70,7 @@ eg: شفت مين؟ للدرجة دي واجعاك؟ || šuft mīn? lid-daraga d
 ms: مين شفت؟ لهالدرجة عم يوجعك؟ || mīn šəft? la-hal-daraje ʿam yūjaʿak?
 he: את מי ראית? זה כואב לך כל כך?{et mi raita? ze koev lekha kol kakh?}/0,1,2,3,4
 tr: Kimi/1 ; gördün/0 ; ha?/2 ; O kadar mı/3 ; acıyor?/4
-= 1680 As if nobody else ever had a first love!
+= 1683 As if nobody else ever had a first love!
 pt: Como se/0,4 ; ninguém/1 ; tivesse tido/2 ; um primeiro amor!/3
 fa: انگار هیچ‌کس عشق اول نداشته!{engār hichkas eshgh-e avval nadāshte!}/0,1,2,3,4
 fw: انگار هیچ‌کس عشق اول نداشته! || engār hichkas eshgh-e avval nadāshte!
@@ -79,7 +79,7 @@ eg: كإن محدش كان عنده حب أول! || kaʾinn maḥaddiš kān ʿa
 ms: كأنو ما حدا كان عندو حب أول! || kaʾinno ma ḥada kān ʿando ḥəbb awwal!
 he: כאילו לאף אחד לא הייתה אהבה ראשונה!{keilu le-af ekhad lo hayta ahava rishona!}/0,1,2,3,4
 tr: Sanki/0,4 ; kimsenin/1 ; ilk aşkı/3 ; olmamış gibi!/2,4
-= 1681 Same bed, different dreams: this is exactly it.
+= 1684 Same bed, different dreams: this is exactly it.
 pt: Mesma cama,/0 ; sonhos diferentes:/1 ; é/2 ; exatamente/3 ; isso./4
 fa: هم‌بستر ولی با رؤیاهای جدا: همینه دیگه.{hambestar vali bā ro'yāhā-ye jodā: hamine dige.}/0,1,2,3,4
 fw: هم‌بستر ولی با رؤیاهای جدا: همینه دیگه. || hambestar vali bā ro'yāhā-ye jodā: hamine dige.

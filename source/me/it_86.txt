@@ -1,12 +1,12 @@
-= 1600 Okay, sure.
+= 1603 Okay, sure.
 it: Va bene, certo./0
-= 1601 Got it.
+= 1604 Got it.
 it: Ricevuto./0
-= 1602 That's right.
+= 1605 That's right.
 it: Esatto./0
-= 1603 Understood.
+= 1606 Understood.
 it: Capito./0
-= 1604 Right away.
+= 1607 Right away.
 it: Subito./0
-= 1605 No problem!
+= 1608 No problem!
 it: Nessun/0 ; problema!/1

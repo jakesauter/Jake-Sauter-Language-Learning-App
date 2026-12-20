@@ -1,21 +1,21 @@
-= 1567 Excuse me, do you have Chinese snacks?
+= 1570 Excuse me, do you have Chinese snacks?
 vi: Xin lỗi,/0 ; có/1 ; đồ ăn vặt Trung Quốc không?/2
 ja: すみません、{sumimasen}/0 ; 中国のお菓子{chūgoku no okashi}/2 ; ありますか？{arimasu ka}/1
-= 1568 I speak a little.
+= 1571 I speak a little.
 vi: Tôi nói được/0 ; một chút./1
 ja: 少し{sukoshi}/1 ; 話せます。{hanasemasu}/0
-= 1569 You can take a look.
+= 1572 You can take a look.
 vi: Bạn có thể/0 ; xem thử./1
 ja: 見て{mite}/1 ; いいですよ。{ii desu yo}/0
-= 1570 Sweet and sour dried plums.
+= 1573 Sweet and sour dried plums.
 vi: Ô mai/1 ; chua chua ngọt ngọt./0
 ja: 甘酸っぱい{amazuppai}/0 ; 干し梅。{hoshi ume}/1
-= 1571 Not blueberry!
+= 1574 Not blueberry!
 vi: Không phải/0 ; việt quất!/1
 ja: ブルーベリー{burūberī}/1 ; じゃない！{ja nai}/0
-= 1572 But it looks kind of hard to eat.
+= 1575 But it looks kind of hard to eat.
 vi: Nhưng/0 ; trông/1 ; hơi khó ăn./2
 ja: でも{demo}/0 ; ちょっと食べにくそう{chotto tabenikusō}/2 ; に見える。{ni mieru}/1
-= 1573 Here in Chinatown, everyone speaks Cantonese.
+= 1576 Here in Chinatown, everyone speaks Cantonese.
 vi: Ở khu phố Tàu này,/0 ; ai cũng/1 ; nói tiếng Quảng Đông./2
 ja: ここチャイナタウンでは{koko chainataun de wa}/0 ; みんな{minna}/1 ; 広東語を話す。{kantongo o hanasu}/2

@@ -1,4 +1,4 @@
-= 1600 Okay, sure.
+= 1603 Okay, sure.
 pt: Tá bom, claro./0
 fa: باشه، حتماً.{bāshe, hatman.}/0
 fw: باشه، حتماً. || bāshe, hatman.
@@ -7,7 +7,7 @@ eg: ماشي، أكيد. || māši, akīd.
 ms: ماشي، أكيد. || māši, akīd.
 he: בסדר, בטח.{beseder, betakh.}/0
 tr: Tamam, tabii./0
-= 1601 Got it.
+= 1604 Got it.
 pt: Recebido./0
 fa: گرفتم.{gereftam.}/0
 fw: گرفتم. || gereftam.
@@ -16,7 +16,7 @@ eg: وصلني. || wiṣilni.
 ms: وصلني. || wiṣilni.
 he: קיבלתי.{kibalti.}/0
 tr: Anlaşıldı./0
-= 1602 That's right.
+= 1605 That's right.
 pt: Isso mesmo./0
 fa: درسته.{doroste.}/0
 fw: درسته. || doroste.
@@ -25,7 +25,7 @@ eg: مظبوط. || maẓbūṭ.
 ms: مزبوط. || mazbūṭ.
 he: נכון.{nakhon.}/0
 tr: Doğru./0
-= 1603 Understood.
+= 1606 Understood.
 pt: Entendido./0
 fa: متوجه شدم.{motevajjeh shodam.}/0
 fw: متوجه شدم. || motevajjeh shodam.
@@ -34,7 +34,7 @@ eg: فاهم. || fāhim.
 ms: فهمت. || fhimt.
 he: הבנתי.{hevanti.}/0
 tr: Anladım./0
-= 1604 Right away.
+= 1607 Right away.
 pt: Agora mesmo./0
 fa: همین الان.{hamin alān.}/0
 fw: همین الان. || hamin alān.
@@ -43,7 +43,7 @@ eg: حالاً. || ḥālan.
 ms: هلق. || halla'.
 he: מיד.{miyad.}/0
 tr: Hemen./0
-= 1605 No problem!
+= 1608 No problem!
 pt: Sem/0 ; problema!/1
 fa: مشکلی نیست!{moshkeli nist!}/0,1
 fw: مشکلی نیست! || moshkeli nist!

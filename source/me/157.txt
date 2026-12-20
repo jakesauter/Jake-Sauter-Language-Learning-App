@@ -1,4 +1,4 @@
-= 1643 Do you speak Arabic?
+= 1646 Do you speak Arabic?
 pt: Você fala/0,1,2 ; árabe?/3
 fa: عربی بلدی حرف بزنی؟{arabi baladi harf bezani?}/0,1,2,3
 fw: عربی بلدی حرف بزنی؟ || arabi baladi harf bezani?
@@ -7,7 +7,7 @@ eg: بتتكلم عربي؟ || bititkallim ʿarabi?
 ms: بتحكي عربي؟ || btiḥki ʿarabi?
 he: אתה מדבר ערבית?{ata medaber aravit?}/0,1,2,3
 tr: Arapça/3 ; konuşuyor musun?/0,1,2
-= 1644 Yes, I know Arabic.
+= 1647 Yes, I know Arabic.
 pt: Sim,/0 ; eu sei/1,2 ; árabe./3
 fa: آره، عربی بلدم.{āre, arabi baladam.}/0,1,2,3
 fw: آره، عربی بلدم. || āre, arabi baladam.
@@ -16,7 +16,7 @@ eg: أيوه، أنا عارف عربي. || aywa, ana ʿārif ʿarabi.
 ms: إي، بعرف عربي. || ē, baʿref ʿarabi.
 he: כן, אני יודע ערבית.{ken, ani yodea aravit.}/0,1,2,3
 tr: Evet,/0 ; Arapça/3 ; biliyorum./1,2
-= 1645 I speak Arabic.
+= 1648 I speak Arabic.
 pt: Eu falo/0,1 ; árabe./2
 fa: عربی حرف می‌زنم.{arabi harf mizanam.}/0,1,2
 fw: عربی حرف می‌زنم. || arabi harf mizanam.
@@ -25,7 +25,7 @@ eg: بتكلم عربي. || batkallim ʿarabi.
 ms: بحكي عربي. || baḥki ʿarabi.
 he: אני מדבר ערבית.{ani medaber aravit.}/0,1,2
 tr: Arapça/2 ; konuşuyorum./0,1
-= 1646 Great job, Simon!
+= 1649 Great job, Simon!
 pt: Muito bem,/0 ; Simon!/1
 fa: آفرین، سایمون!{āfarin, sāymon!}/0,1
 fw: آفرین، سایمون! || āfarin, sāymon!
@@ -34,7 +34,7 @@ eg: برافو عليك يا سايمون! || brāvo ʿalēk ya sāymon!
 ms: يعطيك العافية يا سايمون! || yaʿṭīk il-ʿāfye ya sāymon!
 he: כל הכבוד, סיימון!{kol hakavod, saymon!}/0,1
 tr: Aferin,/0 ; Simon!/1
-= 1647 Thank you, but who are you?
+= 1650 Thank you, but who are you?
 pt: Obrigado,/0 ; mas/1 ; quem/4 ; é você?/2,3
 fa: مرسی، ولی تو کی هستی؟{mersi, vali to ki hasti?}/0,1,2,3,4
 fw: مرسی، ولی تو کی هستی؟ || mersi, vali to ki hasti?
@@ -43,7 +43,7 @@ eg: شكرًا، بس إنت مين؟ || šukran, bass inta mīn?
 ms: شكرًا، بس مين إنت؟ || šukran, bass mīn inte?
 he: תודה, אבל מי אתה?{toda, aval mi ata?}/0,1,2,3,4
 tr: Teşekkürler,/0 ; ama/1 ; sen/2 ; kimsin?/3,4
-= 1648 Okay, I'll download your app then.
+= 1651 Okay, I'll download your app then.
 pt: Tá bom,/0 ; então/1 ; vou baixar/2,3 ; seu/4 ; app./5
 fa: باشه، پس اپتو دانلود می‌کنم.{bāshe, pas appeto dānlod mikonam.}/0,1,2,3,4,5
 fw: باشه، پس اپتو دانلود می‌کنم. || bāshe, pas appeto dānlod mikonam.

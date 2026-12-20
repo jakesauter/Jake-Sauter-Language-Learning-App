@@ -1,4 +1,4 @@
-= 859 I can swim.
+= 862 I can swim.
 pt: Eu sei nadar./0,1,2
 fa: من شنا بلدم.{man shenā baladam.}/0,2,1
 fw: من شنا بلدم. || man shenā baladam.
@@ -7,7 +7,7 @@ eg: أنا بعرف أعوم. || ana ba'raf a'ūm.
 ms: أنا أستطيع السباحة. || anā astaṭī' as-sibāḥa.
 he: אני יודע לשחות.{ani yode'a lischot.}/0,1,2
 tr: Yüzmeyi biliyorum./2,1,0
-= 860 I can't swim today.
+= 863 I can't swim today.
 pt: Hoje eu não posso nadar./1,0,2,3
 fa: امروز نمی‌تونم شنا کنم.{emruz nemitunam shenā konam.}/1,2,3,0
 fw: امروز نمی‌تونم شنا کنم. || emruz nemitunam shenā konam.
@@ -16,7 +16,7 @@ eg: النهارده مش هقدر أعوم. || in-naharda mish ha'dar a'ūm.
 ms: لا أستطيع السباحة اليوم. || lā astaṭī' as-sibāḥa al-yawm.
 he: אני לא יכול לשחות היום.{ani lo yachol lischot hayom.}/0,2,3,1
 tr: Bugün yüzemem./1,3,2,0
-= 861 Can I swim here?
+= 864 Can I swim here?
 pt: Posso nadar aqui?/0,1,2,3
 fa: می‌تونم اینجا شنا کنم؟{mitunam injā shenā konam?}/0,1,3,2
 fw: می‌تونم اینجا شنا کنم؟ || mitunam injā shenā konam?
@@ -25,7 +25,7 @@ eg: ممكن أعوم هنا؟ || mumkin a'ūm hina?
 ms: هل يمكنني السباحة هنا؟ || hal yumkinunī as-sibāḥa hunā?
 he: מותר לי לשחות כאן?{mutar li lischot kan?}/0,1,2,3
 tr: Burada yüzebilir miyim?/3,2,0,1
-= 862 I can speak Chinese.
+= 865 I can speak Chinese.
 pt: Eu sei falar chinês./0,1,2,3
 fa: من چینی بلدم.{man chini baladam.}/0,3,1,2
 fw: من چینی بلدم. || man chini baladam.
@@ -34,7 +34,7 @@ eg: أنا بعرف أتكلم صيني. || ana ba'raf atkallim ṣīni.
 ms: أنا أتحدث الصينية. || anā ataḥaddath aṣ-ṣīniyya.
 he: אני יודע לדבר סינית.{ani yode'a ledaber sinit.}/0,1,2,3
 tr: Çince konuşabiliyorum./3,2,1,0
-= 863 I can't drive.
+= 866 I can't drive.
 pt: Eu não sei dirigir./0,1,2
 fa: من رانندگی بلد نیستم.{man rānandegi balad nistam.}/0,2,1
 fw: من رانندگی بلد نیستم. || man rānandegi balad nistam.
@@ -43,7 +43,7 @@ eg: أنا مش بعرف أسوق. || ana mish ba'raf asū'.
 ms: أنا لا أعرف القيادة. || anā lā a'rif al-qiyāda.
 he: אני לא יודע לנהוג.{ani lo yode'a linhog.}/0,1,2
 tr: Araba kullanmayı bilmiyorum./2,1,0
-= 864 Yes, you can.
+= 867 Yes, you can.
 pt: Sim, pode./0
 fa: آره، می‌تونی.{āre, mituni.}/0
 fw: آره، می‌تونی. || āre, mituni.

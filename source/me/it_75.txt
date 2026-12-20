@@ -1,12 +1,12 @@
-= 1539 I can't leave without a sugarcane juice.
+= 1542 I can't leave without a sugarcane juice.
 it: Non posso andarmene/0 ; senza/1 ; un succo di canna da zucchero./2
-= 1540 I'll take this.
+= 1543 I'll take this.
 it: Prendo/0 ; questo./1
-= 1541 They have egg rolls here too.
+= 1544 They have egg rolls here too.
 it: Qui hanno anche/0,2 ; gli involtini primavera./1
-= 1542 You've got everything here!
+= 1545 You've got everything here!
 it: Qui/2 ; avete/0 ; di tutto!/1
-= 1543 Busy store, uncle!
+= 1546 Busy store, uncle!
 it: Negozio pieno,/0 ; zio!/1
-= 1544 Bye, uncle!
+= 1547 Bye, uncle!
 it: Ciao,/0 ; zio!/1

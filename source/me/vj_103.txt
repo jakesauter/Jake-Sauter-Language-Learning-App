@@ -1,31 +1,31 @@
 
-= 1682 Okay, let me give you something.
+= 1685 Okay, let me give you something.
 vi: Được rồi,/0 ; để em/1 ; tặng/2 ; anh/3 ; cái này./4
 ja: よし、{yoshi}/0 ; あなたに{anata ni}/3 ; 何か{nanika}/4 ; あげ{age}/2 ; させて。{sasete}/1
-= 1683 Look, take it.
+= 1686 Look, take it.
 vi: Nhìn này,/0 ; cầm lấy./1
 ja: ほら、{hora}/0 ; どうぞ。{dōzo}/1
-= 1684 I'm giving it to you.
+= 1687 I'm giving it to you.
 vi: Em/0 ; tặng/1 ; anh./2
 ja: これ、{kore}/2 ; あなたに{anata ni}/2 ; あげる。{ageru}/0,1
-= 1685 That's yours now.
+= 1688 That's yours now.
 vi: Cái đó/0 ; giờ/1 ; là của anh./2
 ja: それは{sore wa}/0 ; もう{mō}/1 ; あなたのもの。{anata no mono}/2
-= 1686 Do you like my perfume?
+= 1689 Do you like my perfume?
 vi: Anh/0 ; có thích/1 ; nước hoa/3 ; của em không?/2
 ja: 私の{watashi no}/2 ; 香水、{kōsui}/3 ; 好き？{suki}/0,1
-= 1687 Yes, but him or it?
+= 1690 Yes, but him or it?
 vi: Ừ,/0 ; nhưng/1 ; là anh ấy/2 ; hay/3 ; là cái đó?/4
 ja: うん、{un}/0 ; でも{demo}/1 ; 彼？{kare}/2 ; それとも{soretomo}/3 ; それ？{sore}/4
-= 1688 I don't like grammar.
+= 1691 I don't like grammar.
 vi: Tôi/0 ; không thích/1 ; ngữ pháp./2
 ja: 文法は{bunpō wa}/2 ; 嫌い。{kirai}/0,1
-= 1689 Oh, she's talking with the other woman.
+= 1692 Oh, she's talking with the other woman.
 vi: Ồ,/0 ; cô ấy/1 ; đang nói chuyện/5 ; với/2 ; người phụ nữ/4 ; kia./3
 ja: ああ、{ā}/0 ; 彼女は{kanojo wa}/1 ; もう一人の{mō hitori no}/3 ; 女性と{josei to}/2,4 ; 話してる。{hanashiteru}/5
-= 1690 Oh my goodness!
+= 1693 Oh my goodness!
 vi: Trời ơi,/0 ; mẹ ơi!/1
 ja: ええっ、{ētt}/0 ; なんてこと！{nante koto}/1
-= 1691 Okay, let's start this over.
+= 1694 Okay, let's start this over.
 vi: Được rồi,/0 ; mình/1 ; bắt đầu/3 ; lại./2
 ja: よし、{yoshi}/0 ; 最初から{saisho kara}/2 ; やり直そう。{yarinaosō}/1,3

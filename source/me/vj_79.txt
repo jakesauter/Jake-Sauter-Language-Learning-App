@@ -1,18 +1,18 @@
-= 1550 This is roast goose over rice.
+= 1553 This is roast goose over rice.
 vi: Đây là/0 ; cơm/2 ; ngỗng quay./1
 ja: これは{kore wa}/0 ; ローストグースの{rōsuto gūsu no}/1 ; ご飯です。{gohan desu}/2
-= 1551 Paper-wrapped spare ribs.
+= 1554 Paper-wrapped spare ribs.
 vi: Sườn/1 ; gói giấy./0
 ja: 紙包みの{kamizutsumi no}/0 ; スペアリブ。{supearibu}/1
-= 1552 Baby abalone over rice.
+= 1555 Baby abalone over rice.
 vi: Cơm/1 ; bào ngư nhỏ./0
 ja: 小さいアワビの{chiisai awabi no}/0 ; ご飯。{gohan}/1
-= 1553 White-cut chicken over rice.
+= 1556 White-cut chicken over rice.
 vi: Cơm/1 ; gà luộc./0
 ja: 白切り鶏の{shirokiri dori no}/0 ; ご飯。{gohan}/1
-= 1554 And this signature mantis shrimp.
+= 1557 And this signature mantis shrimp.
 vi: Còn có/0 ; món tôm tít/3 ; đặc biệt/2 ; này./1
 ja: それと{sore to}/0 ; この{kono}/1 ; 名物の{meibutsu no}/2 ; シャコ。{shako}/3
-= 1555 Here's your food, enjoy!
+= 1558 Here's your food, enjoy!
 vi: Món ăn đây,/0 ; mời dùng ạ!/1,2
 ja: お待たせしました、{omatase shimashita}/0 ; ごゆっくりどうぞ。{goyukkuri dōzo}/1,2

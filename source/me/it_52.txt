@@ -1,32 +1,32 @@
-= 1400 Do you want to eat?
+= 1403 Do you want to eat?
 it: Vuoi/0 ; mangiare?/1
-= 1401 Just eat a little.
+= 1404 Just eat a little.
 it: Mangia/0 ; un pochino./1
-= 1402 I don't care. You're hungry.
+= 1405 I don't care. You're hungry.
 it: Non importa./0 ; Hai/1 ; fame./2
-= 1403 Then sit down.
+= 1406 Then sit down.
 it: Allora/0 ; siediti./1
-= 1404 Thank you for cooking for me.
+= 1407 Thank you for cooking for me.
 it: Grazie/0 ; di cucinare/1 ; per me./2
-= 1405 Where's your hometown?
+= 1408 Where's your hometown?
 it: Di dove/1 ; sei?/0
-= 1406 Which country?
+= 1409 Which country?
 it: Quale paese?/0
-= 1407 Next time you can come to America.
+= 1410 Next time you can come to America.
 it: La prossima volta/0 ; puoi/1 ; venire in America./2
-= 1408 Come to my house, I'll treat you to a meal.
+= 1411 Come to my house, I'll treat you to a meal.
 it: Vieni a casa mia,/0 ; ti offro/1 ; da mangiare./2
-= 1409 Almost 80 years old.
+= 1412 Almost 80 years old.
 it: Quasi/0 ; ottant'anni./1
-= 1410 Have you lived here all your life?
+= 1413 Have you lived here all your life?
 it: Hai/0 ; vissuto qui/2 ; tutta la vita?/1
-= 1411 Was it poor here before?
+= 1414 Was it poor here before?
 it: Prima/0 ; qui/1 ; era molto povero?/2
-= 1412 Did you grow these vegetables yourselves?
+= 1415 Did you grow these vegetables yourselves?
 it: Queste verdure/0 ; le avete coltivate/1,2 ; voi?/1
-= 1413 Where did you learn Mandarin?
+= 1416 Where did you learn Mandarin?
 it: Dove/1 ; avete/0 ; imparato il mandarino?/2
-= 1414 You still speak better than me.
+= 1417 You still speak better than me.
 it: Voi/0 ; parlate comunque/1 ; meglio di me./2
-= 1415 I'm so happy to have met you.
+= 1418 I'm so happy to have met you.
 it: Sono felicissimo/0 ; di avervi/2 ; conosciuto./1

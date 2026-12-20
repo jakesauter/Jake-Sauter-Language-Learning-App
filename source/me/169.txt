@@ -1,4 +1,4 @@
-= 1722 This is my bag, not your bag.
+= 1725 This is my bag, not your bag.
 pt: Esta é/0,1 ; a minha bolsa,/2 ; não/3 ; a tua bolsa./4
 fa: این کیف منه، کیف تو نیست.{in kif-e mane, kif-e to nist.}/0,1,2,3,4
 fw: این کیف منه، کیف تو نیست. || in kif-e mane, kif-e to nist.
@@ -7,7 +7,7 @@ eg: دي شنطتي، مش شنطتك. || di shanṭiti, mish shanṭitak.
 ms: هاي شنطتي، مش شنطتك. || hāy shanṭti, mish shanṭtak.
 he: זה התיק שלי, לא התיק שלך.{ze ha-tik sheli, lo ha-tik shelcha.}/0,1,2,3,4
 tr: Bu/0 ; benim çantam,/1,2 ; senin çantan/4 ; değil./3
-= 1723 That's your bag.
+= 1726 That's your bag.
 pt: Aquela é/0,1 ; a tua bolsa./2
 fa: اون کیف توئه.{un kif-e toe.}/0,1,2
 fw: اون کیف توئه. || un kif-e toe.
@@ -16,7 +16,7 @@ eg: دي شنطتك. || di shanṭitak.
 ms: هيديك شنطتك. || hēdīk shanṭtak.
 he: זה התיק שלך.{ze ha-tik shelcha.}/0,1,2
 tr: Şu/0 ; senin çantan./1,2
-= 1724 There's no money in my bag.
+= 1727 There's no money in my bag.
 pt: Não tem/2 ; dinheiro/3 ; na/1 ; minha bolsa./0
 fa: تو کیفم پول نیست.{tu kifam pul nist.}/0,1,2,3
 fw: تو کیفم پول نیست. || tu kifam pul nist.
@@ -25,7 +25,7 @@ eg: مفيش فلوس في شنطتي. || mafīsh filūs fi shanṭiti.
 ms: ما في مصاري بشنطتي. || ma fī maṣāri b-shanṭti.
 he: אין כסף בתיק שלי.{ein kesef ba-tik sheli.}/0,1,2,3
 tr: Çantamda/0,1 ; para/3 ; yok./2
-= 1725 There's a power bank in my bag.
+= 1728 There's a power bank in my bag.
 pt: Tem/2 ; um carregador portátil/3 ; na/1 ; minha bolsa./0
 fa: تو کیفم پاوربانک هست.{tu kifam pāvarbānk hast.}/0,1,2,3
 fw: تو کیفم پاوربانک هست. || tu kifam pāvarbānk hast.
@@ -34,7 +34,7 @@ eg: في باور بانك في شنطتي. || fī bawar bank fi shanṭiti.
 ms: في باور بانك بشنطتي. || fī pawar bank b-shanṭti.
 he: יש מטען נייד בתיק שלי.{yesh mit'an nayad ba-tik sheli.}/0,1,2,3
 tr: Çantamda/0,1 ; powerbank/3 ; var./2
-= 1726 And tissues.
+= 1729 And tissues.
 pt: E/0 ; lenços./1
 fa: و دستمال کاغذی.{va dastmāl kāghazi.}/0,1
 fw: و دستمال کاغذی. || o dastmāl kāghazi.
@@ -43,7 +43,7 @@ eg: ومناديل. || wi manadīl.
 ms: ومحارم. || w maḥārem.
 he: וגם טישו.{ve-gam tishu.}/0,1
 tr: Bir de/0 ; peçete./1
-= 1727 And earphones.
+= 1730 And earphones.
 pt: E/0 ; fones de ouvido./1
 fa: و هدفون.{va hedfon.}/0,1
 fw: و هدفون. || o hedfon.
@@ -52,7 +52,7 @@ eg: وسماعات. || wi sammaʿāt.
 ms: وسمّاعات. || w sammāʿāt.
 he: וגם אוזניות.{ve-gam ozniyot.}/0,1
 tr: Bir de/0 ; kulaklık./1
-= 1728 That's all!
+= 1731 That's all!
 pt: É só/1 ; isso!/0
 fa: همین!{hamin!}/0,1
 fw: همین! || hamin!

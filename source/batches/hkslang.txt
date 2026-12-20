@@ -41,3 +41,36 @@ f: Je ne peux pas regarder ça./0,1
 d: Ich kann nicht hinsehen./0,1
 n: 冇眼睇 mou5 ngaan5 tai2 "no eyes to look" = it's too painful/embarrassing to watch. The quiz's example: watching you try a tone.
 nt: 冇 mɔu33, 眼 ŋan55 and 睇 hai55 are in Stephen Li's dictionary.
+
+@ Hong Kong Slang | He's a white card (totally unhinged).
+g: he / white card (unhinged) / (is, you know).
+y: 佢/keoi5/0 ; 白卡/baak6 kaa1/1 ; 嚟㗎。/lai4 gaa3/2
+m: 他/tā/0 ; 是个/shì ge/2 ; 神经病。/shénjīngbìng/1
+t: 佢/kui33/0 ; 白卡/bak32 ka55/1 ; 嚟嘅。/lai22 kɛ33/2?
+s: Ese está/0,2 ; chiflado./1
+f: Il est/0,2 ; complètement cinglé./1
+d: Der ist/0,2 ; total durchgeknallt./1
+n: 白卡 baak6 kaa1 "white card": Hong Kong issues disability cards, and people use it for someone unhinged, the type who starts fights on the MTR and ends up on Facebook. Rude, so only say it about strangers in the news. Mandarin has no equivalent; it just says 神经病 "nutcase".
+nt: Stephen Li's dictionary: 白 bak32 "white", 卡 ka55 "card". The slang is Hong Kong only; 嚟嘅 is a guess.
+
+@ Hong Kong Slang | He's an A0, he's never dated anyone.
+g: he / is / A0 (never dated), / not yet / dated.
+y: 佢/keoi5/0 ; 係/hai6/1 ; A0，/ei1 lin4/2 ; 未/mei6/3 ; 拍過拖。/paak3 gwo3 to1/4
+m: 他/tā/0 ; 是/shì/1 ; A0，/A líng/2 ; 没/méi/3 ; 谈过恋爱。/tán guo liàn'ài/4
+t: 佢/kui33/0 ; 系/hai32/1 ; A0，/ei33 lɛŋ22/2? ; 未/mi32/3? ; 拍过拖。/pak33 gɔ33 hɔ33/4?
+s: Es/0,1 ; A0:/2 ; nunca/3 ; ha tenido pareja./4
+f: Il est/0,1 ; A0 :/2 ; il n'est jamais/3 ; sorti avec personne./4
+d: Er ist/0,1 ; A0:/2 ; er hatte noch nie/3 ; eine Beziehung./4
+n: From dating apps: A = available, 0 = no exes. Said ei1 lin4 ("A-zero"). 拍拖 paak3 to1 = to date (literally "pat and tow", like two boats side by side).
+nt: Stephen Li's dictionary: 佢 kui33, 系 hai32, 拍 pak33, 过 gɔ33. 未 and 拖 are guesses.
+
+@ Hong Kong Slang | The cop gave me beef jerky (a ticket).
+g: the cop / treated me / to eat / beef jerky.
+y: 阿Sir/aa3 soe4/0 ; 請我/ceng2 ngo5/1 ; 食/sik6/2 ; 牛肉乾。/ngau4 juk6 gon1/3
+m: 警察/jǐngchá/0 ; 请我/qǐng wǒ/1 ; 吃/chī/2 ; 牛肉干。/niúròugān/3
+t: 警察/gein55 tsat55/0 ; 请我/tiaŋ55 ŋɔi33/1 ; 食/sɛk32/2? ; 牛肉干。/ŋəu22 ŋək32 gɔn33/3
+s: El poli/0 ; me/1 ; puso/2 ; una multa./3
+f: Le flic/0 ; m'a/1 ; mis/2 ; une amende./3
+d: Der Polizist/0 ; hat mir/1 ; einen Strafzettel/3 ; verpasst./2
+n: 阿Sir aa3 soe4 = the police. 請你食牛肉乾 "treat you to beef jerky" = give you a parking or traffic ticket: the ticket is the size of a Hong Kong jerky slice and comes in a plastic sleeve. The Mandarin is word for word; only Hong Kong uses it.
+nt: Stephen Li's dictionary: 警察 gein55 tsat55, 请 tiaŋ55, 牛肉 ŋəu22 ŋək32, 干 gɔn33. 食 sɛk32 is a guess.

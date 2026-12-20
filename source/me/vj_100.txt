@@ -1,15 +1,15 @@
-= 1658 I mean, I just don't know.
+= 1661 I mean, I just don't know.
 vi: Ý là,/0 ; tôi thật sự/1 ; không biết./2
 ja: なんか、{nanka}/0 ; ちょっと{chotto}/1 ; わからない。{wakaranai}/2
-= 1659 I mean, it's complicated.
+= 1662 I mean, it's complicated.
 vi: Ý là,/0 ; nó/1 ; phức tạp lắm./2
 ja: なんか、{nanka}/0 ; 複雑{fukuzatsu}/2 ; なんだよね。{nanda yo ne}/1
-= 1660 I mean, could be.
+= 1663 I mean, could be.
 vi: Ý là,/0 ; có thể./1,2
 ja: なんか、{nanka}/0 ; かもね。{kamo ne}/1,2
-= 1661 I mean, it's important.
+= 1664 I mean, it's important.
 vi: Ý là,/0 ; quan trọng mà./1,2
 ja: なんか、{nanka}/0 ; 大事だよね。{daiji da yo ne}/1,2
-= 1662 Well, bye!
+= 1665 Well, bye!
 vi: Thôi,/0 ; tạm biệt!/1
 ja: じゃあ、{jaa}/0 ; またね！{mata ne}/1

@@ -1,12 +1,12 @@
-= 1347 Hello, good afternoon!
+= 1350 Hello, good afternoon!
 tl: Hello/0 ; magandang hapon!/1
-= 1348 Later tonight.
+= 1351 Later tonight.
 tl: Mamaya/0 ; ngayong gabi/1
-= 1349 I want the breakfast you made me the other day.
+= 1352 I want the breakfast you made me the other day.
 tl: Gusto ko/0 ; 'yung almusal/1 ; na ginawa ninyo para sa akin/2 ; noong isang araw/3
-= 1350 Is that okay?
+= 1353 Is that okay?
 tl: Okay/1 ; lang ba?/0
-= 1351 Just plain, yes.
+= 1354 Just plain, yes.
 tl: Oo/2 ; ganyan/0 ; lang/1
-= 1352 Yes, please!
+= 1355 Yes, please!
 tl: Oo/0 ; pakisuyo!/1

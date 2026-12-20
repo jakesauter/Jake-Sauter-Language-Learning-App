@@ -1,18 +1,18 @@
-= 1112 Have you paid?
+= 1115 Have you paid?
 tl: Nagbayad ka/0,1 ; na ba?/2
-= 1113 Not yet.
+= 1116 Not yet.
 tl: Hindi pa/0
-= 1114 I don't have Venmo, I'm not American.
+= 1117 I don't have Venmo, I'm not American.
 tl: Wala akong/0,1 ; Venmo/2 ; hindi ako/3 ; Amerikano/4
-= 1115 You need to go get cash, right?
+= 1118 You need to go get cash, right?
 tl: Kailangan mong/0,1 ; kumuha/2 ; ng pera/3 ; di ba?/4
-= 1116 Leave your ID with me.
+= 1119 Leave your ID with me.
 tl: Iwan mo/0,1 ; ang ID mo/2 ; sa akin/3
-= 1117 There's an ATM by the door.
+= 1120 There's an ATM by the door.
 tl: May/1 ; ATM/2 ; sa may pinto/0
-= 1118 Your ID stays here.
+= 1121 Your ID stays here.
 tl: Dito/1 ; muna/- ; ang ID mo/0
-= 1119 Got it, thanks!
+= 1122 Got it, thanks!
 tl: Gets ko/0 ; salamat!/1
-= 1120 Try the ATM.
+= 1123 Try the ATM.
 tl: Subukan mo/0,1 ; ang ATM/2

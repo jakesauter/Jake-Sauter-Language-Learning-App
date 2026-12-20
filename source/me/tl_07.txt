@@ -188,13 +188,19 @@ tl: Inindiyan/1 ; niya ako/0
 tl: Nakakapagod/1 ; talaga/1 ; ang trabahong ito/0
 = 796 I can't bear to watch.
 tl: Hindi/1 ; ko/0 ; kayang panoorin/1
-= 797 Starting today, I'm going to lose weight.
+= 797 He's a white card (totally unhinged).
+tl: Baliw/1 ; talaga/2 ; siya./0
+= 798 He's an A0, he's never dated anyone.
+tl: A0 siya,/0,1,2 ; hindi pa/3 ; nagkakasyota./4
+= 799 The cop gave me beef jerky (a ticket).
+tl: Tiniketan/2,3 ; ako/1 ; ng pulis./0
+= 800 Starting today, I'm going to lose weight.
 tl: Simula/0,2 ; ngayon/1 ; magda-diet/4,5 ; na ako/3
-= 798 I'll go running every day.
+= 801 I'll go running every day.
 tl: Tatakbo/1,4 ; ako/0 ; araw-araw/2 ; nang tuloy-tuloy/3
-= 799 You can do it!
+= 802 You can do it!
 tl: Kaya mo yan!/0
-= 800 But I think...
+= 803 But I think...
 tl: Pero/0 ; sa tingin/2 ; ko.../1
-= 801 Drinking hot milk tea in summer beats running.
+= 804 Drinking hot milk tea in summer beats running.
 tl: Mas masarap/3 ; uminom/1 ; ng mainit na milk tea/2 ; sa tag-init/0 ; kaysa tumakbo/4

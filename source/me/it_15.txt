@@ -1,10 +1,10 @@
-= 1126 Two yuan a bottle.
+= 1129 Two yuan a bottle.
 it: Due yuan/0 ; a bottiglia/1
-= 1127 Four yuan, right?
+= 1130 Four yuan, right?
 it: Quattro yuan/0 ; vero?/1
-= 1128 Seven yuan.
+= 1131 Seven yuan.
 it: Sette yuan/0
-= 1129 Is it four or seven?
+= 1132 Is it four or seven?
 it: Quattro/0 ; o/1 ; sette?/2
-= 1130 I thought it was seven yuan.
+= 1133 I thought it was seven yuan.
 it: Pensavo/0,1 ; che fossero/2 ; sette yuan/3

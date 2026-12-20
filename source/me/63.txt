@@ -1,4 +1,4 @@
-= 952 A photo?
+= 955 A photo?
 pt: Uma foto?/0,1
 fa: یه عکس؟{ye aks?}/0,1
 fw: یه عکس؟ || ye aks?
@@ -7,7 +7,7 @@ eg: صورة؟ || ṣūra?
 ms: صورة؟ || ṣūra?
 he: תמונה?{tmuna?}/0,1
 tr: Fotoğraf mı?/0,1
-= 953 Yes, I can show you.
+= 956 Yes, I can show you.
 pt: Tenho, posso te mostrar./0,1,2,3
 fa: آره، می‌تونم نشونت بدم.{āre, mitunam neshunet bedam.}/0,1,2,3
 fw: آره، می‌تونم نشونت بدم. || āre, mitunam neshunet bedam.
@@ -16,7 +16,7 @@ eg: أيوه، ممكن أوريك. || aywa, mumkin awarrīk.
 ms: نعم، يمكنني أن أريك. || na'am, yumkinunī an urīk.
 he: כן, אני יכול להראות לך.{ken, ani yakhol lehar'ot lekha.}/0,1,2,3
 tr: Evet, gösterebilirim./0,2,3
-= 954 Don't you like your current head?
+= 957 Don't you like your current head?
 pt: Você não gosta da sua cabeça atual?/0,1,2,4,3
 fa: سر فعلیت رو دوست نداری؟{sar-e fe'lit ro dust nadāri?}/4,3,2,1,0
 fw: سر فعلیت رو دوست نداری؟ || sar-e fe'lit ro dust nadāri?
@@ -25,7 +25,7 @@ eg: مش عاجبك راسك دلوقتي؟ || mish 'āgbak rāsak dilwa'ti?
 ms: ألا يعجبك رأسك الحالي؟ || alā yu'jibuka ra'suka l-ḥālī?
 he: אתה לא אוהב את הראש הנוכחי שלך?{ata lo ohev et harosh hanokhechi shelkha?}/0,1,4,3,2
 tr: Şu anki kafanı sevmiyor musun?/3,2,4,1,0
-= 955 I mean your current hair!
+= 958 I mean your current hair!
 pt: Quer dizer, o seu cabelo atual!/0,2,1
 fa: منظورم موی فعلیته!{manzuram mu-ye fe'lite!}/0,2,1
 fw: منظورم موی فعلیته! || manzuram mu-ye fe'lite!

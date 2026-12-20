@@ -1,14 +1,14 @@
-= 1580 This is seafood.
+= 1583 This is seafood.
 tl: Pagkaing-dagat/2 ; ito./0,1
-= 1581 It grows on rocks.
+= 1584 It grows on rocks.
 tl: Tumutubo ito/0,1 ; sa mga bato./2
-= 1582 Is this meat?
+= 1585 Is this meat?
 tl: Laman/2 ; ba/1 ; ito?/0
-= 1583 You can't eat the outside, only the inside.
+= 1586 You can't eat the outside, only the inside.
 tl: Ang labas/0 ; ay hindi kinakain,/1 ; ang loob/3 ; lang ang kinakain./2
-= 1584 Turn it over and suck it out.
+= 1587 Turn it over and suck it out.
 tl: Baligtarin mo/0 ; at/1 ; sipsipin./2
-= 1585 The bigger ones have more meat.
+= 1588 The bigger ones have more meat.
 tl: Mas marami/1 ; ang laman/2 ; ng mas malalaki./0
-= 1586 Does it look like a hand?
+= 1589 Does it look like a hand?
 tl: Mukha ba itong/0 ; kamay?/1

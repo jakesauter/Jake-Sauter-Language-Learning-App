@@ -1,4 +1,4 @@
-= 1182 Do you have a husband yet?
+= 1185 Do you have a husband yet?
 it: Hai già/0,2 ; un marito?/1
-= 1183 That's twenty thousand dong.
+= 1186 That's twenty thousand dong.
 it: Sono ventimila/0 ; dong/1

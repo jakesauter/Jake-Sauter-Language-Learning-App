@@ -1,4 +1,4 @@
-= 1626 Hill faces hill, cliff faces cliff.
+= 1629 Hill faces hill, cliff faces cliff.
 pt: Morro diante de morro,/0 ; penhasco diante de penhasco./1
 fa: کوه روبه‌روی کوه، صخره روبه‌روی صخره.{kuh ru-be-ru-ye kuh, sakhre ru-be-ru-ye sakhre.}/0,1
 fw: کوه روبه‌روی کوه، صخره روبه‌روی صخره. || kuh ru-be-ru-ye kuh, sakhre ru-be-ru-ye sakhre.
@@ -7,7 +7,7 @@ eg: جبل قصاد جبل، وصخرة قصاد صخرة. || gabal ʾuṣād ga
 ms: جبل مقابيل جبل، وصخرة مقابيل صخرة. || jabal mʾābīl jabal, w ṣaḫra mʾābīl ṣaḫra.
 he: הר מול הר, צוק מול צוק.{har mul har, tsuk mul tsuk.}/0,1
 tr: Tepe tepeye,/0 ; yar yara karşı./1
-= 1627 Bees gather flowers deep in the mountains.
+= 1630 Bees gather flowers deep in the mountains.
 pt: Abelhas colhem flores/0 ; no fundo das montanhas./1
 fa: زنبورها توی دل کوه گل می‌چینن.{zamburhā tuye del-e kuh gol michinan.}/0,1
 fw: زنبورها توی دل کوه گل می‌چینن. || zamburhā tuye del-e kuh gol michinan.
@@ -16,7 +16,7 @@ eg: النحل بيلم الورد في قلب الجبال. || in-naḥl biylim
 ms: النحل عم يجمع الزهر بقلب الجبال. || in-naḥl ʿam yijmaʿ iz-zahr bi-ʾalb ij-jbāl.
 he: הדבורים אוספות פרחים במעמקי ההרים.{ha-dvorim osfot prakhim be-ma'amakey he-harim.}/0,1
 tr: Arılar çiçek topluyor/0 ; dağların derinliklerinde./1
-= 1628 Bees give their lives for the flowers.
+= 1631 Bees give their lives for the flowers.
 pt: As abelhas/0 ; dão a vida/1 ; pelas flores./2
 fa: زنبورها جونشونو پای گل‌ها می‌دن.{zamburhā junesheno pā-ye golhā midan.}/0,1,2
 fw: زنبورها جونشونو پای گل‌ها می‌دن. || zamburhā junesheno pā-ye golhā midan.
@@ -25,7 +25,7 @@ eg: النحل بيضحي بحياته عشان الورد. || in-naḥl biyḍa
 ms: النحل بيضحي بحياته كرمال الزهر. || in-naḥl biyḍaḥḥi bi-ḥayāto karmāl iz-zahr.
 he: הדבורים מקריבות את חייהן למען הפרחים.{ha-dvorim makrivot et khayeyhen lema'an ha-prakhim.}/0,1,2
 tr: Arılar/0 ; çiçekler için/2 ; can verir./1
-= 1629 Liang Shanbo lived for Zhu Yingtai.
+= 1632 Liang Shanbo lived for Zhu Yingtai.
 pt: Liang Shanbo/0 ; viveu por/1 ; Zhu Yingtai./2
 fa: لیانگ شانبو برای ژو یینگتای زندگی کرد.{liyāng shānbo barāye zhu yingtāy zendegi kard.}/0,1,2
 fw: لیانگ شانبو برای ژو یینگتای زندگی کرد. || liyāng shānbo barāye zhu yingtāy zendegi kard.

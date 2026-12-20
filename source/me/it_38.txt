@@ -1,24 +1,24 @@
-= 1301 Do you like my videos?
+= 1304 Do you like my videos?
 it: Ti piacciono/0 ; i miei video?/1
-= 1302 Is "shìpín" the word for "video"?
+= 1305 Is "shìpín" the word for "video"?
 it: "Shìpín"/0 ; vuol dire "video"?/1
-= 1303 In Taiwan, we say "yǐngpiàn".
+= 1306 In Taiwan, we say "yǐngpiàn".
 it: A Taiwan/0 ; diciamo/1 ; "yǐngpiàn"/2
-= 1304 Have you ever had a power outage at home?
+= 1307 Have you ever had a power outage at home?
 it: A casa tua/0 ; è mai/1 ; saltata la corrente?/2
-= 1305 My house has never had a power outage.
+= 1308 My house has never had a power outage.
 it: A casa mia/0 ; non è mai/1 ; saltata la corrente/2
-= 1306 I think electricity is pretty useful.
+= 1309 I think electricity is pretty useful.
 it: Secondo me/0 ; l'elettricità/1 ; è piuttosto utile/2
-= 1307 Look, look!
+= 1310 Look, look!
 it: Guarda, guarda!/0
-= 1308 A kitten eating a little Christmas tree.
+= 1311 A kitten eating a little Christmas tree.
 it: Un gattino/0 ; che mangia/1 ; un alberello di Natale/2
-= 1309 Don't eat the poor little Christmas tree!
+= 1312 Don't eat the poor little Christmas tree!
 it: Non mangiare/0 ; il povero/1 ; alberello di Natale!/2
-= 1310 Hey, did you hear me?
+= 1313 Hey, did you hear me?
 it: Ehi/0 ; mi hai sentito?/1,2
-= 1311 Easy, little guy.
+= 1314 Easy, little guy.
 it: Calma/0 ; piccolino/1
-= 1312 Get down!
+= 1315 Get down!
 it: Scendi!/0

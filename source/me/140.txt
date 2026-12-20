@@ -1,4 +1,4 @@
-= 1556 This egg waffle is fresh out of the oven.
+= 1559 This egg waffle is fresh out of the oven.
 pt: Este waffle de ovo/0 ; está/1 ; saindo do forno./2
 fa: این وافل تخم‌مرغی تازه از فر دراومده.{in vāfel-e tokhm-e morghi tāze az fer darumade.}/0,1,2
 fw: این وافل تخم‌مرغی تازه از فر دراومده. || in vāfel-e tokhm-e morghi tāze az fer darumade.
@@ -7,7 +7,7 @@ eg: الوافل ده لسه طالع من الفرن. || il-wāfil da lissa ṭ
 ms: هذا الوافل توه طالع من الفرن. || hādha il-wāfil tawwah ṭāliʿ min il-furn.
 he: הוופל הזה טרי מהתנור.{ha-vafel ha-ze tari me-ha-tanur.}/0,1,2
 tr: Bu yumurtalı waffle/0 ; fırından yeni çıktı./1,2
-= 1557 Fresh out of the oven and piping hot!
+= 1560 Fresh out of the oven and piping hot!
 pt: Saindo do forno/0 ; e bem quentinho!/1
 fa: تازه از فر دراومده، داغِ داغ!{tāze az fer darumade, dāgh-e dāgh!}/0,1
 fw: تازه از فر دراومده، داغِ داغ! || tāze az fer darumade, dāgh-e dāgh!
@@ -16,7 +16,7 @@ eg: لسه طالع من الفرن وسخن نار! || lissa ṭāliʿ min il-f
 ms: توه طالع من الفرن وحار مرة! || tawwah ṭāliʿ min il-furn w-ḥārr marra!
 he: טרי מהתנור ורותח!{tari me-ha-tanur ve-rote'akh!}/0,1
 tr: Fırından yeni çıktı,/0 ; sıcacık!/1
-= 1558 It's so hot, I can't hold it!
+= 1561 It's so hot, I can't hold it!
 pt: Tá tão quente/0 ; que não consigo segurar!/1
 fa: خیلی داغه، نمی‌تونم نگهش دارم!{kheyli dāghe, nemitunam negahesh dāram!}/0,1
 fw: خیلی داغه، نمی‌تونم نگهش دارم! || kheyli dāghe, nemitunam negahesh dāram!
@@ -25,7 +25,7 @@ eg: سخن أوي، مش قادر أمسكه! || sukhn awi, mish ʾādir amsiku!
 ms: حار مرة، ما أقدر أمسكه! || ḥārr marra, mā agdar amsikah!
 he: זה כל כך חם, אני לא יכול להחזיק את זה!{ze kol kakh kham, ani lo yakhol lehakhzik et ze!}/0,1
 tr: Çok sıcak,/0 ; tutamıyorum!/1
-= 1559 Is it good?
+= 1562 Is it good?
 pt: Tá gostoso?/0
 fa: خوشمزه‌ست؟{khoshmazast?}/0
 fw: خوشمزه‌ست؟ || khoshmazast?
@@ -34,7 +34,7 @@ eg: حلو؟ || ḥilw?
 ms: زين؟ || zēn?
 he: טעים?{taim?}/0
 tr: Güzel mi?/0
-= 1560 So good!
+= 1563 So good!
 pt: Muito bom!/0
 fa: خیلی خوشمزه‌ست!{kheyli khoshmazast!}/0
 fw: خیلی خوشمزه‌ست! || kheyli khoshmazast!

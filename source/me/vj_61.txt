@@ -1,12 +1,12 @@
-= 1450 What does "labyrinth" mean?
+= 1453 What does "labyrinth" mean?
 vi: "Mê cung"/0 ; nghĩa là gì?/1
 ja: 「迷宮」って{meikyū tte}/0 ; どういう意味？{dō iu imi}/1
-= 1451 That makes a lot more sense.
+= 1454 That makes a lot more sense.
 vi: Vậy thì/0 ; hợp lý hơn nhiều./1
 ja: それなら{sore nara}/0 ; ずっと納得がいく。{zutto nattoku ga iku}/1
-= 1452 I want to be your husband.
+= 1455 I want to be your husband.
 vi: Anh muốn/0 ; làm/1 ; chồng em./2
 ja: 君の夫に{kimi no otto ni}/2 ; なり{nari}/1 ; たい。{tai}/0
-= 1453 It depends on the context.
+= 1456 It depends on the context.
 vi: Còn tùy/0 ; ngữ cảnh./1
 ja: 文脈{bunmyaku}/1 ; 次第だね。{shidai da ne}/0

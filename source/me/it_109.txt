@@ -1,18 +1,18 @@
-= 1747 After his class reunion, my husband dragged me to karaoke.
+= 1750 After his class reunion, my husband dragged me to karaoke.
 it: Dopo/3 ; la rimpatriata di classe,/1,2 ; mio marito/0 ; ha voluto per forza/4 ; trascinarmi/5 ; al karaoke./6
-= 1748 Bro, who did you see? Does it hurt that much?
+= 1751 Bro, who did you see? Does it hurt that much?
 it: Fratello,/0 ; chi/2 ; hai visto?/1,3 ; Ti fa/5 ; così male?/4
-= 1749 As if I never had a first love.
+= 1752 As if I never had a first love.
 it: Come se/0,1 ; io/2 ; non avessi mai avuto/3 ; un primo amore./4
-= 1750 Later I had him by my side and a home behind me.
+= 1753 Later I had him by my side and a home behind me.
 it: Poi/0 ; ho avuto/1 ; lui/3 ; al mio fianco/2 ; e una casa/5 ; alle spalle./4
-= 1751 But I only want to ask you one thing: did you ever love me?
+= 1754 But I only want to ask you one thing: did you ever love me?
 it: Ma/0 ; voglio solo/1,2 ; chiederti/3 ; una cosa:/4 ; mi hai/5 ; mai amata?/6,7
-= 1752 I crossed mountains just to hold you, a fantasy.
+= 1755 I crossed mountains just to hold you, a fantasy.
 it: Ho attraversato montagne/0 ; solo per/1 ; poterti/2,3 ; abbracciare,/4 ; un'illusione./5
-= 1753 Later you married your ideal, and I married a suitable match.
+= 1756 Later you married your ideal, and I married a suitable match.
 it: Poi/0 ; tu/1 ; hai sposato/2 ; il tuo ideale,/3 ; e io/4 ; ho sposato/5 ; un buon partito./6
-= 1754 Love or not, what does it matter?
+= 1757 Love or not, what does it matter?
 it: Amare/0 ; o/1 ; non amare,/2 ; che importa?/3
-= 1755 Same bed, different dreams.
+= 1758 Same bed, different dreams.
 it: Stesso letto,/0 ; sogni diversi./1

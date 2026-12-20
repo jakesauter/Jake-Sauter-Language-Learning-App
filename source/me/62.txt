@@ -1,4 +1,4 @@
-= 947 Onion and cilantro?
+= 950 Onion and cilantro?
 pt: Cebola e coentro?/0,1,2
 fa: پیاز و گشنیز؟{piyāz va geshniz?}/0,1,2
 fw: پیاز و گشنیز؟ || piyāz va geshniz?
@@ -7,7 +7,7 @@ eg: بصل وكزبرة؟ || baṣal w kuzbara?
 ms: بصل وكزبرة؟ || baṣal wa-kuzbara?
 he: בצל וכוסברה?{batsal ve'kusbara?}/0,1,2
 tr: Soğan ve kişniş?/0,1,2
-= 948 Just onion and green salsa.
+= 951 Just onion and green salsa.
 pt: Só cebola e molho verde./0,1,2,3
 fa: فقط پیاز و سس سبز.{faqat piyāz va sos-e sabz.}/0,1,2,3
 fw: فقط پیاز و سس سبز. || faqat piyāz va sos-e sabz.
@@ -16,7 +16,7 @@ eg: بصل وصلصة خضرا بس. || baṣal w ṣalṣa khaḍra bass.
 ms: بصل وصلصة خضراء فقط. || baṣal wa-ṣalṣa khaḍrā' faqaṭ.
 he: רק בצל וסלסה ירוקה.{rak batsal ve'salsa yeruka.}/0,1,2,3
 tr: Sadece soğan ve yeşil sos./0,1,2,3
-= 949 Five with everything for Mom.
+= 952 Five with everything for Mom.
 pt: Cinco com tudo pra mamãe./0,1,3
 fa: پنج تا با همه چی برای مامان.{panj tā bā hame chi barāye māmān.}/0,1,3
 fw: پنج تا با همه چی برای مامان. || panj tā bā hame chi barāye māmān.
@@ -25,7 +25,7 @@ eg: خمسة بكل حاجة لماما. || khamsa b-kull ḥāga li-māma.
 ms: خمسة مع كل شيء لأمي. || khamsa ma'a kull shay' li-ummī.
 he: חמש עם הכול לאמא.{chamesh im hakol le'ima.}/0,1,3
 tr: Anneme her şeyli beş tane./3,1,0
-= 950 Horchata, please.
+= 953 Horchata, please.
 pt: Uma horchata, por favor./1,2,0
 fa: یه اورچاتا لطفاً.{ye orchātā lotfan.}/1,2,0
 fw: یه اورچاتا لطفاً. || ye orchātā lotfan.
@@ -34,7 +34,7 @@ eg: واحد أورتشاتا لو سمحت. || wāḥid orchata law samaḥt.
 ms: أورتشاتا واحدة من فضلك. || orchata wāḥida min faḍlik.
 he: הורצ'טה אחת בבקשה.{orchata achat bevakasha.}/2,1,0
 tr: Bir horchata lütfen./1,2,0
-= 951 That'll be $43.20.
+= 954 That'll be $43.20.
 pt: Dá 43,20./0,1,2,3
 fa: می‌شه ۴۳ دلار و ۲۰ سنت.{mishe chehel-o se dolār va bist sent.}/0,1,2,3
 fw: می‌شه ۴۳ دلار و ۲۰ سنت. || mishe chehel-o se dolār va bist sent.

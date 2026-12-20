@@ -1,15 +1,15 @@
-= 1335 A kitty and a little squirrel!
+= 1338 A kitty and a little squirrel!
 vi: Một bé mèo/0 ; và/1 ; một bé sóc!/2
 ja: 子猫{koneko}/0 ; と{to}/1 ; 小さいリス！{chiisai risu}/2
-= 1336 I can't believe it!
+= 1339 I can't believe it!
 vi: Tôi/0 ; không thể tin được!/1
 ja: 信じられない！{shinjirarenai}/0,1
-= 1337 We have a Wild West showdown!
+= 1340 We have a Wild West showdown!
 vi: Có/0 ; một trận đấu súng/2 ; kiểu miền Tây hoang dã!/1
 ja: 西部劇の{seibugeki no}/1 ; 決闘だ！{kettō da}/0,2
-= 1338 Run, run, run!
+= 1341 Run, run, run!
 vi: Chạy/0 ; chạy/1 ; chạy!/2
 ja: 走れ{hashire}/0 ; 走れ{hashire}/1 ; 走れ！{hashire}/2
-= 1339 No, no, no!
+= 1342 No, no, no!
 vi: Không/0 ; không/1 ; không!/2
 ja: だめ{dame}/0 ; だめ{dame}/1 ; だめ！{dame}/2

@@ -1,4 +1,4 @@
-= 1373 We meet again!
+= 1376 We meet again!
 pt: Nos vemos/0 ; de novo!/1
 fa: دوباره همدیگه رو دیدیم!{dobāre hamdigaro didim!}/0,1
 fw: دوباره همدیگه رو دیدیم! || dobāre hamdigaro didim!
@@ -7,7 +7,7 @@ eg: اتقابلنا تاني! || et'ābelna tāni!
 ms: التقينا مرة أخرى! || iltaqaynā marratan ukhrā!
 he: שוב נפגשנו!{shuv nifgashnu!}/0,1
 tr: Yine/1 ; karşılaştık!/0
-= 1374 Did you buy anything?
+= 1377 Did you buy anything?
 pt: Você comprou/0 ; alguma coisa?/1
 fa: چیزی خریدی؟{chizi kharidi?}/0,1
 fw: چیزی خریدی؟ || chizi kharidi?
@@ -16,7 +16,7 @@ eg: اشتريت حاجة؟ || eshtarēt ḥāga?
 ms: هل اشتريتَ شيئاً؟ || hal ishtarayta shay'an?
 he: קנית משהו?{kanita mashehu?}/0,1
 tr: Bir şey/1 ; aldın mı?/0
-= 1375 How about we go together? My treat.
+= 1378 How about we go together? My treat.
 pt: Que tal/0 ; a gente ir junto?/1 ; Eu pago/2
 fa: چطوره با هم بریم؟ مهمون من.{chetore bā ham berim? mehmun-e man.}/0,1,2
 fw: چطوره با هم بریم؟ مهمون من. || chetore bā ham berim? mehmun-e man.
@@ -25,7 +25,7 @@ eg: إيه رأيك نروح سوا؟ عليّا. || ēh ra'yak nrūḥ sawa? 'a
 ms: ما رأيك أن نذهب معاً؟ على حسابي. || mā ra'yuka an nadhhaba ma'an? 'alā ḥisābī.
 he: אולי נלך ביחד? אני מזמין.{ulay nelech be-yachad? ani mazmin.}/0,1,2
 tr: Ne dersin/0 ; beraber gidelim mi?/1 ; Benden/2
-= 1376 I want to practice my Cantonese.
+= 1379 I want to practice my Cantonese.
 pt: Eu quero/0 ; praticar/1 ; meu cantonês/2
 fa: می‌خوام کانتونی‌مو تمرین کنم.{mikhām kāntonimo tamrin konam.}/0,1,2
 fw: می‌خوام کانتونی‌مو تمرین کنم. || mikhām kāntonimo tamrin konam.
@@ -34,7 +34,7 @@ eg: عايز أتمرّن على الكانتونيز بتاعي. || 'āyez atma
 ms: أريد أن أتدرّب على لغتي الكانتونية. || urīdu an atadarraba 'alā lughatī l-kāntūniyya.
 he: אני רוצה לתרגל את הקנטונזית שלי.{ani rotse letargel et ha-kantonezit sheli.}/0,1,2
 tr: Kantoncamı/2 ; geliştirmek/1 ; istiyorum/0
-= 1377 I don't get many chances to speak Cantonese at home.
+= 1380 I don't get many chances to speak Cantonese at home.
 pt: Em casa/0 ; não tenho muitas chances/1 ; de falar cantonês/2
 fa: خونه زیاد فرصت نمی‌کنم کانتونی حرف بزنم.{khune ziyād forsat nemikonam kāntoni harf bezanam.}/0,1,2
 fw: خونه زیاد فرصت نمی‌کنم کانتونی حرف بزنم. || khune ziyād forsat nemikonam kāntoni harf bezanam.
@@ -43,7 +43,7 @@ eg: في البيت مفيش فرص كتير أتكلم كانتونيز. || fil
 ms: في البيت ليس لديّ فرص كثيرة للتحدث بالكانتونية. || fī l-bayt laysa ladayya furaṣun kathīra lit-taḥadduthi bil-kāntūniyya.
 he: בבית אין לי הרבה הזדמנויות לדבר קנטונזית.{ba-bayit ein li harbe hizdamnuyot ledaber kantonezit.}/0,1,2
 tr: Evde/0 ; Kantonca konuşma/2 ; fırsatım pek olmuyor/1
-= 1378 So I try to make some friends.
+= 1381 So I try to make some friends.
 pt: Então/0 ; eu tento/1 ; fazer amigos/2
 fa: واسه همین سعی می‌کنم دوست پیدا کنم.{vāse hamin sa'y mikonam dust peydā konam.}/0,1,2
 fw: واسه همین سعی می‌کنم دوست پیدا کنم. || vāse hamin sa'y mikonam dust peydā konam.
@@ -52,7 +52,7 @@ eg: فبحاول أتعرّف على صحاب. || fa-baḥāwel at'arraf 'ala �
 ms: لذلك أحاول أن أكوّن صداقات. || li-dhālika uḥāwilu an ukawwina ṣadāqāt.
 he: אז אני מנסה להכיר חברים.{az ani menase lehakir chaverim.}/0,1,2
 tr: O yüzden/0 ; arkadaş edinmeye/2 ; çalışıyorum/1
-= 1379 He can even speak Cantonese!
+= 1382 He can even speak Cantonese!
 pt: Ele/0 ; até sabe/1 ; falar cantonês!/2
 fa: کانتونی هم بلده!{kāntoni ham balade!}/0,1,2
 fw: کانتونی هم بلده! || kāntoni ham balade!
@@ -61,7 +61,7 @@ eg: ده كمان بيعرف يتكلم كانتونيز! || da kamān bye'raf y
 ms: إنه يتكلم الكانتونية أيضاً! || innahu yatakallamu l-kāntūniyya ayḍan!
 he: הוא אפילו מדבר קנטונזית!{hu afilu medaber kantonezit!}/0,1,2
 tr: O/0 ; Kantonca bile/2 ; konuşabiliyor!/1
-= 1380 Go buy yourself some good food.
+= 1383 Go buy yourself some good food.
 pt: Vai comprar/0 ; alguma/1 ; coisa gostosa pra comer/2
 fa: برو یه چیز خوشمزه بخر بخور.{boro ye chiz-e khoshmaze bekhar bokhor.}/0,1,2
 fw: برو یه چیز خوشمزه بخر بخور. || boro ye chiz-e khoshmaze bekhar bokhor.
@@ -70,7 +70,7 @@ eg: روح اشتريلك حاجة حلوة تاكلها. || rūḥ eshtarīlak 
 ms: اذهب واشترِ لنفسك طعاماً لذيذاً. || idhhab washtari li-nafsika ṭa'āman ladhīdhan.
 he: לך תקנה לעצמך משהו טעים.{lech tikne le-atsmecha mashehu ta'im.}/0,1,2
 tr: Git kendine/0 ; güzel/2 ; bir şeyler/1 ; al ye/0
-= 1381 I'll go have dim sum!
+= 1384 I'll go have dim sum!
 pt: Vou/0 ; comer dim sum!/1
 fa: می‌رم دیم‌سام بخورم!{miram dimsām bokhoram!}/0,1
 fw: می‌رم دیم‌سام بخورم! || miram dimsām bokhoram!
@@ -79,7 +79,7 @@ eg: هروح آكل ديم سام! || harūḥ ākol dim sam!
 ms: سأذهب لتناول الديم سام! || sa-adhhabu li-tanāwuli d-dīm sām!
 he: אני הולך לאכול דים סאם!{ani holech le'echol dim sam!}/0,1
 tr: Dim sum/1 ; yemeye gidiyorum!/0
-= 1382 Have fun!
+= 1385 Have fun!
 pt: Divirta-se!/0
 fa: خوش بگذره!{khosh begzare!}/0
 fw: خوش بگذره! || khosh begzare!
@@ -88,7 +88,7 @@ eg: انبسط! || enbeseṭ!
 ms: استمتع! || istamti'!
 he: תהנה!{tehane!}/0
 tr: İyi eğlenceler!/0
-= 1383 She's so cute.
+= 1386 She's so cute.
 pt: Ela/0 ; é uma graça/1
 fa: خیلی نازه.{kheyli nāze.}/0,1
 fw: خیلی نازه. || kheyli nāze.

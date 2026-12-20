@@ -1,16 +1,16 @@
-= 1392 What?
+= 1395 What?
 tl: Ano?/0
-= 1393 Can I get the device?
+= 1396 Can I get the device?
 tl: Puwede ko bang/0 ; makuha/1 ; ang device?/2
-= 1394 You have to ask me in Tagalog.
+= 1397 You have to ask me in Tagalog.
 tl: Kailangan mo/0 ; akong tanungin/1 ; sa Tagalog./2
-= 1395 Fine.
+= 1398 Fine.
 tl: Sige na nga./0
-= 1396 My butt stinks.
+= 1399 My butt stinks.
 tl: Mabaho/1 ; ang pwet ko./0
-= 1397 Again?
+= 1400 Again?
 tl: Ulit?/0
-= 1398 Okay.
+= 1401 Okay.
 tl: Sige./0
-= 1399 Yes!
+= 1402 Yes!
 tl: Ayos!/0

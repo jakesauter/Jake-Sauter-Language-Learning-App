@@ -1,8 +1,8 @@
-= 1619 Snowflakes drift, the north wind howls.
+= 1622 Snowflakes drift, the north wind howls.
 it: Fiocchi di neve volteggiano,/0 ; ulula il vento del nord./1
-= 1620 Heaven and earth are a vast expanse.
+= 1623 Heaven and earth are a vast expanse.
 it: Cielo e terra/0 ; sono una vasta distesa./1
-= 1621 I love what I love, with no regrets.
+= 1624 I love what I love, with no regrets.
 it: Amo ciò che amo,/0 ; senza rancore né rimpianti./1
-= 1622 This love stays in my heart forever.
+= 1625 This love stays in my heart forever.
 it: Questo amore/0 ; resta per sempre/1 ; nel mio cuore./2

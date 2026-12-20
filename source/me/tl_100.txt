@@ -1,18 +1,18 @@
-= 1663 If you're capable, you succeed at any job you take on.
+= 1666 If you're capable, you succeed at any job you take on.
 tl: Kung ang tao/0,1 ; ay magaling,/2 ; anumang trabaho/4,6 ; ang gawin,/3 ; tagumpay siya./5
-= 1664 Good at one line, good at every line.
+= 1667 Good at one line, good at every line.
 tl: Magaling sa isa,/0,1 ; magaling sa lahat./2,3
-= 1665 Good at every line, any job works for you.
+= 1668 Good at every line, any job works for you.
 tl: Magaling sa lahat,/0,1 ; anumang trabaho/3 ; ang gawin,/2 ; laging/4 ; ayos./5
-= 1666 If you're not capable, you fail at every job you try.
+= 1669 If you're not capable, you fail at every job you try.
 tl: Kung ang tao/0,1 ; ay hindi magaling,/2 ; anumang trabaho/4,6 ; ang gawin,/3 ; palpak siya./5
-= 1667 Fail at one line, fail at every line.
+= 1670 Fail at one line, fail at every line.
 tl: Palpak sa isa,/0,1 ; palpak sa lahat./2,3
-= 1668 Bad at every line, no job will work out.
+= 1671 Bad at every line, no job will work out.
 tl: Palpak sa lahat,/0,1 ; anumang trabaho/3 ; ang gawin,/2 ; laging/4 ; palpak./5
-= 1669 To be good at every line, first get good at one.
+= 1672 To be good at every line, first get good at one.
 tl: Kung gusto mong/0 ; maging magaling/2 ; sa lahat,/1 ; una,/3 ; maging magaling/5 ; sa isa./4
-= 1670 Become an insider in your field, an expert in every field.
+= 1673 Become an insider in your field, an expert in every field.
 tl: Maging/0 ; eksperto/4 ; sa loob/2 ; ng iyong larangan,/1,3 ; sa bawat larangan,/5 ; maging/6 ; eksperto./7
-= 1671 Good at every line. So, does what I'm saying work for you?
+= 1674 Good at every line. So, does what I'm saying work for you?
 tl: Magaling sa lahat./0,1 ; Sabihin mo,/2 ; ang sinasabi ko,/3 ; ayos ba o hindi?/4

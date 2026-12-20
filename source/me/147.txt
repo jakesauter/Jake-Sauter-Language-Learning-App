@@ -1,4 +1,4 @@
-= 1596 By the river there's a goat.
+= 1599 By the river there's a goat.
 pt: Perto do rio/0 ; tem uma cabra./1
 fa: کنار رودخونه یه بز هست.{kenār-e rudkhune ye boz hast.}/0,1
 fw: کنار رودخونه یه بز هست. || kenār-e rudkhune ye boz hast.
@@ -7,7 +7,7 @@ eg: جنب النهر فيه معزة. || ganb in-nahr fīh miʿza.
 ms: جنب النهر في معزة. || janb in-nahr fī maʿze.
 he: ליד הנהר יש עז.{leyad ha-nahar yesh ez.}/0,1
 tr: Nehrin kenarında/0 ; bir keçi var./1
-= 1597 By the goat there's an elephant.
+= 1600 By the goat there's an elephant.
 pt: Perto da cabra/0 ; tem um elefante./1
 fa: کنار بز یه فیل هست.{kenār-e boz ye fil hast.}/0,1
 fw: کنار بز یه فیل هست. || kenār-e boz ye fil hast.
@@ -16,7 +16,7 @@ eg: جنب المعزة فيه فيل. || ganb il-miʿza fīh fīl.
 ms: جنب المعزة في فيل. || janb il-maʿze fī fīl.
 he: ליד העז יש פיל.{leyad ha-ez yesh pil.}/0,1
 tr: Keçinin yanında/0 ; bir fil var./1
-= 1598 By the elephant there's a little monkey.
+= 1601 By the elephant there's a little monkey.
 pt: Perto do elefante/0 ; tem um macaquinho./1
 fa: کنار فیل یه میمون کوچولو هست.{kenār-e fil ye meymun kuchulu hast.}/0,1
 fw: کنار فیل یه میمون کوچولو هست. || kenār-e fil ye meymun kuchulu hast.
@@ -25,7 +25,7 @@ eg: جنب الفيل فيه قرد صغير. || ganb il-fīl fīh ʾird ṣugha
 ms: جنب الفيل في قرد زغير. || janb il-fīl fī ʾird zghīr.
 he: ליד הפיל יש קוף קטן.{leyad ha-pil yesh kof katan.}/0,1
 tr: Filin yanında/0 ; küçük bir maymun var./1
-= 1599 It looks just like you!
+= 1602 It looks just like you!
 pt: Parece/0 ; com você!/1
 fa: درست شبیه توئه!{dorost shabih-e tue!}/0,1
 fw: درست شبیه توئه! || dorost shabih-e tue!

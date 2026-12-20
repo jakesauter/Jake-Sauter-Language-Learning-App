@@ -1,13 +1,13 @@
 
-= 1692 Take him far away.
+= 1695 Take him far away.
 tl: Dalhin mo/0 ; siya/1 ; sa malayo./2
-= 1693 He is bad luck.
+= 1696 He is bad luck.
 tl: Malas/2 ; siya./0,1
-= 1694 And I don't want him.
+= 1697 And I don't want him.
 tl: At/0 ; ayoko/1,2 ; sa kanya./3
-= 1695 My biggest revenge will be that you stay with him,
+= 1698 My biggest revenge will be that you stay with him,
 tl: Ang pinakamalaki/1 ; kong/0 ; paghihiganti/2 ; ay/3 ; ang manatili ka/4,6 ; sa piling niya,/5
-= 1696 that as the years go by, you find out he lied to you.
+= 1699 that as the years go by, you find out he lied to you.
 tl: na sa paglipas/0 ; ng mga taon,/1 ; matuklasan mo/2,3 ; ang panloloko/5 ; niya./4
-= 1697 It's really hard to sing.
+= 1700 It's really hard to sing.
 tl: Ang hirap/0,1 ; kantahin./2

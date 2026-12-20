@@ -1,18 +1,18 @@
-= 1467 We bought a house.
+= 1470 We bought a house.
 vi: Chúng tôi/0 ; mua/1 ; một căn nhà./2
 ja: 家を{ie o}/2 ; 買ったよ。{katta yo}/0,1
-= 1468 It's a bit of a mess, but it's no big deal.
+= 1471 It's a bit of a mess, but it's no big deal.
 vi: Hơi/0 ; bừa bộn,/1 ; nhưng/2 ; không sao./3
 ja: ちょっと{chotto}/0 ; 散らかってる{chirakatteru}/1 ; けど{kedo}/2 ; 大丈夫。{daijōbu}/3
-= 1469 Look, our fridge has no food!
+= 1472 Look, our fridge has no food!
 vi: Nhìn nè,/0 ; tủ lạnh nhà mình/1 ; không có/2 ; đồ ăn!/3
 ja: 見て、{mite}/0 ; うちの冷蔵庫{uchi no reizōko}/1 ; 食べ物が{tabemono ga}/3 ; ない！{nai}/2
-= 1470 I don't know how to say it.
+= 1473 I don't know how to say it.
 vi: Tôi/0 ; không biết/1 ; nói sao./2
 ja: なんて言うか{nante iu ka}/2 ; わからない。{wakaranai}/0,1
-= 1471 A new chapter!
+= 1474 A new chapter!
 vi: Một chương/1 ; mới!/0
 ja: 新しい{atarashii}/0 ; 章！{shō}/1
-= 1472 Have a good day!
+= 1475 Have a good day!
 vi: Chúc bạn/0 ; một ngày/2 ; vui vẻ!/1
 ja: いい{ii}/1 ; 一日を！{ichinichi o}/0,2

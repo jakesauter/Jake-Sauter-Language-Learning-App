@@ -1,12 +1,12 @@
-= 1485 How do you say Russia in Vietnamese?
+= 1488 How do you say Russia in Vietnamese?
 it: Come si dice/0 ; Russia/1 ; in vietnamita?/2
-= 1486 How do you say China?
+= 1489 How do you say China?
 it: Come si dice/0 ; Cina?/1
-= 1487 How do you say France?
+= 1490 How do you say France?
 it: Come si dice/0 ; Francia?/1
-= 1488 How do you say Germany?
+= 1491 How do you say Germany?
 it: Come si dice/0 ; Germania?/1
-= 1489 How do you say Australia?
+= 1492 How do you say Australia?
 it: Come si dice/0 ; Australia?/1
-= 1490 It doesn't matter.
+= 1493 It doesn't matter.
 it: Non/0 ; importa./1

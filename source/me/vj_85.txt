@@ -1,15 +1,15 @@
-= 1587 How do you say "dog"?
+= 1590 How do you say "dog"?
 vi: "Con chó"/1 ; nói thế nào?/0
 ja: 「犬」は{inu wa}/1 ; 何て言うの？{nan te iu no}/0
-= 1588 How do you say "horse"?
+= 1591 How do you say "horse"?
 vi: "Con ngựa"/1 ; nói thế nào?/0
 ja: 「馬」は{uma wa}/1 ; 何て言うの？{nan te iu no}/0
-= 1589 Come here!
+= 1592 Come here!
 vi: Lại đây!/0
 ja: こっちに来て！{kotchi ni kite}/0
-= 1590 They sound the same!
+= 1593 They sound the same!
 vi: Nghe/0 ; giống nhau!/1
 ja: 同じに{onaji ni}/1 ; 聞こえる！{kikoeru}/0
-= 1591 It's so difficult!
+= 1594 It's so difficult!
 vi: Khó/1 ; quá!/0
 ja: すごく{sugoku}/0 ; 難しい！{muzukashii}/1

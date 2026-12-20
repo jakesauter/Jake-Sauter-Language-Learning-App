@@ -1,18 +1,18 @@
-= 1473 Are you comfortable?
+= 1476 Are you comfortable?
 vi: Anh có/0 ; thoải mái không?/1
 ja: 快適{kaiteki}/1 ; ですか？{desu ka}/0
-= 1474 I'm OK.
+= 1477 I'm OK.
 vi: Cũng/0 ; ổn./1
 ja: まあ{mā}/0 ; 大丈夫。{daijōbu}/1
-= 1475 Come try it yourself!
+= 1478 Come try it yourself!
 vi: Lại đây/0 ; tự mình/2 ; thử đi!/1
 ja: 自分で{jibun de}/2 ; 来て{kite}/0 ; 試してみて！{tameshite mite}/1
-= 1476 Do you like your job?
+= 1479 Do you like your job?
 vi: Anh có thích/0,1 ; công việc của mình không?/2
 ja: 仕事は{shigoto wa}/2 ; 好きですか？{suki desu ka}/0,1
-= 1477 I really like my job.
+= 1480 I really like my job.
 vi: Tôi/0 ; rất thích/1 ; công việc của mình./2
 ja: 自分の仕事が{jibun no shigoto ga}/2 ; すごく好きです。{sugoku suki desu}/0,1
-= 1478 Your job is so cool!
+= 1481 Your job is so cool!
 vi: Công việc của anh/0 ; ngầu quá!/1
 ja: あなたの仕事、{anata no shigoto}/0 ; かっこいい！{kakkoii}/1

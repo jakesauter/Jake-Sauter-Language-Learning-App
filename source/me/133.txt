@@ -1,4 +1,4 @@
-= 1515 I just started learning Cantonese.
+= 1518 I just started learning Cantonese.
 pt: Acabei de começar/0,1 ; a aprender cantonês./2
 fa: تازه شروع کردم کانتونی یاد بگیرم.{tāze shoruʿ kardam kāntoni yād begiram.}/0,1,2
 fw: تازه شروع کردم کانتونی یاد بگیرم. || tāze shoruʿ kardam kāntoni yād begiram.
@@ -7,7 +7,7 @@ eg: لسه بادئ أتعلم كانتوني. || lessa bādeʾ atʿallem kantō
 ms: بدأت للتو بتعلم الكانتونية. || badaʾtu lit-tawwi bi-taʿallum al-kantūniyya.
 he: הרגע התחלתי ללמוד קנטונזית.{ha-rega hitkhalti lilmod kantonezit.}/0,1,2
 tr: Kantonca/2 ; öğrenmeye yeni başladım./0,1
-= 1516 I'm Korean.
+= 1519 I'm Korean.
 pt: Sou/0,1 ; coreano./2
 fa: کره‌ای‌ام.{kore-i-am.}/0,1,2
 fw: کره‌ای‌ام. || kore-i-am.
@@ -16,7 +16,7 @@ eg: أنا كوري. || ana kōri.
 ms: أنا كوري. || anā kūrī.
 he: אני קוריאני.{ani koreani.}/0,1,2
 tr: Koreliyim./0,1,2
-= 1517 I like to eat cart noodles.
+= 1520 I like to eat cart noodles.
 pt: Eu gosto de comer/0,1 ; macarrão de carrinho./2
 fa: دوست دارم نودل گاری بخورم.{dust dāram nudel-e gāri bokhoram.}/0,1,2
 fw: دوست دارم نودل گاری بخورم. || dust dāram nudel-e gāri bokhoram.
@@ -25,7 +25,7 @@ eg: بحب آكل نودلز العربية. || baḥebb ākol nudelz il-ʿarabi
 ms: أحب أكل نودلز العربة. || uḥibbu akla nūdilz al-ʿaraba.
 he: אני אוהב לאכול אטריות עגלה.{ani ohev le-ekhol itriyot agala.}/0,1,2
 tr: Araba eriştesi/2 ; yemeyi severim./0,1
-= 1518 And shrimp dumplings!
+= 1521 And shrimp dumplings!
 pt: E/0 ; dumplings de camarão!/1
 fa: و دامپلینگ میگو!{va dāmpling-e meygu!}/0,1
 fw: و دامپلینگ میگو! || va dāmpling-e meygu!
@@ -34,7 +34,7 @@ eg: وفطاير الجمبري! || wi faṭāyer ig-gambari!
 ms: وزلابية الروبيان! || wa-zalābiyat ar-rūbyān!
 he: וכיסוני שרימפס!{ve-kisoney shrimps!}/0,1
 tr: Bir de/0 ; karidesli mantı!/1
-= 1519 And Hong Kong diners!
+= 1522 And Hong Kong diners!
 pt: E/0 ; os cafés de Hong Kong!/1
 fa: و کافه‌های هنگ‌کنگی!{va kāfe-hā-ye hong-kongi!}/0,1
 fw: و کافه‌های هنگ‌کنگی! || va kāfe-hā-ye hong-kongi!
@@ -43,7 +43,7 @@ eg: والمطاعم بتاعة هونج كونج! || wil-maṭāʿem betāʿet 
 ms: ومطاعم هونغ كونغ! || wa-maṭāʿim hūng kūng!
 he: ובתי הקפה של הונג קונג!{u-vatey ha-kafe shel hong kong!}/0,1
 tr: Bir de/0 ; Hong Kong kafeleri!/1
-= 1520 Better to have raised char siu than you!
+= 1523 Better to have raised char siu than you!
 pt: Melhor/1 ; ter tido um pedaço de porco assado/0 ; do que você!/2
 fa: کاش به جای تو یه تیکه گوشت کبابی به دنیا آورده بودم!{kāsh be jā-ye to ye tike gusht-e kabābi be donyā āvarde budam!}/0,1,2
 fw: کاش به جای تو یه تیکه گوشت کبابی به دنیا آورده بودم! || kāsh be jā-ye to ye tike gusht-e kabābi be donyā āvarde budam!

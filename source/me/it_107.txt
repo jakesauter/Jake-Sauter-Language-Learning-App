@@ -1,14 +1,14 @@
-= 1722 This is my bag, not your bag.
+= 1725 This is my bag, not your bag.
 it: Questa è/0,1 ; la mia borsa,/2 ; non/3 ; la tua borsa./4
-= 1723 That's your bag.
+= 1726 That's your bag.
 it: Quella è/0,1 ; la tua borsa./2
-= 1724 There's no money in my bag.
+= 1727 There's no money in my bag.
 it: Non ci sono/2 ; soldi/3 ; nella/1 ; mia borsa./0
-= 1725 There's a power bank in my bag.
+= 1728 There's a power bank in my bag.
 it: C'è/2 ; un power bank/3 ; nella/1 ; mia borsa./0
-= 1726 And tissues.
+= 1729 And tissues.
 it: E/0 ; fazzoletti./1
-= 1727 And earphones.
+= 1730 And earphones.
 it: E/0 ; auricolari./1
-= 1728 That's all!
+= 1731 That's all!
 it: Non c'è/0 ; altro!/1

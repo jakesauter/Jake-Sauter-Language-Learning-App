@@ -1,12 +1,12 @@
-= 1152 Sidewalk.
+= 1155 Sidewalk.
 it: Il marciapiede/0
-= 1153 To find your way, watch the street signs.
+= 1156 To find your way, watch the street signs.
 it: Per orientarti/0 ; fai attenzione/1 ; ai cartelli stradali/2
-= 1154 Up ahead is an intersection.
+= 1157 Up ahead is an intersection.
 it: Più avanti/0 ; c'è/1 ; un/2 ; incrocio/3
-= 1155 To cross the street, check the traffic lights.
+= 1158 To cross the street, check the traffic lights.
 it: Per attraversare la strada/0 ; devi/1 ; guardare/2 ; il semaforo/3
-= 1156 When the light is green, use the crosswalk.
+= 1159 When the light is green, use the crosswalk.
 it: Quando il semaforo è verde/0 ; devi/1 ; passare sulle/2 ; strisce pedonali/3
-= 1157 You can also cross on the pedestrian overpass.
+= 1160 You can also cross on the pedestrian overpass.
 it: Per attraversare/0 ; puoi anche/1 ; usare/2 ; il cavalcavia pedonale/3

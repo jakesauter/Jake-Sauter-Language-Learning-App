@@ -1,12 +1,12 @@
-= 1561 Is this choclo with cheese?
+= 1564 Is this choclo with cheese?
 tl: Ito ba ay/0 ; choclo/1 ; na may keso?/2
-= 1562 And how do you eat it?
+= 1565 And how do you eat it?
 tl: At/0 ; paano/1 ; ito kinakain?/2
-= 1563 You hold the choclo like this.
+= 1566 You hold the choclo like this.
 tl: Hawakan mo/0 ; ang choclo/1 ; nang ganito./2
-= 1564 One, please. It's my first time!
+= 1567 One, please. It's my first time!
 tl: Isa po./0 ; Unang beses ko ito!/1
-= 1565 What's your favorite typical Cusco dish?
+= 1568 What's your favorite typical Cusco dish?
 tl: Ano/0 ; ang paborito mong/1 ; tipikal na ulam sa Cusco?/2
-= 1566 It's for sharing.
+= 1569 It's for sharing.
 tl: Para/0 ; pagsaluhan./1

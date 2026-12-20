@@ -1,4 +1,4 @@
-= 1615 Let's learn to meow together.
+= 1618 Let's learn to meow together.
 pt: Vamos/0 ; aprender a miar/2 ; juntos./1
 fa: بیا با هم میو کردن یاد بگیریم.{biā bā ham miyu kardan yād begirim.}/0,1,2
 fw: بیا با هم میو کردن یاد بگیریم. || biā bā ham miyu kardan yād begirim.
@@ -7,7 +7,7 @@ eg: يلا نتعلم نعمل نياو مع بعض. || yalla nitʿallim niʿmil
 ms: يلا نتعلم نعمل مياو سوا. || yalla nitʿallam naʿmel myāw sawa.
 he: בואו נלמד ליילל כמו חתול ביחד.{bo'u nilmad leyalel kmo khatul beyakhad.}/0,1,2
 tr: Hadi/0 ; birlikte/1 ; miyavlamayı öğrenelim./2
-= 1616 I act cute in front of you.
+= 1619 I act cute in front of you.
 pt: Faço manha/1 ; na sua frente./0
 fa: جلوی تو خودمو لوس می‌کنم.{jelo-ye to khodamo lus mikonam.}/0,1
 fw: جلوی تو خودمو لوس می‌کنم. || jelo-ye to khodamo lus mikonam.
@@ -16,7 +16,7 @@ eg: بتدلع قدامك. || batdallaʿ ʾuddāmak.
 ms: بتغنّج قدامك. || batghannaj ʾuddāmak.
 he: אני מתפנק מולך.{ani mitpanek mulkha.}/0,1
 tr: Senin önünde/0 ; naz yapıyorum./1
-= 1617 My heart is pounding.
+= 1620 My heart is pounding.
 pt: Meu coração/0 ; está disparado./1
 fa: قلبم تند تند می‌زنه.{ghalbam tond tond mizane.}/0,1
 fw: قلبم تند تند می‌زنه. || ghalbam tond tond mizane.
@@ -25,7 +25,7 @@ eg: قلبي بيدق جامد. || ʾalbi biyduʾʾ gāmid.
 ms: قلبي عم يدق كتير. || ʾalbi ʿam yduʾʾ ktīr.
 he: הלב שלי דופק חזק.{ha-lev sheli dofek khazak.}/0,1
 tr: Kalbim/0 ; küt küt atıyor./1
-= 1618 If you don't say you love me, I'll just meow.
+= 1621 If you don't say you love me, I'll just meow.
 pt: Se você não disser que me ama,/0 ; eu só vou miar./1
 fa: اگه نگی دوستم داری، فقط میو میو می‌کنم.{age nagi dustam dāri, faghat miyu miyu mikonam.}/0,1
 fw: اگه نگی دوستم داری، فقط میو میو می‌کنم. || age nagi dustam dāri, faghat miyu miyu mikonam.

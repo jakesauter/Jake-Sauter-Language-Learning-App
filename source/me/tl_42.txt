@@ -1,10 +1,10 @@
-= 1321 Look, this is my husband, Robert.
+= 1324 Look, this is my husband, Robert.
 tl: Tingnan mo/0 ; ito ang/1 ; asawa ko, si Robert/2
-= 1322 You say "God bless you."
+= 1325 You say "God bless you."
 tl: Sabihin mo/0 ; "Pagpalain ka ng Diyos"/1
-= 1323 God bless you.
+= 1326 God bless you.
 tl: Pagpalain ka/1 ; ng Diyos/0
-= 1324 She's asking you for a blessing.
+= 1327 She's asking you for a blessing.
 tl: Humihingi siya sa iyo/0 ; ng bendisyon/1
-= 1325 Oh, okay!
+= 1328 Oh, okay!
 tl: Ah/0 ; sige!/1

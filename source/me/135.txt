@@ -1,4 +1,4 @@
-= 1527 McDonald's
+= 1530 McDonald's
 pt: McDonald's/0
 fa: مک‌دونالد{mak-donāld}/0
 fw: مک‌دونالد || mak-donāld
@@ -7,7 +7,7 @@ eg: ماكدونالدز || makdonaldz
 ms: ماكدونالدز || mākdūnāldz
 he: מקדונלד'ס{makdonalds}/0
 tr: McDonald's/0
-= 1528 Hamburger
+= 1531 Hamburger
 pt: Hambúrguer/0
 fa: همبرگر{hamberger}/0
 fw: همبرگر || hamberger
@@ -16,7 +16,7 @@ eg: هامبرجر || hamburger
 ms: هامبرغر || hāmburghar
 he: המבורגר{hamburger}/0
 tr: Hamburger/0
-= 1529 Salad
+= 1532 Salad
 pt: Salada/0
 fa: سالاد{sālād}/0
 fw: سالاد || sālād
@@ -25,7 +25,7 @@ eg: سلطة || salaṭa
 ms: سلطة || salaṭa
 he: סלט{salat}/0
 tr: Salata/0
-= 1530 Chocolate
+= 1533 Chocolate
 pt: Chocolate/0
 fa: شکلات{shokolāt}/0
 fw: شکلات || shokolāt
@@ -34,7 +34,7 @@ eg: شوكولاتة || shokolāta
 ms: شوكولاتة || shūkūlāta
 he: שוקולד{shokolad}/0
 tr: Çikolata/0
-= 1531 Cola
+= 1534 Cola
 pt: Refrigerante de cola/0
 fa: نوشابه{nushābe}/0
 fw: نوشابه || nushābe
@@ -43,7 +43,7 @@ eg: كولا || kōla
 ms: كولا || kūlā
 he: קולה{kola}/0
 tr: Kola/0
-= 1532 Pizza
+= 1535 Pizza
 pt: Pizza/0
 fa: پیتزا{pitzā}/0
 fw: پیتزا || pitzā

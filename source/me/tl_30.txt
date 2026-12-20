@@ -1,18 +1,18 @@
-= 1209 This is a game my mom plays.
+= 1212 This is a game my mom plays.
 tl: Ito/0 ; ay/1 ; larong/2 ; nilalaro ng nanay ko/3
-= 1210 Of course I know Riyadh!
+= 1213 Of course I know Riyadh!
 tl: Siyempre/0 ; kilala ko/1 ; ang Riyadh!/2
-= 1211 Can you give me one minute?
+= 1214 Can you give me one minute?
 tl: Puwede mo ba/0 ; akong bigyan/1 ; ng isang minuto?/2
-= 1212 It's your turn.
+= 1215 It's your turn.
 tl: Ikaw/1 ; na/0,2
-= 1213 I just learned this.
+= 1216 I just learned this.
 tl: Kakatuto/1,2 ; ko lang/0 ; nito/3
-= 1214 I've lived in Dubai for seven years.
+= 1217 I've lived in Dubai for seven years.
 tl: Pitong taon na/2,3 ; akong nakatira/0 ; sa Dubai/1
-= 1215 How many years have you been learning Arabic?
+= 1218 How many years have you been learning Arabic?
 tl: Ilang taon ka na/0,2 ; nag-aaral ng Arabic?/1
-= 1216 Arabic is really hard.
+= 1219 Arabic is really hard.
 tl: Talagang/1 ; mahirap/2 ; ang Arabic/0
-= 1217 I think you're really smart.
+= 1220 I think you're really smart.
 tl: Sa tingin ko/0 ; ang talino/2,3 ; mo/1

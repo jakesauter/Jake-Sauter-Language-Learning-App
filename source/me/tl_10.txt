@@ -1,64 +1,64 @@
-= 1006 I'm Chinese, you know?
+= 1009 I'm Chinese, you know?
 tl: Chinese/2 ; ako/0 ; alam mo ba?/3
-= 1007 No way!
+= 1010 No way!
 tl: Imposible!/0
-= 1008 No wonder you speak so well.
+= 1011 No wonder you speak so well.
 tl: Kaya pala/0 ; ang galing/3 ; mong/1 ; magsalita/2
-= 1009 Where do you go to school?
+= 1012 Where do you go to school?
 tl: Saan/1 ; ka/0 ; nag-aaral?/2
-= 1010 No, you're the good-looking one!
+= 1013 No, you're the good-looking one!
 tl: Hindi/- ; ikaw/0 ; ang/1 ; maganda!/2
-= 1011 My kids are excited to learn Tagalog.
+= 1014 My kids are excited to learn Tagalog.
 tl: Excited/1 ; na/- ; ang mga bata ko/0 ; matuto/2 ; ng Tagalog/3
-= 1012 They don't want to go home, they want to stay here.
+= 1015 They don't want to go home, they want to stay here.
 tl: Ayaw/1 ; nilang/0 ; umuwi/2 ; mas gusto/3 ; nila dito/4
-= 1013 Life is hard, but people are happy.
+= 1016 Life is hard, but people are happy.
 tl: Mahirap/1 ; ang buhay/0 ; pero/2 ; masaya/4 ; ang mga tao/3
-= 1014 Time goes by so fast here.
+= 1017 Time goes by so fast here.
 tl: Mabilis/3 ; ang oras/1 ; dito/0
-= 1015 Can I take a picture with you?
+= 1018 Can I take a picture with you?
 tl: Pwede/0 ; ba/0 ; magpapicture/2 ; sa'yo?/1
-= 1016 Nobody is playing badminton on the badminton court.
+= 1019 Nobody is playing badminton on the badminton court.
 tl: Walang/1 ; naglalaro ng badminton/2 ; sa badminton court/0
-= 1017 Someone is throwing a ball, though.
+= 1020 Someone is throwing a ball, though.
 tl: Pero/0 ; may/1 ; nagbabato/2 ; ng bola/3
-= 1018 This is a running track.
+= 1021 This is a running track.
 tl: Ito/0 ; ay/1 ; running track/2
-= 1019 Someone is running on the track.
+= 1022 Someone is running on the track.
 tl: May/1 ; tumatakbo/2 ; sa track/0
-= 1020 There's not a single person on the basketball court.
+= 1023 There's not a single person on the basketball court.
 tl: Walang kahit isang tao/1 ; sa basketball court/0
-= 1021 Can you play basketball?
+= 1024 Can you play basketball?
 tl: Marunong/1 ; ka/0 ; bang/1 ; mag-basketball?/2
-= 1022 How good are you at basketball?
+= 1025 How good are you at basketball?
 tl: Gaano/3 ; ka/0 ; kagaling/3 ; mag-basketball?/1,2
-= 1023 Don't be so stingy!
+= 1026 Don't be so stingy!
 tl: Huwag/0 ; kang/- ; masyadong/1 ; kuripot!/2
-= 1024 I'm Taishanese!
+= 1027 I'm Taishanese!
 tl: Taga-Taishan/2 ; ako!/0,1
-= 1025 One steamed fish.
+= 1028 One steamed fish.
 tl: Isang/0 ; steamed/1 ; na isda/2
-= 1026 Sit and eat with us!
+= 1029 Sit and eat with us!
 tl: Umupo/0 ; ka/- ; at kumain/2 ; kasama namin!/1
-= 1027 Everything's homemade!
+= 1030 Everything's homemade!
 tl: Lahat/0 ; ay/1 ; gawang-bahay!/2
-= 1028 Take care, stay healthy!
+= 1031 Take care, stay healthy!
 tl: Ingat/0 ; at manatiling/1 ; malusog!/2
-= 1029 First, meatballs, obviously.
+= 1032 First, meatballs, obviously.
 tl: Siyempre/0 ; una/1 ; ang bola-bola/2
-= 1030 There are forks over there.
+= 1033 There are forks over there.
 tl: May/1 ; tinidor/2 ; doon/0
-= 1031 We need that too.
+= 1034 We need that too.
 tl: Kailangan/2 ; din/1 ; natin/0 ; iyan/3
-= 1032 A cutlery tray.
+= 1035 A cutlery tray.
 tl: Isang/0 ; lalagyan ng kubyertos/1
-= 1033 But I don't like it.
+= 1036 But I don't like it.
 tl: Pero/0 ; ayaw/2 ; ko/1 ; nito/3
-= 1034 But we need a little basket.
+= 1037 But we need a little basket.
 tl: Pero/0 ; kailangan/2 ; natin/1 ; ng maliit na basket/3
-= 1035 Why are you laughing?
+= 1038 Why are you laughing?
 tl: Bakit/0 ; ka/1 ; tumatawa?/2
-= 1036 Why are you so funny?
+= 1039 Why are you so funny?
 tl: Bakit/0 ; ka/1 ; nakakatawa?/2
-= 1037 That's different.
+= 1040 That's different.
 tl: Iba/1 ; iyon/0

@@ -1,5 +1,5 @@
 
-= 1682 Okay, let me give you something.
+= 1685 Okay, let me give you something.
 pt: Ok,/0 ; deixa eu/1 ; te/3 ; dar/2 ; uma coisa./4
 fa: باشه، بذار یه چیزی بهت بدم.{bāshe, bezār ye chizi behet bedam.}/0,1,2,3,4
 fw: باشه، بذار یه چیزی بهت بدم. || bāshe, bezār ye chizi behet bedam.
@@ -8,7 +8,7 @@ eg: طيب، خليني أديك حاجة. || ṭayyib, khallīni addīk ḥāga
 ms: طيب، خليني أعطيك شي. || ṭayyeb, khallīni aʿṭīk ši.
 he: אוקיי, תן לי לתת לך משהו.{okey, ten li latet lekha mashehu.}/0,1,2,3,4
 tr: Tamam,/0 ; sana/3 ; bir şey/4 ; vereyim./1,2
-= 1683 Look, take it.
+= 1686 Look, take it.
 pt: Olha,/0 ; toma./1
 fa: ببین، بگیرش.{bebin, begiresh.}/0,1
 fw: ببین، بگیرش. || bebin, begiresh.
@@ -17,7 +17,7 @@ eg: بص، خد. || buṣṣ, khod.
 ms: شوف، خود. || šūf, khod.
 he: תראה, קח.{tir'e, kakh.}/0,1
 tr: Bak,/0 ; al./1
-= 1684 I'm giving it to you.
+= 1687 I'm giving it to you.
 pt: Eu/0 ; te/2 ; dou de presente./1
 fa: اینو بهت هدیه می‌دم.{ino behet hedye midam.}/0,1,2
 fw: اینو بهت هدیه می‌دم. || ino behet hedye midam.
@@ -26,7 +26,7 @@ eg: أنا هديهولك. || ana hadīhūlak.
 ms: أنا عم إهديك ياه. || ana ʿam ihdīk yāh.
 he: אני נותנת לך את זה במתנה.{ani notenet lekha et ze be-matana.}/0,1,2
 tr: Bunu/2 ; sana/2 ; hediye ediyorum./0,1
-= 1685 That's yours now.
+= 1688 That's yours now.
 pt: Isso/0 ; agora/1 ; é seu./2
 fa: اون دیگه مال توئه.{un dige māl-e to'e.}/0,1,2
 fw: اون دیگه مال توئه. || un dige māl-e to'e.
@@ -35,7 +35,7 @@ eg: ده بتاعك دلوقتي. || da btāʿak dilwaʾti.
 ms: هيدا إلك هلّق. || hayda ilak halla'.
 he: זה שלך עכשיו.{ze shelkha akhshav.}/0,1,2
 tr: O/0 ; artık/1 ; senin./2
-= 1686 Do you like my perfume?
+= 1689 Do you like my perfume?
 pt: Você gosta/0,1 ; do meu/2 ; perfume?/3
 fa: عطرمو دوست داری؟{atr-amo dust dāri?}/0,1,2,3
 fw: عطرمو دوست داری؟ || atr-amo dust dāri?
@@ -44,7 +44,7 @@ eg: عاجبك البرفان بتاعي؟ || ʿāgbak il-barfān bitāʿi?
 ms: عاجبك البرفان تبعي؟ || ʿājbak il-parfān tabaʿi?
 he: אתה אוהב את הבושם שלי?{ata ohev et ha-bosem sheli?}/0,1,2,3
 tr: Parfümümü/2,3 ; beğendin mi?/0,1
-= 1687 Yes, but him or it?
+= 1690 Yes, but him or it?
 pt: Sim,/0 ; mas/1 ; ele/2 ; ou/3 ; isso?/4
 fa: آره، ولی اون مرد یا اون چیز؟{āre, vali un mard yā un chiz?}/0,1,2,3,4
 fw: آره، ولی اون مرد یا اون چیز؟ || āre, vali un mard yā un chiz?
@@ -53,7 +53,7 @@ eg: آه، بس هو ولا الحاجة؟ || āh, bass huwwa walla l-ḥāga?
 ms: إي، بس هو ولّا الغرض؟ || ē, bass huwwe walla l-gharaḍ?
 he: כן, אבל אותו או את זה?{ken, aval oto o et ze?}/0,1,2,3,4
 tr: Evet,/0 ; ama/1 ; onu mu/2 ; yoksa/3 ; şeyi mi?/4
-= 1688 I don't like grammar.
+= 1691 I don't like grammar.
 pt: Eu/0 ; não gosto de/1 ; gramática./2
 fa: من از دستور زبان خوشم نمیاد.{man az dastur-e zabān khosham nemiād.}/0,1,2
 fw: من از دستور زبان خوشم نمیاد. || man az dastur-e zabān khosham nemiād.
@@ -62,7 +62,7 @@ eg: أنا مش بحب الجرامر. || ana miš baḥebb il-grāmar.
 ms: أنا ما بحب القواعد. || ana ma bḥebb il-qawāʿed.
 he: אני לא אוהבת דקדוק.{ani lo ohevet dikduk.}/0,1,2
 tr: Dilbilgisini/2 ; sevmiyorum./0,1
-= 1689 Oh, she's talking with the other woman.
+= 1692 Oh, she's talking with the other woman.
 pt: Ah,/0 ; ela/1 ; está falando/5 ; com/2 ; a outra/3 ; mulher./4
 fa: اوه، داره با اون یکی زن حرف می‌زنه.{uh, dāre bā un yeki zan harf mizane.}/0,1,2,3,4,5
 fw: اوه، داره با اون یکی زن حرف می‌زنه. || uh, dāre bā un yeki zan harf mizane.
@@ -71,7 +71,7 @@ eg: آه، هي بتكلم الست التانية. || āh, hiyya bitkallim is-s
 ms: آه، هي عم تحكي مع المرا التانية. || āh, hiyye ʿam tiḥki maʿ il-mara t-tānye.
 he: אה, היא מדברת עם האישה השנייה.{ah, hi medaberet im ha-isha ha-shniya.}/0,1,2,3,4,5
 tr: Ha,/0 ; o/1 ; diğer/3 ; kadınla/2,4 ; konuşuyor./5
-= 1690 Oh my goodness!
+= 1693 Oh my goodness!
 pt: Ai,/0 ; minha mãe!/1
 fa: وای، خدای من!{vāy, khodā-ye man!}/0,1
 fw: وای، خدای من! || vāy, khodā-ye man!
@@ -80,7 +80,7 @@ eg: يا لهوي! || ya lahwi!
 ms: يا ماما! || ya māma!
 he: אוי, אמא'לה!{oy, imale!}/0,1
 tr: Ay,/0 ; anam!/1
-= 1691 Okay, let's start this over.
+= 1694 Okay, let's start this over.
 pt: Ok,/0 ; vamos/1 ; começar/3 ; de novo./2
 fa: باشه، بیا از اول شروع کنیم.{bāshe, biyā az aval shoru' konim.}/0,1,2,3
 fw: باشه، بیا از اول شروع کنیم. || bāshe, biyā az aval shoru' konim.

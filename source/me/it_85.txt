@@ -1,8 +1,8 @@
-= 1596 By the river there's a goat.
+= 1599 By the river there's a goat.
 it: Vicino al fiume/0 ; c'è una capra./1
-= 1597 By the goat there's an elephant.
+= 1600 By the goat there's an elephant.
 it: Vicino alla capra/0 ; c'è un elefante./1
-= 1598 By the elephant there's a little monkey.
+= 1601 By the elephant there's a little monkey.
 it: Vicino all'elefante/0 ; c'è una scimmietta./1
-= 1599 It looks just like you!
+= 1602 It looks just like you!
 it: Sembra proprio/0 ; te!/1

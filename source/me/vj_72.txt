@@ -1,18 +1,18 @@
-= 1509 What's your specialty?
+= 1512 What's your specialty?
 vi: Món đặc biệt/1 ; là gì?/0
 ja: おすすめは{osusume wa}/1 ; 何ですか？{nan desu ka}/0
-= 1510 What is it?
+= 1513 What is it?
 vi: Là/1 ; gì?/0
 ja: 何{nan}/0 ; ですか？{desu ka}/1
-= 1511 Avocado?
+= 1514 Avocado?
 vi: Bơ?/0
 ja: アボカド？{abokado}/0
-= 1512 It's a smoothie blended with kale.
+= 1515 It's a smoothie blended with kale.
 vi: Là sinh tố/0 ; xay/1 ; với cải xoăn./2
 ja: ケールと{kēru to}/2 ; ミックスした{mikkusu shita}/1 ; スムージーです。{sumūjī desu}/0
-= 1513 This one is cold.
+= 1516 This one is cold.
 vi: Cái này/0 ; là/1 ; đồ lạnh./2
 ja: これは{kore wa}/0 ; 冷たい{tsumetai}/2 ; です。{desu}/1
-= 1514 Then I'll have a cup of that.
+= 1517 Then I'll have a cup of that.
 vi: Vậy/0 ; cho em/1 ; một ly/2 ; cái đó./3
 ja: じゃあ{jā}/0 ; それを{sore o}/3 ; 一杯{ippai}/2 ; ください。{kudasai}/1

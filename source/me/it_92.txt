@@ -1,8 +1,8 @@
-= 1626 Hill faces hill, cliff faces cliff.
+= 1629 Hill faces hill, cliff faces cliff.
 it: Colle di fronte a colle,/0 ; rupe di fronte a rupe./1
-= 1627 Bees gather flowers deep in the mountains.
+= 1630 Bees gather flowers deep in the mountains.
 it: Le api raccolgono fiori/0 ; nel cuore dei monti./1
-= 1628 Bees give their lives for the flowers.
+= 1631 Bees give their lives for the flowers.
 it: Le api/0 ; danno la vita/1 ; per i fiori./2
-= 1629 Liang Shanbo lived for Zhu Yingtai.
+= 1632 Liang Shanbo lived for Zhu Yingtai.
 it: Liang Shanbo/0 ; visse per/1 ; Zhu Yingtai./2

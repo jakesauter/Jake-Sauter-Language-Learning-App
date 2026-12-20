@@ -1,4 +1,4 @@
-= 1713 Not spicy.
+= 1716 Not spicy.
 pt: Sem/0 ; pimenta./1
 fa: تند نباشه.{tond nabāshe.}/0,1
 fw: تند نباشه. || tond nabāshe.
@@ -7,7 +7,7 @@ eg: مش حامي. || mish ḥāmi.
 ms: مش حار. || mish ḥārr.
 he: לא חריף.{lo charif.}/0,1
 tr: Acısız./0,1
-= 1714 Mildly spicy.
+= 1717 Mildly spicy.
 pt: Pouco/0 ; apimentado./1
 fa: کمی تند.{kami tond.}/0,1
 fw: کمی تند. || kami tond.
@@ -16,7 +16,7 @@ eg: حامي شوية. || ḥāmi shwayya.
 ms: حار شوي. || ḥārr shway.
 he: קצת חריף.{ktsat charif.}/0,1
 tr: Az/0 ; acılı./1
-= 1715 Medium spicy.
+= 1718 Medium spicy.
 pt: Médio/0 ; apimentado./1
 fa: تندی متوسط.{tondi-ye motavasset.}/0,1
 fw: تندی متوسط. || tondi-ye motavasset.
@@ -25,7 +25,7 @@ eg: حامي متوسط. || ḥāmi mutawassiṭ.
 ms: حار وسط. || ḥārr wasaṭ.
 he: חריף בינוני.{charif beinoni.}/0,1
 tr: Orta/0 ; acılı./1
-= 1716 Extra spicy.
+= 1719 Extra spicy.
 pt: Bem/0 ; apimentado./1
 fa: خیلی تند.{kheyli tond.}/0,1
 fw: خیلی تند. || kheyli tond.
@@ -34,7 +34,7 @@ eg: حامي أوي. || ḥāmi awi.
 ms: حار كتير. || ḥārr ktīr.
 he: חריף מאוד.{charif me'od.}/0,1
 tr: Çok/0 ; acılı./1
-= 1717 Mildly spicy, please.
+= 1720 Mildly spicy, please.
 pt: Pouco apimentado,/0,1 ; por favor./2
 fa: کمی تند، لطفاً.{kami tond, lotfan.}/0,1,2
 fw: یه کم تند باشه، مرسی. || ye kam tond bāshe, mersi.
@@ -43,7 +43,7 @@ eg: حامي شوية لو سمحت. || ḥāmi shwayya law samaḥt.
 ms: حار شوي لو سمحت. || ḥārr shway law samaḥt.
 he: קצת חריף, בבקשה.{ktsat charif, bevakasha.}/0,1,2
 tr: Az acılı/0,1 ; lütfen./2
-= 1718 In Sichuan, even mildly spicy will kill you.
+= 1721 In Sichuan, even mildly spicy will kill you.
 pt: Em/0 ; Sichuan,/1 ; até/3 ; o pouco apimentado/2 ; te mata./4
 fa: تو سیچوان حتی کمی تندش هم آدمو می‌کشه.{tu sichuān hattā kami tondesh ham ādamo mikoshe.}/0,1,2,3,4
 fw: تو سیچوان حتی کمی تندش هم آدمو می‌کشه. || tu sichuān hattā kami tondesh ham ādamo mikoshe.

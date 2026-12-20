@@ -1,12 +1,12 @@
-= 1479 Could you give us paella for five people?
+= 1482 Could you give us paella for five people?
 it: Ci porta/0 ; una paella/1 ; per cinque persone?/2
-= 1480 And also spicy potatoes, please.
+= 1483 And also spicy potatoes, please.
 it: E anche/0 ; patate piccanti,/1 ; per favore./2
-= 1481 Do you have squid?
+= 1484 Do you have squid?
 it: Avete/0 ; calamari?/1
-= 1482 Yes, we'd like to try them.
+= 1485 Yes, we'd like to try them.
 it: Sì,/0 ; ci piacerebbe/1 ; assaggiarli./2
-= 1483 And to drink, three Cokes.
+= 1486 And to drink, three Cokes.
 it: E da bere,/0 ; tre Coca-Cola./1
-= 1484 Lemon or orange?
+= 1487 Lemon or orange?
 it: Limone/0 ; o/1 ; arancia?/2

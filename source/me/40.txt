@@ -34,3 +34,30 @@ eg: مش قادر أبص. || mesh ʔāder abuṣṣ.
 ms: لا أستطيع أن أنظر. || lā astaṭī'u an anẓur.
 he: אני לא מסוגל להסתכל.{ani lo mesugal lehistakel.}/0,1
 tr: Bakmaya dayanamıyorum./0,1
+= 797 He's a white card (totally unhinged).
+pt: Ele é/0,2 ; doido varrido./1
+fa: اون یه دیوونه‌ی واقعیه.{un ye divune-ye vāqeiye.}/0,1,2
+fw: اون یه دیوونه‌ی واقعیه. || un ye divune-ye vāqeiye.
+la: إنه مجنون تمامًا.{innahu majnūn tamāman.}/0,1,2
+eg: ده مجنون رسمي. || da magnūn rasmi.
+ms: هيدا مجنون عن جد. || hayda majnūn ʿan jadd.
+he: הוא משוגע לגמרי.{hu meshuga legamrey.}/0,1,2
+tr: O/0 ; tam bir deli./1,2
+= 798 He's an A0, he's never dated anyone.
+pt: Ele é/0,1 ; A0:/2 ; nunca/3 ; namorou ninguém./4
+fa: اون A0 هست، تا حالا با کسی دوست نبوده.{un A0 hast, tā hālā bā kasi dust nabude.}/0,1,2,3,4
+fw: اون A0 هست، تا حالا با کسی دوست نبوده. || un A0 hast, tā hālā bā kasi dust nabude.
+la: إنه A0، لم يواعد أحدًا قط.{innahu A0, lam yuwāʿid aḥadan qaṭṭ.}/0,1,2,3,4
+eg: هو A0، عمره ما ارتبط. || huwwa A0, ʿumru ma-rtabaṭ.
+ms: هو A0، عمرو ما حب حدا. || huwwe A0, ʿumro ma ḥabb ḥada.
+he: הוא A0, אף פעם לא היה בזוגיות.{hu A0, af pa'am lo haya bezugiyut.}/0,1,2,3,4
+tr: O/0 ; A0,/1,2 ; hiç/3 ; sevgilisi olmadı./4
+= 799 The cop gave me beef jerky (a ticket).
+pt: O guarda/0 ; me/1 ; deu/2 ; uma multa./3
+fa: پلیس بهم جریمه داد.{polis behem jarime dād.}/0,1,2,3
+fw: پلیس بهم جریمه داد. || polis behem jarime dād.
+la: أعطاني الشرطي مخالفة.{aʿṭānī ash-shurṭī mukhālafa.}/0,1,2,3
+eg: الظابط إداني مخالفة. || iẓ-ẓābiṭ iddāni mukhalfa.
+ms: الشرطي عطاني مخالفة. || ish-shurṭi ʿaṭāni mukhālfe.
+he: השוטר נתן לי דוח.{ha-shoter natan li doch.}/0,1,2,3
+tr: Polis/0 ; bana/1 ; ceza/3 ; kesti./2

@@ -283,18 +283,27 @@ ja: この仕事は{kono shigoto wa}/0 ; 本当にきつい{hontō ni kitsui}/1
 = 796 I can't bear to watch.
 vi: Tôi/0 ; không nỡ nhìn/1
 ja: 見て{mite}/1 ; られない{rarenai}/1
-= 797 Starting today, I'm going to lose weight.
+= 797 He's a white card (totally unhinged).
+vi: Hắn/0 ; điên thật rồi./1,2
+ja: あいつは{aitsu wa}/0 ; 完全にイカれてる。{kanzen ni ikareteru}/1,2
+= 798 He's an A0, he's never dated anyone.
+vi: Anh ta/0 ; là/1 ; A0,/2 ; chưa từng/3 ; yêu ai./4
+ja: 彼は{kare wa}/0 ; A0で、{ē zero de}/1,2 ; 一度も{ichido mo}/3 ; 付き合ったことがない。{tsukiatta koto ga nai}/4
+= 799 The cop gave me beef jerky (a ticket).
+vi: Cảnh sát/0 ; phạt/2 ; tôi/1 ; rồi./3
+ja: 警察に{keisatsu ni}/0 ; 違反切符を{ihan kippu o}/3 ; 切られた。{kirareta}/1,2
+= 800 Starting today, I'm going to lose weight.
 vi: Từ/0 ; hôm nay/1 ; tôi/3 ; bắt đầu/2 ; giảm cân/5
 ja: 今日から{kyō kara}/1,0 ; ダイエット{daietto}/5 ; 始める{hajimeru}/2,4
-= 798 I'll go running every day.
+= 801 I'll go running every day.
 vi: Tôi/0 ; sẽ/1 ; chạy bộ/4 ; mỗi ngày/2 ; đều đặn/3
 ja: 毎日{mainichi}/2 ; 走るのを{hashiru no o}/4 ; 続ける{tsuzukeru}/3,1
-= 799 You can do it!
+= 802 You can do it!
 vi: Cố lên!/0
 ja: 頑張って！{ganbatte!}/0
-= 800 But I think...
+= 803 But I think...
 vi: Nhưng/0 ; tôi/1 ; nghĩ.../2
 ja: でも{demo}/0 ; 思うに...{omou ni...}/2
-= 801 Drinking hot milk tea in summer beats running.
+= 804 Drinking hot milk tea in summer beats running.
 vi: Mùa hè/0 ; uống/1 ; trà sữa nóng/2 ; còn hơn/3 ; chạy bộ/4
 ja: 夏に{natsu ni}/0 ; ホットミルクティーを{hotto miruku tī o}/2 ; 飲む方が{nomu hō ga}/1,3 ; 走るより{hashiru yori}/4 ; いい{ii}/3

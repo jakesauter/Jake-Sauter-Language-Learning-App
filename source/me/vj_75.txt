@@ -1,18 +1,18 @@
-= 1527 McDonald's
+= 1530 McDonald's
 vi: McDonald's/0
 ja: マクドナルド{makudonarudo}/0
-= 1528 Hamburger
+= 1531 Hamburger
 vi: Bánh hamburger/0
 ja: ハンバーガー{hanbāgā}/0
-= 1529 Salad
+= 1532 Salad
 vi: Xa lát/0
 ja: サラダ{sarada}/0
-= 1530 Chocolate
+= 1533 Chocolate
 vi: Sô-cô-la/0
 ja: チョコレート{chokorēto}/0
-= 1531 Cola
+= 1534 Cola
 vi: Cô-ca/0
 ja: コーラ{kōra}/0
-= 1532 Pizza
+= 1535 Pizza
 vi: Pizza/0
 ja: ピザ{piza}/0

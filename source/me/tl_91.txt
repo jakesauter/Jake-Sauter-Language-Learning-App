@@ -1,8 +1,8 @@
-= 1619 Snowflakes drift, the north wind howls.
+= 1622 Snowflakes drift, the north wind howls.
 tl: Lumilipad ang niyebe,/0 ; umaalulong ang hanging hilaga./1
-= 1620 Heaven and earth are a vast expanse.
+= 1623 Heaven and earth are a vast expanse.
 tl: Ang langit at lupa/0 ; ay walang hanggang lawak./1
-= 1621 I love what I love, with no regrets.
+= 1624 I love what I love, with no regrets.
 tl: Mahal ko ang mahal ko,/0 ; walang hinanakit, walang pagsisisi./1
-= 1622 This love stays in my heart forever.
+= 1625 This love stays in my heart forever.
 tl: Ang pag-ibig na ito/0 ; ay mananatili magpakailanman/1 ; sa puso ko./2

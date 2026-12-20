@@ -1,4 +1,4 @@
-= 1473 Are you comfortable?
+= 1476 Are you comfortable?
 pt: Você está/0 ; confortável?/1
 fa: راحتی؟{rāhati?}/0,1
 fw: راحتی؟ || rāhati?
@@ -7,7 +7,7 @@ eg: إنت مرتاح؟ || inta mirtāḥ?
 ms: هل أنت مرتاح؟ || hal anta murtāḥ?
 he: נוח לך?{noakh lekha?}/0,1
 tr: Rahat/1 ; mısın?/0
-= 1474 I'm OK.
+= 1477 I'm OK.
 pt: Tô/0 ; bem./1
 fa: خوبم.{khubam.}/0,1
 fw: خوبم. || khubam.
@@ -16,7 +16,7 @@ eg: كويس. || kwayyes.
 ms: أنا بخير. || anā bikhayr.
 he: בסדר.{beseder.}/0,1
 tr: İyiyim./0,1
-= 1475 Come try it yourself!
+= 1478 Come try it yourself!
 pt: Vem/0 ; experimentar/1 ; você mesmo!/2
 fa: بیا خودت امتحان کن!{biyā khodet emtehān kon!}/0,1,2
 fw: بیا خودت امتحان کن! || biyā khodet emtehān kon!
@@ -25,7 +25,7 @@ eg: تعالى جرّب بنفسك! || taʿāla garrab bi-nafsak!
 ms: تعالَ وجرّب بنفسك! || taʿāla wa-jarrib bi-nafsik!
 he: בוא תנסה בעצמך!{bo tenase be-atsmekha!}/0,1,2
 tr: Gel/0 ; kendin/2 ; dene!/1
-= 1476 Do you like your job?
+= 1479 Do you like your job?
 pt: Você gosta/0,1 ; do seu trabalho?/2
 fa: کارت رو دوست داری؟{kāret ro dust dāri?}/0,1,2
 fw: کارت رو دوست داری؟ || kāret ro dust dāri?
@@ -34,7 +34,7 @@ eg: بتحب شغلك؟ || bitḥebb shughlak?
 ms: هل تحب عملك؟ || hal tuḥibbu ʿamalak?
 he: אתה אוהב את העבודה שלך?{ata ohev et ha-avoda shelkha?}/0,1,2
 tr: İşini/2 ; seviyor musun?/0,1
-= 1477 I really like my job.
+= 1480 I really like my job.
 pt: Eu gosto muito/0,1 ; do meu trabalho./2
 fa: کارم رو خیلی دوست دارم.{kāram ro kheyli dust dāram.}/0,1,2
 fw: کارم رو خیلی دوست دارم. || kāram ro kheyli dust dāram.
@@ -43,7 +43,7 @@ eg: بحب شغلي قوي. || baḥebb shughli awi.
 ms: أحب عملي كثيراً. || uḥibbu ʿamalī kathīran.
 he: אני מאוד אוהב את העבודה שלי.{ani meod ohev et ha-avoda sheli.}/0,1,2
 tr: İşimi/2 ; çok seviyorum./0,1
-= 1478 Your job is so cool!
+= 1481 Your job is so cool!
 pt: Seu trabalho/0 ; é muito legal!/1
 fa: کارت خیلی باحاله!{kāret kheyli bāhāle!}/0,1
 fw: کارت خیلی باحاله! || kāret kheyli bāhāle!

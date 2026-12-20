@@ -1,12 +1,12 @@
-= 1515 I just started learning Cantonese.
+= 1518 I just started learning Cantonese.
 it: Ho appena iniziato/0,1 ; a imparare il cantonese./2
-= 1516 I'm Korean.
+= 1519 I'm Korean.
 it: Sono/0,1 ; coreano./2
-= 1517 I like to eat cart noodles.
+= 1520 I like to eat cart noodles.
 it: Mi piace mangiare/0,1 ; i noodles del carretto./2
-= 1518 And shrimp dumplings!
+= 1521 And shrimp dumplings!
 it: E/0 ; i ravioli di gamberi!/1
-= 1519 And Hong Kong diners!
+= 1522 And Hong Kong diners!
 it: E/0 ; le tavole calde di Hong Kong!/1
-= 1520 Better to have raised char siu than you!
+= 1523 Better to have raised char siu than you!
 it: Meglio/1 ; partorire un pezzo di maiale arrosto/0 ; che te!/2

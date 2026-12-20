@@ -1,24 +1,24 @@
-= 1392 What?
+= 1395 What?
 vi: Gì vậy?/0
 ja: なに？{nani}/0
-= 1393 Can I get the device?
+= 1396 Can I get the device?
 vi: Con/0 ; lấy/1 ; cái máy/2 ; được không?/0
 ja: デバイス{debaisu}/2 ; もらっていい？{moratte ii}/0,1
-= 1394 You have to ask me in Tagalog.
+= 1397 You have to ask me in Tagalog.
 vi: Con phải/0 ; hỏi mẹ/1 ; bằng tiếng Tagalog./2
 ja: タガログ語で{tagarogu-go de}/2 ; 聞かなきゃ{kikanakya}/1 ; だめ。{dame}/0
-= 1395 Fine.
+= 1398 Fine.
 vi: Thôi được./0
 ja: わかったよ。{wakatta yo}/0
-= 1396 My butt stinks.
+= 1399 My butt stinks.
 vi: Mông con/0 ; thối quá./1
 ja: おしりが{oshiri ga}/0 ; くさい。{kusai}/1
-= 1397 Again?
+= 1400 Again?
 vi: Nói lại?/0
 ja: もう一回？{mō ikkai}/0
-= 1398 Okay.
+= 1401 Okay.
 vi: Được./0
 ja: いいよ。{ii yo}/0
-= 1399 Yes!
+= 1402 Yes!
 vi: Được rồi!/0
 ja: やった！{yatta}/0

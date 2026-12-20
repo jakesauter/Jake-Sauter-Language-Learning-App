@@ -1,12 +1,12 @@
-= 1521 Do you have water?
+= 1524 Do you have water?
 tl: May/0 ; tubig kayo?/1
-= 1522 There's no water.
+= 1525 There's no water.
 tl: Walang/0 ; tubig./1
-= 1523 Juice or something?
+= 1526 Juice or something?
 tl: Juice/0 ; o kahit ano?/1
-= 1524 How many?
+= 1527 How many?
 tl: Ilan?/0
-= 1525 How much is it?
+= 1528 How much is it?
 tl: Magkano/0 ; ito?/1
-= 1526 Can you help me, please?
+= 1529 Can you help me, please?
 tl: Puwede mo ba/0 ; akong tulungan,/1 ; please?/2

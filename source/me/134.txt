@@ -1,4 +1,4 @@
-= 1521 Do you have water?
+= 1524 Do you have water?
 pt: Você tem/0 ; água?/1
 fa: آب دارین؟{āb dārin?}/0,1
 fw: آب دارین؟ || āb dārin?
@@ -7,7 +7,7 @@ eg: عندك مية؟ || ʿandak mayya?
 ms: هل عندك ماء؟ || hal ʿindaka māʾ?
 he: יש לך מים?{yesh lekha mayim?}/0,1
 tr: Su/1 ; var mı?/0
-= 1522 There's no water.
+= 1525 There's no water.
 pt: Não tem/0 ; água./1
 fa: آب نداریم.{āb nadārim.}/0,1
 fw: آب نداریم. || āb nadārim.
@@ -16,7 +16,7 @@ eg: مفيش مية. || mafīsh mayya.
 ms: لا يوجد ماء. || lā yūjadu māʾ.
 he: אין מים.{eyn mayim.}/0,1
 tr: Su/1 ; yok./0
-= 1523 Juice or something?
+= 1526 Juice or something?
 pt: Suco/0 ; ou alguma coisa?/1
 fa: آبمیوه یا یه چیزی؟{ābmive yā ye chizi?}/0,1
 fw: آبمیوه یا یه چیزی؟ || ābmive yā ye chizi?
@@ -25,7 +25,7 @@ eg: عصير أو حاجة؟ || ʿaṣīr aw ḥāga?
 ms: عصير أو شيء آخر؟ || ʿaṣīr aw shayʾ ākhar?
 he: מיץ או משהו?{mits o mashehu?}/0,1
 tr: Meyve suyu/0 ; falan?/1
-= 1524 How many?
+= 1527 How many?
 pt: Quantos?/0
 fa: چندتا؟{chandtā?}/0
 fw: چندتا؟ || chandtā?
@@ -34,7 +34,7 @@ eg: كام واحد؟ || kām wāḥed?
 ms: كم واحداً؟ || kam wāḥidan?
 he: כמה?{kama?}/0
 tr: Kaç tane?/0
-= 1525 How much is it?
+= 1528 How much is it?
 pt: Quanto/0 ; é?/1
 fa: چنده؟{chande?}/0,1
 fw: چنده؟ || chande?
@@ -43,7 +43,7 @@ eg: بكام ده؟ || bi-kām da?
 ms: كم سعره؟ || kam siʿruh?
 he: כמה זה עולה?{kama ze ole?}/0,1
 tr: Ne/0 ; kadar?/0,1
-= 1526 Can you help me, please?
+= 1529 Can you help me, please?
 pt: Você pode/0 ; me ajudar,/1 ; por favor?/2
 fa: میشه لطفاً کمکم کنی؟{mishe lotfan komakam koni?}/0,1,2
 fw: میشه لطفاً کمکم کنی؟ || mishe lotfan komakam koni?

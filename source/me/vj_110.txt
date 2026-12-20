@@ -1,54 +1,54 @@
-= 1729 I bought a box of pears.
+= 1732 I bought a box of pears.
 vi: Tôi/0 ; đã mua/1 ; một thùng/2 ; lê./3
 ja: 梨を{nashi o}/3 ; 一箱{hitohako}/2 ; 買った。{katta}/0,1
-= 1730 Did you open it and check?
+= 1733 Did you open it and check?
 vi: Anh có/0,1 ; mở ra/2 ; xem chưa?/3
 ja: 開けて{akete}/0,1,2 ; 確認しましたか？{kakunin shimashita ka}/3
-= 1731 Did you check inside the box?
+= 1734 Did you check inside the box?
 vi: Anh đã xem/0,1 ; bên trong/3 ; thùng/2 ; chưa?/4
 ja: 箱の{hako no}/2 ; 中を{naka o}/3 ; もう見ましたか？{mō mimashita ka}/0,1,4
-= 1732 Are the pears all OK?
+= 1735 Are the pears all OK?
 vi: Lê/0 ; có phải/1 ; tất cả/2 ; đều ổn không?/3
 ja: 梨は{nashi wa}/0 ; 全部{zenbu}/2 ; 大丈夫ですか？{daijōbu desu ka}/1,3
-= 1733 Are any of them bad?
+= 1736 Are any of them bad?
 vi: Có quả nào/0 ; bị hỏng không?/1
 ja: 傷んでいるのは{itande iru no wa}/1 ; ありますか？{arimasu ka}/0
-= 1734 Do you want to check them first?
+= 1737 Do you want to check them first?
 vi: Anh có muốn/0,1 ; xem/2 ; trước không?/3
 ja: 先に{saki ni}/3 ; 確認しますか？{kakunin shimasu ka}/0,1,2
-= 1735 Yes, I checked.
+= 1738 Yes, I checked.
 vi: Có,/0 ; tôi/1 ; xem rồi./2
 ja: はい、{hai}/0 ; もう見ました。{mō mimashita}/1,2
-= 1736 No, I haven't checked yet.
+= 1739 No, I haven't checked yet.
 vi: Không,/0 ; tôi/1 ; chưa/2 ; xem./3
 ja: いいえ、{iie}/0 ; まだ{mada}/2 ; 見ていません。{mite imasen}/1,3
-= 1737 Let me check now.
+= 1740 Let me check now.
 vi: Để tôi/0 ; xem/2 ; bây giờ./1
 ja: 今{ima}/1 ; 見てみます。{mite mimasu}/0,2
-= 1738 They're all fine.
+= 1741 They're all fine.
 vi: Tất cả/0 ; đều/1 ; ổn./2
 ja: 全部{zenbu}/0,1 ; 大丈夫です。{daijōbu desu}/2
-= 1739 One is bad. Can I swap it?
+= 1742 One is bad. Can I swap it?
 vi: Có một quả/0 ; bị hỏng./1 ; Tôi có thể/2 ; đổi không?/3
 ja: 一つ{hitotsu}/0 ; 傷んでいます。{itande imasu}/1 ; 交換{kōkan}/3 ; できますか？{dekimasu ka}/2
-= 1740 Do you need a bag?
+= 1743 Do you need a bag?
 vi: Anh có cần/0 ; túi không?/1
 ja: 袋は{fukuro wa}/1 ; いりますか？{irimasu ka}/0
-= 1741 No bag, thanks.
+= 1744 No bag, thanks.
 vi: Không cần/0 ; túi,/1 ; cảm ơn./2
 ja: 袋は{fukuro wa}/1 ; 大丈夫です、{daijōbu desu}/0 ; ありがとう。{arigatō}/2
-= 1742 Cash or card?
+= 1745 Cash or card?
 vi: Tiền mặt/0 ; hay/1 ; thẻ?/2
 ja: 現金{genkin}/0 ; ですか、{desu ka}/1 ; カードですか？{kādo desu ka}/2
-= 1743 Card, please.
+= 1746 Card, please.
 vi: Thẻ/0 ; nhé./1
 ja: カードで{kādo de}/0 ; お願いします。{onegai shimasu}/1
-= 1744 Do you have a membership card?
+= 1747 Do you have a membership card?
 vi: Anh có/0,1 ; thẻ thành viên không?/2
 ja: 会員カードは{kaiin kādo wa}/2 ; お持ちですか？{omochi desu ka}/0,1
-= 1745 Do you want the receipt?
+= 1748 Do you want the receipt?
 vi: Anh có lấy/0 ; hóa đơn không?/1
 ja: レシートは{reshīto wa}/1 ; いりますか？{irimasu ka}/0
-= 1746 Sorry, I didn't understand. Could you say it slower?
+= 1749 Sorry, I didn't understand. Could you say it slower?
 vi: Xin lỗi,/0 ; tôi/1 ; không hiểu./2 ; Anh có thể/3 ; nói chậm hơn không?/4
 ja: すみません、{sumimasen}/0 ; 分かりませんでした。{wakarimasen deshita}/1,2 ; もう少しゆっくり{mō sukoshi yukkuri}/4 ; 言ってもらえますか？{itte moraemasu ka}/3

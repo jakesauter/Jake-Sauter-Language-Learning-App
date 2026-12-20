@@ -1,12 +1,12 @@
-= 1509 What's your specialty?
+= 1512 What's your specialty?
 tl: Ano/0 ; ang specialty ninyo?/1
-= 1510 What is it?
+= 1513 What is it?
 tl: Ano/0 ; iyon?/1
-= 1511 Avocado?
+= 1514 Avocado?
 tl: Abukado?/0
-= 1512 It's a smoothie blended with kale.
+= 1515 It's a smoothie blended with kale.
 tl: Smoothie ito/0 ; na binlend/1 ; sa kale./2
-= 1513 This one is cold.
+= 1516 This one is cold.
 tl: Malamig/2 ; ito./0,1
-= 1514 Then I'll have a cup of that.
+= 1517 Then I'll have a cup of that.
 tl: Sige,/0 ; isang baso/2 ; niyan/3 ; na lang./1

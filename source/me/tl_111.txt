@@ -1,20 +1,20 @@
-= 1756 Back then, Mom told a lie.
+= 1759 Back then, Mom told a lie.
 tl: Noon,/0 ; nagsinungaling/2 ; si Mama./1
-= 1757 I put on the red bridal dress.
+= 1760 I put on the red bridal dress.
 tl: Isinuot ko/0 ; ang pulang damit-pangkasal./1
-= 1758 Sorry (for a small slip).
+= 1761 Sorry (for a small slip).
 tl: Pasensya na./0
-= 1759 I'm sorry (for something serious).
+= 1762 I'm sorry (for something serious).
 tl: Patawarin mo ako./0
-= 1760 Sorry, I'm ten minutes late.
+= 1763 Sorry, I'm ten minutes late.
 tl: Pasensya na,/0 ; sampung minuto/3 ; akong/1 ; late./2
-= 1761 I'm sorry, I shouldn't have yelled at you.
+= 1764 I'm sorry, I shouldn't have yelled at you.
 tl: Sorry,/0 ; hindi dapat/2 ; kita/1,4 ; sinigawan./3
-= 1762 Sorry, I bumped into you.
+= 1765 Sorry, I bumped into you.
 tl: Pasensya na,/0 ; nabunggo/1 ; kita./2
-= 1763 I'm sorry, I lost our wedding ring.
+= 1766 I'm sorry, I lost our wedding ring.
 tl: Patawad,/0 ; naiwala ko/1,2 ; ang singsing/5 ; natin/3 ; sa kasal./4
-= 1764 Sorry, I knocked your pen off.
+= 1767 Sorry, I knocked your pen off.
 tl: Pasensya na,/0 ; nahulog ko/1,2 ; ang ballpen/4 ; mo./3
-= 1765 I'm sorry, I cheated on you.
+= 1768 I'm sorry, I cheated on you.
 tl: Patawarin mo ako,/0 ; niloko/3 ; kita./1,2

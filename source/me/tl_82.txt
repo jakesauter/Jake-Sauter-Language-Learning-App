@@ -1,12 +1,12 @@
-= 1574 Give me a spoon and a fork.
+= 1577 Give me a spoon and a fork.
 tl: Bigyan mo ako/0 ; ng kutsara/1 ; at/2 ; tinidor./3
-= 1575 Where is the knife?
+= 1578 Where is the knife?
 tl: Nasaan/1 ; ang kutsilyo?/0
-= 1576 Put the plate on the tray.
+= 1579 Put the plate on the tray.
 tl: Ilagay mo/0 ; ang plato/1 ; sa tray./2
-= 1577 The pot and the pan are on the stove.
+= 1580 The pot and the pan are on the stove.
 tl: Ang kaldero/0 ; at/1 ; ang kawali/2 ; ay nasa kalan./3
-= 1578 Pass me the salt and pepper.
+= 1581 Pass me the salt and pepper.
 tl: Pakiabot/0,3 ; ang asin/1 ; at paminta./2
-= 1579 I'll make tea in the teapot.
+= 1582 I'll make tea in the teapot.
 tl: Magtitimpla ako ng tsaa/0,1 ; sa tsarera./2

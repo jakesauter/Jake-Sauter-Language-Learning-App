@@ -1,30 +1,30 @@
-= 1291 What would you like to eat?
+= 1294 What would you like to eat?
 vi: Con muốn ăn/1 ; gì?/0
 ja: 何が{nani ga}/0 ; 食べたい？{tabetai}/1
-= 1292 Can you read Chinese?
+= 1295 Can you read Chinese?
 vi: Con đọc được/0 ; tiếng Trung không?/1
 ja: 中国語{chūgokugo}/1 ; 読める？{yomeru}/0
-= 1293 Yeah, I'm a local, you know?
+= 1296 Yeah, I'm a local, you know?
 vi: Dạ/0 ; con là người ở đây/1 ; cô biết không?/2
 ja: うん{un}/0 ; 地元の人間だよ{jimoto no ningen da yo}/1 ; 知ってる？{shitteru}/2
-= 1294 Which country are you from?
+= 1297 Which country are you from?
 vi: Các con/1 ; ở nước nào?/0
 ja: どこの国{doko no kuni}/0 ; から来たの？{kara kita no}/1
-= 1295 Take a guess!
+= 1298 Take a guess!
 vi: Cô đoán thử đi!/0
 ja: 当ててみて！{atete mite}/0
-= 1296 You guessed it!
+= 1299 You guessed it!
 vi: Đoán đúng rồi!/0
 ja: 正解！{seikai}/0
-= 1297 Just kidding, I'm from Morocco.
+= 1300 Just kidding, I'm from Morocco.
 vi: Con đùa thôi/0 ; con/1 ; người Ma-rốc/2
 ja: 冗談だよ{jōdan da yo}/0 ; モロッコ{morokko}/2 ; 出身です{shusshin desu}/1
-= 1298 Morocco is in Africa.
+= 1301 Morocco is in Africa.
 vi: Ma-rốc/0 ; ở/1 ; châu Phi/2
 ja: モロッコは{morokko wa}/0 ; アフリカ{afurika}/2 ; にある{ni aru}/1
-= 1299 Your Chinese is really good!
+= 1302 Your Chinese is really good!
 vi: Tiếng Trung của con/0 ; giỏi/2 ; thật đấy!/1
 ja: 中国語{chūgokugo}/0 ; 本当に{hontō ni}/1 ; 上手だね{jōzu da ne}/2
-= 1300 Thank you, auntie!
+= 1303 Thank you, auntie!
 vi: Cảm ơn/0 ; cô!/1
 ja: ありがとう{arigatō}/0 ; おばさん{obasan}/1

@@ -1,36 +1,36 @@
-= 1234 Making the most of our Mexican culture!
+= 1237 Making the most of our Mexican culture!
 it: Valorizzando al massimo/0 ; la nostra/1 ; cultura/3 ; messicana/2
-= 1235 You, be quiet!
+= 1238 You, be quiet!
 it: Tu/0 ; stai zitto/1
-= 1236 Auntie, you're dressed so nicely!
+= 1239 Auntie, you're dressed so nicely!
 it: Signora/0 ; è vestita/1 ; benissimo/2
-= 1237 There's still 10 km uphill.
+= 1240 There's still 10 km uphill.
 it: Ci sono ancora/1 ; 10 km/2 ; di salita/0
-= 1238 That sounds tough.
+= 1241 That sounds tough.
 it: Sembra/0 ; dura/1
-= 1239 I rode from Fuzhou, Fujian.
+= 1242 I rode from Fuzhou, Fujian.
 it: Sono venuto in bici/0,1 ; da/2 ; Fuzhou, nel Fujian/3
-= 1240 Take your time, then.
+= 1243 Take your time, then.
 it: Allora/1 ; vai piano/0
-= 1241 What are you doing here?
+= 1244 What are you doing here?
 it: Cosa/0 ; fa/1 ; qui?/2
-= 1242 My son and his family are in Wenzhou.
+= 1245 My son and his family are in Wenzhou.
 it: Mio figlio e la sua famiglia/0 ; sono a/1 ; Wenzhou/2
-= 1243 But you look so young!
+= 1246 But you look so young!
 it: Ma/0 ; sembra/1 ; così giovane!/2
-= 1244 I'm almost seventy.
+= 1247 I'm almost seventy.
 it: Ho quasi/0 ; settant'anni/1
-= 1245 What do you do every day?
+= 1248 What do you do every day?
 it: Cosa fa/0 ; tutti i giorni?/1
-= 1246 When I'm free, I just scroll on my phone.
+= 1249 When I'm free, I just scroll on my phone.
 it: Quando non ho niente da fare/0 ; guardo/1 ; il telefono/2
-= 1247 I'm a foreigner.
+= 1250 I'm a foreigner.
 it: Sono/0 ; straniero/1
-= 1248 Is there a convenience store around here?
+= 1251 Is there a convenience store around here?
 it: C'è/1 ; un negozio/2 ; qui vicino?/0
-= 1249 Here, I'll give it to you.
+= 1252 Here, I'll give it to you.
 it: Te la/1 ; regalo/0
-= 1250 Seriously?!
+= 1253 Seriously?!
 it: Davvero?!/0
-= 1251 Take it slow!
+= 1254 Take it slow!
 it: Vai/0 ; piano!/1

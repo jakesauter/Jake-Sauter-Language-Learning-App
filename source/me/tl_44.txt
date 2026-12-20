@@ -1,10 +1,10 @@
-= 1335 A kitty and a little squirrel!
+= 1338 A kitty and a little squirrel!
 tl: Isang kuting/0 ; at/1 ; isang maliit na ardilya!/2
-= 1336 I can't believe it!
+= 1339 I can't believe it!
 tl: Hindi ako/0 ; makapaniwala!/1
-= 1337 We have a Wild West showdown!
+= 1340 We have a Wild West showdown!
 tl: May/0 ; duwelo/2 ; na parang sa Wild West!/1
-= 1338 Run, run, run!
+= 1341 Run, run, run!
 tl: Takbo/0 ; takbo/1 ; takbo!/2
-= 1339 No, no, no!
+= 1342 No, no, no!
 tl: Hindi/0 ; hindi/1 ; hindi!/2

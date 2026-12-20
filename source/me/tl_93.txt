@@ -1,8 +1,8 @@
-= 1626 Hill faces hill, cliff faces cliff.
+= 1629 Hill faces hill, cliff faces cliff.
 tl: Bundok sa harap ng bundok,/0 ; bangin sa harap ng bangin./1
-= 1627 Bees gather flowers deep in the mountains.
+= 1630 Bees gather flowers deep in the mountains.
 tl: Nangunguha ng bulaklak ang mga bubuyog/0 ; sa kailaliman ng bundok./1
-= 1628 Bees give their lives for the flowers.
+= 1631 Bees give their lives for the flowers.
 tl: Ang mga bubuyog/0 ; ay nag-aalay ng buhay/1 ; para sa mga bulaklak./2
-= 1629 Liang Shanbo lived for Zhu Yingtai.
+= 1632 Liang Shanbo lived for Zhu Yingtai.
 tl: Si Liang Shanbo/0 ; ay nabuhay para/1 ; kay Zhu Yingtai./2

@@ -1,4 +1,4 @@
-= 1491 I want to buy fuel.
+= 1494 I want to buy fuel.
 pt: Quero comprar/0,1 ; combustível./2
 fa: می‌خوام بنزین بخرم.{mikhām benzin bekharam.}/0,1,2
 fw: می‌خوام بنزین بخرم. || mikhām benzin bekharam.
@@ -7,7 +7,7 @@ eg: عايز أشتري بنزين. || ʿāyez ashtiri banzīn.
 ms: أريد أن أشتري وقوداً. || urīdu an ashtariya waqūdan.
 he: אני רוצה לקנות דלק.{ani rotse liknot delek.}/0,1,2
 tr: Yakıt/2 ; almak istiyorum./0,1
-= 1492 What's your plate number?
+= 1495 What's your plate number?
 pt: Qual é/0 ; a sua/1 ; placa?/2
 fa: پلاکت چنده؟{pelāket chande?}/0,1,2
 fw: پلاکت چنده؟ || pelāket chande?
@@ -16,7 +16,7 @@ eg: نمرة عربيتك كام؟ || nemret ʿarabiytak kām?
 ms: ما رقم لوحتك؟ || mā raqmu lawḥatik?
 he: מה מספר הרכב שלך?{ma mispar ha-rekhev shelkha?}/0,1,2
 tr: Plakan/1,2 ; kaç?/0
-= 1493 What for?
+= 1496 What for?
 pt: Pra/1 ; quê?/0
 fa: برای چی؟{barāye chi?}/0,1
 fw: برای چی؟ || barāye chi?
@@ -25,7 +25,7 @@ eg: ليه؟ || lēh?
 ms: لماذا؟ || limādhā?
 he: בשביל מה?{bishvil ma?}/0,1
 tr: Ne için?/0,1
-= 1494 How much is the gas?
+= 1497 How much is the gas?
 pt: Quanto/0 ; custa a gasolina?/1
 fa: بنزین چنده؟{benzin chande?}/0,1
 fw: بنزین چنده؟ || benzin chande?
@@ -34,7 +34,7 @@ eg: البنزين بكام؟ || il-banzīn bi-kām?
 ms: كم سعر البنزين؟ || kam siʿru al-banzīn?
 he: כמה עולה הדלק?{kama ole ha-delek?}/0,1
 tr: Benzin/1 ; ne kadar?/0
-= 1495 I've never had a problem.
+= 1498 I've never had a problem.
 pt: Eu nunca tive/0,1 ; problema./2
 fa: هیچ‌وقت مشکلی نداشتم.{hichvaqt moshkeli nadāshtam.}/0,1,2
 fw: هیچ‌وقت مشکلی نداشتم. || hichvaqt moshkeli nadāshtam.
@@ -43,7 +43,7 @@ eg: عمري ما كان عندي مشكلة. || ʿomri ma kān ʿandi moshkela.
 ms: لم تكن لدي أي مشكلة أبداً. || lam takun ladayya ayyu mushkila abadan.
 he: אף פעם לא הייתה לי בעיה.{af paam lo hayta li beaya.}/0,1,2
 tr: Hiç/1 ; sorun/2 ; yaşamadım./0,1
-= 1496 Buy it at the other station.
+= 1499 Buy it at the other station.
 pt: Compre/0 ; no outro/1 ; posto./2
 fa: از اون یکی پمپ‌بنزین بخر.{az un yeki pomp-benzin bekhar.}/0,1,2
 fw: از اون یکی پمپ‌بنزین بخر. || az un yeki pomp-benzin bekhar.

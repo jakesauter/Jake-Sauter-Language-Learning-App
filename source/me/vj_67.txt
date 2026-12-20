@@ -1,18 +1,18 @@
-= 1479 Could you give us paella for five people?
+= 1482 Could you give us paella for five people?
 vi: Cho chúng tôi/0 ; paella/1 ; cho năm người nhé?/2
 ja: 5人分の{gonin-bun no}/2 ; パエリアを{paeria o}/1 ; お願いできますか？{onegai dekimasu ka}/0
-= 1480 And also spicy potatoes, please.
+= 1483 And also spicy potatoes, please.
 vi: Và cả/0 ; khoai tây cay/1 ; nữa nhé./2
 ja: それと{sore to}/0 ; パタタス・ブラバスを{patatasu burabasu o}/1 ; お願いします。{onegai shimasu}/2
-= 1481 Do you have squid?
+= 1484 Do you have squid?
 vi: Có/0 ; mực không?/1
 ja: イカは{ika wa}/1 ; ありますか？{arimasu ka}/0
-= 1482 Yes, we'd like to try them.
+= 1485 Yes, we'd like to try them.
 vi: Vâng,/0 ; chúng tôi muốn/1 ; thử./2
 ja: はい、{hai}/0 ; 食べてみ{tabete mi}/2 ; たいです。{tai desu}/1
-= 1483 And to drink, three Cokes.
+= 1486 And to drink, three Cokes.
 vi: Còn đồ uống,/0 ; ba lon Coca./1
 ja: 飲み物は{nomimono wa}/0 ; コーラ3つで。{kōra mittsu de}/1
-= 1484 Lemon or orange?
+= 1487 Lemon or orange?
 vi: Chanh/0 ; hay/1 ; cam?/2
 ja: レモン{remon}/0 ; か{ka}/1 ; オレンジ？{orenji}/2

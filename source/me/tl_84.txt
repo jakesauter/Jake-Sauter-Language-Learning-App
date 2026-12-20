@@ -1,10 +1,10 @@
-= 1587 How do you say "dog"?
+= 1590 How do you say "dog"?
 tl: Paano sabihin/0 ; ang "aso"?/1
-= 1588 How do you say "horse"?
+= 1591 How do you say "horse"?
 tl: Paano sabihin/0 ; ang "kabayo"?/1
-= 1589 Come here!
+= 1592 Come here!
 tl: Halika rito!/0
-= 1590 They sound the same!
+= 1593 They sound the same!
 tl: Pare-pareho/1 ; ang tunog!/0
-= 1591 It's so difficult!
+= 1594 It's so difficult!
 tl: Ang hirap/1 ; talaga!/0

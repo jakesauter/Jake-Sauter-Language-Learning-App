@@ -1,20 +1,20 @@
-= 1672 Later, I had him by my side and a family behind me.
+= 1675 Later, I had him by my side and a family behind me.
 it: Poi/0 ; io/1 ; avevo/3 ; lui/4 ; al mio fianco/2 ; e una famiglia/6,7 ; alle spalle./5
-= 1673 But I just want to ask you one thing: did you ever love me?
+= 1676 But I just want to ask you one thing: did you ever love me?
 it: Ma/0 ; io/1 ; voglio solo/2 ; chiederti/3 ; una cosa:/4 ; mi hai/5 ; mai amata?/6
-= 1674 Back then, I lied to my mom,
+= 1677 Back then, I lied to my mom,
 it: Un tempo/0 ; mentivo/3 ; a/1 ; mia madre,/2
-= 1675 I crossed mountains and ridges, just to hold you.
+= 1678 I crossed mountains and ridges, just to hold you.
 it: Ho attraversato monti/0 ; e colli/1 ; solo per/2 ; poterti/3,4 ; abbracciare./5
-= 1676 A fantasy: putting on the red bridal dress.
+= 1679 A fantasy: putting on the red bridal dress.
 it: Un/0 ; sogno:/1 ; indossare/2 ; l'abito rosso da sposa./3
-= 1677 Later you married your ideal, and I married a "suitable match."
+= 1680 Later you married your ideal, and I married a "suitable match."
 it: Poi/0 ; tu/1 ; hai sposato/2 ; il tuo ideale,/3 ; e io/4 ; ho sposato/5 ; un buon partito./6
-= 1678 Love or no love, what does it matter now?
+= 1681 Love or no love, what does it matter now?
 it: Amore/0 ; o/1 ; niente amore,/2 ; che importa?/3
-= 1679 Who did you see? Does it hurt that much?
+= 1682 Who did you see? Does it hurt that much?
 it: Chi/1 ; hai visto,/0 ; eh?/2 ; Fa così/3 ; male?/4
-= 1680 As if nobody else ever had a first love!
+= 1683 As if nobody else ever had a first love!
 it: Come se/0,4 ; nessuno/1 ; avesse mai avuto/2 ; un primo amore!/3
-= 1681 Same bed, different dreams: this is exactly it.
+= 1684 Same bed, different dreams: this is exactly it.
 it: Stesso letto,/0 ; sogni diversi:/1 ; è/2 ; proprio/3 ; questo./4

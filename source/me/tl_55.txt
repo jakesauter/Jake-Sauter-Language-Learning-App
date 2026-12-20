@@ -1,20 +1,20 @@
-= 1419 What's that one?
+= 1422 What's that one?
 tl: Ano/1 ; iyan?/0
-= 1420 Sugar cane?
+= 1423 Sugar cane?
 tl: Tubo?/0
-= 1421 It's okay, I'll buy one.
+= 1424 It's okay, I'll buy one.
 tl: Okay lang,/0 ; bibili ako/1 ; ng isa./2
-= 1422 How much for one?
+= 1425 How much for one?
 tl: Magkano/1 ; ang isa?/0
-= 1423 This one?
+= 1426 This one?
 tl: Ito?/0
-= 1424 Wow, so cheap!
+= 1427 Wow, so cheap!
 tl: Wow,/0 ; ang mura!/1
-= 1425 Thank you.
+= 1428 Thank you.
 tl: Salamat./0
-= 1426 Let's try it out.
+= 1429 Let's try it out.
 tl: Tikman/1 ; natin./0
-= 1427 Delicious!
+= 1430 Delicious!
 tl: Ang sarap!/0
-= 1428 But I have no idea what it is, I forgot.
+= 1431 But I have no idea what it is, I forgot.
 tl: Pero/0 ; hindi ko alam/1 ; kung ano ito,/2 ; nakalimutan ko./3

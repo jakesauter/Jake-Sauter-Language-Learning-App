@@ -1,12 +1,12 @@
-= 1643 Do you speak Arabic?
+= 1646 Do you speak Arabic?
 it: Parli/0,1,2 ; arabo?/3
-= 1644 Yes, I know Arabic.
+= 1647 Yes, I know Arabic.
 it: Sì,/0 ; conosco/1,2 ; l'arabo./3
-= 1645 I speak Arabic.
+= 1648 I speak Arabic.
 it: Parlo/0,1 ; arabo./2
-= 1646 Great job, Simon!
+= 1649 Great job, Simon!
 it: Bravo,/0 ; Simon!/1
-= 1647 Thank you, but who are you?
+= 1650 Thank you, but who are you?
 it: Grazie,/0 ; ma/1 ; chi/4 ; sei?/2,3
-= 1648 Okay, I'll download your app then.
+= 1651 Okay, I'll download your app then.
 it: Va bene,/0 ; allora/1 ; scarico/2,3 ; la tua app./4,5

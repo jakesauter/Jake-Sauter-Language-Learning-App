@@ -1,6 +1,6 @@
-= 1623 Even a Super Idol's smile isn't as sweet as yours.
+= 1626 Even a Super Idol's smile isn't as sweet as yours.
 tl: Kahit ang ngiti/1 ; ng isang Super Idol/0 ; ay hindi kasintamis ng sa iyo./2
-= 1624 Even the August noon sun isn't as dazzling as you.
+= 1627 Even the August noon sun isn't as dazzling as you.
 tl: Kahit ang araw sa tanghali ng Agosto/0 ; ay hindi kasingningning mo./1
-= 1625 I love you, at 105 degrees!
+= 1628 I love you, at 105 degrees!
 tl: Mahal kita/0 ; sa 105 degrees!/1

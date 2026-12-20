@@ -1,12 +1,12 @@
-= 1550 This is roast goose over rice.
+= 1553 This is roast goose over rice.
 it: Questa è/0 ; oca arrosto/1 ; con riso./2
-= 1551 Paper-wrapped spare ribs.
+= 1554 Paper-wrapped spare ribs.
 it: Costine/1 ; al cartoccio./0
-= 1552 Baby abalone over rice.
+= 1555 Baby abalone over rice.
 it: Piccoli abaloni/0 ; con riso./1
-= 1553 White-cut chicken over rice.
+= 1556 White-cut chicken over rice.
 it: Pollo bollito/0 ; con riso./1
-= 1554 And this signature mantis shrimp.
+= 1557 And this signature mantis shrimp.
 it: E/0 ; questa/1 ; canocchia/3 ; della casa./2
-= 1555 Here's your food, enjoy!
+= 1558 Here's your food, enjoy!
 it: Ecco i piatti,/0 ; buon appetito!/1,2

@@ -1,8 +1,8 @@
-= 1649 Years cross countless rivers and mountains.
+= 1652 Years cross countless rivers and mountains.
 tl: Ang mga taon/0 ; ay tumatawid/1 ; sa libu-libong ilog/2 ; at bundok./3
-= 1650 Our culture flows quietly, without end.
+= 1653 Our culture flows quietly, without end.
 tl: Ang ating kultura/0 ; ay tahimik/1 ; na dumadaloy/2 ; nang walang katapusan./3
-= 1651 Five thousand years are hidden in everyday life.
+= 1654 Five thousand years are hidden in everyday life.
 tl: Limang libong taon/0 ; ang nakatago/1 ; sa/2,4 ; pang-araw-araw na buhay./3
-= 1652 A tender thread has never broken.
+= 1655 A tender thread has never broken.
 tl: Ang isang/0 ; malambing na hibla/1 ; ay hindi kailanman/2 ; naputol./3

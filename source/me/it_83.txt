@@ -1,10 +1,10 @@
-= 1587 How do you say "dog"?
+= 1590 How do you say "dog"?
 it: Come si dice/0 ; "cane"?/1
-= 1588 How do you say "horse"?
+= 1591 How do you say "horse"?
 it: Come si dice/0 ; "cavallo"?/1
-= 1589 Come here!
+= 1592 Come here!
 it: Vieni qui!/0
-= 1590 They sound the same!
+= 1593 They sound the same!
 it: Suonano/0 ; uguali!/1
-= 1591 It's so difficult!
+= 1594 It's so difficult!
 it: È così/0 ; difficile!/1

@@ -1,12 +1,12 @@
-= 1619 Snowflakes drift, the north wind howls.
+= 1622 Snowflakes drift, the north wind howls.
 vi: Tuyết bay lả tả,/0 ; gió bấc vi vu./1
 ja: 雪が舞い、{yuki ga mai}/0 ; 北風が吹きすさぶ。{kitakaze ga fukisusabu}/1
-= 1620 Heaven and earth are a vast expanse.
+= 1623 Heaven and earth are a vast expanse.
 vi: Đất trời/0 ; mênh mông bát ngát./1
 ja: 天と地は{ten to chi wa}/0 ; 果てしなく広がる。{hateshinaku hirogaru}/1
-= 1621 I love what I love, with no regrets.
+= 1624 I love what I love, with no regrets.
 vi: Yêu những gì mình yêu,/0 ; không oán không hối./1
 ja: 愛するものを愛し、{aisuru mono o aishi}/0 ; 悔いはない。{kui wa nai}/1
-= 1622 This love stays in my heart forever.
+= 1625 This love stays in my heart forever.
 vi: Tình này/0 ; mãi mãi ở lại/1 ; trong tim./2
 ja: この想いは{kono omoi wa}/0 ; 永遠に{eien ni}/1 ; 心に残る。{kokoro ni nokoru}/2

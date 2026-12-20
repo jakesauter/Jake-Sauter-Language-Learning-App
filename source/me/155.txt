@@ -1,4 +1,4 @@
-= 1630 Cold rain rushes at me.
+= 1633 Cold rain rushes at me.
 pt: A chuva fria/0 ; se lança/1 ; sobre mim./2
 fa: بارون سرد به طرفم هجوم میاره.{bārun-e sard be tarafam hojum miyāre.}/0,1,2
 fw: بارون سرد به طرفم هجوم میاره. || bārun-e sard be tarafam hojum miyāre.
@@ -7,7 +7,7 @@ eg: المطر الساقع بيهجم عليا. || il-maṭar is-sāʾiʿ biyhg
 ms: الشتي البارد عم يهجم عليي. || iš-šiti il-bārid ʿam yihjom ʿalayyi.
 he: גשם קר מתנפל עליי.{geshem kar mitnapel alay.}/0,1,2
 tr: Soğuk yağmur/0 ; üstüme/2 ; atılıyor./1
-= 1631 They laugh that I'm too wild.
+= 1634 They laugh that I'm too wild.
 pt: Riem de mim/0 ; por ser rebelde./1
 fa: بهم می‌خندن که زیادی سرکشم.{behem mikhandan ke ziādi sarkesham.}/0,1
 fw: بهم می‌خندن که زیادی سرکشم. || behem mikhandan ke ziādi sarkesham.
@@ -16,7 +16,7 @@ eg: بيضحكوا عليا عشان أنا مجنون. || biyiḍḥaku ʿalayy
 ms: عم يضحكوا عليي لأني مجنون. || ʿam yiḍḥaku ʿalayyi laʾanni majnūn.
 he: צוחקים עליי שאני פרוע.{tskhakim alay she-ani parua.}/0,1
 tr: Bana gülüyorlar,/0 ; çok asi diye./1
-= 1632 I dare to show my true feelings. How is that shameful?
+= 1635 I dare to show my true feelings. How is that shameful?
 pt: Ouso mostrar/0 ; meus sentimentos./1 ; Que vergonha há nisso?/2
 fa: جرأت دارم احساسمو نشون بدم. این چه ایرادی داره؟{jor'at dāram ehsāsamo neshun bedam. in che irādi dāre?}/0,1,2
 fw: جرأت دارم احساسمو نشون بدم. این چه ایرادی داره؟ || jor'at dāram ehsāsamo neshun bedam. in che irādi dāre?
@@ -25,7 +25,7 @@ eg: بجرؤ أبيّن مشاعري. فيها إيه دي؟ || bagraʾ abayyin 
 ms: بتجرأ فرجي مشاعري. شو العيب بهالشي؟ || bitjarraʾ farji mašāʿri. šū il-ʿēb b-haš-šī?
 he: אני מעז להראות את הרגשות שלי. מה מביש בזה?{ani me'ez lehar'ot et ha-regashot sheli. ma mevish ba-ze?}/0,1,2
 tr: Gerçek duygularımı/1 ; göstermeye cesaret ediyorum./0 ; Bunun neresi ayıp?/2
-= 1633 Cars fly past me in the drizzle.
+= 1636 Cars fly past me in the drizzle.
 pt: Na garoa,/0 ; ao meu lado/1 ; os carros passam voando./2
 fa: زیر نم‌نم بارون، ماشین‌ها از کنارم رد می‌شن.{zir-e nam-nam-e bārun, māshinhā az kenāram rad mishan.}/0,1,2
 fw: زیر نم‌نم بارون، ماشین‌ها از کنارم رد می‌شن. || zir-e nam-nam-e bārun, māshinhā az kenāram rad mishan.
@@ -34,7 +34,7 @@ eg: في الرذاذ، العربيات بتطير جنبي. || fi r-razāz, il
 ms: تحت الرشة، السيارات عم تطير حدي. || taḥt ir-rašše, is-sayyārāt ʿam tṭīr ḥaddi.
 he: בטפטוף, מכוניות חולפות לידי.{ba-tiftuf, mekhoniyot kholfot leyadi.}/0,1,2
 tr: Çiselemede/0 ; yanımdan/1 ; arabalar uçup geçiyor./2
-= 1634 Only you and I are left.
+= 1637 Only you and I are left.
 pt: Só sobramos/0,1 ; eu e você./2
 fa: فقط من و تو موندیم.{faghat man o to mundim.}/0,1,2
 fw: فقط من و تو موندیم. || faghat man o to mundim.

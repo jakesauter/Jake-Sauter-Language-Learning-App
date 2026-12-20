@@ -1,10 +1,10 @@
-= 1316 And you, what did you get?
+= 1319 And you, what did you get?
 it: E tu/0 ; cosa hai preso?/1
-= 1317 Here's my food.
+= 1320 Here's my food.
 it: Ecco/0 ; il mio cibo/1
-= 1318 But I'm never coming back, because someone was mean to my mother-in-law.
+= 1321 But I'm never coming back, because someone was mean to my mother-in-law.
 it: Ma non/0 ; tornerò mai più/1 ; perché qualcuno/2 ; ha trattato male mia suocera/3
-= 1319 I'm never coming back here again.
+= 1322 I'm never coming back here again.
 it: Non/0 ; tornerò mai più/1 ; qui/2
-= 1320 I don't care about my food, it's not even good.
+= 1323 I don't care about my food, it's not even good.
 it: Non m'importa/0 ; del mio cibo/1 ; non è nemmeno buono/2

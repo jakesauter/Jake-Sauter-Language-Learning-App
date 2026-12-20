@@ -1,6 +1,6 @@
-= 1313 Foreigners, please enter that way.
+= 1316 Foreigners, please enter that way.
 tl: Ang mga dayuhan/0 ; pumasok po/1 ; doon/2
-= 1314 I'm trying to prove I love Thailand.
+= 1317 I'm trying to prove I love Thailand.
 tl: Sinusubukan kong/0 ; patunayan/1 ; na mahal ko ang Thailand/2
-= 1315 I want to get Thai citizenship.
+= 1318 I want to get Thai citizenship.
 tl: Gusto kong/0 ; makuha/1 ; ang Thai citizenship/2

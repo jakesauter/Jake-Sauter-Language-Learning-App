@@ -1,4 +1,4 @@
-= 1485 How do you say Russia in Vietnamese?
+= 1488 How do you say Russia in Vietnamese?
 pt: Como se diz/0 ; Rússia/1 ; em vietnamita?/2
 fa: «روسیه» رو به ویتنامی چطوری می‌گن؟{"rusiye" ro be vietnāmi chetori migan?}/0,1,2
 fw: «روسیه» رو به ویتنامی چطوری می‌گن؟ || "rusiye" ro be vietnāmi chetori migan?
@@ -7,7 +7,7 @@ eg: إزاي تقول «روسيا» بالفيتنامي؟ || izzāy t'ūl "rus
 ms: كيف تقول «روسيا» بالفيتنامية؟ || kayfa taqūlu "rūsyā" bil-fiyitnāmiyya?
 he: איך אומרים «רוסיה» בווייטנאמית?{eikh omrim "rusya" be-vietnamit?}/0,1,2
 tr: Vietnamcada/2 ; "Rusya"/1 ; nasıl denir?/0
-= 1486 How do you say China?
+= 1489 How do you say China?
 pt: Como se diz/0 ; China?/1
 fa: «چین» رو چطوری می‌گن؟{"chin" ro chetori migan?}/0,1
 fw: «چین» رو چطوری می‌گن؟ || "chin" ro chetori migan?
@@ -16,7 +16,7 @@ eg: إزاي تقول «الصين»؟ || izzāy t'ūl "iṣ-ṣīn"?
 ms: كيف تقول «الصين»؟ || kayfa taqūlu "aṣ-ṣīn"?
 he: איך אומרים «סין»?{eikh omrim "sin"?}/0,1
 tr: "Çin"/1 ; nasıl denir?/0
-= 1487 How do you say France?
+= 1490 How do you say France?
 pt: Como se diz/0 ; França?/1
 fa: «فرانسه» رو چطوری می‌گن؟{"farānse" ro chetori migan?}/0,1
 fw: «فرانسه» رو چطوری می‌گن؟ || "farānse" ro chetori migan?
@@ -25,7 +25,7 @@ eg: إزاي تقول «فرنسا»؟ || izzāy t'ūl "faransa"?
 ms: كيف تقول «فرنسا»؟ || kayfa taqūlu "faransā"?
 he: איך אומרים «צרפת»?{eikh omrim "tsarfat"?}/0,1
 tr: "Fransa"/1 ; nasıl denir?/0
-= 1488 How do you say Germany?
+= 1491 How do you say Germany?
 pt: Como se diz/0 ; Alemanha?/1
 fa: «آلمان» رو چطوری می‌گن؟{"ālmān" ro chetori migan?}/0,1
 fw: «آلمان» رو چطوری می‌گن؟ || "ālmān" ro chetori migan?
@@ -34,7 +34,7 @@ eg: إزاي تقول «ألمانيا»؟ || izzāy t'ūl "almānya"?
 ms: كيف تقول «ألمانيا»؟ || kayfa taqūlu "almānyā"?
 he: איך אומרים «גרמניה»?{eikh omrim "germanya"?}/0,1
 tr: "Almanya"/1 ; nasıl denir?/0
-= 1489 How do you say Australia?
+= 1492 How do you say Australia?
 pt: Como se diz/0 ; Austrália?/1
 fa: «استرالیا» رو چطوری می‌گن؟{"ostorāliyā" ro chetori migan?}/0,1
 fw: «استرالیا» رو چطوری می‌گن؟ || "ostorāliyā" ro chetori migan?
@@ -43,7 +43,7 @@ eg: إزاي تقول «أستراليا»؟ || izzāy t'ūl "ostrālya"?
 ms: كيف تقول «أستراليا»؟ || kayfa taqūlu "usturālyā"?
 he: איך אומרים «אוסטרליה»?{eikh omrim "ostralya"?}/0,1
 tr: "Avustralya"/1 ; nasıl denir?/0
-= 1490 It doesn't matter.
+= 1493 It doesn't matter.
 pt: Não/0 ; importa./1
 fa: مهم نیست.{mohem nist.}/0,1
 fw: مهم نیست. || mohem nist.

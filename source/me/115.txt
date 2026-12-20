@@ -1,4 +1,4 @@
-= 1416 I know how to swim.
+= 1419 I know how to swim.
 pt: Eu/0 ; sei/1 ; nadar./2
 fa: من شنا بلدم.{man shenā baladam.}/0,1,2
 fw: من شنا بلدم. || man shenā baladam.
@@ -7,7 +7,7 @@ eg: أنا بعرف أعوم. || ana baʿraf ʿūm.
 ms: أنا أعرف السباحة. || anā aʿrifu s-sibāḥa.
 he: אני יודע לשחות.{ani yode'a lischot.}/0,1,2
 tr: Yüzmeyi/2 ; biliyorum./0,1
-= 1417 I can't swim today.
+= 1420 I can't swim today.
 pt: Hoje/1 ; eu não posso/0,2 ; nadar./3
 fa: امروز نمی‌تونم شنا کنم.{emruz nemitunam shenā konam.}/0,1,2,3
 fw: امروز نمی‌تونم شنا کنم. || emruz nemitunam shenā konam.
@@ -16,7 +16,7 @@ eg: النهارده مش هقدر أعوم. || innaharda mish haʾdar ʿūm.
 ms: لا أستطيع السباحة اليوم. || lā astaṭīʿu s-sibāḥata l-yawm.
 he: היום אני לא יכול לשחות.{hayom ani lo yachol lischot.}/0,1,2,3
 tr: Bugün/1 ; yüzemem./0,2,3
-= 1418 I know how to swim, but I can't swim today.
+= 1421 I know how to swim, but I can't swim today.
 pt: Eu sei nadar,/0 ; mas/1 ; hoje não posso./2
 fa: شنا بلدم، ولی امروز نمی‌تونم.{shenā baladam, vali emruz nemitunam.}/0,1,2
 fw: شنا بلدم، ولی امروز نمی‌تونم. || shenā baladam, vali emruz nemitunam.

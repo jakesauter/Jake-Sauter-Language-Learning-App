@@ -1,12 +1,12 @@
-= 1766 Do you want a bag?
+= 1769 Do you want a bag?
 tl: Gusto mo ba/0,1 ; ng supot?/2
-= 1767 Do you speak English?
+= 1770 Do you speak English?
 tl: Marunong ka bang/0,1 ; mag-Ingles?/2,3
-= 1768 A little bit.
+= 1771 A little bit.
 tl: Kaunti lang./0,1
-= 1769 Do you have something to change the direction of the AC?
+= 1772 Do you have something to change the direction of the AC?
 tl: May/0 ; bagay ba kayo/1 ; na pang/2 ; baling/3 ; ng hangin/5 ; ng aircon?/4
-= 1770 Like a cover.
+= 1773 Like a cover.
 tl: Parang/0,3 ; isang/1 ; takip./2
-= 1771 But not a normal cover.
+= 1774 But not a normal cover.
 tl: Pero/0 ; hindi/1 ; ordinaryong/2 ; takip./3

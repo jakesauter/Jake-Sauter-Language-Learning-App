@@ -1,12 +1,12 @@
-= 1600 Okay, sure.
+= 1603 Okay, sure.
 tl: Sige po./0
-= 1601 Got it.
+= 1604 Got it.
 tl: Noted po./0
-= 1602 That's right.
+= 1605 That's right.
 tl: Tama po./0
-= 1603 Understood.
+= 1606 Understood.
 tl: Naiintindihan ko po./0
-= 1604 Right away.
+= 1607 Right away.
 tl: Agad-agad po./0
-= 1605 No problem!
+= 1608 No problem!
 tl: Walang/0 ; problema!/1

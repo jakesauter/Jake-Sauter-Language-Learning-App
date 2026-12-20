@@ -1,18 +1,18 @@
-= 1643 Do you speak Arabic?
+= 1646 Do you speak Arabic?
 vi: Bạn có biết nói/0,1,2 ; tiếng Ả Rập không?/3
 ja: アラビア語{arabiago}/3 ; 話せますか？{hanasemasu ka}/0,1,2
-= 1644 Yes, I know Arabic.
+= 1647 Yes, I know Arabic.
 vi: Vâng,/0 ; tôi biết/1,2 ; tiếng Ả Rập./3
 ja: はい、{hai}/0 ; アラビア語を{arabiago o}/3 ; 知っています。{shitte imasu}/1,2
-= 1645 I speak Arabic.
+= 1648 I speak Arabic.
 vi: Tôi nói/0,1 ; tiếng Ả Rập./2
 ja: アラビア語を{arabiago o}/2 ; 話します。{hanashimasu}/0,1
-= 1646 Great job, Simon!
+= 1649 Great job, Simon!
 vi: Giỏi lắm,/0 ; Simon!/1
 ja: サイモン、{saimon}/1 ; よくできました！{yoku dekimashita}/0
-= 1647 Thank you, but who are you?
+= 1650 Thank you, but who are you?
 vi: Cảm ơn,/0 ; nhưng/1 ; bạn/2 ; là ai?/3,4
 ja: ありがとう。{arigatou}/0 ; でも、{demo}/1 ; あなたは{anata wa}/2 ; 誰ですか？{dare desu ka}/3,4
-= 1648 Okay, I'll download your app then.
+= 1651 Okay, I'll download your app then.
 vi: Được rồi,/0 ; vậy/1 ; tôi sẽ tải/2,3 ; ứng dụng của bạn./4,5
 ja: じゃあ、{jaa}/0,1 ; あなたのアプリを{anata no apuri o}/4,5 ; ダウンロードします。{daunroodo shimasu}/2,3

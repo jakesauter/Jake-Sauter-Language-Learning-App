@@ -1,8 +1,8 @@
-= 1450 What does "labyrinth" mean?
+= 1453 What does "labyrinth" mean?
 tl: Ano ang ibig sabihin/1 ; ng "labyrinth"?/0
-= 1451 That makes a lot more sense.
+= 1454 That makes a lot more sense.
 tl: Mas may sense/1 ; iyan./0
-= 1452 I want to be your husband.
+= 1455 I want to be your husband.
 tl: Gusto kong/0 ; maging/1 ; asawa mo./2
-= 1453 It depends on the context.
+= 1456 It depends on the context.
 tl: Depende/0 ; sa konteksto./1

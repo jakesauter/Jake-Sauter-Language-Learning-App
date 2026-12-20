@@ -1,12 +1,12 @@
-= 1626 Hill faces hill, cliff faces cliff.
+= 1629 Hill faces hill, cliff faces cliff.
 vi: Núi đối núi,/0 ; vách đối vách./1
 ja: 山と山が向き合い、{yama to yama ga mukiai}/0 ; 崖と崖が向き合う。{gake to gake ga mukiau}/1
-= 1627 Bees gather flowers deep in the mountains.
+= 1630 Bees gather flowers deep in the mountains.
 vi: Ong hút mật hoa/0 ; trong núi sâu./1
 ja: 蜂が花の蜜を集める{hachi ga hana no mitsu o atsumeru}/0 ; 深い山の中で。{fukai yama no naka de}/1
-= 1628 Bees give their lives for the flowers.
+= 1631 Bees give their lives for the flowers.
 vi: Ong/0 ; hy sinh/1 ; vì hoa./2
 ja: 蜂は{hachi wa}/0 ; 花のために{hana no tame ni}/2 ; 命をかける。{inochi o kakeru}/1
-= 1629 Liang Shanbo lived for Zhu Yingtai.
+= 1632 Liang Shanbo lived for Zhu Yingtai.
 vi: Lương Sơn Bá/0 ; sống vì/1 ; Chúc Anh Đài./2
 ja: 梁山伯は{ryou sanpaku wa}/0 ; 祝英台のために{shuku eidai no tame ni}/2 ; 生きた。{ikita}/1

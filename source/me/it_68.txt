@@ -1,12 +1,12 @@
-= 1497 Yesterday I chatted with my Chinese friends.
+= 1500 Yesterday I chatted with my Chinese friends.
 it: Ieri/0 ; ho chiacchierato/1,2 ; con i miei amici cinesi./3
-= 1498 It's 11 PM now.
+= 1501 It's 11 PM now.
 it: Adesso/2 ; sono/0 ; le undici di sera./1
-= 1499 Why aren't you asleep yet?
+= 1502 Why aren't you asleep yet?
 it: Perché/0 ; non dormi/1 ; ancora?/2
-= 1500 Tomorrow is Monday.
+= 1503 Tomorrow is Monday.
 it: Domani/0 ; è/1 ; lunedì./2
-= 1501 I don't like Mondays.
+= 1504 I don't like Mondays.
 it: Non mi piace/0,1 ; il lunedì./2
-= 1502 So I don't want to sleep.
+= 1505 So I don't want to sleep.
 it: Quindi/0 ; non voglio/1,2 ; dormire./3

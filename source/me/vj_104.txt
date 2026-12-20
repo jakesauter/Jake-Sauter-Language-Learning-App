@@ -1,19 +1,19 @@
 
-= 1692 Take him far away.
+= 1695 Take him far away.
 vi: Mang/0 ; anh ta/1 ; đi thật xa./2
 ja: 彼を{kare o}/1 ; 遠くへ{tōku e}/2 ; 連れてって。{tsuretette}/0
-= 1693 He is bad luck.
+= 1696 He is bad luck.
 vi: Anh ta/0 ; là/1 ; xui xẻo./2
 ja: 彼は{kare wa}/0 ; 疫病神。{yakubyōgami}/1,2
-= 1694 And I don't want him.
+= 1697 And I don't want him.
 vi: Và/0 ; tôi/1 ; không cần/2 ; anh ta./3
 ja: それに{sore ni}/0 ; 私は{watashi wa}/1 ; 彼なんて{kare nante}/3 ; いらない。{iranai}/2
-= 1695 My biggest revenge will be that you stay with him,
+= 1698 My biggest revenge will be that you stay with him,
 vi: Sự trả thù/2 ; lớn nhất/1 ; của tôi/0 ; sẽ là/3 ; cô/4 ; ở bên/6 ; anh ta,/5
 ja: 私の{watashi no}/0 ; 最大の{saidai no}/1 ; 復讐は{fukushū wa}/2 ; あなたが{anata ga}/4 ; 彼と{kare to}/5 ; 一緒にいること。{issho ni iru koto}/3,6
-= 1696 that as the years go by, you find out he lied to you.
+= 1699 that as the years go by, you find out he lied to you.
 vi: rằng qua/0 ; năm tháng,/1 ; cô/2 ; phát hiện/3 ; anh ta/4 ; lừa dối cô./5
 ja: 何年も{nan nen mo}/1 ; たって、{tatte}/0 ; あなたが{anata ga}/2 ; 彼の{kare no}/4 ; 嘘に{uso ni}/5 ; 気づくこと。{kizuku koto}/3
-= 1697 It's really hard to sing.
+= 1700 It's really hard to sing.
 vi: Rất/0 ; khó/1 ; hát./2
 ja: 歌うのが{utau no ga}/2 ; すごく{sugoku}/0 ; 難しい。{muzukashii}/1

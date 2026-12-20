@@ -1,12 +1,12 @@
-= 1503 Can I take a boat out for lunch?
+= 1506 Can I take a boat out for lunch?
 tl: Puwede ba akong/0 ; sumakay ng bangka/1 ; para mananghalian?/2
-= 1504 I'm going alone.
+= 1507 I'm going alone.
 tl: Mag-isa/2 ; lang akong pupunta./0,1
-= 1505 Why is it difficult?
+= 1508 Why is it difficult?
 tl: Bakit/0 ; mahirap?/1
-= 1506 That's a bit expensive.
+= 1509 That's a bit expensive.
 tl: Medyo/1 ; mahal/2 ; iyan./0
-= 1507 I'm at the entrance.
+= 1510 I'm at the entrance.
 tl: Nasa/0,1 ; pasukan ako./0,2
-= 1508 I'll give you a discount.
+= 1511 I'll give you a discount.
 tl: Bibigyan/0 ; kita/1 ; ng diskuwento./2

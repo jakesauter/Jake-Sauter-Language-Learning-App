@@ -1,4 +1,4 @@
-= 1729 I bought a box of pears.
+= 1732 I bought a box of pears.
 pt: Comprei/0,1 ; uma caixa/2 ; de peras./3
 fa: یه جعبه گلابی خریدم.{ye jaʿbe golābi kharidam.}/0,1,2,3
 fw: یه جعبه گلابی خریدم. || ye jaʿbe golābi kharidam.
@@ -7,7 +7,7 @@ eg: اشتريت كرتونة كمترى. || ishtarēt kartōnit kumittra.
 ms: اشتريت صندوق إجاص. || ishtarēt ṣandūʾ injāṣ.
 he: קניתי ארגז אגסים.{kaniti argaz agasim.}/0,1,2,3
 tr: Bir kasa/2 ; armut/3 ; aldım./0,1
-= 1730 Did you open it and check?
+= 1733 Did you open it and check?
 pt: Você abriu/0,1,2 ; para ver?/3
 fa: بازش کردی نگاه کنی؟{bāzesh kardi negāh koni?}/0,1,2,3
 fw: بازش کردی نگاه کنی؟ || bāzesh kardi negāh koni?
@@ -16,7 +16,7 @@ eg: فتحتها وبصّيت عليها؟ || fataḥtaha w baṣṣēt ʿalēha
 ms: فتحتها وشفتها؟ || fataḥtha w shefta?
 he: פתחת ובדקת?{patachta u-vadakta?}/0,1,2,3
 tr: Açıp/1,2 ; kontrol ettin mi?/0,3
-= 1731 Did you check inside the box?
+= 1734 Did you check inside the box?
 pt: Você já olhou/0,1,4 ; dentro da/3 ; caixa?/2
 fa: توی جعبه رو نگاه کردی؟{tuye jaʿbe ro negāh kardi?}/0,1,2,3,4
 fw: توی جعبه رو نگاه کردی؟ || tuye jaʿbe ro negāh kardi?
@@ -25,7 +25,7 @@ eg: بصّيت جوّه الكرتونة؟ || baṣṣēt gowwa il-kartōna?
 ms: شفت جوّا الصندوق؟ || shift juwwa ṣ-ṣandūʾ?
 he: הסתכלת בתוך הארגז?{histakalta be-toch ha-argaz?}/0,1,2,3,4
 tr: Kutunun/2 ; içine/3 ; baktın mı?/0,1,4
-= 1732 Are the pears all OK?
+= 1735 Are the pears all OK?
 pt: As peras/0 ; estão/1 ; todas/2 ; boas?/3
 fa: گلابی‌ها همه سالمن؟{golābihā hame sālеman?}/0,1,2,3
 fw: گلابی‌ها همه سالمن؟ || golābihā hame sāleman?
@@ -34,7 +34,7 @@ eg: الكمترى كلّها كويسة؟ || il-kumittra kullaha kwayyisa?
 ms: الإجاص كلّو منيح؟ || il-injāṣ kullo mnīḥ?
 he: האגסים כולם בסדר?{ha-agasim kulam be-seder?}/0,1,2,3
 tr: Armutların/0 ; hepsi/2 ; iyi mi?/1,3
-= 1733 Are any of them bad?
+= 1736 Are any of them bad?
 pt: Tem alguma/0 ; estragada?/1
 fa: خرابی داره؟{kharābi dāre?}/0,1
 fw: خرابی داره؟ || kharābi dāre?
@@ -43,7 +43,7 @@ eg: فيه حاجة بايظة؟ || fīh ḥāga bāyẓa?
 ms: في شي خربان؟ || fī shi kharbān?
 he: יש מקולקלים?{yesh mekulkalim?}/0,1
 tr: Çürük/1 ; var mı?/0
-= 1734 Do you want to check them first?
+= 1737 Do you want to check them first?
 pt: Quer/0,1 ; ver/2 ; primeiro?/3
 fa: می‌خوای اول نگاه کنی؟{mikhāy avval negāh koni?}/0,1,2,3
 fw: می‌خوای اول نگاه کنی؟ || mikhāy avval negāh koni?
@@ -52,7 +52,7 @@ eg: عايز تبص عليها الأول؟ || ʿāyiz tebuṣṣ ʿalēha il-aw
 ms: بدك تشوفها أول؟ || baddak tshūfa awwal?
 he: אתה רוצה לבדוק קודם?{ata rotse livdok kodem?}/0,1,2,3
 tr: Önce/3 ; bakmak/2 ; ister misin?/0,1
-= 1735 Yes, I checked.
+= 1738 Yes, I checked.
 pt: Sim,/0 ; já/2 ; olhei./1,2
 fa: آره، نگاه کردم.{āre, negāh kardam.}/0,1,2
 fw: آره، نگاه کردم. || āre, negāh kardam.
@@ -61,7 +61,7 @@ eg: أيوه، بصّيت. || aywa, baṣṣēt.
 ms: إي، شفتها. || ē, shefta.
 he: כן, בדקתי.{ken, badakti.}/0,1,2
 tr: Evet,/0 ; baktım./1,2
-= 1736 No, I haven't checked yet.
+= 1739 No, I haven't checked yet.
 pt: Não,/0 ; ainda não/2 ; olhei./1,3
 fa: نه، هنوز نگاه نکردم.{na, hanuz negāh nakardam.}/0,1,2,3
 fw: نه، هنوز نگاه نکردم. || na, hanuz negāh nakardam.
@@ -70,7 +70,7 @@ eg: لأ، لسّه مبصّيتش. || laʾ, lissa mabaṣṣetsh.
 ms: لأ، بعد ما شفتها. || laʾ, baʿd ma shefta.
 he: לא, עוד לא בדקתי.{lo, od lo badakti.}/0,1,2,3
 tr: Hayır,/0 ; henüz/2 ; bakmadım./1,3
-= 1737 Let me check now.
+= 1740 Let me check now.
 pt: Deixa eu/0 ; ver/2 ; agora./1
 fa: بذار الان نگاه کنم.{bezār alān negāh konam.}/0,1,2
 fw: بذار الان نگاه کنم. || bezār alān negāh konam.
@@ -79,7 +79,7 @@ eg: استنّى أبصّ دلوقتي. || istanna abuṣṣ dilwaʾti.
 ms: خليني شوف هلّق. || khallīni shūf halla.
 he: רגע, אני אבדוק עכשיו.{rega, ani evdok achshav.}/0,1,2
 tr: Şimdi/1 ; bir bakayım./0,2
-= 1738 They're all fine.
+= 1741 They're all fine.
 pt: Estão/1 ; todas/0 ; boas./2
 fa: همه سالمن.{hame sāleman.}/0,1,2
 fw: همه سالمن. || hame sāleman.
@@ -88,7 +88,7 @@ eg: كلّها كويسة. || kullaha kwayyisa.
 ms: كلّها منيحة. || kullha mnīḥa.
 he: כולם בסדר.{kulam be-seder.}/0,1,2
 tr: Hepsi/0,1 ; iyi./2
-= 1739 One is bad. Can I swap it?
+= 1742 One is bad. Can I swap it?
 pt: Uma/0 ; está estragada./1 ; Posso/2 ; trocar?/3
 fa: یکیش خرابه. می‌تونم عوضش کنم؟{yekish kharābe. mitunam avazesh konam?}/0,1,2,3
 fw: یکیش خرابه. می‌تونم عوضش کنم؟ || yekish kharābe. mitunam avazesh konam?
@@ -97,7 +97,7 @@ eg: واحدة بايظة. ممكن أغيّرها؟ || waḥda bāyẓa. mumkin
 ms: وحدة خربانة. فيني غيّرها؟ || waḥde kharbāne. fīni ghayyira?
 he: אחד מקולקל. אפשר להחליף?{echad mekulkal. efshar lehachlif?}/0,1,2,3
 tr: Biri/0 ; çürük./1 ; Değiştirebilir/3 ; miyim?/2
-= 1740 Do you need a bag?
+= 1743 Do you need a bag?
 pt: Precisa/0 ; de sacola?/1
 fa: کیسه می‌خوای؟{kise mikhāy?}/0,1
 fw: کیسه می‌خوای؟ || kise mikhāy?
@@ -106,7 +106,7 @@ eg: عايز كيس؟ || ʿāyiz kīs?
 ms: بدك كيس؟ || baddak kīs?
 he: צריך שקית?{tsarich sakit?}/0,1
 tr: Poşet/1 ; ister misiniz?/0
-= 1741 No bag, thanks.
+= 1744 No bag, thanks.
 pt: Não precisa/0 ; de sacola,/1 ; obrigado./2
 fa: کیسه نمی‌خوام، مرسی.{kise nemikhām, mersi.}/0,1,2
 fw: کیسه نمی‌خوام، مرسی. || kise nemikhām, mersi.
@@ -115,7 +115,7 @@ eg: مش عايز كيس، شكرًا. || mish ʿāyiz kīs, shukran.
 ms: ما بدي كيس، شكرًا. || ma baddi kīs, shukran.
 he: בלי שקית, תודה.{bli sakit, toda.}/0,1,2
 tr: Poşet/1 ; istemiyorum,/0 ; teşekkürler./2
-= 1742 Cash or card?
+= 1745 Cash or card?
 pt: Dinheiro/0 ; ou/1 ; cartão?/2
 fa: نقد یا کارت؟{naqd yā kārt?}/0,1,2
 fw: نقد یا کارت؟ || naqd yā kārt?
@@ -124,7 +124,7 @@ eg: كاش ولا فيزا؟ || kāsh walla vīza?
 ms: كاش ولّا بطاقة؟ || kāsh walla biṭāʾa?
 he: מזומן או אשראי?{mezuman o ashrai?}/0,1,2
 tr: Nakit/0 ; mi kart/1,2 ; mı?/1
-= 1743 Card, please.
+= 1746 Card, please.
 pt: Cartão,/0 ; por favor./1
 fa: کارت، لطفاً.{kārt, lotfan.}/0,1
 fw: با کارت، مرسی. || bā kārt, mersi.
@@ -133,7 +133,7 @@ eg: فيزا لو سمحت. || vīza law samaḥt.
 ms: بطاقة لو سمحت. || biṭāʾa law samaḥt.
 he: אשראי, בבקשה.{ashrai, bevakasha.}/0,1
 tr: Kartla,/0 ; lütfen./1
-= 1744 Do you have a membership card?
+= 1747 Do you have a membership card?
 pt: Você tem/0,1 ; cartão de fidelidade?/2
 fa: کارت عضویت داری؟{kārt-e ozviyat dāri?}/0,1,2
 fw: کارت عضویت داری؟ || kārt-e ozviyat dāri?
@@ -142,7 +142,7 @@ eg: معاك كارت عضوية؟ || maʿāk kart ʿuḍwiyya?
 ms: معك بطاقة عضوية؟ || maʿak biṭāʾit ʿuḍwiyye?
 he: יש לך כרטיס מועדון?{yesh lecha kartis moadon?}/0,1,2
 tr: Üyelik kartınız/2 ; var mı?/0,1
-= 1745 Do you want the receipt?
+= 1748 Do you want the receipt?
 pt: Quer/0 ; o recibo?/1
 fa: رسید می‌خوای؟{resid mikhāy?}/0,1
 fw: رسید می‌خوای؟ || resid mikhāy?
@@ -151,7 +151,7 @@ eg: عايز الوصل؟ || ʿāyiz il-waṣl?
 ms: بدك الوصل؟ || baddak il-waṣl?
 he: אתה רוצה קבלה?{ata rotse kabala?}/0,1
 tr: Fiş/1 ; ister misiniz?/0
-= 1746 Sorry, I didn't understand. Could you say it slower?
+= 1749 Sorry, I didn't understand. Could you say it slower?
 pt: Desculpa,/0 ; não/2 ; entendi./1,2 ; Pode/3 ; falar mais devagar?/4
 fa: ببخشید، نفهمیدم. می‌شه آروم‌تر بگید؟{bebakhshid, nafahmidam. mishe ārumtar begid?}/0,1,2,3,4
 fw: ببخشید، نفهمیدم. می‌شه آروم‌تر بگید؟ || bebakhshid, nafahmidam. mishe ārumtar begid?

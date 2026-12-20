@@ -1,4 +1,4 @@
-= 1649 Years cross countless rivers and mountains.
+= 1652 Years cross countless rivers and mountains.
 pt: Os anos/0 ; atravessam/1 ; mil rios/2 ; e montanhas./3
 fa: سال‌ها از هزاران رود و کوه می‌گذرن.{sālhā az hezārān rud o kuh migozaran.}/0,1,2,3
 fw: سال‌ها از هزاران رود و کوه می‌گذرن. || sālhā az hezārān rud o kuh migozaran.
@@ -7,7 +7,7 @@ eg: السنين بتعدّي آلاف الأنهار والجبال. || is-sin�
 ms: السنين بتقطع آلاف الأنهر والجبال. || is-snīn btiʾṭaʿ ālāf il-anhor wil-jbāl.
 he: השנים חוצות אלפי נהרות והרים.{hashanim khotsot alfey neharot veharim.}/0,1,2,3
 tr: Yıllar/0 ; binlerce nehri/2 ; ve dağı/3 ; aşıyor./1
-= 1650 Our culture flows quietly, without end.
+= 1653 Our culture flows quietly, without end.
 pt: Nossa cultura/0 ; flui/2 ; em silêncio,/1 ; sem fim./3
 fa: فرهنگ ما آروم و بی‌پایان جریان داره.{farhang-e mā ārum o bipāyān jariān dāre.}/0,1,2,3
 fw: فرهنگ ما آروم و بی‌پایان جریان داره. || farhang-e mā ārum o bipāyān jariān dāre.
@@ -16,7 +16,7 @@ eg: ثقافتنا بتجري بهدوء من غير ما تقف. || saʾafitna 
 ms: ثقافتنا عم تمشي بهدوء وما بتوقف. || ṯaʾāfetna ʿam timši b-hudūʾ w-ma btūʾaf.
 he: התרבות שלנו זורמת בשקט, בלי סוף.{hatarbut shelanu zoremet basheket, bli sof.}/0,1,2,3
 tr: Kültürümüz/0 ; sessizce/1 ; durmadan/3 ; akıyor./2
-= 1651 Five thousand years are hidden in everyday life.
+= 1654 Five thousand years are hidden in everyday life.
 pt: Cinco mil anos/0 ; se escondem/1 ; no/2,4 ; dia a dia./3
 fa: پنج هزار سال توی زندگی روزمره پنهونه.{panj hezār sāl tu-ye zendegi-ye ruzmarre penhune.}/0,1,2,3,4
 fw: پنج هزار سال توی زندگی روزمره پنهونه. || panj hezār sāl tu-ye zendegi-ye ruzmarre penhune.
@@ -25,7 +25,7 @@ eg: خمس تلاف سنة مستخبيين في الحياة اليومية. ||
 ms: خمس تلاف سنة مخبايين بالحياة اليومية. || ḫams tlāf sine mḫabbāyīn bil-ḥayāt il-yawmiyye.
 he: חמשת אלפים שנה מסתתרות בחיי היומיום.{khameshet alafim shana mistatrot bekhayey hayomyom.}/0,1,2,3,4
 tr: Beş bin yıl/0 ; gündelik hayatın/3 ; içinde/2,4 ; saklı./1
-= 1652 A tender thread has never broken.
+= 1655 A tender thread has never broken.
 pt: Um fio/0 ; de ternura/1 ; nunca/2 ; se rompeu./3
 fa: یه رشته‌ی مهربونی هیچ‌وقت پاره نشده.{ye reshte-ye mehrabuni hichvaqt pāre nashode.}/0,1,2,3
 fw: یه رشته‌ی مهربونی هیچ‌وقت پاره نشده. || ye reshte-ye mehrabuni hichvaqt pāre nashode.

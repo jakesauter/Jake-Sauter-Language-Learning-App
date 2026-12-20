@@ -1,4 +1,4 @@
-= 1205 Money, come to me!
+= 1208 Money, come to me!
 pt: Dinheiro/0 ; vem pra mim!/1
 fa: پول، بیا پیش من!{pul, biyā pish-e man!}/0,1
 fw: پول، بیا پیش من! || pul, biyā pish-e man!
@@ -7,7 +7,7 @@ eg: يا فلوس، تعالي! || ya filūs, ta'āli!
 ms: أيها المال، تعال إليّ! || ayyuhā al-māl, ta'āla ilayya!
 he: כסף, בוא אליי!{kesef, bo elay!}/0,1
 tr: Para/0 ; gel bana!/1
-= 1206 Bow three times.
+= 1209 Bow three times.
 pt: Faça/0 ; três reverências/1
 fa: سه بار تعظیم کن.{se bār ta'zim kon.}/0,1
 fw: سه بار تعظیم کن. || se bār ta'zim kon.
@@ -16,7 +16,7 @@ eg: انحني تلات مرات. || inḥani talat marrāt.
 ms: انحنِ ثلاث مرات. || inḥani thalātha marrāt.
 he: תשתחווה שלוש פעמים.{tishtachave shalosh pe'amim.}/0,1
 tr: Üç kez/1 ; eğil/0
-= 1207 A few hundred more in my wallet.
+= 1210 A few hundred more in my wallet.
 pt: Algumas centenas/1 ; a mais/2 ; na carteira/0
 fa: چند صد تا بیشتر توی کیف پولم.{chand sad tā bishtar tu-ye kif-e pulam.}/0,1,2
 fw: چند صد تا بیشتر توی کیف پولم. || chand sad tā bishtar tu-ye kif-e pulam.
@@ -25,7 +25,7 @@ eg: كام مية زيادة في محفظتي. || kām miyya ziyāda fi maḥfa
 ms: بضع مئات إضافية في محفظتي. || biḍ' mi'āt iḍāfiyya fī miḥfaẓatī.
 he: עוד כמה מאות בארנק.{od kama me'ot ba'arnak.}/0,1,2
 tr: Cüzdanımda/0 ; birkaç yüz/1 ; fazla/2
-= 1208 Good luck from every direction!
+= 1211 Good luck from every direction!
 pt: Boa sorte/0 ; de todos os lados!/1,2
 fa: خوش‌شانسی از همه طرف!{khosh-shānsi az hame taraf!}/0,1,2
 fw: خوش‌شانسی از همه طرف! || khosh-shānsi az hame taraf!

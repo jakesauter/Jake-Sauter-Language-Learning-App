@@ -1,4 +1,4 @@
-= 1321 Look, this is my husband, Robert.
+= 1324 Look, this is my husband, Robert.
 pt: Olha/0 ; esse é/1 ; meu marido, Robert/2
 fa: ببین، این شوهرمه، رابرت.{bebin, in shoharame, rābert.}/0,1,2
 fw: ببین، این شوهرمه، رابرت. || bebin, in shoharame, rābert.
@@ -7,7 +7,7 @@ eg: بصي، ده جوزي، روبرت. || boṣṣi, da gōzi, robert.
 ms: انظري، هذا زوجي، روبرت. || unẓurī, hādhā zawjī, rūbirt.
 he: תראי, זה בעלי, רוברט.{tir'i, ze ba'ali, robert.}/0,1,2
 tr: Bak/0 ; bu/1 ; kocam Robert/2
-= 1322 You say "God bless you."
+= 1325 You say "God bless you."
 pt: Você diz/0 ; "Deus te abençoe"/1
 fa: تو بگو «خدا حفظت کنه».{to begu "khodā hefzet kone".}/0,1
 fw: تو بگو «خدا حفظت کنه». || to begu "khodā hefzet kone".
@@ -16,7 +16,7 @@ eg: إنت تقول «ربنا يباركِك». || enta t'ūl "rabbena ybārkik
 ms: قُل: «باركَكِ الله». || qul: "bārakaki llāh".
 he: אתה אומר "אלוהים יברך אותך".{ata omer "elohim yevarech otach".}/0,1
 tr: Sen/0 ; "Allah seni korusun"/1 ; de/0
-= 1323 God bless you.
+= 1326 God bless you.
 pt: Deus/0 ; te abençoe/1
 fa: خدا حفظت کنه.{khodā hefzet kone.}/0,1
 fw: خدا حفظت کنه. || khodā hefzet kone.
@@ -25,7 +25,7 @@ eg: ربنا يباركِك. || rabbena ybārkik.
 ms: باركَكِ الله. || bārakaki llāh.
 he: אלוהים יברך אותך.{elohim yevarech otach.}/0,1
 tr: Allah/0 ; seni korusun/1
-= 1324 She's asking you for a blessing.
+= 1327 She's asking you for a blessing.
 pt: Ela está te pedindo/0 ; a bênção/1
 fa: داره ازت دعای خیر می‌خواد.{dāre azet do'ā-ye kheyr mikhād.}/0,1
 fw: داره ازت دعای خیر می‌خواد. || dāre azet do'ā-ye kheyr mikhād.
@@ -34,7 +34,7 @@ eg: بتطلب منك البركة. || bteṭlob minnak il-baraka.
 ms: إنها تطلب منك البركة. || innahā taṭlubu minka l-baraka.
 he: היא מבקשת ממך ברכה.{hi mevakeshet mimcha bracha.}/0,1
 tr: Senden/0 ; hayır duası istiyor/1
-= 1325 Oh, okay!
+= 1328 Oh, okay!
 pt: Ah/0 ; tá bom!/1
 fa: آهان، باشه!{āhān, bāshe!}/0,1
 fw: آهان، باشه! || āhān, bāshe!

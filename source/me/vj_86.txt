@@ -1,12 +1,12 @@
-= 1592 Sorry, my Chinese is not good.
+= 1595 Sorry, my Chinese is not good.
 vi: Xin lỗi,/0 ; tiếng Trung của tôi/1 ; không giỏi./2
 ja: ごめんなさい、{gomen nasai}/0 ; 私の中国語は{watashi no chuugokugo wa}/1 ; 上手じゃないです。{jouzu ja nai desu}/2
-= 1593 Sorry, sorry!
+= 1596 Sorry, sorry!
 vi: Xin lỗi, xin lỗi!/0
 ja: ごめん、ごめん！{gomen, gomen}/0
-= 1594 I don't know what you're saying.
+= 1597 I don't know what you're saying.
 vi: Tôi không biết/0 ; bạn đang nói gì./1
 ja: 何を言っているか{nani o itte iru ka}/1 ; 分かりません。{wakarimasen}/0
-= 1595 I just want to be your friend.
+= 1598 I just want to be your friend.
 vi: Tôi chỉ muốn/0 ; làm bạn với bạn./1,2
 ja: ただ{tada}/0 ; あなたと{anata to}/1 ; 友達になりたいだけ。{tomodachi ni naritai dake}/2
