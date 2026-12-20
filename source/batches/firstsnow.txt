@@ -1,0 +1,32 @@
+@ First Snow | It's starting to snow.
+g: start / fall snow / (now).
+y: 開始/hoi1 ci2/0 ; 落雪/lok6 syut3/1 ; 喇。/laa3/2
+m: 开始/kāishǐ/0 ; 下雪/xià xuě/1 ; 了。/le/2
+t: 开始/hɔi33 tsi55/0 ; 落雪/lɔk32 ɬut55/1 ; 了。/liau55/2?
+s: Está empezando/0,2 ; a nevar./1
+f: Il commence/0,2 ; à neiger./1
+d: Es fängt an/0,2 ; zu schneien./1
+n: From a reel where a foreigner in Beijing sings "A Spray of Plum Blossoms" (雪花飘飘, already a topic) in the first snow. Snow "falls down": Mandarin 下雪 "down snow", Cantonese and Taishanese 落雪 "drop snow". 了 at the end means "it's happening now".
+nt: 开始, 落 lɔk32 and 雪 ɬut55 are in Stephen Li's dictionary; the final 了 is a guess.
+
+@ First Snow | This scenery is wrapped in silver and white.
+g: this / scenery / really is / silver-dressed, white-wrapped.
+y: 呢個/ni1 go3/0 ; 風景/fung1 ging2/1 ; 真係/zan1 hai6/2 ; 銀裝素裹。/ngan4 zong1 sou3 gwo2/3
+m: 这个/zhège/0 ; 风景/fēngjǐng/1 ; 真是/zhēn shì/2 ; 银装素裹。/yín zhuāng sù guǒ/3
+t: 这个/dzia33 gɔi33/0? ; 风景/fəŋ33 gein55/1 ; 真系/dzin33 hai32/2 ; 银装素裹。/ŋan22 dzɔŋ33 ɬu33 kɔ55/3?
+s: Este paisaje/0,1 ; está realmente/2 ; vestido de plata y blanco./3
+f: Ce paysage/0,1 ; est vraiment/2 ; vêtu d'argent et de blanc./3
+d: Diese Landschaft/0,1 ; ist wirklich/2 ; in Silber und Weiß gehüllt./3
+n: 银装素裹 is a four-character idiom for a snowy landscape: "dressed in silver, wrapped in plain white". It comes from Mao Zedong's poem "Snow" (沁园春·雪), so every Chinese speaker knows it.
+nt: 风景, 真 and 系 are in Stephen Li's dictionary; 这个 is formal there, and the idiom's Taishanese reading is a guess.
+
+@ First Snow | I don't know what flower this is.
+g: don't know / is / what / flower.
+y: 唔知/m4 zi1/0 ; 係/hai6/1 ; 乜嘢/mat1 je5/2 ; 花。/faa1/3
+m: 不知道/bù zhīdào/0 ; 是/shì/1 ; 什么/shénme/2 ; 花。/huā/3
+t: 唔知/mi33/0 ; 系/hai32/1 ; 乜/mɔt55/2 ; 花。/fa335/3
+s: No sé/0 ; qué/2 ; flor/3 ; es./1
+f: Je ne sais pas/0 ; quelle/2 ; fleur/3 ; c'est./1
+d: Ich weiß nicht,/0 ; was für eine/2 ; Blume/3 ; das ist./1
+n: He finds flowers still blooming under the snow. Taishanese squeezes 唔知 "don't know" into one syllable: mi33.
+nt: 唔知 mi33, 系, 乜 mɔt55 and 花 fa335 are in Stephen Li's dictionary.

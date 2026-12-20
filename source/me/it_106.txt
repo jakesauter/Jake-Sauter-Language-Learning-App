@@ -1,0 +1,6 @@
+= 1717 It's starting to snow.
+it: Sta cominciando/0,2 ; a nevicare./1
+= 1718 This scenery is wrapped in silver and white.
+it: Questo paesaggio/0,1 ; è davvero/2 ; vestito d'argento e di bianco./3
+= 1719 I don't know what flower this is.
+it: Non so/0 ; che/2 ; fiore/3 ; sia./1

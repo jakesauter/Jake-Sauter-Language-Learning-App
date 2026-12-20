@@ -1,0 +1,27 @@
+= 1717 It's starting to snow.
+pt: Está começando/0,2 ; a nevar./1
+fa: داره برف میاد.{dāre barf miyād.}/0,1,2
+fw: داره برف میاد. || dāre barf miyād.
+la: بدأ الثلج يتساقط.{badaʾa ath-thalj yatasāqaṭ.}/0,1,2
+eg: الدنيا بدأت تتلج. || id-dunya badaʾit tetallig.
+ms: بلّشت تتلج. || ballashet tetlej.
+he: מתחיל לרדת שלג.{matchil laredet sheleg.}/0,1,2
+tr: Kar/1 ; yağmaya başladı./0,2
+= 1718 This scenery is wrapped in silver and white.
+pt: Esta paisagem/0,1 ; está mesmo/2 ; vestida de prata e branco./3
+fa: این منظره واقعاً سفیدپوش و نقره‌ای شده.{in manzare vāqeʿan sefidpush o noqrei shode.}/0,1,2,3
+fw: این منظره واقعاً سفیدپوش و نقره‌ای شده. || in manzare vāqeʿan sefidpush o noqrei shode.
+la: هذا المنظر مكسوّ حقًا بالفضة والبياض.{hādhā al-manẓar maksuww ḥaqqan bil-fiḍḍa wal-bayāḍ.}/0,1,2,3
+eg: المنظر ده لابس أبيض وفضي بجد. || il-manẓar da lābis abyaḍ wi faḍḍi bi-gadd.
+ms: هالمنظر عن جد لابس أبيض وفضي. || hal-manẓar ʿan jadd lābes abyaḍ w faḍḍi.
+he: הנוף הזה באמת עטוף בכסף ולבן.{ha-nof ha-ze be'emet atuf be-kesef ve-lavan.}/0,1,2,3
+tr: Bu manzara/0,1 ; gerçekten/2 ; gümüş ve beyaza bürünmüş./3
+= 1719 I don't know what flower this is.
+pt: Não sei/0 ; que/2 ; flor/3 ; é esta./1
+fa: نمی‌دونم این چه گلیه.{nemidunam in che golie.}/0,1,2,3
+fw: نمی‌دونم این چه گلیه. || nemidunam in che golie.
+la: لا أعرف ما هذه الزهرة.{lā aʿrif mā hādhihi az-zahra.}/0,1,2,3
+eg: مش عارف دي وردة إيه. || mish ʿārif di warda ʾēh.
+ms: ما بعرف شو هالوردة. || ma baʿref shu hal-warde.
+he: אני לא יודע איזה פרח זה.{ani lo yode'a eize perach ze.}/0,1,2,3
+tr: Bunun/1 ; ne/2 ; çiçeği olduğunu/3 ; bilmiyorum./0
