@@ -1,0 +1,81 @@
+= 1702 Excuse me, I'm learning Chinese.
+pt: Com licença,/0 ; estou aprendendo/1,2 ; chinês./3
+fa: ببخشید، دارم چینی یاد می‌گیرم.{bebakhshid, dāram chini yād migiram.}/0,1,2,3
+fw: ببخشید، دارم چینی یاد می‌گیرم. || bebakhshid, dāram chini yād migiram.
+la: عذرًا، أنا أتعلّم الصينية.{ʿudhran, anā ataʿallam aṣ-ṣīniyya.}/0,1,2,3
+eg: لو سمحت، أنا بتعلّم صيني. || law samaḥt, ana batʿallim ṣīni.
+ms: عفوًا، عم بتعلّم صيني. || ʿafwan, ʿam bitʿallam ṣīni.
+he: סליחה, אני לומד סינית.{slicha, ani lomed sinit.}/0,1,2,3
+tr: Affedersiniz,/0 ; Çince/3 ; öğreniyorum./1,2
+= 1703 Can I practice with you for a bit?
+pt: Posso/0 ; praticar/3 ; com você/1,2 ; um pouco?/4
+fa: می‌تونم یه کم باهات تمرین کنم؟{mitunam ye kam bāhāt tamrin konam?}/0,1,2,3,4
+fw: می‌تونم یه کم باهات تمرین کنم؟ || mitunam ye kam bāhāt tamrin konam?
+la: هل يمكنني أن أتدرّب معك قليلًا؟{hal yumkinunī an atadarraba maʿak qalīlan?}/0,1,2,3,4
+eg: ممكن أتمرّن معاك شوية؟ || mumkin atmarran maʿāk shwayya?
+ms: فيني اتمرّن معك شوي؟ || fīni itmarran maʿak shway?
+he: אפשר לתרגל איתך קצת?{efshar letargel itcha ktsat?}/0,1,2,3,4
+tr: Seninle/1,2 ; biraz/4 ; pratik yapabilir miyim?/0,3
+= 1704 I'm American.
+pt: Eu/0 ; sou/1 ; americano./2
+fa: من آمریکایی‌ام.{man āmrikāyiam.}/0,1,2
+fw: من آمریکایی‌ام. || man āmrikāyiam.
+la: أنا أمريكي.{anā amrīkī.}/0,1,2
+eg: أنا أمريكاني. || ana amrikāni.
+ms: أنا أميركي. || ana amērki.
+he: אני אמריקאי.{ani amerika'i.}/0,1,2
+tr: Amerikalıyım./0,1,2
+= 1705 I came to Taiwan to learn Chinese.
+pt: Vim/0,1 ; a Taiwan/2 ; para aprender/3 ; chinês./4
+fa: اومدم تایوان چینی یاد بگیرم.{umadam tāyvān chini yād begiram.}/0,1,2,3,4
+fw: اومدم تایوان چینی یاد بگیرم. || umadam tāyvān chini yād begiram.
+la: جئتُ إلى تايوان لأتعلّم الصينية.{jiʾtu ilā tāywān li-ataʿallam aṣ-ṣīniyya.}/0,1,2,3,4
+eg: جيت تايوان عشان أتعلّم صيني. || gīt taywān ʿashān atʿallim ṣīni.
+ms: إجيت ع تايوان لاتعلّم صيني. || ijīt ʿa tāywān la-itʿallam ṣīni.
+he: באתי לטייוואן ללמוד סינית.{bati le-taivan lilmod sinit.}/0,1,2,3,4
+tr: Çince/4 ; öğrenmek için/3 ; Tayvan'a/2 ; geldim./0,1
+= 1706 I have Chinese class Monday to Friday.
+pt: Tenho/0,4 ; aula de chinês/5 ; de segunda/1 ; a/2 ; sexta./3
+fa: از دوشنبه تا جمعه کلاس چینی دارم.{az doshanbe tā jome kelās-e chini dāram.}/0,1,2,3,4,5
+fw: از دوشنبه تا جمعه کلاس چینی دارم. || az doshanbe tā jome kelās-e chini dāram.
+la: عندي درس صيني من الاثنين إلى الجمعة.{ʿindī dars ṣīnī min al-ithnayn ilā al-jumʿa.}/0,1,2,3,4,5
+eg: عندي درس صيني من الاتنين للجمعة. || ʿandi dars ṣīni min il-itnēn lil-gumʿa.
+ms: عندي درس صيني من التنين للجمعة. || ʿandi dars ṣīni min it-tanēn lal-jemʿa.
+he: יש לי שיעור סינית מיום שני עד שישי.{yesh li shi'ur sinit mi-yom sheni ad shishi.}/0,1,2,3,4,5
+tr: Pazartesiden/1 ; cumaya/2,3 ; kadar/2 ; Çince dersim var./0,4,5
+= 1707 Class starts at 9:10 in the morning.
+pt: A aula começa/3 ; às nove/1 ; e dez/2 ; da manhã./0
+fa: کلاس ساعت نه و ده دقیقه صبح شروع می‌شه.{kelās sāʿat noh o dah daqiqe sobh shoruʿ mishe.}/0,1,2,3
+fw: کلاس ساعت نه و ده دقیقه صبح شروع می‌شه. || kelās sāʿat noh o dah daqiqe sobh shoruʿ mishe.
+la: يبدأ الدرس الساعة التاسعة وعشر دقائق صباحًا.{yabdaʾ ad-dars as-sāʿa at-tāsiʿa wa-ʿashr daqāʾiq ṣabāḥan.}/0,1,2,3
+eg: الدرس بيبدأ الساعة تسعة وعشرة الصبح. || id-dars biyibdaʾ is-sāʿa tisʿa w ʿashara iṣ-ṣubḥ.
+ms: الدرس بيبلّش الساعة تسعة وعشرة الصبح. || id-dars biballesh is-sēʿa tisʿa w ʿashra iṣ-ṣubḥ.
+he: השיעור מתחיל בתשע ועשרה בבוקר.{ha-shi'ur matchil be-tesha ve-asara ba-boker.}/0,1,2,3
+tr: Ders/3 ; sabah/0 ; dokuzu/1 ; on geçe/2 ; başlıyor./3
+= 1708 Class ends at 12 noon.
+pt: A aula termina/2 ; ao meio-dia./0,1
+fa: کلاس ساعت دوازده ظهر تموم می‌شه.{kelās sāʿat davāzdah zohr tamum mishe.}/0,1,2
+fw: کلاس ساعت دوازده ظهر تموم می‌شه. || kelās sāʿat davāzdah zohr tamum mishe.
+la: ينتهي الدرس الساعة الثانية عشرة ظهرًا.{yantahī ad-dars as-sāʿa ath-thāniya ʿashra ẓuhran.}/0,1,2
+eg: الدرس بيخلص الساعة اتناشر الضهر. || id-dars biyikhlaṣ is-sāʿa itnāshar iḍ-ḍuhr.
+ms: الدرس بيخلص الساعة طنعش الضهر. || id-dars biykhallaṣ is-sēʿa ṭnaʿsh iḍ-ḍuhr.
+he: השיעור נגמר בשתים עשרה בצהריים.{ha-shi'ur nigmar bi-shteim esre ba-tsohorayim.}/0,1,2
+tr: Ders/2 ; öğlen/0 ; on ikide/1 ; bitiyor./2
+= 1709 You speak Chinese very well.
+pt: Você fala/0,2 ; chinês/1 ; muito bem./3
+fa: خیلی خوب چینی حرف می‌زنی.{kheyli khub chini harf mizani.}/0,1,2,3
+fw: خیلی خوب چینی حرف می‌زنی. || kheyli khub chini harf mizani.
+la: أنت تتكلّم الصينية جيدًا جدًا.{anta tatakallam aṣ-ṣīniyya jayyidan jiddan.}/0,1,2,3
+eg: إنت بتتكلّم صيني كويس أوي. || inta bititkallim ṣīni kwayyis awi.
+ms: بتحكي صيني كتير منيح. || btiḥki ṣīni ktīr mnīḥ.
+he: אתה מדבר סינית טוב מאוד.{ata medaber sinit tov me'od.}/0,1,2,3
+tr: Çok iyi/3 ; Çince/1 ; konuşuyorsun./0,2
+= 1710 I was so nervous.
+pt: Eu/0 ; estava/1 ; tão nervoso./2
+fa: خیلی استرس داشتم.{kheyli esteres dāshtam.}/0,1,2
+fw: خیلی استرس داشتم. || kheyli esteres dāshtam.
+la: كنتُ متوترًا جدًا.{kuntu mutawattiran jiddan.}/0,1,2
+eg: كنت متوتر أوي. || kunt mitwattar awi.
+ms: كنت كتير متوتر. || kint ktīr mitwattar.
+he: הייתי כל כך לחוץ.{hayiti kol kach lachuts.}/0,1,2
+tr: Çok/2 ; gergindim./0,1,2

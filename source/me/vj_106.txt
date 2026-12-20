@@ -1,0 +1,27 @@
+= 1702 Excuse me, I'm learning Chinese.
+vi: Xin lỗi,/0 ; tôi/1 ; đang học/2 ; tiếng Trung./3
+ja: すみません、{sumimasen}/0 ; 中国語を{chūgokugo o}/3 ; 勉強しています。{benkyō shite imasu}/1,2
+= 1703 Can I practice with you for a bit?
+vi: Tôi có thể/0 ; luyện tập/3 ; với bạn/1,2 ; một chút không?/4
+ja: ちょっと{chotto}/4 ; 一緒に{issho ni}/1,2 ; 練習してもいいですか？{renshū shite mo ii desu ka}/0,3
+= 1704 I'm American.
+vi: Tôi/0 ; là/1 ; người Mỹ./2
+ja: 私は{watashi wa}/0 ; アメリカ人です。{amerikajin desu}/1,2
+= 1705 I came to Taiwan to learn Chinese.
+vi: Tôi/0 ; đến/1 ; Đài Loan/2 ; để học/3 ; tiếng Trung./4
+ja: 中国語を{chūgokugo o}/4 ; 勉強しに{benkyō shi ni}/3 ; 台湾に{taiwan ni}/2 ; 来ました。{kimashita}/0,1
+= 1706 I have Chinese class Monday to Friday.
+vi: Tôi/0 ; có/4 ; lớp tiếng Trung/5 ; từ thứ Hai/1 ; đến/2 ; thứ Sáu./3
+ja: 月曜日から{getsuyōbi kara}/1 ; 金曜日まで{kin'yōbi made}/2,3 ; 中国語の授業が{chūgokugo no jugyō ga}/5 ; あります。{arimasu}/0,4
+= 1707 Class starts at 9:10 in the morning.
+vi: Lớp bắt đầu/3 ; lúc chín giờ/1 ; mười phút/2 ; sáng./0
+ja: 授業は{jugyō wa}/3 ; 朝{asa}/0 ; 九時{kuji}/1 ; 十分に{juppun ni}/2 ; 始まります。{hajimarimasu}/3
+= 1708 Class ends at 12 noon.
+vi: Lớp tan/2 ; lúc mười hai giờ/1 ; trưa./0
+ja: 授業は{jugyō wa}/2 ; 昼の{hiru no}/0 ; 十二時に{jūniji ni}/1 ; 終わります。{owarimasu}/2
+= 1709 You speak Chinese very well.
+vi: Bạn/0 ; nói/2 ; tiếng Trung/1 ; giỏi quá./3
+ja: 中国語が{chūgokugo ga}/1 ; とても上手ですね。{totemo jōzu desu ne}/0,2,3
+= 1710 I was so nervous.
+vi: Tôi/0 ; vừa rồi/1 ; hồi hộp quá./2
+ja: すごく{sugoku}/2 ; 緊張した。{kinchō shita}/0,1,2

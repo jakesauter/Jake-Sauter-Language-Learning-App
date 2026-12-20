@@ -1,0 +1,98 @@
+@ Practice Chinese in Taiwan | Excuse me, I'm learning Chinese.
+g: excuse me / I / am learning / Chinese.
+y: 唔好意思，/m4 hou2 ji3 si1/0 ; 我/ngo5/1 ; 學緊/hok6 gan2/2 ; 中文。/zung1 man4/3
+m: 不好意思，/bù hǎo yìsi/0 ; 我/wǒ/1 ; 在学/zài xué/2 ; 中文。/zhōngwén/3
+t: 唔好意思，/m22 hɔu55 yi33 ɬu33/0 ; 我/ŋɔi33/1 ; 学紧/hɔk32 gin55/2? ; 唐话。/hɔŋ22 va325/3
+s: Perdón,/0 ; estoy aprendiendo/1,2 ; chino./3
+f: Excusez-moi,/0 ; j'apprends/1,2 ; le chinois./3
+d: Entschuldigung,/0 ; ich/1 ; lerne/2 ; Chinesisch./3
+n: From a reel where an American learner walks up to a shopkeeper in Taiwan and just starts talking. 不好意思 bù hǎo yìsi is the polite way to get a stranger's attention. Taishanese speakers call Chinese 唐话 "Tong speech".
+nt: 唔好意思, 我, 学 and 唐话 are in Stephen Li's dictionary; the ongoing 紧 gin55 is a guess.
+
+@ Practice Chinese in Taiwan | Can I practice with you for a bit?
+g: can / with / you / practice / a bit?
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 同/tung4/1 ; 你/nei5/2 ; 練習/lin6 zaap6/3 ; 一下？/jat1 haa5/4
+m: 可以/kěyǐ/0 ; 跟/gēn/1 ; 你/nǐ/2 ; 练习/liànxí/3 ; 一下吗？/yíxià ma/4
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 跟/gin33/1 ; 你/ni33/2 ; 练习/lein32 dip32/3 ; 一下？/yit55 ha21/4
+s: ¿Puedo/0 ; practicar/3 ; contigo/1,2 ; un poco?/4
+f: Je peux/0 ; pratiquer/3 ; avec toi/1,2 ; un peu ?/4
+d: Kann ich/0 ; kurz/4 ; mit dir/1,2 ; üben?/3
+n: Her exact question. 一下 "a bit" softens the request, so it sounds casual, not demanding.
+nt: 可以, 跟, 你, 练习 and 一下 are in Stephen Li's dictionary.
+
+@ Practice Chinese in Taiwan | I'm American.
+g: I / am / American.
+y: 我/ngo5/0 ; 係/hai6/1 ; 美國人。/mei5 gwok3 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 美国人。/Měiguó rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 美国人。/mi21 gɔk55 ŋin22/2
+s: Soy/0,1 ; estadounidense./2
+f: Je suis/0,1 ; américain./2
+d: Ich/0 ; bin/1 ; Amerikaner./2
+n: Country + 人 "person" gives the nationality. Older Taishanese also says 花旗 fa33 ki225 "flowery flag" for America.
+nt: 我, 系, 美国 and 花旗 are in Stephen Li's dictionary.
+
+@ Practice Chinese in Taiwan | I came to Taiwan to learn Chinese.
+g: I / come / Taiwan / learn / Chinese.
+y: 我/ngo5/0 ; 嚟/lai4/1 ; 台灣/toi4 waan1/2 ; 學/hok6/3 ; 中文。/zung1 man4/4
+m: 我/wǒ/0 ; 来/lái/1 ; 台湾/Táiwān/2 ; 学/xué/3 ; 中文。/zhōngwén/4
+t: 我/ŋɔi33/0 ; 来/lɔi22/1 ; 台湾/hɔi22 van33/2 ; 学/hɔk32/3 ; 唐话。/hɔŋ22 va325/4
+s: Vine/0,1 ; a Taiwán/2 ; a aprender/3 ; chino./4
+f: Je suis venu/0,1 ; à Taïwan/2 ; apprendre/3 ; le chinois./4
+d: Ich bin/0 ; nach Taiwan/2 ; gekommen,/1 ; um Chinesisch/4 ; zu lernen./3
+n: Chinese just strings the actions in order: come, Taiwan, learn Chinese. No word for "to" is needed.
+nt: 来, 台湾, 学 and 唐话 are in Stephen Li's dictionary.
+
+@ Practice Chinese in Taiwan | I have Chinese class Monday to Friday.
+g: I / Monday / to / Friday / all have / Chinese class.
+y: 我/ngo5/0 ; 星期一/sing1 kei4 jat1/1 ; 到/dou3/2 ; 星期五/sing1 kei4 ng5/3 ; 都有/dou1 jau5/4 ; 中文堂。/zung1 man4 tong4/5
+m: 我/wǒ/0 ; 星期一/xīngqī yī/1 ; 到/dào/2 ; 星期五/xīngqī wǔ/3 ; 都有/dōu yǒu/4 ; 中文课。/zhōngwén kè/5
+t: 我/ŋɔi33/0 ; 星期一/ɬein33 ki22 yit55/1 ; 到/au33/2 ; 星期五/ɬein33 ki22 m55/3 ; 都有/u33 yiu33/4? ; 唐话课。/hɔŋ22 va325 fɔ33/5
+s: Tengo/0,4 ; clase de chino/5 ; de lunes/1 ; a/2 ; viernes./3
+f: J'ai/0,4 ; cours de chinois/5 ; du lundi/1 ; au/2 ; vendredi./3
+d: Ich habe/0,4 ; von Montag/1 ; bis/2 ; Freitag/3 ; Chinesischunterricht./5
+n: Days of the week are just "week" + number: 星期一 is day 1 (Monday), 星期五 day 5 (Friday). The time phrase comes before the verb.
+nt: 星期一, 五 m55, 到 and 课 are in Stephen Li's dictionary; 都 u33 is a guess.
+
+@ Practice Chinese in Taiwan | Class starts at 9:10 in the morning.
+g: morning / nine o'clock / ten minutes / start class.
+y: 朝早/ziu1 zou2/0 ; 九點/gau2 dim2/1 ; 十分/sap6 fan1/2 ; 上堂。/soeng5 tong4/3
+m: 上午/shàngwǔ/0 ; 九点/jiǔ diǎn/1 ; 十分/shí fēn/2 ; 上课。/shàngkè/3
+t: 上昼/siaŋ32 dziu21/0 ; 九点/giu55 iam55/1 ; 十分/sip32 fun33/2? ; 上课。/siaŋ33 fɔ33/3
+s: La clase empieza/3 ; a las nueve/1 ; y diez/2 ; de la mañana./0
+f: Le cours commence/3 ; à neuf heures/1 ; dix/2 ; du matin./0
+d: Der Unterricht beginnt/3 ; um zehn nach/2 ; neun/1 ; morgens./0
+n: Time goes biggest to smallest: morning, nine o'clock, ten minutes. 上课 "go up to class" means class starts.
+nt: 上昼, 九, 点 iam55 and 上课 are in Stephen Li's dictionary; 十分 is a guess.
+
+@ Practice Chinese in Taiwan | Class ends at 12 noon.
+g: noon / twelve o'clock / end class.
+y: 中午/zung1 ng5/0 ; 十二點/sap6 ji6 dim2/1 ; 落堂。/lok6 tong4/2
+m: 中午/zhōngwǔ/0 ; 十二点/shí'èr diǎn/1 ; 下课。/xiàkè/2
+t: 中午/dzuŋ33 m55/0? ; 十二点/sip32 ŋi32 iam55/1 ; 落课。/lɔk32 fɔ33/2
+s: La clase termina/2 ; a las doce/1 ; del mediodía./0
+f: Le cours finit/2 ; à midi./0,1
+d: Der Unterricht endet/2 ; um zwölf Uhr/1 ; mittags./0
+n: 上课 "up to class" starts it, 下课 "down from class" ends it. Cantonese and Taishanese say 落 "go down" instead of 下.
+nt: 十二, 点 and 落课 are in Stephen Li's dictionary; 中午 is a guess.
+
+@ Practice Chinese in Taiwan | You speak Chinese very well.
+g: you / Chinese / speak / very well.
+y: 你/nei5/0 ; 中文/zung1 man4/1 ; 講得/gong2 dak1/2 ; 好好。/hou2 hou2/3
+m: 你/nǐ/0 ; 中文/zhōngwén/1 ; 说得/shuō de/2 ; 很好。/hěn hǎo/3
+t: 你/ni33/0 ; 唐话/hɔŋ22 va325/1 ; 讲得/gɔŋ55 ak55/2? ; 好好。/hɔu55 hɔu55/3
+s: Hablas/0,2 ; chino/1 ; muy bien./3
+f: Tu parles/0,2 ; très bien/3 ; chinois./1
+d: Du/0 ; sprichst/2 ; sehr gut/3 ; Chinesisch./1
+n: What the shopkeeper told her. 得 links the verb to how well it's done: "speak-得 very well".
+nt: 你, 讲 gɔŋ55 and 好 are in Stephen Li's dictionary; 得 ak55 is a guess.
+
+@ Practice Chinese in Taiwan | I was so nervous.
+g: I / just now / so nervous.
+y: 我/ngo5/0 ; 頭先/tau4 sin1/1 ; 好緊張。/hou2 gan2 zoeng1/2
+m: 我/wǒ/0 ; 刚才/gāngcái/1 ; 好紧张。/hǎo jǐnzhāng/2
+t: 我/ŋɔi33/0 ; 头先/hau22 ɬen33/1? ; 好紧张。/hɔu55 gin55 dziaŋ335/2
+s: Estaba/0,1 ; tan nervioso./2
+f: J'étais/0,1 ; tellement stressé./2
+d: Ich war/0,1 ; so nervös./2
+n: Her line after walking away, heart pounding. Chinese has no past tense: 刚才 "just now" puts it in the past.
+nt: 紧张 and 好 are in Stephen Li's dictionary; 头先 is a guess.

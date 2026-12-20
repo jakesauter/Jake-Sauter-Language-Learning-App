@@ -1,0 +1,18 @@
+= 1702 Excuse me, I'm learning Chinese.
+tl: Excuse me,/0 ; nag-aaral/2 ; ako/1 ; ng Chinese./3
+= 1703 Can I practice with you for a bit?
+tl: Puwede ba/0 ; akong mag-practice/3 ; kasama mo/1,2 ; sandali?/4
+= 1704 I'm American.
+tl: Amerikano/2 ; ako./0,1
+= 1705 I came to Taiwan to learn Chinese.
+tl: Pumunta/1 ; ako/0 ; sa Taiwan/2 ; para matuto/3 ; ng Chinese./4
+= 1706 I have Chinese class Monday to Friday.
+tl: May/4 ; klase ako/0 ; ng Chinese/5 ; mula Lunes/1 ; hanggang/2 ; Biyernes./3
+= 1707 Class starts at 9:10 in the morning.
+tl: Nagsisimula ang klase/3 ; nang alas-nuwebe/1 ; diyes/2 ; ng umaga./0
+= 1708 Class ends at 12 noon.
+tl: Natatapos ang klase/2 ; nang alas-dose/1 ; ng tanghali./0
+= 1709 You speak Chinese very well.
+tl: Ang galing/3 ; mo/0 ; mag-Chinese./1,2
+= 1710 I was so nervous.
+tl: Kanina,/1 ; kinabahan talaga/2 ; ako./0
