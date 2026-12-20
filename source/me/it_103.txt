@@ -1,0 +1,13 @@
+
+= 1696 Fish.
+it: Pesce./0
+= 1697 I caught a fish.
+it: Ho pescato/0,1 ; un/2 ; pesce./3
+= 1698 Use it in a sentence.
+it: Usala/0,1 ; in una/2 ; frase./3
+= 1699 Say that again?
+it: Puoi/0 ; ripetere?/0,1
+= 1700 You have to guess.
+it: Devi/0,1 ; indovinare./2
+= 1701 It sounds like "beautiful legs."
+it: Sembra/0 ; tipo/1 ; "belle gambe"./2

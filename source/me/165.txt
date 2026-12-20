@@ -1,0 +1,55 @@
+
+= 1696 Fish.
+pt: Peixe./0
+fa: ماهی.{māhi.}/0
+fw: ماهی. || māhi.
+la: سمكة.{samaka.}/0
+eg: سمكة. || samaka.
+ms: سمكة. || samake.
+he: דג.{dag.}/0
+tr: Balık./0
+= 1697 I caught a fish.
+pt: Eu/0 ; pesquei/1 ; um/2 ; peixe./3
+fa: یه ماهی گرفتم.{ye māhi gereftam.}/0,1,2,3
+fw: یه ماهی گرفتم. || ye māhi gereftam.
+la: اصطدتُ سمكة.{iṣṭadtu samaka.}/0,1,2,3
+eg: اصطدت سمكة. || iṣṭadt samaka.
+ms: صدت سمكة. || ṣadt samake.
+he: דגתי דג.{dagti dag.}/0,1,2,3
+tr: Bir/2 ; balık/3 ; tuttum./0,1
+= 1698 Use it in a sentence.
+pt: Usa/0,1 ; numa/2 ; frase./3
+fa: توی یه جمله به کارش ببر.{tuye ye jomle be kāresh bebar.}/0,1,2,3
+fw: توی یه جمله به کارش ببر. || tuye ye jomle be kāresh bebar.
+la: استخدمها في جملة.{istakhdimhā fī jumla.}/0,1,2,3
+eg: استخدمها في جملة. || istakhdimha fi gumla.
+ms: استعملها بجملة. || istaʿmilha b-jemle.
+he: תשתמש בזה במשפט.{tishtamesh ba-ze be-mishpat.}/0,1,2,3
+tr: Bir cümlede/2,3 ; kullan./0,1
+= 1699 Say that again?
+pt: Fala/0 ; de novo?/1
+fa: دوباره بگو؟{dobāre begu?}/0,1
+fw: دوباره بگو؟ || dobāre begu?
+la: أعد ما قلت؟{aʿid mā qult?}/0,1
+eg: قول تاني؟ || ʾūl tāni?
+ms: عيد؟ || ʿīd?
+he: תגיד שוב?{tagid shuv?}/0,1
+tr: Bir daha/1 ; söyle?/0
+= 1700 You have to guess.
+pt: Você/0 ; tem que/1 ; adivinhar./2
+fa: باید حدس بزنی.{bāyad hads bezani.}/0,1,2
+fw: باید حدس بزنی. || bāyad hads bezani.
+la: عليك أن تخمّن.{ʿalayka an tukhamin.}/0,1,2
+eg: لازم تخمّن. || lāzim tikhammin.
+ms: لازم تحزر. || lāzem tiḥzar.
+he: אתה צריך לנחש.{ata tsarikh lenakhesh.}/0,1,2
+tr: Tahmin/2 ; etmen lazım./0,1
+= 1701 It sounds like "beautiful legs."
+pt: Parece/0 ; tipo/1 ; "pernas bonitas"./2
+fa: شبیه «پاهای قشنگ» به نظر میاد.{shabih-e "pāhā-ye ghashang" be nazar miād.}/0,1,2
+fw: شبیه «پاهای قشنگ» به نظر میاد. || shabih-e "pāhā-ye ghashang" be nazar miād.
+la: تبدو مثل "سيقان جميلة".{tabdū mithl "sīqān jamīla".}/0,1,2
+eg: شكلها زي "رجلين حلوين". || šaklaha zayy "riglēn ḥilwīn".
+ms: بتشبه "إجرين حلوين". || btišbah "ijrēn ḥilwīn".
+he: זה נשמע כמו "רגליים יפות".{ze nishma kmo "raglayim yafot".}/0,1,2
+tr: "Güzel bacaklar"/2 ; gibi/1 ; geliyor./0

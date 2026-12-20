@@ -1,0 +1,19 @@
+
+= 1696 Fish.
+vi: Cá./0
+ja: 魚。{sakana}/0
+= 1697 I caught a fish.
+vi: Tôi/0 ; câu được/1 ; một con/2 ; cá./3
+ja: 魚を{sakana o}/3 ; 一匹{ippiki}/2 ; 釣った。{tsutta}/0,1
+= 1698 Use it in a sentence.
+vi: Dùng/0 ; nó/1 ; đặt/2 ; câu./3
+ja: それを{sore o}/1 ; 文で{bun de}/3 ; 使ってみて。{tsukatte mite}/0,2
+= 1699 Say that again?
+vi: Nói/0 ; lại lần nữa?/1
+ja: もう一回{mō ikkai}/1 ; 言って？{itte}/0
+= 1700 You have to guess.
+vi: Bạn/0 ; phải/1 ; đoán./2
+ja: 当ててみて。{atete mite}/0,1,2
+= 1701 It sounds like "beautiful legs."
+vi: Nghe/0 ; giống/1 ; "chân đẹp"./2
+ja: 「美脚」{bikyaku}/2 ; みたいに{mitai ni}/1 ; 聞こえる。{kikoeru}/0

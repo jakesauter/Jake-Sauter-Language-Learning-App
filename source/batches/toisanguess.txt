@@ -1,0 +1,65 @@
+@ Guess the Toisan Word | Fish.
+g: fish.
+y: 魚。/jyu2/0
+m: 鱼。/yú/0
+t: 鱼。/ŋui215/0
+s: Pez./0
+f: Poisson./0
+d: Fisch./0
+n: From a reel where a Cantonese speaker guesses Taishanese words. Taishanese "ngui" 鱼 ŋui215 sounds nothing like Cantonese jyu2, and it's close to Taishanese 我 ŋɔi "I", which confused him at first.
+nt: 鱼 ŋui215 is in Stephen Li's dictionary.
+
+@ Guess the Toisan Word | I caught a fish.
+g: I / caught (by fishing) / one / fish.
+y: 我/ngo5/0 ; 釣到/diu3 dou2/1 ; 一條/jat1 tiu4/2 ; 魚。/jyu2/3
+m: 我/wǒ/0 ; 钓到/diào dào/1 ; 一条/yì tiáo/2 ; 鱼。/yú/3
+t: 我/ŋɔi33/0 ; 钓到/iau33 au33/1 ; 一条/yit55 hiau22/2? ; 鱼。/ŋui215/3
+s: Pesqué/0,1 ; un/2 ; pez./3
+f: J'ai pêché/0,1 ; un/2 ; poisson./3
+d: Ich habe/0 ; einen/2 ; Fisch/3 ; gefangen./1
+n: The sentence from the reel. Listen to Taishanese 我 ŋɔi "I" and 鱼 ŋui "fish": same start, different vowel. Fish takes the counter 條/条 "long thin thing" in all three Chinese languages.
+nt: 我 ŋɔi33, 钓 iau33 "to fish with a rod", 到 au33 "reach" and 鱼 ŋui215 are in Stephen Li's dictionary; 一条 is a guess.
+
+@ Guess the Toisan Word | Use it in a sentence.
+g: use / it / make / a sentence.
+y: 用/jung6/0 ; 佢/keoi5/1 ; 作/zok3/2 ; 句。/geoi3/3
+m: 用/yòng/0 ; 它/tā/1 ; 造/zào/2 ; 句。/jù/3
+t: 用/yəŋ32/0 ; 佢/kui33/1 ; 作/dɔk55/2? ; 句。/gui215/3
+s: Úsala/0,1 ; en una/2 ; oración./3
+f: Utilise-le/0,1 ; dans une/2 ; phrase./3
+d: Benutz es/0,1 ; in einem/2 ; Satz./3
+n: 作句 / 造句 "make a sentence" is a school exercise every Chinese kid knows. 佢 is "it" here, not "him".
+nt: 用 yəŋ32, 佢 kui33 and 句 gui215 are in Stephen Li's dictionary; 作 is a guess.
+
+@ Guess the Toisan Word | Say that again?
+g: say / one more time?
+y: 講/gong2/0 ; 多次？/do1 ci3/1
+m: 再/zài/1 ; 说/shuō/0 ; 一次？/yí cì/1
+t: 讲/gɔŋ55/0 ; 多次？/ɔ33 ɬu33/1
+s: ¿Lo puedes/0 ; repetir?/0,1
+f: Tu peux/0 ; répéter ?/0,1
+d: Sag das/0 ; noch mal?/1
+n: Cantonese and Taishanese put 多次 "one more time" after the verb; Mandarin puts 再 "again" before it.
+nt: 讲 gɔŋ55, 多 ɔ33 and 次 ɬu33 are all in Stephen Li's dictionary.
+
+@ Guess the Toisan Word | You have to guess.
+g: you / have to / guess.
+y: 你/nei5/0 ; 要/jiu3/1 ; 估。/gu2/2
+m: 你/nǐ/0 ; 得/děi/1 ; 猜。/cāi/2
+t: 你/ni33/0 ; 要/yiau33/1 ; 估。/gu55/2
+s: Tienes que/0,1 ; adivinar./2
+f: Tu dois/0,1 ; deviner./2
+d: Du musst/0,1 ; raten./2
+n: Cantonese and Taishanese say 估 for "guess"; Mandarin says 猜.
+nt: 你 ni33, 要 yiau33 and 估 gu55 "to guess" are in Stephen Li's dictionary.
+
+@ Guess the Toisan Word | It sounds like "beautiful legs."
+g: sounds / like / beautiful legs.
+y: 聽落/teng1 lok6/0 ; 好似/hou2 ci5/1 ; 美腿。/mei5 teoi2/2
+m: 听起来/tīng qǐ lái/0 ; 像/xiàng/1 ; 美腿。/měi tuǐ/2
+t: 听落/hiaŋ33 lɔk32/0? ; 好似/hɔu55 ti215/1 ; 美腿。/mi33 hui55/2?
+s: Suena/0 ; como/1 ; "piernas bonitas"./2
+f: Ça sonne/0 ; comme/1 ; « belles jambes »./2
+d: Klingt/0 ; wie/1 ; „schöne Beine"./2
+n: His guess for the second Taishanese word, "mei tui". The reel never says what it really means. 美腿 mei5 teoi2 "beautiful legs" is a real Cantonese phrase.
+nt: 好似 hɔu55 ti215 "just like" is in Stephen Li's dictionary; 听落 and 美腿 are guesses.

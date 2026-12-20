@@ -1,0 +1,13 @@
+
+= 1696 Fish.
+tl: Isda./0
+= 1697 I caught a fish.
+tl: Nakahuli/1 ; ako/0 ; ng isang/2 ; isda./3
+= 1698 Use it in a sentence.
+tl: Gamitin mo/0 ; ito/1 ; sa isang/2 ; pangungusap./3
+= 1699 Say that again?
+tl: Pakiulit/0,1 ; nga?/1
+= 1700 You have to guess.
+tl: Kailangan mong/0,1 ; hulaan./2
+= 1701 It sounds like "beautiful legs."
+tl: Parang/0,1 ; "magandang binti"./2
