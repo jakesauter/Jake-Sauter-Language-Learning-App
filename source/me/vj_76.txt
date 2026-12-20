@@ -1,18 +1,18 @@
-= 1531 A bowl of wonton noodles, no green onions.
+= 1533 A bowl of wonton noodles, no green onions.
 vi: Một tô/0 ; mì hoành thánh,/1 ; không hành./2
 ja: ワンタン麺を{wantanmen o}/1 ; 一杯、{ippai}/0 ; ネギ抜きで。{negi nuki de}/2
-= 1532 Another iced lemon tea.
+= 1534 Another iced lemon tea.
 vi: Thêm một ly/0 ; trà chanh đá./1
 ja: アイスレモンティーを{aisu remon tī o}/1 ; もう一杯。{mō ippai}/0
-= 1533 No sugar, no ice.
+= 1535 No sugar, no ice.
 vi: Không đường,/0 ; không đá./1
 ja: 砂糖なし、{satō nashi}/0 ; 氷なし。{kōri nashi}/1
-= 1534 Stop ahead, please.
+= 1536 Stop ahead, please.
 vi: Cho xuống/0 ; phía trước/1 ; nhé./2
 ja: この先で{kono saki de}/1 ; 降ります、{orimasu}/0 ; お願いします。{onegai shimasu}/2
-= 1535 You're so cute!
+= 1537 You're so cute!
 vi: Em/0 ; dễ thương/2 ; quá!/1
 ja: 君、{kimi}/0 ; すごく{sugoku}/1 ; かわいい！{kawaii}/2
-= 1536 Why is my room so small?
+= 1538 Why is my room so small?
 vi: Sao/0 ; phòng tôi/1 ; nhỏ vậy?/2
 ja: なんで{nande}/0 ; 部屋が{heya ga}/1 ; こんなに狭いの？{konna ni semai no}/2

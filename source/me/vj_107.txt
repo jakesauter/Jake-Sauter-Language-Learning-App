@@ -1,18 +1,18 @@
-= 1711 Not spicy.
+= 1713 Not spicy.
 vi: Không/0 ; cay./1
 ja: 辛くない。{karakunai}/0,1
-= 1712 Mildly spicy.
+= 1714 Mildly spicy.
 vi: Hơi/0 ; cay./1
 ja: ちょっと{chotto}/0 ; 辛い。{karai}/1
-= 1713 Medium spicy.
+= 1715 Medium spicy.
 vi: Cay/1 ; vừa./0
 ja: 中辛。{chūkara}/0,1
-= 1714 Extra spicy.
+= 1716 Extra spicy.
 vi: Thật/0 ; cay./1
 ja: 激辛。{gekikara}/0,1
-= 1715 Mildly spicy, please.
+= 1717 Mildly spicy, please.
 vi: Hơi cay/0,1 ; nhé./2
 ja: ちょっと辛めで{chotto karame de}/0,1 ; お願いします。{onegai shimasu}/2
-= 1716 In Sichuan, even mildly spicy will kill you.
+= 1718 In Sichuan, even mildly spicy will kill you.
 vi: Ở/0 ; Tứ Xuyên,/1 ; hơi cay/2 ; cũng/3 ; cay chết luôn./4
 ja: 四川では{shisen de wa}/0,1 ; ちょっと辛いのも{chotto karai no mo}/2,3 ; 死ぬほど辛い。{shinu hodo karai}/4

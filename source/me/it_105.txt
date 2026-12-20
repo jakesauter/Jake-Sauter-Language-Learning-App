@@ -1,12 +1,12 @@
-= 1711 Not spicy.
+= 1713 Not spicy.
 it: Non/0 ; piccante./1
-= 1712 Mildly spicy.
+= 1714 Mildly spicy.
 it: Poco/0 ; piccante./1
-= 1713 Medium spicy.
+= 1715 Medium spicy.
 it: Mediamente/0 ; piccante./1
-= 1714 Extra spicy.
+= 1716 Extra spicy.
 it: Molto/0 ; piccante./1
-= 1715 Mildly spicy, please.
+= 1717 Mildly spicy, please.
 it: Poco piccante,/0,1 ; per favore./2
-= 1716 In Sichuan, even mildly spicy will kill you.
+= 1718 In Sichuan, even mildly spicy will kill you.
 it: In/0 ; Sichuan,/1 ; anche/3 ; il poco piccante/2 ; ti uccide./4

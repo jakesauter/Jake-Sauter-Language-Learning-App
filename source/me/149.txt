@@ -1,4 +1,4 @@
-= 1604 I really love you so much.
+= 1606 I really love you so much.
 pt: Eu/0 ; te amo/3 ; de verdade,/1 ; muito./2
 fa: من واقعاً خیلی دوستت دارم.{man vāqe'an kheyli dustet dāram.}/0,1,2,3
 fw: من واقعاً خیلی دوستت دارم. || man vāqe'an kheyli dustet dāram.
@@ -7,7 +7,7 @@ eg: أنا بجد بحبك أوي. || ana bi-gadd baḥebbak awi.
 ms: أنا عن جد بحبك كتير. || ana ʿan jadd bḥebbak ktīr.
 he: אני באמת אוהב אותך מאוד.{ani be'emet ohev otakh me'od.}/0,1,2,3
 tr: Seni/3 ; gerçekten/1 ; çok/2 ; seviyorum./0,3
-= 1605 Why are you crying?
+= 1607 Why are you crying?
 pt: Por que/0 ; você está chorando?/1,2
 fa: چرا گریه می‌کنی؟{cherā gerye mikoni?}/0,1,2
 fw: چرا گریه می‌کنی؟ || cherā gerye mikoni?
@@ -16,7 +16,7 @@ eg: بتعيط ليه؟ || bitʿayyaṭ lēh?
 ms: ليش عم تبكي؟ || lēš ʿam tibki?
 he: למה את בוכה?{lama at bokha?}/0,1,2
 tr: Neden/0 ; ağlıyorsun?/1,2
-= 1606 Promise me you won't cry anymore.
+= 1608 Promise me you won't cry anymore.
 pt: Me promete/0 ; que não vai mais/1 ; chorar./2
 fa: قول بده دیگه گریه نکنی.{ghol bede dige gerye nakoni.}/0,1,2
 fw: قول بده دیگه گریه نکنی. || gol bede dige gerye nakoni.
@@ -25,7 +25,7 @@ eg: أوعدني إنك مش هتعيط تاني. || ūʿidni innak miš hatʿay
 ms: وعدني ما تبكي بعد. || wʿidni mā tibki baʿd.
 he: תבטיחי לי שלא תבכי יותר.{tavtikhi li she-lo tivki yoter.}/0,1,2
 tr: Bana söz ver,/0 ; artık/1 ; ağlamayacaksın./2
-= 1607 In this world, there isn't much time.
+= 1609 In this world, there isn't much time.
 pt: Neste mundo/0 ; não há muito/1 ; tempo./2
 fa: توی این دنیا وقت زیادی نیست.{tuye in donyā vaght-e ziādi nist.}/0,1,2
 fw: توی این دنیا وقت زیادی نیست. || tuye in donyā vaqt-e ziādi nist.

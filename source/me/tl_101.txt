@@ -1,20 +1,20 @@
-= 1670 Later, I had him by my side and a family behind me.
+= 1672 Later, I had him by my side and a family behind me.
 tl: Kalaunan,/0 ; nasa tabi ko/1,2 ; siya,/3,4 ; at may pamilya/6,7 ; sa likod ko./5
-= 1671 But I just want to ask you one thing: did you ever love me?
+= 1673 But I just want to ask you one thing: did you ever love me?
 tl: Pero/0 ; gusto ko lang/1,2 ; itanong sa iyo/3 ; ang isang bagay:/4 ; minahal mo/5 ; ba ako kahit kailan?/6
-= 1672 Back then, I lied to my mom,
+= 1674 Back then, I lied to my mom,
 tl: Noon,/0 ; nagsinungaling ako/3 ; kay/1 ; Nanay,/2
-= 1673 I crossed mountains and ridges, just to hold you.
+= 1675 I crossed mountains and ridges, just to hold you.
 tl: Tumawid ako ng bundok/0 ; at burol,/1 ; para lang/2 ; mayakap/3,5 ; ka./4
-= 1674 A fantasy: putting on the red bridal dress.
+= 1676 A fantasy: putting on the red bridal dress.
 tl: Isang/0 ; pantasya:/1 ; isuot/2 ; ang pulang damit-pangkasal./3
-= 1675 Later you married your ideal, and I married a "suitable match."
+= 1677 Later you married your ideal, and I married a "suitable match."
 tl: Kalaunan,/0 ; pinakasalan mo/1,2 ; ang iyong ideyal,/3 ; at ako/4 ; ay ikinasal/5 ; sa kapantay na pamilya./6
-= 1676 Love or no love, what does it matter now?
+= 1678 Love or no love, what does it matter now?
 tl: Pag-ibig/0 ; o/1 ; walang pag-ibig,/2 ; ano naman?/3
-= 1677 Who did you see? Does it hurt that much?
+= 1679 Who did you see? Does it hurt that much?
 tl: Sino/1 ; ang nakita mo,/0 ; ha?/2 ; Ganoon ba/3 ; kasakit?/4
-= 1678 As if nobody else ever had a first love!
+= 1680 As if nobody else ever had a first love!
 tl: Parang/0,4 ; walang/1,2 ; nagkaroon ng/2 ; unang pag-ibig!/3
-= 1679 Same bed, different dreams: this is exactly it.
+= 1681 Same bed, different dreams: this is exactly it.
 tl: Iisang kama,/0 ; magkaibang pangarap:/1 ; ganito/4 ; lang/3 ; talaga./2

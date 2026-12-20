@@ -1,14 +1,14 @@
-= 1720 This is my bag, not your bag.
+= 1722 This is my bag, not your bag.
 tl: Bag ko/2 ; ito,/0,1 ; hindi/3 ; bag mo./4
-= 1721 That's your bag.
+= 1723 That's your bag.
 tl: Iyan ang/0,1 ; bag mo./2
-= 1722 There's no money in my bag.
+= 1724 There's no money in my bag.
 tl: Walang/2 ; pera/3 ; sa/1 ; bag ko./0
-= 1723 There's a power bank in my bag.
+= 1725 There's a power bank in my bag.
 tl: May/2 ; power bank/3 ; sa/1 ; bag ko./0
-= 1724 And tissues.
+= 1726 And tissues.
 tl: At/0 ; tisyu./1
-= 1725 And earphones.
+= 1727 And earphones.
 tl: At/0 ; earphones./1
-= 1726 That's all!
+= 1728 That's all!
 tl: Wala/0 ; na!/1

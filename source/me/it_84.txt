@@ -1,8 +1,8 @@
-= 1590 Sorry, my Chinese is not good.
+= 1592 Sorry, my Chinese is not good.
 it: Scusa,/0 ; il mio cinese/1 ; non è buono./2
-= 1591 Sorry, sorry!
+= 1593 Sorry, sorry!
 it: Scusa, scusa!/0
-= 1592 I don't know what you're saying.
+= 1594 I don't know what you're saying.
 it: Non so/0 ; cosa stai dicendo./1
-= 1593 I just want to be your friend.
+= 1595 I just want to be your friend.
 it: Voglio solo/0 ; essere tuo amico./1,2

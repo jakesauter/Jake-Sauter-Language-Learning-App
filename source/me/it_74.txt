@@ -1,12 +1,12 @@
-= 1531 A bowl of wonton noodles, no green onions.
+= 1533 A bowl of wonton noodles, no green onions.
 it: Una ciotola di/0 ; noodles con wonton,/1 ; senza cipollotto./2
-= 1532 Another iced lemon tea.
+= 1534 Another iced lemon tea.
 it: Un altro/0 ; tè freddo al limone./1
-= 1533 No sugar, no ice.
+= 1535 No sugar, no ice.
 it: Senza zucchero,/0 ; senza ghiaccio./1
-= 1534 Stop ahead, please.
+= 1536 Stop ahead, please.
 it: Si fermi/0 ; più avanti,/1 ; per favore./2
-= 1535 You're so cute!
+= 1537 You're so cute!
 it: Sei/0 ; troppo/1 ; carino!/2
-= 1536 Why is my room so small?
+= 1538 Why is my room so small?
 it: Perché/0 ; la mia stanza/1 ; è così piccola?/2

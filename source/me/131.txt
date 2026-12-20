@@ -1,4 +1,4 @@
-= 1501 Can I take a boat out for lunch?
+= 1503 Can I take a boat out for lunch?
 pt: Posso/0 ; sair de barco/1 ; pra almoçar?/2
 fa: می‌تونم با قایق برم ناهار؟{mitunam bā qāyeq beram nāhār?}/0,1,2
 fw: می‌تونم با قایق برم ناهار؟ || mitunam bā qāyeq beram nāhār?
@@ -7,7 +7,7 @@ eg: ينفع أطلع بالمركب على الغدا؟ || yinfaʿ aṭlaʿ bil
 ms: هل يمكنني أن أخرج بالقارب لتناول الغداء؟ || hal yumkinunī an akhruja bil-qārib li-tanāwul al-ghadāʾ?
 he: אפשר לצאת בסירה לארוחת צהריים?{efshar latset be-sira le-arukhat tsohorayim?}/0,1,2
 tr: Öğle yemeği için/2 ; tekneyle açılabilir/1 ; miyim?/0
-= 1502 I'm going alone.
+= 1504 I'm going alone.
 pt: Vou/0,1 ; sozinho./2
 fa: تنها میرم.{tanhā miram.}/0,1,2
 fw: تنها میرم. || tanhā miram.
@@ -16,7 +16,7 @@ eg: أنا رايح لوحدي. || ana rāyeḥ li-waḥdi.
 ms: سأذهب وحدي. || sa-adhhabu waḥdī.
 he: אני הולך לבד.{ani holekh levad.}/0,1,2
 tr: Yalnız/2 ; gidiyorum./0,1
-= 1503 Why is it difficult?
+= 1505 Why is it difficult?
 pt: Por que/0 ; é difícil?/1
 fa: چرا سخته؟{cherā sakhte?}/0,1
 fw: چرا سخته؟ || cherā sakhte?
@@ -25,7 +25,7 @@ eg: ليه صعب؟ || lēh ṣaʿb?
 ms: لماذا هو صعب؟ || limādhā huwa ṣaʿb?
 he: למה זה קשה?{lama ze kashe?}/0,1
 tr: Neden/0 ; zor?/1
-= 1504 That's a bit expensive.
+= 1506 That's a bit expensive.
 pt: É/0 ; um pouco/1 ; caro./2
 fa: یه کم گرونه.{ye kam gerune.}/0,1,2
 fw: یه کم گرونه. || ye kam gerune.
@@ -34,7 +34,7 @@ eg: ده غالي شوية. || da ghāli shwayya.
 ms: هذا غالٍ قليلاً. || hādhā ghālin qalīlan.
 he: זה קצת יקר.{ze ktsat yakar.}/0,1,2
 tr: Biraz/1 ; pahalı./0,2
-= 1505 I'm at the entrance.
+= 1507 I'm at the entrance.
 pt: Estou/0 ; na/1 ; entrada./2
 fa: دم ورودی‌ام.{dam-e vorudi-am.}/0,1,2
 fw: دم ورودی‌ام. || dam-e vorudi-am.
@@ -43,7 +43,7 @@ eg: أنا عند المدخل. || ana ʿand il-madkhal.
 ms: أنا عند المدخل. || anā ʿinda al-madkhal.
 he: אני בכניסה.{ani ba-knisa.}/0,1,2
 tr: Girişteyim./0,1,2
-= 1506 I'll give you a discount.
+= 1508 I'll give you a discount.
 pt: Eu/0 ; te faço/1 ; um desconto./2
 fa: بهت تخفیف میدم.{behet takhfif midam.}/0,1,2
 fw: بهت تخفیف میدم. || behet takhfif midam.

@@ -1,10 +1,10 @@
-= 1460 Hong Kong-style afternoon tea set
+= 1462 Hong Kong-style afternoon tea set
 tl: Hong Kong-style/0 ; na afternoon tea/1 ; set/2
-= 1461 Hong Kong-style French toast
+= 1463 Hong Kong-style French toast
 tl: French toast/1 ; na Hong Kong-style/0
-= 1462 Today I had a really tasty lunch.
+= 1464 Today I had a really tasty lunch.
 tl: Ngayon/0 ; kumain ako/1 ; ng napakasarap/2 ; na tanghalian./3
-= 1463 Don't be mad! I just want to help!
+= 1465 Don't be mad! I just want to help!
 tl: Huwag kang magalit!/0,1 ; Gusto ko lang/2 ; na tulungan ka!/3
-= 1464 Just hold back the K sound.
+= 1466 Just hold back the K sound.
 tl: Pigilan mo lang/1,2 ; ang tunog na K./0

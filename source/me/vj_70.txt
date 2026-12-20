@@ -1,18 +1,18 @@
-= 1495 Yesterday I chatted with my Chinese friends.
+= 1497 Yesterday I chatted with my Chinese friends.
 vi: Hôm qua/0 ; tôi/1 ; đã trò chuyện/2 ; với mấy người bạn Trung Quốc./3
 ja: 昨日{kinō}/0 ; 中国の友達と{chūgoku no tomodachi to}/3 ; おしゃべりしました。{oshaberi shimashita}/1,2
-= 1496 It's 11 PM now.
+= 1498 It's 11 PM now.
 vi: Bây giờ/2 ; là/0 ; 11 giờ đêm./1
 ja: 今{ima}/2 ; 夜の11時です。{yoru no jūichi-ji desu}/0,1
-= 1497 Why aren't you asleep yet?
+= 1499 Why aren't you asleep yet?
 vi: Sao/0 ; anh vẫn chưa/1,2 ; ngủ?/1
 ja: なんで{nande}/0 ; まだ{mada}/2 ; 寝てないの？{netenai no}/1
-= 1498 Tomorrow is Monday.
+= 1500 Tomorrow is Monday.
 vi: Mai/0 ; là/1 ; thứ Hai./2
 ja: 明日は{ashita wa}/0 ; 月曜日です。{getsuyōbi desu}/1,2
-= 1499 I don't like Mondays.
+= 1501 I don't like Mondays.
 vi: Tôi/0 ; không thích/1 ; thứ Hai./2
 ja: 月曜日が{getsuyōbi ga}/2 ; 嫌いです。{kirai desu}/0,1
-= 1500 So I don't want to sleep.
+= 1502 So I don't want to sleep.
 vi: Nên/0 ; tôi/1 ; không muốn/2 ; ngủ./3
 ja: だから{dakara}/0 ; 寝たく{netaku}/3 ; ないです。{nai desu}/1,2

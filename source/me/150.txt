@@ -1,4 +1,4 @@
-= 1608 Of course I know it!
+= 1610 Of course I know it!
 pt: Claro que/0 ; eu conheço!/1
 fa: معلومه که بلدم!{ma'lume ke baladam!}/0,1
 fw: معلومه که بلدم! || ma'lume ke baladam!
@@ -7,7 +7,7 @@ eg: طبعاً عارفاها! || ṭabʿan ʿarfāha!
 ms: أكيد بعرفها! || akīd baʿrifha!
 he: ברור שאני מכירה!{barur she-ani makira!}/0,1
 tr: Tabii ki/0 ; biliyorum!/1
-= 1609 Even if I have dinner alone, I'll get used to it.
+= 1611 Even if I have dinner alone, I'll get used to it.
 pt: Mesmo que/0 ; eu jante sozinha,/1 ; vou me acostumar./2
 fa: حتی اگه تنهایی شام بخورم، عادت می‌کنم.{hattā age tanhāyi shām bokhoram, ādat mikonam.}/0,1,2
 fw: حتی اگه تنهایی شام بخورم، عادت می‌کنم. || hattā age tanhāyi shām bokhoram, ādat mikonam.
@@ -16,7 +16,7 @@ eg: حتى لو اتعشيت لوحدي، هتعود. || ḥatta law itʿaššē
 ms: حتى لو تعشيت لحالي، رح اتعود. || ḥatta law tʿaššēt la-ḥāli, raḥ itʿawwad.
 he: גם אם אאכל ארוחת ערב לבד, אתרגל.{gam im okhal arukhat erev levad, etragel.}/0,1,2
 tr: Akşam yemeğini/1 ; tek başıma yesem bile/0,1 ; alışırım./2
-= 1610 I know how to enjoy being alone.
+= 1612 I know how to enjoy being alone.
 pt: Eu sei/0 ; apreciar/1 ; a solidão./2
 fa: بلدم از تنهایی لذت ببرم.{baladam az tanhāyi lezzat bebaram.}/0,1,2
 fw: بلدم از تنهایی لذت ببرم. || baladam az tanhāyi lezzat bebaram.
@@ -25,7 +25,7 @@ eg: أنا عارفة أستمتع بالوحدة. || ana ʿarfa astamtaʿ bil-w
 ms: بعرف اتمتع بالوحدة. || baʿrif itmattaʿ bil-waḥde.
 he: אני יודעת ליהנות מלהיות לבד.{ani yoda'at lehanot me-lihyot levad.}/0,1,2
 tr: Yalnızlığın/2 ; tadını çıkarmayı/1 ; bilirim./0
-= 1611 Even if I can't sleep late at night…
+= 1613 Even if I can't sleep late at night…
 pt: Mesmo que/0 ; eu não durma/2 ; tarde da noite…/1
 fa: حتی اگه نصفه‌شب خوابم نبره…{hattā age nesfe-shab khābam nabare…}/0,1,2
 fw: حتی اگه نصفه‌شب خوابم نبره… || hattā age nesfe-shab khābam nabare…
@@ -34,7 +34,7 @@ eg: حتى لو ما نمتش بالليل… || ḥatta law ma nimtiš bil-lēl
 ms: حتى لو ما نمت بالليل… || ḥatta law mā nimt bil-lēl…
 he: גם אם לא אירדם בלילה…{gam im lo eradem ba-layla…}/0,1,2
 tr: Gece geç saatte/1 ; uyuyamasam bile…/0,2
-= 1612 I found the one I love.
+= 1614 I found the one I love.
 pt: Encontrei/0 ; quem eu amo./1
 fa: کسی که دوستش دارم رو پیدا کردم.{kasi ke dustesh dāram ro peydā kardam.}/0,1
 fw: کسی که دوستش دارم رو پیدا کردم. || kasi ke dustesh dāram ro peydā kardam.

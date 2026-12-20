@@ -1,15 +1,15 @@
-= 1460 Hong Kong-style afternoon tea set
+= 1462 Hong Kong-style afternoon tea set
 vi: Set trà chiều/1,2 ; kiểu Hồng Kông/0
 ja: 香港式{honkon shiki}/0 ; アフタヌーンティー{afutanūn tī}/1 ; セット{setto}/2
-= 1461 Hong Kong-style French toast
+= 1463 Hong Kong-style French toast
 vi: Bánh mì chiên trứng/1 ; kiểu Hồng Kông/0
 ja: 香港式{honkon shiki}/0 ; フレンチトースト{furenchi tōsuto}/1
-= 1462 Today I had a really tasty lunch.
+= 1464 Today I had a really tasty lunch.
 vi: Hôm nay/0 ; tôi ăn/1 ; một bữa trưa/3 ; ngon cực./2
 ja: 今日{kyō}/0 ; すごくおいしい{sugoku oishii}/2 ; ランチを{ranchi o}/3 ; 食べた。{tabeta}/1
-= 1463 Don't be mad! I just want to help!
+= 1465 Don't be mad! I just want to help!
 vi: Đừng giận!/0,1 ; Tôi chỉ muốn/2 ; giúp bạn thôi!/3
 ja: 怒らないで！{okoranaide}/0,1 ; 助けたい{tasuketai}/3 ; だけなんだ！{dake nan da}/2
-= 1464 Just hold back the K sound.
+= 1466 Just hold back the K sound.
 vi: Âm K/0 ; giữ lại/1 ; là được./2
 ja: Kの音は{kē no oto wa}/0 ; 止めるだけで{tomeru dake de}/1 ; いいよ。{ii yo}/2

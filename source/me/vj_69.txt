@@ -1,18 +1,18 @@
-= 1489 I want to buy fuel.
+= 1491 I want to buy fuel.
 vi: Tôi/0 ; muốn mua/1 ; xăng./2
 ja: ガソリンを{gasorin o}/2 ; 買いたいです。{kaitai desu}/0,1
-= 1490 What's your plate number?
+= 1492 What's your plate number?
 vi: Biển số xe/2 ; của anh/1 ; là bao nhiêu?/0
 ja: ナンバーは{nanbā wa}/1,2 ; 何番ですか？{nanban desu ka}/0
-= 1491 What for?
+= 1493 What for?
 vi: Để/1 ; làm gì?/0
 ja: 何のために？{nan no tame ni}/0,1
-= 1492 How much is the gas?
+= 1494 How much is the gas?
 vi: Xăng/1 ; bao nhiêu tiền?/0
 ja: ガソリンは{gasorin wa}/1 ; いくらですか？{ikura desu ka}/0
-= 1493 I've never had a problem.
+= 1495 I've never had a problem.
 vi: Tôi/0 ; chưa bao giờ gặp/1 ; vấn đề gì./2
 ja: 問題は{mondai wa}/2 ; 一度もなかったです。{ichido mo nakatta desu}/0,1
-= 1494 Buy it at the other station.
+= 1496 Buy it at the other station.
 vi: Mua/0 ; ở cây xăng/2 ; khác đi./1
 ja: 別の{betsu no}/1 ; スタンドで{sutando de}/2 ; 買って。{katte}/0

@@ -1,16 +1,16 @@
-= 1382 Good morning.
+= 1384 Good morning.
 it: Buongiorno./0
-= 1383 What's that?
+= 1385 What's that?
 it: Che cos'è/1 ; quello?/0
-= 1384 Which one?
+= 1386 Which one?
 it: Quale?/0
-= 1385 That one.
+= 1387 That one.
 it: Quello./0
-= 1386 This one?
+= 1388 This one?
 it: Questo?/0
-= 1387 No, not that one.
+= 1389 No, not that one.
 it: No/0 ; non quello/1
-= 1388 Yes, that one.
+= 1390 Yes, that one.
 it: Sì/0 ; quello/1
-= 1389 That one over there?
+= 1391 That one over there?
 it: Quello là?/0

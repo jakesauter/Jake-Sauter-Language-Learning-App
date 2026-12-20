@@ -1,10 +1,10 @@
-= 1543 Drums bang on the stage.
+= 1545 Drums bang on the stage.
 it: Suonano i tamburi/0 ; sul palco./1
-= 1544 The frog sings and scares the little pig.
+= 1546 The frog sings and scares the little pig.
 it: La rana canta/0 ; e spaventa/1 ; il maialino./2
-= 1545 Lightning flashes in the dark clouds.
+= 1547 Lightning flashes in the dark clouds.
 it: I lampi brillano/0 ; nelle nuvole scure./1
-= 1546 Covers his ears, opens an umbrella.
+= 1548 Covers his ears, opens an umbrella.
 it: Si tappa le orecchie,/0 ; apre l'ombrello./1
-= 1547 Does it sound good?
+= 1549 Does it sound good?
 it: Suona bene?/0

@@ -1,18 +1,18 @@
-= 1559 Is this choclo with cheese?
+= 1561 Is this choclo with cheese?
 vi: Đây có phải/0 ; choclo/1 ; với phô mai không?/2
 ja: これは{kore wa}/0 ; チーズ付きの{chīzu tsuki no}/2 ; チョクロですか？{chokuro desu ka}/1
-= 1560 And how do you eat it?
+= 1562 And how do you eat it?
 vi: Vậy/0 ; ăn/2 ; thế nào?/1
 ja: で、{de}/0 ; どうやって{dō yatte}/1 ; 食べるの？{taberu no}/2
-= 1561 You hold the choclo like this.
+= 1563 You hold the choclo like this.
 vi: Cầm/0 ; trái choclo/1 ; như thế này./2
 ja: チョクロは{chokuro wa}/1 ; こうやって{kō yatte}/2 ; 持つの。{motsu no}/0
-= 1562 One, please. It's my first time!
+= 1564 One, please. It's my first time!
 vi: Cho một cái nhé./0 ; Lần đầu tôi ăn đó!/1
 ja: 一つください。{hitotsu kudasai}/0 ; 初めてなんです！{hajimete nan desu}/1
-= 1563 What's your favorite typical Cusco dish?
+= 1565 What's your favorite typical Cusco dish?
 vi: Món đặc sản Cusco/2 ; bạn thích nhất/1 ; là món gì?/0
 ja: 一番好きな{ichiban suki na}/1 ; クスコの郷土料理は{kusuko no kyōdo ryōri wa}/2 ; 何？{nani}/0
-= 1564 It's for sharing.
+= 1566 It's for sharing.
 vi: Món này để/0 ; chia sẻ./1
 ja: みんなで{minna de}/1 ; 分けて食べるの。{wakete taberu no}/0,1

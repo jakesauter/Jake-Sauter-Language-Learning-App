@@ -1,10 +1,10 @@
-= 1656 I mean, I just don't know.
+= 1658 I mean, I just don't know.
 tl: Ibig kong sabihin,/0 ; hindi ko lang talaga/1 ; alam./2
-= 1657 I mean, it's complicated.
+= 1659 I mean, it's complicated.
 tl: Ibig kong sabihin,/0 ; medyo/1 ; komplikado./2
-= 1658 I mean, could be.
+= 1660 I mean, could be.
 tl: Ibig kong sabihin,/0 ; puwede./1,2
-= 1659 I mean, it's important.
+= 1661 I mean, it's important.
 tl: Ibig kong sabihin,/0 ; importante./1,2
-= 1660 Well, bye!
+= 1662 Well, bye!
 tl: O sige,/0 ; ba-bye!/1

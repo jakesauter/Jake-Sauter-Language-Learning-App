@@ -1,18 +1,18 @@
-= 1702 Excuse me, I'm learning Chinese.
+= 1704 Excuse me, I'm learning Chinese.
 it: Scusi,/0 ; sto imparando/1,2 ; il cinese./3
-= 1703 Can I practice with you for a bit?
+= 1705 Can I practice with you for a bit?
 it: Posso/0 ; esercitarmi/3 ; un po'/4 ; con te?/1,2
-= 1704 I'm American.
+= 1706 I'm American.
 it: Sono/0,1 ; americano./2
-= 1705 I came to Taiwan to learn Chinese.
+= 1707 I came to Taiwan to learn Chinese.
 it: Sono venuto/0,1 ; a Taiwan/2 ; per imparare/3 ; il cinese./4
-= 1706 I have Chinese class Monday to Friday.
+= 1708 I have Chinese class Monday to Friday.
 it: Ho/0,4 ; lezione di cinese/5 ; dal lunedì/1 ; al/2 ; venerdì./3
-= 1707 Class starts at 9:10 in the morning.
+= 1709 Class starts at 9:10 in the morning.
 it: La lezione comincia/3 ; alle nove/1 ; e dieci/2 ; di mattina./0
-= 1708 Class ends at 12 noon.
+= 1710 Class ends at 12 noon.
 it: La lezione finisce/2 ; a mezzogiorno./0,1
-= 1709 You speak Chinese very well.
+= 1711 You speak Chinese very well.
 it: Parli/0,2 ; molto bene/3 ; il cinese./1
-= 1710 I was so nervous.
+= 1712 I was so nervous.
 it: Ero/0,1 ; così nervoso./2

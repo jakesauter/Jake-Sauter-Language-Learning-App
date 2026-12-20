@@ -1,4 +1,4 @@
-= 665 Excuse me!
+= 667 Excuse me!
 pt: Com licença!/0
 fa: ببخشید!{bebakhshid!}/0
 fw: ببخشید! || bebakhshid!
@@ -7,7 +7,7 @@ eg: لو سمحت! || law samaḥt!
 ms: لو سمحت! || law samaḥta!
 he: סליחה!{slicha!}/0
 tr: Pardon!/0
-= 666 Handsome, what would you like?
+= 668 Handsome, what would you like?
 pt: Bonitão, o que vai querer?/0,1,2
 fa: آقا خوشتیپه، چی میل دارین؟{āghā khoshtipe, chi meyl dārin?}/0,1,2
 fw: آقا خوشتیپه، چی میل دارین؟ || āghā khoshtipe, chi meyl dārin?
@@ -16,7 +16,7 @@ eg: يا جميل، تطلب إيه؟ || yā gamīl, tuṭlub ēh?
 ms: يا وسيم، ماذا تريد؟ || yā wasīm, mādhā turīd?
 he: חתיך, מה תרצה?{chatich, ma tirtse?}/0,1,2
 tr: Yakışıklı, ne alırsın?/0,1,2
-= 667 Do you have any sugar?
+= 669 Do you have any sugar?
 pt: Tem açúcar?/0,1
 fa: شکر دارین؟{shekar dārin?}/0,1
 fw: شکر دارین؟ || shekar dārin?
@@ -25,7 +25,7 @@ eg: فيه سكر؟ || fīh sukkar?
 ms: هل عندكم سكر؟ || hal 'indakum sukkar?
 he: יש סוכר?{yesh sukar?}/0,1
 tr: Şeker var mı?/0,1
-= 668 Oh, soup!
+= 670 Oh, soup!
 pt: Ah, sopa!/0,1
 fa: آهان، سوپ!{āhān, sup!}/0,1
 fw: آهان، سوپ! || āhān, sup!
@@ -34,7 +34,7 @@ eg: آه، شوربة! || āh, shorba!
 ms: آه، حساء! || āh, ḥasā'!
 he: אה, מרק!{ah, marak!}/0,1
 tr: Ha, çorba!/0,1
-= 669 Borscht, Chinese soup or cream soup
+= 671 Borscht, Chinese soup or cream soup
 pt: Borsch, sopa chinesa ou creme/0,1,2
 fa: سوپ بُرش، سوپ چینی یا سوپ خامه{sup-e borsh, sup-e chini yā sup-e khāme}/0,1,2
 fw: سوپ بُرش، سوپ چینی یا سوپ خامه || sup-e borsh, sup-e chini yā sup-e khāme
@@ -43,7 +43,7 @@ eg: بورش، شوربة صيني أو شوربة كريمة || borsh, shorba �
 ms: بورش، حساء صيني أو حساء كريمي || borsh, ḥasā' ṣīnī aw ḥasā' krīmī
 he: בורשט, מרק סיני או מרק שמנת{borsht, marak sini o marak shamenet}/0,1,2
 tr: Pancar çorbası, Çin çorbası ya da kremalı çorba/0,1,2
-= 670 Sugar! Not soup!
+= 672 Sugar! Not soup!
 pt: Açúcar! Não sopa!/0,1,2
 fa: شکر! نه سوپ!{shekar! na sup!}/0,1,2
 fw: شکر! نه سوپ! || shekar! na sup!
@@ -52,7 +52,7 @@ eg: سكر! مش شوربة! || sukkar! mish shorba!
 ms: سكر! ليس حساء! || sukkar! laysa ḥasā'!
 he: סוכר! לא מרק!{sukar! lo marak!}/0,1,2
 tr: Şeker! Çorba değil!/0,1,2
-= 671 So, is there any sugar?
+= 673 So, is there any sugar?
 pt: Então, tem açúcar?/0,1,2
 fa: خب، شکر دارین؟{khob, shekar dārin?}/0,1,2
 fw: خب، شکر دارین؟ || khob, shekar dārin?

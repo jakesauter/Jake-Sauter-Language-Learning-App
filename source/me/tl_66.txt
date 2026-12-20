@@ -1,12 +1,12 @@
-= 1477 Could you give us paella for five people?
+= 1479 Could you give us paella for five people?
 tl: Pwede mo ba kaming bigyan/0 ; ng paella/1 ; para sa limang tao?/2
-= 1478 And also spicy potatoes, please.
+= 1480 And also spicy potatoes, please.
 tl: At saka/0 ; maanghang na patatas,/1 ; pakiusap./2
-= 1479 Do you have squid?
+= 1481 Do you have squid?
 tl: May/0 ; pusit kayo?/1
-= 1480 Yes, we'd like to try them.
+= 1482 Yes, we'd like to try them.
 tl: Oo,/0 ; gusto naming/1 ; subukan./2
-= 1481 And to drink, three Cokes.
+= 1483 And to drink, three Cokes.
 tl: At sa inumin,/0 ; tatlong Coke./1
-= 1482 Lemon or orange?
+= 1484 Lemon or orange?
 tl: Lemon/0 ; o/1 ; orange?/2

@@ -1,4 +1,4 @@
-= 1565 Excuse me, do you have Chinese snacks?
+= 1567 Excuse me, do you have Chinese snacks?
 pt: Com licença,/0 ; vocês têm/1 ; petiscos chineses?/2
 fa: ببخشید، خوراکی چینی دارین؟{bebakhshid, khorāki-ye chini dārin?}/0,1,2
 fw: ببخشید، خوراکی چینی دارین؟ || bebakhshid, khorāki-ye chini dārin?
@@ -7,7 +7,7 @@ eg: لو سمحت، عندكم سناكس صيني؟ || law samaḥt, ʿandokum 
 ms: لو سمحت، عندكم سناكات صينية؟ || law samaḥt, ʿindkum snakāt ṣīniyya?
 he: סליחה, יש לכם חטיפים סיניים?{slikha, yesh lakhem khatifim siniyim?}/0,1,2
 tr: Pardon,/0 ; Çin atıştırmalıklarınız/2 ; var mı?/1
-= 1566 I speak a little.
+= 1568 I speak a little.
 pt: Falo/0 ; um pouquinho./1
 fa: یه کم بلدم.{ye kam baladam.}/0,1
 fw: یه کم بلدم. || ye kam baladam.
@@ -16,7 +16,7 @@ eg: بتكلم شوية. || batkallim shwayya.
 ms: أتكلم شوي. || atkallam shway.
 he: אני מדבר קצת.{ani medaber ktsat.}/0,1
 tr: Biraz/1 ; konuşuyorum./0
-= 1567 You can take a look.
+= 1569 You can take a look.
 pt: Pode/0 ; dar uma olhada./1
 fa: می‌تونی یه نگاه بندازی.{mituni ye negāh bendāzi.}/0,1
 fw: می‌تونی یه نگاه بندازی. || mituni ye negāh bendāzi.
@@ -25,7 +25,7 @@ eg: ممكن تتفرج. || mumkin titfarrag.
 ms: تقدر تطالع. || tigdar tṭāliʿ.
 he: אפשר להסתכל.{efshar lehistakel.}/0,1
 tr: Bakabilirsin./0,1
-= 1568 Sweet and sour dried plums.
+= 1570 Sweet and sour dried plums.
 pt: Ameixas secas/1 ; agridoces./0
 fa: آلوی خشک ترش و شیرین.{ālu-ye khoshk-e torsh o shirin.}/0,1
 fw: آلوی خشک ترش و شیرین. || ālu-ye khoshk-e torsh o shirin.
@@ -34,7 +34,7 @@ eg: برقوق مجفف مسكّر ومزّز. || barʾūʾ mugaffaf misakkar w-
 ms: خوخ مجفف حلو وحامض. || khōkh mjaffaf ḥilw w-ḥāmuḍ.
 he: שזיפים מיובשים חמוצים-מתוקים.{shzifim meyubashim khamutsim-metukim.}/0,1
 tr: Ekşili tatlı/0 ; kuru erik./1
-= 1569 Not blueberry!
+= 1571 Not blueberry!
 pt: Não é/0 ; mirtilo!/1
 fa: بلوبری نیست!{bluberi nist!}/0,1
 fw: بلوبری نیست! || bluberi nist!
@@ -43,7 +43,7 @@ eg: مش بلوبيري! || mish blūberi!
 ms: مو بلوبيري! || mū blūberi!
 he: לא אוכמניות!{lo okhmaniyot!}/0,1
 tr: Yaban mersini/1 ; değil!/0
-= 1570 But it looks kind of hard to eat.
+= 1572 But it looks kind of hard to eat.
 pt: Mas/0 ; parece/1 ; meio difícil de comer./2
 fa: ولی به نظر یه کم سخته خوردنش.{vali be nazar ye kam sakhte khordanesh.}/0,1,2
 fw: ولی به نظر یه کم سخته خوردنش. || vali be nazar ye kam sakhte khordanesh.
@@ -52,7 +52,7 @@ eg: بس شكله صعب شوية في الأكل. || bas shaklu ṣaʿb shwayya
 ms: بس شكله صعب شوي ينأكل. || bas shaklah ṣaʿb shway yinʾakil.
 he: אבל זה נראה קצת קשה לאכילה.{aval ze nire ktsat kashe la-akhila.}/0,1,2
 tr: Ama/0 ; yemesi biraz zor/2 ; görünüyor./1
-= 1571 Here in Chinatown, everyone speaks Cantonese.
+= 1573 Here in Chinatown, everyone speaks Cantonese.
 pt: Aqui em Chinatown/0 ; todo mundo/1 ; fala cantonês./2
 fa: اینجا تو محله‌ی چینی‌ها همه کانتونی حرف می‌زنن.{injā tu mahalle-ye chini-hā hame kāntoni harf mizanan.}/0,1,2
 fw: اینجا تو محله‌ی چینی‌ها همه کانتونی حرف می‌زنن. || injā tu mahalle-ye chini-hā hame kāntoni harf mizanan.

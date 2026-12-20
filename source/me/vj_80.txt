@@ -1,15 +1,15 @@
-= 1554 This egg waffle is fresh out of the oven.
+= 1556 This egg waffle is fresh out of the oven.
 vi: Bánh trứng gà non này/0 ; vừa/1 ; mới ra lò./2
 ja: このエッグワッフルは{kono eggu waffuru wa}/0 ; 焼きたて{yakitate}/2 ; です。{desu}/1
-= 1555 Fresh out of the oven and piping hot!
+= 1557 Fresh out of the oven and piping hot!
 vi: Mới ra lò,/0 ; nóng hổi!/1
 ja: 焼きたて{yakitate}/0 ; アツアツ！{atsu atsu}/1
-= 1556 It's so hot, I can't hold it!
+= 1558 It's so hot, I can't hold it!
 vi: Nóng quá,/0 ; cầm không nổi!/1
 ja: 熱すぎて{atsusugite}/0 ; 持てない！{motenai}/1
-= 1557 Is it good?
+= 1559 Is it good?
 vi: Ngon không?/0
 ja: おいしい？{oishii}/0
-= 1558 So good!
+= 1560 So good!
 vi: Ngon quá!/0
 ja: おいしい！{oishii}/0

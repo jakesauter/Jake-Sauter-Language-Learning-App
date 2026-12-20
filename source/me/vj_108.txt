@@ -1,9 +1,9 @@
-= 1717 It's starting to snow.
+= 1719 It's starting to snow.
 vi: Bắt đầu/0 ; có tuyết rơi/1 ; rồi./2
 ja: 雪が{yuki ga}/1 ; 降り始めた。{furihajimeta}/0,2
-= 1718 This scenery is wrapped in silver and white.
+= 1720 This scenery is wrapped in silver and white.
 vi: Phong cảnh này/0,1 ; thật là/2 ; phủ một màu trắng bạc./3
 ja: この景色は{kono keshiki wa}/0,1 ; 本当に{hontō ni}/2 ; 一面の銀世界だ。{ichimen no gin sekai da}/3
-= 1719 I don't know what flower this is.
+= 1721 I don't know what flower this is.
 vi: Không biết/0 ; đây là/1 ; hoa/3 ; gì./2
 ja: 何の{nan no}/2 ; 花か{hana ka}/1,3 ; 分からない。{wakaranai}/0

@@ -1,4 +1,4 @@
-= 1531 A bowl of wonton noodles, no green onions.
+= 1533 A bowl of wonton noodles, no green onions.
 pt: Uma tigela de/0 ; macarrão com wonton,/1 ; sem cebolinha./2
 fa: یه کاسه نودل وونتون، بدون پیازچه.{ye kāse nudel-e vonton, bedun-e piyāzche.}/0,1,2
 fw: یه کاسه نودل وونتون، بدون پیازچه. || ye kāse nudel-e vonton, bedun-e piyāzche.
@@ -7,7 +7,7 @@ eg: طبق نودلز ونتون، من غير بصل أخضر. || ṭabaʾ nude
 ms: وعاء من نودلز الونتون بدون بصل أخضر. || wiʿāʾ min nūdilz al-wantūn bidūn baṣal akhḍar.
 he: קערת אטריות וונטון, בלי בצל ירוק.{ke'arat itriyot wonton, bli batsal yarok.}/0,1,2
 tr: Bir kâse/0 ; wonton erişte,/1 ; yeşil soğansız./2
-= 1532 Another iced lemon tea.
+= 1534 Another iced lemon tea.
 pt: Mais um/0 ; chá gelado de limão./1
 fa: یه چای لیموی یخ دیگه.{ye chāy-e limu-ye yakh dige.}/0,1
 fw: یه چای لیموی یخ دیگه. || ye chāy-e limu-ye yakh dige.
@@ -16,7 +16,7 @@ eg: كمان شاي ساقع بالليمون. || kamān shāy sāʾeʿ bil-lam�
 ms: شاي مثلج بالليمون آخر. || shāy muthallaj bil-laymūn ākhar.
 he: עוד תה קר עם לימון.{od te kar im limon.}/0,1
 tr: Bir/0 ; limonlu buzlu çay daha./0,1
-= 1533 No sugar, no ice.
+= 1535 No sugar, no ice.
 pt: Sem açúcar,/0 ; sem gelo./1
 fa: بدون شکر، بدون یخ.{bedun-e shekar, bedun-e yakh.}/0,1
 fw: بدون شکر، بدون یخ. || bedun-e shekar, bedun-e yakh.
@@ -25,7 +25,7 @@ eg: من غير سكر، من غير تلج. || min gēr sukkar, min gēr talg.
 ms: بدون سكر، بدون ثلج. || bidūn sukkar, bidūn thalj.
 he: בלי סוכר, בלי קרח.{bli sukar, bli kerakh.}/0,1
 tr: Şekersiz,/0 ; buzsuz./1
-= 1534 Stop ahead, please.
+= 1536 Stop ahead, please.
 pt: Para/0 ; ali na frente,/1 ; por favor./2
 fa: لطفاً جلوتر نگه دار.{lotfan jeloter negah dār.}/0,1,2
 fw: لطفاً جلوتر نگه دار. || lotfan jeloter negah dār.
@@ -34,7 +34,7 @@ eg: على جنب قدام، لو سمحت. || ʿala gamb ʾuddām, law samaḥt
 ms: توقف في الأمام من فضلك. || tawaqqaf fī al-amām min faḍlik.
 he: תעצור קדימה, בבקשה.{taatsor kadima, bevakasha.}/0,1,2
 tr: İlerde/1 ; inecek var,/0 ; lütfen./2
-= 1535 You're so cute!
+= 1537 You're so cute!
 pt: Você é/0 ; muito/1 ; fofo!/2
 fa: چقدر نازی!{cheqadr nāzi!}/0,1,2
 fw: چقدر نازی! || cheqadr nāzi!
@@ -43,7 +43,7 @@ eg: إنت عسل قوي! || inta ʿasal awi!
 ms: أنت لطيف جداً! || anta laṭīfun jiddan!
 he: אתה כל כך חמוד!{ata kol kakh khamud!}/0,1,2
 tr: Çok/1 ; tatlısın!/0,2
-= 1536 Why is my room so small?
+= 1538 Why is my room so small?
 pt: Por que/0 ; o meu quarto/1 ; é tão pequeno?/2
 fa: چرا اتاقم اینقدر کوچیکه؟{cherā otāqam inqadr kuchike?}/0,1,2
 fw: چرا اتاقم اینقدر کوچیکه؟ || cherā otāqam inqadr kuchike?

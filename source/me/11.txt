@@ -52,3 +52,21 @@ eg: إخوات || ikhwāt
 ms: إخوة || ikhwa
 he: אחים{akhim}/0,1
 tr: Kardeşler/0,1
+= 502 Dim sum
+pt: Dim sum/0,1
+fa: دیم‌سام{dim sām}/0,1
+fw: دیم‌سام || dim sām
+la: ديم سام{dim sām}/0,1
+eg: ديم سام || dim sām
+ms: ديم سام || dim sām
+he: דים סאם{dim sam}/0,1
+tr: Dim sum/0,1
+= 503 Soup dumpling (xiaolongbao)
+pt: Xiaolongbao/0,1,2
+fa: شیائولانگ‌بائو{shiyāolong bāo}/0,1,2
+fw: شیائولانگ‌بائو || shiyāolong bāo
+la: شياولونغباو{shiyāolūngbāw}/0,1,2
+eg: شياولونغباو || shiyāolūngbāw
+ms: شياولونغباو || shiyāolūngbāw
+he: שיאולונגבאו{shiaolongbao}/0,1,2
+tr: Xiaolongbao/0,1,2

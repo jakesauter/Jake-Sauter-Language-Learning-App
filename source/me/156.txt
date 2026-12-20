@@ -1,4 +1,4 @@
-= 1633 I can jump, I can crawl.
+= 1635 I can jump, I can crawl.
 pt: Sei pular,/0,1,2 ; sei engatinhar./3,4
 fa: بلدم بپرم، بلدم چهار دست و پا برم.{baladam beparam, baladam chahār dast-o pā beram.}/0,1,2,3,4
 fw: بلدم بپرم، بلدم چهار دست و پا برم. || baladam beparam, baladam chahār dast-o pā beram.
@@ -7,7 +7,7 @@ eg: أنا بعرف أنط، بعرف أحبي. || ana baʿraf anuṭṭ, baʿra
 ms: بعرف نط، بعرف أحبي. || baʿref noṭṭ, baʿref aḥbi.
 he: אני יודע לקפוץ, אני יודע לזחול.{ani yodea likpots, ani yodea lizkhol.}/0,1,2,3,4
 tr: Zıplayabilirim,/0,1,2 ; emekleyebilirim./3,4
-= 1634 I can walk, I can run.
+= 1636 I can walk, I can run.
 pt: Sei andar,/0,1,2 ; sei correr./3,4
 fa: بلدم راه برم، بلدم بدوم.{baladam rāh beram, baladam bedavam.}/0,1,2,3,4
 fw: بلدم راه برم، بلدم بدوم. || baladam rāh beram, baladam bedavam.
@@ -16,7 +16,7 @@ eg: بعرف أمشي، بعرف أجري. || baʿraf amši, baʿraf agri.
 ms: بعرف إمشي، بعرف إركض. || baʿref imši, baʿref irkoḍ.
 he: אני יודע ללכת, אני יודע לרוץ.{ani yodea lalekhet, ani yodea larutz.}/0,1,2,3,4
 tr: Yürüyebilirim,/0,1,2 ; koşabilirim./3,4
-= 1635 I can sit, I can stand.
+= 1637 I can sit, I can stand.
 pt: Sei sentar,/0,1,2 ; sei ficar de pé./3,4
 fa: بلدم بشینم، بلدم وایسم.{baladam beshinam, baladam vāysam.}/0,1,2,3,4
 fw: بلدم بشینم، بلدم وایسم. || baladam beshinam, baladam vāysam.
@@ -25,7 +25,7 @@ eg: بعرف أقعد، بعرف أقف. || baʿraf aʾʿod, baʿraf aʾaf.
 ms: بعرف إقعد، بعرف أوقف. || baʿref iʾʿod, baʿref ūʾaf.
 he: אני יודע לשבת, אני יודע לעמוד.{ani yodea lashevet, ani yodea laamod.}/0,1,2,3,4
 tr: Oturabilirim,/0,1,2 ; ayakta durabilirim./3,4
-= 1636 I can eat, I can drink.
+= 1638 I can eat, I can drink.
 pt: Sei comer,/0,1,2 ; sei beber./3,4
 fa: بلدم بخورم، بلدم بنوشم.{baladam bokhoram, baladam benusham.}/0,1,2,3,4
 fw: بلدم بخورم، بلدم بنوشم. || baladam bokhoram, baladam benusham.
@@ -34,7 +34,7 @@ eg: بعرف آكل، بعرف أشرب. || baʿraf ākul, baʿraf ašrab.
 ms: بعرف آكل، بعرف إشرب. || baʿref ākol, baʿref išrab.
 he: אני יודע לאכול, אני יודע לשתות.{ani yodea leekhol, ani yodea lishtot.}/0,1,2,3,4
 tr: Yiyebilirim,/0,1,2 ; içebilirim./3,4
-= 1637 I can talk, I can listen.
+= 1639 I can talk, I can listen.
 pt: Sei falar,/0,1,2 ; sei ouvir./3,4
 fa: بلدم حرف بزنم، بلدم گوش بدم.{baladam harf bezanam, baladam gush bedam.}/0,1,2,3,4
 fw: بلدم حرف بزنم، بلدم گوش بدم. || baladam harf bezanam, baladam gush bedam.
@@ -43,7 +43,7 @@ eg: بعرف أتكلم، بعرف أسمع. || baʿraf atkallim, baʿraf asmaʿ
 ms: بعرف إحكي، بعرف إسمع. || baʿref iḥki, baʿref ismaʿ.
 he: אני יודע לדבר, אני יודע להקשיב.{ani yodea ledaber, ani yodea lehakshiv.}/0,1,2,3,4
 tr: Konuşabilirim,/0,1,2 ; dinleyebilirim./3,4
-= 1638 I can look, I can play.
+= 1640 I can look, I can play.
 pt: Sei olhar,/0,1,2 ; sei brincar./3,4
 fa: بلدم نگاه کنم، بلدم بازی کنم.{baladam negāh konam, baladam bāzi konam.}/0,1,2,3,4
 fw: بلدم نگاه کنم، بلدم بازی کنم. || baladam negāh konam, baladam bāzi konam.
@@ -52,7 +52,7 @@ eg: بعرف أبص، بعرف ألعب. || baʿraf abuṣṣ, baʿraf alʿab.
 ms: بعرف إتطلع، بعرف إلعب. || baʿref itṭallaʿ, baʿref ilʿab.
 he: אני יודע להסתכל, אני יודע לשחק.{ani yodea lehistakel, ani yodea lesakhek.}/0,1,2,3,4
 tr: Bakabilirim,/0,1,2 ; oynayabilirim./3,4
-= 1639 I can write, I can draw.
+= 1641 I can write, I can draw.
 pt: Sei escrever,/0,1,2 ; sei desenhar./3,4
 fa: بلدم بنویسم، بلدم نقاشی کنم.{baladam benevisam, baladam naqqāshi konam.}/0,1,2,3,4
 fw: بلدم بنویسم، بلدم نقاشی کنم. || baladam benevisam, baladam naqqāshi konam.
@@ -61,7 +61,7 @@ eg: بعرف أكتب، بعرف أرسم. || baʿraf aktib, baʿraf arsim.
 ms: بعرف إكتب، بعرف إرسم. || baʿref iktob, baʿref irsom.
 he: אני יודע לכתוב, אני יודע לצייר.{ani yodea likhtov, ani yodea letsayer.}/0,1,2,3,4
 tr: Yazabilirim,/0,1,2 ; çizebilirim./3,4
-= 1640 I can read, I can sing.
+= 1642 I can read, I can sing.
 pt: Sei ler,/0,1,2 ; sei cantar./3,4
 fa: بلدم بخونم، بلدم آواز بخونم.{baladam bekhunam, baladam āvāz bekhunam.}/0,1,2,3,4
 fw: بلدم بخونم، بلدم آواز بخونم. || baladam bekhunam, baladam āvāz bekhunam.

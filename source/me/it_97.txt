@@ -1,10 +1,10 @@
-= 1651 Do you have hand-grabbed pancakes?
+= 1653 Do you have hand-grabbed pancakes?
 it: Avete/0 ; le crêpe sfogliate?/1
-= 1652 Yes, I'll make you one.
+= 1654 Yes, I'll make you one.
 it: Sì,/0 ; te/2 ; ne faccio una./1,3
-= 1653 Let me take a picture of you.
+= 1655 Let me take a picture of you.
 it: Lascia che/0 ; ti/1 ; faccia/2 ; una/3 ; foto./4
-= 1654 How much? Eight yuan.
+= 1656 How much? Eight yuan.
 it: Quanto costa?/0 ; Otto/1 ; yuan./2
-= 1655 Super tasty!
+= 1657 Super tasty!
 it: Super/0 ; buono!/1

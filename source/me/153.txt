@@ -1,4 +1,4 @@
-= 1621 Even a Super Idol's smile isn't as sweet as yours.
+= 1623 Even a Super Idol's smile isn't as sweet as yours.
 pt: Nem o sorriso/1 ; de um Super Idol/0 ; é tão doce quanto o seu./2
 fa: حتی لبخند یه سوپر آیدل هم به شیرینیِ لبخند تو نیست.{hattā labkhand-e ye super āydol ham be shirini-ye labkhand-e to nist.}/0,1,2
 fw: حتی لبخند یه سوپر آیدل هم به شیرینیِ لبخند تو نیست. || hattā labkhand-e ye super āydol ham be shirini-ye labkhand-e to nist.
@@ -7,7 +7,7 @@ eg: حتى ضحكة السوبر أيدول مش حلوة زي ضحكتك. || �
 ms: حتى ضحكة السوبر أيدول مش حلوة متل ضحكتك. || ḥatta ḍiḥkit is-super aydol miš ḥilwe mitl ḍiḥktik.
 he: אפילו החיוך של סופר איידול לא מתוק כמו שלך.{afilu ha-khiyukh shel super aydol lo matok kmo shelakh.}/0,1,2
 tr: Bir Super Idol'ün/0 ; gülüşü bile/1 ; seninki kadar tatlı değil./2
-= 1622 Even the August noon sun isn't as dazzling as you.
+= 1624 Even the August noon sun isn't as dazzling as you.
 pt: Nem o sol do meio-dia em agosto/0 ; brilha tanto quanto você./1
 fa: حتی آفتاب ظهر مرداد هم به درخشندگیِ تو نیست.{hattā āftāb-e zohr-e mordād ham be derakhshandegi-ye to nist.}/0,1
 fw: حتی آفتاب ظهر مرداد هم به درخشندگیِ تو نیست. || hattā āftāb-e zohr-e mordād ham be derakhshandegi-ye to nist.
@@ -16,7 +16,7 @@ eg: حتى شمس الضهر في أغسطس مش منورة زيك. || ḥatta 
 ms: حتى شمس الضهر بآب مش لامعة متلك. || ḥatta šams iḍ-ḍuhr bi-āb miš lāmʿa mitlak.
 he: אפילו שמש הצהריים של אוגוסט לא מסנוורת כמוך.{afilu shemesh ha-tsohorayim shel ogust lo masnaveret kmokha.}/0,1
 tr: Ağustosta öğle güneşi bile/0 ; senin kadar parlak değil./1
-= 1623 I love you, at 105 degrees!
+= 1625 I love you, at 105 degrees!
 pt: Te amo/0 ; a 105 graus!/1
 fa: عاشقتم، با ۱۰۵ درجه!{āsheghetam, bā sad o panj daraje!}/0,1
 fw: عاشقتم، با ۱۰۵ درجه! || āsheqetam, bā sad o panj daraje!

@@ -1,14 +1,14 @@
-= 1578 This is seafood.
+= 1580 This is seafood.
 it: Questo/0 ; è/1 ; frutti di mare./2
-= 1579 It grows on rocks.
+= 1581 It grows on rocks.
 it: Cresce/0,1 ; sugli scogli./2
-= 1580 Is this meat?
+= 1582 Is this meat?
 it: Questa/0 ; è/1 ; polpa?/2
-= 1581 You can't eat the outside, only the inside.
+= 1583 You can't eat the outside, only the inside.
 it: La parte esterna/0 ; non si mangia,/1 ; si mangia solo/2 ; l'interno./3
-= 1582 Turn it over and suck it out.
+= 1584 Turn it over and suck it out.
 it: Giralo/0 ; e/1 ; succhia./2
-= 1583 The bigger ones have more meat.
+= 1585 The bigger ones have more meat.
 it: Quelli più grandi/0 ; hanno più/1 ; polpa./2
-= 1584 Does it look like a hand?
+= 1586 Does it look like a hand?
 it: Sembra/0 ; una mano?/1

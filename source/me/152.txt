@@ -1,4 +1,4 @@
-= 1617 Snowflakes drift, the north wind howls.
+= 1619 Snowflakes drift, the north wind howls.
 pt: Flocos de neve caem,/0 ; o vento norte uiva./1
 fa: برف می‌باره، باد شمال زوزه می‌کشه.{barf mibāre, bād-e shomāl zuze mikeshe.}/0,1
 fw: برف می‌باره، باد شمال زوزه می‌کشه. || barf mibāre, bād-e shomāl zuze mikeshe.
@@ -7,7 +7,7 @@ eg: التلج بيطير، وريح الشمال بتعوي. || it-talg biyṭ�
 ms: التلج عم يطير، وهوا الشمال عم يعوي. || it-talj ʿam yṭīr, w hawa š-šamāl ʿam yʿawwi.
 he: פתיתי שלג מתעופפים, רוח צפונית מייללת.{ptitey sheleg mitofefim, ru'akh tsfonit meyalelet.}/0,1
 tr: Kar taneleri uçuşuyor,/0 ; poyraz uğulduyor./1
-= 1618 Heaven and earth are a vast expanse.
+= 1620 Heaven and earth are a vast expanse.
 pt: Céu e terra/0 ; são uma vasta imensidão./1
 fa: زمین و آسمون یه پهنه‌ی بی‌کرانه.{zamin o āsemun ye pahne-ye bikarāne.}/0,1
 fw: زمین و آسمون یه پهنه‌ی بی‌کرانه. || zamin o āsemun ye pahne-ye bikarāne.
@@ -16,7 +16,7 @@ eg: السما والأرض مساحة واسعة. || is-sama wil-arḍ masāḥ
 ms: السما والأرض وسيعة كتير. || is-sama wil-arḍ wsīʿa ktīr.
 he: שמיים וארץ הם מרחב אינסופי.{shamayim va-erets hem merkhav einsofi.}/0,1
 tr: Gök ve yer/0 ; uçsuz bucaksız./1
-= 1619 I love what I love, with no regrets.
+= 1621 I love what I love, with no regrets.
 pt: Amo o que amo,/0 ; sem queixas nem arrependimentos./1
 fa: هرچی دوست دارم رو دوست دارم، بی هیچ پشیمونی.{harchi dust dāram ro dust dāram, bi hich pashimuni.}/0,1
 fw: هرچی دوست دارم رو دوست دارم، بی هیچ پشیمونی. || harchi dust dāram ro dust dāram, bi hich pashimuni.
@@ -25,7 +25,7 @@ eg: بحب اللي بحبه، من غير شكوى ولا ندم. || baḥebb i
 ms: بحب يلي بحبه، بلا شكوى ولا ندم. || bḥebb yalli bḥebbo, bala šakwa wala nadam.
 he: אני אוהב את מה שאני אוהב, בלי תלונות ובלי חרטות.{ani ohev et ma she-ani ohev, bli tlunot u-vli kharatot.}/0,1
 tr: Sevdiğimi severim,/0 ; şikâyetsiz, pişmanlıksız./1
-= 1620 This love stays in my heart forever.
+= 1622 This love stays in my heart forever.
 pt: Este amor/0 ; fica para sempre/1 ; no meu coração./2
 fa: این عشق برای همیشه توی دلم می‌مونه.{in eshgh barāye hamishe tuye delam mimune.}/0,1,2
 fw: این عشق برای همیشه توی دلم می‌مونه. || in eshq barāye hamishe tuye delam mimune.

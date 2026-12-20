@@ -1,18 +1,18 @@
-= 1572 Give me a spoon and a fork.
+= 1574 Give me a spoon and a fork.
 vi: Đưa tôi/0 ; một cái muỗng/1 ; và/2 ; một cái nĩa./3
 ja: スプーン{supūn}/1 ; と{to}/2 ; フォークを{fōku o}/3 ; ちょうだい。{chōdai}/0
-= 1573 Where is the knife?
+= 1575 Where is the knife?
 vi: Con dao/0 ; ở đâu?/1
 ja: 包丁は{hōchō wa}/0 ; どこ？{doko}/1
-= 1574 Put the plate on the tray.
+= 1576 Put the plate on the tray.
 vi: Đặt/0 ; cái đĩa/1 ; lên khay./2
 ja: お皿を{osara o}/1 ; お盆に{obon ni}/2 ; 置いて。{oite}/0
-= 1575 The pot and the pan are on the stove.
+= 1577 The pot and the pan are on the stove.
 vi: Cái nồi/0 ; và/1 ; cái chảo/2 ; ở trên bếp./3
 ja: 鍋{nabe}/0 ; と{to}/1 ; フライパンは{furaipan wa}/2 ; コンロの上にある。{konro no ue ni aru}/3
-= 1576 Pass me the salt and pepper.
+= 1578 Pass me the salt and pepper.
 vi: Đưa tôi/0,3 ; muối/1 ; và tiêu./2
 ja: 塩{shio}/1 ; とこしょうを{to koshō o}/2 ; 取って。{totte}/0,3
-= 1577 I'll make tea in the teapot.
+= 1579 I'll make tea in the teapot.
 vi: Tôi sẽ pha trà/0,1 ; bằng ấm./2
 ja: ティーポットで{tīpotto de}/2 ; お茶をいれるね。{ocha o ireru ne}/0,1

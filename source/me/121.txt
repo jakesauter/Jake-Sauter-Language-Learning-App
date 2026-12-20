@@ -1,4 +1,4 @@
-= 1448 What does "labyrinth" mean?
+= 1450 What does "labyrinth" mean?
 pt: O que significa/1 ; "labirinto"?/0
 fa: «هزارتو» یعنی چی؟{«hezārtu» yaʿni chi?}/0,1
 fw: «هزارتو» یعنی چی؟ || «hezārtu» yaʿni chi?
@@ -7,7 +7,7 @@ eg: يعني إيه «متاهة»؟ || yaʿni ēh «matāha»?
 ms: ما معنى «متاهة»؟ || mā maʿnā «matāha»?
 he: מה זה «מבוך»?{ma ze «mavokh»?}/0,1
 tr: "Labirent"/0 ; ne demek?/1
-= 1449 That makes a lot more sense.
+= 1451 That makes a lot more sense.
 pt: Isso/0 ; faz muito mais sentido./1
 fa: این خیلی منطقی‌تره.{in kheyli manteqitare.}/0,1
 fw: این خیلی منطقی‌تره. || in kheyli manteqitare.
@@ -16,7 +16,7 @@ eg: كده منطقي أكتر بكتير. || kida manṭiʾi aktar bi-ktīr.
 ms: هذا منطقي أكثر بكثير. || hādhā manṭiqī akthar bi-kathīr.
 he: זה הרבה יותר הגיוני.{ze harbe yoter hegyoni.}/0,1
 tr: Bu/0 ; çok daha mantıklı./1
-= 1450 I want to be your husband.
+= 1452 I want to be your husband.
 pt: Eu quero/0 ; ser/1 ; seu marido./2
 fa: می‌خوام شوهرت بشم.{mikhām shohar-et besham.}/0,1,2
 fw: می‌خوام شوهرت بشم. || mikhām shohar-et besham.
@@ -25,7 +25,7 @@ eg: عايز أبقى جوزك. || ʿāyiz abʾa gōzik.
 ms: أريد أن أكون زوجك. || urīdu an akūna zawjaki.
 he: אני רוצה להיות בעלך.{ani rotse lihyot baʿalekh.}/0,1,2
 tr: Senin kocan/2 ; olmak/1 ; istiyorum./0
-= 1451 It depends on the context.
+= 1453 It depends on the context.
 pt: Depende/0 ; do contexto./1
 fa: بستگی به متن داره.{bastegi be matn dāre.}/0,1
 fw: بستگی به متن داره. || bastegi be matn dāre.

@@ -1,8 +1,8 @@
-= 1647 Years cross countless rivers and mountains.
+= 1649 Years cross countless rivers and mountains.
 it: Gli anni/0 ; attraversano/1 ; mille fiumi/2 ; e montagne./3
-= 1648 Our culture flows quietly, without end.
+= 1650 Our culture flows quietly, without end.
 it: La nostra cultura/0 ; scorre/2 ; in silenzio,/1 ; senza fine./3
-= 1649 Five thousand years are hidden in everyday life.
+= 1651 Five thousand years are hidden in everyday life.
 it: Cinquemila anni/0 ; si nascondono/1 ; nella/2,4 ; vita di ogni giorno./3
-= 1650 A tender thread has never broken.
+= 1652 A tender thread has never broken.
 it: Un filo/0 ; di tenerezza/1 ; non si è mai/2 ; spezzato./3

@@ -1,21 +1,21 @@
-= 1720 This is my bag, not your bag.
+= 1722 This is my bag, not your bag.
 vi: Đây là/0,1 ; túi của tôi,/2 ; không phải/3 ; túi của anh./4
 ja: これは{kore wa}/0 ; 私のかばんで、{watashi no kaban de}/1,2 ; あなたのかばんじゃない。{anata no kaban ja nai}/3,4
-= 1721 That's your bag.
+= 1723 That's your bag.
 vi: Kia là/0,1 ; túi của anh./2
 ja: あれが{are ga}/0 ; あなたのかばんです。{anata no kaban desu}/1,2
-= 1722 There's no money in my bag.
+= 1724 There's no money in my bag.
 vi: Trong/1 ; túi tôi/0 ; không có/2 ; tiền./3
 ja: 私のかばんには{watashi no kaban ni wa}/0,1 ; お金が{okane ga}/3 ; ない。{nai}/2
-= 1723 There's a power bank in my bag.
+= 1725 There's a power bank in my bag.
 vi: Trong/1 ; túi tôi/0 ; có/2 ; sạc dự phòng./3
 ja: 私のかばんには{watashi no kaban ni wa}/0,1 ; モバイルバッテリーが{mobairu batterī ga}/3 ; ある。{aru}/2
-= 1724 And tissues.
+= 1726 And tissues.
 vi: Còn có/0 ; khăn giấy./1
 ja: それと{sore to}/0 ; ティッシュ。{tisshu}/1
-= 1725 And earphones.
+= 1727 And earphones.
 vi: Còn có/0 ; tai nghe./1
 ja: それと{sore to}/0 ; イヤホン。{iyahon}/1
-= 1726 That's all!
+= 1728 That's all!
 vi: Hết/0 ; rồi!/1
 ja: 以上！{ijō}/0,1

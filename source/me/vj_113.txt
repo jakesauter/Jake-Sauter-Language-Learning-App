@@ -1,18 +1,18 @@
-= 1764 Do you want a bag?
+= 1766 Do you want a bag?
 vi: Anh có lấy/0,1 ; túi không?/2
 ja: 袋は{fukuro wa}/2 ; ご利用ですか？{goriyō desu ka}/0,1
-= 1765 Do you speak English?
+= 1767 Do you speak English?
 vi: Anh có biết nói/0,1,2 ; tiếng Anh không?/3
 ja: 英語{eigo}/3 ; 話せますか？{hanasemasu ka}/0,1,2
-= 1766 A little bit.
+= 1768 A little bit.
 vi: Một chút./0,1
 ja: 少しだけ。{sukoshi dake}/0,1
-= 1767 Do you have something to change the direction of the AC?
+= 1769 Do you have something to change the direction of the AC?
 vi: Có/0 ; cái gì/1 ; để/2 ; đổi/3 ; hướng gió/5 ; máy lạnh không?/4
 ja: エアコンの{eakon no}/4 ; 風向きを{kazamuki o}/5 ; 変える{kaeru}/2,3 ; もの{mono}/1 ; ありますか？{arimasu ka}/0
-= 1768 Like a cover.
+= 1770 Like a cover.
 vi: Kiểu như/0,3 ; một/1 ; cái bọc./2
 ja: カバー{kabā}/2 ; みたいな{mitai na}/0,3 ; ものです。{mono desu}/1
-= 1769 But not a normal cover.
+= 1771 But not a normal cover.
 vi: Nhưng/0 ; không phải/1 ; cái bọc/3 ; bình thường./2
 ja: でも{demo}/0 ; 普通の{futsū no}/2 ; カバーじゃ{kabā ja}/3 ; ないです。{nai desu}/1

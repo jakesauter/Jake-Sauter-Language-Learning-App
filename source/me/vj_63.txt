@@ -1,18 +1,18 @@
-= 1454 Auntie, what are you selling?
+= 1456 Auntie, what are you selling?
 vi: Cô/0 ; bán/1 ; gì?/2
 ja: おばさん、{obasan}/0 ; 何を{nani o}/2 ; 売ってるんですか？{utteru n desu ka}/1
-= 1455 It's palm sugar.
+= 1457 It's palm sugar.
 vi: Là/0 ; đường thốt nốt./1
 ja: パームシュガー{pāmu shugā}/1 ; です。{desu}/0
-= 1456 That's the tree people make sugar from.
+= 1458 That's the tree people make sugar from.
 vi: Cây đó/0 ; người ta/1 ; làm đường á./2
 ja: あの木から{ano ki kara}/0 ; みんな{minna}/1 ; 砂糖を作るんです。{satō o tsukuru n desu}/2
-= 1457 Yes, just scan the code.
+= 1459 Yes, just scan the code.
 vi: Đúng rồi,/0 ; quét/1 ; mã./2
 ja: はい、{hai}/0 ; コードを{kōdo o}/2 ; スキャンしてください。{sukyan shite kudasai}/1
-= 1458 What did you give her earlier?
+= 1460 What did you give her earlier?
 vi: Hồi nãy/0 ; cháu cho người ta/1 ; gì?/2
 ja: さっき{sakki}/0 ; あの人に{ano hito ni}/1 ; 何をあげたの？{nani o ageta no}/2
-= 1459 Can I try it once?
+= 1461 Can I try it once?
 vi: Em/0 ; làm thử một lần/1 ; được không?/2
 ja: 一回{ikkai}/1 ; やってみてもいい？{yatte mite mo ii}/0,2

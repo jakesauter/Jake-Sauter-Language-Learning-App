@@ -1,4 +1,4 @@
-= 700 Our lives are destined to be full of ups and downs.
+= 702 Our lives are destined to be full of ups and downs.
 pt: Nossa vida está destinada a ter altos e baixos./0,1,2,3
 fa: سرنوشت ما پر از فراز و نشیب است.{sarnevesht-e mā por az farāz o nashib ast.}/0,1,2,3
 fw: زندگی‌مون پر از بالا و پایینه. || zendegimun por az bālā o pāyine.
@@ -7,7 +7,7 @@ eg: حياتنا مكتوب عليها طلوع ونزول. || ḥayātna maktū
 ms: كُتب على حياتنا أن تكون مليئة بالتقلبات. || kutiba 'alā ḥayātinā an takūna malī'atan bit-taqallubāt.
 he: נגזר עלינו שהחיים יהיו מלאי עליות ומורדות.{nigzar aleinu she-ha-ḥayim yihyu mle'ei aliyot u-moradot.}/0,1,2,3
 tr: Hayatımız iniş çıkışlarla dolu olmaya yazılmış./0,1,2,3
-= 701 We came crying; we must walk on smiling.
+= 703 We came crying; we must walk on smiling.
 pt: Chegamos chorando, temos que seguir sorrindo./0,1,2,3,4
 fa: گریه‌کنان آمدیم، باید خندان بگذریم.{gerye-konān āmadim, bāyad khandān bogzarim.}/0,1,2,3,4
 fw: گریه‌کنان اومدیم، باید خندون رد شیم. || gerye-konān umadim, bāyad khandun rad shim.
@@ -16,7 +16,7 @@ eg: جينا بنعيط، لازم نكمل واحنا بنضحك. || gīna bin'
 ms: جئنا باكين، ويجب أن نمضي مبتسمين. || ji'nā bākīn, wa-yajibu an namḍiya mubtasimīn.
 he: באנו בבכי, צריך להמשיך בחיוך.{banu bi-vekhi, tsarich lehamshich be-ḥiyuch.}/0,1,2,3,4
 tr: Ağlayarak geldik, gülümseyerek yürümeliyiz./0,1,2,3,4
-= 702 Oh friends, let's always remember this together.
+= 704 Oh friends, let's always remember this together.
 pt: Amigos, vamos sempre lembrar disso juntos./0,1,2,3
 fa: دوستان، بیایید با هم همیشه این را به یاد داشته باشیم.{dustān, biyāyid bā ham hamishe in rā be yād dāshte bāshim.}/0,1,2,3
 fw: رفقا، بیاین با هم همیشه یادمون بمونه. || rofaghā, biyāyn bā ham hamishe yādemun bemune.
@@ -25,7 +25,7 @@ eg: يا صحابي، يلا نفتكر ده مع بعض على طول. || yā �
 ms: يا أصدقاء، لنتذكر هذا معاً دائماً. || yā aṣdiqā', li-natadhakkar hādhā ma'an dā'iman.
 he: חברים, בואו נזכור את זה תמיד ביחד.{ḥaverim, bo'u nizkor et ze tamid be-yaḥad.}/0,1,2,3
 tr: Dostlar, bunu hep birlikte hiç unutmayalım./0,1,2,3
-= 703 Our brotherhood will last a lifetime.
+= 705 Our brotherhood will last a lifetime.
 pt: Nossa irmandade vai durar a vida toda./0,1,2,3
 fa: برادری ما یک عمر می‌ماند.{barādari-ye mā yek omr mimānad.}/0,1,2,3
 fw: رفاقتمون یه عمر می‌مونه. || refāghatemun ye omr mimune.
@@ -34,7 +34,7 @@ eg: أخوّتنا هتفضل العمر كله. || akhuwwetna hatefḍal el-'om
 ms: أخوّتنا ستدوم مدى الحياة. || ukhuwwatunā sa-tadūmu madā al-ḥayāh.
 he: האחווה שלנו תימשך כל החיים.{ha-aḥava shelanu timashech kol ha-ḥayim.}/0,1,2,3
 tr: Kardeşliğimiz bir ömür sürecek./0,1,2,3
-= 704 I love you.
+= 706 I love you.
 pt: Eu te amo./0,1,2
 fa: دوستت دارم.{dustat dāram.}/0,1,2
 fw: دوستت دارم. || dustet dāram.
@@ -43,7 +43,7 @@ eg: بحبك. || baḥebbak.
 ms: أحبك. || uḥibbuk.
 he: אני אוהב אותך.{ani ohev otach.}/0,1,2
 tr: Seni seviyorum./0,1,2
-= 705 May your grand plans come true!
+= 707 May your grand plans come true!
 pt: Que seus grandes planos se realizem!/0,1,2
 fa: امیدوارم نقشه‌های بزرگت محقق شوند!{omidvāram naqshe-hā-ye bozorgat mohaqqaq shavand!}/0,1,2
 fw: ایشالا نقشه‌های بزرگت جور شه! || ishallā naqshe-hā-ye bozorgat jur she!
@@ -52,7 +52,7 @@ eg: ربنا يحقّق أحلامك الكبيرة! || rabbena yḥa''a' aḥl�
 ms: أتمنى أن تتحقّق خططك الكبيرة! || atamannā an tataḥaqqaqa khuṭaṭuka al-kabīra!
 he: שהתוכניות הגדולות שלך יתגשמו!{she-ha-tokhniyot ha-gdolot shelkha yitgashmu!}/0,1,2
 tr: Büyük planların gerçek olsun!/0,1,2
-= 706 Singing karaoke in the villa.
+= 708 Singing karaoke in the villa.
 pt: Cantando karaokê na mansão./0,1,2,3
 fa: کارائوکه خواندن توی ویلا.{kārāoke khāndan tu-ye vilā.}/0,1,2,3
 fw: کارائوکه خوندن تو ویلا. || kārāoke khundan tu vilā.
@@ -61,7 +61,7 @@ eg: بنغنّي كاريوكي في الفيلا. || bin-ghanni karaoke fil-vil
 ms: نغنّي الكاريوكي في الفيلا. || nughannī al-kārīyūkī fī al-fīlā.
 he: שרים קריוקי בווילה.{sharim karioki ba-vila.}/0,1,2,3
 tr: Villada karaoke yapıyoruz./0,1,2,3
-= 707 There's a silver arowana in the pond.
+= 709 There's a silver arowana in the pond.
 pt: Tem um aruanã prateado no lago./0,1,2,3
 fa: توی حوض یک ماهی آروانای نقره‌ای هست.{tu-ye howz yek māhi-ye ārovānā-ye noqre'i hast.}/0,1,2,3
 fw: تو حوض یه ماهی آروانای نقره‌ای هست. || tu howz ye māhi-ye ārovānā-ye noqre'i hast.
@@ -70,7 +70,7 @@ eg: فيه سمكة أروانا فضّي في الحوض. || fīh samaka arowan
 ms: هناك سمكة أروانا فضية في البركة. || hunāka samakat arūwānā fiḍḍiyya fī al-birka.
 he: יש דג ארוואנה כסוף בבריכה.{yesh dag arowana kasuf ba-breikha.}/0,1,2,3
 tr: Havuzda gümüş bir arowana var./0,1,2,3
-= 708 Even Guan Gong nods: you've got real skill.
+= 710 Even Guan Gong nods: you've got real skill.
 pt: Até Guan Gong concorda: você manda bem de verdade./0,1,2,3
 fa: حتی گوان گونگ هم سر تکان می‌دهد: واقعاً کاربلدی.{hattā Guān Gong ham sar tekān midahad: vāqe'an kārbaladi.}/0,1,2,3
 fw: حتی گوان گونگ هم سر تکون می‌ده: واقعاً کاربلدی. || hattā Guān Gong ham sar tekun mide: vāqe'an kārbaladi.
@@ -79,7 +79,7 @@ eg: حتى جوان جونج بيهزّ راسه: إنت جامد بجد. || ḥ
 ms: حتى غوان غونغ يومئ برأسه: أنت ماهر حقاً. || ḥattā Guān Gūng yūmi'u bi-ra'sih: anta māhirun ḥaqqan.
 he: אפילו גואן גונג מהנהן: יש לך כישרון אמיתי.{afilu Guan Gong mehanhen: yesh lekha kishron amiti.}/0,1,2,3
 tr: Guan Gong bile başını sallıyor: gerçekten yeteneklisin./0,1,2,3
-= 709 Good luck won't always be on your side.
+= 711 Good luck won't always be on your side.
 pt: A sorte nem sempre vai estar do seu lado./0,1,2,3
 fa: بخت همیشه با تو یار نیست.{bakht hamishe bā to yār nist.}/0,1,2,3
 fw: شانس همیشه باهات یار نیست. || shāns hamishe bāhāt yār nist.
@@ -88,7 +88,7 @@ eg: الحظ مش دايماً معاك. || el-ḥaẓẓ mesh dayman ma'āk.
 ms: الحظ لن يكون دائماً في صفّك. || al-ḥaẓẓ lan yakūna dā'iman fī ṣaffik.
 he: המזל לא תמיד יהיה לצידך.{ha-mazal lo tamid yihye le-tsidkha.}/0,1,2,3
 tr: Şans her zaman senden yana olmaz./0,1,2,3
-= 710 If you're going to play, play big.
+= 712 If you're going to play, play big.
 pt: Se é para jogar, jogue alto./0,1,2,3
 fa: اگر قرار است بازی کنی، بزرگ بازی کن.{agar qarār ast bāzi koni, bozorg bāzi kon.}/0,1,2,3
 fw: اگه قراره بازی کنی، بزرگ بازی کن. || age qarāre bāzi koni, bozorg bāzi kon.

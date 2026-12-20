@@ -1,18 +1,18 @@
-= 1598 Okay, sure.
+= 1600 Okay, sure.
 vi: Vâng, được ạ./0
 ja: はい、わかりました。{hai, wakarimashita}/0
-= 1599 Got it.
+= 1601 Got it.
 vi: Đã nhận./0
 ja: 了解です。{ryoukai desu}/0
-= 1600 That's right.
+= 1602 That's right.
 vi: Đúng rồi./0
 ja: その通りです。{sono toori desu}/0
-= 1601 Understood.
+= 1603 Understood.
 vi: Hiểu rồi./0
 ja: 承知しました。{shouchi shimashita}/0
-= 1602 Right away.
+= 1604 Right away.
 vi: Ngay lập tức./0
 ja: すぐにやります。{sugu ni yarimasu}/0
-= 1603 No problem!
+= 1605 No problem!
 vi: Không/0 ; vấn đề gì!/1
 ja: 問題{mondai}/1 ; ないです！{nai desu}/0

@@ -1,12 +1,12 @@
-= 1641 Do you speak Arabic?
+= 1643 Do you speak Arabic?
 tl: Marunong ka bang magsalita/0,1,2 ; ng Arabic?/3
-= 1642 Yes, I know Arabic.
+= 1644 Yes, I know Arabic.
 tl: Oo,/0 ; marunong ako/1,2 ; ng Arabic./3
-= 1643 I speak Arabic.
+= 1645 I speak Arabic.
 tl: Nagsasalita ako/0,1 ; ng Arabic./2
-= 1644 Great job, Simon!
+= 1646 Great job, Simon!
 tl: Ang galing mo,/0 ; Simon!/1
-= 1645 Thank you, but who are you?
+= 1647 Thank you, but who are you?
 tl: Salamat,/0 ; pero/1 ; sino/4 ; ka?/2,3
-= 1646 Okay, I'll download your app then.
+= 1648 Okay, I'll download your app then.
 tl: Sige,/0 ; ida-download ko na lang/1,2,3 ; ang app mo./4,5

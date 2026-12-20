@@ -1,10 +1,10 @@
-= 1608 Of course I know it!
+= 1610 Of course I know it!
 it: Certo che/0 ; la conosco!/1
-= 1609 Even if I have dinner alone, I'll get used to it.
+= 1611 Even if I have dinner alone, I'll get used to it.
 it: Anche se/0 ; ceno da sola,/1 ; mi ci abituerò./2
-= 1610 I know how to enjoy being alone.
+= 1612 I know how to enjoy being alone.
 it: So/0 ; godermi/1 ; la solitudine./2
-= 1611 Even if I can't sleep late at night…
+= 1613 Even if I can't sleep late at night…
 it: Anche se/0 ; non riesco a dormire/2 ; a notte fonda…/1
-= 1612 I found the one I love.
+= 1614 I found the one I love.
 it: Ho trovato/0 ; chi amo./1

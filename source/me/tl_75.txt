@@ -1,12 +1,12 @@
-= 1531 A bowl of wonton noodles, no green onions.
+= 1533 A bowl of wonton noodles, no green onions.
 tl: Isang mangkok/0 ; ng wonton noodles,/1 ; walang sibuyas na mura./2
-= 1532 Another iced lemon tea.
+= 1534 Another iced lemon tea.
 tl: Isa pang/0 ; iced lemon tea./1
-= 1533 No sugar, no ice.
+= 1535 No sugar, no ice.
 tl: Walang asukal,/0 ; walang yelo./1
-= 1534 Stop ahead, please.
+= 1536 Stop ahead, please.
 tl: Para/0 ; diyan sa unahan,/1 ; po./2
-= 1535 You're so cute!
+= 1537 You're so cute!
 tl: Ang/1 ; cute/2 ; mo!/0
-= 1536 Why is my room so small?
+= 1538 Why is my room so small?
 tl: Bakit/0 ; ang liit/2 ; ng kuwarto ko?/1

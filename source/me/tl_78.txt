@@ -1,12 +1,12 @@
-= 1548 This is roast goose over rice.
+= 1550 This is roast goose over rice.
 tl: Ito ay/0 ; inihaw na gansa/1 ; sa kanin./2
-= 1549 Paper-wrapped spare ribs.
+= 1551 Paper-wrapped spare ribs.
 tl: Tadyang ng baboy/1 ; na nakabalot sa papel./0
-= 1550 Baby abalone over rice.
+= 1552 Baby abalone over rice.
 tl: Maliit na abalone/0 ; sa kanin./1
-= 1551 White-cut chicken over rice.
+= 1553 White-cut chicken over rice.
 tl: Nilagang manok/0 ; sa kanin./1
-= 1552 And this signature mantis shrimp.
+= 1554 And this signature mantis shrimp.
 tl: At/0 ; itong/1 ; espesyal na/2 ; mantis shrimp./3
-= 1553 Here's your food, enjoy!
+= 1555 Here's your food, enjoy!
 tl: Heto na ang pagkain,/0 ; kain na po!/1,2

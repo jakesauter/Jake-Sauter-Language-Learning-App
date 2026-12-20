@@ -1,12 +1,12 @@
-= 1537 I can't leave without a sugarcane juice.
+= 1539 I can't leave without a sugarcane juice.
 tl: Hindi ako aalis/0 ; nang walang/1 ; katas ng tubo./2
-= 1538 I'll take this.
+= 1540 I'll take this.
 tl: Kukunin ko/0 ; ito./1
-= 1539 They have egg rolls here too.
+= 1541 They have egg rolls here too.
 tl: May/0 ; lumpia/1 ; rin dito./2
-= 1540 You've got everything here!
+= 1542 You've got everything here!
 tl: Lahat/1 ; may/0 ; dito!/2
-= 1541 Busy store, uncle!
+= 1543 Busy store, uncle!
 tl: Dami ng tao sa tindahan,/0 ; tito!/1
-= 1542 Bye, uncle!
+= 1544 Bye, uncle!
 tl: Paalam,/0 ; tito!/1

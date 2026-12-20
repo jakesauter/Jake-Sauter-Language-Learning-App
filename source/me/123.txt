@@ -1,4 +1,4 @@
-= 1454 Auntie, what are you selling?
+= 1456 Auntie, what are you selling?
 pt: Senhora,/0 ; o que/2 ; a senhora vende?/1
 fa: خانم، چی می‌فروشید؟{khānom, chi mifrushid?}/0,1,2
 fw: خانم، چی می‌فروشید؟ || khānom, chi mifrushid?
@@ -7,7 +7,7 @@ eg: يا طنط، بتبيعي إيه؟ || ya tant, bitbīʿi ēh?
 ms: يا خالة، ماذا تبيعين؟ || yā khāla, mādhā tabīʿīn?
 he: דודה, מה את מוכרת?{doda, ma at mokheret?}/0,1,2
 tr: Teyze,/0 ; ne/2 ; satıyorsunuz?/1
-= 1455 It's palm sugar.
+= 1457 It's palm sugar.
 pt: É/0 ; açúcar de palma./1
 fa: شکر نخله.{shekar-e nakhle.}/0,1
 fw: شکر نخله. || shekar-e nakhle.
@@ -16,7 +16,7 @@ eg: ده سكر نخل. || da sukkar nakhl.
 ms: إنه سكر النخيل. || innahu sukkaru n-nakhīl.
 he: זה סוכר דקלים.{ze sukar dkalim.}/0,1
 tr: Bu/0 ; palmiye şekeri./1
-= 1456 That's the tree people make sugar from.
+= 1458 That's the tree people make sugar from.
 pt: Daquela árvore/0 ; o pessoal/1 ; faz açúcar./2
 fa: مردم از اون درخت شکر درست می‌کنن.{mardom az un derakht shekar dorost mikonan.}/0,1,2
 fw: مردم از اون درخت شکر درست می‌کنن. || mardom az un derakht shekar dorost mikonan.
@@ -25,7 +25,7 @@ eg: دي الشجرة اللي الناس بيعملوا منها سكر. || di 
 ms: تلك هي الشجرة التي يصنع منها الناس السكر. || tilka hiya sh-shajaratu llatī yaṣnaʿu minhā n-nāsu s-sukkar.
 he: מהעץ הזה מכינים סוכר.{me-ha-ets ha-ze mekhinim sukar.}/0,1,2
 tr: O ağaçtan/0 ; insanlar/1 ; şeker yapıyor./2
-= 1457 Yes, just scan the code.
+= 1459 Yes, just scan the code.
 pt: Isso,/0 ; é só escanear/1 ; o código./2
 fa: آره، کد رو اسکن کن.{āre, kod ro eskan kon.}/0,1,2
 fw: آره، کد رو اسکن کن. || āre, kod ro eskan kon.
@@ -34,7 +34,7 @@ eg: أيوه، امسح الكود. || aywa, imsaḥ il-kōd.
 ms: نعم، امسح الرمز فقط. || naʿam, imsaḥ ar-ramza faqaṭ.
 he: כן, פשוט תסרוק את הקוד.{ken, pashut tisrok et ha-kod.}/0,1,2
 tr: Evet,/0 ; kodu/2 ; okutun yeter./1
-= 1458 What did you give her earlier?
+= 1460 What did you give her earlier?
 pt: O que/2 ; você deu pra ela/1 ; agora há pouco?/0
 fa: الان چی بهش دادی؟{alān chi behesh dādi?}/0,1,2
 fw: الان چی بهش دادی؟ || alān chi behesh dādi?
@@ -43,7 +43,7 @@ eg: إديتها إيه من شوية؟ || iddetha ēh min shwayya?
 ms: ماذا أعطيتها قبل قليل؟ || mādhā aʿṭaytahā qabla qalīl?
 he: מה נתת לה קודם?{ma natata la kodem?}/0,1,2
 tr: Az önce/0 ; ona/1 ; ne verdin?/2
-= 1459 Can I try it once?
+= 1461 Can I try it once?
 pt: Posso/0,2 ; tentar uma vez?/1
 fa: می‌تونم یه بار امتحان کنم؟{mitunam ye bār emtehān konam?}/0,1,2
 fw: می‌تونم یه بار امتحان کنم؟ || mitunam ye bār emtehān konam?

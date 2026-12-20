@@ -1,13 +1,13 @@
 
-= 1690 Take him far away.
+= 1692 Take him far away.
 it: Portalo/0,1 ; via lontano./2
-= 1691 He is bad luck.
+= 1693 He is bad luck.
 it: Lui/0 ; porta/1 ; sfortuna./2
-= 1692 And I don't want him.
+= 1694 And I don't want him.
 it: E/0 ; io/1 ; non lo voglio./2,3
-= 1693 My biggest revenge will be that you stay with him,
+= 1695 My biggest revenge will be that you stay with him,
 it: La mia/0 ; più grande/1 ; vendetta/2 ; sarà/3 ; che tu/4 ; resti/6 ; con lui,/5
-= 1694 that as the years go by, you find out he lied to you.
+= 1696 that as the years go by, you find out he lied to you.
 it: che con il passare/0 ; degli anni/1 ; tu/2 ; scopra/3 ; il suo/4 ; inganno./5
-= 1695 It's really hard to sing.
+= 1697 It's really hard to sing.
 it: È molto/0 ; difficile/1 ; da cantare./2

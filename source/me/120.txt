@@ -1,4 +1,4 @@
-= 1447 Actually, what's so scary about rain?
+= 1449 Actually, what's so scary about rain?
 pt: Na verdade,/0 ; o que tem de/2 ; tão assustador/3 ; na chuva?/1
 fa: اصلاً بارون چه ترسی داره؟{asalan bārun che tarsi dāre?}/0,1,2,3
 fw: اصلاً بارون چه ترسی داره؟ || asalan bārun che tarsi dāre?

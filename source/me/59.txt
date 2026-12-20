@@ -1,4 +1,4 @@
-= 891 This week I'll cook turkey chili.
+= 893 This week I'll cook turkey chili.
 pt: Esta semana vou fazer chili de peru./0,1,2,4,3
 fa: این هفته چیلی بوقلمون درست می‌کنم.{in hafte chili-ye buqalamun dorost mikonam.}/4,3,2,0,1
 fw: این هفته چیلی بوقلمون درست می‌کنم. || in hafte chili-ye buqalamun dorost mikonam.
@@ -7,7 +7,7 @@ eg: الأسبوع ده هطبخ تشيلي رومي. || il-usbū' da haṭbukh 
 ms: هذا الأسبوع سأطبخ تشيلي الديك الرومي. || hādhā al-usbū' sa-aṭbukhu chili ad-dīk ar-rūmī.
 he: השבוע אני אבשל צ'ילי הודו.{hashavua ani avashel chili hodu.}/0,1,2,4,3
 tr: Bu hafta hindi chili yapacağım./3,4,2,1,0
-= 892 It has tomato sauce, kidney beans, chicken broth and onions.
+= 894 It has tomato sauce, kidney beans, chicken broth and onions.
 pt: Tem molho de tomate, feijão vermelho, caldo de galinha e cebola./0,1,2,3,4,5
 fa: توش رب گوجه، لوبیا قرمز، آب مرغ و پیاز داره.{tush rob-e gowje, lubiyā qermez, āb-e morgh va piyāz dāre.}/0,1,2,3,4,5
 fw: توش رب گوجه، لوبیا قرمز، آب مرغ و پیاز داره. || tush rob-e gowje, lubiyā qermez, āb-e morgh va piyāz dāre.
@@ -16,7 +16,7 @@ eg: فيه صلصة طماطم، فاصوليا حمرا، شوربة فراخ �
 ms: فيه صلصة طماطم وفاصولياء حمراء ومرق دجاج وبصل. || fīhi ṣalṣat ṭamāṭim wa-fāṣūliyā' ḥamrā' wa-maraq dajāj wa-baṣal.
 he: יש בו רוטב עגבניות, שעועית אדומה, מרק עוף ובצל.{yesh bo rotev agvaniyot, she'u'it aduma, marak of u'vatsal.}/0,1,2,3,4,5
 tr: İçinde domates sosu, barbunya, tavuk suyu ve soğan var./0,1,2,3,4,5
-= 893 For snacks, I'll eat carrots and brownies.
+= 895 For snacks, I'll eat carrots and brownies.
 pt: De lanche, vou comer cenoura e brownie./1,0,2,3,4,5
 fa: برای میان‌وعده هویج و براونی می‌خورم.{barāye miyānvade havij va brāuni mikhoram.}/1,3,4,5,0,2
 fw: برای میان‌وعده هویج و براونی می‌خورم. || barāye miyānvade havij va brāuni mikhoram.
@@ -25,7 +25,7 @@ eg: كسناكس هاكل جزر وبراونيز. || ka-snacks hākul gazar w b
 ms: كوجبة خفيفة سآكل الجزر والبراونيز. || ka-wajba khafīfa sa-ākulu al-jazar wal-brownies.
 he: בתור חטיף אני אוכל גזר ובראוניז.{betor chatif ani ochel gezer u'brownies.}/1,0,2,3,4,5
 tr: Atıştırmalık olarak havuç ve brownie yiyeceğim./1,3,4,5,0,2
-= 894 Lots of brownies!
+= 896 Lots of brownies!
 pt: Muito brownie!/0,1
 fa: کلی براونی!{kolli brāuni!}/0,1
 fw: کلی براونی! || kolli brāuni!

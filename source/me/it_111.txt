@@ -1,12 +1,12 @@
-= 1764 Do you want a bag?
+= 1766 Do you want a bag?
 it: Vuoi/0,1 ; una busta?/2
-= 1765 Do you speak English?
+= 1767 Do you speak English?
 it: Parli/0,1,2 ; inglese?/3
-= 1766 A little bit.
+= 1768 A little bit.
 it: Un pochino./0,1
-= 1767 Do you have something to change the direction of the AC?
+= 1769 Do you have something to change the direction of the AC?
 it: Avete/0 ; qualcosa/1 ; per/2 ; cambiare/3 ; la direzione dell'aria/5 ; del condizionatore?/4
-= 1768 Like a cover.
+= 1770 Like a cover.
 it: Tipo/0,3 ; una/1 ; copertura./2
-= 1769 But not a normal cover.
+= 1771 But not a normal cover.
 it: Ma/0 ; non/1 ; una copertura/3 ; normale./2

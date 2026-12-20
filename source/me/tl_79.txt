@@ -1,10 +1,10 @@
-= 1554 This egg waffle is fresh out of the oven.
+= 1556 This egg waffle is fresh out of the oven.
 tl: Itong egg waffle/0 ; ay/1 ; bagong luto./2
-= 1555 Fresh out of the oven and piping hot!
+= 1557 Fresh out of the oven and piping hot!
 tl: Bagong luto/0 ; at mainit-init pa!/1
-= 1556 It's so hot, I can't hold it!
+= 1558 It's so hot, I can't hold it!
 tl: Ang init,/0 ; hindi ko mahawakan!/1
-= 1557 Is it good?
+= 1559 Is it good?
 tl: Masarap ba?/0
-= 1558 So good!
+= 1560 So good!
 tl: Ang sarap!/0

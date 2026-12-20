@@ -1,4 +1,4 @@
-= 1590 Sorry, my Chinese is not good.
+= 1592 Sorry, my Chinese is not good.
 pt: Desculpa,/0 ; meu chinês/1 ; não é bom./2
 fa: ببخشید، چینیِ من خوب نیست.{bebakhshid, chini-ye man khub nist.}/0,1,2
 fw: ببخشید، چینیِ من خوب نیست. || bebakhshid, chini-ye man khub nist.
@@ -7,7 +7,7 @@ eg: آسف، الصيني بتاعي مش كويس. || āsif, iṣ-ṣīni btā�
 ms: آسف، صيني مش منيح. || āsif, ṣīni miš mnīḥ.
 he: סליחה, הסינית שלי לא טובה.{slikha, ha-sinit sheli lo tova.}/0,1,2
 tr: Özür dilerim,/0 ; Çincem/1 ; iyi değil./2
-= 1591 Sorry, sorry!
+= 1593 Sorry, sorry!
 pt: Desculpa, desculpa!/0
 fa: ببخشید، ببخشید!{bebakhshid, bebakhshid!}/0
 fw: ببخشید، ببخشید! || bebakhshid, bebakhshid!
@@ -16,7 +16,7 @@ eg: آسف، آسف! || āsif, āsif!
 ms: آسف، آسف! || āsif, āsif!
 he: סליחה, סליחה!{slikha, slikha!}/0
 tr: Pardon, pardon!/0
-= 1592 I don't know what you're saying.
+= 1594 I don't know what you're saying.
 pt: Não sei/0 ; o que você está dizendo./1
 fa: نمی‌دونم چی می‌گی.{nemidunam chi migi.}/0,1
 fw: نمی‌دونم چی می‌گی. || nemidunam chi migi.
@@ -25,7 +25,7 @@ eg: مش عارف إنت بتقول إيه. || miš ʿārif inta bitʾūl ʾēh.
 ms: ما بعرف شو عم تقول. || mā baʿrif šū ʿam tʾūl.
 he: אני לא יודע מה אתה אומר.{ani lo yode'a ma ata omer.}/0,1
 tr: Ne dediğini/1 ; bilmiyorum./0
-= 1593 I just want to be your friend.
+= 1595 I just want to be your friend.
 pt: Eu só quero/0 ; ser seu amigo./1,2
 fa: فقط می‌خوام دوستت باشم.{faghat mikhām dustet bāsham.}/0,1,2
 fw: فقط می‌خوام دوستت باشم. || faghat mikhām dustet bāsham.

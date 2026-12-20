@@ -1,12 +1,12 @@
-= 1501 Can I take a boat out for lunch?
+= 1503 Can I take a boat out for lunch?
 it: Posso/0 ; uscire in barca/1 ; per pranzo?/2
-= 1502 I'm going alone.
+= 1504 I'm going alone.
 it: Vado/0,1 ; da solo./2
-= 1503 Why is it difficult?
+= 1505 Why is it difficult?
 it: Perché/0 ; è difficile?/1
-= 1504 That's a bit expensive.
+= 1506 That's a bit expensive.
 it: È/0 ; un po'/1 ; caro./2
-= 1505 I'm at the entrance.
+= 1507 I'm at the entrance.
 it: Sono/0 ; all'/1 ; ingresso./2
-= 1506 I'll give you a discount.
+= 1508 I'll give you a discount.
 it: Ti/1 ; faccio/0 ; uno sconto./2

@@ -1,4 +1,4 @@
-= 817 I caught a cold.
+= 819 I caught a cold.
 pt: Peguei um resfriado./0,1,2
 fa: سرما خوردم.{sarmā khordam.}/0,1,2
 fw: سرما خوردم. || sarmā khordam.
@@ -7,7 +7,7 @@ eg: أنا اتبرّدت. || ana itbarradt.
 ms: أُصبتُ بالزكام. || uṣibtu bi-z-zukām.
 he: הצטננתי.{hitstanánti.}/0,1,2
 tr: Soğuk algınlığına yakalandım./0,1,2
-= 818 I'm the head chef.
+= 820 I'm the head chef.
 pt: Eu sou a chef./0,1,2
 fa: من سرآشپزم.{man sarāshpazam.}/0,1,2
 fw: من سرآشپزم. || man sarāshpazam.
@@ -16,7 +16,7 @@ eg: أنا الشيف. || ana esh-shef.
 ms: أنا رئيسة الطهاة. || anā ra'īsat aṭ-ṭuhāh.
 he: אני השפית.{ani ha-shefit.}/0,1,2
 tr: Baş aşçı benim./0,1,2
-= 819 Let's make soup.
+= 821 Let's make soup.
 pt: Vamos fazer sopa./0,1,2
 fa: بیا سوپ درست کنیم.{biyā sup dorost konim.}/0,1,2
 fw: بیا سوپ درست کنیم. || biyā sup dorost konim.
@@ -25,7 +25,7 @@ eg: يلا نعمل شوربة. || yalla ne'mel shorba.
 ms: لنطبخ حساءً. || li-naṭbukh ḥasā'an.
 he: בוא נכין מרק.{bo nakhin marak.}/0,1,2
 tr: Hadi çorba yapalım./0,1,2
-= 820 How much water?
+= 822 How much water?
 pt: Quanta água?/0,1
 fa: چقدر آب؟{cheqadr āb?}/0,1
 fw: چقدر آب؟ || cheqadr āb?
@@ -34,7 +34,7 @@ eg: مية قد إيه؟ || mayya add ēh?
 ms: كم من الماء؟ || kam min al-mā'?
 he: כמה מים?{kama mayim?}/0,1
 tr: Ne kadar su?/0,1
-= 821 One and a half liters of water.
+= 823 One and a half liters of water.
 pt: Um litro e meio de água./0,1,2
 fa: یک و نیم لیتر آب.{yek o nim litr āb.}/0,1,2
 fw: یه لیتر و نیم آب. || ye litr o nim āb.
@@ -43,7 +43,7 @@ eg: لتر ونص مية. || litr we nuṣṣ mayya.
 ms: لتر ونصف من الماء. || litr wa-niṣf min al-mā'.
 he: ליטר וחצי מים.{litr va-khetsi mayim.}/0,1,2
 tr: Bir buçuk litre su./0,1,2
-= 822 The pork bones are already blanched.
+= 824 The pork bones are already blanched.
 pt: Os ossos de porco já estão escaldados./0,1,2
 fa: استخوان‌های خوک را قبلاً آب‌پز کرده‌ایم.{ostokhān-hā-ye khuk rā qablan āb-paz karde-im.}/0,1,2
 fw: استخونای خوک رو قبلاً آب‌پز کردیم. || ostokhunā-ye khuk ro qablan āb-paz kardim.
@@ -52,7 +52,7 @@ eg: عضم الخنزير اتسلق خلاص. || ʿaḍm el-khanzīr itsala' kh
 ms: عظام الخنزير مسلوقة مسبقًا. || ʿiẓām al-khinzīr maslūqa musbaqan.
 he: עצמות החזיר כבר חלוטות.{atsmot ha-khazir kvar khalutot.}/0,1,2
 tr: Domuz kemikleri zaten haşlandı./0,1,2
-= 823 Put in the mushrooms.
+= 825 Put in the mushrooms.
 pt: Põe os cogumelos./0,1
 fa: قارچ‌ها را بریز.{qārch-hā rā beriz.}/0,1
 fw: قارچا رو بریز. || qārchā ro beriz.
@@ -61,7 +61,7 @@ eg: حط المشروم. || ḥoṭṭ el-mashrūm.
 ms: ضع الفطر. || ḍaʿ al-fuṭr.
 he: תכניס את הפטריות.{takhnis et ha-pitriyot.}/0,1
 tr: Mantarları koy./0,1
-= 824 Goji berries and red dates.
+= 826 Goji berries and red dates.
 pt: Goji e tâmaras vermelhas./0,1,2
 fa: گوجی بری و عناب.{goji beri va annāb.}/0,1,2
 fw: گوجی بری و عناب. || goji beri o annāb.
@@ -70,7 +70,7 @@ eg: توت جوجي وعنّاب. || tūt goji we ʿonnāb.
 ms: توت الغوجي والعنّاب. || tūt al-ghūjī wa-l-ʿunnāb.
 he: גוג'י ושיזף.{goji ve-shezaf.}/0,1,2
 tr: Goji meyvesi ve hünnap./0,1,2
-= 825 And carrots too.
+= 827 And carrots too.
 pt: E cenouras também./0,1
 fa: هویج هم هست.{havij ham hast.}/0,1
 fw: هویجم هست. || havij-am hast.
@@ -79,7 +79,7 @@ eg: وكمان جزر. || we kamān gazar.
 ms: والجزر أيضًا. || wa-l-jazar ayḍan.
 he: וגם גזרים.{ve-gam gzarim.}/0,1
 tr: Bir de havuç var./0,1
-= 826 This is called ginger.
+= 828 This is called ginger.
 pt: Isso se chama gengibre./0,1,2
 fa: به این می‌گویند زنجبیل.{be in miguyand zanjabil.}/0,1,2
 fw: به این می‌گن زنجبیل. || be in migan zanjabil.
@@ -88,7 +88,7 @@ eg: ده اسمه جنزبيل. || da ismo ganzabīl.
 ms: هذا يُسمّى الزنجبيل. || hādhā yusammā az-zanjabīl.
 he: זה נקרא ג'ינג'ר.{ze nikra jinjer.}/0,1,2
 tr: Buna zencefil denir./0,1,2
-= 827 This soup cured my cold.
+= 829 This soup cured my cold.
 pt: Esta sopa curou meu resfriado./0,1,2,3,4
 fa: این سوپ سرماخوردگی‌ام را خوب کرد.{in sup sarmākhordegi-am rā khub kard.}/0,1,2,3,4
 fw: این سوپ سرماخوردگیمو خوب کرد. || in sup sarmākhordegimo khub kard.

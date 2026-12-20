@@ -1,36 +1,36 @@
-= 1727 I bought a box of pears.
+= 1729 I bought a box of pears.
 it: Ho comprato/0,1 ; una cassetta/2 ; di pere./3
-= 1728 Did you open it and check?
+= 1730 Did you open it and check?
 it: L'hai aperta/0,1,2 ; per controllare?/3
-= 1729 Did you check inside the box?
+= 1731 Did you check inside the box?
 it: Hai già guardato/0,1,4 ; dentro/3 ; la cassetta?/2
-= 1730 Are the pears all OK?
+= 1732 Are the pears all OK?
 it: Le pere/0 ; sono/1 ; tutte/2 ; a posto?/3
-= 1731 Are any of them bad?
+= 1733 Are any of them bad?
 it: Ce n'è/0 ; qualcuna marcia?/1
-= 1732 Do you want to check them first?
+= 1734 Do you want to check them first?
 it: Vuoi/0,1 ; controllarle/2 ; prima?/3
-= 1733 Yes, I checked.
+= 1735 Yes, I checked.
 it: Sì,/0 ; ho già/1 ; controllato./2
-= 1734 No, I haven't checked yet.
+= 1736 No, I haven't checked yet.
 it: No,/0 ; non ho/1 ; ancora/2 ; controllato./3
-= 1735 Let me check now.
+= 1737 Let me check now.
 it: Fammi/0 ; controllare/2 ; adesso./1
-= 1736 They're all fine.
+= 1738 They're all fine.
 it: Sono/1 ; tutte/0 ; a posto./2
-= 1737 One is bad. Can I swap it?
+= 1739 One is bad. Can I swap it?
 it: Una/0 ; è marcia./1 ; Posso/2 ; cambiarla?/3
-= 1738 Do you need a bag?
+= 1740 Do you need a bag?
 it: Le serve/0 ; una busta?/1
-= 1739 No bag, thanks.
+= 1741 No bag, thanks.
 it: Niente/0 ; busta,/1 ; grazie./2
-= 1740 Cash or card?
+= 1742 Cash or card?
 it: Contanti/0 ; o/1 ; carta?/2
-= 1741 Card, please.
+= 1743 Card, please.
 it: Con la carta,/0 ; grazie./1
-= 1742 Do you have a membership card?
+= 1744 Do you have a membership card?
 it: Ha/0,1 ; la tessera fedeltà?/2
-= 1743 Do you want the receipt?
+= 1745 Do you want the receipt?
 it: Vuole/0 ; lo scontrino?/1
-= 1744 Sorry, I didn't understand. Could you say it slower?
+= 1746 Sorry, I didn't understand. Could you say it slower?
 it: Scusi,/0 ; non ho/1 ; capito./2 ; Può/3 ; parlare più piano?/4

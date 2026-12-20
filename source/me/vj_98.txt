@@ -1,12 +1,12 @@
-= 1647 Years cross countless rivers and mountains.
+= 1649 Years cross countless rivers and mountains.
 vi: Năm tháng/0 ; vượt qua/1 ; muôn sông/2 ; nghìn núi./3
 ja: 歳月は{saigetsu wa}/0 ; 幾千の川と山を{ikusen no kawa to yama o}/2,3 ; 越えていく。{koete iku}/1
-= 1648 Our culture flows quietly, without end.
+= 1650 Our culture flows quietly, without end.
 vi: Mạch văn hóa/0 ; lặng lẽ/1 ; chảy mãi/2 ; không ngừng./3
 ja: 文化の流れは{bunka no nagare wa}/0 ; 静かに{shizuka ni}/1 ; 絶えず{taezu}/3 ; 流れる。{nagareru}/2
-= 1649 Five thousand years are hidden in everyday life.
+= 1651 Five thousand years are hidden in everyday life.
 vi: Năm nghìn năm/0 ; ẩn mình/1 ; trong/2,4 ; khói lửa đời thường./3
 ja: 五千年が{gosennen ga}/0 ; 日々の暮らしの{hibi no kurashi no}/3 ; 中に{naka ni}/2,4 ; 隠れている。{kakurete iru}/1
-= 1650 A tender thread has never broken.
+= 1652 A tender thread has never broken.
 vi: Một sợi/0 ; dịu dàng/1 ; chưa từng/2 ; đứt đoạn./3
 ja: 優しい{yasashii}/1 ; 一本の糸は{ippon no ito wa}/0 ; 一度も{ichido mo}/2 ; 切れたことがない。{kireta koto ga nai}/3

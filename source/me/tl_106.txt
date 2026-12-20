@@ -1,12 +1,12 @@
-= 1711 Not spicy.
+= 1713 Not spicy.
 tl: Hindi/0 ; maanghang./1
-= 1712 Mildly spicy.
+= 1714 Mildly spicy.
 tl: Medyo/0 ; maanghang./1
-= 1713 Medium spicy.
+= 1715 Medium spicy.
 tl: Katamtamang/0 ; anghang./1
-= 1714 Extra spicy.
+= 1716 Extra spicy.
 tl: Sobrang/0 ; anghang./1
-= 1715 Mildly spicy, please.
+= 1717 Mildly spicy, please.
 tl: Medyo maanghang/0,1 ; po./2
-= 1716 In Sichuan, even mildly spicy will kill you.
+= 1718 In Sichuan, even mildly spicy will kill you.
 tl: Sa/0 ; Sichuan,/1 ; kahit/3 ; medyo maanghang/2 ; papatayin ka./4

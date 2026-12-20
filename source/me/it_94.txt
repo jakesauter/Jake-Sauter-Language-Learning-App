@@ -1,16 +1,16 @@
-= 1633 I can jump, I can crawl.
+= 1635 I can jump, I can crawl.
 it: So saltare,/0,1,2 ; so gattonare./3,4
-= 1634 I can walk, I can run.
+= 1636 I can walk, I can run.
 it: So camminare,/0,1,2 ; so correre./3,4
-= 1635 I can sit, I can stand.
+= 1637 I can sit, I can stand.
 it: So sedermi,/0,1,2 ; so stare in piedi./3,4
-= 1636 I can eat, I can drink.
+= 1638 I can eat, I can drink.
 it: So mangiare,/0,1,2 ; so bere./3,4
-= 1637 I can talk, I can listen.
+= 1639 I can talk, I can listen.
 it: So parlare,/0,1,2 ; so ascoltare./3,4
-= 1638 I can look, I can play.
+= 1640 I can look, I can play.
 it: So guardare,/0,1,2 ; so giocare./3,4
-= 1639 I can write, I can draw.
+= 1641 I can write, I can draw.
 it: So scrivere,/0,1,2 ; so disegnare./3,4
-= 1640 I can read, I can sing.
+= 1642 I can read, I can sing.
 it: So leggere,/0,1,2 ; so cantare./3,4

@@ -63,3 +63,25 @@ f: Frères/0,1
 d: Brüder/0,1
 n: 弟 "younger brother" + 兄 "older brother" = 弟兄, "brothers", also "brothers in arms". Mandarin also says 兄弟 xiōngdì, older first. Cantonese only says 兄弟 hing1 dai6.
 nt: Stephen Li's dictionary: 兄弟 hein33 ai32 "brothers". 弟 alone is hai21, but it changes to ai32 in 兄弟.
+
+@ Word Fun | Dim sum
+g: dot / heart
+y: 點/dim2/0 ; 心/sam1/1
+m: 点/diǎn/0 ; 心/xīn/1
+t: 点/iam55/0 ; 心/ɬim33/1
+s: Dim sum/0,1
+f: Dim sum/0,1
+d: Dim Sum/0,1
+n: 點 dim2 "a dot, a touch" + 心 sam1 "heart": small bites that just touch the heart. "Dim sum" is the Cantonese sound. In the reel, a Japanese designer turns the four dots of 点 into flames under a steamer, and 心 becomes a ladle.
+nt: Stephen Li's dictionary: 点 iam55 "a dot" and 心 ɬim33 "heart". 点心 as one word is not listed.
+
+@ Word Fun | Soup dumpling (xiaolongbao)
+g: small / steamer basket / bun
+y: 小/siu2/0 ; 籠/lung4/1 ; 包/baau1/2
+m: 小/xiǎo/0 ; 笼/lóng/1 ; 包/bāo/2
+t: 小/ɬiau55/0? ; 笼/ləŋ21/1 ; 包/bɔu335/2
+s: Xiaolongbao/0,1,2
+f: Xiaolongbao/0,1,2
+d: Xiaolongbao/0,1,2
+n: 小籠包 siu2 lung4 baau1 = "small steamer-basket bun", soup dumplings steamed in the basket they're served in. 籠 lung4 is the bamboo steamer (蒸籠 zing1 lung4). The reel ends by dropping one into the 点心 steamer.
+nt: Stephen Li's dictionary: 蒸笼 dzein33 ləŋ21 "bamboo steamer" and 包 bɔu335 "bun". 小 ɬiau55 is a guess.

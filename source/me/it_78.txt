@@ -1,10 +1,10 @@
-= 1554 This egg waffle is fresh out of the oven.
+= 1556 This egg waffle is fresh out of the oven.
 it: Questa waffle all'uovo/0 ; è/1 ; appena sfornata./2
-= 1555 Fresh out of the oven and piping hot!
+= 1557 Fresh out of the oven and piping hot!
 it: Appena sfornata/0 ; e bollente!/1
-= 1556 It's so hot, I can't hold it!
+= 1558 It's so hot, I can't hold it!
 it: Scotta così tanto/0 ; che non riesco a tenerla!/1
-= 1557 Is it good?
+= 1559 Is it good?
 it: È buona?/0
-= 1558 So good!
+= 1560 So good!
 it: Buonissima!/0

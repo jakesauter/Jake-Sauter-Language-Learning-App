@@ -1,5 +1,5 @@
 
-= 1696 Fish.
+= 1698 Fish.
 pt: Peixe./0
 fa: ماهی.{māhi.}/0
 fw: ماهی. || māhi.
@@ -8,7 +8,7 @@ eg: سمكة. || samaka.
 ms: سمكة. || samake.
 he: דג.{dag.}/0
 tr: Balık./0
-= 1697 I caught a fish.
+= 1699 I caught a fish.
 pt: Eu/0 ; pesquei/1 ; um/2 ; peixe./3
 fa: یه ماهی گرفتم.{ye māhi gereftam.}/0,1,2,3
 fw: یه ماهی گرفتم. || ye māhi gereftam.
@@ -17,7 +17,7 @@ eg: اصطدت سمكة. || iṣṭadt samaka.
 ms: صدت سمكة. || ṣadt samake.
 he: דגתי דג.{dagti dag.}/0,1,2,3
 tr: Bir/2 ; balık/3 ; tuttum./0,1
-= 1698 Use it in a sentence.
+= 1700 Use it in a sentence.
 pt: Usa/0,1 ; numa/2 ; frase./3
 fa: توی یه جمله به کارش ببر.{tuye ye jomle be kāresh bebar.}/0,1,2,3
 fw: توی یه جمله به کارش ببر. || tuye ye jomle be kāresh bebar.
@@ -26,7 +26,7 @@ eg: استخدمها في جملة. || istakhdimha fi gumla.
 ms: استعملها بجملة. || istaʿmilha b-jemle.
 he: תשתמש בזה במשפט.{tishtamesh ba-ze be-mishpat.}/0,1,2,3
 tr: Bir cümlede/2,3 ; kullan./0,1
-= 1699 Say that again?
+= 1701 Say that again?
 pt: Fala/0 ; de novo?/1
 fa: دوباره بگو؟{dobāre begu?}/0,1
 fw: دوباره بگو؟ || dobāre begu?
@@ -35,7 +35,7 @@ eg: قول تاني؟ || ʾūl tāni?
 ms: عيد؟ || ʿīd?
 he: תגיד שוב?{tagid shuv?}/0,1
 tr: Bir daha/1 ; söyle?/0
-= 1700 You have to guess.
+= 1702 You have to guess.
 pt: Você/0 ; tem que/1 ; adivinhar./2
 fa: باید حدس بزنی.{bāyad hads bezani.}/0,1,2
 fw: باید حدس بزنی. || bāyad hads bezani.
@@ -44,7 +44,7 @@ eg: لازم تخمّن. || lāzim tikhammin.
 ms: لازم تحزر. || lāzem tiḥzar.
 he: אתה צריך לנחש.{ata tsarikh lenakhesh.}/0,1,2
 tr: Tahmin/2 ; etmen lazım./0,1
-= 1701 It sounds like "beautiful legs."
+= 1703 It sounds like "beautiful legs."
 pt: Parece/0 ; tipo/1 ; "pernas bonitas"./2
 fa: شبیه «پاهای قشنگ» به نظر میاد.{shabih-e "pāhā-ye ghashang" be nazar miād.}/0,1,2
 fw: شبیه «پاهای قشنگ» به نظر میاد. || shabih-e "pāhā-ye ghashang" be nazar miād.

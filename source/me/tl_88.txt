@@ -1,8 +1,8 @@
-= 1604 I really love you so much.
+= 1606 I really love you so much.
 tl: Mahal/3 ; na mahal/2 ; talaga/1 ; kita./0
-= 1605 Why are you crying?
+= 1607 Why are you crying?
 tl: Bakit/0 ; ka umiiyak?/1,2
-= 1606 Promise me you won't cry anymore.
+= 1608 Promise me you won't cry anymore.
 tl: Mangako ka/0 ; na hindi ka na/1 ; iiyak./2
-= 1607 In this world, there isn't much time.
+= 1609 In this world, there isn't much time.
 tl: Sa mundong ito,/0 ; walang gaanong/1 ; oras./2

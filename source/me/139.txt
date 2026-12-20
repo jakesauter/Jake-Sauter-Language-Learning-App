@@ -1,4 +1,4 @@
-= 1548 This is roast goose over rice.
+= 1550 This is roast goose over rice.
 pt: Este é/0 ; ganso assado/1 ; com arroz./2
 fa: این غاز کبابی با برنجه.{in ghāz-e kabābi bā berenje.}/0,1,2
 fw: این غاز کبابی با برنجه. || in ghāz-e kabābi bā berenje.
@@ -7,7 +7,7 @@ eg: ده وز مشوي بالرز. || da wizz mashwi bir-rozz.
 ms: هذا وز مشوي مع عيش. || hādha wizz mashwi maʿ ʿēsh.
 he: זה אווז צלוי עם אורז.{ze avaz tsaluy im orez.}/0,1,2
 tr: Bu/0 ; pilav üstü/2 ; kızarmış kaz./1
-= 1549 Paper-wrapped spare ribs.
+= 1551 Paper-wrapped spare ribs.
 pt: Costelinha/1 ; embrulhada no papel./0
 fa: دنده‌ی پیچیده توی کاغذ.{dande-ye pichide tu-ye kāghaz.}/0,1
 fw: دنده‌ی پیچیده توی کاغذ. || dande-ye pichide tu-ye kāghaz.
@@ -16,7 +16,7 @@ eg: ريش ملفوفة في ورق. || rayyash malfūfa fi waraʾ.
 ms: ريش ملفوفة بالورق. || rayyash malfūfa bil-warag.
 he: צלעות עטופות בנייר.{tsla'ot atufot be-neyar.}/0,1
 tr: Kâğıda sarılı/0 ; kaburga./1
-= 1550 Baby abalone over rice.
+= 1552 Baby abalone over rice.
 pt: Abalone pequeno/0 ; com arroz./1
 fa: صدف آبالون کوچیک با برنج.{sadaf-e ābālon-e kuchik bā berenj.}/0,1
 fw: صدف آبالون کوچیک با برنج. || sadaf-e ābālon-e kuchik bā berenj.
@@ -25,7 +25,7 @@ eg: أذن البحر الصغيرة بالرز. || widn il-baḥr iṣ-ṣughay
 ms: أذن البحر الصغيرة مع عيش. || idhn il-baḥr iṣ-ṣaghīra maʿ ʿēsh.
 he: אבלון קטן עם אורז.{abalon katan im orez.}/0,1
 tr: Pilav üstü/1 ; küçük deniz kulağı./0
-= 1551 White-cut chicken over rice.
+= 1553 White-cut chicken over rice.
 pt: Frango cozido/0 ; com arroz./1
 fa: مرغ آب‌پز با برنج.{morgh-e āb-paz bā berenj.}/0,1
 fw: مرغ آب‌پز با برنج. || morgh-e āb-paz bā berenj.
@@ -34,7 +34,7 @@ eg: فراخ مسلوقة بالرز. || firākh maslūʾa bir-rozz.
 ms: دجاج مسلوق مع عيش. || diyāy maslūg maʿ ʿēsh.
 he: עוף מבושל עם אורז.{of mevushal im orez.}/0,1
 tr: Pilav üstü/1 ; haşlanmış tavuk./0
-= 1552 And this signature mantis shrimp.
+= 1554 And this signature mantis shrimp.
 pt: E/0 ; este/1 ; tamarutaca/3 ; da casa./2
 fa: و این میگوی آخوندکی مخصوص.{va in meygu-ye ākhundaki-ye makhsus.}/0,1,2,3
 fw: و این میگوی آخوندکی مخصوص. || va in meygu-ye ākhundaki-ye makhsus.
@@ -43,7 +43,7 @@ eg: وكمان ده الجمبري السرعوفي، طبق البيت. || w-ka
 ms: وبعد هذا الربيان السرعوفي، طبق المحل. || w-baʿad hādha ir-ribyān is-surʿūfi, ṭabag il-maḥall.
 he: ועוד שרימפס גמל שלמה, המנה של הבית.{ve-od shrimps gamal shlomo, ha-mana shel ha-bayit.}/0,1,2,3
 tr: Bir de/0 ; bu/1 ; meşhur/2 ; peygamber karidesi./3
-= 1553 Here's your food, enjoy!
+= 1555 Here's your food, enjoy!
 pt: Tá servido,/0 ; bom apetite!/1,2
 fa: غذا اومد، نوش جان!{ghazā umad, nush-e jān!}/0,1,2
 fw: غذا اومد، نوش جان! || ghazā umad, nush-e jān!

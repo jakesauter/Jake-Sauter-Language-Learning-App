@@ -1,10 +1,10 @@
-= 1543 Drums bang on the stage.
+= 1545 Drums bang on the stage.
 tl: Tumutunog ang tambol/0 ; sa entablado./1
-= 1544 The frog sings and scares the little pig.
+= 1546 The frog sings and scares the little pig.
 tl: Kumakanta ang palaka/0 ; at tinatakot/1 ; ang biik./2
-= 1545 Lightning flashes in the dark clouds.
+= 1547 Lightning flashes in the dark clouds.
 tl: Kumikidlat/0 ; sa maitim na ulap./1
-= 1546 Covers his ears, opens an umbrella.
+= 1548 Covers his ears, opens an umbrella.
 tl: Tinatakpan ang tainga,/0 ; binubuksan ang payong./1
-= 1547 Does it sound good?
+= 1549 Does it sound good?
 tl: Maganda ba?/0

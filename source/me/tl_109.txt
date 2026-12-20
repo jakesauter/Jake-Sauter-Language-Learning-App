@@ -1,36 +1,36 @@
-= 1727 I bought a box of pears.
+= 1729 I bought a box of pears.
 tl: Bumili/1 ; ako/0 ; ng isang kahon/2 ; ng peras./3
-= 1728 Did you open it and check?
+= 1730 Did you open it and check?
 tl: Binuksan/0,1,2 ; mo ba at tiningnan?/3
-= 1729 Did you check inside the box?
+= 1731 Did you check inside the box?
 tl: Tiningnan mo na/0,1,4 ; ang loob/3 ; ng kahon?/2
-= 1730 Are the pears all OK?
+= 1732 Are the pears all OK?
 tl: Okay ba/1,3 ; lahat/2 ; ng peras?/0
-= 1731 Are any of them bad?
+= 1733 Are any of them bad?
 tl: May/0 ; bulok ba?/1
-= 1732 Do you want to check them first?
+= 1734 Do you want to check them first?
 tl: Gusto mo bang/0,1 ; tingnan/2 ; muna?/3
-= 1733 Yes, I checked.
+= 1735 Yes, I checked.
 tl: Oo,/0 ; tiningnan ko na./1,2
-= 1734 No, I haven't checked yet.
+= 1736 No, I haven't checked yet.
 tl: Hindi,/0 ; hindi ko pa/1,2 ; tinitingnan./3
-= 1735 Let me check now.
+= 1737 Let me check now.
 tl: Titingnan/2 ; ko/0 ; ngayon./1
-= 1736 They're all fine.
+= 1738 They're all fine.
 tl: Okay/2 ; lahat./0,1
-= 1737 One is bad. Can I swap it?
+= 1739 One is bad. Can I swap it?
 tl: May isang/0 ; bulok./1 ; Puwede ko bang/2 ; palitan?/3
-= 1738 Do you need a bag?
+= 1740 Do you need a bag?
 tl: Kailangan mo ba/0 ; ng supot?/1
-= 1739 No bag, thanks.
+= 1741 No bag, thanks.
 tl: Hindi na/0 ; kailangan ng supot,/1 ; salamat./2
-= 1740 Cash or card?
+= 1742 Cash or card?
 tl: Cash/0 ; o/1 ; card?/2
-= 1741 Card, please.
+= 1743 Card, please.
 tl: Card/0 ; po./1
-= 1742 Do you have a membership card?
+= 1744 Do you have a membership card?
 tl: May/0,1 ; membership card ka ba?/2
-= 1743 Do you want the receipt?
+= 1745 Do you want the receipt?
 tl: Gusto mo ba/0 ; ang resibo?/1
-= 1744 Sorry, I didn't understand. Could you say it slower?
+= 1746 Sorry, I didn't understand. Could you say it slower?
 tl: Pasensya na,/0 ; hindi ko/1 ; naintindihan./2 ; Puwede bang/3 ; dahan-dahan?/4

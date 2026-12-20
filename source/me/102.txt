@@ -1,4 +1,4 @@
-= 1314 And you, what did you get?
+= 1316 And you, what did you get?
 pt: E você/0 ; pegou o quê?/1
 fa: تو چی برداشتی؟{to chi bardāshti?}/0,1
 fw: تو چی برداشتی؟ || to chi bardāshti?
@@ -7,7 +7,7 @@ eg: وإنتي خدتي إيه؟ || w-inti khadti ēh?
 ms: وأنتِ، ماذا أخذتِ؟ || wa-anti, mādhā akhadhti?
 he: ומה את לקחת?{u-ma at lakacht?}/0,1
 tr: Ya sen/0 ; ne aldın?/1
-= 1315 Here's my food.
+= 1317 Here's my food.
 pt: Aqui/0 ; está a minha comida/1
 fa: این غذای منه.{in ghazā-ye mane.}/0,1
 fw: این غذای منه. || in ghazā-ye mane.
@@ -16,7 +16,7 @@ eg: ده أكلي. || da akli.
 ms: هذا طعامي. || hādhā ṭa'āmī.
 he: הנה האוכל שלי.{hine ha-ochel sheli.}/0,1
 tr: İşte/0 ; yemeğim/1
-= 1316 But I'm never coming back, because someone was mean to my mother-in-law.
+= 1318 But I'm never coming back, because someone was mean to my mother-in-law.
 pt: Mas eu nunca vou/0 ; voltar/1 ; porque alguém/2 ; tratou mal a minha sogra/3
 fa: ولی دیگه هیچ‌وقت نمیام، چون یکی با مادرشوهرم بد رفتار کرد.{vali dige hichvaght nemiām, chon yeki bā mādarshoharam bad raftār kard.}/0,1,2,3
 fw: ولی دیگه هیچ‌وقت نمیام، چون یکی با مادرشوهرم بد رفتار کرد. || vali dige hichvaght nemiām, chon yeki bā mādarshoharam bad raftār kard.
@@ -25,7 +25,7 @@ eg: بس عمري ما هرجع تاني، عشان حد عامل حماتي و�
 ms: لكنني لن أعود أبداً، لأن أحدهم أساء معاملة حماتي. || lākinnanī lan a'ūda abadan, li-anna aḥadahum asā'a mu'āmalata ḥamātī.
 he: אבל אני לא אחזור לעולם, כי מישהו התייחס לא יפה לחמותי.{aval ani lo achzor le'olam, ki mishehu hityaches lo yafe la-chamoti.}/0,1,2,3
 tr: Ama asla/0 ; bir daha gelmeyeceğim/1 ; çünkü biri/2 ; kayınvalideme kötü davrandı/3
-= 1317 I'm never coming back here again.
+= 1319 I'm never coming back here again.
 pt: Eu nunca vou/0 ; voltar/1 ; aqui/2
 fa: دیگه هیچ‌وقت این‌جا نمیام.{dige hichvaght injā nemiām.}/0,1,2
 fw: دیگه هیچ‌وقت این‌جا نمیام. || dige hichvaght injā nemiām.
@@ -34,7 +34,7 @@ eg: عمري ما هرجع هنا تاني. || 'umri ma harga' hina tāni.
 ms: لن أعود إلى هنا أبداً. || lan a'ūda ilā hunā abadan.
 he: אני לא אחזור לפה לעולם.{ani lo achzor lepo le'olam.}/0,1,2
 tr: Buraya/2 ; asla/0 ; bir daha gelmeyeceğim/1
-= 1318 I don't care about my food, it's not even good.
+= 1320 I don't care about my food, it's not even good.
 pt: Não me importo/0 ; com a minha comida/1 ; nem está boa/2
 fa: غذام برام مهم نیست، اصلاً خوشمزه هم نیست.{ghazām barām mohem nist, aslan khoshmaze ham nist.}/0,1,2
 fw: غذام برام مهم نیست، اصلاً خوشمزه هم نیست. || ghazām barām mohem nist, aslan khoshmaze ham nist.

@@ -1,4 +1,4 @@
-= 1537 I can't leave without a sugarcane juice.
+= 1539 I can't leave without a sugarcane juice.
 pt: Não consigo ir embora/0 ; sem/1 ; um caldo de cana./2
 fa: بدون آب نیشکر نمی‌تونم برم.{bedun-e āb-e nayshekar nemitunam beram.}/0,1,2
 fw: بدون آب نیشکر نمی‌تونم برم. || bedun-e āb-e nayshekar nemitunam beram.
@@ -7,7 +7,7 @@ eg: مش هقدر أمشي من غير عصير قصب. || mish haʾdar amshi mi
 ms: ما أقدر أطلع بلا عصير قصب. || mā agdar aṭlaʿ bala ʿaṣīr gaṣab.
 he: אני לא יכול ללכת בלי מיץ קני סוכר.{ani lo yakhol lalekhet bli mits kney sukar.}/0,1,2
 tr: Gidemem/0 ; olmadan/1 ; bir şeker kamışı suyu./2
-= 1538 I'll take this.
+= 1540 I'll take this.
 pt: Vou levar/0 ; este./1
 fa: اینو برمی‌دارم.{ino barmidāram.}/0,1
 fw: اینو برمی‌دارم. || ino barmidāram.
@@ -16,7 +16,7 @@ eg: هاخد ده. || hākhod da.
 ms: باخذ هذا. || bākhidh hādhā.
 he: אני אקח את זה.{ani ekakh et ze.}/0,1
 tr: Bunu/1 ; alıyorum./0
-= 1539 They have egg rolls here too.
+= 1541 They have egg rolls here too.
 pt: Também tem/0 ; rolinho primavera/1 ; aqui./2
 fa: اینجا اگ‌رول هم دارن.{injā eg-rol ham dāran.}/0,1,2
 fw: اینجا اگ‌رول هم دارن. || injā eg-rol ham dāran.
@@ -25,7 +25,7 @@ eg: عندهم سبرينج رولز هنا كمان. || ʿandohom sbring rolz h
 ms: عندهم سبرينغ رول هني بعد. || ʿindahum sbring rōl hni baʿad.
 he: יש פה גם אגרולים.{yesh po gam egrolim.}/0,1,2
 tr: Burada/2 ; çıtır börek de/1 ; var./0
-= 1540 You've got everything here!
+= 1542 You've got everything here!
 pt: Aqui/2 ; tem/0 ; de tudo!/1
 fa: اینجا همه چی دارین!{injā hame chi dārin!}/0,1,2
 fw: اینجا همه چی دارین! || injā hame chi dārin!
@@ -34,7 +34,7 @@ eg: عندكم كل حاجة هنا! || ʿandokom kull ḥāga hena!
 ms: عندكم كل شي هني! || ʿindakum kill shī hni!
 he: יש פה הכול!{yesh po hakol!}/0,1,2
 tr: Burada/2 ; her şey/1 ; var!/0
-= 1541 Busy store, uncle!
+= 1543 Busy store, uncle!
 pt: Loja cheia,/0 ; tio!/1
 fa: مغازه شلوغه، عمو!{maghāze sholugh-e, amu!}/0,1
 fw: مغازه شلوغه، عمو! || maghāze sholugh-e, amu!
@@ -43,7 +43,7 @@ eg: المحل زحمة يا عمو! || il-maḥall zaḥma ya ʿammu!
 ms: المحل زحمة يا عمي! || al-maḥall zaḥma yā ʿammi!
 he: חנות עמוסה, דוד!{khanut amusa, dod!}/0,1
 tr: Dükkan kalabalık,/0 ; amca!/1
-= 1542 Bye, uncle!
+= 1544 Bye, uncle!
 pt: Tchau,/0 ; tio!/1
 fa: خداحافظ عمو!{khodāhāfez amu!}/0,1
 fw: خداحافظ عمو! || khodāhāfez amu!

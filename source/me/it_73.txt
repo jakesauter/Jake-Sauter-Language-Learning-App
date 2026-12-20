@@ -1,12 +1,12 @@
-= 1525 McDonald's
+= 1527 McDonald's
 it: McDonald's/0
-= 1526 Hamburger
+= 1528 Hamburger
 it: Hamburger/0
-= 1527 Salad
+= 1529 Salad
 it: Insalata/0
-= 1528 Chocolate
+= 1530 Chocolate
 it: Cioccolato/0
-= 1529 Cola
+= 1531 Cola
 it: Cola/0
-= 1530 Pizza
+= 1532 Pizza
 it: Pizza/0

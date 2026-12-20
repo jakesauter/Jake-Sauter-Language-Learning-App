@@ -1,24 +1,24 @@
-= 1633 I can jump, I can crawl.
+= 1635 I can jump, I can crawl.
 vi: Tôi biết nhảy,/0,1,2 ; tôi biết bò./3,4
 ja: 跳べるよ、{toberu yo}/0,1,2 ; はいはいできるよ。{haihai dekiru yo}/3,4
-= 1634 I can walk, I can run.
+= 1636 I can walk, I can run.
 vi: Tôi biết đi,/0,1,2 ; tôi biết chạy./3,4
 ja: 歩けるよ、{arukeru yo}/0,1,2 ; 走れるよ。{hashireru yo}/3,4
-= 1635 I can sit, I can stand.
+= 1637 I can sit, I can stand.
 vi: Tôi biết ngồi,/0,1,2 ; tôi biết đứng./3,4
 ja: 座れるよ、{suwareru yo}/0,1,2 ; 立てるよ。{tateru yo}/3,4
-= 1636 I can eat, I can drink.
+= 1638 I can eat, I can drink.
 vi: Tôi biết ăn,/0,1,2 ; tôi biết uống./3,4
 ja: 食べられるよ、{taberareru yo}/0,1,2 ; 飲めるよ。{nomeru yo}/3,4
-= 1637 I can talk, I can listen.
+= 1639 I can talk, I can listen.
 vi: Tôi biết nói,/0,1,2 ; tôi biết nghe./3,4
 ja: 話せるよ、{hanaseru yo}/0,1,2 ; 聞けるよ。{kikeru yo}/3,4
-= 1638 I can look, I can play.
+= 1640 I can look, I can play.
 vi: Tôi biết nhìn,/0,1,2 ; tôi biết chơi./3,4
 ja: 見られるよ、{mirareru yo}/0,1,2 ; 遊べるよ。{asoberu yo}/3,4
-= 1639 I can write, I can draw.
+= 1641 I can write, I can draw.
 vi: Tôi biết viết,/0,1,2 ; tôi biết vẽ./3,4
 ja: 書けるよ、{kakeru yo}/0,1,2 ; 描けるよ。{kakeru yo}/3,4
-= 1640 I can read, I can sing.
+= 1642 I can read, I can sing.
 vi: Tôi biết đọc,/0,1,2 ; tôi biết hát./3,4
 ja: 読めるよ、{yomeru yo}/0,1,2 ; 歌えるよ。{utaeru yo}/3,4

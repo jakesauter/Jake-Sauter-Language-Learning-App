@@ -1,8 +1,8 @@
-= 1613 Let's learn to meow together.
+= 1615 Let's learn to meow together.
 tl: Tara,/0 ; sabay tayong/1 ; matutong mag-meow./2
-= 1614 I act cute in front of you.
+= 1616 I act cute in front of you.
 tl: Naglalambing ako/1 ; sa harap mo./0
-= 1615 My heart is pounding.
+= 1617 My heart is pounding.
 tl: Ang puso ko/0 ; ay kumakabog./1
-= 1616 If you don't say you love me, I'll just meow.
+= 1618 If you don't say you love me, I'll just meow.
 tl: Kung hindi mo sasabihing mahal mo ako,/0 ; mag-meow na lang ako./1

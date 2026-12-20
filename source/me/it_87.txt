@@ -1,8 +1,8 @@
-= 1604 I really love you so much.
+= 1606 I really love you so much.
 it: Ti amo/0,3 ; davvero/1 ; tanto./2
-= 1605 Why are you crying?
+= 1607 Why are you crying?
 it: Perché/0 ; piangi?/1,2
-= 1606 Promise me you won't cry anymore.
+= 1608 Promise me you won't cry anymore.
 it: Promettimi/0 ; di non piangere/2 ; più./1
-= 1607 In this world, there isn't much time.
+= 1609 In this world, there isn't much time.
 it: In questo mondo/0 ; non c'è molto/1 ; tempo./2

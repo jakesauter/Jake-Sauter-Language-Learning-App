@@ -1,4 +1,4 @@
-= 1356 Hey, buddy!
+= 1358 Hey, buddy!
 pt: Ei/0 ; cara!/1
 fa: آهای رفیق!{āhāy rafiq!}/0,1
 fw: آهای رفیق! || āhāy rafiq!
@@ -7,7 +7,7 @@ eg: بص يا صاحبي! || boṣṣ ya ṣāḥbi!
 ms: يا صديقي! || yā ṣadīqī!
 he: היי, אחי!{hey, achi!}/0,1
 tr: Hey/0 ; dostum!/1
-= 1357 We're from Cuba.
+= 1359 We're from Cuba.
 pt: Nós/0 ; somos de/1 ; Cuba/2
 fa: ما اهل کوباییم.{mā ahl-e kubāim.}/0,1,2
 fw: ما اهل کوباییم. || mā ahl-e kubāim.
@@ -16,7 +16,7 @@ eg: إحنا من كوبا. || eḥna min kūba.
 ms: نحن من كوبا. || naḥnu min kūbā.
 he: אנחנו מקובה.{anachnu mi-kuba.}/0,1,2
 tr: Biz/0 ; Küba'lıyız/1,2
-= 1358 I don't want any trouble.
+= 1360 I don't want any trouble.
 pt: Eu/0 ; não quero/1 ; confusão/2
 fa: من دردسر نمی‌خوام.{man dardesar nemikhām.}/0,1,2
 fw: من دردسر نمی‌خوام. || man dardesar nemikhām.
@@ -25,7 +25,7 @@ eg: أنا مش عايز مشاكل. || ana mesh 'āyez mashākel.
 ms: أنا لا أريد مشاكل. || anā lā urīdu mashākil.
 he: אני לא רוצה בעיות.{ani lo rotse ba'ayot.}/0,1,2
 tr: Ben/0 ; dert/2 ; istemiyorum/1
-= 1359 I want to get out of this mess.
+= 1361 I want to get out of this mess.
 pt: Eu quero/0 ; sair/1 ; dessa confusão/2
 fa: می‌خوام از این دردسر بیام بیرون.{mikhām az in dardesar biyām birun.}/0,1,2
 fw: می‌خوام از این دردسر بیام بیرون. || mikhām az in dardesar biyām birun.
@@ -34,7 +34,7 @@ eg: عايز أطلع من المشكلة دي. || 'āyez aṭla' min il-moshkel
 ms: أريد أن أخرج من هذه المشكلة. || urīdu an akhruja min hādhihi l-mushkila.
 he: אני רוצה לצאת מהבלגן הזה.{ani rotse latset me-ha-balagan ha-ze.}/0,1,2
 tr: Bu dertten/2 ; kurtulmak/1 ; istiyorum/0
-= 1360 I'm not getting into that.
+= 1362 I'm not getting into that.
 pt: Eu não/0 ; me meto/1 ; nisso/2
 fa: من خودمو قاطی این نمی‌کنم.{man khodamo qāti-ye in nemikonam.}/0,1,2
 fw: من خودمو قاطی این نمی‌کنم. || man khodamo qāti-ye in nemikonam.
@@ -43,7 +43,7 @@ eg: أنا مش هدخل في الموضوع ده. || ana mesh hadkhol fil-maw�
 ms: لن أتدخّل في ذلك. || lan atadakhkhala fī dhālik.
 he: אני לא נכנס לזה.{ani lo nichnas la-ze.}/0,1,2
 tr: Ben/0 ; o işe/2 ; karışmam/1
-= 1361 I'm not crazy!
+= 1363 I'm not crazy!
 pt: Eu/0 ; não sou/1 ; doido!/2
 fa: من که دیوونه نیستم!{man ke divune nistam!}/0,1,2
 fw: من که دیوونه نیستم! || man ke divune nistam!
@@ -52,7 +52,7 @@ eg: أنا مش مجنون! || ana mesh magnūn!
 ms: أنا لست مجنوناً! || anā lastu majnūnan!
 he: אני לא משוגע!{ani lo meshuga!}/0,1,2
 tr: Ben/0 ; deli/2 ; değilim!/1
-= 1362 And that's the difference.
+= 1364 And that's the difference.
 pt: E/0 ; essa é/1 ; a diferença/2
 fa: و فرقش همینه.{va farqesh hamine.}/0,1,2
 fw: و فرقش همینه. || va farqesh hamine.

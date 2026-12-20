@@ -1,4 +1,4 @@
-= 1543 Drums bang on the stage.
+= 1545 Drums bang on the stage.
 pt: Os tambores tocam/0 ; no palco./1
 fa: روی صحنه طبل می‌زنن.{ru-ye sahne tabl mizanan.}/0,1
 fw: روی صحنه طبل می‌زنن. || ru-ye sahne tabl mizanan.
@@ -7,7 +7,7 @@ eg: الطبول بتدقّ على المسرح. || iṭ-ṭubūl bitduʾʾ ʿal
 ms: الطبول تدقّ على المسرح. || iṭ-ṭubūl tdigg ʿala l-masraḥ.
 he: התופים רועמים על הבמה.{ha-tupim roamim al ha-bama.}/0,1
 tr: Sahnede/1 ; davullar çalıyor./0
-= 1544 The frog sings and scares the little pig.
+= 1546 The frog sings and scares the little pig.
 pt: O sapo canta/0 ; e assusta/1 ; o porquinho./2
 fa: قورباغه آواز می‌خونه و خوکچه رو می‌ترسونه.{qurbāghe āvāz mikhune va khukche ro mitarsune.}/0,1,2
 fw: قورباغه آواز می‌خونه و خوکچه رو می‌ترسونه. || qurbāghe āvāz mikhune va khukche ro mitarsune.
@@ -16,7 +16,7 @@ eg: الضفدع بيغنّي وبيخوّف الخنزير الصغير. || i�
 ms: الضفدع يغنّي ويخوّف الخنزير الصغير. || iḍ-ḍifdaʿ yghanni w-ykhawwif il-khanzīr iṣ-ṣaghīr.
 he: הצפרדע שרה ומפחידה את החזרזיר.{ha-tsfardea shara u-mafkhida et ha-khazarzir.}/0,1,2
 tr: Kurbağa şarkı söylüyor/0 ; ve domuzcuğu/2 ; korkutuyor./1
-= 1545 Lightning flashes in the dark clouds.
+= 1547 Lightning flashes in the dark clouds.
 pt: Relâmpagos brilham/0 ; nas nuvens escuras./1
 fa: توی ابرای سیاه برق می‌زنه.{tu-ye abrā-ye siyāh barq mizane.}/0,1
 fw: توی ابرای سیاه برق می‌زنه. || tu-ye abrā-ye siyāh barq mizane.
@@ -25,7 +25,7 @@ eg: البرق بيلمع في السحاب السودا. || il-barʾ biylmaʿ f
 ms: البرق يلمع في الغيوم السود. || il-barg yilmaʿ fi l-ghyūm is-sūd.
 he: ברקים מבזיקים בעננים הכהים.{brakim mavzikim ba-ananim ha-kehim.}/0,1
 tr: Kara bulutlarda/1 ; şimşek çakıyor./0
-= 1546 Covers his ears, opens an umbrella.
+= 1548 Covers his ears, opens an umbrella.
 pt: Tapa os ouvidos,/0 ; abre o guarda-chuva./1
 fa: گوشاشو می‌گیره، چتر باز می‌کنه.{gushāsho migire, chatr bāz mikone.}/0,1
 fw: گوشاشو می‌گیره، چتر باز می‌کنه. || gushāsho migire, chatr bāz mikone.
@@ -34,7 +34,7 @@ eg: بيسدّ ودانه وبيفتح شمسية. || biysidd widānu w-biyifta�
 ms: يسدّ أذونه ويفتح شمسية. || ysidd idhūnah w-yiftaḥ shamsiyya.
 he: סותם את האוזניים ופותח מטרייה.{sotem et ha-oznayim u-fote'akh mitriya.}/0,1
 tr: Kulaklarını kapatıyor,/0 ; şemsiye açıyor./1
-= 1547 Does it sound good?
+= 1549 Does it sound good?
 pt: Soa bem?/0
 fa: قشنگه؟{qashange?}/0
 fw: قشنگه؟ || qashange?

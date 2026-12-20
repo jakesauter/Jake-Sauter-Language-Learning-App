@@ -1,4 +1,4 @@
-= 616 Mouth
+= 618 Mouth
 pt: Boca/0
 fa: دهان{dahān}/0
 fw: دهن || dahan
@@ -7,7 +7,7 @@ eg: بُق || bo'
 ms: فم || fam
 he: פה{pe}/0
 tr: Ağız/0
-= 617 To eat
+= 619 To eat
 pt: Comer/0
 fa: خوردن{khordan}/0
 fw: خوردن || khordan
@@ -16,7 +16,7 @@ eg: ياكل || yākol
 ms: أكل || akl
 he: לאכול{le'echol}/0
 tr: Yemek/0
-= 618 To taste
+= 620 To taste
 pt: Provar/0
 fa: چشیدن{cheshidan}/0
 fw: مزه کردن || maze kardan
@@ -25,7 +25,7 @@ eg: يدوق || yedū'
 ms: تذوّق || tadhawwuq
 he: לטעום{lit'om}/0
 tr: Tatmak/0
-= 619 He has good character.
+= 621 He has good character.
 pt: Ele tem bom caráter./0,1,2
 fa: آدم خوبیه.{ādam-e khubiye.}/0,1,2
 fw: آدم خوبیه. || ādam-e khubiye.
@@ -34,7 +34,7 @@ eg: هو ابن حلال. || huwwa ibn ḥalāl.
 ms: إنّه ذو أخلاق حسنة. || innahu dhū akhlāqin ḥasana.
 he: יש לו אופי טוב.{yesh lo ofi tov.}/0,1,2
 tr: Çok iyi bir insan./0,1,2
-= 620 The sun
+= 622 The sun
 pt: O sol/0
 fa: خورشید{khorshid}/0
 fw: آفتاب || āftāb
@@ -43,7 +43,7 @@ eg: الشمس || esh-shams
 ms: الشمس || ash-shams
 he: השמש{hashemesh}/0
 tr: Güneş/0
-= 621 New Year's Day
+= 623 New Year's Day
 pt: Dia de Ano-Novo/0
 fa: روز اول سال نو میلادی{ruz-e avval-e sāl-e no-ye milādi}/0
 fw: اول ژانویه || avval-e zhānviye
@@ -52,7 +52,7 @@ eg: راس السنة || rās es-sana
 ms: رأس السنة الميلادية || ra's as-sana al-mīlādiyya
 he: אחד בינואר{echad be-yanu'ar}/0
 tr: Yılbaşı/0
-= 622 Tomorrow
+= 624 Tomorrow
 pt: Amanhã/0
 fa: فردا{fardā}/0
 fw: فردا || fardā
@@ -61,7 +61,7 @@ eg: بكرة || bokra
 ms: غداً || ghadan
 he: מחר{machar}/0
 tr: Yarın/0
-= 623 Eye
+= 625 Eye
 pt: Olho/0
 fa: چشم{cheshm}/0
 fw: چشم || cheshm
@@ -70,7 +70,7 @@ eg: عين || 'ēn
 ms: عين || 'ayn
 he: עין{ayin}/0
 tr: Göz/0
-= 624 Hand
+= 626 Hand
 pt: Mão/0
 fa: دست{dast}/0
 fw: دست || dast
@@ -79,7 +79,7 @@ eg: إيد || īd
 ms: يد || yad
 he: יד{yad}/0
 tr: El/0
-= 625 To look
+= 627 To look
 pt: Olhar/0
 fa: نگاه کردن{negāh kardan}/0
 fw: نگاه کردن || negāh kardan
