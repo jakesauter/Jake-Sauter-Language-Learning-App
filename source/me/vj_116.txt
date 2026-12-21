@@ -1,0 +1,24 @@
+= 1786 Hurry up!
+vi: Nhanh/0 ; lên/1 ; đi!/2
+ja: 早く{hayaku}/0,1 ; して！{shite}/2
+= 1787 Get a move on!
+vi: Lẹ/0 ; lên nào!/1
+ja: ほら、{hora}/1 ; 急いで！{isoide}/0
+= 1788 Be quicker about it!
+vi: Nhanh tay/0 ; một chút/1 ; đi!/2
+ja: もう少し{mō sukoshi}/1 ; テキパキ{tekipaki}/0 ; して！{shite}/2
+= 1789 The whole village is waiting for you!
+vi: Cả/0 ; làng/1,2 ; đang đợi/3 ; bạn đó!/4,5
+ja: 村{mura}/1 ; 中の人が{jū no hito ga}/0,2 ; あなたを{anata o}/4 ; 待ってるよ！{matteru yo}/3,5
+= 1790 Ready yet, Your Majesty?
+vi: Xong chưa,/0,1,2 ; bệ hạ?/3
+ja: まだですか、{mada desu ka}/0,1,2 ; 陛下？{heika}/3
+= 1791 Quick, quick!
+vi: Nhanh,/0 ; nhanh!/1
+ja: 早く、{hayaku}/0 ; 早く！{hayaku}/1
+= 1792 Why are you still dragging your feet?
+vi: Còn/0 ; ở đó/1 ; lề mề?/2
+ja: まだ{mada}/0 ; そこで{soko de}/1 ; モタモタしてるの？{motamota shiteru no}/2
+= 1793 Waiting so long even the mosquitoes fell asleep.
+vi: Đợi lâu đến mức/0,1 ; muỗi cũng/2,3 ; ngủ luôn rồi./4,5
+ja: 待ちすぎて{machisugite}/0,1 ; 蚊まで{ka made}/2,3 ; 寝ちゃったよ。{nechatta yo}/4,5

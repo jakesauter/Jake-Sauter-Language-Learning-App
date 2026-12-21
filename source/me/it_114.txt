@@ -1,0 +1,16 @@
+= 1786 Hurry up!
+it: Sbrigati!/0,1,2
+= 1787 Get a move on!
+it: Dai,/1 ; muoviti!/0
+= 1788 Be quicker about it!
+it: Un po' più/1 ; svelto,/0 ; dai!/2
+= 1789 The whole village is waiting for you!
+it: Tutto/0 ; il paese/1,2 ; ti/4 ; sta aspettando!/3,5
+= 1790 Ready yet, Your Majesty?
+it: Sei pronto,/0,1,2 ; Vostra Maestà?/3
+= 1791 Quick, quick!
+it: Svelto,/0 ; svelto!/1
+= 1792 Why are you still dragging your feet?
+it: Stai ancora/0,1 ; a perdere tempo?/2
+= 1793 Waiting so long even the mosquitoes fell asleep.
+it: Ho aspettato così tanto/0,1 ; che persino le zanzare/2,3 ; si sono addormentate./4,5

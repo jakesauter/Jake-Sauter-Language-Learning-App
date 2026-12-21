@@ -1,0 +1,72 @@
+= 1786 Hurry up!
+pt: Anda/0,2 ; logo!/1
+fa: زود باش!{zud bāsh!}/0,1,2
+fw: زود باش! || zud bāsh!
+la: أسرع!{asriʿ!}/0,1,2
+eg: يلا بسرعة! || yalla bsurʿa!
+ms: يلا بسرعة! || yalla bsurʿa!
+he: מהר!{maher!}/0,1,2
+tr: Çabuk/0,1 ; ol!/2
+= 1787 Get a move on!
+pt: Vamos,/1 ; mexe-te!/0
+fa: یالا،{yālā,}/1 ; جنب بخور!{jom bekhor!}/0
+fw: یالا، جنب بخور! || yālā, jom bekhor!
+la: هيا،{hayyā,}/1 ; تحرّك!{taḥarrak!}/0
+eg: يلا، اتحرك! || yalla, itḥarrak!
+ms: يلا، تحرك! || yalla, tḥarrak!
+he: יאללה,{yalla,}/1 ; תזוז!{tazuz!}/0
+tr: Hadi,/1 ; kıpırda!/0
+= 1788 Be quicker about it!
+pt: Um pouco mais/1 ; rápido,/0 ; vai!/2
+fa: یه کم{ye kam}/1 ; سریع‌تر!{sari'tar!}/0,2
+fw: یه کم سریع‌تر! || ye kam sari'tar!
+la: أسرع{asriʿ}/0 ; قليلًا!{qalīlan!}/1,2
+eg: بسرعة شوية! || bsurʿa shwayya!
+ms: أسرع شوي! || asraʿ shway!
+he: קצת{ktsat}/1 ; יותר מהר!{yoter maher!}/0,2
+tr: Biraz/1 ; daha hızlı!/0,2
+= 1789 The whole village is waiting for you!
+pt: A aldeia/1,2 ; inteira/0 ; está esperando/3,5 ; por você!/4
+fa: کل{kol-e}/0 ; ده{deh}/1,2 ; منتظر توئه!{montazer-e to'e!}/3,4,5
+fw: کل ده منتظر توئه! || kol-e deh montazer-e to'e!
+la: القرية{al-qarya}/1,2 ; كلها{kulluhā}/0 ; تنتظرك!{tantaẓiruk!}/3,4,5
+eg: البلد كلها مستنياك! || il-balad kullaha mistanniyāk!
+ms: الضيعة كلها ناطرتك! || iḍ-ḍayʿa kulla nāṭirtak!
+he: כל{kol}/0 ; הכפר{ha-kfar}/1,2 ; מחכה לך!{mexake lexa!}/3,4,5
+tr: Bütün/0 ; köy/1,2 ; seni/4 ; bekliyor!/3,5
+= 1790 Ready yet, Your Majesty?
+pt: Já está pronto,/0,1,2 ; Vossa Majestade?/3
+fa: حاضر شدی،{hāzer shodi,}/0,1,2 ; اعلی‌حضرت؟{a'lāhazrat?}/3
+fw: حاضر شدی، اعلی‌حضرت؟ || hāzer shodi, a'lāhazrat?
+la: هل أنت جاهز،{hal anta jāhiz,}/0,1,2 ; يا جلالة الملك؟{yā jalālat al-malik?}/3
+eg: خلصت يا باشا؟ || khalaṣt ya bāsha?
+ms: خلصت يا جلالة الملك؟ || khaḷaṣt ya jalālet il-malik?
+he: מוכן כבר,{muxan kvar,}/0,1,2 ; הוד מלכותך?{hod malxutxa?}/3
+tr: Hazır mısınız,/0,1,2 ; majesteleri?/3
+= 1791 Quick, quick!
+pt: Rápido,/0 ; rápido!/1
+fa: زود،{zud,}/0 ; زود!{zud!}/1
+fw: زود، زود! || zud, zud!
+la: بسرعة،{bi-surʿa,}/0 ; بسرعة!{bi-surʿa!}/1
+eg: بسرعة، بسرعة! || bsurʿa, bsurʿa!
+ms: بسرعة، بسرعة! || bsurʿa, bsurʿa!
+he: מהר,{maher,}/0 ; מהר!{maher!}/1
+tr: Çabuk,/0 ; çabuk!/1
+= 1792 Why are you still dragging your feet?
+pt: Ainda/0 ; está/1 ; enrolando?/2
+fa: هنوز{hanuz}/0 ; داری لفتش می‌دی؟{dāri lefteh midi?}/1,2
+fw: هنوز داری لفتش می‌دی؟ || hanuz dāri lefteh midi?
+la: ما زلت{mā zilta}/0 ; تتباطأ؟{tatabāṭaʾ?}/1,2
+eg: لسه بتتلكع؟ || lessa bitit-lakkaʿ?
+ms: بعدك عم تتلكّع؟ || baʿdak ʿam titlakkaʿ?
+he: עדיין{adayin}/0 ; מתמהמה?{mitmahmeha?}/1,2
+tr: Hâlâ/0 ; oyalanıyor musun?/1,2
+= 1793 Waiting so long even the mosquitoes fell asleep.
+pt: Esperei tanto/0,1 ; que até os mosquitos/2,3 ; dormiram./4,5
+fa: اون‌قدر منتظر موندم{unqadr montazer mundam}/0,1 ; که حتی پشه‌ها{ke hattā pashe-hā}/2,3 ; خوابشون برد.{khābeshun bord.}/4,5
+fw: اون‌قدر منتظر موندم که حتی پشه‌ها خوابشون برد. || unqadr montazer mundam ke hattā pashe-hā khābeshun bord.
+la: انتظرت طويلًا{intaẓartu ṭawīlan}/0,1 ; حتى البعوض{ḥattā al-baʿūḍ}/2,3 ; نام.{nām.}/4,5
+eg: استنيت لحد ما الناموس نام. || istanneit li-ḥadd ma n-nāmūs nām.
+ms: استنيت لحتى البرغش نام. || stannēt la-ḥatta l-barghash nām.
+he: חיכיתי כל כך הרבה{xikiti kol kax harbe}/0,1 ; שאפילו היתושים{she-afilu ha-yatushim}/2,3 ; נרדמו.{nirdemu.}/4,5
+tr: O kadar bekledim ki/0,1 ; sivrisinekler bile/2,3 ; uyudu./4,5

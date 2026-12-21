@@ -1,0 +1,16 @@
+= 1786 Hurry up!
+tl: Bilisan/0,1 ; mo na!/2
+= 1787 Get a move on!
+tl: Dali,/0 ; dali na!/1
+= 1788 Be quicker about it!
+tl: Bilis-bilisan/0 ; mo naman/1 ; diyan!/2
+= 1789 The whole village is waiting for you!
+tl: Buong/0 ; baryo/1,2 ; naghihintay/3 ; sa iyo!/4,5
+= 1790 Ready yet, Your Majesty?
+tl: Handa ka na ba,/0,1,2 ; Kamahalan?/3
+= 1791 Quick, quick!
+tl: Bilis,/0 ; bilis!/1
+= 1792 Why are you still dragging your feet?
+tl: Nagpapabagal/2 ; ka pa rin/0 ; diyan?/1
+= 1793 Waiting so long even the mosquitoes fell asleep.
+tl: Sa tagal ng paghihintay,/0,1 ; pati lamok/2,3 ; nakatulog na./4,5

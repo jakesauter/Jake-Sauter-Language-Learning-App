@@ -1,0 +1,87 @@
+@ Hurry Up! | Hurry up!
+g: quick / a bit / (urging)!
+y: 快/faai3/0 ; 啲/di1/1 ; 啦！/laa1/2
+m: 快/kuài/0 ; 点/diǎn/1 ; 啦！/la/2
+t: 快/fai33/0 ; 啲/nit55/1 ; 啦！/la33/2
+s: ¡Date/0,2 ; prisa!/1
+f: Dépêche-toi/0,1 ; !/2
+d: Mach/0,2 ; schnell!/1
+n: From "10 Cantonese Ways to Tell Someone to Hurry Up". The plain one: 快啲 faai3 di1 = "a bit faster", 啦 laa1 pushes it.
+nt: 快 fai33 is in Stephen Li's dictionary; 啲 nit55 and 啦 la33 match other cards.
+
+@ Hurry Up! | Get a move on!
+g: right away / (urging)!
+y: 嗱嗱臨/naa4 naa4 lam4/0 ; 啦！/laa1/1
+m: 赶紧/gǎnjǐn/0 ; 啦！/la/1
+t: 快趣/fai33 tui33/0 ; 啦！/la33/1
+s: ¡Muévete,/0 ; venga!/1
+f: Allez,/1 ; bouge-toi !/0
+d: Los,/1 ; beeil dich!/0
+n: 嗱嗱臨 naa4 naa4 lam4 = "on the double", a very Hong Kong way to say hurry. Taishanese here uses its own word 快趣 fai33 tui33 "quickly".
+nt: 快趣 fai33 tui33 "fast, quickly" is in Stephen Li's dictionary; whether Taishanese also says 嗱嗱临 is not confirmed.
+
+@ Hurry Up! | Be quicker about it!
+g: brisk-handed / a bit / (urging)!
+y: 爽手/song2 sau2/0 ; 啲/di1/1 ; 啦！/laa1/2
+m: 利索/lìsuo/0 ; 点/diǎn/1 ; 啦！/la/2
+t: 爽手/sɔŋ55 siu55/0? ; 啲/nit55/1 ; 啦！/la33/2
+s: ¡Más/1 ; rapidito,/0 ; venga!/2
+f: Un peu plus/1 ; vite,/0 ; allez !/2
+d: Ein bisschen/1 ; flotter,/0 ; los!/2
+n: 爽手 song2 sau2, literally "crisp hands" = quick and efficient at doing something.
+nt: 爽 sɔŋ55 and 手 siu55 are each in Stephen Li's dictionary; 爽手 as a word is not confirmed.
+
+@ Hurry Up! | The whole village is waiting for you!
+g: whole / village / people / waiting / you / (exclaim)!
+y: 成/sing4/0 ; 村/cyun1/1 ; 人/jan4/2 ; 等緊/dang2 gan2/3 ; 你/nei5/4 ; 啊！/aa3/5
+m: 全/quán/0 ; 村/cūn/1 ; 人都在/rén dōu zài/2 ; 等/děng/3 ; 你/nǐ/4 ; 啊！/a/5
+t: 成/siaŋ22/0 ; 村/tun21/1 ; 人/ŋin22/2 ; 等紧/aŋ55 gin55/3 ; 你/ni33/4 ; 啊！/a33/5
+s: ¡Todo/0 ; el pueblo/1,2 ; te/4 ; está esperando!/3,5
+f: Tout/0 ; le village/1,2 ; t'/4 ; attend !/3,5
+d: Das ganze/0 ; Dorf/1,2 ; wartet auf/3,5 ; dich!/4
+n: A joking exaggeration. 成 sing4 = "the whole"; 等緊 dang2 gan2 = "is waiting" (緊 marks something going on now).
+nt: 村 tun21, 等 aŋ55 and 紧 gin55 are in Stephen Li's dictionary; 成 siaŋ22 follows 成日.
+
+@ Hurry Up! | Ready yet, Your Majesty?
+g: done / yet / (ask), / great emperor?
+y: 得/dak1/0 ; 未/mei6/1 ; 啊，/aa3/2 ; 大帝？/daai6 dai3/3
+m: 好了/hǎo le/0 ; 没/méi/1 ; 啊，/a/2 ; 大帝？/dàdì/3
+t: 得/ak55/0 ; 未/mi32/1 ; 啊，/a33/2 ; 大帝？/ai32 ai33/3?
+s: ¿Ya/1 ; estás listo,/0,2 ; Su Majestad?/3
+f: Tu es prêt/0 ; maintenant,/1,2 ; Votre Majesté ?/3
+d: Bist du/0 ; endlich/1 ; fertig,/0,2 ; Majestät?/3
+n: 得未 dak1 mei6 = "ready yet?". Calling someone 大帝 daai6 dai3 "great emperor" teases them for making everyone wait.
+nt: 得 ak55, 未 mi32 and 大 ai32 match other cards; 帝 ai33 is a guess.
+
+@ Hurry Up! | Quick, quick!
+g: quick quick / (urging)!
+y: 咋咋臨/zaa3 zaa3 lam4/0 ; 啦！/laa1/1
+m: 快快快/kuài kuài kuài/0 ; 啦！/la/1
+t: 快快/fai33 fai33/0? ; 啦！/la33/1
+s: ¡Rápido,/0 ; rápido!/1
+f: Vite,/0 ; vite !/1
+d: Schnell,/0 ; schnell!/1
+n: 咋咋臨 zaa3 zaa3 lam4 is a cousin of 嗱嗱臨 naa4 naa4 lam4, both "chop-chop".
+nt: 快 fai33 is in Stephen Li's dictionary; doubling it here is a guess.
+
+@ Hurry Up! | Why are you still dragging your feet?
+g: still / there / dawdling
+y: 仲/zung6/0 ; 喺度/hai2 dou6/1 ; 咪咪摸摸/mai1 mai1 mo2 mo2/2
+m: 还/hái/0 ; 在/zài/1 ; 磨磨蹭蹭/mómo cèngcèng/2
+t: 仲/dzəŋ32/0? ; 喺度/hai55 u32/1? ; 慢摸/man32 mɔ55/2
+s: ¿Todavía/0 ; estás/1 ; remoloneando?/2
+f: Tu traînes/1,2 ; encore ?/0
+d: Trödelst du/1,2 ; immer noch herum?/0
+n: 咪咪摸摸 mai1 mai1 mo2 mo2 = fiddling around, taking forever. Mandarin 磨磨蹭蹭 mómo cèngcèng is the same idea. Taishanese 慢摸 man32 mɔ55 = "sluggish".
+nt: 慢摸 man32 mɔ55 "sluggish, slow" is in Stephen Li's dictionary; 仲 and 喺度 are guesses.
+
+@ Hurry Up! | Waiting so long even the mosquitoes fell asleep.
+g: wait / until / mosquitoes / even / sleep / (now).
+y: 等/dang2/0 ; 到/dou3/1 ; 蚊/man1/2 ; 都/dou1/3 ; 瞓/fan3/4 ; 啦。/laa1/5
+m: 等/děng/0 ; 到/dào/1 ; 蚊子/wénzi/2 ; 都/dōu/3 ; 睡着/shuìzháo/4 ; 了。/le/5
+t: 等/aŋ55/0 ; 到/ɔu33/1 ; 蚊/mun325/2 ; 都/u33/3 ; 瞓/fun33/4 ; 啦。/la33/5
+s: He esperado/0,1 ; tanto que/1 ; hasta los mosquitos/2,3 ; se durmieron./4,5
+f: J'ai attendu/0,1 ; si longtemps que/1 ; même les moustiques/2,3 ; se sont endormis./4,5
+d: Ich warte/0 ; so lange, dass/1 ; sogar die Mücken/2,3 ; eingeschlafen sind./4,5
+n: 等到蚊都瞓 dang2 dou3 man1 dou1 fan3 is a set Cantonese joke for "I've waited forever". 瞓 fan3 = sleep.
+nt: 等 aŋ55, 蚊 mun325 and 瞓 fun33 are in Stephen Li's dictionary; 到 ɔu33 and 都 u33 match other cards.
