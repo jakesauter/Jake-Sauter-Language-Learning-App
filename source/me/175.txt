@@ -1,0 +1,36 @@
+= 1782 Teacher
+pt: Professor/0
+fa: معلم{moallem}/0
+fw: معلم || moallem
+la: معلّم{muʿallim}/0
+eg: مدرّس || mudarris
+ms: أستاذ || ʾustāz
+he: מורה{more}/0
+tr: Öğretmen/0
+= 1783 Mouse
+pt: Rato/0
+fa: موش{mush}/0
+fw: موش || mush
+la: فأر{faʾr}/0
+eg: فار || fār
+ms: فارة || fāra
+he: עכבר{axbar}/0
+tr: Fare/0
+= 1784 Hello, teacher!
+pt: Olá,/1 ; professora!/0
+fa: سلام{salām}/1 ; خانم معلم!{khānom moallem!}/0
+fw: سلام خانم معلم! || salām khānom moallem!
+la: مرحبًا{marḥaban}/1 ; يا أستاذة!{yā ustāḏa!}/0
+eg: أهلًا يا أبلة! || ahlan ya abla!
+ms: مرحبا يا آنسة! || marḥaba ya ānse!
+he: שלום{shalom}/1 ; המורה!{ha-mora!}/0
+tr: Merhaba/1 ; öğretmenim!/0
+= 1785 Hello, mouse!
+pt: Olá,/1 ; ratinho!/0
+fa: سلام{salām}/1 ; موش!{mush!}/0
+fw: سلام موش! || salām mush!
+la: مرحبًا{marḥaban}/1 ; أيها الفأر!{ayyuhā al-faʾr!}/0
+eg: أهلًا يا فار! || ahlan ya fār!
+ms: مرحبا يا فارة! || marḥaba ya fāra!
+he: שלום{shalom}/1 ; עכבר!{axbar!}/0
+tr: Merhaba/1 ; fare!/0

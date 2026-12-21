@@ -1,0 +1,43 @@
+@ Teacher or Mouse? | Teacher
+g: teacher
+y: 老師/lou5 si1/0
+m: 老师/lǎoshī/0
+t: 老师/lɔu55 ɬu33/0
+s: Profesor/0
+f: Professeur/0
+d: Lehrer/0
+n: From an animated Mandarin tone reel. 师 shī has the flat first tone. Cantonese 老師 lou5 si1 is also flat at the end.
+nt: 老师 lɔu55 ɬu33 "teacher" is in Stephen Li's dictionary.
+
+@ Teacher or Mouse? | Mouse
+g: mouse
+y: 老鼠/lou5 syu2/0
+m: 老鼠/lǎoshǔ/0
+t: 老鼠/lɔu33 si55/0
+s: Ratón/0
+f: Souris/0
+d: Maus/0
+n: 鼠 shǔ has the dipping third tone. 老师 lǎoshī and 老鼠 lǎoshǔ differ only in that last tone in Mandarin. Cantonese lou5 si1 vs lou5 syu2 and Taishanese lɔu55 ɬu33 vs lɔu33 si55 sound further apart.
+nt: 老鼠 lɔu33 si55 "mouse" is in Stephen Li's dictionary.
+
+@ Teacher or Mouse? | Hello, teacher!
+g: teacher / hello!
+y: 老師/lou5 si1/0 ; 好！/hou2/1
+m: 老师/lǎoshī/0 ; 好！/hǎo/1
+t: 老师/lɔu55 ɬu33/0 ; 好！/hɔu55/1
+s: ¡Hola,/1 ; profesora!/0
+f: Bonjour,/1 ; madame !/0
+d: Hallo,/1 ; Frau Lehrerin!/0
+n: How students greet a teacher: title + 好 hǎo. Put the person first: 老师好 lǎoshī hǎo, not 你好老师.
+nt: 老师 and 好 hɔu55 are in Stephen Li's dictionary; the greeting pattern is copied from Cantonese.
+
+@ Teacher or Mouse? | Hello, mouse!
+g: mouse / hello!
+y: 老鼠/lou5 syu2/0 ; 好！/hou2/1
+m: 老鼠/lǎoshǔ/0 ; 好！/hǎo/1
+t: 老鼠/lɔu33 si55/0 ; 好！/hɔu55/1
+s: ¡Hola,/1 ; ratón!/0
+f: Bonjour,/1 ; la souris !/0
+d: Hallo,/1 ; Maus!/0
+n: Mia's mistake in the reel: she dips the last tone and greets her teacher as a mouse. Say 师 shī flat and high.
+nt: 老鼠 lɔu33 si55 is in Stephen Li's dictionary.

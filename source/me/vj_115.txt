@@ -1,0 +1,12 @@
+= 1782 Teacher
+vi: Giáo viên/0
+ja: 先生{sensei}/0
+= 1783 Mouse
+vi: Con chuột/0
+ja: ネズミ{nezumi}/0
+= 1784 Hello, teacher!
+vi: Em chào/1 ; cô ạ!/0
+ja: 先生、{sensei}/0 ; こんにちは！{konnichiwa}/1
+= 1785 Hello, mouse!
+vi: Chào/1 ; chuột!/0
+ja: ネズミさん、{nezumi-san}/0 ; こんにちは！{konnichiwa}/1
