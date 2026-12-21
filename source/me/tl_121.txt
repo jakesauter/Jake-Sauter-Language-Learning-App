@@ -1,0 +1,14 @@
+= 1833 To get tricked by a place
+tl: Maloko/0 ; sa bitag/1
+= 1834 It's so bad I had to film a video on the spot.
+tl: Sobrang pangit kaya/0 ; nag-video ako/2 ; agad./1
+= 1835 The ad doesn't match reality.
+tl: Ang ad/0 ; ay hindi tugma/1 ; sa totoo./2
+= 1836 This Vietnamese drip coffee is supposed to be really strong.
+tl: Itong drip coffee/0,2 ; na Vietnamese/1 ; ay dapat/3 ; sobrang tapang./4
+= 1837 But instead it's like drinking water.
+tl: Pero sa halip,/0 ; parang/1 ; umiinom ng tubig./2
+= 1838 It's more like drinking water than coffee.
+tl: Mas parang/0,2 ; tubig/1 ; kaysa/3 ; kape./4
+= 1839 I really got tricked.
+tl: Talagang/0 ; naloko/1 ; ako./2

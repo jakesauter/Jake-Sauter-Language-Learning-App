@@ -1,0 +1,21 @@
+= 1833 To get tricked by a place
+vi: Dính/0 ; bẫy/1
+ja: 罠に{wana ni}/1 ; はまる{hamaru}/0
+= 1834 It's so bad I had to film a video on the spot.
+vi: Tệ đến mức/0 ; tôi quay video/2 ; ngay tại chỗ./1
+ja: ひどすぎて{hidosugite}/0 ; その場で{sono ba de}/1 ; 動画を撮った。{dōga o totta}/2
+= 1835 The ad doesn't match reality.
+vi: Quảng cáo/0 ; không giống/1 ; thực tế./2
+ja: 広告と{kōkoku to}/0 ; 実物が{jitsubutsu ga}/2 ; 違う。{chigau}/1
+= 1836 This Vietnamese drip coffee is supposed to be really strong.
+vi: Ly cà phê phin/0,2 ; Việt Nam này/1 ; lẽ ra phải/3 ; rất đậm./4
+ja: このベトナムの{kono betonamu no}/0,1 ; ドリップコーヒーは{dorippu kōhī wa}/2 ; すごく濃い{sugoku koi}/4 ; はずなのに。{hazu na no ni}/3
+= 1837 But instead it's like drinking water.
+vi: Nhưng ngược lại/0 ; như/1 ; uống nước./2
+ja: 逆に{gyaku ni}/0 ; 水を飲んでる{mizu o nonderu}/2 ; みたい。{mitai}/1
+= 1838 It's more like drinking water than coffee.
+vi: Giống/0 ; uống nước/1 ; hơn là/2,3 ; uống cà phê./4
+ja: コーヒーより{kōhī yori}/3,4 ; 水を飲んでる{mizu o nonderu}/1 ; みたい。{mitai}/0,2
+= 1839 I really got tricked.
+vi: Đúng là/0 ; dính/1 ; bẫy rồi./2
+ja: 本当に{hontō ni}/0 ; 罠に{wana ni}/2 ; はまった。{hamatta}/1

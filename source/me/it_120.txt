@@ -1,0 +1,14 @@
+= 1833 To get tricked by a place
+it: Cadere/0 ; in una trappola/1
+= 1834 It's so bad I had to film a video on the spot.
+it: È così brutto che/0 ; ho girato un video/2 ; sul momento./1
+= 1835 The ad doesn't match reality.
+it: La pubblicità/0 ; non corrisponde/1 ; alla realtà./2
+= 1836 This Vietnamese drip coffee is supposed to be really strong.
+it: Questo caffè/0,2 ; vietnamita/1 ; filtrato/2 ; dovrebbe essere/3 ; fortissimo./4
+= 1837 But instead it's like drinking water.
+it: E invece/0 ; sembra/1 ; di bere acqua./2
+= 1838 It's more like drinking water than coffee.
+it: Sembra più/0,2 ; acqua/1 ; che/3 ; caffè./4
+= 1839 I really got tricked.
+it: Sono proprio/0 ; caduto/1 ; nella trappola./2

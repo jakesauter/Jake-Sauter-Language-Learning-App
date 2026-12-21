@@ -1,0 +1,63 @@
+= 1833 To get tricked by a place
+pt: Cair/0 ; numa cilada/1
+fa: سرِ{sar-e}/0 ; کلاه رفتن{kolāh raftan}/1
+fw: سر کلاه رفتن || sar-e kolāh raftan
+la: الوقوع{al-wuqūʿ}/0 ; في الفخ{fī al-fakhkh}/1
+eg: يتضحك عليه || yetḍeḥek ʿalēh
+ms: ينضحك عليه || yinḍiḥik ʿalē
+he: ליפול{lipol}/0 ; בפח{ba-pax}/1
+tr: Kazığa/1 ; gelmek/0
+= 1834 It's so bad I had to film a video on the spot.
+pt: É tão ruim que/0 ; gravei um vídeo/2 ; na hora./1
+fa: انقدر بده که{anqadr bade ke}/0 ; همون لحظه{hamun lahze}/1 ; فیلم گرفتم.{film gereftam}/2
+fw: انقدر بده که همون لحظه فیلم گرفتم. || anqadr bade ke hamun lahze film gereftam.
+la: إنه سيئ لدرجة أنني{innahu sayyiʾ li-darajat annanī}/0 ; صورت فيديو{ṣawwartu fīdyū}/2 ; على الفور.{ʿalā al-fawr}/1
+eg: وحش أوي لدرجة إني صورت فيديو على طول. || wiḥish awi le-dargit inni ṣawwart vidyo ʿala ṭūl.
+ms: كتير عاطل لدرجة صورت فيديو دغري. || ktīr ʿāṭil la-dariʾit ṣawwart vīdyo dighri.
+he: זה כל כך גרוע{ze kol kax garua}/0 ; שצילמתי סרטון{she-tsilamti sirton}/2 ; במקום.{ba-makom}/1
+tr: O kadar kötü ki/0 ; hemen/1 ; video çektim./2
+= 1835 The ad doesn't match reality.
+pt: O anúncio/0 ; não bate/1 ; com a realidade./2
+fa: تبلیغ{tabligh}/0 ; با واقعیت{bā vāqeiyat}/2 ; جور نیست.{jur nist}/1
+fw: تبلیغ با واقعیت جور نیست. || tabligh bā vāqeiyat jur nist.
+la: الإعلان{al-iʿlān}/0 ; لا يشبه{lā yushbih}/1 ; الواقع.{al-wāqiʿ}/2
+eg: الإعلان مش زي الحقيقة. || il-iʿlān mish zayy il-ḥaʾīʾa.
+ms: الإعلان مش متل الحقيقة. || il-iʿlān mish mitl il-ḥaʾīʾa.
+he: הפרסומת{ha-pirsomet}/0 ; לא דומה{lo doma}/1 ; למציאות.{la-metsiut}/2
+tr: Reklam/0 ; gerçeğe/2 ; benzemiyor./1
+= 1836 This Vietnamese drip coffee is supposed to be really strong.
+pt: Este café/0,2 ; vietnamita/1 ; coado/2 ; devia ser/3 ; superforte./4
+fa: این قهوه‌ی{in qahve-ye}/0,2 ; قطره‌ای{qatre-i}/2 ; ویتنامی{vietnāmi}/1 ; قراره{qarāre}/3 ; خیلی غلیظ باشه.{kheyli ghaliz bāshe}/4
+fw: این قهوه‌ی قطره‌ای ویتنامی قراره خیلی غلیظ باشه. || in qahve-ye qatre-i vietnāmi qarāre kheyli ghaliz bāshe.
+la: هذه القهوة{hādhihi al-qahwa}/0,2 ; الفيتنامية{al-fītnāmiyya}/1 ; المقطرة{al-muqaṭṭara}/2 ; يفترض أن تكون{yuftaraḍ an takūn}/3 ; قوية جدًا.{qawiyya jiddan}/4
+eg: القهوة الفيتنامي دي المفروض تبقى تقيلة أوي. || il-ʾahwa il-vitnāmi di il-mafrūḍ tibʾa teʾīla awi.
+ms: هالقهوة الفيتنامية المفروض تكون كتير تقيلة. || hal-ʾahwe il-vitnāmiyye il-mafrūḍ tkūn ktīr tʾīle.
+he: הקפה{ha-kafe}/0,2 ; הווייטנאמי{ha-vietnami}/1 ; הזה אמור להיות{ha-ze amur lihyot}/3 ; חזק מאוד.{xazak meod}/4
+tr: Bu Vietnam/0,1 ; damla kahvesinin/2 ; çok sert/4 ; olması lazım./3
+= 1837 But instead it's like drinking water.
+pt: Mas em vez disso/0 ; parece/1 ; água./2
+fa: ولی برعکس{vali bar'aks}/0 ; انگار{engār}/1 ; آب می‌خورم.{āb mikhoram}/2
+fw: ولی برعکس انگار آب می‌خورم. || vali bar'aks engār āb mikhoram.
+la: لكن بدلًا من ذلك{lākin badalan min dhālik}/0 ; كأنني{kaʾannanī}/1 ; أشرب ماء.{ashrabu māʾ}/2
+eg: بس بالعكس، كأني بشرب ميه. || bass bil-ʿaks, kaʾanni bashrab mayya.
+ms: بس بالعكس، كأني عم إشرب مي. || bass bil-ʿaks, kaʾanni ʿam ishrab mayy.
+he: אבל במקום זה{aval bimkom ze}/0 ; זה כמו{ze kmo}/1 ; לשתות מים.{lishtot mayim}/2
+tr: Ama tersine/0 ; su içmek/2 ; gibi./1
+= 1838 It's more like drinking water than coffee.
+pt: Parece mais/0,2 ; água/1 ; do que/3 ; café./4
+fa: بیشتر انگار{bishtar engār}/0,2 ; آب می‌خورم{āb mikhoram}/1 ; تا{tā}/3 ; قهوه.{qahve}/4
+fw: بیشتر انگار آب می‌خورم تا قهوه. || bishtar engār āb mikhoram tā qahve.
+la: أشبه{ashbah}/0,2 ; بشرب الماء{bi-shurb al-māʾ}/1 ; من{min}/3 ; القهوة.{al-qahwa}/4
+eg: شبه الميه أكتر من القهوة. || shabah il-mayya aktar min il-ʾahwa.
+ms: بتشبه المي أكتر من القهوة. || btishbah il-mayy aktar min il-ʾahwe.
+he: זה יותר כמו{ze yoter kmo}/0,2 ; מים{mayim}/1 ; מאשר{measher}/3 ; קפה.{kafe}/4
+tr: Kahveden/3,4 ; çok/2 ; su içmek gibi./0,1
+= 1839 I really got tricked.
+pt: Eu realmente/0 ; caí/1 ; na cilada./2
+fa: واقعاً{vāqe'an}/0 ; سرم کلاه رفت.{saram kolāh raft}/1,2
+fw: واقعاً سرم کلاه رفت. || vāqe'an saram kolāh raft.
+la: حقًا{ḥaqqan}/0 ; وقعت{waqaʿtu}/1 ; في الفخ.{fī al-fakhkh}/2
+eg: بجد اتضحك عليا. || bi-gadd itḍaḥak ʿalayya.
+ms: عن جد انضحك عليي. || ʿan jadd inḍaḥak ʿlayyi.
+he: באמת{beemet}/0 ; נפלתי{nafalti}/1 ; בפח.{ba-pax}/2
+tr: Gerçekten/0 ; kazık/2 ; yedim./1

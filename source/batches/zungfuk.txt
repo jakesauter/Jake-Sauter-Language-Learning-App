@@ -1,0 +1,76 @@
+@ Bad Coffee Trap | To get tricked by a place
+g: hit / ambush
+y: 中/zung3/0 ; 伏/fuk6/1
+m: 踩/cǎi/0 ; 雷/léi/1
+t: 中/dzəŋ33/0? ; 伏/fuk32/1?
+s: Caer/0 ; en la trampa/1
+f: Tomber/0 ; dans le piège/1
+d: In die Falle/1 ; tappen/0
+n: From "Cantonese Word of the Day: 中伏 zung3 fuk6", literally "hit an ambush". Used for a restaurant or shop that's much worse than its ads or reviews. Mandarin speakers say 踩雷 cǎiléi, "step on a mine".
+nt: Stephen Li's dictionary has 伏 "to ambush" read bək32; whether Taishanese says 中伏 and how is not confirmed.
+
+@ Bad Coffee Trap | It's so bad I had to film a video on the spot.
+g: so bad that / on the spot / film a video.
+y: 差到/caa1 dou3/0 ; 即興/zik1 hing3/1 ; 拍片。/paak3 pin2/2
+m: 差到/chà dào/0 ; 即兴/jí xìng/1 ; 拍视频。/pāi shìpín/2
+t: 差到/tsa33 au33/0? ; 即兴/dzek55 hein33/1? ; 拍片。/pak33 pein335/2?
+s: Es tan malo que/0 ; grabé un video/2 ; en el momento./1
+f: C'est tellement nul que/0 ; j'ai filmé une vidéo/2 ; sur le coup./1
+d: So schlecht, dass ich/0 ; spontan/1 ; ein Video drehen musste./2
+n: 差到 caa1 dou3 = "so bad that…". 拍片 paak3 pin2 = "film a video".
+nt: 拍 pak33 is in Stephen Li's dictionary; the rest is a guess.
+
+@ Bad Coffee Trap | The ad doesn't match reality.
+g: the ad / not like / real
+y: 廣告/gwong2 gou3/0 ; 唔似/m4 ci5/1 ; 真實/zan1 sat6/2
+m: 广告/guǎng gào/0 ; 不像/bú xiàng/1 ; 真的/zhēn de/2
+t: 广告/kɔŋ55 kau33/0? ; 唔似/m22 ti21/1 ; 真实/dzin33 sit32/2?
+s: El anuncio/0 ; no se parece/1 ; a la realidad./2
+f: La pub/0 ; ne correspond pas/1 ; à la réalité./2
+d: Die Werbung/0 ; entspricht nicht/1 ; der Wirklichkeit./2
+n: The meaning of 中伏: when a restaurant's 廣告 gwong2 gou3 (ad) 唔似 m4 ci5 (isn't like) 真實 zan1 sat6 (the real thing).
+nt: 似 ti21 "like" and 唔 m22 are in Stephen Li's dictionary.
+
+@ Bad Coffee Trap | This Vietnamese drip coffee is supposed to be really strong.
+g: this cup / Vietnamese / drip coffee / should be / super strong
+y: 呢杯/ni1 bui1/0 ; 越南/jyut6 naam4/1 ; 滴漏咖啡/dik6 lau6 gaa3 fe1/2 ; 應該係/jing1 goi1 hai6/3 ; 超濃嘅/ciu1 nung4 ge3/4
+m: 这杯/zhè bēi/0 ; 越南/yuènán/1 ; 滴漏咖啡/dīlòu kāfēi/2 ; 应该是/yīnggāi shì/3 ; 超浓的/chāo nóng de/4
+t: 尼杯/nai55 bɔi335/0 ; 越南/yɔt32 nam22/1 ; 滴漏咖啡/ek55 leu32 ga33 fia55/2? ; 应该系/yein33 gɔi335 hai32/3 ; 超浓个/tsiau33 ŋəŋ22 kɛ33/4?
+s: Este café/0,2 ; vietnamita/1 ; de goteo/2 ; debería ser/3 ; superfuerte./4
+f: Ce café/0,2 ; vietnamien/1 ; filtre/2 ; devrait être/3 ; super fort./4
+d: Dieser vietnamesische/0,1 ; Filterkaffee/2 ; sollte/3 ; superstark sein./4
+n: 滴漏咖啡 dik6 lau6 gaa3 fe1 = drip coffee. 濃 nung4 = strong (tea, coffee).
+nt: 咖啡 ga33 fia55, 应该 yein33 gɔi335 and 浓 ŋəŋ22 "strong (coffee)" are in Stephen Li's dictionary; 滴漏 is a guess.
+
+@ Bad Coffee Trap | But instead it's like drinking water.
+g: instead / like / drinking water
+y: 反而/faan2 ji4/0 ; 似/ci5/1 ; 飲水/jam2 seoi2/2
+m: 反而/fǎn'ér/0 ; 像/xiàng/1 ; 喝水/hē shuǐ/2
+t: 反而/fan55 yi22/0? ; 似/ti21/1 ; 饮水/ŋim55 sui55/2
+s: Pero en cambio/0 ; es como/1 ; tomar agua./2
+f: Mais au contraire,/0 ; c'est comme/1 ; boire de l'eau./2
+d: Stattdessen/0 ; ist es wie/1 ; Wasser trinken./2
+n: 反而 faan2 ji4 = "instead, on the contrary". 飲 jam2 = drink.
+nt: 饮 ŋim55, 水 sui55 and 似 ti21 are in Stephen Li's dictionary.
+
+@ Bad Coffee Trap | It's more like drinking water than coffee.
+g: like / drinking water / more than / like / drinking coffee
+y: 似/ci5/0 ; 飲水/jam2 seoi2/1 ; 多過/do1 gwo3/2 ; 似/ci5/3 ; 飲咖啡/jam2 gaa3 fe1/4
+m: 像/xiàng/0 ; 喝水/hē shuǐ/1 ; 多过/duō guò/2 ; 像/xiàng/3 ; 喝咖啡/hē kāfēi/4
+t: 似/ti21/0 ; 饮水/ŋim55 sui55/1 ; 多过/ɔ33 kɔ33/2? ; 似/ti21/3 ; 饮咖啡/ŋim55 ga33 fia55/4
+s: Es más como/0,2 ; tomar agua/1 ; que/3 ; café./4
+f: C'est plus comme/0,2 ; boire de l'eau/1 ; que/3 ; du café./4
+d: Eher wie/0,2 ; Wasser/1 ; als wie/3 ; Kaffee./4
+n: X 多過 Y do1 gwo3 = "more X than Y". Cantonese puts 多過 after the thing it's comparing.
+nt: 多过 is a guess; the other words are in Stephen Li's dictionary.
+
+@ Bad Coffee Trap | I really got tricked.
+g: really / got / tricked (particle)
+y: 真係/zan1 hai6/0 ; 中咗/zung3 zo2/1 ; 伏呀/fuk6 aa3/2
+m: 真的/zhēn de/0 ; 踩了/cǎi le/1 ; 雷啊/léi a/2
+t: 真系/dzin33 hai32/0 ; 中了/dzəŋ33 liau55/1? ; 伏啊/fuk32 a33/2?
+s: De verdad/0 ; me/1 ; engañaron./2
+f: Je me suis vraiment/0 ; fait/1 ; avoir./2
+d: Ich bin wirklich/0 ; reingefallen./1,2
+n: 咗 zo2 sits in the middle of 中伏: 中咗伏 zung3 zo2 fuk6 = "got trapped". The reel says the coffee cost $50 HKD.
+nt: 真系 dzin33 hai32 "really" is in Stephen Li's dictionary.
