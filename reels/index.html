@@ -104,6 +104,48 @@
   .sheet td { padding: 6px 4px; border-top: 1px solid var(--line); vertical-align: top; }
   .sheet td:first-child { color: var(--muted); width: 7.5em; }
   .sheet .row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+
+  /* swipe feed: one reel per screen, captions over the video */
+  .feedbtn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--ink); color: #fff; border-radius: var(--r); padding: 14px; font-weight: 700; font-size: 1.05rem; margin-bottom: 14px; }
+  .feed { display: none; position: fixed; inset: 0; background: #000; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .feed::-webkit-scrollbar { display: none; }
+  body.feeding { overflow: hidden; background: #000; }
+  body.feeding .wrap { display: none; }
+  body.feeding .feed { display: block; }
+  .slide { position: relative; height: 100vh; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; color: #fff; }
+  .slide .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  .slide .stage { position: absolute; inset: 0; border-radius: 0; align-items: center; }
+  .slide .stage, .slide video { background: transparent; }
+  .slide .poster.tall, .slide video.tall { object-fit: cover; }
+  .slide video { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+  .slide .novideo { align-self: center; }
+  .slide .top { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: calc(10px + env(safe-area-inset-top)) 14px 24px; background: linear-gradient(rgba(0,0,0,.6), transparent); z-index: 2; pointer-events: none; }
+  .slide .top > * { pointer-events: auto; }
+  .slide .top .back { color: #fff; }
+  .slide .top .name { font-weight: 700; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 3px #000; }
+  .slide .top .n { color: #ddd; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .slide .peek { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px 16px calc(28px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0,0,0,.75) 40%); }
+  .slide .peek .r { font-size: 1.15rem; font-weight: 700; }
+  .slide .peek .e { color: #ddd; margin-top: 4px; }
+  .slide.on .peek { display: none; }
+  .slide .caption { position: absolute; left: 0; right: 58px; bottom: 0; min-height: 0; max-height: 52%; overflow-y: auto; z-index: 2;
+    padding: 28px 12px calc(18px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0,0,0,.72) 28px); color: #fff; }
+  .slide .caption:empty, .slide .caption.blank { background: none; }
+  .slide .kind { color: #ddd; }
+  .slide .kind .card-tag { background: #fff; color: #111; }
+  .slide .tok { padding: 3px 5px; }
+  .slide .tok .rom, .slide .tok .hz { color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
+  .slide .tok.now { background: var(--glow); }
+  .slide .tok.now .rom, .slide .tok.now .hz { color: #111; text-shadow: none; }
+  .slide .tok.later { opacity: .5; }
+  .slide .trans { color: #f1f1f1; text-shadow: 0 1px 3px #000; }
+  .slide .also-name { color: #ccc; }
+  .slide .quiet { color: #ccc; }
+  .rail { position: absolute; right: 8px; bottom: calc(24px + env(safe-area-inset-bottom)); display: none; flex-direction: column; gap: 14px; z-index: 3; }
+  .slide.on .rail { display: flex; }
+  .rail button, .rail a { width: 46px; min-height: 46px; border-radius: 999px; background: rgba(0,0,0,.45); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: .7rem; font-weight: 700; text-decoration: none; line-height: 1.1; padding: 4px 0; }
+  .rail b { font-size: 1.1rem; }
+  .rail [aria-pressed="true"] { background: #fff; color: #111; }
 </style>
 </head>
 <body>
@@ -114,6 +156,7 @@
       <h1>Reels</h1>
     </header>
     <p class="lede">Every reel you have learned from, with live captions. The words light up as they are said. Tap any word to see what it means.</p>
+    <button class="feedbtn" id="feedBtn">▶ Swipe through reels</button>
     <input class="search" id="search" type="search" placeholder="Search reels" aria-label="Search reels">
     <ul class="reels" id="reels"></ul>
   </section>
@@ -122,6 +165,7 @@
     <header class="top">
       <button class="back" id="toList">‹ All reels</button>
       <h1 id="title"></h1>
+      <button class="pill" id="toFeed">Full screen ↕</button>
     </header>
     <div class="stage paused" id="stage">
       <video id="video" playsinline preload="metadata"></video>
@@ -167,6 +211,7 @@
     </details>
   </section>
 </div>
+<section class="feed" id="feed" aria-label="Reels feed"></section>
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Word"></div>
 
@@ -212,21 +257,29 @@
   $("search").addEventListener("input", renderList);
 
   /* ---------- player ---------- */
-  function openReel(id) {
+  const media = (id, ext) => /\.ts\.net$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `media/${id}.${ext}` : `${HOME}/app/reels/media/${id}.${ext}`;
+  function setSrc(id) {
+    if (video.dataset.id === id) return;
+    video.dataset.id = id;
+    stage.classList.remove("off");
+    video.poster = media(id, "jpg");
+    video.src = media(id, "mp4");
+  }
+  function openReel(id, inFeed = false) {
     reel = DATA.reels.find(r => r.id === id);
     if (!reel) { document.body.classList.remove("playing"); return; }
-    document.body.classList.add("playing");
+    document.body.classList.toggle("playing", !inFeed);
     document.title = reel.topic + " · Polylang Reels";
     $("title").textContent = reel.topic;
     $("iglink").href = reel.link;
-    stage.classList.remove("off");
-    video.src = /\.ts\.net$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `media/${id}.mp4` : `${HOME}/app/reels/media/${id}.mp4`;
+    setSrc(id);
+    video.loop = inFeed;
     video.playbackRate = Number(store.get("speed", 1)) || 1;
     $("speed").textContent = video.playbackRate + "×";
     buildCues();
     current = -1; loopCue = null; $("loop").setAttribute("aria-pressed", "false");
     renderCards(); renderHeard(); showCue(cues.length ? 0 : -1, 0);
-    window.scrollTo(0, 0);
+    if (!inFeed) window.scrollTo(0, 0);
   }
 
   // one timeline: cards win; heard lines fill the gaps between them
@@ -272,6 +325,7 @@
     current = i;
     const cue = cues[i];
     $("also").innerHTML = "";
+    $("caption").classList.toggle("blank", !cue);
     if (!cue) { $("kind").innerHTML = ""; $("line").innerHTML = ""; $("trans").innerHTML = ""; return; }
     const toks = tokensOf(cue);
     if (cue.kind === "card") {
@@ -350,16 +404,19 @@
     loopCue = loopCue ? null : cues[current] || null;
     e.currentTarget.setAttribute("aria-pressed", loopCue ? "true" : "false");
   };
-  $("speed").onclick = e => {
+  const cycleSpeed = () => {
     const next = SPEEDS[(SPEEDS.indexOf(video.playbackRate) + 1) % SPEEDS.length];
-    video.playbackRate = next; store.set("speed", next); e.currentTarget.textContent = next + "×";
+    video.playbackRate = next; store.set("speed", next);
+    $("speed").textContent = next + "×"; $("rSpeed").firstChild.textContent = next + "×";
   };
+  $("speed").onclick = cycleSpeed;
   const togglePlay = () => video.paused ? video.play().catch(() => {}) : video.pause();
   $("tapplay").onclick = togglePlay;
   video.addEventListener("click", togglePlay);
   video.addEventListener("play", () => stage.classList.remove("paused"));
   video.addEventListener("pause", () => stage.classList.add("paused"));
   video.addEventListener("error", () => stage.classList.add("off"));
+  video.addEventListener("loadedmetadata", () => video.classList.toggle("tall", video.videoWidth / video.videoHeight < 0.7));
 
   $("script").value = store.get("script", "auto");
   $("tl").value = store.get("tl", "en");
@@ -368,11 +425,13 @@
   document.body.classList.toggle("hide-hz", !chars);
   $("script").onchange = () => { store.set("script", $("script").value); renderCards(); showCue(current, video.currentTime); };
   $("tl").onchange = () => { store.set("tl", $("tl").value); renderCards(); showCue(current, video.currentTime); };
-  $("charsBtn").onclick = e => {
-    const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
-    e.currentTarget.setAttribute("aria-pressed", on ? "true" : "false");
+  const toggleChars = () => {
+    const on = $("charsBtn").getAttribute("aria-pressed") !== "true";
+    $("charsBtn").setAttribute("aria-pressed", on ? "true" : "false");
+    $("rChars").setAttribute("aria-pressed", on ? "true" : "false");
     document.body.classList.toggle("hide-hz", !on); store.set("chars", on ? "1" : "0");
   };
+  $("charsBtn").onclick = toggleChars;
 
   function renderCards() {
     const lang = scriptOf(), tl = $("tl").value;
@@ -444,13 +503,108 @@
   $("sheetBg").onclick = closeSheet;
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
 
+  /* ---------- swipe feed ---------- */
+  const feed = $("feed");
+  const rail = document.createElement("div");
+  rail.className = "rail";
+  rail.innerHTML = `<button id="rCards" aria-label="Cards from this reel"><b>☰</b>Cards</button>
+    <button id="rLoop" aria-pressed="false" aria-label="Loop this line"><b>⟲</b>Loop</button>
+    <button id="rSpeed" aria-label="Speed"><b>1×</b>Speed</button>
+    <button id="rChars" aria-pressed="true" aria-label="Show characters"><b>字</b>Chars</button>
+    <a id="rIg" target="_blank" rel="noopener" aria-label="Open on Instagram"><b>↗</b>Insta</a>`;
+  document.body.appendChild(rail);
+  const home = { stage: [stage.parentNode, stage.nextSibling], caption: [$("caption").parentNode, $("caption").nextSibling] };
+  let feedBuilt = false, onSlide = null;
+  function buildFeed() {
+    if (feedBuilt) return;
+    feedBuilt = true;
+    const n = DATA.reels.length;
+    feed.innerHTML = DATA.reels.map((r, k) => {
+      const first = DATA.phrases[r.cards[0]];
+      return `<div class="slide" data-id="${r.id}">
+        <img class="poster" loading="lazy" alt="" src="${media(r.id, "jpg")}" onerror="this.remove()" onload="this.classList.toggle('tall', this.naturalWidth / this.naturalHeight < 0.7)">
+        <div class="top"><a class="back" href="#">‹ Reels</a><span class="name">${esc(r.topic)}</span><span class="n">${k + 1}/${n}</span></div>
+        <div class="peek"><div class="r">${esc(romOf(first, r.lang) || first.en)}</div><div class="e">${esc(first.en)}</div></div>
+      </div>`;
+    }).join("");
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) activate(e.target); }), { root: feed, threshold: 0.6 });
+    feed.querySelectorAll(".slide").forEach(sl => io.observe(sl));
+  }
+  function activate(sl) {
+    if (onSlide === sl || !document.body.classList.contains("feeding")) return;
+    if (onSlide) onSlide.classList.remove("on");
+    onSlide = sl; sl.classList.add("on");
+    sl.append(stage, $("caption"), rail);
+    const id = sl.dataset.id;
+    history.replaceState(null, "", "#feed=" + id);
+    closeSheet();
+    openReel(id, true);
+    $("rIg").href = reel.link;
+    loopCue = null; $("rLoop").setAttribute("aria-pressed", "false");
+    video.play().catch(() => stage.classList.add("paused"));
+  }
+  function enterFeed(id) {
+    buildFeed();
+    document.body.classList.remove("playing");
+    document.body.classList.add("feeding");
+    const k = Math.max(0, DATA.reels.findIndex(r => r.id === id));
+    const sl = feed.children[k];
+    feed.scrollTop = sl.offsetTop;
+    activate(sl);
+  }
+  function leaveFeed() {
+    if (!document.body.classList.contains("feeding")) return;
+    document.body.classList.remove("feeding");
+    if (onSlide) onSlide.classList.remove("on");
+    onSlide = null;
+    home.stage[0].insertBefore(stage, home.stage[1]);
+    home.caption[0].insertBefore($("caption"), home.caption[1]);
+    rail.remove();
+    video.loop = false;
+  }
+  $("rCards").onclick = () => {
+    video.pause();
+    const lang = scriptOf(), tl = $("tl").value;
+    $("sheet").innerHTML = `<div class="mean"><b>${esc(reel.topic)}</b></div><ul class="cards">${reel.cards.map(i => {
+      const p = DATA.phrases[i], cue = reel.cues.find(c => c.p === i);
+      return `<li data-p="${i}"><button>${cue ? `<span class="at">${fmt(cue.t0)}</span>` : ""}<div class="en">${esc(romOf(p, lang) || romOf(p, reel.lang) || p.en)}</div><div class="ro">${esc(meaning(p, tl))}</div></button></li>`;
+    }).join("")}</ul><div class="row"><a class="pill" href="#r=${reel.id}">Study this reel</a><button class="pill" id="sheetClose">Close</button></div>`;
+    document.body.classList.add("sheet-open");
+    $("sheetClose").onclick = closeSheet;
+    $("sheet").querySelector("ul").onclick = e => {
+      const li = e.target.closest("li[data-p]"); if (!li) return;
+      const i = cues.findIndex(c => c.kind === "card" && c.p === Number(li.dataset.p));
+      closeSheet();
+      if (i !== -1) seekCue(i); else openSheet({ kind: "card", p: Number(li.dataset.p) }, null);
+    };
+  };
+  $("rLoop").onclick = () => { $("loop").click(); $("rLoop").setAttribute("aria-pressed", loopCue ? "true" : "false"); };
+  $("rSpeed").onclick = cycleSpeed;
+  $("rChars").onclick = toggleChars;
+  $("rChars").setAttribute("aria-pressed", chars ? "true" : "false");
+  $("rSpeed").firstChild.textContent = (Number(store.get("speed", 1)) || 1) + "×";
+  $("feedBtn").onclick = () => {
+    // start the first video inside the tap, so phones allow sound for the rest of the feed
+    if (DATA && DATA.reels.length) { setSrc(DATA.reels[0].id); video.play().catch(() => {}); }
+    location.hash = "feed";
+  };
+  $("toFeed").onclick = () => { location.hash = "feed=" + reel.id; };
+  document.addEventListener("keydown", e => {
+    if (!document.body.classList.contains("feeding") || document.body.classList.contains("sheet-open")) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); feed.scrollBy({ top: (e.key === "ArrowDown" ? 1 : -1) * feed.clientHeight, behavior: "smooth" }); }
+    else if (e.key === " ") { e.preventDefault(); togglePlay(); }
+  });
+
   /* ---------- routing ---------- */
   $("toList").onclick = () => { location.hash = ""; };
   function route() {
     const m = /^#r=([\w-]+)$/.exec(location.hash);
+    const f = /^#feed(?:=([\w-]+))?$/.exec(location.hash);
     closeSheet();
+    if (f) { enterFeed(f[1]); return; }
+    leaveFeed();
     if (m) openReel(m[1]);
-    else { video.pause(); video.removeAttribute("src"); video.load(); reel = null; document.body.classList.remove("playing"); document.title = "Polylang · Reels"; renderList(); }
+    else { video.pause(); video.removeAttribute("src"); delete video.dataset.id; video.load(); reel = null; document.body.classList.remove("playing"); document.title = "Polylang · Reels"; renderList(); }
   }
   window.addEventListener("hashchange", route);
 

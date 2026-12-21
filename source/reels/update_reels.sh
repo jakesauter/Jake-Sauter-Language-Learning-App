@@ -32,4 +32,12 @@ python3 "$repo/source/reels/build_reels.py" "$built" "$out"
 for f in "$store"/raw/*.mp4; do
   [ -e "/mnt/storage/polylang-site/reels/media/$(basename "$f")" ] || ln "$f" /mnt/storage/polylang-site/reels/media/
 done
+# 5. a still frame per reel for the swipe feed
+mkdir -p "$store/posters"
+for f in "$store"/raw/*.mp4; do
+  id=$(basename "$f" .mp4); jpg="$store/posters/$id.jpg"
+  [ -s "$jpg" ] || ffmpeg -nostdin -loglevel error -ss 1 -i "$f" -frames:v 1 -vf scale=480:-2 -q:v 6 "$jpg" \
+    || ffmpeg -nostdin -loglevel error -i "$f" -frames:v 1 -vf scale=480:-2 -q:v 6 "$jpg"
+  [ -e "/mnt/storage/polylang-site/reels/media/$id.jpg" ] || ln "$jpg" /mnt/storage/polylang-site/reels/media/
+done
 cp "$out/index.html" "$out/data.json" /mnt/storage/polylang-site/reels/
