@@ -1,0 +1,98 @@
+@ Chestnut Bread Tongue Twister | Night
+g: night
+y: 夜晚/je6 maan5/0
+m: 夜晚/yèwǎn/0
+t: 夜黑/yia21 hak55/0
+s: Noche/0
+f: Nuit/0
+d: Nacht/0
+n: From a Korean tongue-twister reel. Korean 밤 bam = night. The same word 밤 bam also means chestnut.
+nt: 夜黑 yia21 hak55 "nighttime" is in Stephen Li's dictionary.
+
+@ Chestnut Bread Tongue Twister | Chestnut
+g: chestnut
+y: 栗子/leot6 zi2/0
+m: 栗子/lìzi/0
+t: 风栗/fəŋ33 lut215/0
+s: Castaña/0
+f: Châtaigne/0
+d: Kastanie/0
+n: Korean 밤 bam = chestnut, written and said exactly like 밤 "night". Taishanese says 风栗 "wind chestnut".
+nt: 风栗 fəŋ33 lut215 "chestnut" is in Stephen Li's dictionary.
+
+@ Chestnut Bread Tongue Twister | Room
+g: room
+y: 房/fong2/0
+m: 房间/fángjiān/0
+t: 房/fɔŋ215/0
+s: Cuarto/0
+f: Chambre/0
+d: Zimmer/0
+n: Korean 방 bang = room. bam, bang: only the last sound changes.
+nt: 房 fɔŋ215 "room" is in Stephen Li's dictionary.
+
+@ Chestnut Bread Tongue Twister | Bread
+g: bread
+y: 麵包/min6 baau1/0
+m: 面包/miànbāo/0
+t: 面包/mein32 bɔu335/0?
+s: Pan/0
+f: Pain/0
+d: Brot/0
+n: Korean 빵 ppang = bread (from Portuguese pão). The doubled ㅃ pp is said tense, with no puff of air, unlike 방 bang.
+nt: 包 bɔu335 "bun" is in Stephen Li's dictionary; 面 mein32 is a guess.
+
+@ Chestnut Bread Tongue Twister | Half
+g: half
+y: 一半/jat1 bun3/0
+m: 一半/yíbàn/0
+t: 一半/yit55 bɔn21/0
+s: Mitad/0
+f: Moitié/0
+d: Hälfte/0
+n: Korean 반 ban = half, and 반만 ban-man = "only half".
+nt: 一半 yit55 bɔn21 "half" is in Stephen Li's dictionary.
+
+@ Chestnut Bread Tongue Twister | Chestnut bread
+g: chestnut / bread
+y: 栗子/leot6 zi2/0 ; 麵包/min6 baau1/1
+m: 栗子/lìzi/0 ; 面包/miànbāo/1
+t: 风栗/fəŋ33 lut215/0 ; 面包/mein32 bɔu335/1?
+s: Pan/1 ; de castaña/0
+f: Pain/1 ; aux châtaignes/0
+d: Kastanien/0 ; brot/1
+n: Korean 밤빵 bam-ppang = chestnut bread, the snack the whole twister is about.
+nt: 风栗 fəŋ33 lut215 is in Stephen Li's dictionary; 面包 is a guess.
+
+@ Chestnut Bread Tongue Twister | A whole tray
+g: whole / tray
+y: 成/seng4/0 ; 盤/pun2/1
+m: 一整/yì zhěng/0 ; 盘/pán/1
+t: 成/siaŋ22/0 ; 盘/pɔn335/1
+s: Una bandeja/1 ; entera/0
+f: Un plateau/1 ; entier/0
+d: Ein ganzes/0 ; Blech/1
+n: Korean 한 판 han pan = one tray (or one round of a game). 판 pan has a puff of air, unlike 반 ban "half".
+nt: 成个 siaŋ22 gɔi33 "whole" and 盘 pɔn335 "dish, plate" are in Stephen Li's dictionary.
+
+@ Chestnut Bread Tongue Twister | At night in the room, you said you'd only eat half the chestnut bread.
+g: at night / in the room / you said / only eat / chestnut bread / half.
+y: 夜晚/je6 maan5/0 ; 喺房度，/hai2 fong2 dou6/1 ; 你話/nei5 waa6/2 ; 栗子麵包/leot6 zi2 min6 baau1/4 ; 淨係食/zing6 hai6 sik6/3 ; 一半。/jat1 bun3/5
+m: 晚上/wǎnshang/0 ; 在房间里，/zài fángjiān lǐ/1 ; 你说/nǐ shuō/2 ; 栗子面包/lìzi miànbāo/4 ; 只吃/zhǐ chī/3 ; 一半。/yíbàn/5
+t: 夜黑/yia21 hak55/0 ; 喺房，/hai55 fɔŋ215/1 ; 你讲/ni33 gɔŋ55/2 ; 风栗面包/fəŋ33 lut215 mein32 bɔu335/4? ; 净系食/dzeŋ32 hai32 sɛk32/3? ; 一半。/yit55 bɔn21/5
+s: De noche/0 ; en el cuarto/1 ; dijiste/2 ; que solo comerías/3 ; la mitad/5 ; del pan de castaña./4
+f: La nuit/0 ; dans la chambre,/1 ; tu as dit/2 ; que tu ne mangerais que/3 ; la moitié/5 ; du pain aux châtaignes./4
+d: Nachts/0 ; im Zimmer/1 ; hast du gesagt,/2 ; du isst nur/3 ; die Hälfte/5 ; vom Kastanienbrot./4
+n: Korean: 밤에 방에서 밤빵 반만 먹자더니 bame bang-eseo bamppang banman meokjadeoni. bam, bang, bam-ppang, ban: the joke is how alike they sound.
+nt: 夜黑, 房 fɔŋ215, 讲 gɔŋ55 and 一半 are in Stephen Li's dictionary; 净系 and 面包 are guesses.
+
+@ Chestnut Bread Tongue Twister | Half, my foot! You ate the whole tray and your belly went pop!
+g: half?! / you ate up / the whole tray, / your belly / burst with a pop!
+y: 一半？！/jat1 bun3/0 ; 你食晒/nei5 sik6 saai3/1 ; 成盤，/seng4 pun2/2 ; 個肚/go3 tou5/3 ; 嘭一聲爆咗！/pang1 jat1 seng1 baau3 zo2/4
+m: 一半？！/yíbàn/0 ; 你吃了/nǐ chī le/1 ; 一整盘，/yì zhěng pán/2 ; 肚子/dùzi/3 ; 砰地撑爆了！/pēng de chēng bào le/4
+t: 一半？！/yit55 bɔn21/0 ; 你食晒/ni33 sɛk32 sai33/1? ; 成盘，/siaŋ22 pɔn335/2 ; 个肚/gɔi33 u55/3 ; 嘭声爆咗！/paŋ33 siaŋ33 bau33 a33/4?
+s: ¡¿La mitad?!/0 ; ¡Te comiste/1 ; la bandeja entera/2 ; y tu panza/3 ; hizo pum!/4
+f: La moitié ?!/0 ; Tu as mangé/1 ; tout le plateau/2 ; et ton ventre/3 ; a fait boum !/4
+d: Die Hälfte?!/0 ; Du hast/1 ; das ganze Blech gegessen/1,2 ; und dein Bauch/3 ; hat geplatzt!/4
+n: Korean: 반은 무슨, 한 판 다 먹고 배가 빵! ban-eun museun, han pan da meokgo baega ppang! 빵 ppang means both "bread" and the sound "bang!". 반은 무슨 = "half, what half?".
+nt: 肚 u55 "belly", 成 siaŋ22 and 盘 pɔn335 are in Stephen Li's dictionary; 晒 for "all", 嘭 and 爆咗 are guesses.

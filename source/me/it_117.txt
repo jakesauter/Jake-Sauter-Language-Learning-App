@@ -1,0 +1,18 @@
+= 1805 Night
+it: Notte/0
+= 1806 Chestnut
+it: Castagna/0
+= 1807 Room
+it: Stanza/0
+= 1808 Bread
+it: Pane/0
+= 1809 Half
+it: Metà/0
+= 1810 Chestnut bread
+it: Pane/1 ; di castagne/0
+= 1811 A whole tray
+it: Un vassoio/1 ; intero/0
+= 1812 At night in the room, you said you'd only eat half the chestnut bread.
+it: Di notte/0 ; in camera/1 ; hai detto/2 ; che avresti mangiato solo/3 ; metà/5 ; del pane di castagne./4
+= 1813 Half, my foot! You ate the whole tray and your belly went pop!
+it: Metà?!/0 ; Hai mangiato/1 ; tutto il vassoio/2 ; e la pancia/3 ; ha fatto bum!/4

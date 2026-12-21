@@ -1,0 +1,18 @@
+= 1805 Night
+tl: Gabi/0
+= 1806 Chestnut
+tl: Kastanyas/0
+= 1807 Room
+tl: Kuwarto/0
+= 1808 Bread
+tl: Tinapay/0
+= 1809 Half
+tl: Kalahati/0
+= 1810 Chestnut bread
+tl: Tinapay na/1 ; may kastanyas/0
+= 1811 A whole tray
+tl: Isang buong/0 ; bandehado/1
+= 1812 At night in the room, you said you'd only eat half the chestnut bread.
+tl: Kagabi/0 ; sa kuwarto,/1 ; sabi mo/2 ; kakainin mo lang/3 ; ang kalahati/5 ; ng tinapay na may kastanyas./4
+= 1813 Half, my foot! You ate the whole tray and your belly went pop!
+tl: Kalahati?!/0 ; Inubos mo/1 ; ang buong bandehado/2 ; at ang tiyan mo/3 ; pumutok!/4

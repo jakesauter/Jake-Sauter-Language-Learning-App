@@ -1,0 +1,81 @@
+= 1805 Night
+pt: Noite/0
+fa: شب{shab}/0
+fw: شب || shab
+la: ليل{layl}/0
+eg: ليل || lēl
+ms: ليل || lēl
+he: לילה{layla}/0
+tr: Gece/0
+= 1806 Chestnut
+pt: Castanha/0
+fa: شاه‌بلوط{shāhbalut}/0
+fw: شاه‌بلوط || shāhbalut
+la: كستناء{kastanāʾ}/0
+eg: أبو فروة || abu farwa
+ms: كستنا || kastana
+he: ערמון{armon}/0
+tr: Kestane/0
+= 1807 Room
+pt: Quarto/0
+fa: اتاق{otāq}/0
+fw: اتاق || otāq
+la: غرفة{ghurfa}/0
+eg: أوضة || ʾōḍa
+ms: أوضة || ʾūḍa
+he: חדר{xeder}/0
+tr: Oda/0
+= 1808 Bread
+pt: Pão/0
+fa: نان{nān}/0
+fw: نون || nun
+la: خبز{khubz}/0
+eg: عيش || ʿēsh
+ms: خبز || khibz
+he: לחם{lexem}/0
+tr: Ekmek/0
+= 1809 Half
+pt: Metade/0
+fa: نصف{nesf}/0
+fw: نصف || nesf
+la: نصف{niṣf}/0
+eg: نص || nuṣṣ
+ms: نص || nuṣṣ
+he: חצי{xatsi}/0
+tr: Yarım/0
+= 1810 Chestnut bread
+pt: Pão/1 ; de castanha/0
+fa: نان{nān-e}/1 ; شاه‌بلوطی{shāhbaluti}/0
+fw: نون شاه‌بلوطی || nun-e shāhbaluti
+la: خبز{khubz}/1 ; الكستناء{al-kastanāʾ}/0
+eg: عيش بأبو فروة || ʿēsh bi-abu farwa
+ms: خبز بالكستنا || khibz bil-kastana
+he: לחם{lexem}/1 ; ערמונים{armonim}/0
+tr: Kestaneli/0 ; ekmek/1
+= 1811 A whole tray
+pt: Uma bandeja/1 ; inteira/0
+fa: یه سینی{ye sini-ye}/1 ; کامل{kāmel}/0
+fw: یه سینی کامل || ye sini-ye kāmel
+la: صينية{ṣīniyya}/1 ; كاملة{kāmila}/0
+eg: صينية كاملة || ṣaniyya kamla
+ms: صينية كاملة || ṣēniyye kāmle
+he: מגש{magash}/1 ; שלם{shalem}/0
+tr: Koca/0 ; bir tepsi/1
+= 1812 At night in the room, you said you'd only eat half the chestnut bread.
+pt: À noite/0 ; no quarto,/1 ; você disse/2 ; que só ia comer/3 ; metade/5 ; do pão de castanha./4
+fa: شب{shab}/0 ; تو اتاق{tu otāq}/1 ; گفتی{gofti}/2 ; فقط نصف{faqat nesf-e}/3,5 ; نون شاه‌بلوطی رو می‌خوری.{nun-e shāhbaluti ro mikhori.}/4
+fw: شب تو اتاق گفتی فقط نصف نون شاه‌بلوطی رو می‌خوری. || shab tu otāq gofti faqat nesf-e nun-e shāhbaluti ro mikhori.
+la: في الليل{fī al-layl}/0 ; في الغرفة{fī al-ghurfa}/1 ; قلت{qulta}/2 ; إنك ستأكل فقط{innaka sa-taʾkul faqaṭ}/3 ; نصف{niṣf}/5 ; خبز الكستناء.{khubz al-kastanāʾ.}/4
+eg: بالليل في الأوضة قلت هتاكل نص عيش أبو فروة بس. || bil-lēl fil-ʾōḍa ʾult hatākul nuṣṣ ʿēsh abu farwa bass.
+ms: بالليل بالأوضة قلت رح تاكل بس نص خبز الكستنا. || bil-lēl bil-ʾūḍa ʾilt raḥ tākul bass nuṣṣ khibz il-kastana.
+he: בלילה{ba-layla}/0 ; בחדר{ba-xeder}/1 ; אמרת{amarta}/2 ; שתאכל רק{she-toxal rak}/3 ; חצי{xatsi}/5 ; מלחם הערמונים.{mi-lexem ha-armonim.}/4
+tr: Gece/0 ; odada/1 ; kestaneli ekmeğin/4 ; sadece yarısını/3,5 ; yiyeceğini söyledin./2,3
+= 1813 Half, my foot! You ate the whole tray and your belly went pop!
+pt: Metade?!/0 ; Você comeu/1 ; a bandeja inteira/2 ; e sua barriga/3 ; fez pum!/4
+fa: نصف؟!{nesf?!}/0 ; کل سینی رو{kol-e sini ro}/2 ; خوردی{khordi}/1 ; و شکمت{va shekamet}/3 ; ترکید!{tarakid!}/4
+fw: نصف؟! کل سینی رو خوردی و شکمت ترکید! || nesf?! kol-e sini ro khordi va shekamet tarakid!
+la: النصف؟!{an-niṣf?!}/0 ; أكلت{akalta}/1 ; الصينية كلها{aṣ-ṣīniyya kullahā}/2 ; وبطنك{wa baṭnuk}/3 ; انفجر!{infajar!}/4
+eg: نص إيه؟! كلت الصينية كلها وبطنك فرقعت! || nuṣṣ ēh?! kalt iṣ-ṣaniyya kullaha w baṭnak far'aʿit!
+ms: نص شو؟! أكلت الصينية كلها وبطنك فقع! || nuṣṣ shū?! akalt iṣ-ṣēniyye kulla w baṭnak faʾaʿ!
+he: חצי?!{xatsi?!}/0 ; אכלת{axalta}/1 ; את כל המגש{et kol ha-magash}/2 ; והבטן שלך{ve-ha-beten shelxa}/3 ; התפוצצה!{hitpotsetsa!}/4
+tr: Yarısı mı?!/0 ; Bütün tepsiyi/2 ; yedin/1 ; ve göbeğin/3 ; patladı!/4

@@ -1,0 +1,27 @@
+= 1805 Night
+vi: Đêm/0
+ja: 夜{yoru}/0
+= 1806 Chestnut
+vi: Hạt dẻ/0
+ja: 栗{kuri}/0
+= 1807 Room
+vi: Phòng/0
+ja: 部屋{heya}/0
+= 1808 Bread
+vi: Bánh mì/0
+ja: パン{pan}/0
+= 1809 Half
+vi: Một nửa/0
+ja: 半分{hanbun}/0
+= 1810 Chestnut bread
+vi: Bánh mì/1 ; hạt dẻ/0
+ja: 栗{kuri}/0 ; パン{pan}/1
+= 1811 A whole tray
+vi: Cả/0 ; một khay/1
+ja: まるごと{marugoto}/0 ; 一皿{hitosara}/1
+= 1812 At night in the room, you said you'd only eat half the chestnut bread.
+vi: Tối/0 ; trong phòng,/1 ; bạn nói/2 ; chỉ ăn/3 ; một nửa/5 ; bánh mì hạt dẻ./4
+ja: 夜{yoru}/0 ; 部屋で{heya de}/1 ; 栗パン{kuripan}/4 ; 半分だけ{hanbun dake}/3,5 ; 食べるって言ったのに。{taberu tte itta noni}/2,3
+= 1813 Half, my foot! You ate the whole tray and your belly went pop!
+vi: Nửa gì mà nửa!/0 ; Bạn ăn hết/1 ; cả khay/2 ; rồi bụng/3 ; nổ bùm!/4
+ja: 半分って？！{hanbun tte}/0 ; 一皿{hitosara}/2 ; 全部食べて{zenbu tabete}/1 ; お腹が{onaka ga}/3 ; パン！{pan}/4
