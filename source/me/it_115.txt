@@ -1,0 +1,18 @@
+= 1794 You speak Arabic?! Wow!
+it: Parli/0,1 ; arabo?!/2 ; Wow!/3
+= 1795 It was super good.
+it: Era/0 ; buonissimo./1,2
+= 1796 What is this called?
+it: Come/2 ; si chiama/1 ; questo?/0
+= 1797 Welcome to you!
+it: Benvenuto!/0,1
+= 1798 Why did you decide to learn Arabic?
+it: Perché/0 ; hai deciso/1,2 ; di imparare/3 ; l'arabo?/4
+= 1799 I'm human, you're human.
+it: Io/0 ; sono/1 ; umano,/2 ; tu/3 ; sei/4 ; umano./5
+= 1800 Where are you from?
+it: Di/1 ; dove/2 ; sei?/0,3
+= 1801 I'm from Jordan.
+it: Sono/0,1 ; giordano./2,3
+= 1802 Thank you so much! You're so kind.
+it: Grazie/0 ; mille!/1 ; Sei/2 ; troppo/3 ; gentile./4

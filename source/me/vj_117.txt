@@ -1,0 +1,27 @@
+= 1794 You speak Arabic?! Wow!
+vi: Bạn/0 ; biết nói/1 ; tiếng Ả Rập?!/2 ; Wow!/3
+ja: アラビア語{arabiago}/2 ; 話せるの？！{hanaseru no}/0,1 ; すごい！{sugoi}/3
+= 1795 It was super good.
+vi: Ngon/2 ; cực kỳ/1 ; luôn./0
+ja: すごく{sugoku}/1 ; 美味しかったです。{oishikatta desu}/0,2
+= 1796 What is this called?
+vi: Cái này/0 ; gọi là/1 ; gì?/2
+ja: これは{kore wa}/0 ; 何て{nante}/2 ; いうんですか？{iun desu ka}/1
+= 1797 Welcome to you!
+vi: Chào mừng/0 ; bạn!/1
+ja: ようこそ！{yōkoso}/0,1
+= 1798 Why did you decide to learn Arabic?
+vi: Sao/0 ; bạn/1 ; quyết định/2 ; học/3 ; tiếng Ả Rập?/4
+ja: どうして{dōshite}/0 ; アラビア語を{arabiago o}/4 ; 学ぼうと{manabō to}/3 ; 決めたの？{kimeta no}/1,2
+= 1799 I'm human, you're human.
+vi: Tôi/0 ; là/1 ; người,/2 ; bạn/3 ; cũng là/4 ; người./5
+ja: 私も{watashi mo}/0 ; 人間、{ningen}/1,2 ; あなたも{anata mo}/3 ; 人間。{ningen}/4,5
+= 1800 Where are you from?
+vi: Bạn/0 ; từ/1 ; đâu/2 ; đến?/3
+ja: どこ{doko}/2 ; 出身ですか？{shusshin desu ka}/0,1,3
+= 1801 I'm from Jordan.
+vi: Tôi/0 ; là/1 ; người/3 ; Jordan./2
+ja: ヨルダン{yorudan}/2 ; 出身です。{shusshin desu}/0,1,3
+= 1802 Thank you so much! You're so kind.
+vi: Cảm ơn/0 ; nhiều lắm!/1 ; Bạn/2 ; tốt bụng/4 ; quá./3
+ja: 本当に{hontō ni}/1 ; ありがとう！{arigatō}/0 ; すごく{sugoku}/3 ; 優しいですね。{yasashii desu ne}/2,4

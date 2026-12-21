@@ -1,0 +1,81 @@
+= 1794 You speak Arabic?! Wow!
+pt: Você fala/0,1 ; árabe?!/2 ; Uau!/3
+fa: عربی بلدی؟!{arabi baladi?!}/0,1,2 ; وای!{vāy!}/3
+fw: عربی بلدی؟! وای! || arabi baladi?! vāy!
+la: هل تتكلم العربية؟!{hal tatakallam al-ʿarabiyya?!}/0,1,2 ; واو!{wāw!}/3
+eg: إنت بتتكلم عربي؟! واو! || inta bititkallim ʿarabi?! wāw!
+ms: بتحكي عربي؟! واو! || btiḥki ʿarabi?! wāw!
+he: אתה מדבר ערבית?!{ata medaber aravit?!}/0,1,2 ; וואו!{wow!}/3
+tr: Arapça/2 ; biliyor musun?!/0,1 ; Vay!/3
+= 1795 It was super good.
+pt: Estava/0 ; muito/1 ; bom./2
+fa: خیلی{kheyli}/1 ; خوشمزه بود.{khoshmaze bud.}/0,2
+fw: خیلی خوشمزه بود. || kheyli khoshmaze bud.
+la: كان{kāna}/0 ; لذيذًا جدًا.{laḏīḏan jiddan.}/1,2
+eg: كانت حلوة أوي. || kānit ḥilwa awi.
+ms: كانت كتير طيبة. || kānat ktīr ṭayybe.
+he: זה היה{ze haya}/0 ; ממש{mamash}/1 ; טעים.{ta'im.}/2
+tr: Çok/1 ; güzeldi./0,2
+= 1796 What is this called?
+pt: Como/2 ; se chama/1 ; isto?/0
+fa: اسم این{esm-e in}/0,1 ; چیه؟{chie?}/2
+fw: اسم این چیه؟ || esm-e in chie?
+la: ما اسم{mā ism}/1,2 ; هذا؟{hāḏā?}/0
+eg: ده اسمه إيه؟ || da ismu ēh?
+ms: شو اسم هاد؟ || shū ism hād?
+he: איך{eix}/2 ; קוראים{kor'im}/1 ; לזה?{laze?}/0
+tr: Bunun/0 ; adı/1 ; ne?/2
+= 1797 Welcome to you!
+pt: Seja bem-vindo!/0,1
+fa: خوش اومدی!{khosh umadi!}/0,1
+fw: خوش اومدی! || khosh umadi!
+la: أهلًا وسهلًا بك!{ahlan wa sahlan bik!}/0,1
+eg: أهلًا وسهلًا بيك! || ahlan wa sahlan bīk!
+ms: أهلا وسهلا فيك! || ahla w sahla fīk!
+he: ברוך הבא!{barux haba!}/0,1
+tr: Hoş geldin!/0,1
+= 1798 Why did you decide to learn Arabic?
+pt: Por que/0 ; você decidiu/1,2 ; aprender/3 ; árabe?/4
+fa: چرا{cherā}/0 ; تصمیم گرفتی{tasmim gerefti}/1,2 ; عربی{arabi}/4 ; یاد بگیری؟{yād begiri?}/3
+fw: چرا تصمیم گرفتی عربی یاد بگیری؟ || cherā tasmim gerefti arabi yād begiri?
+la: لماذا{limāḏā}/0 ; قررت{qarrarta}/1,2 ; أن تتعلم{an tataʿallam}/3 ; العربية؟{al-ʿarabiyya?}/4
+eg: ليه قررت تتعلم عربي؟ || lēh ʾarrart titʿallim ʿarabi?
+ms: ليش قررت تتعلم عربي؟ || lēsh ʾarrart titʿallam ʿarabi?
+he: למה{lama}/0 ; החלטת{hexlatta}/1,2 ; ללמוד{lilmod}/3 ; ערבית?{aravit?}/4
+tr: Neden/0 ; Arapça/4 ; öğrenmeye/3 ; karar verdin?/1,2
+= 1799 I'm human, you're human.
+pt: Eu/0 ; sou/1 ; humano,/2 ; você/3 ; é/4 ; humano./5
+fa: من{man}/0 ; آدمم،{ādamam,}/1,2 ; تو{to}/3 ; آدمی.{ādami.}/4,5
+fw: من آدمم، تو آدمی. || man ādamam, to ādami.
+la: أنا{anā}/0 ; إنسان،{insān,}/1,2 ; أنت{anta}/3 ; إنسان.{insān.}/4,5
+eg: أنا بني آدم، إنت بني آدم. || ana bani ādam, inta bani ādam.
+ms: أنا إنسان، إنت إنسان. || ana insān, inta insān.
+he: אני{ani}/0 ; בן אדם,{ben adam,}/1,2 ; אתה{ata}/3 ; בן אדם.{ben adam.}/4,5
+tr: Ben/0 ; insanım,/1,2 ; sen/3 ; insansın./4,5
+= 1800 Where are you from?
+pt: De/1 ; onde/2 ; você é?/0,3
+fa: اهل{ahl-e}/1 ; کجایی؟{kojāyi?}/0,2,3
+fw: اهل کجایی؟ || ahl-e kojāyi?
+la: من{min}/1 ; أين{ayna}/2 ; أنت؟{anta?}/0,3
+eg: إنت منين؟ || inta minēn?
+ms: من وين إنت؟ || min wēn inta?
+he: מאיפה{me'eifo}/1,2 ; אתה?{ata?}/0,3
+tr: Nerelisin?/0,1,2,3
+= 1801 I'm from Jordan.
+pt: Sou/0,1 ; da Jordânia./2,3
+fa: من{man}/0 ; اهل اردنم.{ahl-e ordonam.}/1,2,3
+fw: من اهل اردنم. || man ahl-e ordonam.
+la: أنا{anā}/0 ; من الأردن.{min al-urdunn.}/1,2,3
+eg: أنا من الأردن. || ana min il-urdun.
+ms: أنا من الأردن. || ana min il-urdun.
+he: אני{ani}/0 ; מירדן.{mi-yarden.}/1,2,3
+tr: Ürdün'lüyüm./0,1,2,3
+= 1802 Thank you so much! You're so kind.
+pt: Muito/1 ; obrigado!/0 ; Você é/2 ; tão/3 ; gentil./4
+fa: خیلی{kheyli}/1 ; ممنون!{mamnun!}/0 ; خیلی{kheyli}/3 ; لطف داری.{lotf dāri.}/2,4
+fw: خیلی ممنون! خیلی لطف داری. || kheyli mamnun! kheyli lotf dāri.
+la: شكرًا{shukran}/0 ; جزيلًا!{jazīlan!}/1 ; أنت{anta}/2 ; لطيف جدًا.{laṭīf jiddan.}/3,4
+eg: شكرًا أوي! إنت ذوق أوي. || shukran awi! inta zōʾ awi.
+ms: شكرا كتير! كلك ذوق. || shukran ktīr! kullak zōʾ.
+he: תודה{toda}/0 ; רבה!{raba!}/1 ; אתה{ata}/2 ; ממש{mamash}/3 ; נחמד.{nexmad.}/4
+tr: Çok/1 ; teşekkürler!/0 ; Çok/3 ; naziksin./2,4

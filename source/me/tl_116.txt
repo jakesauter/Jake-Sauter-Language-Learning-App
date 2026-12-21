@@ -1,0 +1,18 @@
+= 1794 You speak Arabic?! Wow!
+tl: Marunong kang/0,1 ; mag-Arabic?!/2 ; Wow!/3
+= 1795 It was super good.
+tl: Sobrang/0,1 ; sarap./2
+= 1796 What is this called?
+tl: Ano/2 ; ang tawag/1 ; dito?/0
+= 1797 Welcome to you!
+tl: Maligayang pagdating!/0,1
+= 1798 Why did you decide to learn Arabic?
+tl: Bakit/0 ; ka nagpasyang/1,2 ; mag-aral ng/3 ; Arabic?/4
+= 1799 I'm human, you're human.
+tl: Tao/1,2 ; ako,/0 ; tao/4,5 ; ka./3
+= 1800 Where are you from?
+tl: Taga-saan/1,2 ; ka?/0,3
+= 1801 I'm from Jordan.
+tl: Taga-Jordan/1,2,3 ; ako./0
+= 1802 Thank you so much! You're so kind.
+tl: Maraming/1 ; salamat!/0 ; Ang/3 ; bait mo./2,4

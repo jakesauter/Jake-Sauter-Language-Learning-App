@@ -1,0 +1,98 @@
+@ Jordanian Chef in Houston | You speak Arabic?! Wow!
+g: you / can speak / Arabic?! / wow!
+y: 你/nei5/0 ; 識講/sik1 gong2/1 ; 阿拉伯文？！/aa3 laai1 baak3 man2/2 ; 嘩！/waa3/3
+m: 你/nǐ/0 ; 会说/huì shuō/1 ; 阿拉伯语？！/Ālābóyǔ/2 ; 哇！/wa/3
+t: 你/ni33/0 ; 识讲/sɛt55 gɔŋ55/1 ; 阿拉伯文？！/a33 lai33 bak55 mun22/2? ; 哇！/va33/3?
+s: ¿Hablas/0,1 ; árabe?!/2 ; ¡Guau!/3
+f: Tu parles/0,1 ; arabe ?!/2 ; Waouh !/3
+d: Du sprichst/0,1 ; Arabisch?!/2 ; Wow!/3
+n: From a reel where an American surprises a Jordanian chef at a Houston restaurant with Levantine Arabic: btiḥki ʿarabi?! The chef ends up inviting him to stay at his house in Jordan.
+nt: 识 sɛt55 and 讲 gɔŋ55 are in Stephen Li's dictionary; 阿拉伯 and 哇 are guesses.
+
+@ Jordanian Chef in Houston | It was super good.
+g: really / very / tasty.
+y: 真係/zan1 hai6/0 ; 好好/hou2 hou2/1 ; 食。/sik6/2
+m: 真的/zhēn de/0 ; 非常/fēicháng/1 ; 好吃。/hǎochī/2
+t: 真系/dzin33 hai32/0 ; 好好/hɔu55 hɔu55/1 ; 食。/sɛk32/2
+s: Estaba/0 ; buenísimo./1,2
+f: C'était/0 ; super/1 ; bon./2
+d: Es war/0 ; super/1 ; lecker./2
+n: What he says about the food, a flatbread called manaeesh (منائيش), with za'atar on top. In Arabic: kānat kṯīr ṭayybe.
+nt: 真系 dzin33 hai32 is in Stephen Li's dictionary; 好好食 hɔu55 hɔu55 sek32 matches another card.
+
+@ Jordanian Chef in Houston | What is this called?
+g: this / called / what?
+y: 呢個/ni1 go3/0 ; 叫/giu3/1 ; 乜嘢？/mat1 je5/2
+m: 这个/zhège/0 ; 叫/jiào/1 ; 什么？/shénme/2
+t: 该个/kɔi21 gɔi33/0 ; 叫/giau33/1 ; 乜嘢？/mɔt55 yia33/2
+s: ¿Cómo/2 ; se llama/1 ; esto?/0
+f: Comment/2 ; ça/0 ; s'appelle ?/1
+d: Wie/2 ; heißt/1 ; das?/0
+n: Handy anywhere you eat. In Levantine Arabic: shū ismu hāda?
+nt: 该个 kɔi21 gɔi33 and 乜嘢 mɔt55 yia33 match other cards; 叫 giau33 follows 叫做.
+
+@ Jordanian Chef in Houston | Welcome to you!
+g: welcome / you!
+y: 歡迎/fun1 jing4/0 ; 你！/nei5/1
+m: 欢迎/huānyíng/0 ; 你！/nǐ/1
+t: 欢迎/fɔn33 yeŋ22/0 ; 你！/ni33/1
+s: ¡Bienvenido!/0,1
+f: Sois le bienvenu !/0,1
+d: Herzlich willkommen!/0,1
+n: The chef's ahlan wa sahlan fīk, the classic Arabic welcome: "you are among family, on easy ground".
+nt: 欢迎 fɔn33 yeŋ22 matches another card.
+
+@ Jordanian Chef in Houston | Why did you decide to learn Arabic?
+g: why / you / decided / learn / Arabic?
+y: 點解/dim2 gaai2/0 ; 你/nei5/1 ; 決定/kyut3 ding6/2 ; 學/hok6/3 ; 阿拉伯文？/aa3 laai1 baak3 man2/4
+m: 为什么/wèishénme/0 ; 你/nǐ/1 ; 决定/juédìng/2 ; 学/xué/3 ; 阿拉伯语？/Ālābóyǔ/4
+t: 为乜/vi32 mɔt55/0 ; 你/ni33/1 ; 决定/kut33 eŋ32/2? ; 学/hɔk32/3 ; 阿拉伯文？/a33 lai33 bak55 mun22/4?
+s: ¿Por qué/0 ; decidiste/1,2 ; aprender/3 ; árabe?/4
+f: Pourquoi/0 ; tu as décidé/1,2 ; d'apprendre/3 ; l'arabe ?/4
+d: Warum/0 ; hast du dich entschieden,/1,2 ; Arabisch/4 ; zu lernen?/3
+n: The chef's question. His answer: as an American he mostly saw negative news, and wanted to see the other side.
+nt: 为乜 vi32 mɔt55 "why" is in Stephen Li's dictionary; 学 hɔk32 matches other cards; 决定 is a guess.
+
+@ Jordanian Chef in Houston | I'm human, you're human.
+g: I / am / human, / you / are / human.
+y: 我/ngo5/0 ; 係/hai6/1 ; 人，/jan4/2 ; 你/nei5/3 ; 都係/dou1 hai6/4 ; 人。/jan4/5
+m: 我/wǒ/0 ; 是/shì/1 ; 人，/rén/2 ; 你/nǐ/3 ; 也是/yě shì/4 ; 人。/rén/5
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 人，/ŋin22/2 ; 你/ni33/3 ; 都系/u33 hai32/4 ; 人。/ŋin22/5
+s: Yo/0 ; soy/1 ; humano,/2 ; tú/3 ; eres/4 ; humano./5
+f: Je/0 ; suis/1 ; humain,/2 ; tu/3 ; es/4 ; humain./5
+d: Ich/0 ; bin/1 ; ein Mensch,/2 ; du/3 ; bist/4 ; ein Mensch./5
+n: The chef's point: people and governments are not the same, and we should connect person to person. Arabic: ana insān, inta insān.
+nt: 人 ŋin22 is in Stephen Li's dictionary; 系 hai32 and 都系 u33 hai32 match other cards.
+
+@ Jordanian Chef in Houston | Where are you from?
+g: you / from / where / come?
+y: 你/nei5/0 ; 喺/hai2/1 ; 邊度/bin1 dou6/2 ; 嚟㗎？/lai4 gaa3/3
+m: 你/nǐ/0 ; 从/cóng/1 ; 哪里/nǎlǐ/2 ; 来的？/lái de/3
+t: 你/ni33/0 ; 喺/hai55/1 ; 哪/nai215/2 ; 来啊？/lɔi22 a33/3?
+s: ¿De/1 ; dónde/2 ; eres?/0,3
+f: Tu viens/0,3 ; d'/1 ; où ?/2
+d: Woher/1,2 ; kommst du?/0,3
+n: In Levantine Arabic: min wēn inta?
+nt: 哪 nai215 is in Stephen Li's dictionary; 喺 hai55 matches other cards; 来 lɔi22 is a guess.
+
+@ Jordanian Chef in Houston | I'm from Jordan.
+g: I / am / Jordan / person.
+y: 我/ngo5/0 ; 係/hai6/1 ; 約旦/joek3 daan3/2 ; 人。/jan4/3
+m: 我/wǒ/0 ; 是/shì/1 ; 约旦/Yuēdàn/2 ; 人。/rén/3
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 约旦/yiak33 an33/2? ; 人。/ŋin22/3
+s: Soy/0,1 ; de Jordania./2,3
+f: Je suis/0,1 ; jordanien./2,3
+d: Ich komme/0,1 ; aus Jordanien./2,3
+n: Chinese says "I am a Jordan person". The chef is from Tabarbour, a district of Amman. Arabic: ana min il-urdun.
+nt: 人 ŋin22 is in Stephen Li's dictionary; 约旦 "Jordan" is a guess.
+
+@ Jordanian Chef in Houston | Thank you so much! You're so kind.
+g: thank you / very much! / you / so / kind.
+y: 多謝/do1 ze6/0 ; 晒！/saai3/1 ; 你/nei5/2 ; 好/hou2/3 ; 好人。/hou2 jan4/4
+m: 非常/fēicháng/1 ; 感谢！/gǎnxiè/0 ; 你/nǐ/2 ; 真/zhēn/3 ; 好。/hǎo/4
+t: 多谢/ɔ33 dia32/0 ; 晒！/sai33/1? ; 你/ni33/2 ; 好/hɔu55/3 ; 好人。/hɔu55 ŋiŋ225/4
+s: ¡Muchísimas/1 ; gracias!/0 ; Eres/2 ; muy/3 ; amable./4
+f: Merci/0 ; beaucoup !/1 ; Tu es/2 ; trop/3 ; gentil./4
+d: Vielen/1 ; Dank!/0 ; Du bist/2 ; so/3 ; nett./4
+n: Arabic: shukran ktīr, kullak zōʾ ("you are all good taste" = so kind).
+nt: 多谢 ɔ33 dia32 and 好人 hɔu55 ŋiŋ225 "nice person" are in Stephen Li's dictionary; 晒 is a guess.
