@@ -1,0 +1,63 @@
+= 1775 Can I eat it?
+pt: Posso/0,1 ; comer?/2,3
+fa: می‌تونم بخورمش؟{mitunam bokhoramesh?}/0,1,2,3
+fw: می‌تونم بخورمش؟ || mitunam bokhoramesh?
+la: هل يمكنني أن آكله؟{hal yumkinunī an ākulahu?}/0,1,2,3
+eg: ينفع آكله؟ || yinfaʿ ākulu?
+ms: فيني آكله؟ || fīni ākulo?
+he: אפשר לאכול את זה?{efshar le'exol et ze?}/0,1,2,3
+tr: Yiyebilir/1,2 ; miyim?/0,3
+= 1776 Can I taste it?
+pt: Posso/0,1 ; provar?/2,3
+fa: می‌تونم یه کم مزه کنم؟{mitunam ye kam maze konam?}/0,1,2,3
+fw: می‌تونم یه کم مزه کنم؟ || mitunam ye kam maze konam?
+la: هل يمكنني أن أتذوقه؟{hal yumkinunī an ataḏawwaqahu?}/0,1,2,3
+eg: ينفع أدوقه؟ || yinfaʿ adūʾu?
+ms: فيني دوقه؟ || fīni dūʾo?
+he: אפשר לטעום?{efshar lit'om?}/0,1,2,3
+tr: Tadına bakabilir/1,2 ; miyim?/0,3
+= 1777 Can I take a look?
+pt: Posso/0,1 ; dar uma olhada?/2,3
+fa: می‌تونم یه نگاه بندازم؟{mitunam ye negāh bendāzam?}/0,1,2,3
+fw: می‌تونم یه نگاه بندازم؟ || mitunam ye negāh bendāzam?
+la: هل يمكنني أن ألقي نظرة؟{hal yumkinunī an ulqiya naẓra?}/0,1,2,3
+eg: ينفع أبص؟ || yinfaʿ abuṣṣ?
+ms: فيني اتطلع؟ || fīni ittallaʿ?
+he: אפשר להסתכל?{efshar lehistakel?}/0,1,2,3
+tr: Bir bakabilir/1,2 ; miyim?/0,3
+= 1778 Can I touch it?
+pt: Posso/0,1 ; tocar?/2,3
+fa: می‌تونم بهش دست بزنم؟{mitunam behesh dast bezanam?}/0,1,2,3
+fw: می‌تونم بهش دست بزنم؟ || mitunam behesh dast bezanam?
+la: هل يمكنني أن ألمسه؟{hal yumkinunī an almisahu?}/0,1,2,3
+eg: ينفع ألمسه؟ || yinfaʿ almisu?
+ms: فيني المسه؟ || fīni ilmso?
+he: אפשר לגעת?{efshar laga'at?}/0,1,2,3
+tr: Dokunabilir/1,2 ; miyim?/0,3
+= 1779 Can I smell it?
+pt: Posso/0,1 ; cheirar?/2,3
+fa: می‌تونم بوش کنم؟{mitunam bush konam?}/0,1,2,3
+fw: می‌تونم بوش کنم؟ || mitunam bush konam?
+la: هل يمكنني أن أشمه؟{hal yumkinunī an ašummahu?}/0,1,2,3
+eg: ينفع أشمه؟ || yinfaʿ ashimmu?
+ms: فيني شمه؟ || fīni shimmo?
+he: אפשר להריח?{efshar leha'riax?}/0,1,2,3
+tr: Koklayabilir/1,2 ; miyim?/0,3
+= 1780 Mm, okay, here you go.
+pt: Hum,/0 ; tá bom,/1 ; toma./2,3
+fa: اوهوم، باشه، بفرما.{ohum, bāshe, befarmā.}/0,1,2,3
+fw: اوهوم، باشه، بفرما. || ohum, bāshe, befarmā.
+la: حسنًا، تفضّل.{ḥasanan, tafaḍḍal.}/0,1,2,3
+eg: ماشي، اتفضل. || māshi, itfaḍḍal.
+ms: ماشي، تفضل. || māshi, tfaḍḍal.
+he: אוקיי, הנה.{okey, hine.}/0,1,2,3
+tr: Hı hı,/0 ; tamam,/1 ; al bakalım./2,3
+= 1781 Did you get it?
+pt: Você/0 ; aprendeu?/1,2
+fa: یاد گرفتی؟{yād gerefti?}/0,1,2
+fw: یاد گرفتی؟ || yād gerefti?
+la: هل تعلّمت؟{hal taʿallamt?}/0,1,2
+eg: اتعلمت؟ || itʿallimt?
+ms: تعلمت؟ || tʿallamt?
+he: הבנת?{hevanta?}/0,1,2
+tr: Öğrendin/0,1 ; mi?/2

@@ -1,0 +1,76 @@
+@ Can I Touch It? | Can I eat it?
+g: I / can / eat / (question)?
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1,3 ; 食呀？/sik6 aa3/2
+m: 我/wǒ/0 ; 可以/kěyǐ/1 ; 吃/chī/2 ; 吗？/ma/3
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1,3 ; 食啊？/sɛk32 a33/2?
+s: ¿Puedo/0,1 ; comerlo?/2,3
+f: Je peux/0,1 ; le manger ?/2,3
+d: Darf ich/0,1 ; es essen?/2,3
+n: From a Mandarin reel holding up an orange. The pattern: 我可以 + verb + 吗? wǒ kěyǐ … ma? = "may I …?". Cantonese more often asks 我可唔可以… ngo5 ho2 m4 ho2 ji5 ("can or can't I"), but 我可以…嗎 ngo5 ho2 ji5 … maa3 also works.
+nt: 可以 hɔ55 yi21 is in Stephen Li's dictionary; 食 sɛk32 matches other cards but is not confirmed.
+
+@ Can I Touch It? | Can I taste it?
+g: I / can / taste a bit / (question)?
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1,3 ; 試吓呀？/si3 haa5 aa3/2
+m: 我/wǒ/0 ; 可以/kěyǐ/1 ; 尝尝/chángchang/2 ; 吗？/ma/3
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1,3 ; 试吓啊？/si33 ha21 a33/2
+s: ¿Puedo/0,1 ; probarlo?/2,3
+f: Je peux/0,1 ; goûter ?/2,3
+d: Darf ich/0,1 ; mal probieren?/2,3
+n: Doubling a verb softens it: 尝尝 chángchang = "have a little taste". Cantonese does the same job with 吓 haa5 after the verb: 試吓 si3 haa5 = "try a bit".
+nt: 试(下) si33 (ha21) "to try" is in Stephen Li's dictionary.
+
+@ Can I Touch It? | Can I take a look?
+g: I / can / look a bit / (question)?
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1,3 ; 睇吓呀？/tai2 haa5 aa3/2
+m: 我/wǒ/0 ; 可以/kěyǐ/1 ; 看看/kànkan/2 ; 吗？/ma/3
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1,3 ; 睇吓啊？/hai55 ha21 a33/2
+s: ¿Puedo/0,1 ; echar un vistazo?/2,3
+f: Je peux/0,1 ; jeter un œil ?/2,3
+d: Darf ich/0,1 ; mal schauen?/2,3
+n: 看看 kànkan = "take a look". Cantonese and Taishanese use 睇 (tai2 / hai55) for "look".
+nt: 睇 hai55 is in Stephen Li's dictionary; 吓 ha21 after it follows 试(下).
+
+@ Can I Touch It? | Can I touch it?
+g: I / can / touch a bit / (question)?
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1,3 ; 摸吓呀？/mo2 haa5 aa3/2
+m: 我/wǒ/0 ; 可以/kěyǐ/1 ; 摸摸/mōmo/2 ; 吗？/ma/3
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1,3 ; 摸吓啊？/mɔ55 ha21 a33/2
+s: ¿Puedo/0,1 ; tocarlo?/2,3
+f: Je peux/0,1 ; le toucher ?/2,3
+d: Darf ich/0,1 ; es anfassen?/2,3
+n: 摸摸 mōmo = "have a feel". Cantonese says 摸 mo2 in this sense.
+nt: 摸 mɔ55 "to feel/touch" is in Stephen Li's dictionary.
+
+@ Can I Touch It? | Can I smell it?
+g: I / can / smell a bit / (question)?
+y: 我/ngo5/0 ; 可唔可以/ho2 m4 ho2 ji5/1,3 ; 聞吓呀？/man4 haa5 aa3/2
+m: 我/wǒ/0 ; 可以/kěyǐ/1 ; 闻闻/wénwen/2 ; 吗？/ma/3
+t: 我/ŋɔi33/0 ; 可唔可以/hɔ55 m22 hɔ55 yi21/1,3 ; 闻吓啊？/mun22 ha21 a33/2
+s: ¿Puedo/0,1 ; olerlo?/2,3
+f: Je peux/0,1 ; le sentir ?/2,3
+d: Darf ich/0,1 ; daran riechen?/2,3
+n: 闻闻 wénwen = "have a sniff". 聞 man4 is "smell" in Cantonese too.
+nt: 闻 mun22 "to smell/sniff" is in Stephen Li's dictionary.
+
+@ Can I Touch It? | Mm, okay, here you go.
+g: mm, / okay, / give you / (then).
+y: 嗯，/ng6/0 ; 好，/hou2/1 ; 畀你/bei2 nei5/2 ; 啦。/laa1/3
+m: 嗯，/ǹg/0 ; 好的，/hǎo de/1 ; 给你/gěi nǐ/2 ; 吧。/ba/3
+t: 嗯，/ŋ22/0? ; 好，/hɔu55/1 ; 畀你/i55 ni33/2 ; 啦。/la33/3?
+s: Mm,/0 ; vale,/1 ; toma./2,3
+f: Mm,/0 ; d'accord,/1 ; tiens./2,3
+d: Mhm,/0 ; okay,/1 ; hier, bitte./2,3
+n: The friend's answer when asked 我可以吃吗? 给你吧 gěi nǐ ba = "here, have it".
+nt: 畀 i55 "to give" and 好 hɔu55 are in Stephen Li's dictionary; 嗯 and 啦 are guesses.
+
+@ Can I Touch It? | Did you get it?
+g: you / learned (it) / yet?
+y: 你/nei5/0 ; 學識/hok6 sik1/1 ; 未呀？/mei6 aa3/2
+m: 你/nǐ/0 ; 学会了/xuéhuì le/1 ; 吗？/ma/2
+t: 你/ni33/0 ; 学识/hɔk32 sɛt55/1 ; 未啊？/mi32 a33/2
+s: ¿Lo/1 ; aprendiste?/0,1,2
+f: Tu/0 ; as compris ?/1,2
+d: Hast du/0 ; es verstanden?/1,2
+n: The reel's sign-off: 你学会了吗? nǐ xuéhuì le ma = "have you learned it?". Cantonese 學識 hok6 sik1 = learn how to.
+nt: 学 hɔk32, 识 sɛt55 and 未 mi32 match other cards; 学识 together is not confirmed.

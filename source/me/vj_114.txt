@@ -1,0 +1,21 @@
+= 1775 Can I eat it?
+vi: Tôi/0 ; có thể/1 ; ăn/2 ; không?/3
+ja: 食べても{tabete mo}/2 ; いいですか？{ii desu ka}/0,1,3
+= 1776 Can I taste it?
+vi: Tôi/0 ; có thể/1 ; nếm thử/2 ; không?/3
+ja: 味見しても{ajimi shite mo}/2 ; いいですか？{ii desu ka}/0,1,3
+= 1777 Can I take a look?
+vi: Tôi/0 ; có thể/1 ; xem thử/2 ; không?/3
+ja: 見ても{mite mo}/2 ; いいですか？{ii desu ka}/0,1,3
+= 1778 Can I touch it?
+vi: Tôi/0 ; có thể/1 ; sờ thử/2 ; không?/3
+ja: 触っても{sawatte mo}/2 ; いいですか？{ii desu ka}/0,1,3
+= 1779 Can I smell it?
+vi: Tôi/0 ; có thể/1 ; ngửi thử/2 ; không?/3
+ja: 嗅いでも{kaide mo}/2 ; いいですか？{ii desu ka}/0,1,3
+= 1780 Mm, okay, here you go.
+vi: Ừm,/0 ; được,/1 ; cho bạn nè./2,3
+ja: うん、{un}/0 ; いいよ、{ii yo}/1 ; はい、どうぞ。{hai, dōzo}/2,3
+= 1781 Did you get it?
+vi: Bạn/0 ; học được/1 ; chưa?/2
+ja: 覚えましたか？{oboemashita ka}/0,1,2

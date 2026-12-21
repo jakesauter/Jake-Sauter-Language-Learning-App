@@ -1,0 +1,14 @@
+= 1775 Can I eat it?
+it: Posso/0,1 ; mangiarlo?/2,3
+= 1776 Can I taste it?
+it: Posso/0,1 ; assaggiare?/2,3
+= 1777 Can I take a look?
+it: Posso/0,1 ; dare un'occhiata?/2,3
+= 1778 Can I touch it?
+it: Posso/0,1 ; toccarlo?/2,3
+= 1779 Can I smell it?
+it: Posso/0,1 ; annusarlo?/2,3
+= 1780 Mm, okay, here you go.
+it: Mm,/0 ; va bene,/1 ; tieni./2,3
+= 1781 Did you get it?
+it: L'hai/0 ; imparato?/1,2
