@@ -1,0 +1,131 @@
+@ Greet and Reply | Good morning!
+g: early morning!
+y: 早晨！/zou2 san4/0
+m: 早上好！/zǎoshang hǎo/0
+t: 早晨！/dɔu55 sin22/0
+s: ¡Buenos días!/0
+f: Bonjour !/0
+d: Guten Morgen!/0
+n: From a "Cantonese Greetings" post: 6 greetings, each with a reply. 早晨 zou2 san4 = literally "early morning". Hong Kong people say it until about noon.
+nt: 早晨 dɔu55 sin22 "Good morning" is in Stephen Li's dictionary.
+
+@ Greet and Reply | Morning!
+g: early morning / (friendly)!
+y: 早晨/zou2 san4/0 ; 呀！/aa3/1
+m: 早/zǎo/0 ; 啊！/a/1
+t: 早晨/dɔu55 sin22/0 ; 啊！/a33/1
+s: ¡Buenos/0 ; días!/0,1
+f: Salut,/1 ; bonjour !/0
+d: Morgen/0 ; auch!/1
+n: The reply: say it back and add 呀 aa3, which makes it warmer and more casual.
+nt: 啊 a33 matches other cards.
+
+@ Greet and Reply | Hello!
+g: you / good!
+y: 你/nei5/0 ; 好！/hou2/1
+m: 你/nǐ/0 ; 好！/hǎo/1
+t: 你/ni33/0 ; 好！/hɔu55/1
+s: ¡Hola!/0,1
+f: Bonjour !/0,1
+d: Hallo!/0,1
+n: 你好 nei5 hou2 = literally "you good". Fine, but a bit formal between friends.
+nt: 你好 ni33 hɔu55 matches other cards.
+
+@ Greet and Reply | Hi!
+g: you / good / (friendly)!
+y: 你/nei5/0 ; 好/hou2/1 ; 呀！/aa3/2
+m: 你/nǐ/0 ; 好/hǎo/1 ; 呀！/ya/2
+t: 你/ni33/0 ; 好/hɔu55/1 ; 啊！/a33/2
+s: ¡Hola,/0,1 ; qué tal!/2
+f: Salut !/0,1,2
+d: Hi!/0,1,2
+n: The reply: 你好呀 nei5 hou2 aa3. Adding 呀 aa3 makes it friendlier.
+nt: Built from 你好 ni33 hɔu55 and 啊 a33.
+
+@ Greet and Reply | How have you been lately?
+g: lately / how (question)?
+y: 最近/zeoi3 gan6/0 ; 點呀？/dim2 aa3/1
+m: 最近/zuìjìn/0 ; 怎么样？/zěnmeyàng/1
+t: 最近/dui33 gin325/0 ; 点啊？/iam55 a33/1?
+s: ¿Qué tal/1 ; últimamente?/0
+f: Comment ça va/1 ; ces temps-ci ?/0
+d: Wie geht's dir/1 ; in letzter Zeit?/0
+n: 最近點呀 zeoi3 gan6 dim2 aa3 = literally "recently how?". The everyday "how are you".
+nt: 最近 dui33 gin325 "recently" is in Stephen Li's dictionary; 点 iam55 matches other cards. The whole phrase is not confirmed.
+
+@ Greet and Reply | Pretty good. How about you?
+g: pretty good (friendly), / you (and)?
+y: 幾好呀，/gei2 hou2 aa3/0 ; 你呢？/nei5 ne1/1
+m: 挺好的，/tǐng hǎo de/0 ; 你呢？/nǐ ne/1
+t: 几好啊，/gi55 hɔu55 a33/0 ; 你呢？/ni33 ni55/1?
+s: Bastante bien./0 ; ¿Y tú?/1
+f: Plutôt bien./0 ; Et toi ?/1
+d: Ganz gut./0 ; Und dir?/1
+n: The reply. 幾好 gei2 hou2 = "pretty good". 你呢 nei5 ne1 = "and you?", the easy way to bounce a question back.
+nt: 几好 gi55 hɔu55 "pretty good" is in Stephen Li's dictionary. The 呢 ni55 ending is not confirmed.
+
+@ Greet and Reply | Have you eaten yet?
+g: eaten / a meal / yet?
+y: 食咗/sik6 zo2/0 ; 飯/faan6/1 ; 未呀？/mei6 aa3/2
+m: 吃/chī/0 ; 饭/fàn/1 ; 了吗？/le ma/2
+t: 吃/hiak33/0 ; 饭/fan32/1 ; 唔曾？/miaŋ21/2
+s: ¿Ya/2 ; comiste?/0,1
+f: Tu as/0 ; déjà/2 ; mangé ?/0,1
+d: Hast du/0 ; schon/2 ; gegessen?/0,1
+n: 食咗飯未呀 sik6 zo2 faan6 mei6 aa3 = "eaten rice yet?". A traditional greeting, especially among older people. It means "how are you", not a dinner invitation.
+nt: Same wording as other cards: 吃 hiak33 "eat", 饭 fan32, and 唔曾 miaŋ21 "not yet" at the end.
+
+@ Greet and Reply | Yes, I have. How about you?
+g: eaten (already), / you (and)?
+y: 食咗喇，/sik6 zo2 laa3/0 ; 你呢？/nei5 ne1/1
+m: 吃了，/chī le/0 ; 你呢？/nǐ ne/1
+t: 吃了，/hiak33 liau55/0? ; 你呢？/ni33 ni55/1?
+s: Sí, ya comí./0 ; ¿Y tú?/1
+f: Oui, j'ai mangé./0 ; Et toi ?/1
+d: Ja, hab ich./0 ; Und du?/1
+n: The reply. Just say the verb back: 食咗喇 sik6 zo2 laa3 = "ate already". Then 你呢 nei5 ne1 "and you?".
+nt: 吃 hiak33 matches other cards; 了 liau55 and 呢 ni55 are not confirmed.
+
+@ Greet and Reply | Long time no see!
+g: very long / not / see!
+y: 好耐/hou2 noi6/0 ; 冇/mou5/1 ; 見！/gin3/2
+m: 好久/hǎo jiǔ/0 ; 不/bú/1 ; 见！/jiàn/2
+t: 好久/hɔu55 giu55/0 ; 冇/mɔu33/1 ; 见！/gein33/2
+s: ¡Cuánto tiempo/0 ; sin/1 ; verte!/2
+f: Ça fait longtemps/0 ; qu'on ne s'est pas/1 ; vus !/2
+d: Lange/0 ; nicht/1 ; gesehen!/2
+n: 好耐冇見 hou2 noi6 mou5 gin3, word for word "very long not see". English borrowed this phrase from Chinese.
+nt: Same as the Greetings card: 好久 hɔu55 giu55, 冇 mɔu33, 见 gein33 ("to meet with", in Stephen Li's dictionary).
+
+@ Greet and Reply | Yeah! How have you been?
+g: yes (particle)! / you / lately / how?
+y: 係囉！/hai6 lo1/0 ; 你/nei5/1 ; 近排/gan6 paai4/2 ; 點呀？/dim2 aa3/3
+m: 是啊！/shì a/0 ; 你/nǐ/1 ; 最近/zuìjìn/2 ; 怎么样？/zěnmeyàng/3
+t: 系啰！/hai32 lɔ33/0? ; 你/ni33/1 ; 最近/dui33 gin325/2 ; 点啊？/iam55 a33/3?
+s: ¡Sí!/0 ; ¿Qué tal/3 ; te ha ido?/1,2
+f: Oui !/0 ; Comment ça va/1,3 ; depuis ?/2
+d: Ja!/0 ; Wie geht's dir/1,3 ; so?/2
+n: The reply. 係囉 hai6 lo1 = "yeah, right!". 近排 gan6 paai4 = "lately", the casual twin of 最近 zeoi3 gan6.
+nt: 系 hai32 matches other cards; 啰 lɔ33 is a guess. Uses 最近 dui33 gin325 for "lately".
+
+@ Greet and Reply | Where are you off to?
+g: go / where (question)?
+y: 去/heoi3/0 ; 邊呀？/bin1 aa3/1
+m: 去/qù/0 ; 哪儿呀？/nǎr ya/1
+t: 去/hui33/0 ; 边埞啊？/bein33 tiaŋ215 a33/1?
+s: ¿Adónde/1 ; vas?/0
+f: Tu vas/0 ; où ?/1
+d: Wo/1 ; gehst du hin?/0
+n: 去邊呀 heoi3 bin1 aa3 = "go where?". A friendly hello when you bump into someone on the street. No subject needed.
+nt: 去 hui33 and 边埞 bein33 tiaŋ215 "where" match other cards.
+
+@ Greet and Reply | I'm going shopping.
+g: go / buy things (particle).
+y: 去/heoi3/0 ; 買嘢呀。/maai5 je5 aa3/1
+m: 去/qù/0 ; 买东西啊。/mǎi dōngxi a/1
+t: 去/hui33/0 ; 买嘢啊。/mai33 yia33 a33/1?
+s: Voy/0 ; de compras./1
+f: Je vais/0 ; faire les courses./1
+d: Ich gehe/0 ; einkaufen./1
+n: The reply. 買嘢 maai5 je5 = "buy stuff", the everyday word for shopping.
+nt: 买 mai33 and 嘢 yia33 match other cards; together as 买嘢 is not confirmed.

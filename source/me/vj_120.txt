@@ -1,0 +1,36 @@
+= 1814 Good morning!
+vi: Chào buổi sáng!/0
+ja: おはようございます！{ohayō gozaimasu}/0
+= 1815 Morning!
+vi: Chào buổi sáng/0 ; nhé!/1
+ja: おはよう！{ohayō}/0,1
+= 1816 Hello!
+vi: Xin chào!/0,1
+ja: こんにちは！{konnichiwa}/0,1
+= 1817 Hi!
+vi: Chào bạn!/0,1,2
+ja: やあ！{yā}/0,1,2
+= 1818 How have you been lately?
+vi: Dạo này/0 ; bạn thế nào?/1
+ja: 最近{saikin}/0 ; どう？{dō}/1
+= 1819 Pretty good. How about you?
+vi: Khá tốt./0 ; Còn bạn?/1
+ja: まあまあ元気だよ。{māmā genki da yo}/0 ; そっちは？{socchi wa}/1
+= 1820 Have you eaten yet?
+vi: Bạn ăn/0 ; cơm/1 ; chưa?/2
+ja: ご飯{gohan}/1 ; もう食べた？{mō tabeta}/0,2
+= 1821 Yes, I have. How about you?
+vi: Ăn rồi./0 ; Còn bạn?/1
+ja: うん、食べたよ。{un, tabeta yo}/0 ; そっちは？{socchi wa}/1
+= 1822 Long time no see!
+vi: Lâu rồi/0 ; không/1 ; gặp!/2
+ja: 久しぶり！{hisashiburi}/0,1,2
+= 1823 Yeah! How have you been?
+vi: Đúng rồi!/0 ; Dạo này/2 ; bạn thế nào?/1,3
+ja: そうだね！{sō da ne}/0 ; 最近{saikin}/2 ; どう？{dō}/1,3
+= 1824 Where are you off to?
+vi: Đi/0 ; đâu đấy?/1
+ja: どこ{doko}/1 ; 行くの？{iku no}/0
+= 1825 I'm going shopping.
+vi: Đi/0 ; mua sắm./1
+ja: 買い物に{kaimono ni}/1 ; 行くんだ。{iku n da}/0

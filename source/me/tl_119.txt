@@ -1,0 +1,24 @@
+= 1814 Good morning!
+tl: Magandang umaga!/0
+= 1815 Morning!
+tl: Magandang umaga/0 ; rin!/1
+= 1816 Hello!
+tl: Kumusta!/0,1
+= 1817 Hi!
+tl: Hi!/0,1,2
+= 1818 How have you been lately?
+tl: Kumusta ka/1 ; nitong mga araw?/0
+= 1819 Pretty good. How about you?
+tl: Ayos lang./0 ; Ikaw?/1
+= 1820 Have you eaten yet?
+tl: Kumain/0,1 ; ka na ba?/2
+= 1821 Yes, I have. How about you?
+tl: Oo, kumain na ako./0 ; Ikaw?/1
+= 1822 Long time no see!
+tl: Matagal/0 ; tayong hindi/1 ; nagkita!/2
+= 1823 Yeah! How have you been?
+tl: Oo nga!/0 ; Kumusta ka/1,3 ; nitong mga araw?/2
+= 1824 Where are you off to?
+tl: Saan/1 ; ka pupunta?/0
+= 1825 I'm going shopping.
+tl: Mamimili/1 ; ako./0

@@ -1,0 +1,24 @@
+= 1814 Good morning!
+it: Buongiorno!/0
+= 1815 Morning!
+it: Buongiorno/0 ; anche a te!/1
+= 1816 Hello!
+it: Salve!/0,1
+= 1817 Hi!
+it: Ciao!/0,1,2
+= 1818 How have you been lately?
+it: Come stai/1 ; ultimamente?/0
+= 1819 Pretty good. How about you?
+it: Abbastanza bene./0 ; E tu?/1
+= 1820 Have you eaten yet?
+it: Hai/0 ; già/2 ; mangiato?/0,1
+= 1821 Yes, I have. How about you?
+it: Sì, ho mangiato./0 ; E tu?/1
+= 1822 Long time no see!
+it: Da quanto tempo/0 ; non ci/1 ; vediamo!/2
+= 1823 Yeah! How have you been?
+it: Già!/0 ; Come stai/1,3 ; ultimamente?/2
+= 1824 Where are you off to?
+it: Dove/1 ; vai?/0
+= 1825 I'm going shopping.
+it: Vado/0 ; a fare spese./1

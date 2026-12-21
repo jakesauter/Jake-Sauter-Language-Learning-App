@@ -1,0 +1,108 @@
+= 1814 Good morning!
+pt: Bom dia!/0
+fa: صبح بخیر!{sobh bekheyr}/0
+fw: صبح بخیر! || sobh bekheyr!
+la: صباح الخير!{ṣabāḥ al-khayr}/0
+eg: صباح الخير! || ṣabāḥ il-khēr!
+ms: صباح الخير! || ṣabāḥ il-khēr!
+he: בוקר טוב!{boker tov}/0
+tr: Günaydın!/0
+= 1815 Morning!
+pt: Bom dia/0 ; pra você!/1
+fa: صبح شما هم بخیر!{sobh-e shomā ham bekheyr}/0,1
+fw: صبح شما هم بخیر! || sobh-e shomā ham bekheyr!
+la: صباح النور!{ṣabāḥ an-nūr}/0,1
+eg: صباح النور! || ṣabāḥ in-nūr!
+ms: صباح النور! || ṣabāḥ in-nūr!
+he: בוקר אור!{boker or}/0,1
+tr: Sana da günaydın!/0,1
+= 1816 Hello!
+pt: Olá!/0,1
+fa: سلام!{salām}/0,1
+fw: سلام! || salām!
+la: مرحبا!{marḥaban}/0,1
+eg: أهلاً! || ahlan!
+ms: مرحبا! || marḥaba!
+he: שלום!{shalom}/0,1
+tr: Merhaba!/0,1
+= 1817 Hi!
+pt: Oi!/0,1,2
+fa: سلام!{salām}/0,1,2
+fw: سلام! || salām!
+la: أهلاً!{ahlan}/0,1,2
+eg: أهلين! || ahlēn!
+ms: أهلين! || ahlēn!
+he: היי!{hay}/0,1,2
+tr: Selam!/0,1,2
+= 1818 How have you been lately?
+pt: Como você tem andado/1 ; ultimamente?/0
+fa: این روزها{in ruzhā}/0 ; چطوری؟{chetori}/1
+fw: این روزها چطوری؟ || in ruzhā chetori?
+la: كيف حالك{kayfa ḥāluka}/1 ; مؤخرًا؟{muʾakhkharan}/0
+eg: إزيك اليومين دول؟ || izzayyak il-yomēn dōl?
+ms: كيفك هالأيام؟ || kīfak hal-ʾayyām?
+he: מה שלומך{ma shlomxa}/1 ; לאחרונה?{la-axarona}/0
+tr: Son zamanlarda/0 ; nasılsın?/1
+= 1819 Pretty good. How about you?
+pt: Tudo bem./0 ; E você?/1
+fa: خوبم.{khubam}/0 ; تو چطوری؟{to chetori}/1
+fw: خوبم. تو چطوری؟ || khubam. to chetori?
+la: بخير.{bi-khayr}/0 ; وأنت؟{wa-anta}/1
+eg: كويس. وإنت؟ || kwayyis. w-inta?
+ms: منيح. وإنت؟ || mnīḥ. w-inta?
+he: די טוב.{dey tov}/0 ; ואתה?{ve-ata}/1
+tr: Gayet iyi./0 ; Sen?/1
+= 1820 Have you eaten yet?
+pt: Você já/0,2 ; comeu?/0,1
+fa: غذا{ghazā}/1 ; خوردی؟{khordi}/0,2
+fw: غذا خوردی؟ || ghazā khordi?
+la: هل أكلت{hal akalta}/0 ; الطعام{aṭ-ṭaʿām}/1 ; بعد؟{baʿd}/2
+eg: أكلت ولا لسه؟ || akalt walla lessa?
+ms: أكلت ولا لسا؟ || akalt walla lissa?
+he: כבר{kvar}/2 ; אכלת?{axalta}/0,1
+tr: Yemek/1 ; yedin mi?/0,2
+= 1821 Yes, I have. How about you?
+pt: Já comi./0 ; E você?/1
+fa: آره خوردم.{āre khordam}/0 ; تو چی؟{to chi}/1
+fw: آره خوردم. تو چی؟ || āre khordam. to chi?
+la: نعم، أكلت.{naʿam, akaltu}/0 ; وأنت؟{wa-anta}/1
+eg: أيوه أكلت. وإنت؟ || aywa kalt. w-inta?
+ms: إيه أكلت. وإنت؟ || ēh akalt. w-inta?
+he: כן, אכלתי.{ken, axalti}/0 ; ואתה?{ve-ata}/1
+tr: Evet, yedim./0 ; Sen?/1
+= 1822 Long time no see!
+pt: Há quanto tempo/0 ; sem/1 ; te ver!/2
+fa: خیلی وقته{kheyli vaqte}/0 ; ندیدمت!{nadidamet}/1,2
+fw: خیلی وقته ندیدمت! || kheyli vaqte nadidamet!
+la: لم أرك{lam arak}/1,2 ; منذ زمن طويل!{mundhu zaman ṭawīl}/0
+eg: من زمان ما شفتكش! || min zamān ma shuftaksh!
+ms: من زمان ما شفتك! || min zamān ma shiftak!
+he: הרבה זמן{harbe zman}/0 ; לא{lo}/1 ; ראיתי אותך!{raʾiti otxa}/2
+tr: Uzun zamandır/0 ; görüşemedik!/1,2
+= 1823 Yeah! How have you been?
+pt: Pois é!/0 ; Como você/1 ; tem andado?/2,3
+fa: آره!{āre}/0 ; این روزها{in ruzhā}/2 ; چطوری؟{chetori}/1,3
+fw: آره! این روزها چطوری؟ || āre! in ruzhā chetori?
+la: نعم!{naʿam}/0 ; كيف حالك{kayfa ḥāluka}/1,3 ; مؤخرًا؟{muʾakhkharan}/2
+eg: آه والله! إزيك اليومين دول؟ || āh wallāhi! izzayyak il-yomēn dōl?
+ms: إيه والله! كيفك هالأيام؟ || ēh wallah! kīfak hal-ʾayyām?
+he: כן!{ken}/0 ; מה שלומך{ma shlomxa}/1,3 ; לאחרונה?{la-axarona}/2
+tr: Evet!/0 ; Son zamanlarda/2 ; nasılsın?/1,3
+= 1824 Where are you off to?
+pt: Aonde/1 ; você vai?/0
+fa: کجا{kojā}/1 ; می‌ری؟{miri}/0
+fw: کجا می‌ری؟ || kojā miri?
+la: إلى أين{ilā ayna}/1 ; أنت ذاهب؟{anta dhāhib}/0
+eg: رايح فين؟ || rāyiḥ fēn?
+ms: لوين رايح؟ || la-wēn rāyiḥ?
+he: לאן{le-an}/1 ; אתה הולך?{ata holex}/0
+tr: Nereye/1 ; gidiyorsun?/0
+= 1825 I'm going shopping.
+pt: Vou/0 ; fazer compras./1
+fa: دارم میرم{dāram miram}/0 ; خرید.{kharid}/1
+fw: دارم میرم خرید. || dāram miram kharid.
+la: أنا ذاهب{anā dhāhib}/0 ; للتسوق.{lit-tasawwuq}/1
+eg: رايح أشتري حاجات. || rāyiḥ ashtiri ḥagāt.
+ms: رايح أتسوق. || rāyiḥ itsawwaʾ.
+he: אני הולך{ani holex}/0 ; לקניות.{le-kniyot}/1
+tr: Alışverişe/1 ; gidiyorum./0
