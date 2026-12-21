@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Polylang · Reels</title>
+<meta name="description" content="Polylang reels with live captions: the words light up as they are said, with romanization and meaning.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+HK:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&display=swap">
+<style>
+  :root {
+    --paper: #ffffff; --ink: #111111; --ink-2: #3a3a3a; --muted: #6b6b6b; --line: #e2e2df; --wash: #f4f4f1;
+    --glow: #ffe08a;
+    --f-latin: "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+    --f-yue: "Noto Sans HK", "PingFang HK", "Microsoft JhengHei", sans-serif;
+    --f-cmn: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --r: 10px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-latin); }
+  body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  a { color: inherit; }
+  .ico { width: 20px; height: 20px; flex: none; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 16px; }
+  header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  header.top h1 { font-size: 1.5rem; margin: 0; flex: 1; }
+  .back { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .lede { color: var(--ink-2); margin: 0 0 16px; line-height: 1.45; }
+  .search { width: 100%; font: inherit; padding: 12px 14px; border-radius: var(--r); border: 0; background: var(--wash); margin-bottom: 8px; }
+  ul.reels { list-style: none; margin: 0; padding: 0; }
+  ul.reels li button { width: 100%; display: flex; align-items: center; gap: 14px; padding: 14px 2px; border-bottom: 1px solid var(--line); text-align: left; }
+  ul.reels .name { font-weight: 700; font-size: 1.05rem; }
+  ul.reels .sub { color: var(--muted); font-size: 0.875rem; margin-top: 2px; }
+  ul.reels .count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  /* player */
+  .player { display: none; }
+  body.playing .player { display: block; }
+  body.playing .list { display: none; }
+  .stage { position: relative; background: #000; border-radius: var(--r); overflow: hidden; display: flex; justify-content: center; }
+  video { display: block; width: 100%; max-height: 48vh; background: #000; }
+  .novideo { display: none; padding: 28px 20px; color: #fff; text-align: center; line-height: 1.5; }
+  .novideo a { color: #fff; font-weight: 700; }
+  .stage.off video { display: none; }
+  .stage.off .novideo { display: block; }
+  .tapplay { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; }
+  .tapplay span { background: rgba(0,0,0,.55); color: #fff; border-radius: 999px; padding: 12px 20px; font-weight: 700; }
+  .stage.paused .tapplay { display: flex; }
+  .stage.off .tapplay { display: none !important; }
+
+  .caption { min-height: 150px; padding: 16px 4px 8px; }
+  .kind { font-size: 0.75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; display: flex; gap: 8px; align-items: center; min-height: 1em; }
+  .kind .card-tag { background: var(--ink); color: #fff; border-radius: 4px; padding: 1px 6px; }
+  .line { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: flex-end; }
+  .tok { display: inline-flex; flex-direction: column; align-items: center; padding: 4px 6px; border-radius: 8px; transition: background .12s, opacity .12s; }
+  .tok .rom { font-size: 1.05rem; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .tok .hz { font-size: 1.45rem; line-height: 1.25; }
+  .tok.yue .hz, .tok.tsn .hz { font-family: var(--f-yue); }
+  .tok.cmn .hz { font-family: var(--f-cmn); }
+  .tok.latin .hz { font-family: var(--f-latin); font-size: 1.25rem; }
+  .tok.later { opacity: .38; }
+  .tok.now { background: var(--glow); }
+  .hide-hz .tok .hz { display: none; }
+  .hide-rom .tok .rom { display: none; }
+  .trans { margin-top: 10px; font-size: 1.05rem; color: var(--ink-2); line-height: 1.4; min-height: 1.4em; }
+  .also { margin-top: 10px; }
+  .also-name { font-size: 0.75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  .line.small .tok .hz { font-size: 1.15rem; }
+  .line.small .tok .rom { font-size: 0.95rem; }
+  .quiet { color: var(--muted); font-style: italic; }
+
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 14px; }
+  .pill { border: 1px solid var(--line); border-radius: 999px; padding: 6px 11px; font-size: 0.9rem; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; }
+  .pill[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .opts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; font-size: 0.9rem; }
+  .opts label { color: var(--muted); }
+  .opts select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); }
+  h2.sec { font-size: 1.1rem; margin: 18px 0 4px; }
+  ul.cards { list-style: none; margin: 0; padding: 0; }
+  ul.cards li button { width: 100%; text-align: left; padding: 12px 2px; border-bottom: 1px solid var(--line); display: block; }
+  ul.cards .en { font-weight: 700; }
+  ul.cards .ro { color: var(--ink-2); margin-top: 2px; }
+  ul.cards .at { color: var(--muted); font-size: 0.8rem; float: right; font-variant-numeric: tabular-nums; }
+  ul.cards li.on button { background: var(--wash); }
+  details.heard summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
+  .heard-line { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .heard-line button { text-align: left; width: 100%; }
+  .heard-line .r { color: var(--ink-2); font-size: 0.9rem; }
+  .heard-line .e { color: var(--muted); font-size: 0.9rem; }
+
+  /* word sheet */
+  .sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.3); display: none; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; background: var(--paper); border-radius: 16px 16px 0 0; padding: 20px 20px calc(20px + env(safe-area-inset-bottom)); max-width: 560px; margin: 0 auto; box-shadow: 0 -6px 30px rgba(0,0,0,.15); display: none; max-height: 70vh; overflow: auto; }
+  body.sheet-open .sheet, body.sheet-open .sheet-bg { display: block; }
+  .sheet .big-rom { font-size: 1.6rem; font-weight: 700; }
+  .sheet .big-hz { font-size: 2rem; font-family: var(--f-yue); }
+  .sheet .mean { font-size: 1.1rem; margin: 8px 0 12px; }
+  .sheet table { border-collapse: collapse; width: 100%; }
+  .sheet td { padding: 6px 4px; border-top: 1px solid var(--line); vertical-align: top; }
+  .sheet td:first-child { color: var(--muted); width: 7.5em; }
+  .sheet .row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="list">
+    <header class="top">
+      <a class="back" href="../">‹ Polylang</a>
+      <h1>Reels</h1>
+    </header>
+    <p class="lede">Every reel you have learned from, with live captions. The words light up as they are said. Tap any word to see what it means.</p>
+    <input class="search" id="search" type="search" placeholder="Search reels" aria-label="Search reels">
+    <ul class="reels" id="reels"></ul>
+  </section>
+
+  <section class="player" aria-live="off">
+    <header class="top">
+      <button class="back" id="toList">‹ All reels</button>
+      <h1 id="title"></h1>
+    </header>
+    <div class="stage paused" id="stage">
+      <video id="video" playsinline preload="metadata"></video>
+      <button class="tapplay" id="tapplay" aria-label="Play"><span>▶ Play</span></button>
+      <div class="novideo" id="novideo">This video can't play here.<br><a id="iglink" target="_blank" rel="noopener">Watch it on Instagram</a><br>The lines below still work: tap one to read it.</div>
+    </div>
+    <div class="caption" id="caption" aria-live="polite">
+      <div class="kind" id="kind"></div>
+      <div class="line" id="line"></div>
+      <div class="trans" id="trans"></div>
+      <div class="also" id="also"></div>
+    </div>
+    <div class="controls">
+      <button class="pill" id="prev" aria-label="Previous line">‹ Line</button>
+      <button class="pill" id="again">⟲ Again</button>
+      <button class="pill" id="next" aria-label="Next line">Line ›</button>
+      <button class="pill" id="loop" aria-pressed="false">Loop line</button>
+      <button class="pill" id="speed">1×</button>
+    </div>
+    <div class="opts">
+      <label for="script">Show</label>
+      <select id="script">
+        <option value="auto">Reel's language</option>
+        <option value="yue">Cantonese</option>
+        <option value="cmn">Mandarin</option>
+        <option value="tsn">Taishanese</option>
+      </select>
+      <label for="tl">Meaning in</label>
+      <select id="tl">
+        <option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option>
+        <option value="de">German</option><option value="pt">Portuguese</option><option value="it">Italian</option>
+        <option value="tl">Tagalog</option><option value="vi">Vietnamese</option><option value="ja">Japanese</option>
+        <option value="tr">Turkish</option><option value="he">Hebrew</option><option value="fa">Farsi</option>
+        <option value="apc">Arabic</option>
+      </select>
+      <button class="pill" id="charsBtn" aria-pressed="true">Characters</button>
+    </div>
+    <h2 class="sec">Cards from this reel</h2>
+    <ul class="cards" id="cards"></ul>
+    <details class="heard" id="heardBox">
+      <summary>Everything said in the reel</summary>
+      <div id="heard"></div>
+    </details>
+  </section>
+</div>
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Word"></div>
+
+<script>
+(() => {
+  "use strict";
+  const HOME = "https://coderx-legion-t730-28ico.tailf42501.ts.net";
+  const LANG_NAME = { yue: "Cantonese", cmn: "Mandarin", tsn: "Taishanese" };
+  const NAMES = { en: "English", es: "Spanish", fr: "French", de: "German", pt: "Portuguese", it: "Italian", tl: "Tagalog",
+                  vi: "Vietnamese", ja: "Japanese", tr: "Turkish", he: "Hebrew", fa: "Farsi", apc: "Arabic", arz: "Arabic", ar: "Arabic" };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const store = { get: (k, d) => { try { return localStorage.getItem("polylang-reels-" + k) ?? d; } catch { return d; } },
+                  set: (k, v) => { try { localStorage.setItem("polylang-reels-" + k, v); } catch {} } };
+  let DATA = null, reel = null, cues = [], current = -1, loopCue = null, nowKey = "";
+  const video = $("video"), stage = $("stage");
+  const SPEEDS = [1, 0.75, 0.5];
+
+  const icon = name => {
+    const d = DATA.icons[name];
+    return d ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>` : `<span class="ico"></span>`;
+  };
+  const scriptOf = () => { const s = $("script").value; return s === "auto" ? (reel.lang || "yue") : s; };
+  const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+  const romOf = (p, lang) => (p[lang] || []).map(t => t.rom).join(" ");
+  const meaning = (p, tl) => tl === "en" || !p[tl] ? p.en : (Array.isArray(p[tl]) ? p[tl].map(t => t.hz).join(" ") : p[tl].t || p.en);
+
+  /* ---------- list ---------- */
+  function renderList() {
+    const q = $("search").value.trim().toLowerCase();
+    const rows = DATA.reels.filter(r => !q || r.topic.toLowerCase().includes(q) ||
+      r.cards.some(i => DATA.phrases[i].en.toLowerCase().includes(q)));
+    $("reels").innerHTML = rows.map(r => {
+      const first = DATA.phrases[r.cards[0]];
+      const sub = `${LANG_NAME[r.lang]} · ${esc(romOf(first, r.lang) || first.en)}`;
+      return `<li><button data-id="${r.id}">${icon(r.icon)}<span><div class="name">${esc(r.topic)}</div><div class="sub">${sub}</div></span><span class="count">${r.cards.length}</span></button></li>`;
+    }).join("") || `<li class="quiet">No reels match.</li>`;
+  }
+  $("reels").addEventListener("click", e => { const b = e.target.closest("button[data-id]"); if (b) location.hash = "r=" + b.dataset.id; });
+  $("search").addEventListener("input", renderList);
+
+  /* ---------- player ---------- */
+  function openReel(id) {
+    reel = DATA.reels.find(r => r.id === id);
+    if (!reel) { document.body.classList.remove("playing"); return; }
+    document.body.classList.add("playing");
+    document.title = reel.topic + " · Polylang Reels";
+    $("title").textContent = reel.topic;
+    $("iglink").href = reel.link;
+    stage.classList.remove("off");
+    video.src = /\.ts\.net$|^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `media/${id}.mp4` : `${HOME}/app/reels/media/${id}.mp4`;
+    video.playbackRate = Number(store.get("speed", 1)) || 1;
+    $("speed").textContent = video.playbackRate + "×";
+    buildCues();
+    current = -1; loopCue = null; $("loop").setAttribute("aria-pressed", "false");
+    renderCards(); renderHeard(); showCue(cues.length ? 0 : -1, 0);
+    window.scrollTo(0, 0);
+  }
+
+  // one timeline: cards win; heard lines fill the gaps between them
+  function buildCues() {
+    const cardCues = reel.cues.map(c => ({ ...c, kind: "card" }));
+    const lines = reel.lines.filter(l => !cardCues.some(c => l.t0 < c.t1 && l.t1 > c.t0))
+                            .map(l => ({ ...l, kind: "heard" }));
+    cues = [...cardCues, ...lines].sort((a, b) => a.t0 - b.t0);
+  }
+
+  function cueAt(t) {
+    let best = -1;
+    for (let i = 0; i < cues.length; i++) {
+      const c = cues[i];
+      if (t >= c.t0 - 0.2 && t <= c.t1 + (c.kind === "card" ? 0.7 : 0.35)) { best = i; if (c.kind === "card") break; }
+    }
+    return best;
+  }
+
+  const CHINESE = new Set(["yue", "cmn", "tsn"]);
+  const HAN = /[\u3400-\u9fff]/;
+  // a card's line in one language as tokens (plain-string lines become one token)
+  const lineOf = (p, lang) => Array.isArray(p[lang]) ? p[lang] : (p[lang] && p[lang].t ? [{ hz: p[lang].t, rom: p[lang].r }] : []);
+  // which Chinese line to show for a card cue
+  const chineseFor = cue => { const s = $("script").value; return s !== "auto" ? s : (CHINESE.has(cue.lang) ? cue.lang : (reel.lang || "yue")); };
+
+  function tokensOf(cue) {
+    if (cue.kind === "card") {
+      const p = DATA.phrases[cue.p];
+      if (cue.lang === "en") return (cue.words || []).map((w, k) => ({ hz: w[2], rom: "", lang: "latin", span: [w[0], w[1]], k }));
+      if (!CHINESE.has(cue.lang)) return lineOf(p, cue.lang).map((t, k) => ({ hz: t.hz, rom: t.rom, refs: t.refs, lang: "latin", span: cue.chunks[k] || null, k }));
+      const lang = chineseFor(cue);
+      const toks = lineOf(p, lang).length ? lineOf(p, lang) : lineOf(p, cue.lang);
+      const times = lang === cue.lang || !lineOf(p, lang).length ? cue.chunks : null;
+      return toks.map((t, k) => ({ hz: t.hz, rom: t.rom, lang, refs: t.refs, sure: t.sure, span: times && times[k] ? times[k] : null, k }));
+    }
+    return cue.words.map((w, k) => ({ hz: w[2].trim(), rom: w[3], lang: HAN.test(w[2]) ? reel.lang : "latin", span: [w[0], w[1]], k }));
+  }
+
+  const tokHtml = (tk, extra = "") => `<button class="tok ${tk.lang}${extra}" data-k="${tk.k}"><span class="rom">${esc(tk.rom || "")}</span><span class="hz">${esc(tk.hz)}</span></button>`;
+
+  function showCue(i, t) {
+    current = i;
+    const cue = cues[i];
+    $("also").innerHTML = "";
+    if (!cue) { $("kind").innerHTML = ""; $("line").innerHTML = ""; $("trans").innerHTML = ""; return; }
+    const toks = tokensOf(cue);
+    if (cue.kind === "card") {
+      const p = DATA.phrases[cue.p];
+      const said = CHINESE.has(cue.lang) ? chineseFor(cue) : cue.lang;
+      $("kind").innerHTML = `<span class="card-tag">Card</span><span>${esc(LANG_NAME[said] || NAMES[said] || "")}</span>`;
+      $("trans").textContent = meaning(p, $("tl").value);
+      if (!CHINESE.has(cue.lang)) {
+        // spoken in another language: show how to say it in Chinese underneath
+        const lang = $("script").value === "auto" ? "yue" : $("script").value;
+        const zh = lineOf(p, lang);
+        if (zh.length) $("also").innerHTML = `<div class="also-name">${LANG_NAME[lang]}</div><div class="line small">${zh.map((t, k) => tokHtml({ hz: t.hz, rom: t.rom, lang, k }, " zh")).join("")}</div>`;
+      }
+    } else {
+      $("kind").innerHTML = `<span>Heard</span>`;
+      const tl = $("tl").value;
+      $("trans").innerHTML = cue.en ? esc(cue.en) + (tl !== "en" ? ` <span class="quiet">(English)</span>` : "") : "";
+    }
+    $("line").innerHTML = toks.map(tk => tokHtml(tk)).join("");
+    nowKey = "";
+    paintTokens(t);
+    document.querySelectorAll("#cards li").forEach(li => li.classList.toggle("on", cue.kind === "card" && Number(li.dataset.p) === cue.p));
+  }
+
+  function paintTokens(t) {
+    const cue = cues[current];
+    if (!cue) return;
+    const toks = tokensOf(cue);
+    const timed = toks.some(tk => tk.span);
+    let key = "";
+    const els = $("line").children;
+    toks.forEach((tk, k) => {
+      const el = els[k]; if (!el) return;
+      let state = "";
+      if (timed && tk.span && t != null) state = t < tk.span[0] - 0.05 ? "later" : (t < tk.span[1] + 0.05 ? "now" : "");
+      key += state[0] || "-";
+      el.classList.toggle("later", state === "later");
+      el.classList.toggle("now", state === "now");
+    });
+    nowKey = key;
+    // light up the matching Chinese words under a line spoken in another language
+    const also = $("also").querySelectorAll(".tok");
+    if (also.length && cue.kind === "card") {
+      const now = toks.find((tk, k) => els[k] && els[k].classList.contains("now"));
+      const p = DATA.phrases[cue.p];
+      const lang = $("script").value === "auto" ? "yue" : $("script").value;
+      const zh = lineOf(p, lang);
+      also.forEach((el, k) => el.classList.toggle("now", !!(now && now.refs && zh[k] && (zh[k].refs || []).some(r => now.refs.includes(r)))));
+    }
+  }
+
+  function tick() {
+    if (reel && !video.paused) {
+      const t = video.currentTime;
+      if (loopCue && t > loopCue.t1 + 0.4) { video.currentTime = Math.max(0, loopCue.t0 - 0.15); }
+      const i = cueAt(t);
+      if (i !== -1 && i !== current) showCue(i, t);
+      else paintTokens(t);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  function seekCue(i, play = true) {
+    if (i < 0 || i >= cues.length) return;
+    showCue(i, null);
+    if (stage.classList.contains("off")) return;
+    video.currentTime = Math.max(0, cues[i].t0 - 0.15);
+    if (loopCue) loopCue = cues[i];
+    if (play) video.play().catch(() => {});
+  }
+
+  $("prev").onclick = () => seekCue(Math.max(0, current - 1));
+  $("next").onclick = () => seekCue(Math.min(cues.length - 1, current + 1));
+  $("again").onclick = () => seekCue(Math.max(0, current));
+  $("loop").onclick = e => {
+    loopCue = loopCue ? null : cues[current] || null;
+    e.currentTarget.setAttribute("aria-pressed", loopCue ? "true" : "false");
+  };
+  $("speed").onclick = e => {
+    const next = SPEEDS[(SPEEDS.indexOf(video.playbackRate) + 1) % SPEEDS.length];
+    video.playbackRate = next; store.set("speed", next); e.currentTarget.textContent = next + "×";
+  };
+  const togglePlay = () => video.paused ? video.play().catch(() => {}) : video.pause();
+  $("tapplay").onclick = togglePlay;
+  video.addEventListener("click", togglePlay);
+  video.addEventListener("play", () => stage.classList.remove("paused"));
+  video.addEventListener("pause", () => stage.classList.add("paused"));
+  video.addEventListener("error", () => stage.classList.add("off"));
+
+  $("script").value = store.get("script", "auto");
+  $("tl").value = store.get("tl", "en");
+  const chars = store.get("chars", "1") === "1";
+  $("charsBtn").setAttribute("aria-pressed", chars ? "true" : "false");
+  document.body.classList.toggle("hide-hz", !chars);
+  $("script").onchange = () => { store.set("script", $("script").value); renderCards(); showCue(current, video.currentTime); };
+  $("tl").onchange = () => { store.set("tl", $("tl").value); renderCards(); showCue(current, video.currentTime); };
+  $("charsBtn").onclick = e => {
+    const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+    e.currentTarget.setAttribute("aria-pressed", on ? "true" : "false");
+    document.body.classList.toggle("hide-hz", !on); store.set("chars", on ? "1" : "0");
+  };
+
+  function renderCards() {
+    const lang = scriptOf(), tl = $("tl").value;
+    $("cards").innerHTML = reel.cards.map(i => {
+      const p = DATA.phrases[i];
+      const cue = reel.cues.find(c => c.p === i);
+      return `<li data-p="${i}"><button>${cue ? `<span class="at">${fmt(cue.t0)}</span>` : ""}<div class="en">${esc(meaning(p, tl))}</div><div class="ro">${esc(romOf(p, lang) || romOf(p, reel.lang))}</div></button></li>`;
+    }).join("");
+  }
+  $("cards").addEventListener("click", e => {
+    const li = e.target.closest("li[data-p]"); if (!li) return;
+    const p = Number(li.dataset.p);
+    const i = cues.findIndex(c => c.kind === "card" && c.p === p);
+    if (i !== -1) seekCue(i);
+    else openSheet({ kind: "card", p }, null);
+  });
+
+  function renderHeard() {
+    $("heard").innerHTML = reel.lines.map((l, k) => `<div class="heard-line"><button data-t="${l.t0}"><span class="at quiet">${fmt(l.t0)}</span> ${esc(l.text)}<div class="r">${esc(l.words.map(w => w[3]).filter(Boolean).join(" "))}</div>${l.en ? `<div class="e">${esc(l.en)}</div>` : ""}</button></div>`).join("") || `<p class="quiet">Nothing was heard in this reel.</p>`;
+  }
+  $("heard").addEventListener("click", e => {
+    const b = e.target.closest("button[data-t]"); if (!b) return;
+    const t = Number(b.dataset.t);
+    const i = cues.findIndex(c => Math.abs(c.t0 - t) < 0.01 || (t >= c.t0 && t < c.t1));
+    if (i !== -1) seekCue(i); else if (!stage.classList.contains("off")) { video.currentTime = t; video.play().catch(() => {}); }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- word sheet ---------- */
+  $("line").addEventListener("click", e => {
+    const b = e.target.closest(".tok"); if (!b) return;
+    video.pause();
+    const cue = cues[current];
+    openSheet(cue, tokensOf(cue)[Number(b.dataset.k)]);
+  });
+  $("also").addEventListener("click", e => {
+    const b = e.target.closest(".tok"); if (!b) return;
+    video.pause();
+    const cue = cues[current], p = DATA.phrases[cue.p];
+    const lang = $("script").value === "auto" ? "yue" : $("script").value;
+    const t = lineOf(p, lang)[Number(b.dataset.k)];
+    openSheet(cue, t && { ...t, lang });
+  });
+  function openSheet(cue, tk) {
+    let html = "";
+    if (cue.kind === "card") {
+      const p = DATA.phrases[cue.p];
+      const refs = tk && tk.refs ? tk.refs : (p.gloss || []).map((_, i) => i);
+      const same = l => lineOf(p, l).filter(t => (t.refs || []).some(r => refs.includes(r)));
+      const head = tk ? `<div class="big-rom">${esc(tk.rom || "")}</div><div class="big-hz">${esc(tk.hz)}</div>` : "";
+      const gloss = tk && tk.refs ? refs.map(r => (p.gloss || [])[r]).filter(Boolean).join(" / ") : "";
+      const rows = ["yue", "cmn", "tsn"].filter(l => lineOf(p, l).length).map(l => {
+        const ts = tk && tk.refs ? same(l) : lineOf(p, l);
+        return `<tr><td>${LANG_NAME[l]}</td><td><b>${esc(ts.map(t => t.rom).join(" "))}</b> ${esc(ts.map(t => t.hz).join(""))}${l === "tsn" && ts.some(t => !t.sure) ? ' <span class="quiet">(not confirmed)</span>' : ""}</td></tr>`;
+      }).join("");
+      html = `${head}<div class="mean">${esc(gloss || p.en)}</div><table>${rows}<tr><td>Whole line</td><td>${esc(p.en)}</td></tr></table>
+        <div class="row"><a class="pill" href="../#p=${encodeURIComponent(p.slug)}">Open the card in Polylang</a><button class="pill" id="sheetPlay">⟲ Hear it again</button><button class="pill" id="sheetClose">Close</button></div>`;
+    } else {
+      html = `<div class="big-rom">${esc(tk.rom || "")}</div><div class="big-hz">${esc(tk.hz)}</div>
+        <div class="mean">${cue.en ? "Whole line: " + esc(cue.en) : ""}</div>
+        <div class="row"><button class="pill" id="sheetPlay">⟲ Hear it again</button><button class="pill" id="sheetClose">Close</button></div>`;
+    }
+    $("sheet").innerHTML = html;
+    document.body.classList.add("sheet-open");
+    $("sheetClose").onclick = closeSheet;
+    $("sheetPlay").onclick = () => { closeSheet(); const i = cues.indexOf(cue); seekCue(i === -1 ? current : i); };
+  }
+  const closeSheet = () => document.body.classList.remove("sheet-open");
+  $("sheetBg").onclick = closeSheet;
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
+
+  /* ---------- routing ---------- */
+  $("toList").onclick = () => { location.hash = ""; };
+  function route() {
+    const m = /^#r=([\w-]+)$/.exec(location.hash);
+    closeSheet();
+    if (m) openReel(m[1]);
+    else { video.pause(); video.removeAttribute("src"); video.load(); reel = null; document.body.classList.remove("playing"); document.title = "Polylang · Reels"; renderList(); }
+  }
+  window.addEventListener("hashchange", route);
+
+  fetch("data.json").then(r => r.json()).then(d => { DATA = d; route(); requestAnimationFrame(tick); })
+    .catch(() => { $("reels").innerHTML = `<li class="quiet">Couldn't load the reels. Check your connection and try again.</li>`; });
+})();
+</script>
+</body>
+</html>
