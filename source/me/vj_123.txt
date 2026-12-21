@@ -1,0 +1,21 @@
+= 1840 Wear a jacket
+vi: Mặc/0 ; áo khoác/1
+ja: ジャケットを{jaketto o}/1 ; 着る{kiru}/0
+= 1841 Wear pants
+vi: Mặc/0 ; quần/1
+ja: ズボンを{zubon o}/1 ; はく{haku}/0
+= 1842 Wear shoes
+vi: Mang/0 ; giày/1
+ja: 靴を{kutsu o}/1 ; はく{haku}/0
+= 1843 Wear a hat
+vi: Đội/0 ; mũ/1
+ja: 帽子を{bōshi o}/1 ; かぶる{kaburu}/0
+= 1844 Wear glasses
+vi: Đeo/0 ; kính/1
+ja: 眼鏡を{megane o}/1 ; かける{kakeru}/0
+= 1845 Wear a watch
+vi: Đeo/0 ; đồng hồ/1
+ja: 腕時計を{udedokei o}/1 ; する{suru}/0
+= 1846 She's wearing white shoes and a red hat.
+vi: Cô ấy mang giày trắng/0,1,3,2 ; và đội mũ đỏ./4,6,5
+ja: 彼女は白い靴を履いて、{kanojo wa shiroi kutsu o haite}/0,2,3,1 ; 赤い帽子をかぶっている。{akai bōshi o kabutte iru}/5,6,4

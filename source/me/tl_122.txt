@@ -1,0 +1,14 @@
+= 1840 Wear a jacket
+tl: Magsuot/0 ; ng dyaket/1
+= 1841 Wear pants
+tl: Magsuot/0 ; ng pantalon/1
+= 1842 Wear shoes
+tl: Magsuot/0 ; ng sapatos/1
+= 1843 Wear a hat
+tl: Magsuot/0 ; ng sumbrero/1
+= 1844 Wear glasses
+tl: Magsuot/0 ; ng salamin/1
+= 1845 Wear a watch
+tl: Magsuot/0 ; ng relo/1
+= 1846 She's wearing white shoes and a red hat.
+tl: Nakasuot siya ng puting sapatos/1,0,2,3 ; at pulang sumbrero./4,5,6

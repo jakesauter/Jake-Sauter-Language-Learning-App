@@ -1,0 +1,63 @@
+= 1840 Wear a jacket
+pt: Usar/0 ; um casaco/1
+fa: کت{kot}/1 ; پوشیدن{pushidan}/0
+fw: کت پوشیدن || kot pushidan
+la: لبس{labisa}/0 ; سترة{sutra}/1
+eg: يلبس جاكيت || yilbis jakit
+ms: يلبس جاكيت || yilbis jakit
+he: ללבוש{lilbosh}/0 ; מעיל{meʿil}/1
+tr: Ceket/1 ; giymek/0
+= 1841 Wear pants
+pt: Usar/0 ; calças/1
+fa: شلوار{shalvar}/1 ; پوشیدن{pushidan}/0
+fw: شلوار پوشیدن || shalvar pushidan
+la: لبس{labisa}/0 ; بنطالا{binṭālan}/1
+eg: يلبس بنطلون || yilbis banṭalon
+ms: يلبس بنطلون || yilbis banṭalon
+he: ללבוש{lilbosh}/0 ; מכנסיים{mikhnasayim}/1
+tr: Pantolon/1 ; giymek/0
+= 1842 Wear shoes
+pt: Usar/0 ; sapatos/1
+fa: کفش{kafsh}/1 ; پوشیدن{pushidan}/0
+fw: کفش پوشیدن || kafsh pushidan
+la: لبس{labisa}/0 ; حذاء{ḥiḏāʾan}/1
+eg: يلبس جزمة || yilbis gazma
+ms: يلبس صباط || yilbis ṣabbaṭ
+he: לנעול{linʿol}/0 ; נעליים{naʿalayim}/1
+tr: Ayakkabı/1 ; giymek/0
+= 1843 Wear a hat
+pt: Usar/0 ; um chapéu/1
+fa: کلاه{kolah}/1 ; گذاشتن{gozashtan}/0
+fw: کلاه گذاشتن || kolah gozashtan
+la: لبس{labisa}/0 ; قبعة{qubbaʿa}/1
+eg: يلبس طاقية || yilbis ṭaʾiyya
+ms: يلبس برنيطة || yilbis burneiṭa
+he: לחבוש{laḥvosh}/0 ; כובע{kovaʿ}/1
+tr: Şapka/1 ; takmak/0
+= 1844 Wear glasses
+pt: Usar/0 ; óculos/1
+fa: عینک{eynak}/1 ; زدن{zadan}/0
+fw: عینک زدن || eynak zadan
+la: لبس{labisa}/0 ; نظارة{naẓẓāra}/1
+eg: يلبس نضارة || yilbis naḍḍāra
+ms: يلبس كزاز || yilbis kzaz
+he: להרכיב{leharkiv}/0 ; משקפיים{mishkafayim}/1
+tr: Gözlük/1 ; takmak/0
+= 1845 Wear a watch
+pt: Usar/0 ; um relógio/1
+fa: ساعت{saʿat}/1 ; بستن{bastan}/0
+fw: ساعت بستن || saʿat bastan
+la: لبس{labisa}/0 ; ساعة{sāʿa}/1
+eg: يلبس ساعة || yilbis saʿa
+ms: يلبس ساعة || yilbis saʿa
+he: לענוד{laʿanod}/0 ; שעון{shaʿon}/1
+tr: Saat/1 ; takmak/0
+= 1846 She's wearing white shoes and a red hat.
+pt: Ela está usando sapatos brancos/0,1,3,2 ; e um chapéu vermelho./4,6,5
+fa: او کفش سفید پوشیده{u kafsh-e sefid pushide}/0,3,2,1 ; و کلاه قرمز گذاشته.{va kolah-e germez gozashte}/6,5,4
+fw: او کفش سفید پوشیده و کلاه قرمز گذاشته || u kafsh-e sefid pushide va kolah-e germez gozashte
+la: إنها ترتدي حذاءً أبيض{innahā tartadī ḥiḏāʾan abyaḍ}/0,1,3,2 ; وقبعةً حمراء.{wa-qubbaʿatan ḥamrāʾ}/4,6,5
+eg: هي لابسة جزمة بيضا وطاقية حمرا || hiyya labsa gazma beḍa w ṭaʾiyya ḥamra
+ms: هي لابسة صباط أبيض وبرنيطة حمرا || hiyye labse ṣabbaṭ abyaḍ w burneiṭa ḥamra
+he: היא נועלת נעליים לבנות{hi noʿelet naʿalayim levanot}/0,1,3,2 ; וחובשת כובע אדום.{ve-ḥovéshet kovaʿ adom}/4,6,5
+tr: Beyaz ayakkabı giymiş/0,2,3,1 ; ve kırmızı şapka takmış./5,6,4

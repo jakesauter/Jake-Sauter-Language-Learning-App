@@ -1,0 +1,76 @@
+@ Two Ways to Wear | Wear a jacket
+g: wear (clothes) / jacket
+y: 着/zoek3/0 ; 外套/ngoi6 tou3/1
+m: 穿/chuān/0 ; 外套/wàitào/1
+t: 着/dziak33/0 ; 外套/ŋɔi32 hɔu335/1
+s: Llevar/0 ; una chaqueta/1
+f: Porter/0 ; une veste/1
+d: Eine Jacke/1 ; tragen/0
+n: From "Two ways to say wear". Clothes and shoes take Mandarin 穿 chuān. Cantonese and Taishanese use 着 instead: zoek3, dziak33.
+nt: 着 dziak33 "to wear" and 外套 ŋɔi32 hɔu335 are in Stephen Li's dictionary.
+
+@ Two Ways to Wear | Wear pants
+g: wear (clothes) / pants
+y: 着/zoek3/0 ; 褲/fu3/1
+m: 穿/chuān/0 ; 裤子/kùzi/1
+t: 着/dziak33/0 ; 裤/fu21/1
+s: Llevar/0 ; pantalones/1
+f: Porter/0 ; un pantalon/1
+d: Eine Hose/1 ; tragen/0
+n: Pants count as clothes, so it's 穿 chuān in Mandarin and 着 zoek3 in Cantonese. Mandarin adds 子: 裤子 kùzi.
+nt: 着裤 dziak33 fu21 "to put on pants" is in Stephen Li's dictionary.
+
+@ Two Ways to Wear | Wear shoes
+g: wear (clothes) / shoes
+y: 着/zoek3/0 ; 鞋/haai4/1
+m: 穿/chuān/0 ; 鞋/xié/1
+t: 着/dziak33/0 ; 鞋/hai22/1
+s: Llevar/0 ; zapatos/1
+f: Porter/0 ; des chaussures/1
+d: Schuhe/1 ; tragen/0
+n: Shoes go with clothes: 穿鞋 chuān xié, Cantonese 着鞋 zoek3 haai4.
+nt: 鞋 hai22 "shoes" is in Stephen Li's dictionary.
+
+@ Two Ways to Wear | Wear a hat
+g: wear (accessory) / hat
+y: 戴/daai3/0 ; 帽/mou2/1
+m: 戴/dài/0 ; 帽子/màozi/1
+t: 戴/ai33/0 ; 帽/mɔu325/1
+s: Llevar/0 ; un sombrero/1
+f: Porter/0 ; un chapeau/1
+d: Einen Hut/1 ; tragen/0
+n: Accessories take 戴 in all three: Mandarin dài, Cantonese daai3, Taishanese ai33. A hat counts as an accessory.
+nt: 戴 ai33 and 帽 mɔu325 are in Stephen Li's dictionary. Taishanese drops the d sound: ai33, not dai.
+
+@ Two Ways to Wear | Wear glasses
+g: wear (accessory) / glasses
+y: 戴/daai3/0 ; 眼鏡/ngaan5 geng2/1
+m: 戴/dài/0 ; 眼镜/yǎnjìng/1
+t: 戴/ai33/0 ; 眼镜/ŋan55 giaŋ335/1
+s: Llevar/0 ; gafas/1
+f: Porter/0 ; des lunettes/1
+d: Eine Brille/1 ; tragen/0
+n: 眼鏡 is "eye mirror": 眼 eye + 鏡 mirror or lens.
+nt: 戴眼镜 ai33 ŋan55 giaŋ335 is in Stephen Li's dictionary.
+
+@ Two Ways to Wear | Wear a watch
+g: wear (accessory) / watch
+y: 戴/daai3/0 ; 手錶/sau2 biu1/1
+m: 戴/dài/0 ; 手表/shǒubiǎo/1
+t: 戴/ai33/0 ; 手表/siu55 biau55/1?
+s: Llevar/0 ; un reloj/1
+f: Porter/0 ; une montre/1
+d: Eine Uhr/1 ; tragen/0
+n: 手錶 is "hand clock": 手 hand + 錶 watch.
+nt: 戴 ai33 is in Stephen Li's dictionary; 手表 siu55 biau55 is not confirmed.
+
+@ Two Ways to Wear | She's wearing white shoes and a red hat.
+g: she / is wearing (clothes) / white / shoes, / is wearing (accessory) / red / hat
+y: 佢/keoi5/0 ; 着住/zoek3 zyu6/1 ; 白色/baak6 sik1/2 ; 嘅/ge3/- ; 鞋，/haai4/3 ; 戴住/daai3 zyu6/4 ; 紅色/hung4 sik1/5 ; 嘅/ge3/- ; 帽。/mou2/6
+m: 她/tā/0 ; 穿着/chuānzhe/1 ; 白色/báisè/2 ; 的/de/- ; 鞋，/xié/3 ; 戴着/dàizhe/4 ; 红色/hóngsè/5 ; 的/de/- ; 帽子。/màozi/6
+t: 佢/kui33/0 ; 着紧/dziak33 gin55/1? ; 白色/bak32 sɛt55/2 ; 个/gɔi33/- ; 鞋，/hai22/3 ; 戴紧/ai33 gin55/4? ; 红色/həŋ22 sɛt55/5? ; 个/gɔi33/- ; 帽。/mɔu325/6
+s: Lleva zapatos blancos/1,3,2 ; y un sombrero rojo./4,6,5
+f: Elle porte des chaussures blanches/0,1,3,2 ; et un chapeau rouge./4,6,5
+d: Sie trägt weiße Schuhe/0,1,2,3 ; und einen roten Hut./4,5,6
+n: Both verbs in one sentence: 穿着 chuānzhe for the shoes, 戴着 dàizhe for the hat. 着 zhe means "-ing" in Mandarin. Cantonese uses 住 zyu6 for that.
+nt: 着 dziak33, 戴 ai33, 白 bak32 and 帽 mɔu325 are in Stephen Li's dictionary. The 紧 gin55 "-ing" ending here is not confirmed.
