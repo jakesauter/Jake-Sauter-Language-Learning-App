@@ -1,0 +1,14 @@
+= 1826 Cat
+tl: Pusa/0
+= 1827 Kitten
+tl: Kuting/0,1
+= 1828 Kitty
+tl: Muning/0,1
+= 1829 Here, kitty!
+tl: Ming-ming!/0
+= 1830 Hachimi (meme cat)
+tl: Hachimi/0
+= 1831 Look, there's a kitty over there!
+tl: Tingnan mo,/0 ; may/2 ; muning/3,4 ; doon!/1
+= 1832 Here, kitty! Come here!
+tl: Ming-ming,/0 ; halika rito!/1

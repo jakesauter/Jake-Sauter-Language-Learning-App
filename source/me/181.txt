@@ -1,0 +1,63 @@
+= 1826 Cat
+pt: Gato/0
+fa: گربه{gorbe}/0
+fw: گربه || gorbe
+la: قطة{qiṭṭa}/0
+eg: قطة || ʾoṭṭa
+ms: بسة || bisse
+he: חתול{xatul}/0
+tr: Kedi/0
+= 1827 Kitten
+pt: Gatinho/0,1
+fa: بچه‌گربه{bachche-gorbe}/0,1
+fw: بچه‌گربه || bachche-gorbe
+la: هريرة{hurayra}/0,1
+eg: قطة صغيرة || ʾoṭṭa ṣoghayyara
+ms: بسينة || bsayne
+he: חתלתול{xataltul}/0,1
+tr: Yavru kedi/0,1
+= 1828 Kitty
+pt: Gatinho/0,1
+fa: پیشی{pishi}/0,1
+fw: پیشی || pishi
+la: قطيطة{quṭayṭa}/0,1
+eg: بسبس || bisbis
+ms: بسبوسة || basbūse
+he: חתולי{xatuli}/0,1
+tr: Pisi/0,1
+= 1829 Here, kitty!
+pt: Psiu, psiu!/0
+fa: پیشی پیشی!{pishi pishi}/0
+fw: پیشی پیشی! || pishi pishi!
+la: بس بس!{bis bis}/0
+eg: بس بس بس! || bis bis bis!
+ms: بس بس! || bis bis!
+he: פסי פסי!{psi psi}/0
+tr: Pisi pisi!/0
+= 1830 Hachimi (meme cat)
+pt: Hachimi/0
+fa: هاچیمی{hāchimi}/0
+fw: هاچیمی || hāchimi
+la: هاتشيمي{hātshīmī}/0
+eg: هاتشيمي || hachīmi
+ms: هاتشيمي || hachīmi
+he: האצ'ימי{hachimi}/0
+tr: Hachimi/0
+= 1831 Look, there's a kitty over there!
+pt: Olha,/0 ; tem/2 ; um/3 ; gatinho/4 ; ali!/1
+fa: نگاه کن،{negāh kon}/0 ; اونجا{unjā}/1 ; یه{ye}/3 ; پیشی{pishi}/4 ; هست!{hast}/2
+fw: نگاه کن، اونجا یه پیشی هست! || negāh kon, unjā ye pishi hast!
+la: انظر،{unẓur}/0 ; هناك{hunāka}/1,2 ; قطيطة!{quṭayṭa}/3,4
+eg: بص، فيه بسبس هناك! || buṣṣ, fī bisbis henāk!
+ms: شوف، في بسبوسة هونيك! || shūf, fī basbūse hōnīk!
+he: תראה,{tirʾe}/0 ; יש{yesh}/2 ; שם{sham}/1 ; חתולי!{xatuli}/3,4
+tr: Bak,/0 ; orada/1 ; bir/3 ; pisi/4 ; var!/2
+= 1832 Here, kitty! Come here!
+pt: Psiu, psiu,/0 ; vem cá!/1
+fa: پیشی پیشی،{pishi pishi}/0 ; بیا اینجا!{biyā injā}/1
+fw: پیشی پیشی، بیا اینجا! || pishi pishi, biyā injā!
+la: بس بس،{bis bis}/0 ; تعالي!{taʿālī}/1
+eg: بس بس، تعالي هنا! || bis bis, taʿāli hena!
+ms: بس بس، تعي لهون! || bis bis, taʿi la-hōn!
+he: פסי פסי,{psi psi}/0 ; בואי הנה!{boʾi hena}/1
+tr: Pisi pisi,/0 ; gel buraya!/1

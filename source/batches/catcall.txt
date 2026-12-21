@@ -1,0 +1,76 @@
+@ What to Call a Cat | Cat
+g: cat
+y: 貓/maau1/0
+m: 猫/māo/0
+t: 猫/miu55/0
+s: Gato/0
+f: Chat/0
+d: Katze/0
+n: From "What do you call a cat?". Mandarin 猫 māo, Cantonese 貓 maau1, Taishanese 猫 miu55: all three sound like a meow.
+nt: 猫 miu55 "cat" is in Stephen Li's dictionary.
+
+@ What to Call a Cat | Kitten
+g: cat / little one
+y: 貓/maau1/0 ; 仔/zai2/1
+m: 小/xiǎo/1 ; 猫/māo/0
+t: 猫/miu55/0 ; 仔/dɔi55/1
+s: Gatito/0,1
+f: Chaton/0,1
+d: Kätzchen/0,1
+n: Mandarin puts "little" first: 小猫 xiǎomāo. Cantonese and Taishanese add 仔 at the end instead: 貓仔 maau1 zai2, 猫仔 miu55 dɔi55.
+nt: 猫仔 miu55 dɔi55 matches other cards; 仔 dɔi55 is in Stephen Li's dictionary.
+
+@ What to Call a Cat | Kitty
+g: cat / cat (cute)
+y: 貓/maau1/0 ; 貓/maau1/1
+m: 猫/māo/0 ; 猫/māo/1
+t: 猫/miu55/0 ; 猫/miu55/1?
+s: Gatito/0,1
+f: Minou/0,1
+d: Mieze/0,1
+n: Doubling a word makes it cute, like baby talk: 猫猫 māomāo, 貓貓 maau1 maau1 = "kitty".
+nt: Whether Taishanese doubles 猫 like this is not confirmed.
+
+@ What to Call a Cat | Here, kitty!
+g: mimi (cat call)!
+y: 咪咪！/mi1 mi1/0
+m: 咪咪！/mīmī/0
+t: 咪咪！/mi55 mi55/0?
+s: ¡Michi, michi!/0
+f: Minou, minou !/0
+d: Miez, miez!/0
+n: 咪咪 mīmī, Cantonese mi1 mi1, is the sound you make to call a cat over, like "here, kitty kitty".
+nt: The Taishanese reading is a guess.
+
+@ What to Call a Cat | Hachimi (meme cat)
+g: hachimi
+y: 哈基米/haa1 gei1 mai5/0
+m: 哈基米/hājīmǐ/0
+t: 哈基米/ha55 gi33 mai33/0?
+s: Hachimi/0
+f: Hachimi/0
+d: Hachimi/0
+n: Internet slang. 哈基米 hājīmǐ is a playful nickname for cats in Chinese memes. It comes from a Japanese song ("hachimi"), so the characters are just for the sound.
+nt: The Taishanese reading is a guess from the sounds of each character.
+
+@ What to Call a Cat | Look, there's a kitty over there!
+g: you look, / over there / there's / a (animal) / kitty!
+y: 你睇，/nei5 tai2/0 ; 嗰邊/go2 bin6/1 ; 有/jau5/2 ; 隻/zek3/3 ; 貓貓！/maau1 maau1/4
+m: 你看，/nǐ kàn/0 ; 那边/nàbian/1 ; 有/yǒu/2 ; 只/zhī/3 ; 猫猫！/māomāo/4
+t: 你睇，/ni33 hai55/0 ; 该边/kɔi21 bein33/1? ; 有/yiu33/2 ; 只/dziak33/3 ; 猫猫！/miu55 miu55/4?
+s: ¡Mira,/0 ; hay/2 ; un/3 ; gatito/4 ; allí!/1
+f: Regarde,/0 ; il y a/2 ; un/3 ; minou/4 ; là-bas !/1
+d: Schau mal,/0 ; da drüben/1 ; ist/2 ; eine/3 ; Mieze!/4
+n: 隻 zek3 (Mandarin 只 zhī) is the counting word for animals.
+nt: 睇 hai55, 有 yiu33 and 只 dziak33 are in Stephen Li's dictionary; 该边 for "over there" is not confirmed.
+
+@ What to Call a Cat | Here, kitty! Come here!
+g: mimi, / come over!
+y: 咪咪，/mi1 mi1/0 ; 過嚟！/gwo3 lei4/1
+m: 咪咪，/mīmī/0 ; 过来！/guòlai/1
+t: 咪咪，/mi55 mi55/0? ; 过来！/gɔ33 lɔi22/1
+s: ¡Michi, michi,/0 ; ven aquí!/1
+f: Minou, minou,/0 ; viens ici !/1
+d: Miez, miez,/0 ; komm her!/1
+n: 過嚟 gwo3 lei4 (Mandarin 过来 guòlai) = "come over here".
+nt: 过来 gɔ33 lɔi22 matches other cards.

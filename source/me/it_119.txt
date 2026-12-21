@@ -1,0 +1,14 @@
+= 1826 Cat
+it: Gatto/0
+= 1827 Kitten
+it: Gattino/0,1
+= 1828 Kitty
+it: Micio/0,1
+= 1829 Here, kitty!
+it: Micio, micio!/0
+= 1830 Hachimi (meme cat)
+it: Hachimi/0
+= 1831 Look, there's a kitty over there!
+it: Guarda,/0 ; c'è/2 ; un/3 ; micio/4 ; laggiù!/1
+= 1832 Here, kitty! Come here!
+it: Micio, micio,/0 ; vieni qui!/1

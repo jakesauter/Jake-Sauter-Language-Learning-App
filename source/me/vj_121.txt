@@ -1,0 +1,21 @@
+= 1826 Cat
+vi: Mèo/0
+ja: 猫{neko}/0
+= 1827 Kitten
+vi: Mèo con/0,1
+ja: 子猫{koneko}/0,1
+= 1828 Kitty
+vi: Mèo mèo/0,1
+ja: にゃんこ{nyanko}/0,1
+= 1829 Here, kitty!
+vi: Meo meo!/0
+ja: おいで、にゃんにゃん！{oide, nyan nyan}/0
+= 1830 Hachimi (meme cat)
+vi: Hachimi/0
+ja: ハチミ{hachimi}/0
+= 1831 Look, there's a kitty over there!
+vi: Nhìn kìa,/0 ; có/2 ; một/3 ; bé mèo/4 ; ở đằng kia!/1
+ja: 見て、{mite}/0 ; あそこに{asoko ni}/1 ; にゃんこが{nyanko ga}/3,4 ; いるよ！{iru yo}/2
+= 1832 Here, kitty! Come here!
+vi: Meo meo,/0 ; lại đây!/1
+ja: にゃんにゃん、{nyan nyan}/0 ; おいで！{oide}/1
