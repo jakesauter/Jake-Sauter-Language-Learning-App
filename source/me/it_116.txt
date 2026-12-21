@@ -1,0 +1,4 @@
+= 1803 I ordered coffee and bread.
+it: Ho ordinato/0,1 ; caffè/2 ; e/3 ; pane./4
+= 1804 This breakfast is tasty, and it's inexpensive too.
+it: Questa/0 ; colazione/1 ; è/2 ; buona,/3 ; e per di più/4 ; non è cara./5,6

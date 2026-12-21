@@ -1,0 +1,4 @@
+= 1803 I ordered coffee and bread.
+tl: Umorder ako/0,1 ; ng kape/2 ; at/3 ; tinapay./4
+= 1804 This breakfast is tasty, and it's inexpensive too.
+tl: Masarap/2,3 ; ang almusal/1 ; na ito,/0 ; at saka/4 ; hindi mahal./5,6

@@ -1,0 +1,21 @@
+@ Two Kinds of And | I ordered coffee and bread.
+g: I / ordered / coffee / and / bread.
+y: 我/ngo5/0 ; 叫咗/giu3 zo2/1 ; 咖啡/gaa3 fe1/2 ; 同/tung4/3 ; 麵包。/min6 baau1/4
+m: 我/wǒ/0 ; 点了/diǎn le/1 ; 咖啡/kāfēi/2 ; 和/hé/3 ; 面包。/miànbāo/4
+t: 我/ŋɔi33/0 ; 叫/diu33/1? ; 咖啡/ga33 fia55/2 ; 同埋/həŋ22 mɔi22/3 ; 面包。/mein32 bau33/4?
+s: Pedí/0,1 ; café/2 ; y/3 ; pan./4
+f: J'ai commandé/0,1 ; du café/2 ; et/3 ; du pain./4
+d: Ich habe/0 ; Kaffee/2 ; und/3 ; Brot/4 ; bestellt./1
+n: From a Mandarin post "Things or points?". 和 hé joins nouns: thing + 和 + thing. Cantonese uses 同 tung4 (or 同埋 tung4 maai4), Taishanese 同埋 həŋ22 mɔi22.
+nt: 咖啡 ga33 fia55 and 同埋 həŋ22 mɔi22 "and, with" are in Stephen Li's dictionary; 叫 for "order" and 面包 are guesses.
+
+@ Two Kinds of And | This breakfast is tasty, and it's inexpensive too.
+g: this / breakfast / very / tasty, / and also / not / expensive.
+y: 呢份/ni1 fan6/0 ; 早餐/zou2 caan1/1 ; 好/hou2/2 ; 好食，/hou2 sik6/3 ; 而且/ji4 ce2/4 ; 唔/m4/5 ; 貴。/gwai3/6
+m: 这份/zhè fèn/0 ; 早餐/zǎocān/1 ; 很/hěn/2 ; 好吃，/hǎochī/3 ; 而且/érqiě/4 ; 不/bú/5 ; 贵。/guì/6
+t: 该份/kɔi21 fun32/0 ; 早餐/dɔu55 tan335/1 ; 好/hɔu55/2 ; 好食，/hɔu55 sɛk32/3 ; 而且/ŋi22 tsia55/4 ; 唔/m22/5 ; 贵。/gi33/6
+s: Este/0 ; desayuno/1 ; está/2 ; rico,/3 ; y además/4 ; no es caro./5,6
+f: Ce/0 ; petit-déjeuner/1 ; est/2 ; bon,/3 ; et en plus/4 ; pas cher./5,6
+d: Dieses/0 ; Frühstück/1 ; ist/2 ; lecker/3 ; und außerdem/4 ; nicht teuer./5,6
+n: 而且 érqiě adds another point about the same thing: point + 而且 + point. You can't use 和 to join two descriptions like this. Taishanese can also say 又平 "and cheap": 平 piaŋ22 = cheap.
+nt: 早餐 dɔu55 tan335, 而且 ŋi22 tsia55, 份 fun32 and 贵 gi33 are in Stephen Li's dictionary.

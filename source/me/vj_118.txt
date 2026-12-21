@@ -1,0 +1,6 @@
+= 1803 I ordered coffee and bread.
+vi: Tôi/0 ; đã gọi/1 ; cà phê/2 ; và/3 ; bánh mì./4
+ja: コーヒー{kōhī}/2 ; と{to}/3 ; パンを{pan o}/4 ; 頼みました。{tanomimashita}/0,1
+= 1804 This breakfast is tasty, and it's inexpensive too.
+vi: Bữa sáng/1 ; này/0 ; rất/2 ; ngon,/3 ; mà lại/4 ; không đắt./5,6
+ja: この{kono}/0 ; 朝ごはんは{asagohan wa}/1 ; おいしいし、{oishii shi}/2,3 ; それに{sore ni}/4 ; 高くない。{takakunai}/5,6

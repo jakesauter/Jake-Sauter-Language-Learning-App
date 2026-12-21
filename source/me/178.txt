@@ -1,0 +1,18 @@
+= 1803 I ordered coffee and bread.
+pt: Eu pedi/0,1 ; café/2 ; e/3 ; pão./4
+fa: من{man}/0 ; قهوه{qahve}/2 ; و{va}/3 ; نون{nun}/4 ; سفارش دادم.{sefāresh dādam.}/1
+fw: من قهوه و نون سفارش دادم. || man qahve va nun sefāresh dādam.
+la: طلبت{ṭalabtu}/0,1 ; قهوة{qahwa}/2 ; و{wa}/3 ; خبزًا.{khubzan.}/4
+eg: طلبت قهوة وعيش. || ṭalabt ʾahwa w ʿēsh.
+ms: طلبت قهوة وخبز. || ṭalabt ʾahwe w khibz.
+he: הזמנתי{hizmanti}/0,1 ; קפה{kafe}/2 ; ולחם.{ve-lexem.}/3,4
+tr: Kahve/2 ; ve/3 ; ekmek/4 ; sipariş ettim./0,1
+= 1804 This breakfast is tasty, and it's inexpensive too.
+pt: Este/0 ; café da manhã/1 ; é/2 ; gostoso/3 ; e ainda/4 ; não é caro./5,6
+fa: این{in}/0 ; صبحونه{sobhune}/1 ; خوشمزه‌ست،{khoshmazast,}/2,3 ; تازه{tāze}/4 ; گرون هم نیست.{gerun ham nist.}/5,6
+fw: این صبحونه خوشمزه‌ست، تازه گرون هم نیست. || in sobhune khoshmazast, tāze gerun ham nist.
+la: هذا{hāḏā}/0 ; الفطور{al-fuṭūr}/1 ; لذيذ،{laḏīḏ,}/2,3 ; كما أنه{kamā annahu}/4 ; ليس غاليًا.{laysa ghāliyan.}/5,6
+eg: الفطار ده حلو، وكمان مش غالي. || il-fiṭār da ḥilw, w kamān mish ghāli.
+ms: هالفطور طيب، وكمان مش غالي. || hal-fṭūr ṭayyeb, w kamān mish ghāli.
+he: ארוחת הבוקר{aruxat ha-boker}/1 ; הזאת{ha-zot}/0 ; טעימה,{te'ima,}/2,3 ; וגם{ve-gam}/4 ; לא יקרה.{lo yekara.}/5,6
+tr: Bu/0 ; kahvaltı/1 ; çok/2 ; lezzetli,/3 ; üstelik/4 ; pahalı da değil./5,6
