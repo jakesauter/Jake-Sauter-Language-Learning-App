@@ -1,0 +1,12 @@
+= 1847 To walk
+it: Camminare/0
+= 1848 To run
+it: Correre/0
+= 1849 To jump
+it: Saltare/0
+= 1850 To sit down
+it: Sedersi/0,1
+= 1851 To stand up
+it: Alzarsi/0,1,2
+= 1852 To lie down
+it: Sdraiarsi/0,1

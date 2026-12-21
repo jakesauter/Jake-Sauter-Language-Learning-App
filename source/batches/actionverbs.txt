@@ -1,0 +1,65 @@
+@ Action Verbs | To walk
+g: walk
+y: 行/haang4/0
+m: 走/zǒu/0
+t: 行/haŋ22/0
+s: Caminar/0
+f: Marcher/0
+d: Gehen/0
+n: From "Action verbs in Cantonese". Cantonese and Taishanese walk with 行 haang4. Mandarin says 走 zǒu, which in Cantonese means "run" or "leave".
+nt: 行 haŋ22 "to walk" is in Stephen Li's dictionary.
+
+@ Action Verbs | To run
+g: run
+y: 跑/paau2/0
+m: 跑/pǎo/0
+t: 走/dəu55/0
+s: Correr/0
+f: Courir/0
+d: Laufen/0
+n: The reel says 跑 paau2, like Mandarin pǎo. In everyday Cantonese you'll also hear 走 zau2 for "run". Watch out: Mandarin 走 zǒu only means "walk".
+nt: Taishanese runs with 走 dəu55, in Stephen Li's dictionary.
+
+@ Action Verbs | To jump
+g: jump
+y: 跳/tiu3/0
+m: 跳/tiào/0
+t: 跳/hiau33/0
+s: Saltar/0
+f: Sauter/0
+d: Springen/0
+n: 跳 is the same in all three: tiu3, tiào, hiau33. Taishanese often turns a t sound into h.
+nt: 跳 hiau33 "to jump" is in Stephen Li's dictionary.
+
+@ Action Verbs | To sit down
+g: sit / down
+y: 坐/co5/0 ; 低/dai1/1
+m: 坐/zuò/0 ; 下/xià/1
+t: 坐/tɔ33/0 ; 低/ai33/1?
+s: Sentarse/0,1
+f: S'asseoir/0,1
+d: Sich hinsetzen/0,1
+n: 低 dai1 means "low": Cantonese sits "low" (坐低 co5 dai1). Mandarin sits "down" (坐下 zuòxià).
+nt: 坐 tɔ33 and 低 ai33 "low" are in Stephen Li's dictionary; 坐低 tɔ33 ai33 together is not confirmed.
+
+@ Action Verbs | To stand up
+g: stand / up / body
+y: 企/kei5/0 ; 起身/hei2 san1/1,2
+m: 站/zhàn/0 ; 起来/qǐlái/1
+t: 企起身/ki33 hi55 sin33/0,1,2
+s: Levantarse/0,1
+f: Se lever/0,1
+d: Aufstehen/0,1
+n: 企 kei5 is "stand" in Cantonese (Mandarin 站 zhàn). 起身 hei2 san1 is "raise the body": get up.
+nt: 企起身 ki33 hi55 sin33 "to stand up" is in Stephen Li's dictionary.
+
+@ Action Verbs | To lie down
+g: lie / down
+y: 瞓/fan3/0 ; 低/dai1/1
+m: 躺/tǎng/0 ; 下/xià/1
+t: 瞓/fun33/0 ; 低/ai33/1?
+s: Acostarse/0,1
+f: S'allonger/0,1
+d: Sich hinlegen/0,1
+n: 瞓 fan3 is "sleep" or "lie down" in Cantonese, as in 瞓覺 fan3 gaau3 (sleep). Mandarin lies down with 躺下 tǎngxià.
+nt: 瞓 fun33 "to sleep" is in Stephen Li's dictionary; 瞓低 fun33 ai33 is not confirmed.

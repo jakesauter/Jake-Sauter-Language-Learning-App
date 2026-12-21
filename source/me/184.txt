@@ -1,0 +1,54 @@
+= 1847 To walk
+pt: Andar/0
+fa: راه رفتن{rah raftan}/0
+fw: راه رفتن || rah raftan
+la: مشى{mashā}/0
+eg: يمشي || yimshi
+ms: يمشي || yimshi
+he: ללכת{lalekhet}/0
+tr: Yürümek/0
+= 1848 To run
+pt: Correr/0
+fa: دویدن{davidan}/0
+fw: دویدن || davidan
+la: ركض{rakaḍa}/0
+eg: يجري || yigri
+ms: يركض || yirkoḍ
+he: לרוץ{larutz}/0
+tr: Koşmak/0
+= 1849 To jump
+pt: Pular/0
+fa: پریدن{paridan}/0
+fw: پریدن || paridan
+la: قفز{qafaza}/0
+eg: ينط || yinoṭṭ
+ms: ينط || yniṭṭ
+he: לקפוץ{likpotz}/0
+tr: Zıplamak/0
+= 1850 To sit down
+pt: Sentar-se/0,1
+fa: نشستن{neshastan}/0,1
+fw: نشستن || neshastan
+la: جلس{jalasa}/0,1
+eg: يقعد || yiʾʿod
+ms: يقعد || yiʾʿod
+he: לשבת{lashevet}/0,1
+tr: Oturmak/0,1
+= 1851 To stand up
+pt: Levantar-se/0,1,2
+fa: بلند شدن{boland shodan}/0,1,2
+fw: پا شدن || pa shodan
+la: وقف{waqafa}/0,1,2
+eg: يقوم || yiʾum
+ms: يوقف || yuʾaf
+he: לקום{lakum}/0,1,2
+tr: Ayağa kalkmak/0,1,2
+= 1852 To lie down
+pt: Deitar-se/0,1
+fa: دراز کشیدن{deraz keshidan}/0,1
+fw: دراز کشیدن || deraz keshidan
+la: استلقى{istalqā}/0,1
+eg: يتمدد || yitmadded
+ms: يتمدد || yitmadded
+he: לשכב{lishkav}/0,1
+tr: Uzanmak/0,1

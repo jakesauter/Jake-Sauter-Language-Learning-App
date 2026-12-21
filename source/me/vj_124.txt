@@ -1,0 +1,18 @@
+= 1847 To walk
+vi: Đi bộ/0
+ja: 歩く{aruku}/0
+= 1848 To run
+vi: Chạy/0
+ja: 走る{hashiru}/0
+= 1849 To jump
+vi: Nhảy/0
+ja: 跳ぶ{tobu}/0
+= 1850 To sit down
+vi: Ngồi xuống/0,1
+ja: 座る{suwaru}/0,1
+= 1851 To stand up
+vi: Đứng dậy/0,1,2
+ja: 立ち上がる{tachiagaru}/0,1,2
+= 1852 To lie down
+vi: Nằm xuống/0,1
+ja: 横になる{yoko ni naru}/0,1

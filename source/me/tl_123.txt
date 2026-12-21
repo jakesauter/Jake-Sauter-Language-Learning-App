@@ -1,0 +1,12 @@
+= 1847 To walk
+tl: Maglakad/0
+= 1848 To run
+tl: Tumakbo/0
+= 1849 To jump
+tl: Tumalon/0
+= 1850 To sit down
+tl: Umupo/0,1
+= 1851 To stand up
+tl: Tumayo/0,1,2
+= 1852 To lie down
+tl: Humiga/0,1
