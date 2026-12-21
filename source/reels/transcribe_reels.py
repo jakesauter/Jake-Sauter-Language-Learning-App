@@ -14,7 +14,7 @@ NAMES = {"zh": "chinese", "yue": "cantonese", "en": "english", "es": "spanish", 
          "he": "hebrew", "fa": "persian", "ar": "arabic", "ko": "korean", "ru": "russian", "th": "thai", "ms": "malay"}
 raw, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok = True)
-model = WhisperModel("large-v3", device = "cuda", compute_type = "float16", download_root = os.environ.get("HF_HOME", "/hf") + "/hub")
+model = WhisperModel("large-v3", device = "cuda", compute_type = os.environ.get("REELS_COMPUTE", "int8_float16"), download_root = os.environ.get("HF_HOME", "/hf") + "/hub")
 
 for name in sorted(os.listdir(raw)):
     if not name.endswith(".mp4"):

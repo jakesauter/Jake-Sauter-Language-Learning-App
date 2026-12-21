@@ -246,6 +246,8 @@ for topic, link in TOPIC_VIDEO.items():
         lang = "yue" if votes.count("yue") > votes.count("cmn") else "cmn"
     elif heard.get("lang") == "chinese":
         lang = "cmn"
+    elif votes:
+        lang = "cmn" if votes.count("cmn") > votes.count("yue") else "yue"
     else:
         lang = "yue"
     lines = transcript_lines(words, lang)

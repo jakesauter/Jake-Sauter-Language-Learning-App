@@ -195,13 +195,16 @@
   const meaning = (p, tl) => tl === "en" || !p[tl] ? p.en : (Array.isArray(p[tl]) ? p[tl].map(t => t.hz).join(" ") : p[tl].t || p.en);
 
   /* ---------- list ---------- */
+  const HEARD_NAMES = new Set(["english", "spanish", "french", "german", "portuguese", "italian", "tagalog", "vietnamese", "japanese",
+                               "turkish", "hebrew", "persian", "arabic", "korean", "thai", "malay", "russian"]);
   function renderList() {
     const q = $("search").value.trim().toLowerCase();
     const rows = DATA.reels.filter(r => !q || r.topic.toLowerCase().includes(q) ||
       r.cards.some(i => DATA.phrases[i].en.toLowerCase().includes(q)));
     $("reels").innerHTML = rows.map(r => {
       const first = DATA.phrases[r.cards[0]];
-      const sub = `${LANG_NAME[r.lang]} · ${esc(romOf(first, r.lang) || first.en)}`;
+      const spoken = HEARD_NAMES.has(r.heard) ? r.heard[0].toUpperCase() + r.heard.slice(1) + " and " + LANG_NAME[r.lang] : LANG_NAME[r.lang];
+      const sub = `${esc(spoken)} · ${esc(romOf(first, r.lang) || first.en)}`;
       return `<li><button data-id="${r.id}">${icon(r.icon)}<span><div class="name">${esc(r.topic)}</div><div class="sub">${sub}</div></span><span class="count">${r.cards.length}</span></button></li>`;
     }).join("") || `<li class="quiet">No reels match.</li>`;
   }

@@ -1,4 +1,4 @@
-"""English for the Chinese lines heard in each reel (HY-MT on the local Ollama), cached in reels/line_en.json.
+"""English for the non-English lines heard in each reel (HY-MT on the local Ollama), cached in reels/line_en.json.
 
     cd source && python3 reels/translate_lines.py BUILT_HTML
 Uses the same line split as build_reels.py, with the 4 lines before as context. Only new lines are translated.
@@ -25,15 +25,20 @@ def ask(prompt):
     return json.load(urllib.request.urlopen(request, timeout = 120))["message"]["content"].strip()
 
 
+HAN = re.compile("[\u3400-\u9fff]")
 done = 0
 for reel in data["reels"]:
     texts = [line["text"] for line in reel["lines"]]
     for k, text in enumerate(texts):
-        if text in cache or not re.search(r"[㐀-鿿]", text):
+        chinese = HAN.search(text)
+        if text in cache or (not chinese and reel["heard"] == "english") or not re.search(r"\w", text):
             continue
         earlier = texts[max(0, k - 4):k]
-        prompt = (("\n".join(earlier) + "\n参考上面的信息，把下面的文本翻译成英语，注意不需要翻译上文，也不要额外解释：\n" + text)
-                  if earlier else "将以下文本翻译为英语，注意只需要输出翻译后的结果，不要额外解释：\n\n" + text)
+        if chinese:
+            prompt = (("\n".join(earlier) + "\n参考上面的信息，把下面的文本翻译成英语，注意不需要翻译上文，也不要额外解释：\n" + text)
+                      if earlier else "将以下文本翻译为英语，注意只需要输出翻译后的结果，不要额外解释：\n\n" + text)
+        else:
+            prompt = "Translate the following segment into English, without additional explanation.\n\n" + text
         try:
             cache[text] = ask(prompt)
         except Exception as error:
