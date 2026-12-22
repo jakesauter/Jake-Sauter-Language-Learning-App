@@ -1,0 +1,87 @@
+@ Brazil Checkpoint | How are you?
+g: how are you
+y: 你好嗎/nei5 hou2 maa3/0
+m: 你好吗/nǐ hǎo ma/0
+t: 你好冇/ni33 hɔu55 mɔu55/0?
+s: ¿Qué tal?/0
+f: Ça va ?/0
+d: Wie geht's?/0
+n: From "Brazil Military Checkpoint". Portuguese Tudo bem? is literally "all good?", and you answer the same way: Tudo bem!
+nt: The 你好冇 ni33 hɔu55 mɔu55 question form is not confirmed.
+
+@ Brazil Checkpoint | I bought it in Bolivia.
+g: I / bought (it) / in Bolivia
+y: 我/ngo5/0 ; 喺/hai2/2 ; 玻利維亞/bo1 lei6 wai4 aa3/2 ; 買嘅/maai5 ge3/1
+m: 我/wǒ/0 ; 在/zài/2 ; 玻利维亚/bōlìwéiyà/2 ; 买的/mǎi de/1
+t: 我/ŋɔi33/0 ; 喺/hai55/2 ; 玻利维亚/bɔ33 li32 vi22 a33/2? ; 买个/mai33 gɔi33/1?
+s: Lo compré/0,1 ; en Bolivia./2
+f: Je l'ai acheté/0,1 ; en Bolivie./2
+d: Ich habe es/0 ; in Bolivien/2 ; gekauft./1
+n: Chinese puts the place before the verb: "I in Bolivia bought it". 嘅 ge3 at the end marks something that already happened.
+nt: 买 mai33 "to buy" is in Stephen Li's dictionary. The Taishanese reading of Bolivia is a guess, not confirmed.
+
+@ Brazil Checkpoint | I'm from Australia.
+g: I / am (from) / Australia
+y: 我/ngo5/0 ; 係/hai6/1 ; 澳洲人/ou3 zau1 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 澳洲人/àozhōu rén/2
+t: 我/ŋɔi33/0 ; 系/hai32/1 ; 新金山人/ɬin33 gim33 san33 ŋin22/2?
+s: Soy/0,1 ; de Australia./2
+f: Je viens/0,1 ; d'Australie./2
+d: Ich komme/0,1 ; aus Australien./2
+n: Chinese says "I am an Australia person": 澳洲人 ou3 zau1 jan4. Taishanese calls Australia 新金山 "New Gold Mountain", from the gold rush that brought Taishanese miners there. San Francisco was the "Old Gold Mountain".
+nt: 新金山 ɬin33 gim33 san33 "Australia" is in Stephen Li's dictionary; adding 人 ŋin22 is not confirmed.
+
+@ Brazil Checkpoint | Do you have your passport with you?
+g: you / have (or not) / carry / passport
+y: 你/nei5/0 ; 有冇/jau5 mou5/1 ; 帶/daai3/2 ; 護照/wu6 ziu3/3 ; 呀/aa3/-
+m: 你/nǐ/0 ; 有没有/yǒu méiyǒu/1 ; 带/dài/2 ; 护照/hùzhào/3 ; 啊/a/-
+t: 你/ni33/0 ; 有冇/yiu33 mɔu55/1 ; 带/ai33/2 ; 护照/vu32 dziau33/3? ; 啊/a33/-
+s: ¿Tienes/0,1 ; tu pasaporte/3 ; contigo?/2
+f: Tu as/0,1 ; ton passeport/3 ; sur toi ?/2
+d: Hast du/0,1 ; deinen Pass/3 ; dabei?/2
+n: 有冇 jau5 mou5 "have or not have" turns anything into a yes/no question. 帶 daai3 means to carry something with you.
+nt: 有冇 yiu33 mɔu55 and 带 ai33 "to carry along" are in Stephen Li's dictionary; 护照 vu32 dziau33 is not confirmed.
+
+@ Brazil Checkpoint | I've been to ten countries.
+g: I / have been to / ten / countries
+y: 我/ngo5/0 ; 去過/heoi3 gwo3/1 ; 十個/sap6 go3/2 ; 國家/gwok3 gaa1/3
+m: 我/wǒ/0 ; 去过/qùguo/1 ; 十个/shí ge/2 ; 国家/guójiā/3
+t: 我/ŋɔi33/0 ; 去过/hui33 kɔ33/1? ; 十个/sip32 gɔi33/2? ; 国家/gɔk55 ga33/3
+s: He ido/0,1 ; a diez/2 ; países./3
+f: Je suis allé/0,1 ; dans dix/2 ; pays./3
+d: Ich war/0,1 ; in zehn/2 ; Ländern./3
+n: 過 gwo3 after a verb means "have done it before": 去過 heoi3 gwo3 = have been to. Mandarin is the same: 去过 qùguo.
+nt: 国家 gɔk55 ga33 "country" is in Stephen Li's dictionary; 去过 and 十个 are not confirmed.
+
+@ Brazil Checkpoint | It's right there.
+g: (it's) at / there
+y: 喺/hai2/0 ; 嗰度/go2 dou6/1 ; 囉/lo1/-
+m: 在/zài/0 ; 那里/nàlǐ/1 ; 啊/a/-
+t: 喺/hai55/0 ; 咛埞/nein21 tiaŋ215/1
+s: Está/0 ; ahí./1
+f: C'est/0 ; juste là./1
+d: Es ist/0 ; da drüben./1
+n: 嗰度 go2 dou6 = "that place", there. 呢度 ni1 dou6 is here.
+nt: 咛埞 nein21 tiaŋ215 "over there" is in Stephen Li's dictionary.
+
+@ Brazil Checkpoint | How many kilometers?
+g: how many / kilometers
+y: 幾多/gei2 do1/0 ; 公里/gung1 lei5/1 ; 呀/aa3/-
+m: 多少/duōshao/0 ; 公里/gōnglǐ/1 ; 啊/a/-
+t: 几多/gi55 ɔ335/0 ; 公里/gəŋ33 li21/1 ; 啊/a33/-
+s: ¿Cuántos/0 ; kilómetros?/1
+f: Combien de/0 ; kilomètres ?/1
+d: Wie viele/0 ; Kilometer?/1
+n: 公里 "public li": a kilometer. The 里 li was the old Chinese mile.
+nt: 几多 gi55 ɔ335 and 公里 gəŋ33 li21 are in Stephen Li's dictionary.
+
+@ Brazil Checkpoint | I really like it here.
+g: I / really like / here
+y: 我/ngo5/0 ; 好鍾意/hou2 zung1 ji3/1 ; 呢度/ni1 dou6/2
+m: 我/wǒ/0 ; 很喜欢/hěn xǐhuan/1 ; 这里/zhèlǐ/2
+t: 我/ŋɔi33/0 ; 好钟意/hɔu55 dzəŋ33 yi33/1 ; 该处/kɔi21 tsui55/2
+s: Me gusta mucho/0,1 ; estar aquí./2
+f: J'aime beaucoup/0,1 ; être ici./2
+d: Mir gefällt es/0,1 ; hier/2 ; sehr gut./1
+n: He says it on his way out: Gosto muito do meu tempo aqui, "I really like my time here." 好鍾意 hou2 zung1 ji3 = really like.
+nt: 钟意 dzəŋ33 yi33 "to like" and 该处 kɔi21 tsui55 "here" are in Stephen Li's dictionary.

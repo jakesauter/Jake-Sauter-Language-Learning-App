@@ -1,0 +1,16 @@
+= 1853 How are you?
+tl: Kumusta ka?/0
+= 1854 I bought it in Bolivia.
+tl: Binili ko ito/0,1 ; sa Bolivia./2
+= 1855 I'm from Australia.
+tl: Taga-Australia/1,2 ; ako./0
+= 1856 Do you have your passport with you?
+tl: Dala/2 ; mo ba/0,1 ; ang pasaporte mo?/3
+= 1857 I've been to ten countries.
+tl: Nakapunta na ako/0,1 ; sa sampung/2 ; bansa./3
+= 1858 It's right there.
+tl: Nandiyan/0,1 ; lang./-
+= 1859 How many kilometers?
+tl: Ilang/0 ; kilometro?/1
+= 1860 I really like it here.
+tl: Gustong-gusto ko/0,1 ; dito./2

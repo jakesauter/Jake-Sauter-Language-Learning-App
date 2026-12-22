@@ -1,0 +1,72 @@
+= 1853 How are you?
+pt: Tudo bem?/0
+fa: خوبی؟{khubi}/0
+fw: خوبی؟ || khubi
+la: كيف حالك؟{kayfa ḥāluk}/0
+eg: إزيك؟ || izzayyak
+ms: كيفك؟ || kīfak
+he: מה שלומך?{ma shlomkha}/0
+tr: Nasılsın?/0
+= 1854 I bought it in Bolivia.
+pt: Comprei/0,1 ; na Bolívia./2
+fa: در بولیوی{dar bolivi}/2 ; خریدمش.{kharidamesh}/0,1
+fw: تو بولیوی خریدمش || tu bolivi kharidamesh
+la: اشتريته{ishtaraytuhu}/0,1 ; في بوليفيا.{fī būlīfyā}/2
+eg: اشتريته || ishtarētu ; ف بوليفيا || f bolivya
+ms: اشتريته || ishtarētu ; ب بوليفيا || b bolivya
+he: קניתי אותו{kaniti oto}/0,1 ; בבוליביה.{be-bolivya}/2
+tr: Bolivya'da/2 ; aldım./0,1
+= 1855 I'm from Australia.
+pt: Eu sou/0,1 ; da Austrália./2
+fa: من{man}/0 ; اهل استرالیا{ahl-e ostralia}/2 ; هستم.{hastam}/1
+fw: من استرالیایی‌ام || man ostraliai-am
+la: أنا{anā}/0 ; من أستراليا.{min ustrālyā}/1,2
+eg: أنا من أستراليا || ana min ustralya
+ms: أنا من أستراليا || ana min ustralya
+he: אני{ani}/0 ; מאוסטרליה.{me-ostralya}/1,2
+tr: Avustralyalıyım./0,1,2
+= 1856 Do you have your passport with you?
+pt: Você está com/0,1,2 ; o passaporte?/3
+fa: پاسپورت{pasport}/3 ; همراهته؟{hamrahete}/0,1,2
+fw: پاسپورت همراهته؟ || pasport hamrahete
+la: هل معك{hal maʿak}/0,1,2 ; جواز سفرك؟{jawāz safarik}/3
+eg: معاك الباسبور؟ || maʿāk il-basbor
+ms: معك الباسبور؟ || maʿak il-basbor
+he: יש לך{yesh lekha}/0,1 ; דרכון{darkon}/3 ; עליך?{alekha}/2
+tr: Pasaportun/3 ; yanında mı?/0,1,2
+= 1857 I've been to ten countries.
+pt: Já fui a/0,1 ; dez/2 ; países./3
+fa: به ده{be dah}/2 ; کشور{keshvar}/3 ; رفته‌ام.{rafte-am}/0,1
+fw: ده تا کشور رفتم || dah ta keshvar raftam
+la: زرت{zurtu}/0,1 ; عشر{ʿashr}/2 ; دول.{duwal}/3
+eg: رحت عشر دول || ruḥt ʿashar duwal
+ms: رحت على عشر دول || ruḥt ʿala ʿashar duwal
+he: הייתי{hayiti}/0,1 ; בעשר{be-eser}/2 ; מדינות.{medinot}/3
+tr: On/2 ; ülkeye/3 ; gittim./0,1
+= 1858 It's right there.
+pt: Está/0 ; ali./1
+fa: همون‌جاست.{hamunjast}/0,1
+fw: همون‌جاست || hamunjast
+la: إنه{innahu}/0 ; هناك.{hunāk}/1
+eg: هو هناك || huwwa hnāk
+ms: هو هونيك || huwwe hōnīk
+he: זה{ze}/0 ; שם.{sham}/1
+tr: Tam/0 ; orada./1
+= 1859 How many kilometers?
+pt: Quantos/0 ; quilômetros?/1
+fa: چند{chand}/0 ; کیلومتر؟{kilometr}/1
+fw: چند کیلومتر؟ || chand kilometr
+la: كم{kam}/0 ; كيلومترًا؟{kīlūmitran}/1
+eg: كام كيلو؟ || kām kilo
+ms: قديش كيلومتر؟ || ʾaddēsh kilometr
+he: כמה{kama}/0 ; קילומטרים?{kilometrim}/1
+tr: Kaç/0 ; kilometre?/1
+= 1860 I really like it here.
+pt: Gosto muito/0,1 ; daqui./2
+fa: اینجا رو{inja ro}/2 ; خیلی دوست دارم.{kheyli dust daram}/0,1
+fw: اینجا رو خیلی دوست دارم || inja ro kheyli dust daram
+la: أحب{uḥibbu}/0,1 ; المكان هنا كثيرًا.{al-makān hunā kathīran}/2
+eg: أنا بحب المكان هنا أوي || ana baḥebb il-makān hina awi
+ms: كتير حابب هون || ktīr ḥābeb hōn
+he: אני ממש אוהב{ani mamash ohev}/0,1 ; כאן.{kan}/2
+tr: Burayı/2 ; çok seviyorum./0,1

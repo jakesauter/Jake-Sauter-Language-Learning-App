@@ -1,0 +1,16 @@
+= 1853 How are you?
+it: Come stai?/0
+= 1854 I bought it in Bolivia.
+it: L'ho comprato/0,1 ; in Bolivia./2
+= 1855 I'm from Australia.
+it: Sono/0,1 ; australiano./2
+= 1856 Do you have your passport with you?
+it: Hai/0,1 ; il passaporto/3 ; con te?/2
+= 1857 I've been to ten countries.
+it: Sono stato/0,1 ; in dieci/2 ; paesi./3
+= 1858 It's right there.
+it: È/0 ; proprio lì./1
+= 1859 How many kilometers?
+it: Quanti/0 ; chilometri?/1
+= 1860 I really like it here.
+it: Mi piace molto/0,1 ; stare qui./2

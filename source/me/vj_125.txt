@@ -1,0 +1,24 @@
+= 1853 How are you?
+vi: Khỏe không?/0
+ja: 元気ですか？{genki desu ka}/0
+= 1854 I bought it in Bolivia.
+vi: Tôi mua nó/0,1 ; ở Bolivia./2
+ja: ボリビアで{boribia de}/2 ; 買いました。{kaimashita}/0,1
+= 1855 I'm from Australia.
+vi: Tôi/0 ; đến từ/1 ; Úc./2
+ja: オーストラリア{ōsutoraria}/2 ; 出身です。{shusshin desu}/0,1
+= 1856 Do you have your passport with you?
+vi: Anh có mang/0,1,2 ; hộ chiếu không?/3
+ja: パスポートを{pasupōto o}/3 ; 持っていますか？{motte imasu ka}/0,1,2
+= 1857 I've been to ten countries.
+vi: Tôi đã đi/0,1 ; mười/2 ; nước./3
+ja: 十か国に{jukkakoku ni}/2,3 ; 行きました。{ikimashita}/0,1
+= 1858 It's right there.
+vi: Nó/0 ; ở ngay đó./1
+ja: すぐそこに{sugu soko ni}/1 ; あります。{arimasu}/0
+= 1859 How many kilometers?
+vi: Bao nhiêu/0 ; cây số?/1
+ja: 何{nan}/0 ; キロ？{kiro}/1
+= 1860 I really like it here.
+vi: Tôi rất thích/0,1 ; ở đây./2
+ja: ここが{koko ga}/2 ; 大好きです。{daisuki desu}/0,1
