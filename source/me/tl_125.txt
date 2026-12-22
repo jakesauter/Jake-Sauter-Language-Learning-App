@@ -1,0 +1,16 @@
+= 1861 Where are you from?
+tl: Taga-saan/1,2,3 ; ka?/0
+= 1862 I'm from Canada.
+tl: Taga-Canada/1,2 ; ako./0
+= 1863 We're on our honeymoon.
+tl: Nasa honeymoon/1,2 ; kami./0
+= 1864 How old are you?
+tl: Ilang taon/1,2 ; ka na?/0
+= 1865 I'm 84.
+tl: Walumpu't apat/1 ; na taon/2 ; na ako./0
+= 1866 It was really delicious.
+tl: Ang sarap/1 ; talaga./0
+= 1867 Can we take a picture together?
+tl: Puwede ba tayong/0 ; magpa-picture/2 ; nang magkasama?/1
+= 1868 I've lived in Tokyo for 15 years.
+tl: Labinlimang taon/2 ; na akong nakatira sa Tokyo./0,1

@@ -1,0 +1,85 @@
+@ Lunch in Kyoto | Where are you from?
+g: you / are / where / person (from)
+y: 你/nei5/0 ; 係/hai6/1 ; 邊度/bin1 dou6/2 ; 人/jan4/3
+m: 你/nǐ/0 ; 是/shì/1 ; 哪里/nǎlǐ/2 ; 人/rén/3
+t: 你/ni33/0 ; 係/hai32/1 ; 哪/nai215/2 ; 人/ŋin22/3
+s: ¿De dónde/2,3 ; eres?/0,1
+f: Tu viens/0,1 ; d'où ?/2,3
+d: Woher/2,3 ; kommst du?/0,1
+n: From "Meeting a lovely 84 year old in Kyoto". Chinese asks "you are where-person?". Japanese: Dochira kara desu ka?
+
+@ Lunch in Kyoto | I'm from Canada.
+g: I / am / Canadian
+y: 我/ngo5/0 ; 係/hai6/1 ; 加拿大人/gaa1 naa4 daai6 jan4/2
+m: 我/wǒ/0 ; 是/shì/1 ; 加拿大人/jiānádà rén/2
+t: 我/ŋɔi33/0 ; 係/hai32/1 ; 加拿大人/ga33 na22 ai325 ŋin22/2
+s: Soy/0,1 ; de Canadá./2
+f: Je viens/0,1 ; du Canada./2
+d: Ich komme/0,1 ; aus Kanada./2
+n: Answer with the country plus 人 "person": 加拿大人 is "Canada person". Japanese: Kanada kara desu.
+nt: 加拿大 ga33 na22 ai325 "Canada" is in Stephen Li's dictionary.
+
+@ Lunch in Kyoto | We're on our honeymoon.
+g: we / are on / honeymoon
+y: 我哋/ngo5 dei6/0 ; 度緊/dou6 gan2/1 ; 蜜月/mat6 jyut6/2
+m: 我们/wǒmen/0 ; 在度/zài dù/1 ; 蜜月/mìyuè/2
+t: 我/ŋɔi21/0 ; 度緊/u32 gin55/1? ; 蜜月/mit32 ŋut32/2?
+s: Estamos/0,1 ; de luna de miel./2
+f: Nous sommes/0,1 ; en lune de miel./2
+d: Wir sind/0,1 ; auf Hochzeitsreise./2
+n: 蜜月 is literally "honey moon", same picture as English. Japanese says 新婚旅行 shinkon ryokō "newlywed trip", the word the grandpa was trying to say.
+nt: In Taishanese 我 ŋɔi21 with a low tone means "we". 蜜 mit32 "honey" is in Stephen Li's dictionary; the full phrase is not confirmed.
+
+@ Lunch in Kyoto | How old are you?
+g: you / how many / years old
+y: 你/nei5/0 ; 幾多/gei2 do1/1 ; 歲/seoi3/2
+m: 你/nǐ/0 ; 多少/duōshao/1 ; 岁/suì/2
+t: 你/ni33/0 ; 几多/gi55 ɔ335/1? ; 岁/ɬui33/2
+s: ¿Cuántos años/1,2 ; tienes?/0
+f: Tu as/0 ; quel âge ?/1,2
+d: Wie alt/1,2 ; bist du?/0
+n: "You how-many years?" For an older person, Cantonese 你幾多歲呀 is fine; Mandarin often says 您多大年纪了 nín duō dà niánjì le to be polite.
+
+@ Lunch in Kyoto | I'm 84.
+g: I / eighty-four / years old
+y: 我/ngo5/0 ; 八十四/baat3 sap6 sei3/1 ; 歲/seoi3/2
+m: 我/wǒ/0 ; 八十四/bāshísì/1 ; 岁/suì/2
+t: 我/ŋɔi33/0 ; 八十四/bat33 sip32 ɬi33/1 ; 岁/ɬui33/2
+s: Tengo/0 ; ochenta y cuatro/1 ; años./2
+f: J'ai/0 ; quatre-vingt-quatre/1 ; ans./2
+d: Ich bin/0 ; vierundachtzig/1 ; Jahre alt./2
+n: Numbers stack: 八 eight, 十 ten, 四 four = 84. No verb "am" needed before an age.
+nt: 八 bat33, 十 sip32 and 四 ɬi33 are from Stephen Li's dictionary.
+
+@ Lunch in Kyoto | It was really delicious.
+g: really / delicious
+y: 好/hou2/0 ; 好食/hou2 sik6/1
+m: 很/hěn/0 ; 好吃/hǎochī/1
+t: 好/hɔu55/0 ; 好吃/hɔu55 hiak33/1
+s: Estuvo/- ; muy/0 ; rico./1
+f: C'était/- ; vraiment/0 ; délicieux./1
+d: Es war/- ; wirklich/0 ; lecker./1
+n: 好好食 hou2 hou2 sik6: the first 好 means "very", the second is part of 好食 "good to eat". Japanese: Totemo oishikatta desu.
+nt: Taishanese says 吃 hiak33 "eat", where Cantonese says 食 sik6.
+
+@ Lunch in Kyoto | Can we take a picture together?
+g: can (we) / together / take a picture
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 一齊/jat1 cai4/1 ; 影張相/jing2 zoeng1 soeng2/2
+m: 可以/kěyǐ/0 ; 一起/yìqǐ/1 ; 拍张照吗/pāi zhāng zhào ma/2
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0? ; 一齐/yit55 tai22/1 ; 影相/yein55 ɬiaŋ335/2
+s: ¿Podemos/0 ; tomarnos una foto/2 ; juntos?/1
+f: On peut/0 ; prendre une photo/2 ; ensemble ?/1
+d: Können wir/0 ; zusammen/1 ; ein Foto machen?/2
+n: 影相 jing2 soeng2 is "shadow a picture" = take a photo. Japanese: Issho ni shashin totte mo ii desu ka?
+nt: 可以 hɔ55 yi21, 一齐 and 影相 are in Stephen Li's dictionary; the 可唔可以 question form is not confirmed.
+
+@ Lunch in Kyoto | I've lived in Tokyo for 15 years.
+g: I / have lived in Tokyo / fifteen years
+y: 我/ngo5/0 ; 喺東京住咗/hai2 dung1 ging1 zyu6 zo2/1 ; 十五年/sap6 ng5 nin4/2
+m: 我/wǒ/0 ; 在东京住了/zài dōngjīng zhù le/1 ; 十五年/shíwǔ nián/2
+t: 我/ŋɔi33/0 ; 喺東京住咗/hai55 əŋ33 gein33 dzi32 ɔ55/1? ; 十五年/sip32 m55 nein22/2
+s: Llevo/1 ; quince años/2 ; viviendo en Tokio./1
+f: J'habite/0,1 ; à Tokyo depuis/1 ; quinze ans./2
+d: Ich wohne/0,1 ; seit fünfzehn Jahren/2 ; in Tokio./1
+n: Place goes before the verb, and the time length goes last: "I in Tokyo lived 15 years".
+nt: 東京 əŋ33 gein33 "Tokyo" is in Stephen Li's dictionary. The 咗 ɔ55 "already" ending is not confirmed.

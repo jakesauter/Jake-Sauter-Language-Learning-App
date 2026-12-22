@@ -1,0 +1,72 @@
+= 1861 Where are you from?
+pt: De onde/2,3 ; você é?/0,1
+fa: اهل کجا{ahl-e koja}/2,3 ; هستی؟{hasti}/0,1
+fw: اهل کجایی؟ || ahl-e kojāi
+la: من أين{min ayna}/2,3 ; أنت؟{anta}/0,1
+eg: إنت منين؟ || inta menēn
+ms: إنت من وين؟ || inta min wēn
+he: מאיפה{me-eifo}/2,3 ; אתה?{ata}/0,1
+tr: Nerelisin?/0,1,2,3
+= 1862 I'm from Canada.
+pt: Eu sou/0,1 ; do Canadá./2
+fa: من{man}/0 ; کانادایی{kanadai}/2 ; هستم.{hastam}/1
+fw: من کانادایی‌ام || man kānādāi-am
+la: أنا{anā}/0 ; من كندا.{min kanadā}/1,2
+eg: أنا من كندا || ana min kanada
+ms: أنا من كندا || ana min kanada
+he: אני{ani}/0 ; מקנדה.{mi-kanada}/1,2
+tr: Kanadalıyım./0,1,2
+= 1863 We're on our honeymoon.
+pt: Estamos/0,1 ; em lua de mel./2
+fa: ما{ma}/0 ; ماه عسل{mah-e asal}/2 ; هستیم.{hastim}/1
+fw: ما ماه عسلیم || mā māh-e asalim
+la: نحن{naḥnu}/0 ; في شهر العسل.{fī shahr al-ʿasal}/1,2
+eg: إحنا في شهر العسل || iḥna fi shahr il-ʿasal
+ms: إحنا بشهر العسل || iḥna b-shahr il-ʿasal
+he: אנחנו{anachnu}/0 ; בירח דבש.{be-yerach dvash}/1,2
+tr: Balayındayız./0,1,2
+= 1864 How old are you?
+pt: Quantos anos/1,2 ; você tem?/0
+fa: چند{chand}/1 ; سالته؟{salete}/0,2
+fw: چند سالته؟ || chand sālete
+la: كم{kam}/1 ; عمرك؟{ʿumruk}/0,2
+eg: عندك كام سنة؟ || ʿandak kām sana
+ms: قديش عمرك؟ || addēsh ʿumrak
+he: בן כמה{ben kama}/1,2 ; אתה?{ata}/0
+tr: Kaç/1 ; yaşındasın?/0,2
+= 1865 I'm 84.
+pt: Tenho/0 ; oitenta e quatro/1 ; anos./2
+fa: هشتاد و چهار{hashtad o chahar}/1 ; سالمه.{salame}/0,2
+fw: هشتاد و چهار سالمه || hashtād o chahār sālame
+la: عمري{ʿumrī}/0 ; أربعة وثمانون{arbaʿa wa-thamānūn}/1 ; سنة.{sana}/2
+eg: عندي أربعة وتمانين سنة || ʿandi arbaʿa w tamanīn sana
+ms: عمري أربعة وتمانين || ʿumri arbʿa w tmanīn
+he: אני{ani}/0 ; בן שמונים וארבע.{ben shmonim ve-arba}/1,2
+tr: Seksen dört/1 ; yaşındayım./0,2
+= 1866 It was really delicious.
+pt: Estava/- ; muito/0 ; gostoso./1
+fa: خیلی{kheyli}/0 ; خوشمزه بود.{khoshmaze bud}/1
+fw: خیلی خوشمزه بود || kheyli khoshmaze bud
+la: كان{kāna}/- ; لذيذًا{ladhīdhan}/1 ; جدًا.{jiddan}/0
+eg: كان حلو أوي || kān ḥelw awi
+ms: كان كتير طيب || kān ktīr ṭayyeb
+he: זה היה{ze haya}/- ; ממש{mamash}/0 ; טעים.{taim}/1
+tr: Çok/0 ; lezzetliydi./1
+= 1867 Can we take a picture together?
+pt: Podemos/0 ; tirar uma foto/2 ; juntos?/1
+fa: می‌تونیم{mitunim}/0 ; با هم{ba ham}/1 ; عکس بگیریم؟{aks begirim}/2
+fw: می‌تونیم با هم عکس بگیریم؟ || mitunim bā ham aks begirim
+la: هل يمكننا{hal yumkinunā}/0 ; أن نلتقط صورة{an naltaqiṭa ṣūra}/2 ; معًا؟{maʿan}/1
+eg: ممكن ناخد صورة مع بعض؟ || momken nākhod ṣūra maʿa baʿḍ
+ms: فينا ناخد صورة سوا؟ || fīna nākhod ṣūra sawa
+he: אפשר{efshar}/0 ; להצטלם{lehitstalem}/2 ; ביחד?{be-yachad}/1
+tr: Birlikte/1 ; fotoğraf çekilebilir miyiz?/0,2
+= 1868 I've lived in Tokyo for 15 years.
+pt: Moro/0,1 ; em Tóquio/1 ; há quinze anos./2
+fa: پونزده ساله{punzdah sale}/2 ; تو توکیو زندگی می‌کنم.{tu tokyo zendegi mikonam}/0,1
+fw: پونزده ساله تو توکیو زندگی می‌کنم || punzdah sāle tu tokyo zendegi mikonam
+la: أعيش{aʿīshu}/0,1 ; في طوكيو{fī ṭūkyū}/1 ; منذ خمس عشرة سنة.{mundhu khamsa ʿashrata sana}/2
+eg: أنا عايش في طوكيو من خمستاشر سنة || ana ʿāyesh fi tokyo min khamastāshar sana
+ms: أنا عايش بطوكيو من خمستعش سنة || ana ʿāyesh b-ṭokyo min khamsṭaʿsh sana
+he: אני גר{ani gar}/0,1 ; בטוקיו{be-tokyo}/1 ; כבר חמש עשרה שנה.{kvar chamesh esre shana}/2
+tr: On beş yıldır/2 ; Tokyo'da yaşıyorum./0,1

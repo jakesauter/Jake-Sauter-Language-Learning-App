@@ -1,0 +1,16 @@
+= 1861 Where are you from?
+it: Di dove/2,3 ; sei?/0,1
+= 1862 I'm from Canada.
+it: Sono/0,1 ; canadese./2
+= 1863 We're on our honeymoon.
+it: Siamo/0,1 ; in luna di miele./2
+= 1864 How old are you?
+it: Quanti anni/1,2 ; hai?/0
+= 1865 I'm 84.
+it: Ho/0 ; ottantaquattro/1 ; anni./2
+= 1866 It was really delicious.
+it: Era/- ; davvero/0 ; buonissimo./1
+= 1867 Can we take a picture together?
+it: Possiamo/0 ; fare una foto/2 ; insieme?/1
+= 1868 I've lived in Tokyo for 15 years.
+it: Vivo/0,1 ; a Tokyo/1 ; da quindici anni./2
