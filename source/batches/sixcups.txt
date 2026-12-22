@@ -1,0 +1,65 @@
+@ Six Cups of Tea | Have a sip of your tea, let me ask you one thing.
+g: have a sip of your tea / ask you one thing
+y: 飲你一啖茶/jam2 nei5 jat1 daam6 caa4/0 ; 問你一句話/man6 nei5 jat1 geoi3 waa6/1
+m: 喝你一口茶/hē nǐ yì kǒu chá/0 ; 问你一句话/wèn nǐ yí jù huà/1
+t: 饮你一啖茶/ŋim55 ni33 yit55 am32 tsa22/0 ; 问你一句话/mun32 ni33 yit55 gui33 va32/1?
+s: Bebo un sorbo de tu té/0 ; y te pregunto una cosa./1
+f: Je bois une gorgée de ton thé/0 ; et je te pose une question./1
+d: Ich trinke einen Schluck von deinem Tee/0 ; und frage dich etwas./1
+n: From the Tujia folk song "Six Cups of Tea" 六口茶 liù kǒu chá. He sings across the lake; each cup is one more question. 一口 yì kǒu "one mouthful" = one sip.
+nt: 饮 ŋim55, 啖 am32 "a mouthful", 茶 tsa22 and 问 mun32 are in Stephen Li's dictionary. 话 va32 is not confirmed.
+
+@ Six Cups of Tea | Are your parents at home?
+g: your / dad and mom / at home or not
+y: 你/nei5/0 ; 阿爸阿媽/aa3 baa4 aa3 maa1/1 ; 喺唔喺屋企/hai2 m4 hai2 uk1 kei2/2
+m: 你的/nǐ de/0 ; 爹妈/diē mā/1 ; 在家不在家/zài jiā bú zài jiā/2
+t: 你/ni33/0 ; 阿爸阿妈/a33 ba22 a33 ma33/1? ; 喺唔喺屋企/hai55 m22 hai55 ək55 ki55/2
+s: ¿Están/2 ; tus padres/0,1 ; en casa?/2
+f: Tes parents/0,1 ; sont à la maison ?/2
+d: Sind deine Eltern/0,1 ; zu Hause?/2
+n: The cheeky question: are your parents home? "At home, not at home" 在家不在家 makes it a yes/no question.
+nt: 屋企 ək55 ki55 "home" is in Stephen Li's dictionary.
+
+@ Six Cups of Tea | If you're drinking tea, just drink.
+g: you drink tea / then just drink tea
+y: 你飲茶/nei5 jam2 caa4/0 ; 就飲茶/zau6 jam2 caa4/1
+m: 你喝茶/nǐ hē chá/0 ; 就喝茶/jiù hē chá/1
+t: 你饮茶/ni33 ŋim55 tsa22/0 ; 就饮茶/diu32 ŋim55 tsa22/1?
+s: Si tomas té,/0 ; tómatelo y ya./1
+f: Si tu bois du thé,/0 ; bois et c'est tout./1
+d: Wenn du Tee trinkst,/0 ; dann trink einfach./1
+n: Her comeback. "X 就 X" = "if you're doing X, just do X".
+nt: 饮茶 ŋim55 tsa22 is in Stephen Li's dictionary.
+
+@ Six Cups of Tea | Why so many questions?
+g: where does it come from / so many words
+y: 邊度嚟/bin1 dou6 lai4/0 ; 咁多嘢講/gam3 do1 je5 gong2/1
+m: 哪来/nǎ lái/0 ; 那么多话/nàme duō huà/1
+t: 哪来/nai215 lɔi22/0? ; 咁多嘢讲/gam33 ɔ33 yia33 gɔŋ55/1?
+s: ¿Por qué/0 ; tantas preguntas?/1
+f: Pourquoi/0 ; tant de questions ?/1
+d: Warum/0 ; so viele Fragen?/1
+n: The song says 哪来那多话 "where do so many words come from?", a teasing "why all the talk?".
+nt: 讲 gɔŋ55 "to say" is in Stephen Li's dictionary.
+
+@ Six Cups of Tea | My parents are already 88.
+g: my / dad and mom / already / eighty-eight
+y: 我/ngo5/0 ; 阿爸阿媽/aa3 baa4 aa3 maa1/1 ; 已經/ji5 ging1/2 ; 八十八/baat3 sap6 baat3/3
+m: 我的/wǒ de/0 ; 爹妈/diē mā/1 ; 已经/yǐjīng/2 ; 八十八/bāshíbā/3
+t: 我/ŋɔi33/0 ; 阿爸阿妈/a33 ba22 a33 ma33/1? ; 已经/yi21 gein33/2? ; 八十八/bat33 sip32 bat33/3
+s: Mis padres/0,1 ; ya tienen/2 ; ochenta y ocho./3
+f: Mes parents/0,1 ; ont déjà/2 ; quatre-vingt-huit ans./3
+d: Meine Eltern/0,1 ; sind schon/2 ; achtundachtzig./3
+n: Her dodge: they're 88, so of course they're home! 八十八 is a lucky number (8 sounds like "prosper").
+nt: 八 bat33 and 十 sip32 are in Stephen Li's dictionary.
+
+@ Six Cups of Tea | I can't remember the lyrics.
+g: I / can't remember / the lyrics
+y: 我/ngo5/0 ; 唔記得/m4 gei3 dak1/1 ; 啲歌詞/di1 go1 ci4/2
+m: 我/wǒ/0 ; 记不住/jì bú zhù/1 ; 歌词了/gēcí le/2
+t: 我/ŋɔi33/0 ; 唔记得/m22 gi33 ak33/1 ; 啲歌词/di33 gɔ33 tu22/2?
+s: No me acuerdo/0,1 ; de la letra./2
+f: Je ne me souviens plus/0,1 ; des paroles./2
+d: Ich weiß/0 ; den Text/2 ; nicht mehr./1
+n: What he actually says is Hubei dialect: 我记不到词了 wǒ jì bú dào cí le. Standard Mandarin says 记不住 jì bú zhù.
+nt: 唔记得 m22 gi33 ak33 "to forget" is in Stephen Li's dictionary.

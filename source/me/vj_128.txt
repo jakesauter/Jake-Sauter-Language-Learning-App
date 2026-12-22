@@ -1,0 +1,18 @@
+= 1877 Have a sip of your tea, let me ask you one thing.
+vi: Uống một ngụm trà của em/0 ; hỏi em một câu./1
+ja: お茶を一口いただいて{ocha o hitokuchi itadaite}/0 ; ひとつ聞きます。{hitotsu kikimasu}/1
+= 1878 Are your parents at home?
+vi: Bố mẹ/1 ; em/0 ; có ở nhà không?/2
+ja: ご両親は{goryōshin wa}/0,1 ; 家にいますか？{ie ni imasu ka}/2
+= 1879 If you're drinking tea, just drink.
+vi: Uống trà thì/0 ; cứ uống đi./1
+ja: お茶を飲むなら{ocha o nomu nara}/0 ; ただ飲んで。{tada nonde}/1
+= 1880 Why so many questions?
+vi: Sao/0 ; hỏi nhiều thế?/1
+ja: どうして{dōshite}/0 ; そんなに聞くの？{sonna ni kiku no}/1
+= 1881 My parents are already 88.
+vi: Bố mẹ em/0,1 ; đã/2 ; tám mươi tám tuổi rồi./3
+ja: うちの両親は{uchi no ryōshin wa}/0,1 ; もう{mō}/2 ; 八十八歳です。{hachijūhassai desu}/3
+= 1882 I can't remember the lyrics.
+vi: Tôi/0 ; quên mất/1 ; lời bài hát rồi./2
+ja: 歌詞を{kashi o}/2 ; 忘れちゃった。{wasurechatta}/0,1

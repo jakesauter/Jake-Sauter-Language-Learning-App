@@ -1,0 +1,12 @@
+= 1877 Have a sip of your tea, let me ask you one thing.
+tl: Iinom ako ng tsaa mo/0 ; at may itatanong ako./1
+= 1878 Are your parents at home?
+tl: Nasa bahay ba/2 ; ang mga magulang mo?/0,1
+= 1879 If you're drinking tea, just drink.
+tl: Kung umiinom ka ng tsaa,/0 ; uminom ka na lang./1
+= 1880 Why so many questions?
+tl: Bakit/0 ; ang dami mong tanong?/1
+= 1881 My parents are already 88.
+tl: Ang mga magulang ko/0,1 ; ay/- ; walumpu't walong taon na./2,3
+= 1882 I can't remember the lyrics.
+tl: Hindi ko maalala/0,1 ; ang lyrics./2

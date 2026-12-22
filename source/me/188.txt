@@ -1,0 +1,54 @@
+= 1877 Have a sip of your tea, let me ask you one thing.
+pt: Tomo um gole do seu chá/0 ; e te pergunto uma coisa./1
+fa: یه قلپ از چایت می‌خورم{ye ghol az chayat mikhoram}/0 ; و یه چیزی ازت می‌پرسم.{va ye chizi azat miporsam}/1
+fw: یه قلپ چای، یه سؤال || ye ghol chāy, ye so'āl
+la: أشرب رشفة من شايك{ashrab rashfa min shāyik}/0 ; وأسألك سؤالًا.{wa-asʾaluki suʾālan}/1
+eg: أشرب بُق من الشاي بتاعك وأسألك سؤال || ashrab boʾʾ min ish-shāy betāʿek w asʾalek soʾāl
+ms: بشرب شفة من شايك وبسألك سؤال || bishrab shaffe min shāyik w basʾalik suʾāl
+he: אני לוגם מהתה שלך{ani logem me-ha-te shelakh}/0 ; ושואל אותך שאלה.{ve-shoel otakh sheela}/1
+tr: Çayından bir yudum alayım,/0 ; sana bir şey sorayım./1
+= 1878 Are your parents at home?
+pt: Seus pais/0,1 ; estão em casa?/2
+fa: پدر و مادرت{pedar o madaret}/0,1 ; خونه‌ان؟{khune-an}/2
+fw: بابا مامانت خونه‌ان؟ || bābā māmānet khune-an
+la: هل والداك{hal wālidāki}/0,1 ; في البيت؟{fī al-bayt}/2
+eg: أبوكي وأمك في البيت؟ || abūki w ommek fil-bēt
+ms: أهلك بالبيت؟ || ahlik bil-bēt
+he: ההורים שלך{ha-horim shelakh}/0,1 ; בבית?{ba-bayit}/2
+tr: Annen baban/0,1 ; evde mi?/2
+= 1879 If you're drinking tea, just drink.
+pt: Se está tomando chá,/0 ; só toma./1
+fa: چای می‌خوری،{chay mikhori}/0 ; فقط بخور.{faghat bokhor}/1
+fw: چاییتو بخور || chāyito bokhor
+la: إن كنت تشرب الشاي،{in kunta tashrabu ash-shāy}/0 ; فاشرب فقط.{fa-shrab faqaṭ}/1
+eg: لو بتشرب شاي، اشرب وخلاص || law betishrab shāy, ishrab w khalāṣ
+ms: إذا عم تشرب شاي، اشرب وبس || iza ʿam tishrab shāy, ishrab w bass
+he: אם אתה שותה תה,{im ata shote te}/0 ; פשוט תשתה.{pashut tishte}/1
+tr: Çay içiyorsan,/0 ; sadece iç./1
+= 1880 Why so many questions?
+pt: Por que/0 ; tantas perguntas?/1
+fa: چرا{chera}/0 ; این‌همه سؤال؟{in-hame so'al}/1
+fw: چرا این‌همه سؤال؟ || cherā in-hame so'āl
+la: لماذا{limādhā}/0 ; كل هذه الأسئلة؟{kull hādhihi al-asʾila}/1
+eg: ليه كل الأسئلة دي؟ || lēh kull il-asʾila di
+ms: ليش كل هالأسئلة؟ || lēsh kill hal-asʾile
+he: למה{lama}/0 ; כל כך הרבה שאלות?{kol kakh harbe sheelot}/1
+tr: Neden/0 ; bu kadar çok soru?/1
+= 1881 My parents are already 88.
+pt: Meus pais/0,1 ; já têm/2 ; oitenta e oito anos./3
+fa: پدر و مادرم{pedar o madaram}/0,1 ; دیگه{dige}/2 ; هشتاد و هشت سالشونه.{hashtad o hasht saleshune}/3
+fw: بابا مامانم دیگه هشتاد و هشت سالشونه || bābā māmānam dige hashtād o hasht sāleshune
+la: والداي{wālidāy}/0,1 ; قد بلغا{qad balaghā}/2 ; الثامنة والثمانين.{ath-thāmina wa-th-thamānīn}/3
+eg: أبويا وأمي عندهم تمانية وتمانين سنة خلاص || abūya w ommi ʿandohom tamanya w tamanīn sana khalāṣ
+ms: أهلي صار عمرهم تمانة وتمانين || ahli ṣār ʿumrhon tmane w tmanīn
+he: ההורים שלי{ha-horim sheli}/0,1 ; כבר{kvar}/2 ; בני שמונים ושמונה.{bnei shmonim u-shmone}/3
+tr: Annemle babam/0,1 ; zaten/2 ; seksen sekiz yaşında./3
+= 1882 I can't remember the lyrics.
+pt: Não lembro/0,1 ; a letra./2
+fa: شعرش{she'resh}/2 ; یادم نمیاد.{yadam nemiyad}/0,1
+fw: شعرش یادم نمیاد || she'resh yādam nemiyād
+la: لا أتذكر{lā atadhakkar}/0,1 ; الكلمات.{al-kalimāt}/2
+eg: مش فاكر الكلام || mish fāker il-kalām
+ms: مش متذكر الكلمات || mish mitzakker il-kalimāt
+he: אני לא זוכר{ani lo zokher}/0,1 ; את המילים.{et ha-milim}/2
+tr: Sözleri/2 ; hatırlayamıyorum./0,1
