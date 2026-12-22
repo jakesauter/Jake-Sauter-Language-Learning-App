@@ -1,0 +1,54 @@
+= 1891 Come, come, come!
+pt: Vem, vem, vem!/0
+fa: بیا، بیا، بیا!{bia bia bia}/0
+fw: بیا بیا بیا! || biyā biyā biyā
+la: تعال، تعال، تعال!{taʿāl taʿāl taʿāl}/0
+eg: تعالى، تعالى، تعالى! || taʿāla taʿāla taʿāla
+ms: تعا، تعا، تعا! || taʿa taʿa taʿa
+he: בוא, בוא, בוא!{bo bo bo}/0
+tr: Gel, gel, gel!/0
+= 1892 Come quickly, don't take so long!
+pt: Vem logo,/0 ; não demora tanto!/1
+fa: زود بیا،{zud bia}/0 ; این‌قدر دیر نکن!{inghadr dir nakon}/1
+fw: زود بیا، دیر نکن! || zud biyā, dir nakon
+la: تعال بسرعة،{taʿāl bi-surʿa}/0 ; لا تتأخر كثيرًا!{lā tataʾakhkhar kathīran}/1
+eg: تعالى بسرعة، ماتتأخرش! || taʿāla b-surʿa, matitʾakharsh
+ms: تعا بسرعة، لا تتأخر! || taʿa b-sirʿa, la titʾakhkhar
+he: בוא מהר,{bo maher}/0 ; אל תתעכב כל כך!{al titakev kol kakh}/1
+tr: Çabuk gel,/0 ; bu kadar gecikme!/1
+= 1893 Merry Christmas!
+pt: Feliz Natal!/0
+fa: کریسمس مبارک!{krismas mobarak}/0
+fw: کریسمس مبارک! || krismas mobārak
+la: عيد ميلاد مجيد!{ʿīd mīlād majīd}/0
+eg: كريسماس سعيد! || krismās saʿīd
+ms: ميلاد مجيد! || mīlād majīd
+he: חג מולד שמח!{chag molad sameach}/0
+tr: Mutlu Noeller!/0
+= 1894 I have no idea what I'm singing.
+pt: Não faço ideia/0,1 ; do que estou cantando./2
+fa: اصلاً نمی‌دونم{aslan nemidunam}/0,1 ; چی دارم می‌خونم.{chi daram mikhunam}/2
+fw: نمی‌دونم چی دارم می‌خونم || nemidunam chi dāram mikhunam
+la: ليس لدي فكرة{laysa ladayya fikra}/0,1 ; عمّا أغنّيه.{ʿammā ughannīhi}/2
+eg: مش عارفة أنا بغني إيه || mish ʿarfa ana baghanni ēh
+ms: ما بعرف شو عم غني || ma baʿref shu ʿam ghanni
+he: אין לי מושג{ein li musag}/0,1 ; מה אני שרה.{ma ani shara}/2
+tr: Ne söylediğim/2 ; hakkında hiçbir fikrim yok./0,1
+= 1895 But I love it.
+pt: Mas/0 ; eu amo./1
+fa: ولی{vali}/0 ; عاشقشم.{asheghesham}/1
+fw: ولی عاشقشم || vali āsheghesham
+la: لكني{lākinnī}/0 ; أحبه.{uḥibbuhu}/1
+eg: بس أنا بحبها || bass ana baḥebbaha
+ms: بس بحبها || bass bḥibbha
+he: אבל{aval}/0 ; אני אוהבת את זה.{ani ohevet et ze}/1
+tr: Ama/0 ; bayılıyorum./1
+= 1896 Every day I learn a new tradition.
+pt: Todo dia/0 ; aprendo/1 ; uma tradição nova./2
+fa: هر روز{har ruz}/0 ; یه رسم جدید{ye rasm-e jadid}/2 ; یاد می‌گیرم.{yad migiram}/1
+fw: هر روز یه رسم جدید یاد می‌گیرم || har ruz ye rasm-e jadid yād migiram
+la: كل يوم{kull yawm}/0 ; أتعلم{ataʿallamu}/1 ; تقليدًا جديدًا.{taqlīdan jadīdan}/2
+eg: كل يوم بتعلم عادة جديدة || kull yōm batʿallim ʿāda gdīda
+ms: كل يوم بتعلم عادة جديدة || kill yōm bitʿallam ʿāde jdīde
+he: כל יום{kol yom}/0 ; אני לומדת{ani lomedet}/1 ; מסורת חדשה.{masoret chadasha}/2
+tr: Her gün/0 ; yeni bir gelenek/2 ; öğreniyorum./1

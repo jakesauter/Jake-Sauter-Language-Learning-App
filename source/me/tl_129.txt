@@ -1,0 +1,12 @@
+= 1891 Come, come, come!
+tl: Halika, halika, halika!/0
+= 1892 Come quickly, don't take so long!
+tl: Bilisan mo,/0 ; huwag kang magtagal!/1
+= 1893 Merry Christmas!
+tl: Maligayang Pasko!/0
+= 1894 I have no idea what I'm singing.
+tl: Hindi ko alam/0,1 ; kung ano ang kinakanta ko./2
+= 1895 But I love it.
+tl: Pero/0 ; gustong-gusto ko./1
+= 1896 Every day I learn a new tradition.
+tl: Araw-araw/0 ; may natututunan akong/1 ; bagong tradisyon./2

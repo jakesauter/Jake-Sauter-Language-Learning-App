@@ -1,0 +1,18 @@
+= 1891 Come, come, come!
+vi: Đến đi, đến đi, đến đi!/0
+ja: おいで、おいで、おいで！{oide oide oide}/0
+= 1892 Come quickly, don't take so long!
+vi: Đến nhanh đi,/0 ; đừng chậm trễ!/1
+ja: 早く来て、{hayaku kite}/0 ; 遅れないで！{okurenaide}/1
+= 1893 Merry Christmas!
+vi: Giáng sinh vui vẻ!/0
+ja: メリークリスマス！{merī kurisumasu}/0
+= 1894 I have no idea what I'm singing.
+vi: Tôi/0 ; không biết/1 ; mình đang hát gì./2
+ja: 何を歌ってるのか{nani o utatteru no ka}/2 ; 全然わからない。{zenzen wakaranai}/0,1
+= 1895 But I love it.
+vi: Nhưng/0 ; tôi thích lắm./1
+ja: でも{demo}/0 ; 大好き。{daisuki}/1
+= 1896 Every day I learn a new tradition.
+vi: Mỗi ngày/0 ; tôi học/1 ; một truyền thống mới./2
+ja: 毎日{mainichi}/0 ; 新しい伝統を{atarashii dentō o}/2 ; 学んでいます。{manande imasu}/1

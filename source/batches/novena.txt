@@ -1,0 +1,64 @@
+@ Christmas Novena | Come, come, come!
+g: come, come, come
+y: 嚟啦嚟啦嚟啦/lai4 laa1 lai4 laa1 lai4 laa1/0
+m: 来吧来吧来吧/lái ba lái ba lái ba/0
+t: 来啦来啦来啦/lɔi22 la55 lɔi22 la55 lɔi22 la55/0?
+s: ¡Ven, ven, ven!/0
+f: Viens, viens, viens !/0
+d: Komm, komm, komm!/0
+n: From "Ven Ven Ven" at a Colombian Novena de Aguinaldos: nine nights of prayers and carols before Christmas (Dec 16–24). Everyone shouts the "¡Ven, ven, ven!" chorus.
+nt: 来 lɔi22 is in Stephen Li's dictionary; the 啦 ending here is not confirmed.
+
+@ Christmas Novena | Come quickly, don't take so long!
+g: come quickly / don't take so long
+y: 快啲嚟/faai3 di1 lai4/0 ; 唔好咁耐/m4 hou2 gam3 noi6/1
+m: 快来/kuài lái/0 ; 别那么久/bié nàme jiǔ/1
+t: 快啲来/fai33 nit55 lɔi22/0? ; 唔好咁久/m22 hɔu55 gam33 giu55/1?
+s: ¡Ven,/0 ; no tardes tanto!/1
+f: Viens vite,/0 ; ne tarde pas tant !/1
+d: Komm schnell,/0 ; lass nicht so lange auf dich warten!/1
+n: The end of the chorus: "¡Ven, no tardes tanto!" 咁耐 gam3 noi6 is "so long (a time)".
+nt: 快 fai33 "quick" is in Stephen Li's dictionary.
+
+@ Christmas Novena | Merry Christmas!
+g: Merry Christmas
+y: 聖誕快樂/sing3 daan3 faai3 lok6/0
+m: 圣诞快乐/shèngdàn kuàilè/0
+t: 圣诞快乐/sein33 an33 fai33 lɔk32/0?
+s: ¡Feliz Navidad!/0
+f: Joyeux Noël !/0
+d: Frohe Weihnachten!/0
+n: 聖誕 "holy birth" + 快樂 "happy". Same word pattern as 生日快樂 "happy birthday".
+nt: 圣诞节 sein33 an33 "Christmas Day" is in Stephen Li's dictionary.
+
+@ Christmas Novena | I have no idea what I'm singing.
+g: I / don't know / what I'm singing
+y: 我/ngo5/0 ; 唔知/m4 zi1/1 ; 自己唱緊乜嘢/zi6 gei2 coeng3 gan2 mat1 je5/2
+m: 我/wǒ/0 ; 不知道/bù zhīdào/1 ; 自己在唱什么/zìjǐ zài chàng shénme/2
+t: 我/ŋɔi33/0 ; 唔知/m22 i33/1? ; 自己唱紧乜嘢/du32 gi55 tsiaŋ33 gin55 mɔt55 yia33/2?
+s: No tengo idea/0,1 ; de lo que estoy cantando./2
+f: Je n'ai aucune idée/0,1 ; de ce que je chante./2
+d: Ich habe keine Ahnung,/0,1 ; was ich singe./2
+n: 唱緊 coeng3 gan2 "singing right now": 緊 gan2 is Cantonese "-ing".
+nt: 自己 du32 gi55 and 唱 tsiaŋ33 are in Stephen Li's dictionary.
+
+@ Christmas Novena | But I love it.
+g: but / I love it
+y: 不過/bat1 gwo3/0 ; 我好鍾意/ngo5 hou2 zung1 ji3/1
+m: 不过/búguò/0 ; 我很喜欢/wǒ hěn xǐhuan/1
+t: 不过/bat55 kɔ33/0? ; 我好钟意/ŋɔi33 hɔu55 dzəŋ33 yi33/1
+s: Pero/0 ; me encanta./1
+f: Mais/0 ; j'adore ça./1
+d: Aber/0 ; ich liebe es./1
+nt: 钟意 dzəŋ33 yi33 "to like" is in Stephen Li's dictionary.
+
+@ Christmas Novena | Every day I learn a new tradition.
+g: every day / learn / a new tradition
+y: 每日/mui5 jat6/0 ; 學/hok6/1 ; 一個新傳統/jat1 go3 san1 cyun4 tung2/2
+m: 每天/měitiān/0 ; 学/xué/1 ; 一个新传统/yí gè xīn chuántǒng/2
+t: 每日/mɔi21 ŋit21/0? ; 学/hɔk32/1 ; 一个新传统/yit55 gɔi33 ɬin33 tsun22 həŋ55/2
+s: Cada día/0 ; aprendo/1 ; una tradición nueva./2
+f: Chaque jour,/0 ; j'apprends/1 ; une nouvelle tradition./2
+d: Jeden Tag/0 ; lerne ich/1 ; eine neue Tradition./2
+n: The reel's caption: "Cada día aprendiendo una tradición nueva". 傳統 cyun4 tung2 is "tradition".
+nt: 每 mɔi21, 新 ɬin33 and 传统 tsun22 həŋ55 are in Stephen Li's dictionary.

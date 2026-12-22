@@ -1,0 +1,12 @@
+= 1891 Come, come, come!
+it: Vieni, vieni, vieni!/0
+= 1892 Come quickly, don't take so long!
+it: Vieni presto,/0 ; non tardare tanto!/1
+= 1893 Merry Christmas!
+it: Buon Natale!/0
+= 1894 I have no idea what I'm singing.
+it: Non ho idea/0,1 ; di cosa sto cantando./2
+= 1895 But I love it.
+it: Ma/0 ; lo adoro./1
+= 1896 Every day I learn a new tradition.
+it: Ogni giorno/0 ; imparo/1 ; una nuova tradizione./2

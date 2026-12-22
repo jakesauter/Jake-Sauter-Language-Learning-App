@@ -23,7 +23,10 @@ done
 # 2. word-timed transcripts for new videos (faster-whisper in the server's container)
 apptainer exec --nv --env HF_HOME=/hf --env HF_HUB_OFFLINE=1 --bind /mnt/storage/hf-cache:/hf:ro \
   --bind "$store/raw":/raw:ro --bind "$store/words":/out --bind "$repo/source/reels":/code:ro \
-  "$repo/server/container/polylang.sif" python3 /code/transcribe_reels.py /raw /out
+  "$repo/server/container/polylang.sif" python3 /code/transcribe_reels.py /raw /out \
+  || apptainer exec --env REELS_DEVICE=cpu --env REELS_COMPUTE=int8 --env HF_HOME=/hf --env HF_HUB_OFFLINE=1 \
+       --bind /mnt/storage/hf-cache:/hf:ro --bind "$store/raw":/raw:ro --bind "$store/words":/out \
+       --bind "$repo/source/reels":/code:ro "$repo/server/container/polylang.sif" python3 /code/transcribe_reels.py /raw /out
 cp "$store"/words/*.json "$repo/source/reels/words/"
 # 3. English for new heard lines, then the page data
 python3 "$repo/source/reels/translate_lines.py" "$built"
