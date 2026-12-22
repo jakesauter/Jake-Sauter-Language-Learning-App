@@ -1,0 +1,10 @@
+= 1897 She made me eat a dead cat.
+tl: Ako ang ginawa niyang/0,1 ; panakip-butas./2
+= 1898 She's sticky wires.
+tl: Sira/1 ; ang ulo niya./0
+= 1899 It was like chicken and duck talking.
+tl: Para kaming/0,2 ; hindi nagkakaintindihan./1
+= 1900 Nine doesn't even take over eight.
+tl: Walang/1 ; kuwenta./0,2
+= 1901 My mouth is itchy.
+tl: Nangangati/1 ; ang bibig ko./0,1

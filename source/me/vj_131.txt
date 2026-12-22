@@ -1,0 +1,15 @@
+= 1897 She made me eat a dead cat.
+vi: Cô ấy/0 ; bắt tôi/1 ; gánh tội thay./2
+ja: 彼女に{kanojo ni}/0 ; 罪を{tsumi o}/2 ; かぶせられた。{kabuserareta}/1,2
+= 1898 She's sticky wires.
+vi: Cô ấy/0 ; bị điên./1
+ja: 彼女は{kanojo wa}/0 ; 頭がおかしい。{atama ga okashii}/1
+= 1899 It was like chicken and duck talking.
+vi: Như/- ; ông nói gà,/0 ; bà nói vịt./1,2
+ja: 話が{hanashi ga}/2 ; 全然かみ合わなかった。{zenzen kamiawanakatta}/0,1
+= 1900 Nine doesn't even take over eight.
+vi: Chẳng/1 ; đâu vào đâu./0,2
+ja: 話の筋が{hanashi no suji ga}/0,2 ; 通らない。{tōranai}/1
+= 1901 My mouth is itchy.
+vi: Tôi/0 ; thèm ăn vặt./1
+ja: 口が{kuchi ga}/0 ; 寂しい。{sabishii}/1

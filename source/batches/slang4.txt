@@ -1,0 +1,54 @@
+@ Cantonese Slang in English | She made me eat a dead cat.
+g: she / made me / eat a dead cat (take the blame)
+y: 佢/keoi5/0 ; 搵我/wan2 ngo5/1 ; 食死貓/sik6 sei2 maau1/2
+m: 她/tā/0 ; 让我/ràng wǒ/1 ; 背黑锅/bēi hēiguō/2
+t: 佢/kui33/0 ; 搵我/vun55 ŋɔi33/1? ; 吃死猫/hiak33 ɬi55 miu55/2?
+s: Me hizo/0,1 ; pagar el pato./2
+f: Elle m'a fait/0,1 ; porter le chapeau./2
+d: Sie hat mir/0,1 ; den Schwarzen Peter zugeschoben./2
+n: From "If Cantonese slang was in English part 4". 食死貓 sik6 sei2 maau1 "eat a dead cat" = take the blame for someone else. Mandarin says 背黑锅 bēi hēiguō "carry the black pot"; Spanish "pay for the duck".
+nt: 猫 miu55 "cat" and 搵 vun55 are in Stephen Li's dictionary; the idiom in Taishanese is not confirmed.
+
+@ Cantonese Slang in English | She's sticky wires.
+g: she's / sticky wires (crazy)
+y: 佢/keoi5/0 ; 黐線/ci1 sin3/1
+m: 她/tā/0 ; 神经病/shénjīngbìng/1
+t: 佢/kui33/0 ; 黐线/tsi33 ɬein335/1?
+s: Le falta/0 ; un tornillo./1
+f: Elle est/0 ; complètement folle./1
+d: Sie hat/0 ; nicht alle Tassen im Schrank./1
+n: 黐線 ci1 sin3 "wires stuck together" = crazy, like a short circuit. Mandarin: 神经病 shénjīngbìng "nerve illness". Playful, but don't say it to strangers.
+nt: 黐 tsi33 "sticky" and 线 ɬein335 "wire" are in Stephen Li's dictionary; together they are not confirmed.
+
+@ Cantonese Slang in English | It was like chicken and duck talking.
+g: chicken / with duck / talking (talking past each other)
+y: 雞/gai1/0 ; 同鴨/tung4 aap3/1 ; 講/gong2/2
+m: 鸡/jī/0 ; 同鸭/tóng yā/1 ; 讲/jiǎng/2
+t: 鸡/gai33/0 ; 同鸭/həŋ22 ap33/1? ; 讲/gɔŋ55/2
+s: Era un diálogo/0,2 ; de sordos./1
+f: C'était un dialogue/0,2 ; de sourds./1
+d: Wir haben/0 ; aneinander vorbei/1 ; geredet./2
+n: 雞同鴨講 gai1 tung4 aap3 gong2: a chicken and a duck trying to talk, so nobody understands anybody. Mandarin speakers use it too.
+nt: 鸡 gai33, 鸭 ap33 and 讲 gɔŋ55 are in Stephen Li's dictionary.
+
+@ Cantonese Slang in English | Nine doesn't even take over eight.
+g: nine / doesn't connect with / eight (makes no sense)
+y: 九/gau2/0 ; 唔搭/m4 daap3/1 ; 八/baat3/2
+m: 牛头/niútóu/0 ; 不对/bú duì/1 ; 马嘴/mǎzuǐ/2
+t: 九/giu55/0 ; 唔搭/m22 ap33/1? ; 八/bat33/2
+s: No tiene/1 ; ni pies ni cabeza./0,2
+f: Ça n'a/1 ; ni queue ni tête./0,2
+d: Das passt/1 ; hinten und vorne nicht./0,2
+n: 九唔搭八 gau2 m4 daap3 baat3: 9 and 8 should be next to each other but don't connect, so it doesn't add up. Mandarin: 牛头不对马嘴 "ox head doesn't match horse mouth".
+nt: 九 giu55, 搭 ap33 and 八 bat33 are in Stephen Li's dictionary.
+
+@ Cantonese Slang in English | My mouth is itchy.
+g: my / mouth is itchy (I want a snack)
+y: 我/ngo5/0 ; 口痕/hau2 han4/1
+m: 我/wǒ/0 ; 嘴馋/zuǐchán/1
+t: 我/ŋɔi33/0 ; 口痕/həu55 han21/1?
+s: Tengo/0 ; antojo./1
+f: J'ai/0 ; un petit creux./1
+d: Ich habe/0 ; Heißhunger./1
+n: 口痕 hau2 han4 "itchy mouth" = craving a snack (it can also mean itching to gossip). Mandarin: 嘴馋 zuǐchán "greedy mouth".
+nt: 痕 han21 is in Stephen Li's dictionary (as "trace"); the itchy meaning here is not confirmed.

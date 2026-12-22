@@ -1,0 +1,45 @@
+= 1897 She made me eat a dead cat.
+pt: Ela me fez/0,1 ; pagar o pato./2
+fa: اون{un}/0 ; همه‌چی رو انداخت گردن من.{hame-chi ro andakht gardan-e man}/1,2
+fw: همه‌چی رو انداخت گردن من || hame-chi ro andākht gardan-e man
+la: جعلتني{jaʿalatnī}/0,1 ; أتحمل اللوم.{ataḥammalu al-lawm}/2
+eg: لبّستني الليلة || labbisitni il-lēla
+ms: حطّت كل شي عليّ || ḥaṭṭet kil shi ʿalayy
+he: היא{hi}/0 ; הפכה אותי{hafkha oti}/1 ; לשעיר לעזאזל.{le-sair la-azazel}/2
+tr: Bütün suçu/2 ; bana yıktı./0,1
+= 1898 She's sticky wires.
+pt: Ela é/0 ; doida./1
+fa: اون{un}/0 ; خُل‌وضعه.{khol-vaz'e}/1
+fw: خُل‌وضعه || khol-vaz'e
+la: إنها{innahā}/0 ; مجنونة.{majnūna}/1
+eg: دي مجنونة || di magnūna
+ms: هي مجنونة || hiyye majnūne
+he: היא{hi}/0 ; משוגעת.{meshugaat}/1
+tr: Onun/0 ; kafası kırık./1
+= 1899 It was like chicken and duck talking.
+pt: Era um diálogo/0,2 ; de surdos./1
+fa: مثل حرف زدن{mesl-e harf zadan}/2 ; مرغ و اردک بود.{morgh o ordak bud}/0,1
+fw: هر کی ساز خودشو می‌زد || har ki sāz-e khodesho mizad
+la: كان حوار{kāna ḥiwār}/0,2 ; طرشان.{ṭarshān}/1
+eg: كان حوار طرشان || kān ḥiwār ṭarshān
+ms: كان حوار طرشان || kān ḥiwār ṭarshān
+he: זה היה{ze haya}/- ; דו־שיח{du-siach}/0,2 ; של חירשים.{shel chershim}/1
+tr: Sağır/1 ; diyaloğu gibiydi./0,2
+= 1900 Nine doesn't even take over eight.
+pt: Não tem/1 ; pé nem cabeça./0,2
+fa: سر و تهش{sar o tahesh}/0,2 ; معلوم نیست.{ma'lum nist}/1
+fw: سر و تهش معلوم نیست || sar o tahesh ma'lum nist
+la: لا يمت{lā yamuttu}/1 ; بصلة.{bi-ṣila}/0,2
+eg: مالوش أي لازمة || malūsh ay lazma
+ms: ما إلو معنى || ma ilo maʿna
+he: אין לזה{ein la-ze}/1 ; ראש וזנב.{rosh ve-zanav}/0,2
+tr: Ne başı/0 ; ne sonu/2 ; belli./1
+= 1901 My mouth is itchy.
+pt: Tô/0 ; com vontade de beliscar./1
+fa: دلم{delam}/0 ; یه چیزی می‌خواد.{ye chizi mikhad}/1
+fw: دلم یه چیزی می‌خواد || delam ye chizi mikhād
+la: أشتهي{ashtahī}/0,1 ; شيئًا آكله.{shayʾan ākuluhu}/1
+eg: نفسي في حاجة آكلها || nifsi fi ḥāga akolha
+ms: نفسي آكل شي || nafsi ākol shi
+he: בא לי{ba li}/0 ; לנשנש.{le-nashnesh}/1
+tr: Canım/0 ; bir şeyler çekti./1

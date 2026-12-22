@@ -1,0 +1,10 @@
+= 1897 She made me eat a dead cat.
+it: Mi ha fatto/0,1 ; fare da capro espiatorio./2
+= 1898 She's sticky wires.
+it: Le manca/0 ; qualche rotella./1
+= 1899 It was like chicken and duck talking.
+it: Era un dialogo/0,2 ; tra sordi./1
+= 1900 Nine doesn't even take over eight.
+it: Non ha/1 ; né capo né coda./0,2
+= 1901 My mouth is itchy.
+it: Ho/0 ; voglia di sgranocchiare./1
