@@ -1,0 +1,16 @@
+= 1883 I'd like to order a cup.
+it: Vorrei/0,1 ; ordinare/1 ; un bicchiere./2
+= 1884 About how long is the wait?
+it: Più o meno/0 ; quanto/2 ; bisogna aspettare?/1
+= 1885 Then one more cup.
+it: E poi/0 ; un altro/1 ; bicchiere./2
+= 1886 Do you need anything else?
+it: Le serve/1 ; altro?/0,2
+= 1887 Just these two cups.
+it: Solo/0 ; questi due./1
+= 1888 Regular ice or less ice?
+it: Vuoi/0 ; tanto ghiaccio/1 ; o/2 ; poco ghiaccio?/3
+= 1889 I want less ice.
+it: Voglio/0 ; poco ghiaccio./1
+= 1890 That's 64 yuan in total.
+it: In tutto/0 ; sono/1 ; sessantaquattro yuan./2

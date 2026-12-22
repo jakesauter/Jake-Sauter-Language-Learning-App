@@ -1,0 +1,72 @@
+= 1883 I'd like to order a cup.
+pt: Eu queria/0,1 ; pedir/1 ; um copo./2
+fa: می‌خوام{mikham}/0,1 ; یه لیوان{ye livan}/2 ; سفارش بدم.{sefaresh bedam}/1
+fw: می‌خوام یه لیوان سفارش بدم || mikhām ye livān sefāresh bedam
+la: أريد{urīdu}/0,1 ; أن أطلب{an aṭluba}/1 ; كوبًا.{kūban}/2
+eg: عايز أطلب كوباية || ʿāyez aṭlob kobbāya
+ms: بدي أطلب كاسة || biddi oṭlob kāse
+he: אני רוצה{ani rotse}/0,1 ; להזמין{lehazmin}/1 ; כוס.{kos}/2
+tr: Bir bardak/2 ; sipariş etmek istiyorum./0,1
+= 1884 About how long is the wait?
+pt: Mais ou menos/0 ; quanto tempo/2 ; tem que esperar?/1
+fa: تقریباً{taghriban}/0 ; چقدر{cheghadr}/2 ; باید صبر کنم؟{bayad sabr konam}/1
+fw: تقریباً چقدر باید صبر کنم؟ || taghriban cheghadr bāyad sabr konam
+la: كم{kam}/2 ; يجب أن أنتظر{yajibu an antaẓira}/1 ; تقريبًا؟{taqrīban}/0
+eg: هستنى قد إيه تقريبًا؟ || hastanna ʾadd ēh taʾrīban
+ms: قديش لازم استنى تقريبًا؟ || addēsh lāzem istanna taʾrīban
+he: בערך{be-erekh}/0 ; כמה זמן{kama zman}/2 ; צריך לחכות?{tsarikh lechakot}/1
+tr: Yaklaşık/0 ; ne kadar/2 ; beklemem gerekiyor?/1
+= 1885 Then one more cup.
+pt: E depois/0 ; mais/1 ; um copo./2
+fa: بعد{ba'd}/0 ; یه لیوان{ye livan}/2 ; دیگه.{dige}/1
+fw: بعدش یه لیوان دیگه || ba'desh ye livān dige
+la: ثم{thumma}/0 ; كوبًا{kūban}/2 ; آخر.{ākhar}/1
+eg: وبعدين كوباية كمان || w baʿdēn kobbāya kamān
+ms: وبعدين كاسة كمان || w baʿdēn kāse kamān
+he: ואז{ve-az}/0 ; עוד{od}/1 ; כוס.{kos}/2
+tr: Sonra/0 ; bir bardak/2 ; daha./1
+= 1886 Do you need anything else?
+pt: Precisa/1 ; de mais alguma coisa?/0,2
+fa: چیز دیگه‌ای{chiz-e digei}/0,2 ; لازم دارین؟{lazem darin}/1
+fw: چیز دیگه‌ای لازم دارین؟ || chiz-e digei lāzem dārin
+la: هل تحتاج{hal taḥtāju}/1 ; شيئًا آخر؟{shayʾan ākhar}/0,2
+eg: محتاج حاجة تانية؟ || miḥtāg ḥāga tanya
+ms: بدك شي تاني؟ || biddak shi tāni
+he: צריך/ה{tsarikh}/1 ; עוד משהו?{od mashehu}/0,2
+tr: Başka/0,2 ; bir şey ister misiniz?/1
+= 1887 Just these two cups.
+pt: Só/0 ; esses dois./1
+fa: فقط{faghat}/0 ; همین دوتا.{hamin dota}/1
+fw: فقط همین دوتا || faghat hamin dotā
+la: فقط{faqaṭ}/0 ; هذان الكوبان.{hādhāni al-kūbān}/1
+eg: بس الاتنين دول || bass il-itnēn dōl
+ms: بس هدول التنين || bass hadōl it-tnēn
+he: רק{rak}/0 ; שתי הכוסות האלה.{shtei ha-kosot ha-ele}/1
+tr: Sadece/0 ; bu ikisi./1
+= 1888 Regular ice or less ice?
+pt: Quer/0 ; bastante gelo/1 ; ou/2 ; pouco gelo?/3
+fa: یخ زیاد{yakh-e ziyad}/0,1 ; یا{ya}/2 ; یخ کم؟{yakh-e kam}/3
+fw: یخ زیاد یا کم؟ || yakh ziyād yā kam
+la: هل تريد{hal turīdu}/0 ; ثلجًا كثيرًا{thaljan kathīran}/1 ; أم{am}/2 ; قليلًا؟{qalīlan}/3
+eg: تلج كتير ولا قليل؟ || talg ketīr walla ʾalīl
+ms: تلج كتير ولا شوي؟ || talj ktīr walla shway
+he: הרבה קרח{harbe kerach}/0,1 ; או{o}/2 ; מעט קרח?{meat kerach}/3
+tr: Bol buzlu mu/0,1 ; yoksa/2 ; az buzlu mu?/3
+= 1889 I want less ice.
+pt: Quero/0 ; pouco gelo./1
+fa: یخش{yakhesh}/1 ; کم باشه.{kam bashe}/0,1
+fw: یخش کم باشه || yakhesh kam bāshe
+la: أريد{urīdu}/0 ; ثلجًا قليلًا.{thaljan qalīlan}/1
+eg: عايز تلج قليل || ʿāyez talg ʾalīl
+ms: بدي تلج شوي || biddi talj shway
+he: אני רוצה{ani rotse}/0 ; מעט קרח.{meat kerach}/1
+tr: Az buzlu/1 ; istiyorum./0
+= 1890 That's 64 yuan in total.
+pt: No total/0 ; são/1 ; sessenta e quatro yuans./2
+fa: روی هم{ru-ye ham}/0 ; شصت و چهار یوان{shast o chahar yuan}/2 ; میشه.{mishe}/1
+fw: روی هم شصت و چهار یوان میشه || ru-ye ham shast o chahār yuān mishe
+la: المجموع{al-majmūʿ}/0 ; أربعة وستون يوانًا.{arbaʿa wa-sittūn yuānan}/1,2
+eg: الحساب أربعة وستين يوان || il-ḥisāb arbaʿa w sittīn yuan
+ms: المجموع أربعة وستين يوان || il-majmūʿ arbʿa w sittīn yuan
+he: סך הכול{sakh ha-kol}/0 ; שישים וארבעה יואן.{shishim ve-arbaa yuan}/1,2
+tr: Toplam/0 ; altmış dört yuan./1,2

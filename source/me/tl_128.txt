@@ -1,0 +1,16 @@
+= 1883 I'd like to order a cup.
+tl: Gusto kong/0,1 ; umorder ng/1 ; isang baso./2
+= 1884 About how long is the wait?
+tl: Mga gaano/0,2 ; katagal ang hihintayin?/1,2
+= 1885 Then one more cup.
+tl: Tapos/0 ; isa pang/1 ; baso./2
+= 1886 Do you need anything else?
+tl: May kailangan/1 ; pa po ba kayong iba?/0,2
+= 1887 Just these two cups.
+tl: Itong dalawa/1 ; lang./0
+= 1888 Regular ice or less ice?
+tl: Gusto mo ba/0 ; maraming yelo/1 ; o/2 ; kaunting yelo?/3
+= 1889 I want less ice.
+tl: Gusto ko/0 ; ng kaunting yelo./1
+= 1890 That's 64 yuan in total.
+tl: Lahat-lahat/0 ; ay/1 ; animnapu't apat na yuan./2

@@ -1,0 +1,86 @@
+@ Matcha in Chongqing | I'd like to order a cup.
+g: I / would like to order / one cup
+y: 我/ngo5/0 ; 想叫/soeng2 giu3/1 ; 一杯/jat1 bui1/2
+m: 我/wǒ/0 ; 想要点/xiǎng yào diǎn/1 ; 一杯/yì bēi/2
+t: 我/ŋɔi33/0 ; 想叫/ɬiaŋ55 giau33/1? ; 一杯/yit55 bɔi335/2
+s: Quiero/0,1 ; pedir/1 ; un vaso./2
+f: Je voudrais/0,1 ; commander/1 ; un verre./2
+d: Ich möchte/0,1 ; einen Becher/2 ; bestellen./1
+n: From "Learn speaking Chinese in Chongqing with me". Mandarin orders with 点 diǎn; Cantonese with 叫 giu3. 杯 bēi is the counter for cups.
+nt: 杯 bɔi335 "cup" is in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | About how long is the wait?
+g: about / have to wait / how long
+y: 大概/daai6 koi3/0 ; 要等/jiu3 dang2/1 ; 幾耐/gei2 noi6/2
+m: 大概/dàgài/0 ; 要等/yào děng/1 ; 多久/duōjiǔ/2
+t: 大概/ai32 kɔi325/0 ; 要等/yiau33 aŋ55/1? ; 几久/gi55 giu55/2
+s: ¿Más o menos/0 ; cuánto/2 ; hay que esperar?/1
+f: Il faut attendre/1 ; environ/0 ; combien de temps ?/2
+d: Wie lange/2 ; muss man/1 ; ungefähr/0 ; warten?/1
+n: The answer was 五分钟 wǔ fēnzhōng, "five minutes". Cantonese asks 幾耐 gei2 noi6 "how long".
+nt: 大概 ai32 kɔi325 is in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | Then one more cup.
+g: then / again / one cup
+y: 跟住/gan1 zyu6/0 ; 再要/zoi3 jiu3/1 ; 一杯/jat1 bui1/2
+m: 然后/ránhòu/0 ; 再来/zài lái/1 ; 一杯/yì bēi/2
+t: 跟住/gin33 dzi32/0 ; 再要/dɔi33 yiau33/1? ; 一杯/yit55 bɔi335/2
+s: Y luego/0 ; otro/1 ; vaso más./2
+f: Et puis/0 ; encore/1 ; un verre./2
+d: Dann/0 ; noch/1 ; einen Becher./2
+n: 再来一杯 zài lái yì bēi "again come one cup" is the everyday way to order another.
+nt: 跟住 gin33 dzi32 and 再 dɔi33 are in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | Do you need anything else?
+g: still / need / anything else
+y: 仲/zung6/0 ; 要/jiu3/1 ; 第二啲嘢嗎/dai6 ji6 di1 je5 maa3/2
+m: 还/hái/0 ; 需要/xūyào/1 ; 别的吗/bié de ma/2
+t: 重/dzəŋ32/0? ; 要/yiau33/1 ; 第二样啊/ai32 ŋi32 yiaŋ325 a33/2
+s: ¿Necesitas/1 ; algo más?/0,2
+f: Il vous faut/1 ; autre chose ?/0,2
+d: Brauchst du/1 ; noch/0 ; etwas anderes?/2
+n: The server's question. 还 hái "still / also" + 别的 bié de "other things".
+nt: 第二样 ai32 ŋi32 yiaŋ325 "something else" is in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | Just these two cups.
+g: just / these two cups
+y: 就/zau6/0 ; 呢兩杯/ni1 loeng5 bui1/1
+m: 就/jiù/0 ; 这两杯/zhè liǎng bēi/1
+t: 就/diu32/0? ; 尼两杯/nai55 liaŋ55 bɔi335/1
+s: Solo/0 ; estos dos./1
+f: Juste/0 ; ces deux-là./1
+d: Nur/0 ; diese zwei./1
+n: Use 两 liǎng (not 二 èr) before a counter: 两杯 "two cups".
+nt: 两 liaŋ55 and 杯 bɔi335 are in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | Regular ice or less ice?
+g: you want / more ice / or / less ice
+y: 你要/nei5 jiu3/0 ; 多冰/do1 bing1/1 ; 定係/ding6 hai6/2 ; 少冰/siu2 bing1/3
+m: 你要/nǐ yào/0 ; 多冰/duō bīng/1 ; 还是/háishi/2 ; 少冰/shǎo bīng/3
+t: 你要/ni33 yiau33/0 ; 多冰/ɔ33 bein33/1? ; 定系/ein32 hai32/2? ; 少冰/siau55 bein33/3
+s: ¿Quieres/0 ; mucho hielo/1 ; o/2 ; poco hielo?/3
+f: Tu veux/0 ; beaucoup de glace/1 ; ou/2 ; peu de glace ?/3
+d: Möchtest du/0 ; viel Eis/1 ; oder/2 ; wenig Eis?/3
+n: 还是 háishi / 定係 ding6 hai6 is "or" in a question. Bubble-tea shops always ask about 冰 ice and 糖 sugar.
+nt: 冰 bein33 "ice" and 少 siau55 "few" are in Stephen Li's dictionary.
+
+@ Matcha in Chongqing | I want less ice.
+g: I want / less ice
+y: 我要/ngo5 jiu3/0 ; 少冰/siu2 bing1/1
+m: 我要/wǒ yào/0 ; 少冰/shǎo bīng/1
+t: 我要/ŋɔi33 yiau33/0 ; 少冰/siau55 bein33/1
+s: Quiero/0 ; poco hielo./1
+f: Je veux/0 ; peu de glace./1
+d: Ich möchte/0 ; wenig Eis./1
+n: Also handy: 去冰 qù bīng "no ice", 少糖 shǎo táng "less sugar".
+
+@ Matcha in Chongqing | That's 64 yuan in total.
+g: in total / is / sixty-four yuan
+y: 總共/zung2 gung6/0 ; 係/hai6/1 ; 六十四蚊/luk6 sap6 sei3 man1/2
+m: 总共/zǒnggòng/0 ; 是/shì/1 ; 六十四元/liùshísì yuán/2
+t: 总共/dəŋ55 gəŋ32/0? ; 系/hai32/1 ; 六十四蚊/lək32 sip32 ɬi33 mun55/2?
+s: Son/1 ; sesenta y cuatro yuanes/2 ; en total./0
+f: Ça fait/1 ; soixante-quatre yuans/2 ; au total./0
+d: Das macht/1 ; insgesamt/0 ; vierundsechzig Yuan./2
+n: Written 元 yuán; spoken Mandarin often says 块 kuài, Cantonese says 蚊 man1.
+nt: The Taishanese readings of 总共 and 蚊 here are not confirmed.

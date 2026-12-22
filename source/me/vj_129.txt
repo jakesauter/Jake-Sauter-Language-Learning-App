@@ -1,0 +1,24 @@
+= 1883 I'd like to order a cup.
+vi: Tôi/0 ; muốn gọi/1 ; một ly./2
+ja: 一杯{ippai}/2 ; 注文したいです。{chūmon shitai desu}/0,1
+= 1884 About how long is the wait?
+vi: Khoảng/0 ; phải đợi/1 ; bao lâu?/2
+ja: だいたい{daitai}/0 ; どのくらい{dono kurai}/2 ; 待ちますか？{machimasu ka}/1
+= 1885 Then one more cup.
+vi: Rồi/0 ; thêm/1 ; một ly nữa./2
+ja: それから{sorekara}/0 ; もう{mō}/1 ; 一杯。{ippai}/2
+= 1886 Do you need anything else?
+vi: Còn/0 ; cần/1 ; gì nữa không?/2
+ja: ほかに{hoka ni}/0,2 ; 何かございますか？{nanika gozaimasu ka}/1,2
+= 1887 Just these two cups.
+vi: Chỉ/0 ; hai ly này thôi./1
+ja: この二杯{kono nihai}/1 ; だけです。{dake desu}/0
+= 1888 Regular ice or less ice?
+vi: Bạn muốn/0 ; nhiều đá/1 ; hay/2 ; ít đá?/3
+ja: 氷は多め{kōri wa ōme}/0,1 ; それとも{soretomo}/2 ; 少なめ？{sukuname}/3
+= 1889 I want less ice.
+vi: Tôi muốn/0 ; ít đá./1
+ja: 氷少なめで{kōri sukuname de}/1 ; お願いします。{onegai shimasu}/0
+= 1890 That's 64 yuan in total.
+vi: Tổng cộng/0 ; là/1 ; sáu mươi tư tệ./2
+ja: 合計{gōkei}/0 ; 64元です。{rokujūyon gen desu}/1,2
