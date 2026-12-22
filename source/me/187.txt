@@ -1,0 +1,72 @@
+= 1869 Hello!
+pt: Olá!/0
+fa: سلام!{salam}/0
+fw: سلام || salām
+la: مرحبًا!{marḥaban}/0
+eg: أهلًا! || ahlan
+ms: مرحبا! || marḥaba
+he: שלום!{shalom}/0
+tr: Merhaba!/0
+= 1870 What is this fruit called?
+pt: Como se chama/1,2 ; esta fruta?/0
+fa: اسم این میوه{esm-e in mive}/0,2 ; چیه؟{chiye}/1
+fw: اسم این میوه چیه؟ || esm-e in mive chiye
+la: ما اسم{mā ism}/1,2 ; هذه الفاكهة؟{hādhihi al-fākiha}/0
+eg: الفاكهة دي اسمها إيه؟ || il-fakha di ismaha ēh
+ms: شو اسم هالفاكهة؟ || shu ism hal-fākha
+he: איך קוראים{eikh korim}/1,2 ; לפרי הזה?{la-pri ha-ze}/0
+tr: Bu meyvenin/0 ; adı ne?/1,2
+= 1871 Four kilos, please.
+pt: Quatro quilos,/1 ; por favor./0,2
+fa: چهار کیلو{chahar kilo}/1 ; لطفاً.{lotfan}/0,2
+fw: چهار کیلو لطفاً || chahār kilo lotfan
+la: أربعة كيلوغرامات{arbaʿat kīlūghrāmāt}/1 ; من فضلك.{min faḍlik}/0,2
+eg: أربعة كيلو لو سمحت || arbaʿa kilo law samaḥt
+ms: أربعة كيلو إذا بتريد || arbʿa kilo iza btrīd
+he: ארבעה קילו,{arbaa kilo}/1 ; בבקשה.{bevakasha}/0,2
+tr: Dört kilo/1 ; lütfen./0,2
+= 1872 100 baht, right?
+pt: Cem bahts,/0 ; né?/1
+fa: صد بات،{sad bat}/0 ; درسته؟{doroste}/1
+fw: صد بات، درسته؟ || sad bāt doroste
+la: مئة بات،{miʾat bāt}/0 ; صحيح؟{ṣaḥīḥ}/1
+eg: مية بات، صح؟ || meyyet bāt ṣaḥḥ
+ms: مية بات، صح؟ || miyyet bāt ṣaḥḥ
+he: מאה באט,{mea baht}/0 ; נכון?{nakhon}/1
+tr: Yüz baht,/0 ; değil mi?/1
+= 1873 So delicious!
+pt: Que/0 ; gostoso!/1
+fa: چه{che}/0 ; خوشمزه!{khoshmaze}/1
+fw: چه خوشمزه! || che khoshmaze
+la: لذيذ{ladhīdh}/1 ; جدًا!{jiddan}/0
+eg: حلو أوي! || ḥelw awi
+ms: كتير طيب! || ktīr ṭayyeb
+he: כל כך{kol kakh}/0 ; טעים!{taim}/1
+tr: Çok/0 ; lezzetli!/1
+= 1874 Ouch, it hurts!
+pt: Ai,/0 ; dói!/1
+fa: آخ،{akh}/0 ; درد داره!{dard dare}/1
+fw: آخ، درد داره! || ākh dard dāre
+la: آه،{āh}/0 ; هذا يؤلم!{hādhā yuʾlim}/1
+eg: آه، بيوجع! || āh biyewgaʿ
+ms: آخ، بيوجع! || ākh biwajjeʿ
+he: אוי,{oy}/0 ; זה כואב!{ze koev}/1
+tr: Ah,/0 ; acıyor!/1
+= 1875 Thank you!
+pt: Obrigada!/0
+fa: ممنون!{mamnun}/0
+fw: مرسی! || mersi
+la: شكرًا!{shukran}/0
+eg: شكرًا! || shukran
+ms: شكرًا! || shukran
+he: תודה!{toda}/0
+tr: Teşekkürler!/0
+= 1876 Look what I got!
+pt: Olha/0 ; o que/2 ; eu ganhei!/1
+fa: ببین{bebin}/0 ; چی{chi}/2 ; گرفتم!{gereftam}/1
+fw: ببین چی گرفتم! || bebin chi gereftam
+la: انظر{unẓur}/0 ; ماذا{mādhā}/2 ; حصلت عليه!{ḥaṣaltu ʿalayhi}/1
+eg: بص أنا خدت إيه! || buṣṣ ana khadt ēh
+ms: شوف شو أخدت! || shūf shu akhadt
+he: תראה{tire}/0 ; מה{ma}/2 ; קיבלתי!{kibalti}/1
+tr: Bak/0 ; ne/2 ; aldım!/1

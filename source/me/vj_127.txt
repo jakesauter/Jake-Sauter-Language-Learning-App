@@ -1,0 +1,24 @@
+= 1869 Hello!
+vi: Xin chào!/0
+ja: こんにちは！{konnichiwa}/0
+= 1870 What is this fruit called?
+vi: Trái cây này/0 ; tên là/1 ; gì vậy?/2
+ja: このフルーツは{kono furūtsu wa}/0 ; 何という{nan to iu}/2 ; 名前ですか？{namae desu ka}/1
+= 1871 Four kilos, please.
+vi: Cho tôi/0 ; bốn ký/1 ; nhé./2
+ja: 4キロ{yon kiro}/1 ; ください。{kudasai}/0,2
+= 1872 100 baht, right?
+vi: Một trăm baht,/0 ; đúng không?/1
+ja: 100バーツ{hyaku bātsu}/0 ; ですよね？{desu yo ne}/1
+= 1873 So delicious!
+vi: Ngon/1 ; quá!/0
+ja: すごく{sugoku}/0 ; おいしい！{oishii}/1
+= 1874 Ouch, it hurts!
+vi: Ui da,/0 ; đau quá!/1
+ja: いたっ、{ita'}/0 ; 痛い！{itai}/1
+= 1875 Thank you!
+vi: Cảm ơn ạ!/0
+ja: ありがとう！{arigatō}/0
+= 1876 Look what I got!
+vi: Nhìn nè,/0 ; con được/1 ; cái gì này!/2
+ja: 見て、{mite}/0 ; 何を{nani o}/2 ; もらったか！{moratta ka}/1

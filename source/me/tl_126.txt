@@ -1,0 +1,16 @@
+= 1869 Hello!
+tl: Kumusta!/0
+= 1870 What is this fruit called?
+tl: Ano ang tawag/1,2 ; sa prutas na ito?/0
+= 1871 Four kilos, please.
+tl: Apat na kilo/1 ; po./0,2
+= 1872 100 baht, right?
+tl: Isandaang baht,/0 ; tama ba?/1
+= 1873 So delicious!
+tl: Ang/0 ; sarap!/1
+= 1874 Ouch, it hurts!
+tl: Aray,/0 ; masakit!/1
+= 1875 Thank you!
+tl: Salamat!/0
+= 1876 Look what I got!
+tl: Tingnan mo/0 ; kung ano/2 ; ang nakuha ko!/1

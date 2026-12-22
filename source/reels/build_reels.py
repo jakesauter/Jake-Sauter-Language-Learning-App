@@ -204,6 +204,8 @@ def rom_of(text, lang):
     return (jyutping(han) if lang == "yue" else pinyin(han)) or ""
 
 
+# hand timings (from on-screen captions) for reels in a language the matcher can't hear: {reel: {english: [t0, t1]}}
+cue_times = json.load(open(os.path.join(HERE, "cue_times.json"), encoding = "utf-8")) if os.path.exists(os.path.join(HERE, "cue_times.json")) else {}
 line_en = json.load(open(os.path.join(HERE, "line_en.json"), encoding = "utf-8")) if os.path.exists(os.path.join(HERE, "line_en.json")) else {}
 by_topic = {}
 for idx, p in enumerate(PHRASES):
@@ -237,6 +239,12 @@ for topic, link in TOPIC_VIDEO.items():
             count = len(card_tokens(p, said))
             cue["chunks"] = fill_chunks(chunks if chunks and len(chunks) == count else None, t0, t1, count)
         cues.append(cue)
+    placed = {c["p"] for c in cues}
+    for i in cards:
+        t = cue_times.get(reel_id, {}).get(PHRASES[i]["en"])
+        if t and i not in placed:
+            count = len(card_tokens(PHRASES[i], "yue"))
+            cues.append({"p": i, "t0": t[0], "t1": t[1], "q": 1.0, "lang": "yue", "chunks": fill_chunks(None, t[0], t[1], count)})
     cues.sort(key = lambda c: c["t0"])
     # the reel's Chinese: what Whisper heard, else whichever line matched more often, else Cantonese
     votes = [c["lang"] for c in cues if c["lang"] in ("yue", "cmn")]

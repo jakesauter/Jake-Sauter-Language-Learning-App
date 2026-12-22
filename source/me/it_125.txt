@@ -1,0 +1,16 @@
+= 1869 Hello!
+it: Ciao!/0
+= 1870 What is this fruit called?
+it: Come si chiama/1,2 ; questo frutto?/0
+= 1871 Four kilos, please.
+it: Quattro chili,/1 ; per favore./0,2
+= 1872 100 baht, right?
+it: Cento baht,/0 ; giusto?/1
+= 1873 So delicious!
+it: Che/0 ; buono!/1
+= 1874 Ouch, it hurts!
+it: Ahi,/0 ; fa male!/1
+= 1875 Thank you!
+it: Grazie!/0
+= 1876 Look what I got!
+it: Guarda/0 ; cosa/2 ; ho avuto!/1

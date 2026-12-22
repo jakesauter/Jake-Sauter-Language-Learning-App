@@ -1,0 +1,85 @@
+@ Thai Fruit Stand | Hello!
+g: hello
+y: 你好/nei5 hou2/0
+m: 你好/nǐ hǎo/0
+t: 你好/ni33 hɔu55/0
+s: ¡Hola!/0
+f: Bonjour !/0
+d: Hallo!/0
+n: From "She asked what the fruit was called… and left with a free dragon fruit". Thai: sà-wàt-dee kâ (a girl or woman ends with kâ, a man with khráp).
+
+@ Thai Fruit Stand | What is this fruit called?
+g: this fruit / is called / what name
+y: 呢個生果/ni1 go3 saang1 gwo2/0 ; 叫/giu3/1 ; 乜嘢名/mat1 je5 meng2/2
+m: 这个水果/zhège shuǐguǒ/0 ; 叫/jiào/1 ; 什么名字/shénme míngzi/2
+t: 尼个生果/nai55 gɔi33 saŋ33 gɔ55/0? ; 叫/giau33/1? ; 乜名/mɔt55 miaŋ22/2?
+s: ¿Cómo se llama/1,2 ; esta fruta?/0
+f: Comment s'appelle/1,2 ; ce fruit ?/0
+d: Wie heißt/1,2 ; diese Frucht?/0
+n: Cantonese says 生果 saang1 gwo2 "raw fruit" where Mandarin says 水果 shuǐguǒ "water fruit". Thai: Pǒn-lá-mái née chêu à-rai?
+nt: 生果 saŋ33 gɔ55 is in Stephen Li's dictionary. The rest of the sentence is not confirmed.
+
+@ Thai Fruit Stand | Four kilos, please.
+g: give me / four kilos / please
+y: 畀我/bei2 ngo5/0 ; 四公斤/sei3 gung1 gan1/1 ; 唔該/m4 goi1/2
+m: 给我/gěi wǒ/0 ; 四公斤/sì gōngjīn/1 ; 谢谢/xièxie/2
+t: 畀我/i55 ŋɔi33/0 ; 四公斤/ɬi33 gəŋ33 gin33/1 ; 唔该/m22 gɔi33/2
+s: Cuatro kilos,/1 ; por favor./0,2
+f: Quatre kilos,/1 ; s'il vous plaît./0,2
+d: Vier Kilo,/1 ; bitte./0,2
+n: 唔該 m4 goi1 is the "please / thanks for the service" word. Markets in China often weigh in 斤 (half a kilo), so 四公斤 makes clear you mean real kilos. Thai: Ao sèe gi-loh kâ.
+nt: 畀 i55 "give" and 公斤 gəŋ33 gin33 "kilogram" are in Stephen Li's dictionary.
+
+@ Thai Fruit Stand | 100 baht, right?
+g: one hundred baht / right?
+y: 一百泰銖/jat1 baak3 taai3 syu1/0 ; 係咪呀/hai6 mai6 aa3/1
+m: 一百泰铢/yìbǎi tàizhū/0 ; 对吗/duì ma/1
+t: 一百泰铢/yit55 bak33 hai33 si33/0? ; 系唔系/hai32 mai32/1
+s: Cien bahts,/0 ; ¿verdad?/1
+f: Cent bahts,/0 ; c'est ça ?/1
+d: Hundert Baht,/0 ; oder?/1
+n: Add 係咪 hai6 mai6 "is or isn't it" to the end to check a price. Thai: Nùeng rói bàat châi mái?
+nt: 系唔系 hai32 mai32 is in Stephen Li's dictionary. The reading of "baht" is not confirmed.
+
+@ Thai Fruit Stand | So delicious!
+g: so / delicious
+y: 好/hou2/0 ; 好食/hou2 sik6/1
+m: 好/hǎo/0 ; 好吃/hǎochī/1
+t: 好/hɔu55/0 ; 好吃/hɔu55 hiak33/1
+s: ¡Qué/0 ; rico!/1
+f: Trop/0 ; bon !/1
+d: So/0 ; lecker!/1
+n: Double 好: the first means "so", the second is in 好食 "good to eat". Thai: À-ròy mâak.
+
+@ Thai Fruit Stand | Ouch, it hurts!
+g: ouch / it hurts
+y: 哎呀/aai1 jaa1/0 ; 好痛/hou2 tung3/1
+m: 哎呀/āiyā/0 ; 好痛/hǎo tòng/1
+t: 哎呀/ai33 ya33/0? ; 好痛/hɔu55 həŋ33/1?
+s: ¡Ay,/0 ; me duele!/1
+f: Aïe,/0 ; ça fait mal !/1
+d: Au,/0 ; das tut weh!/1
+n: 痛 tung3 is "pain". She bit into the fruit and it stung. Thai: Jèp.
+nt: The Taishanese readings here are not confirmed.
+
+@ Thai Fruit Stand | Thank you!
+g: thank you
+y: 多謝/do1 ze6/0
+m: 谢谢/xièxie/0
+t: 多谢/ɔ33 dia32/0
+s: ¡Gracias!/0
+f: Merci !/0
+d: Danke!/0
+n: Cantonese has two thank-yous: 多謝 do1 ze6 for a gift (like her free dragon fruit) and 唔該 m4 goi1 for a service. Thai: Kòp kun kâ.
+nt: 多谢 ɔ33 dia32 is in Stephen Li's dictionary, as the thanks for a gift.
+
+@ Thai Fruit Stand | Look what I got!
+g: look / I got / what
+y: 你睇/nei5 tai2/0 ; 我攞到/ngo5 lo2 dou2/1 ; 乜嘢/mat1 je5/2
+m: 你看/nǐ kàn/0 ; 我拿到/wǒ nádào/1 ; 什么/shénme/2
+t: 你睇/ni33 hai55/0 ; 我攞到/ŋɔi33 lɔ55 ɔu55/1? ; 乜嘢/mɔt55 yia33/2
+s: ¡Mira/0 ; lo que/2 ; me dieron!/1
+f: Regarde/0 ; ce que/2 ; j'ai eu !/1
+d: Schau mal,/0 ; was/2 ; ich bekommen habe!/1
+n: 你睇 nei5 tai2 "you look" is how you say "look!". Thai: Doo sì, nǔu dâi à-rai maa.
+nt: 睇 hai55 "to see" is in Stephen Li's dictionary.
