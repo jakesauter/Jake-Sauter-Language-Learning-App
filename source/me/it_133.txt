@@ -1,0 +1,20 @@
+= 1930 No way!
+it: Ma dai!/0
+= 1931 How lucky!
+it: Che fortuna!/0
+= 1932 Thank goodness!
+it: Meno male!/0
+= 1933 Gross!
+it: Che schifo!/0
+= 1934 I think I'm sick. I don't feel well.
+it: Credo di/0 ; essere malata,/1 ; non mi sento bene./2
+= 1935 Oh, how awful!
+it: Oh,/0 ; che orrore!/1
+= 1936 Do you like my new pants?
+it: Ti piacciono/0,1 ; i miei pantaloni nuovi?/2
+= 1937 So pretty!
+it: Che belli!/0
+= 1938 Oh, how amazing!
+it: Ah,/0 ; che figata!/1
+= 1939 This yogurt is expired.
+it: Questo/0 ; yogurt/1 ; è scaduto./2

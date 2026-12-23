@@ -1,0 +1,20 @@
+= 1930 No way!
+tl: Hindi nga!/0
+= 1931 How lucky!
+tl: Ang suwerte!/0
+= 1932 Thank goodness!
+tl: Salamat sa Diyos!/0
+= 1933 Gross!
+tl: Kadiri!/0
+= 1934 I think I'm sick. I don't feel well.
+tl: Sa tingin ko/0 ; may sakit ako,/1 ; masama ang pakiramdam ko./2
+= 1935 Oh, how awful!
+tl: Naku,/0 ; ang sama!/1
+= 1936 Do you like my new pants?
+tl: Gusto mo ba/0,1 ; ang bago kong pantalon?/2
+= 1937 So pretty!
+tl: Ang ganda!/0
+= 1938 Oh, how amazing!
+tl: Ay,/0 ; ang galing!/1
+= 1939 This yogurt is expired.
+tl: Expired na/2 ; itong/0 ; yogurt./1

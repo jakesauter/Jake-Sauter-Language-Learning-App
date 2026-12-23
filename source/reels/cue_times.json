@@ -160,5 +160,47 @@
       52.0,
       56.0
     ]
+  },
+  "De64hfHoYLl": {
+    "No way!": [
+      2.0,
+      6.0
+    ],
+    "How lucky!": [
+      12.0,
+      16.0
+    ],
+    "Thank goodness!": [
+      16.0,
+      22.0
+    ],
+    "Gross!": [
+      26.0,
+      32.0
+    ],
+    "I think I'm sick. I don't feel well.": [
+      38.0,
+      42.0
+    ],
+    "Oh, how awful!": [
+      42.0,
+      44.0
+    ],
+    "Do you like my new pants?": [
+      50.0,
+      54.0
+    ],
+    "So pretty!": [
+      54.0,
+      58.0
+    ],
+    "Oh, how amazing!": [
+      62.0,
+      68.0
+    ],
+    "This yogurt is expired.": [
+      68.0,
+      70.0
+    ]
   }
 }

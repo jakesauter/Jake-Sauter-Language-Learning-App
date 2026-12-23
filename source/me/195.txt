@@ -1,0 +1,90 @@
+= 1930 No way!
+pt: Não acredito!/0
+fa: نه بابا!{na baba}/0
+fw: نه بابا! || na bābā!
+la: لا يمكن!{lā yumkin}/0
+eg: لا يا شيخ! || la ya shēkh!
+ms: لك لا! || lak la!
+he: מה אתה אומר!{ma ata omer}/0
+tr: Yok artık!/0
+= 1931 How lucky!
+pt: Que sorte!/0
+fa: چه شانسی!{che shansi}/0
+fw: چه شانسی! || che shānsi!
+la: يا له من حظ!{yā lahu min ḥaẓẓ}/0
+eg: يا بختها! || ya bakhtaha!
+ms: شو هالحظ! || shu hal-ḥaẓẓ!
+he: איזה מזל!{eize mazal}/0
+tr: Ne şans!/0
+= 1932 Thank goodness!
+pt: Ainda bem!/0
+fa: خدا رو شکر!{khoda ro shokr}/0
+fw: خدا رو شکر! || khodā ro shokr!
+la: الحمد لله!{al-ḥamdu lillāh}/0
+eg: الحمد لله! || il-ḥamdu lillāh!
+ms: الحمدلله! || il-ḥamdilla!
+he: תודה לאל!{toda la-el}/0
+tr: Neyse ki!/0
+= 1933 Gross!
+pt: Que nojo!/0
+fa: چه چندش!{che chendesh}/0
+fw: چه چندش! || che chendesh!
+la: يا للقرف!{yā lal-qaraf}/0
+eg: يع! || yaʿ!
+ms: يع، شو مقرف! || yaʿ, shu muʾref!
+he: איכס!{ikhs}/0
+tr: İğrenç!/0
+= 1934 I think I'm sick. I don't feel well.
+pt: Acho que/0 ; estou doente,/1 ; não me sinto bem./2
+fa: فکر کنم{fekr konam}/0 ; مریضم،{mariz-am}/1 ; حالم خوب نیست.{halam khub nist}/2
+fw: فکر کنم مریضم، حالم خوب نیست || fekr konam mariz-am, hālam khub nist
+la: أظن أنني{aẓunnu annanī}/0 ; مريضة،{marīḍa}/1 ; لا أشعر أنني بخير.{lā ashʿuru annanī bi-khayr}/2
+eg: أظن إني عيانة، مش حاسة إني كويسة || aẓunn inni ʿayyāna, mish ḥassa inni kwayyisa
+ms: بظن إني مريضة، مش منيحة || baẓunn inni mariḍa, mish mnīḥa
+he: אני חושבת ש{ani khoshevet she}/0 ; אני חולה,{ani khola}/1 ; אני לא מרגישה טוב.{ani lo margisha tov}/2
+tr: Sanırım/0 ; hastayım,/1 ; kendimi iyi hissetmiyorum./2
+= 1935 Oh, how awful!
+pt: Ai,/0 ; que horror!/1
+fa: وای،{vay}/0 ; چه وحشتناک!{che vahshatnak}/1
+fw: وای، چه وحشتناک! || vāy, che vahshatnāk!
+la: آه،{āh}/0 ; يا للفظاعة!{yā lal-faẓāʿa}/1
+eg: يا ساتر، ده فظيع! || ya sātir, da faẓīʿ!
+ms: يا ساتر، شي بيخوّف! || ya sātir, shi bikhawwef!
+he: אוי,{oy}/0 ; איזה זוועה!{eize zvaa}/1
+tr: Ay,/0 ; ne korkunç!/1
+= 1936 Do you like my new pants?
+pt: Você gosta/0,1 ; da minha calça nova?/2
+fa: از شلوار جدیدم{az shalvar-e jadidam}/2 ; خوشت میاد؟{khoshet miyad}/0,1
+fw: از شلوار جدیدم خوشت میاد؟ || az shalvār-e jadidam khoshet miyād?
+la: هل يعجبك{hal yuʿjibuka}/0,1 ; بنطالي الجديد؟{binṭālī al-jadīd}/2
+eg: عاجبك البنطلون الجديد؟ || ʿagbak il-banṭalōn il-gdīd?
+ms: عاجبك البنطلون الجديد؟ || ʿājbak il-banṭalōn il-jdīd?
+he: אתה אוהב{ata ohev}/0,1 ; את המכנסיים החדשים שלי?{et ha-mikhnasayim ha-khadashim sheli}/2
+tr: Yeni pantolonumu/2 ; beğendin mi?/0,1
+= 1937 So pretty!
+pt: Que bonita!/0
+fa: چه قشنگه!{che ghashange}/0
+fw: چه قشنگه! || che ghashange!
+la: ما أجمله!{mā ajmalahu}/0
+eg: حلو أوي! || ḥilw awi!
+ms: كتير حلو! || ktīr ḥelo!
+he: איזה יפה!{eize yafe}/0
+tr: Çok güzel!/0
+= 1938 Oh, how amazing!
+pt: Ah,/0 ; que incrível!/1
+fa: آه،{ah}/0 ; چه محشر!{che mahshar}/1
+fw: آه، چه محشر! || āh, che mahshar!
+la: آه،{āh}/0 ; يا للروعة!{yā lar-rawʿa}/1
+eg: الله، تحفة! || allāh, tuḥfa!
+ms: واو، بتجنن! || wāw, bitjannen!
+he: אה,{ah}/0 ; איזה מדהים!{eize madhim}/1
+tr: Ah,/0 ; harika!/1
+= 1939 This yogurt is expired.
+pt: Este/0 ; iogurte/1 ; está vencido./2
+fa: این{in}/0 ; ماست{mast}/1 ; تاریخش گذشته.{tarikhesh gozashte}/2
+fw: این ماست تاریخش گذشته || in māst tārikhesh gozashte
+la: هذا{hādhā}/0 ; اللبن{al-laban}/1 ; منتهي الصلاحية.{muntahī aṣ-ṣalāḥiyya}/2
+eg: الزبادي ده خلصان || iz-zabādi da khalṣān
+ms: هاللبن منتهي || hal-laban mintihi
+he: ה{ha}/0 ; יוגורט הזה{yogurt ha-ze}/1 ; פג תוקף.{pag tokef}/2
+tr: Bu/0 ; yoğurdun/1 ; tarihi geçmiş./2

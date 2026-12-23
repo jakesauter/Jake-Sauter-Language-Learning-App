@@ -1,0 +1,30 @@
+= 1930 No way!
+vi: Không thể nào!/0
+ja: うそでしょ！{uso desho}/0
+= 1931 How lucky!
+vi: May quá!/0
+ja: ラッキー！{rakkī}/0
+= 1932 Thank goodness!
+vi: May mà!/0
+ja: よかった！{yokatta}/0
+= 1933 Gross!
+vi: Ghê quá!/0
+ja: きもい！{kimoi}/0
+= 1934 I think I'm sick. I don't feel well.
+vi: Tôi nghĩ/0 ; tôi bị ốm,/1 ; tôi thấy không khỏe./2
+ja: 病気{byōki}/1 ; かもしれない、{kamo shirenai}/0 ; 気分が悪い。{kibun ga warui}/2
+= 1935 Oh, how awful!
+vi: Ôi,/0 ; kinh khủng quá!/1
+ja: ああ、{ā}/0 ; ひどい！{hidoi}/1
+= 1936 Do you like my new pants?
+vi: Bạn có thích/0,1 ; cái quần mới của tôi không?/2
+ja: 私の新しいズボン、{watashi no atarashii zubon}/2 ; 気に入った？{ki ni itta}/0,1
+= 1937 So pretty!
+vi: Đẹp quá!/0
+ja: かわいい！{kawaii}/0
+= 1938 Oh, how amazing!
+vi: Ồ,/0 ; tuyệt quá!/1
+ja: わあ、{wā}/0 ; すごい！{sugoi}/1
+= 1939 This yogurt is expired.
+vi: Hộp/0 ; sữa chua này/1 ; hết hạn rồi./2
+ja: この{kono}/0 ; ヨーグルト、{yōguruto}/1 ; 期限切れだ。{kigengire da}/2

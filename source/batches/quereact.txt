@@ -1,0 +1,109 @@
+@ React Like a Spaniard | No way!
+g: no way
+y: 唔係嘛！/m4 hai6 maa3/0
+m: 不会吧！/bú huì ba/0
+t: 唔系啊！/m22 hai32 a33/0?
+s: ¡No me digas!/0
+f: Sans blague !/0
+d: Echt jetzt?!/0
+n: From Ione López's Spanish class reel: she pranks her student with "Estoy embarazada" (I'm pregnant) and he answers with all the wrong reactions. ¡No me digas! = "don't tell me!" 唔係嘛 m4 hai6 maa3 = "it isn't so, is it?"
+nt: 唔 m22 "not" and 系 hai32 "be" are in Stephen Li's dictionary; the exclamation is not confirmed.
+
+@ React Like a Spaniard | How lucky!
+g: how lucky
+y: 好彩！/hou2 coi2/0
+m: 真幸运！/zhēn xìngyùn/0
+t: 好彩！/hɔu55 tɔi55/0
+s: ¡Qué suerte!/0
+f: Quelle chance !/0
+d: So ein Glück!/0
+n: ¡Qué + noun/adjective! is the Spanish reaction formula. Use suerte for good news like "my cousin won the lottery" (mi prima ha ganado la lotería). 好彩 hou2 coi2 = "good colors (luck)".
+nt: 好彩 hɔu55 tɔi55 "luckily" is in Stephen Li's dictionary.
+
+@ React Like a Spaniard | Thank goodness!
+g: thank goodness (phew)
+y: 好在！/hou2 zoi6/0
+m: 还好！/hái hǎo/0
+t: 好在！/hɔu55 dɔi325/0
+s: ¡Menos mal!/0
+f: Heureusement !/0
+d: Gott sei Dank!/0
+n: ¡Menos mal! = "less bad", the relief word: phew, good thing. 好在 hou2 zoi6 "good that…", Mandarin 还好 "still okay".
+nt: 好在 hɔu55 dɔi325 "luckily, fortunately" is in Stephen Li's dictionary.
+
+@ React Like a Spaniard | Gross!
+g: so gross
+y: 好核突！/hou2 wat6 dat6/0
+m: 好恶心！/hǎo ěxin/0
+t: 好恶心！/hɔu55 ɔk55 ɬim33/0?
+s: ¡Qué asco!/0
+f: Beurk !/0
+d: Wie eklig!/0
+n: ¡Qué asco! is for expired yogurt, not for a pregnancy! 核突 wat6 dat6 is pure Cantonese for gross or ugly.
+nt: Taishanese 恶心 is not confirmed.
+
+@ React Like a Spaniard | I think I'm sick. I don't feel well.
+g: I think / I'm sick / I don't feel well
+y: 我覺得/ngo5 gok3 dak1/0 ; 我病咗，/ngo5 beng6 zo2/1 ; 唔係幾舒服/m4 hai6 gei2 syu1 fuk6/2
+m: 我觉得/wǒ juéde/0 ; 我病了，/wǒ bìng le/1 ; 不太舒服/bú tài shūfu/2
+t: 我谂/ŋɔi33 nam55/0 ; 我病了，/ŋɔi33 biaŋ32 liau55/1? ; 冇几自然/mɔu33 gi55 du32 ŋein22/2
+s: Creo que/0 ; estoy enferma,/1 ; no me encuentro bien./2
+f: Je crois que/0 ; je suis malade,/1 ; je ne me sens pas bien./2
+d: Ich glaube,/0 ; ich bin krank,/1 ; mir geht's nicht gut./2
+n: The take-two setup: now ¡Qué horror! fits. Spanish "no me encuentro bien" = "I don't find myself well". Cantonese 唔係幾舒服 "not very comfortable".
+nt: 冇几自然 mɔu33 gi55 du32 ŋein22 "do not feel well" and 病 biaŋ32 "sick" are in Stephen Li's dictionary.
+
+@ React Like a Spaniard | Oh, how awful!
+g: oh / how awful
+y: 哎呀，/aai1 jaa1/0 ; 好恐怖！/hou2 hung2 bou3/1
+m: 哎呀，/āiyā/0 ; 太可怕了！/tài kěpà le/1
+t: 哎呀，/ai33 ya33/0? ; 得人怕！/ak55 ŋin22 pa33/1
+s: ¡Ay,/0 ; qué horror!/1
+f: Oh,/0 ; c'est horrible !/1
+d: Oh,/0 ; wie schrecklich!/1
+n: ¡Qué horror! for bad news: sickness, accidents. Cantonese also says 弊 bai6 "oh no".
+nt: 得人怕 ak55 ŋin22 pa33 "frightful, terrible" is in Stephen Li's dictionary.
+
+@ React Like a Spaniard | Do you like my new pants?
+g: you / like / my new pants?
+y: 你/nei5/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 我條新褲？/ngo5 tiu4 san1 fu3/2
+m: 你/nǐ/0 ; 喜欢/xǐhuan/1 ; 我的新裤子吗？/wǒ de xīn kùzi ma/2
+t: 你/ni33/0 ; 中唔中意/dzəŋ33 m22 dzəŋ33 yi33/1? ; 我条新裤？/ŋɔi33 hiau22 ɬin33 fu33/2?
+s: ¿Te gustan/0,1 ; mis pantalones nuevos?/2
+f: Tu aimes/0,1 ; mon nouveau pantalon ?/2
+d: Gefällt dir/0,1 ; meine neue Hose?/2
+n: Spanish: pantalones is plural, so "te gustan" and "¡qué bonitos!". 條 tiu4 is the measure word for long things, pants included.
+nt: The Taishanese sentence is not confirmed.
+
+@ React Like a Spaniard | So pretty!
+g: so pretty
+y: 好靚！/hou2 leng3/0
+m: 好漂亮！/hǎo piàoliang/0
+t: 好靓！/hɔu55 liaŋ33/0?
+s: ¡Qué bonitos!/0
+f: Qu'ils sont beaux !/0
+d: Wie schön!/0
+n: ¡Qué bonito/a/os/as! must match the thing: bonitos for pantalones. Cantonese 靚 leng3 works for clothes, people and places.
+nt: 靓 liaŋ33 is from 靓女 "pretty girl" in Stephen Li's dictionary.
+
+@ React Like a Spaniard | Oh, how amazing!
+g: oh / how amazing
+y: 嘩，/waa3/0 ; 好正！/hou2 zeng3/1
+m: 哇，/wa/0 ; 太棒了！/tài bàng le/1
+t: 哗，/va33/0? ; 犀利！/sai33 li325/1
+s: ¡Ah,/0 ; qué pasada!/1
+f: Ah,/0 ; trop génial !/1
+d: Ah,/0 ; wie toll!/1
+n: ¡Qué pasada! is Spain slang for "how amazing" (Latin America says ¡qué chévere!). Said about the hotel: "Mira, este es el hotel donde vamos a alojarnos."
+nt: 犀利 sai33 li325 "terrific, amazing" is in Stephen Li's dictionary.
+
+@ React Like a Spaniard | This yogurt is expired.
+g: this / yogurt / is expired
+y: 呢個/ni1 go3/0 ; 乳酪/jyu5 lok3/1 ; 過咗期/gwo3 zo2 kei4/2
+m: 这个/zhège/0 ; 酸奶/suānnǎi/1 ; 过期了/guòqī le/2
+t: 该个/kɔi21 kɔi33/0? ; 乳酪/yi55 lɔk32/1? ; 过了期/gɔ33 liau55 ki22/2?
+s: Este/0 ; yogur/1 ; está caducado./2
+f: Ce/0 ; yaourt/1 ; est périmé./2
+d: Dieser/0 ; Joghurt/1 ; ist abgelaufen./2
+n: Now ¡Qué asco! works. Hong Kong calls yogurt 乳酪 jyu5 lok3; Mandarin 酸奶 "sour milk". 過期 gwo3 kei4 "past the date".
+nt: The Taishanese sentence is not confirmed.
