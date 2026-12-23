@@ -1,0 +1,65 @@
+@ So Cute in Vietnamese | So cute!
+g: so / cute
+y: 好/hou2/0 ; 得意！/dak1 ji3/1
+m: 好/hǎo/0 ; 可爱！/kě ài/1
+t: 好/hɔu55/0 ; 得意！/ak55 yi33/1
+s: ¡Qué/0 ; lindo!/1
+f: Trop/0 ; mignon !/1
+d: So/0 ; süß!/1
+n: From a reel on the Vietnamese word dễ thương (yeh TUH-uhng) "cute". "So cute!" is dễ thương quá! Cantonese 得意 dak1 ji3 is the everyday word for cute; Mandarin says 可爱 kě ài.
+nt: 得意 (d)ak55 yi33 "(children) cute" is in Stephen Li's dictionary.
+
+@ So Cute in Vietnamese | I love cute things.
+g: I / really like / cute / things
+y: 我/ngo5/0 ; 好鍾意/hou2 zung1 ji3/1 ; 得意/dak1 ji3/2 ; 嘅嘢。/ge3 je5/3
+m: 我/wǒ/0 ; 很喜欢/hěn xǐhuan/1 ; 可爱/kě ài/2 ; 的东西。/de dōngxi/3
+t: 我/ŋɔi33/0 ; 好钟意/hɔu55 dzəŋ33 yi33/1 ; 得意/ak55 yi33/2 ; 嘅嘢。/kɛ33 yia33/3?
+s: Me encantan/0,1 ; las cosas/3 ; lindas./2
+f: J'adore/0,1 ; les choses/3 ; mignonnes./2
+d: Ich liebe/0,1 ; süße/2 ; Sachen./3
+n: In Vietnamese: Tôi thích những thứ dễ thương.
+nt: 钟意 dzəŋ33 yi33 "to like" and 嘢 yia33 "things" are in Stephen Li's dictionary; 嘅 kɛ33 is a guess.
+
+@ So Cute in Vietnamese | Easy to love.
+g: easy / to love
+y: 容易/jung4 ji6/0 ; 愛。/oi3/1
+m: 容易/róngyì/0 ; 爱。/ài/1
+t: 容易/yuŋ22 yi32/0? ; 爱。/ɔi33/1?
+s: Fácil/0 ; de querer./1
+f: Facile/0 ; à aimer./1
+d: Leicht/0 ; zu lieben./1
+n: The word-for-word meaning of dễ thương: dễ "easy" + thương "to love, to care for". Chinese has a similar idea: 惹人愛 je5 jan4 oi3 (Mandarin rě rén ài) "makes people love it".
+nt: Not in Stephen Li's dictionary; readings are guesses.
+
+@ So Cute in Vietnamese | Your nails are so cute!
+g: your / nails / so / cute
+y: 你嘅/nei5 ge3/0 ; 指甲/zi2 gaap3/1 ; 好/hou2/2 ; 得意！/dak1 ji3/3
+m: 你的/nǐ de/0 ; 指甲/zhǐjia/1 ; 好/hǎo/2 ; 可爱！/kě ài/3
+t: 你嘅/ni33 kɛ33/0? ; 指甲/dzi55 gap33/1? ; 好/hɔu55/2 ; 得意！/ak55 yi33/3
+s: ¡Tus/0 ; uñas/1 ; son tan/2 ; lindas!/3
+f: Tes/0 ; ongles/1 ; sont trop/2 ; mignons !/3
+d: Deine/0 ; Nägel/1 ; sind so/2 ; süß!/3
+n: Vietnamese: Móng tay của bạn dễ thương quá! In the reel she says it even about things that aren't really cute.
+nt: 指甲 is not in Stephen Li's dictionary; the reading is a guess.
+
+@ So Cute in Vietnamese | When I get my Vietnamese wrong, the aunties laugh.
+g: I / say wrong / Vietnamese / when / the aunties / then / laugh
+y: 我/ngo5/0 ; 講錯/gong2 co3/1 ; 越南話/jyut6 naam4 waa2/2 ; 嘅時候，/ge3 si4 hau6/3 ; 啲阿姨/di1 aa3 ji1/4 ; 就/zau6/5 ; 笑。/siu3/6
+m: 我/wǒ/0 ; 说错/shuō cuò/1 ; 越南话/Yuènán huà/2 ; 的时候，/de shíhou/3 ; 阿姨们/āyímen/4 ; 就/jiù/5 ; 笑。/xiào/6
+t: 我/ŋɔi33/0 ; 讲错/gɔŋ55 tɔ33/1? ; 越南话/yɔt32 nam22 va325/2? ; 嘅时候，/kɛ33 si22 hɛu32/3? ; 啲阿姨/nit55 a33 yi21/4? ; 就/diu32/5 ; 笑。/liau33/6
+s: Cuando/3 ; digo mal/0,1 ; las palabras en vietnamita,/2 ; las tías/4 ; se ríen./5,6
+f: Quand/3 ; je me trompe/0,1 ; en vietnamien,/2 ; les tatas/4 ; rigolent./5,6
+d: Wenn/3 ; ich/0 ; auf Vietnamesisch/2 ; was falsch sage,/1 ; lachen/5,6 ; die Tanten./4
+n: She jokes that the aunties say dễ thương when she makes mistakes. Another word in the reel: ngu means "dumb", so don't mix them up!
+nt: 错 tɔ33 "wrong" and 笑 liau33 "to laugh" are in Stephen Li's dictionary; the rest are guesses.
+
+@ So Cute in Vietnamese | Being called cute is a good thing.
+g: be called / cute / is / a good thing
+y: 俾人叫/bei2 jan4 giu3/0 ; 得意/dak1 ji3/1 ; 係/hai6/2 ; 好事。/hou2 si6/3
+m: 被人说/bèi rén shuō/0 ; 可爱/kě ài/1 ; 是/shì/2 ; 好事。/hǎoshì/3
+t: 畀人叫/i55 ŋin22 diu33/0? ; 得意/ak55 yi33/1 ; 系/hai32/2 ; 好事。/hɔu55 si32/3?
+s: Que te digan/0 ; lindo/1 ; es/2 ; algo bueno./3
+f: Se faire traiter de/0 ; mignon,/1 ; c'est/2 ; une bonne chose./3
+d: Süß/1 ; genannt zu werden,/0 ; ist/2 ; etwas Gutes./3
+n: Vietnamese: Được gọi là dễ thương là chuyện tốt.
+nt: 畀 i55 "passive marker", 人 ŋin22, 叫 diu33 "to call out" and 系 hai32 are in Stephen Li's dictionary; 好事 is a guess.

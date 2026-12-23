@@ -1,0 +1,12 @@
+= 1947 So cute!
+it: Che/0 ; carino!/1
+= 1948 I love cute things.
+it: Adoro/0,1 ; le cose/3 ; carine./2
+= 1949 Easy to love.
+it: Facile/0 ; da amare./1
+= 1950 Your nails are so cute!
+it: Le tue/0 ; unghie/1 ; sono così/2 ; carine!/3
+= 1951 When I get my Vietnamese wrong, the aunties laugh.
+it: Quando/3 ; sbaglio/0,1 ; in vietnamita,/2 ; le zie/4 ; ridono./5,6
+= 1952 Being called cute is a good thing.
+it: Sentirsi dire/0 ; carino/1 ; è/2 ; una bella cosa./3

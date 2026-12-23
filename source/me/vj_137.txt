@@ -1,0 +1,18 @@
+= 1947 So cute!
+vi: Dễ thương/1 ; quá!/0
+ja: すごく{sugoku}/0 ; かわいい！{kawaii}/1
+= 1948 I love cute things.
+vi: Tôi/0 ; rất thích/1 ; những thứ/3 ; dễ thương./2
+ja: かわいい{kawaii}/2 ; ものが{mono ga}/3 ; 大好き。{daisuki}/0,1
+= 1949 Easy to love.
+vi: Dễ/0 ; thương./1
+ja: 愛され{aisare}/1 ; やすい。{yasui}/0
+= 1950 Your nails are so cute!
+vi: Móng tay/1 ; của bạn/0 ; dễ thương/3 ; quá!/2
+ja: あなたの{anata no}/0 ; ネイル、{neiru}/1 ; すごく{sugoku}/2 ; かわいい！{kawaii}/3
+= 1951 When I get my Vietnamese wrong, the aunties laugh.
+vi: Khi/3 ; tôi/0 ; nói sai/1 ; tiếng Việt,/2 ; các cô/4 ; lại/5 ; cười./6
+ja: 私が{watashi ga}/0 ; ベトナム語を{betonamugo o}/2 ; 間違える{machigaeru}/1 ; と、{to}/3 ; おばさんたちは{obasan-tachi wa}/4 ; 笑う。{warau}/5,6
+= 1952 Being called cute is a good thing.
+vi: Được gọi là/0 ; dễ thương/1 ; là/2 ; chuyện tốt./3
+ja: かわいいって{kawaii tte}/1 ; 言われるのは{iwareru no wa}/0 ; いいこと{ii koto}/3 ; だよ。{da yo}/2

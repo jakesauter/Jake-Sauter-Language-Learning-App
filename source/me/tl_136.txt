@@ -1,0 +1,12 @@
+= 1947 So cute!
+tl: Ang/0 ; cute!/1
+= 1948 I love cute things.
+tl: Mahilig ako/0,1 ; sa mga bagay/3 ; na cute./2
+= 1949 Easy to love.
+tl: Madaling/0 ; mahalin./1
+= 1950 Your nails are so cute!
+tl: Ang/2 ; cute/3 ; ng mga kuko/1 ; mo!/0
+= 1951 When I get my Vietnamese wrong, the aunties laugh.
+tl: Kapag/3 ; nagkakamali ako/0,1 ; sa Vietnamese,/2 ; tumatawa/5,6 ; ang mga tita./4
+= 1952 Being called cute is a good thing.
+tl: Magandang bagay/3 ; ang/2 ; matawag na/0 ; cute./1

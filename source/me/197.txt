@@ -1,0 +1,54 @@
+= 1947 So cute!
+pt: Que/0 ; fofo!/1
+fa: چه{che}/0 ; نازه!{nāze}/1
+fw: چه نازه! || che nāze!
+la: ما{mā}/0 ; أظرفه!{aẓrafahu}/1
+eg: يا سلام، ده كيوت أوي! || ya salām, da kyūt awi!
+ms: كتير مهضوم! || ktīr mahḍūm!
+he: איזה{eize}/0 ; חמוד!{khamud}/1
+tr: Çok/0 ; tatlı!/1
+= 1948 I love cute things.
+pt: Eu adoro/0,1 ; coisas/3 ; fofas./2
+fa: من{man}/0 ; چیزهای{chizhā-ye}/3 ; ناز رو{nāz ro}/2 ; خیلی دوست دارم.{kheyli dust dāram}/1
+fw: من چیزهای ناز رو خیلی دوست دارم. || man chizhā-ye nāz ro kheyli dust dāram.
+la: أحب{uḥibbu}/0,1 ; الأشياء{al-ashyāʾ}/3 ; اللطيفة.{al-laṭīfa}/2
+eg: بحب الحاجات الكيوت. || baḥibb il-ḥagāt il-kyūt.
+ms: بحب الأشيا المهضومة. || bḥebb il-ashya l-mahḍūme.
+he: אני{ani}/0 ; אוהבת{ohevet}/1 ; דברים{dvarim}/3 ; חמודים.{khamudim}/2
+tr: Tatlı/2 ; şeyleri/3 ; çok severim./0,1
+= 1949 Easy to love.
+pt: Fácil/0 ; de amar./1
+fa: راحت{rāhat}/0 ; میشه دوستش داشت.{mishe dustesh dāsht}/1
+fw: راحت میشه دوستش داشت. || rāhat mishe dustesh dāsht.
+la: سهل{sahl}/0 ; أن يُحَب.{an yuḥabb}/1
+eg: سهل تتحب. || sahl titḥabb.
+ms: سهل تنحب. || sahl tinḥabb.
+he: קל{kal}/0 ; לאהוב.{le-ehov}/1
+tr: Sevmesi/1 ; kolay./0
+= 1950 Your nails are so cute!
+pt: Suas/0 ; unhas/1 ; estão tão/2 ; fofas!/3
+fa: ناخن‌هات{nākhonhāt}/0,1 ; خیلی{kheyli}/2 ; نازه!{nāze}/3
+fw: ناخن‌هات خیلی نازه! || nākhonhāt kheyli nāze!
+la: أظافرك{aẓāfiruki}/0,1 ; لطيفة{laṭīfa}/3 ; جدًا!{jiddan}/2
+eg: ضوافرك كيوت أوي! || ḍawafrik kyūt awi!
+ms: أضافيرك كتير حلوين! || aḍafīrek ktīr ḥelwīn!
+he: הציפורניים שלך{ha-tsipornayim shelakh}/0,1 ; כל כך{kol kakh}/2 ; חמודות!{khamudot}/3
+tr: Tırnakların/0,1 ; çok/2 ; tatlı!/3
+= 1951 When I get my Vietnamese wrong, the aunties laugh.
+pt: Quando/3 ; eu/0 ; erro/1 ; no vietnamita,/2 ; as tias/4 ; riem./5,6
+fa: وقتی{vaqti}/3 ; ویتنامی رو{vietnāmi ro}/2 ; اشتباه می‌گم،{eshtebāh migam}/0,1 ; خاله‌ها{khālehā}/4 ; می‌خندن.{mikhandan}/5,6
+fw: وقتی ویتنامی رو اشتباه می‌گم، خاله‌ها می‌خندن. || vaqti vietnāmi ro eshtebāh migam, khālehā mikhandan.
+la: عندما{ʿindamā}/3 ; أخطئ{ukhṭiʾ}/0,1 ; في الفيتنامية،{fī al-fītnāmiyya}/2 ; تضحك{taḍḥak}/5,6 ; الخالات.{al-khālāt}/4
+eg: لما بغلط في الفيتنامي، الخالات بيضحكوا. || lamma baghlaṭ fil-vietnāmi, il-khalāt biyiḍḥaku.
+ms: لما بغلط بالفيتنامي، الخالات بيضحكوا. || lamma beghlaṭ bil-vietnāmi, il-khalāt byeḍḥakū.
+he: כשאני{ke-sheani}/3,0 ; טועה{toa}/1 ; בווייטנאמית,{be-vietnamit}/2 ; הדודות{ha-dodot}/4 ; צוחקות.{tsokhakot}/5,6
+tr: Vietnamcayı/2 ; yanlış söylediğimde,/0,1,3 ; teyzeler/4 ; gülüyor./5,6
+= 1952 Being called cute is a good thing.
+pt: Ser chamado de/0 ; fofo/1 ; é/2 ; uma coisa boa./3
+fa: اینکه بهت بگن{inke behet began}/0 ; ناز{nāz}/1 ; چیز خوبیه.{chiz-e khubiye}/2,3
+fw: اینکه بهت بگن ناز، چیز خوبیه. || inke behet began nāz, chiz-e khubiye.
+la: أن تُوصَف بأنك{an tūṣafa bi-annaka}/0 ; لطيف{laṭīf}/1 ; شيء جيد.{shayʾ jayyid}/2,3
+eg: إنهم يقولولك كيوت حاجة حلوة. || innuhum yiʾulūlak kyūt ḥāga ḥilwa.
+ms: إنو يقولولك مهضوم شي منيح. || innu yʾulūlak mahḍūm shi mnīḥ.
+he: שקוראים לך{she-korim lekha}/0 ; חמוד{khamud}/1 ; זה{ze}/2 ; דבר טוב.{davar tov}/3
+tr: Sana/0 ; tatlı/1 ; denmesi/0 ; iyi bir şey./2,3
