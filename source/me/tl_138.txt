@@ -1,0 +1,12 @@
+= 1963 Christmas kitties!
+tl: Mga kuting/1 ; ng Pasko!/0
+= 1964 The two cats are the elves.
+tl: Ang dalawang pusa/0 ; ang/1 ; mga duwende./2
+= 1965 What joy!
+tl: Anong/0 ; saya!/1
+= 1966 Don't eat the poor little tree!
+tl: Huwag mong kainin/0,1 ; ang kawawang/2 ; maliit na puno!/3
+= 1967 The kitty with his green ornament.
+tl: Ang kuting/0 ; na may/1 ; berdeng/2 ; palamuti./3
+= 1968 Miss Socks
+tl: Binibining/0 ; Medyas/1

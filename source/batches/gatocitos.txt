@@ -1,0 +1,65 @@
+@ Christmas Kitties Song | Christmas kitties!
+g: Christmas / kitties
+y: 聖誕/sing3 daan3/0 ; 貓仔！/maau1 zai2/1
+m: 圣诞/shèngdàn/0 ; 小猫！/xiǎo māo/1
+t: 圣诞/sein33 an33/0 ; 猫仔！/miu55 dɔi55/1
+s: ¡Gatitos/1 ; navideños!/0
+f: Chatons/1 ; de Noël !/0
+d: Weihnachts-/0 ; kätzchen!/1
+n: From a Spanish cat-themed Christmas song sung to the tune of "Feliz Navidad". The song says gatocitos, a playful twist on the normal word gatitos "kitties". Navideño = "Christmassy", from Navidad.
+nt: 猫仔 miu55 dɔi55 "kitty" is from earlier cards; 猫 miu55 is in Stephen Li's dictionary.
+
+@ Christmas Kitties Song | The two cats are the elves.
+g: the two cats / are / the elves
+y: 兩隻貓/loeng5 zek3 maau1/0 ; 係/hai6/1 ; 小精靈。/siu2 zing1 ling4/2
+m: 两只猫/liǎng zhī māo/0 ; 是/shì/1 ; 小精灵。/xiǎo jīnglíng/2
+t: 两只猫/liaŋ55 dziak33 miu55/0? ; 系/hai32/1 ; 小精灵。/ɬiau55 dzein33 lein22/2?
+s: Los dos gatos/0 ; son/1 ; los duendes./2
+f: Les deux chats/0 ; sont/1 ; les lutins./2
+d: Die zwei Katzen/0 ; sind/1 ; die Wichtel./2
+n: In the song: Mac y Archie son los duendes "Mac and Archie are the elves". Santa's elves are duendes in Spanish and 聖誕精靈 "Christmas spirits" in Chinese.
+nt: 只 dziak33 (classifier for animals) and 猫 miu55 are in Stephen Li's dictionary; 两 and 精灵 are guesses.
+
+@ Christmas Kitties Song | What joy!
+g: what / joy
+y: 好/hou2/0 ; 開心！/hoi1 sam1/1
+m: 好/hǎo/0 ; 开心！/kāixīn/1
+t: 好/hɔu55/0 ; 开心！/hɔi33 ɬim33/1
+s: ¡Qué/0 ; felicidad!/1
+f: Quel/0 ; bonheur !/1
+d: Was für ein/0 ; Glück!/1
+n: ¡Qué felicidad! "what happiness!" replaces "Feliz Navidad" in the song. ¡Qué + noun! is a handy pattern: ¡Qué suerte! "what luck!", ¡Qué frío! "so cold!".
+nt: 开心 hɔi33 ɬim33 "happy" is in Stephen Li's dictionary.
+
+@ Christmas Kitties Song | Don't eat the poor little tree!
+g: don't / eat / poor / little tree
+y: 唔好/m4 hou2/0 ; 食/sik6/1 ; 可憐嘅/ho2 lin4 ge3/2 ; 聖誕樹仔！/sing3 daan3 syu6 zai2/3
+m: 别/bié/0 ; 吃/chī/1 ; 可怜的/kělián de/2 ; 小圣诞树！/xiǎo shèngdàn shù/3
+t: 唔好/m22 hɔu55/0 ; 吃/hiak33/1 ; 可怜嘅/hɔ55 lein22 kɛ33/2? ; 圣诞树！/sein33 an33 si32/3
+s: ¡No te comas/0,1 ; el pobrecito/2 ; arbolito!/3
+f: Ne mange pas/0,1 ; le pauvre/2 ; petit sapin !/3
+d: Iss nicht/0,1 ; das arme/2 ; Bäumchen!/3
+n: The song tells Archie: no te comas el pobrecito arbolito, as a kitten chews the Christmas tree. Spanish loves diminutives: pobre → pobrecito, árbol → arbolito. Cantonese does the same with 仔 zai2: 樹仔 "little tree".
+nt: 可怜 hɔ55 lein22 "piteous" and 树 si32 "tree" are in Stephen Li's dictionary; 嘅 kɛ33 is a guess.
+
+@ Christmas Kitties Song | The kitty with his green ornament.
+g: the kitty / wearing / green / ornament
+y: 戴住/daai3 zyu6/1 ; 綠色/luk6 sik1/2 ; 裝飾嘅/zong1 sik1 ge3/3 ; 貓仔/maau1 zai2/0
+m: 戴着/dàizhe/1 ; 绿色/lǜsè/2 ; 装饰的/zhuāngshì de/3 ; 小猫/xiǎo māo/0
+t: 戴住/ai33 dzi32/1? ; 绿色/lək32 sɛt55/2 ; 装饰嘅/dzɔŋ33 sɛk55 kɛ33/3? ; 猫仔/miu55 dɔi55/0
+s: El gatito/0 ; con su adorno/1,3 ; verde./2
+f: Le chaton/0 ; avec sa décoration/1,3 ; verte./2
+d: Das Kätzchen/0 ; mit seinem/1 ; grünen/2 ; Anhänger./3
+n: In the song: Butterbean con su adorno verde. Spanish puts the color after the noun (adorno verde); Chinese and English put it before.
+nt: 绿 lək32 "green", 色 sɛt55 "color" and 戴 ai33 "to wear" are from Stephen Li's dictionary and earlier cards.
+
+@ Christmas Kitties Song | Miss Socks
+g: Miss / Socks
+y: 襪子/mat6 zi2/1 ; 小姐/siu2 ze2/0
+m: 袜子/wàzi/1 ; 小姐/xiǎojiě/0
+t: 袜/mat32/1 ; 小姐/ɬiau55 dɛ55/0?
+s: Señorita/0 ; Calcetines/1
+f: Mademoiselle/0 ; Chaussettes/1
+d: Fräulein/0 ; Socke/1
+n: A black cat with white paws, so she's named "Socks": Señorita Calcetines. In Chinese the title goes after the name, like 陳小姐 "Miss Chan".
+nt: 袜 mat32 "socks" is in Stephen Li's dictionary; 小姐 is a guess.

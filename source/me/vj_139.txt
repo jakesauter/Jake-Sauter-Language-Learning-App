@@ -1,0 +1,18 @@
+= 1963 Christmas kitties!
+vi: Mèo con/1 ; Giáng sinh!/0
+ja: クリスマスの{kurisumasu no}/0 ; 子猫たち！{koneko-tachi}/1
+= 1964 The two cats are the elves.
+vi: Hai chú mèo/0 ; là/1 ; những chú yêu tinh./2
+ja: 二匹の猫は{nihiki no neko wa}/0 ; 小人{kobito}/2 ; です。{desu}/1
+= 1965 What joy!
+vi: Thật là/0 ; hạnh phúc!/1
+ja: なんて{nante}/0 ; 幸せ！{shiawase}/1
+= 1966 Don't eat the poor little tree!
+vi: Đừng/0 ; ăn/1 ; cái cây nhỏ/3 ; tội nghiệp!/2
+ja: かわいそうな{kawaisō na}/2 ; 小さな木を{chiisana ki o}/3 ; 食べないで！{tabenaide}/0,1
+= 1967 The kitty with his green ornament.
+vi: Chú mèo con/0 ; với/1 ; món đồ trang trí/3 ; màu xanh lá./2
+ja: 緑の{midori no}/2 ; 飾りを{kazari o}/3 ; つけた{tsuketa}/1 ; 子猫。{koneko}/0
+= 1968 Miss Socks
+vi: Cô/0 ; Tất/1
+ja: ソックス{sokkusu}/1 ; さん{san}/0

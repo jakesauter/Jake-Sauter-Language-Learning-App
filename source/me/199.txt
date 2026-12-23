@@ -1,0 +1,54 @@
+= 1963 Christmas kitties!
+pt: Gatinhos/1 ; de Natal!/0
+fa: گربه‌های{gorbehā-ye}/1 ; کریسمسی!{kerismasi}/0
+fw: گربه‌های کریسمسی! || gorbehā-ye kerismasi!
+la: قطط{qiṭaṭ}/1 ; الميلاد!{al-mīlād}/0
+eg: قطط الكريسماس! || ʾuṭaṭ il-krismas!
+ms: بسينات الميلاد! || bsēnāt il-mīlād!
+he: חתלתולי{khataltulei}/1 ; חג המולד!{khag ha-molad}/0
+tr: Noel/0 ; kedicikleri!/1
+= 1964 The two cats are the elves.
+pt: Os dois gatos/0 ; são/1 ; os duendes./2
+fa: این دو تا گربه{in do tā gorbe}/0 ; جن‌های کوچولو{jenhā-ye kuchulu}/2 ; هستن.{hastan}/1
+fw: این دو تا گربه جن‌های کوچولو هستن. || in do tā gorbe jenhā-ye kuchulu hastan.
+la: القطتان{al-qiṭṭatān}/0 ; هما{humā}/1 ; الأقزام.{al-aqzām}/2
+eg: القطتين دول هما الأقزام. || il-ʾuṭṭiten dōl humma l-aʾzām.
+ms: القطتين هني الأقزام. || il-ʾuṭṭtēn hinne l-aʾzām.
+he: שני החתולים{shnei ha-khatulim}/0 ; הם{hem}/1 ; השדונים.{ha-shedonim}/2
+tr: İki kedi/0 ; cücelerdir./1,2
+= 1965 What joy!
+pt: Que/0 ; felicidade!/1
+fa: چه{che}/0 ; شادی‌ای!{shādi-i}/1
+fw: چه شادی‌ای! || che shādi-i!
+la: يا لها من{yā lahā min}/0 ; سعادة!{saʿāda}/1
+eg: يا سلام على الفرحة! || ya salām ʿala l-farḥa!
+ms: شو هالفرحة! || shu hal-farḥa!
+he: איזו{eizo}/0 ; שמחה!{simkha}/1
+tr: Ne/0 ; mutluluk!/1
+= 1966 Don't eat the poor little tree!
+pt: Não coma/0,1 ; a coitada da/2 ; arvorezinha!/3
+fa: درخت کوچولوی{derakht-e kuchulu-ye}/3 ; بیچاره رو{bichāre ro}/2 ; نخور!{nakhor}/0,1
+fw: درخت کوچولوی بیچاره رو نخور! || derakht-e kuchulu-ye bichāre ro nakhor!
+la: لا تأكل{lā taʾkul}/0,1 ; الشجرة الصغيرة{ash-shajara aṣ-ṣaghīra}/3 ; المسكينة!{al-miskīna}/2
+eg: ما تاكلش الشجرة الغلبانة! || ma takulsh ish-shagara l-ghalbāna!
+ms: لا تاكل الشجرة الصغيرة المسكينة! || la tākol ish-shajara ṣ-ṣghīre l-meskīne!
+he: אל תאכל{al tokhal}/0,1 ; את העץ הקטן{et ha-ets ha-katan}/3 ; המסכן!{ha-misken}/2
+tr: Zavallı/2 ; küçük ağacı/3 ; yeme!/0,1
+= 1967 The kitty with his green ornament.
+pt: O gatinho/0 ; com seu enfeite/1,3 ; verde./2
+fa: گربه کوچولو{gorbe kuchulu}/0 ; با تزئین{bā tazyin}/1,3 ; سبزش.{sabzesh}/2
+fw: گربه کوچولو با تزئین سبزش. || gorbe kuchulu bā tazyin-e sabzesh.
+la: القط الصغير{al-qiṭṭ aṣ-ṣaghīr}/0 ; بزينته{bi-zīnatihi}/1,3 ; الخضراء.{al-khaḍrāʾ}/2
+eg: القطة الصغيرة بزينتها الخضرا. || il-ʾoṭṭa ṣ-ṣughayyara bi-zinitha l-khaḍra.
+ms: البسّين مع زينته الخضرا. || il-bsēn maʿ zīnto l-khaḍra.
+he: החתלתול{ha-khataltul}/0 ; עם הקישוט{im ha-kishut}/1,3 ; הירוק שלו.{ha-yarok shelo}/2
+tr: Yeşil/2 ; süslü/1,3 ; kedicik./0
+= 1968 Miss Socks
+pt: Senhorita/0 ; Meias/1
+fa: خانم{khānom}/0 ; جورابی{jurābi}/1
+fw: خانم جورابی || khānom jurābi
+la: الآنسة{al-ānisa}/0 ; جوارب{jawārib}/1
+eg: الآنسة شرابات || il-ʾānisa sharabāt
+ms: الآنسة كلسات || il-ʾānse kalsāt
+he: העלמה{ha-alma}/0 ; גרביים{garbayim}/1
+tr: Çorap/1 ; Hanım/0
