@@ -1,0 +1,22 @@
+= 1911 Happy New Year!
+tl: Manigong/1 ; Bagong Taon!/0
+= 1912 Merry Christmas, and progress in the new year!
+tl: Maligayang/1 ; Pasko,/0 ; at pag-asenso/3 ; sa bagong taon!/2
+= 1913 Happy holidays!
+tl: Maligayang/1 ; pista opisyal!/0
+= 1914 Wishing you peace and joy.
+tl: Hangad ko/0 ; sa iyo/1 ; ang kapayapaan/2 ; at ligaya./3
+= 1915 Christmas Eve is "Peaceful Night".
+tl: Ang Bisperas ng Pasko/3 ; ay/2 ; "gabi/1 ; ng kapayapaan"./0
+= 1916 On Christmas Eve, people give each other apples.
+tl: Sa Bisperas ng Pasko,/0 ; nagbibigayan/2 ; ang mga tao/1 ; ng mansanas./3
+= 1917 You know bánh mì.
+tl: Kilala/1 ; mo/0 ; ang bánh mì./2
+= 1918 But in Vietnam, we also have rice rolls.
+tl: Pero/0 ; sa Vietnam,/1 ; mayroon din kaming/2 ; rice rolls./3
+= 1919 Sizzling crêpes!
+tl: Sumisirit na/0 ; crêpe!/1
+= 1920 And rice paper.
+tl: At/0 ; rice paper./1
+= 1921 And shrimp cakes.
+tl: At/0 ; ukoy/2 ; na hipon./1

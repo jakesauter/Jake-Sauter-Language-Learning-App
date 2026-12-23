@@ -1,0 +1,54 @@
+@ Beyond Bánh Mì | You know bánh mì.
+g: you / know / bánh mì (Vietnamese baguette)
+y: 你/nei5/0 ; 識/sik1/1 ; 越南法包/jyut6 naam4 faat3 baau1/2
+m: 你/nǐ/0 ; 知道/zhīdào/1 ; 越南法棍/Yuènán fǎgùn/2
+t: 你/ni33/0 ; 识/sɛt55/1 ; 越南面包/yut32 nam22 mein32 bɔu33/2?
+s: Conoces/0,1 ; el bánh mì./2
+f: Tu connais/0,1 ; le bánh mì./2
+d: Du kennst/0,1 ; Bánh mì./2
+n: From Grace Vu's "art of bánh" reel. Bánh = cake, bread or anything made from flour or rice dough; mì = wheat. Vietnamese: "Bạn biết bánh mì." Hong Kong calls it 越南法包 "Vietnamese French bread".
+nt: 识 sɛt55 "know" and 面包 mein32 bɔu33 "bread" are in Stephen Li's dictionary; 越南 is not confirmed.
+
+@ Beyond Bánh Mì | But in Vietnam, we also have rice rolls.
+g: but / in Vietnam / we also have / rice rolls (bánh cuốn)
+y: 但係/daan6 hai6/0 ; 喺越南/hai2 jyut6 naam4/1 ; 我哋仲有/ngo5 dei6 zung6 jau5/2 ; 粉卷/fan2 gyun2/3
+m: 但是/dànshì/0 ; 在越南/zài Yuènán/1 ; 我们还有/wǒmen hái yǒu/2 ; 粉卷/fěnjuǎn/3
+t: 但系/an32 hai32/0 ; 在越南/dɔi32 yut32 nam22/1? ; 我人还有/ŋɔi33 ŋin22 van22 yiu33/2? ; 粉卷/fun55 gɔn55/3?
+s: Pero/0 ; en Vietnam/1 ; también tenemos/2 ; rollitos de arroz./3
+f: Mais/0 ; au Vietnam,/1 ; on a aussi/2 ; des rouleaux de riz./3
+d: Aber/0 ; in Vietnam/1 ; haben wir auch/2 ; Reisrollen./3
+n: Bánh cuốn = steamed rice-sheet rolls filled with pork and wood-ear mushroom, close cousin of Cantonese 腸粉 coeng2 fan2. Vietnamese: "Nhưng ở Việt Nam, chúng tôi còn có bánh cuốn."
+nt: 但系 an32 hai32 "but" is in Stephen Li's dictionary; Taishanese 我人 for "we" and the rest are not confirmed.
+
+@ Beyond Bánh Mì | Sizzling crêpes!
+g: sizzling / crêpes (bánh xèo)
+y: 越南/jyut6 naam4/0 ; 煎餅/zin1 beng2/1
+m: 越南/Yuènán/0 ; 煎饼/jiānbing/1
+t: 越南/yut32 nam22/0? ; 煎饼/dein33 biaŋ55/1
+s: ¡Crepes/1 ; chisporroteantes!/0
+f: Des crêpes/1 ; qui grésillent !/0
+d: Brutzelnde/0 ; Crêpes!/1
+n: Bánh xèo is named for the "xèo" sizzle when the rice batter hits the hot pan: a crispy turmeric crêpe with shrimp, pork and bean sprouts, wrapped in lettuce. Chinese menus call it 越南煎餅 "Vietnamese pancake".
+nt: 煎饼 dein33 biaŋ55 "pancake" is in Stephen Li's dictionary.
+
+@ Beyond Bánh Mì | And rice paper.
+g: and / rice paper (bánh tráng)
+y: 仲有/zung6 jau5/0 ; 米紙/mai5 zi2/1
+m: 还有/hái yǒu/0 ; 米纸/mǐzhǐ/1
+t: 还有/van22 yiu33/0? ; 米纸/mai55 tsi55/1?
+s: Y/0 ; papel de arroz./1
+f: Et/0 ; des galettes de riz./1
+d: Und/0 ; Reispapier./1
+n: Bánh tráng = thin dried rice paper, dipped in water to roll gỏi cuốn (fresh spring rolls). In Vietnam it's also grilled like a pizza (bánh tráng nướng).
+nt: 米纸 in Taishanese is not confirmed.
+
+@ Beyond Bánh Mì | And shrimp cakes.
+g: and / shrimp / cakes (bánh tôm)
+y: 仲有/zung6 jau5/0 ; 蝦/haa1/1 ; 餅/beng2/2
+m: 还有/hái yǒu/0 ; 虾/xiā/1 ; 饼/bǐng/2
+t: 还有/van22 yiu33/0? ; 虾/ha215/1 ; 饼/biaŋ55/2
+s: Y/0 ; tortitas/2 ; de camarón./1
+f: Et/0 ; des galettes/2 ; de crevettes./1
+d: Und/0 ; Garnelen/1 ; -küchlein./2
+n: Bánh tôm = crispy fried shrimp and sweet-potato fritters, a Hanoi street snack by West Lake. tôm = shrimp. The video lists 17 bánh: cuốn, xèo, khọt, đúc, canh, đa, tằm, hỏi, bèo, nậm, lọc, ít, giò, tráng, gối, cống, tôm.
+nt: 虾 ha215 "shrimp" and 饼 biaŋ55 "cake" are in Stephen Li's dictionary.

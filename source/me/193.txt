@@ -1,0 +1,99 @@
+= 1911 Happy New Year!
+pt: Feliz/1 ; Ano Novo!/0
+fa: سال نو{sal-e no}/0 ; مبارک!{mobarak}/1
+fw: سال نو مبارک! || sāl-e no mobārak!
+la: سنة جديدة{sana jadīda}/0 ; سعيدة!{saʿīda}/1
+eg: كل سنة وإنت طيب! || kull sana w-inta ṭayyib!
+ms: سنة حلوة! || sene ḥelwe!
+he: שנה טובה{shana tova}/1 ; ושמחה!{ve-smekha}/0
+tr: Mutlu/1 ; yıllar!/0
+= 1912 Merry Christmas, and progress in the new year!
+pt: Feliz/1 ; Natal/0 ; e muito progresso/3 ; no ano novo!/2
+fa: کریسمس{kerismas}/0 ; مبارک،{mobarak}/1 ; سال نو{sal-e no}/2 ; پر از پیشرفت!{por az pishraft}/3
+fw: کریسمس مبارک، سال نو پر از پیشرفت! || kerismas mobārak, sāl-e no por az pishraft!
+la: عيد ميلاد{ʿīd mīlād}/0 ; مجيد،{majīd}/1 ; وتقدّم{wa-taqaddum}/3 ; في العام الجديد!{fī al-ʿām al-jadīd}/2
+eg: ميري كريسماس، وسنة جديدة فيها نجاح! || meri krismas, w-sana gdīda fīha nagāḥ!
+ms: ميلاد مجيد، وسنة جديدة كلها تقدّم! || mīlād majīd, w-sene jdīde kella taʾaddom!
+he: חג מולד{khag molad}/0 ; שמח,{sameakh}/1 ; והתקדמות{ve-hitkadmut}/3 ; בשנה החדשה!{ba-shana ha-khadasha}/2
+tr: Mutlu/1 ; Noeller/0 ; ve yeni yılda/2 ; başarılar!/3
+= 1913 Happy holidays!
+pt: Boas/1 ; festas!/0
+fa: تعطیلات{ta'tilat}/0 ; خوش!{khosh}/1
+fw: تعطیلات خوش! || taʿtilāt khosh!
+la: أعياد{aʿyād}/0 ; سعيدة!{saʿīda}/1
+eg: كل سنة وإنتم طيبين! || kull sana w-intu ṭayyibīn!
+ms: أعياد سعيدة! || aʿyād saʿīde!
+he: חג{khag}/0 ; שמח!{sameakh}/1
+tr: İyi/1 ; bayramlar!/0
+= 1914 Wishing you peace and joy.
+pt: Desejo a você/0,1 ; paz/2 ; e alegria./3
+fa: برات{barat}/1 ; آرامش و شادی{aramesh o shadi}/2,3 ; آرزو می‌کنم.{arezu mikonam}/0
+fw: برات آرامش و شادی آرزو می‌کنم || barāt ārāmesh o shādi ārezu mikonam
+la: أتمنى لك{atamannā laka}/0,1 ; السلام{as-salām}/2 ; والفرح.{wa-al-faraḥ}/3
+eg: بتمنالك سلام وفرحة || batmannālak salām w-farḥa
+ms: بتمنّالك سلام وفرح || batmannālak salām w-faraḥ
+he: מאחל לך{meakhel lekha}/0,1 ; שלום{shalom}/2 ; ושמחה.{ve-simkha}/3
+tr: Sana/1 ; huzur/2 ; ve mutluluk/3 ; dilerim./0
+= 1915 Christmas Eve is "Peaceful Night".
+pt: A véspera de Natal/3 ; é/2 ; a "noite/1 ; de paz"./0
+fa: شب کریسمس{shab-e kerismas}/3 ; یعنی{ya'ni}/2 ; «شب{shab}/1 ; آرامش».{aramesh}/0
+fw: شب کریسمس یعنی «شب آرامش» || shab-e kerismas yaʿni «shab-e ārāmesh»
+la: ليلة الميلاد{laylat al-mīlād}/3 ; هي{hiya}/2 ; «ليلة{layla}/1 ; السلام».{as-salām}/0
+eg: ليلة الكريسماس يعني «ليلة السلام» || lēlit il-krismas yaʿni «lēlit is-salām»
+ms: ليلة الميلاد يعني «ليلة السلام» || lēlet il-mīlād yaʿni «lēlet is-salām»
+he: ערב חג המולד{erev khag ha-molad}/3 ; הוא{hu}/2 ; "ליל{leil}/1 ; שלום".{shalom}/0
+tr: Noel arifesi/3 ; "huzurlu/0 ; gece"/1 ; demek./2
+= 1916 On Christmas Eve, people give each other apples.
+pt: Na véspera de Natal,/0 ; as pessoas/1 ; se dão/2 ; maçãs./3
+fa: شب کریسمس{shab-e kerismas}/0 ; مردم{mardom}/1 ; به هم{be ham}/2 ; سیب می‌دن.{sib midan}/3
+fw: شب کریسمس مردم به هم سیب می‌دن || shab-e kerismas mardom be ham sib midan
+la: في ليلة الميلاد{fī laylat al-mīlād}/0 ; يتبادل الناس{yatabādalu an-nās}/1,2 ; التفاح.{at-tuffāḥ}/3
+eg: ليلة الكريسماس الناس بتهادي بعض بتفاح || lēlit il-krismas in-nās bithādi baʿḍ bi-tuffāḥ
+ms: ليلة الميلاد الناس بتهادي بعضها تفاح || lēlet il-mīlād in-nās bithādi baʿḍa tiffāḥ
+he: בערב חג המולד{be-erev khag ha-molad}/0 ; אנשים{anashim}/1 ; נותנים זה לזה{notnim ze la-ze}/2 ; תפוחים.{tapukhim}/3
+tr: Noel arifesinde/0 ; insanlar/1 ; birbirine/2 ; elma verir./3
+= 1917 You know bánh mì.
+pt: Você conhece/0,1 ; o bánh mì./2
+fa: بان‌می رو{ban-mi ro}/2 ; می‌شناسی.{mishnasi}/0,1
+fw: بان‌می رو می‌شناسی || bān-mi ro mishnāsi
+la: أنت تعرف{anta taʿrif}/0,1 ; بان مي.{bān mī}/2
+eg: إنت عارف البان مي || inta ʿārif il-bān mi
+ms: بتعرف البان مي || btaʿref il-bān mi
+he: אתה מכיר{ata makir}/0,1 ; באן מי.{ban mi}/2
+tr: Bánh mì'yi/2 ; biliyorsun./0,1
+= 1918 But in Vietnam, we also have rice rolls.
+pt: Mas/0 ; no Vietnã/1 ; também temos/2 ; rolinhos de arroz./3
+fa: ولی{vali}/0 ; تو ویتنام{tu vietnam}/1 ; رول برنجی{rol-e berenji}/3 ; هم داریم.{ham darim}/2
+fw: ولی تو ویتنام رول برنجی هم داریم || vali tu vietnām rol-e berenji ham dārim
+la: لكن{lākin}/0 ; في فيتنام{fī fītnām}/1 ; لدينا أيضًا{ladaynā ayḍan}/2 ; لفائف الأرز.{lafāʾif al-aruzz}/3
+eg: بس في فيتنام عندنا كمان رولات رز || bass fi vietnām ʿandina kamān rollāt ruzz
+ms: بس بفيتنام عنا كمان رولات رز || bass b-vietnām ʿanna kamān rollāt ruzz
+he: אבל{aval}/0 ; בווייטנאם{be-vietnam}/1 ; יש לנו גם{yesh lanu gam}/2 ; גלילי אורז.{glilei orez}/3
+tr: Ama/0 ; Vietnam'da/1 ; pirinç rulolarımız/3 ; da var./2
+= 1919 Sizzling crêpes!
+pt: Crepes/1 ; chiando!/0
+fa: کرپ{krep}/1 ; جلزولزی!{jelez-velezi}/0
+fw: کرپ جلزولزی! || krep-e jelez-velezi!
+la: كريب{krīb}/1 ; يطقطق!{yuṭaqṭiq}/0
+eg: كريب بيطشطش! || krēb biyṭashṭash!
+ms: كريب عم يطقطق! || krēb ʿam yṭaʾṭeʾ!
+he: קרפים{krepim}/1 ; רוחשים!{rokhashim}/0
+tr: Cızırdayan/0 ; krepler!/1
+= 1920 And rice paper.
+pt: E/0 ; papel de arroz./1
+fa: و{va}/0 ; کاغذ برنج.{kaghaz-e berenj}/1
+fw: و کاغذ برنج || va kāghaz-e berenj
+la: و{wa}/0 ; ورق الأرز.{waraq al-aruzz}/1
+eg: وورق رز || w-waraʾ ruzz
+ms: وورق رز || w-waraʾ ruzz
+he: ו{ve}/0 ; נייר אורז.{neyar orez}/1
+tr: Ve/0 ; pirinç kağıdı./1
+= 1921 And shrimp cakes.
+pt: E/0 ; bolinhos/2 ; de camarão./1
+fa: و{va}/0 ; کیک{keyk}/2 ; میگو.{meygu}/1
+fw: و کیک میگو || va keyk-e meygu
+la: و{wa}/0 ; كعك{kaʿk}/2 ; الروبيان.{ar-rūbyān}/1
+eg: وأقراص جمبري || w-aʾrāṣ gambari
+ms: وأقراص قريدس || w-aʾrāṣ ʾrēdes
+he: ו{ve}/0 ; לביבות{levivot}/2 ; שרימפס.{shrimps}/1
+tr: Ve/0 ; karides/1 ; köftesi./2

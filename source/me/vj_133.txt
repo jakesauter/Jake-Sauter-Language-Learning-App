@@ -1,0 +1,33 @@
+= 1911 Happy New Year!
+vi: Chúc mừng/1 ; năm mới!/0
+ja: 新年{shinnen}/0 ; おめでとう！{omedetō}/1
+= 1912 Merry Christmas, and progress in the new year!
+vi: Giáng sinh/0 ; vui vẻ,/1 ; năm mới/2 ; tiến bộ!/3
+ja: メリー{merī}/1 ; クリスマス、{kurisumasu}/0 ; 新年も{shinnen mo}/2 ; 成長の年に！{seichō no toshi ni}/3
+= 1913 Happy holidays!
+vi: Ngày lễ/0 ; vui vẻ!/1
+ja: 楽しい{tanoshii}/1 ; 休暇を！{kyūka o}/0
+= 1914 Wishing you peace and joy.
+vi: Chúc/0 ; bạn/1 ; bình an/2 ; và hạnh phúc./3
+ja: あなたに{anata ni}/1 ; 平安と{heian to}/2 ; 喜びを{yorokobi o}/3 ; 願っています。{negatte imasu}/0
+= 1915 Christmas Eve is "Peaceful Night".
+vi: Đêm Giáng sinh/3 ; là/2 ; "đêm/1 ; bình an"./0
+ja: クリスマスイブは{kurisumasu ibu wa}/3 ; 「平和な{heiwa na}/0 ; 夜」{yoru}/1 ; です。{desu}/2
+= 1916 On Christmas Eve, people give each other apples.
+vi: Đêm Giáng sinh,/0 ; mọi người/1 ; tặng nhau/2 ; táo./3
+ja: クリスマスイブに{kurisumasu ibu ni}/0 ; みんなで{minna de}/1 ; りんごを{ringo o}/3 ; 贈り合う。{okuriau}/2
+= 1917 You know bánh mì.
+vi: Bạn/0 ; biết/1 ; bánh mì./2
+ja: バインミーは{bainmī wa}/2 ; 知ってるよね。{shitteru yo ne}/0,1
+= 1918 But in Vietnam, we also have rice rolls.
+vi: Nhưng/0 ; ở Việt Nam,/1 ; chúng tôi còn có/2 ; bánh cuốn./3
+ja: でも{demo}/0 ; ベトナムには{betonamu ni wa}/1 ; ライスロールも{raisu rōru mo}/3 ; あるよ。{aru yo}/2
+= 1919 Sizzling crêpes!
+vi: Bánh xèo!/0,1
+ja: ジュージュー{jūjū}/0 ; クレープ！{kurēpu}/1
+= 1920 And rice paper.
+vi: Và/0 ; bánh tráng./1
+ja: それに{sore ni}/0 ; ライスペーパー。{raisu pēpā}/1
+= 1921 And shrimp cakes.
+vi: Và/0 ; bánh tôm./1,2
+ja: それに{sore ni}/0 ; えび{ebi}/1 ; せんべい。{senbei}/2

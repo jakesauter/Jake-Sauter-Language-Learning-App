@@ -1,0 +1,22 @@
+= 1911 Happy New Year!
+it: Buon/1 ; anno nuovo!/0
+= 1912 Merry Christmas, and progress in the new year!
+it: Buon/1 ; Natale/0 ; e tanti progressi/3 ; nel nuovo anno!/2
+= 1913 Happy holidays!
+it: Buone/1 ; feste!/0
+= 1914 Wishing you peace and joy.
+it: Ti auguro/0,1 ; pace/2 ; e gioia./3
+= 1915 Christmas Eve is "Peaceful Night".
+it: La vigilia di Natale/3 ; è/2 ; la "notte/1 ; della pace"./0
+= 1916 On Christmas Eve, people give each other apples.
+it: La vigilia di Natale/0 ; la gente/1 ; si regala/2 ; delle mele./3
+= 1917 You know bánh mì.
+it: Conosci/0,1 ; il bánh mì./2
+= 1918 But in Vietnam, we also have rice rolls.
+it: Ma/0 ; in Vietnam/1 ; abbiamo anche/2 ; gli involtini di riso./3
+= 1919 Sizzling crêpes!
+it: Crêpe/1 ; sfrigolanti!/0
+= 1920 And rice paper.
+it: E/0 ; carta di riso./1
+= 1921 And shrimp cakes.
+it: E/0 ; frittelle/2 ; di gamberi./1

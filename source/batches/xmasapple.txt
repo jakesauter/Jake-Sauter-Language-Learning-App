@@ -1,0 +1,65 @@
+@ Christmas Eve Apples | Happy New Year!
+g: new year / happy
+y: 新年/san1 nin4/0 ; 快樂/faai3 lok6/1
+m: 新年/xīnnián/0 ; 快乐/kuàilè/1
+t: 新年/ɬin33 nein225/0 ; 快乐/fai33 lɔk32/1
+s: ¡Feliz/1 ; Año Nuevo!/0
+f: Bonne/1 ; année !/0
+d: Frohes/1 ; neues Jahr!/0
+n: From a CantotoMando post on Christmas greetings. Good for holiday cards, year-end messages and the family chat. For Lunar New Year people say 新年快樂 too, or 恭喜發財 gung1 hei2 faat3 coi4.
+nt: 新年 ɬin33 nein225 and 快乐 fai33 lɔk32 are in Stephen Li's dictionary (快乐 marked formal).
+
+@ Christmas Eve Apples | Merry Christmas, and progress in the new year!
+g: Christmas / happy / new year / progress
+y: 聖誕/sing3 daan3/0 ; 快樂，/faai3 lok6/1 ; 新年/san1 nin4/2 ; 進步/zeon3 bou6/3
+m: 圣诞/shèngdàn/0 ; 快乐，/kuàilè/1 ; 新年/xīnnián/2 ; 进步/jìnbù/3
+t: 圣诞/sein33 an33/0 ; 快乐，/fai33 lɔk32/1 ; 新年/ɬin33 nein225/2 ; 进步/din33 bu32/3
+s: ¡Feliz/1 ; Navidad/0 ; y que progreses/3 ; en el nuevo año!/2
+f: Joyeux/1 ; Noël/0 ; et bons progrès/3 ; pour la nouvelle année !/2
+d: Frohe/1 ; Weihnachten/0 ; und viel Fortschritt/3 ; im neuen Jahr!/2
+n: 新年進步 "progress in the new year" is a classic Chinese wish: growth at work or school, moving forward. Very common in cards and messages.
+nt: 进步 din33 bu32 "progress" is in Stephen Li's dictionary; 圣诞 is from 圣诞节 sein33 an33 dɛt55 "Christmas Day".
+
+@ Christmas Eve Apples | Happy holidays!
+g: holiday / happy
+y: 節日/zit3 jat6/0 ; 快樂/faai3 lok6/1
+m: 节日/jiérì/0 ; 快乐/kuàilè/1
+t: 节日/dɛt33 ŋit32/0? ; 快乐/fai33 lɔk32/1
+s: ¡Felices/1 ; fiestas!/0
+f: Joyeuses/1 ; fêtes !/0
+d: Schöne/1 ; Feiertage!/0
+n: 節日 zit3 jat6 "festival day" = holiday. A safe, broad greeting for friends, coworkers and family.
+nt: 节日 in Taishanese is not confirmed.
+
+@ Christmas Eve Apples | Wishing you peace and joy.
+g: wish / you / peace / joy
+y: 祝/zuk1/0 ; 你/nei5/1 ; 平安/ping4 on1/2 ; 喜樂/hei2 lok6/3
+m: 祝/zhù/0 ; 你/nǐ/1 ; 平安/píng'ān/2 ; 喜乐/xǐlè/3
+t: 祝/dzək55/0 ; 你/ni33/1 ; 平安/pein22 ɔn33/2? ; 欢喜/fɔn33 hi55/3
+s: Te deseo/0,1 ; paz/2 ; y alegría./3
+f: Je te souhaite/0,1 ; paix/2 ; et joie./3
+d: Ich wünsche dir/0,1 ; Frieden/2 ; und Freude./3
+n: Put 祝你 zuk1 nei5 "wish you" in front of any greeting to make it personal and warm: 祝你聖誕快樂 "wishing you a merry Christmas".
+nt: 祝 dzək55, 你 ni33 and 欢喜 fɔn33 hi55 "glad" are in Stephen Li's dictionary; 平安 is not confirmed.
+
+@ Christmas Eve Apples | Christmas Eve is "Peaceful Night".
+g: peaceful / night / is / Christmas Eve
+y: 平安/ping4 on1/0 ; 夜/je6/1 ; 即係/zik1 hai6/2 ; 聖誕前夕/sing3 daan3 cin4 zik6/3
+m: 平安/píng'ān/0 ; 夜/yè/1 ; 就是/jiù shì/2 ; 圣诞前夕/shèngdàn qiánxī/3
+t: 平安/pein22 ɔn33/0? ; 夜/yia32/1? ; 就系/tiu32 hai32/2? ; 圣诞前夕/sein33 an33 tein22 dzik32/3?
+s: La Nochebuena/3 ; se dice/2 ; «noche/1 ; de paz».../0
+f: La veille de Noël,/3 ; c'est/2 ; « la nuit/1 ; de paix »./0
+d: Heiligabend/3 ; heißt/2 ; „Nacht/1 ; des Friedens“./0
+n: 平安夜 ping4 on1 je6 / píng'ān yè is the Chinese name for Christmas Eve, from the carol "Silent Night". 平安 = peace and safety.
+nt: 平安夜 in Taishanese is not confirmed.
+
+@ Christmas Eve Apples | On Christmas Eve, people give each other apples.
+g: Christmas Eve / everyone / each other / give apples
+y: 平安夜/ping4 on1 je6/0 ; 大家/daai6 gaa1/1 ; 互相/wu6 soeng1/2 ; 送蘋果/sung3 ping4 gwo2/3
+m: 平安夜/píng'ān yè/0 ; 大家/dàjiā/1 ; 互相/hùxiāng/2 ; 送苹果/sòng píngguǒ/3
+t: 平安夜/pein22 ɔn33 yia32/0? ; 大家/ai32 ga33/1? ; 互相/fu32 ɬiaŋ33/2? ; 送苹果/ɬəŋ33 pein22 gɔ55/3
+s: En Nochebuena,/0 ; la gente/1 ; se regala/2 ; manzanas./3
+f: La veille de Noël,/0 ; les gens/1 ; s'offrent/2 ; des pommes./3
+d: An Heiligabend/0 ; schenken sich/1,2 ; die Leute Äpfel./3
+n: The pun: 蘋果 ping4 gwo2 / píngguǒ "apple" starts with the same 平 ping "peace" as 平安夜. So an apple on Christmas Eve wishes someone a peaceful, safe year.
+nt: 送 ɬəŋ33 "to give (a gift)" and 苹果 pein22 gɔ55 "apple" are in Stephen Li's dictionary. Same pun: pein22 ≈ 平.
