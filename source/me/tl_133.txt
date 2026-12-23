@@ -1,0 +1,16 @@
+= 1922 Hello, hello! Are you Chinese?
+tl: Hello, hello!/0 ; Intsik/3 ; ka ba?/1,2
+= 1923 You can speak Chinese?
+tl: Marunong/1 ; ka/0 ; mag-Chinese?/2
+= 1924 Just a little.
+tl: Kaunti lang./0
+= 1925 But I'm Canadian too.
+tl: Pero/0 ; Canadian/2 ; din ako./1
+= 1926 There are a lot of Chinese people in Canada.
+tl: Sa Canada,/0 ; maraming/1,2 ; Chinese./3
+= 1927 Since I was little, I've had lots of Chinese friends.
+tl: Mula pagkabata,/0 ; marami/2 ; akong/1 ; kaibigang Chinese./3
+= 1928 You speak Arabic better than me!
+tl: Mas magaling/2 ; kang mag-Arabic/0,1 ; kaysa sa akin!/3
+= 1929 I want to sing!
+tl: Gusto kong/0,1 ; kumanta!/2

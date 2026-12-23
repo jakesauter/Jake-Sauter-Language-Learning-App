@@ -1,0 +1,24 @@
+= 1922 Hello, hello! Are you Chinese?
+vi: Chào, chào!/0 ; Anh/1 ; là/2 ; người Trung Quốc à?/3
+ja: こんにちは、こんにちは！{konnichiwa, konnichiwa}/0 ; 中国の方{chūgoku no kata}/3 ; ですか？{desu ka}/1,2
+= 1923 You can speak Chinese?
+vi: Anh/0 ; nói được/1 ; tiếng Trung à?/2
+ja: 中国語{chūgokugo}/2 ; 話せるの？{hanaseru no}/0,1
+= 1924 Just a little.
+vi: Chỉ một chút thôi./0
+ja: ちょっとだけ。{chotto dake}/0
+= 1925 But I'm Canadian too.
+vi: Nhưng/0 ; tôi cũng là/1 ; người Canada./2
+ja: でも{demo}/0 ; カナダ人{kanadajin}/2 ; でもあるんだ。{demo aru n da}/1
+= 1926 There are a lot of Chinese people in Canada.
+vi: Ở Canada/0 ; có/1 ; rất nhiều/2 ; người Trung Quốc./3
+ja: カナダには{kanada ni wa}/0 ; 中国人が{chūgokujin ga}/3 ; たくさん{takusan}/2 ; いる。{iru}/1
+= 1927 Since I was little, I've had lots of Chinese friends.
+vi: Từ nhỏ/0 ; tôi đã có/1 ; nhiều/2 ; bạn người Trung Quốc./3
+ja: 小さい頃から{chiisai koro kara}/0 ; 中国人の友達が{chūgokujin no tomodachi ga}/3 ; たくさん{takusan}/2 ; いる。{iru}/1
+= 1928 You speak Arabic better than me!
+vi: Anh/0 ; nói tiếng Ả Rập/1 ; giỏi hơn/2 ; tôi!/3
+ja: 私より{watashi yori}/3 ; アラビア語が{arabiago ga}/1 ; 上手だね！{jōzu da ne}/0,2
+= 1929 I want to sing!
+vi: Tôi/0 ; muốn/1 ; hát!/2
+ja: 歌い{utai}/2 ; たい！{tai}/0,1

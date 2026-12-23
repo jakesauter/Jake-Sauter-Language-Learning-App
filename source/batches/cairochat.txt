@@ -1,0 +1,87 @@
+@ Chinese Meets Arabic | Hello, hello! Are you Chinese?
+g: hello, hello / you / are / Chinese?
+y: 你好，你好！/nei5 hou2, nei5 hou2/0 ; 你/nei5/1 ; 係唔係/hai6 m4 hai6/2 ; 中國人？/zung1 gwok3 jan4/3
+m: 你好，你好！/nǐ hǎo, nǐ hǎo/0 ; 你/nǐ/1 ; 是/shì/2 ; 中国人吗？/Zhōngguó rén ma/3
+t: 你好，你好！/ni33 hɔu55, ni33 hɔu55/0? ; 你/ni33/1 ; 系唔系/hai32 m22 hai32/2? ; 唐人？/hɔŋ22 ŋin22/3
+s: ¡Hola, hola!/0 ; ¿Eres/1,2 ; chino?/3
+f: Salut, salut !/0 ; Tu es/1,2 ; chinois ?/3
+d: Hallo, hallo!/0 ; Bist du/1,2 ; Chinese?/3
+n: From Karim's reel in Cairo: "POV: Egyptian speaks Chinese and Chinese speaks Arabic." He greets the man in Mandarin. Cantonese asks with 係唔係 "is or isn't".
+nt: Taishanese says 唐人 hɔŋ22 ŋin22 "Tang people" for Chinese people (Stephen Li's dictionary).
+
+@ Chinese Meets Arabic | You can speak Chinese?
+g: you / can speak / Chinese?
+y: 你/nei5/0 ; 識講/sik1 gong2/1 ; 中文？/zung1 man4/2
+m: 你/nǐ/0 ; 会说/huì shuō/1 ; 中文？/Zhōngwén/2
+t: 你/ni33/0 ; 识讲/sɛt55 gɔŋ55/1 ; 唐话？/hɔŋ22 va325/2
+s: ¿Tú/0 ; hablas/1 ; chino?/2
+f: Tu/0 ; parles/1 ; chinois ?/2
+d: Du/0 ; sprichst/1 ; Chinesisch?/2
+n: 識講 sik1 gong2 "know how to speak". Mandarin uses 会 huì "can (learned skill)".
+nt: 识 sɛt55, 讲 gɔŋ55 and 唐话 hɔŋ22 va325 "Chinese speech" are in Stephen Li's dictionary.
+
+@ Chinese Meets Arabic | Just a little.
+g: a little
+y: 識少少/sik1 siu2 siu2/0
+m: 一点点/yìdiǎndiǎn/0
+t: 一尼/yit55 nai55/0
+s: Solo un poco./0
+f: Juste un peu./0
+d: Nur ein bisschen./0
+n: The modest answer everyone gives. Cantonese 少少 siu2 siu2 "little little"; Mandarin 一点点 "one dot dot". Egyptian Arabic: shwayya.
+nt: 一尼 yit55 nai55 "a little bit" is in Stephen Li's dictionary.
+
+@ Chinese Meets Arabic | But I'm Canadian too.
+g: but / I'm also / Canadian
+y: 不過/bat1 gwo3/0 ; 我都係/ngo5 dou1 hai6/1 ; 加拿大人/gaa1 naa4 daai6 jan4/2
+m: 不过/búguò/0 ; 我也是/wǒ yě shì/1 ; 加拿大人/Jiānádà rén/2
+t: 但系/an32 hai32/0 ; 我都系/ŋɔi33 du55 hai32/1 ; 加拿大人/ga33 na22 ai325 ŋin22/2
+s: Pero/0 ; también soy/1 ; canadiense./2
+f: Mais/0 ; je suis aussi/1 ; canadien./2
+d: Aber/0 ; ich bin auch/1 ; Kanadier./2
+n: The Egyptian man asks back: "Canadian citizen?" 加拿大公民 gaa1 naa4 daai6 gung1 man4.
+nt: 加拿大 ga33 na22 ai325 "Canada" is in Stephen Li's dictionary. Old Taishanese also called Canada and Britain 红毛 "red hair".
+
+@ Chinese Meets Arabic | There are a lot of Chinese people in Canada.
+g: in Canada / there are / a lot of / Chinese people
+y: 喺加拿大/hai2 gaa1 naa4 daai6/0 ; 有/jau5/1 ; 好多/hou2 do1/2 ; 中國人/zung1 gwok3 jan4/3
+m: 在加拿大/zài Jiānádà/0 ; 有/yǒu/1 ; 很多/hěn duō/2 ; 中国人/Zhōngguó rén/3
+t: 在加拿大/dɔi32 ga33 na22 ai325/0? ; 有/yiu33/1 ; 好多/hɔu55 ɔ335/2 ; 唐人/hɔŋ22 ŋin22/3
+s: En Canadá/0 ; hay/1 ; muchos/2 ; chinos./3
+f: Au Canada,/0 ; il y a/1 ; beaucoup de/2 ; Chinois./3
+d: In Kanada/0 ; gibt es/1 ; viele/2 ; Chinesen./3
+n: Many of the first Chinese in Canada came from Taishan, so Taishanese was the Chinatown language there for a century.
+nt: 好多 hɔu55 ɔ335 "a lot" and 唐人 are in Stephen Li's dictionary.
+
+@ Chinese Meets Arabic | Since I was little, I've had lots of Chinese friends.
+g: since I was little / I've had / lots of / Chinese friends
+y: 由細到大/jau4 sai3 dou3 daai6/0 ; 我都有/ngo5 dou1 jau5/1 ; 好多/hou2 do1/2 ; 中國朋友/zung1 gwok3 pang4 jau5/3
+m: 从小/cóngxiǎo/0 ; 我就有/wǒ jiù yǒu/1 ; 很多/hěn duō/2 ; 中国朋友/Zhōngguó péngyou/3
+t: 由细到大/yiu22 ɬai33 ɔu33 ai32/0 ; 我都有/ŋɔi33 du55 yiu33/1 ; 好多/hɔu55 ɔ335/2 ; 唐人朋友/hɔŋ22 ŋin22 paŋ22 yiu21/3
+s: Desde pequeño/0 ; he tenido/1 ; muchos/2 ; amigos chinos./3
+f: Depuis tout petit,/0 ; j'ai/1 ; beaucoup d'/2 ; amis chinois./3
+d: Seit ich klein bin,/0 ; habe ich/1 ; viele/2 ; chinesische Freunde./3
+n: That's how the Egyptian man learned Chinese. 由細到大 "from small to big" = since childhood; Mandarin 从小 "from small". He also says his sister lives there: 我家姐喺嗰度 / 我姐姐在那儿.
+nt: 由细到大 yiu22 ɬai33 ɔu33 ai32 and 朋友 paŋ22 yiu21 are in Stephen Li's dictionary.
+
+@ Chinese Meets Arabic | You speak Arabic better than me!
+g: you / speak Arabic / better than / me
+y: 你/nei5/0 ; 講阿拉伯文/gong2 aa3 laai1 baak3 man2/1 ; 好過/hou2 gwo3/2 ; 我！/ngo5/3
+m: 你/nǐ/0 ; 阿拉伯语说得/Ālābóyǔ shuō de/1 ; 比/bǐ/2 ; 我好！/wǒ hǎo/3
+t: 你/ni33/0 ; 讲阿拉伯话/gɔŋ55 a33 lai33 bak33 va325/1? ; 好过/hɔu55 gɔ33/2? ; 我！/ŋɔi33/3
+s: ¡Hablas árabe/0,1 ; mejor que/2 ; yo!/3
+f: Tu parles arabe/0,1 ; mieux que/2 ; moi !/3
+d: Du sprichst/0 ; besser Arabisch/1,2 ; als ich!/3
+n: The Chinese man answers in Arabic and the Egyptian is amazed. Cantonese compares with 好過 "good-pass": X好過我 "better than me". Mandarin uses 比: 比我好.
+nt: Taishanese comparison with 过 is not confirmed.
+
+@ Chinese Meets Arabic | I want to sing!
+g: I / want to / sing
+y: 我/ngo5/0 ; 想/soeng2/1 ; 唱歌！/coeng3 go1/2
+m: 我/wǒ/0 ; 想/xiǎng/1 ; 唱歌！/chànggē/2
+t: 我/ŋɔi33/0 ; 想/ɬiaŋ55/1? ; 唱歌！/tsiaŋ33 gɔ215/2
+s: ¡Quiero/0,1 ; cantar!/2
+f: Je veux/0,1 ; chanter !/2
+d: Ich will/0,1 ; singen!/2
+n: The company has a whole Chinese town for its workers in Egypt, even Chinese karaoke (卡拉OK kaa1 laai1 ou1 kei1), and the Egyptian wants to come sing.
+nt: 唱歌 tsiaŋ33 gɔ215 "sing songs" is in Stephen Li's dictionary.

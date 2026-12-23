@@ -1,0 +1,72 @@
+= 1922 Hello, hello! Are you Chinese?
+pt: Olá, olá!/0 ; Você/1 ; é/2 ; chinês?/3
+fa: سلام، سلام!{salam, salam}/0 ; شما{shoma}/1 ; چینی{chini}/3 ; هستید؟{hastid}/2
+fw: سلام، سلام! شما چینی هستید؟ || salām, salām! shomā chini hastid?
+la: مرحبًا، مرحبًا!{marḥaban, marḥaban}/0 ; هل أنت{hal anta}/1,2 ; صيني؟{ṣīnī}/3
+eg: أهلًا أهلًا! إنت صيني؟ || ahlan ahlan! inta ṣīni?
+ms: مرحبا مرحبا! إنت صيني؟ || marḥaba marḥaba! inte ṣīni?
+he: שלום, שלום!{shalom, shalom}/0 ; אתה{ata}/1,2 ; סיני?{sini}/3
+tr: Merhaba, merhaba!/0 ; Çinli/3 ; misin?/1,2
+= 1923 You can speak Chinese?
+pt: Você/0 ; fala/1 ; chinês?/2
+fa: شما{shoma}/0 ; چینی{chini}/2 ; بلدید؟{baladid}/1
+fw: شما چینی بلدید؟ || shomā chini baladid?
+la: أنت{anta}/0 ; تتكلم{tatakallam}/1 ; الصينية؟{aṣ-ṣīniyya}/2
+eg: إنت بتتكلم صيني؟ || inta bititkallim ṣīni?
+ms: إنت بتحكي صيني؟ || inte btiḥki ṣīni?
+he: אתה{ata}/0 ; מדבר{medaber}/1 ; סינית?{sinit}/2
+tr: Sen/0 ; Çince/2 ; konuşabiliyor musun?/1
+= 1924 Just a little.
+pt: Só um pouquinho./0
+fa: یه کم.{ye kam}/0
+fw: یه کم || ye kam
+la: قليلًا فقط.{qalīlan faqaṭ}/0
+eg: شوية بس || shwayya bass
+ms: شوي بس || shwayy bass
+he: רק קצת.{rak ktsat}/0
+tr: Sadece biraz./0
+= 1925 But I'm Canadian too.
+pt: Mas/0 ; também sou/1 ; canadense./2
+fa: ولی{vali}/0 ; کانادایی{kanadayi}/2 ; هم هستم.{ham hastam}/1
+fw: ولی کانادایی هم هستم || vali kānādāyi ham hastam
+la: لكنني{lākinnanī}/0 ; أيضًا{ayḍan}/1 ; كندي.{kanadī}/2
+eg: بس أنا كمان كندي || bass ana kamān kanadi
+ms: بس أنا كمان كندي || bass ana kamān kanadi
+he: אבל{aval}/0 ; אני גם{ani gam}/1 ; קנדי.{kanadi}/2
+tr: Ama/0 ; ben de/1 ; Kanadalıyım./2
+= 1926 There are a lot of Chinese people in Canada.
+pt: No Canadá/0 ; tem/1 ; muitos/2 ; chineses./3
+fa: تو کانادا{tu kanada}/0 ; خیلی{kheyli}/2 ; چینی{chini}/3 ; هست.{hast}/1
+fw: تو کانادا خیلی چینی هست || tu kānādā kheyli chini hast
+la: في كندا{fī kanadā}/0 ; يوجد{yūjad}/1 ; الكثير من{al-kathīr min}/2 ; الصينيين.{aṣ-ṣīniyyīn}/3
+eg: في كندا فيه صينيين كتير || fi kanada fīh ṣiniyyīn ktīr
+ms: بكندا في صينيين كتير || b-kanada fī ṣiniyyīn ktīr
+he: בקנדה{be-kanada}/0 ; יש{yesh}/1 ; הרבה{harbe}/2 ; סינים.{sinim}/3
+tr: Kanada'da/0 ; çok/2 ; Çinli/3 ; var./1
+= 1927 Since I was little, I've had lots of Chinese friends.
+pt: Desde pequeno/0 ; eu tenho/1 ; muitos/2 ; amigos chineses./3
+fa: از بچگی{az bachegi}/0 ; خیلی{kheyli}/2 ; دوست چینی{dust-e chini}/3 ; داشتم.{dashtam}/1
+fw: از بچگی خیلی دوست چینی داشتم || az bachegi kheyli dust-e chini dāshtam
+la: منذ صغري{mundhu ṣigharī}/0 ; لديّ{ladayya}/1 ; الكثير من{al-kathīr min}/2 ; الأصدقاء الصينيين.{al-aṣdiqāʾ aṣ-ṣīniyyīn}/3
+eg: من وأنا صغير عندي صحاب صينيين كتير || min w-ana ṣughayyar ʿandi ṣḥāb ṣiniyyīn ktīr
+ms: من وأنا زغير عندي أصحاب صينيين كتير || min w-ana zġīr ʿindi aṣḥāb ṣiniyyīn ktīr
+he: מאז שהייתי קטן{meaz she-hayiti katan}/0 ; יש לי{yesh li}/1 ; הרבה{harbe}/2 ; חברים סינים.{khaverim sinim}/3
+tr: Küçüklüğümden beri/0 ; çok/2 ; Çinli arkadaşım/3 ; var./1
+= 1928 You speak Arabic better than me!
+pt: Você fala árabe/0,1 ; melhor que/2 ; eu!/3
+fa: تو{to}/0 ; از من{az man}/3 ; بهتر{behtar}/2 ; عربی حرف می‌زنی!{arabi harf mizani}/1
+fw: تو از من بهتر عربی حرف می‌زنی! || to az man behtar ʿarabi harf mizani!
+la: أنت{anta}/0 ; تتكلم العربية{tatakallam al-ʿarabiyya}/1 ; أفضل{afḍal}/2 ; مني!{minnī}/3
+eg: إنت بتتكلم عربي أحسن مني! || inta bititkallim ʿarabi aḥsan minni!
+ms: إنت بتحكي عربي أحسن مني! || inte btiḥki ʿarabi aḥsan minni!
+he: אתה{ata}/0 ; מדבר ערבית{medaber aravit}/1 ; יותר טוב{yoter tov}/2 ; ממני!{mimeni}/3
+tr: Arapçayı/1 ; benden/3 ; iyi/2 ; konuşuyorsun!/0
+= 1929 I want to sing!
+pt: Eu quero/0,1 ; cantar!/2
+fa: می‌خوام{mikham}/0,1 ; آواز بخونم!{avaz bekhunam}/2
+fw: می‌خوام آواز بخونم! || mikhām āvāz bekhunam!
+la: أريد{urīdu}/0,1 ; أن أغني!{an ughannī}/2
+eg: عايز أغني! || ʿāyiz aghanni!
+ms: بدي غني! || biddi ghanni!
+he: אני רוצה{ani rotse}/0,1 ; לשיר!{lashir}/2
+tr: Şarkı söylemek/2 ; istiyorum!/0,1

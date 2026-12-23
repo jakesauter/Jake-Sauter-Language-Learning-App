@@ -1,0 +1,16 @@
+= 1922 Hello, hello! Are you Chinese?
+it: Ciao, ciao!/0 ; Sei/1,2 ; cinese?/3
+= 1923 You can speak Chinese?
+it: Tu/0 ; parli/1 ; cinese?/2
+= 1924 Just a little.
+it: Solo un po'./0
+= 1925 But I'm Canadian too.
+it: Ma/0 ; sono anche/1 ; canadese./2
+= 1926 There are a lot of Chinese people in Canada.
+it: In Canada/0 ; ci sono/1 ; tanti/2 ; cinesi./3
+= 1927 Since I was little, I've had lots of Chinese friends.
+it: Fin da piccolo/0 ; ho/1 ; tanti/2 ; amici cinesi./3
+= 1928 You speak Arabic better than me!
+it: Parli l'arabo/0,1 ; meglio di/2 ; me!/3
+= 1929 I want to sing!
+it: Voglio/0,1 ; cantare!/2
