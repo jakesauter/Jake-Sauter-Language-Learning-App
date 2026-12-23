@@ -1,0 +1,20 @@
+= 1953 How do you know Spanish?
+it: Come/1 ; sai/0,2 ; lo spagnolo?/3
+= 1954 I learned it on the computer.
+it: L'ho imparato/0,1 ; al computer./2
+= 1955 Did you learn it by yourself?
+it: L'hai imparato/0,2 ; da sola?/1
+= 1956 He's my boyfriend.
+it: È/0,1 ; il mio/2 ; ragazzo./3
+= 1957 You surprised me.
+it: Mi/2 ; hai sorpresa./0,1
+= 1958 You're the first person who speaks Spanish since we arrived in China.
+it: Sei/0,1 ; la prima/2 ; persona che parla spagnolo/3 ; da quando/5 ; siamo arrivati in Cina./4
+= 1959 I was born in Argentina, but now I live in Spain.
+it: Sono nata/0,1 ; in Argentina,/2 ; ma/3 ; ora/4 ; vivo in/5 ; Spagna./6
+= 1960 How did you two meet?
+it: Come/1 ; vi siete conosciuti?/0,2
+= 1961 We're going to see the city.
+it: Andiamo a/0,1 ; scoprire/2 ; la città./3
+= 1962 High five!
+it: Batti/0 ; il cinque!/0

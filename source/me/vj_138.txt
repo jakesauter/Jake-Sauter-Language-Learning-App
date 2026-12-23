@@ -1,0 +1,30 @@
+= 1953 How do you know Spanish?
+vi: Sao/1 ; bạn/0 ; biết nói/2 ; tiếng Tây Ban Nha?/3
+ja: どうして{dōshite}/1 ; スペイン語が{supeingo ga}/3 ; 話せるの？{hanaseru no}/0,2
+= 1954 I learned it on the computer.
+vi: Tôi/0 ; học/1 ; trên máy tính./2
+ja: パソコンで{pasokon de}/2 ; 勉強したの。{benkyō shita no}/0,1
+= 1955 Did you learn it by yourself?
+vi: Bạn/0 ; tự/1 ; học à?/2
+ja: 自分で{jibun de}/1 ; 覚えたの？{oboeta no}/0,2
+= 1956 He's my boyfriend.
+vi: Anh ấy/0 ; là/1 ; bạn trai/3 ; tôi./2
+ja: 彼は{kare wa}/0 ; 私の{watashi no}/2 ; 彼氏です。{kareshi desu}/1,3
+= 1957 You surprised me.
+vi: Bạn/0 ; làm tôi/2 ; bất ngờ đấy./1
+ja: びっくり{bikkuri}/1 ; したよ。{shita yo}/0,2
+= 1958 You're the first person who speaks Spanish since we arrived in China.
+vi: Từ khi/5 ; chúng tôi đến Trung Quốc,/4 ; bạn là/0,1 ; người đầu tiên/2 ; nói tiếng Tây Ban Nha./3
+ja: 中国に来てから、{chūgoku ni kite kara}/4,5 ; スペイン語を話す{supeingo o hanasu}/3 ; 最初の人は{saisho no hito wa}/2 ; あなたです。{anata desu}/0,1
+= 1959 I was born in Argentina, but now I live in Spain.
+vi: Tôi/0 ; sinh ra/1 ; ở Argentina,/2 ; nhưng/3 ; bây giờ/4 ; sống ở/5 ; Tây Ban Nha./6
+ja: アルゼンチンで{aruzenchin de}/2 ; 生まれたけど、{umareta kedo}/0,1,3 ; 今は{ima wa}/4 ; スペインに{supein ni}/6 ; 住んでいます。{sunde imasu}/5
+= 1960 How did you two meet?
+vi: Hai bạn/0 ; quen nhau/2 ; thế nào?/1
+ja: 二人は{futari wa}/0 ; どうやって{dō yatte}/1 ; 出会ったの？{deatta no}/2
+= 1961 We're going to see the city.
+vi: Chúng tôi/0 ; sẽ đi/1 ; khám phá/2 ; thành phố./3
+ja: 街を{machi o}/3 ; 見に{mi ni}/2 ; 行きます。{ikimasu}/0,1
+= 1962 High five!
+vi: Đập tay/0 ; nào!/0
+ja: ハイタッチ！{haitatchi}/0

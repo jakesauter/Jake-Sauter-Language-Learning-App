@@ -228,5 +228,47 @@
    29.3,
    32.7
   ]
+ },
+ "DhSTB8oykuR": {
+  "How do you know Spanish?": [
+   6.8,
+   8.7
+  ],
+  "I learned it on the computer.": [
+   8.6,
+   10.5
+  ],
+  "Did you learn it by yourself?": [
+   13.5,
+   16.0
+  ],
+  "He's my boyfriend.": [
+   37.0,
+   41.5
+  ],
+  "You surprised me.": [
+   52.4,
+   53.6
+  ],
+  "You're the first person who speaks Spanish since we arrived in China.": [
+   53.6,
+   58.5
+  ],
+  "I was born in Argentina, but now I live in Spain.": [
+   94.6,
+   100.8
+  ],
+  "How did you two meet?": [
+   101.3,
+   102.3
+  ],
+  "We're going to see the city.": [
+   116.5,
+   118.8
+  ],
+  "High five!": [
+   118.8,
+   119.7
+  ]
  }
 }

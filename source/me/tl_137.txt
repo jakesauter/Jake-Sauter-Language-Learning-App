@@ -1,0 +1,20 @@
+= 1953 How do you know Spanish?
+tl: Paano/1 ; ka natuto/0,2 ; ng Espanyol?/3
+= 1954 I learned it on the computer.
+tl: Natutunan ko/0,1 ; sa computer./2
+= 1955 Did you learn it by yourself?
+tl: Natutunan mo ba/0,2 ; nang mag-isa?/1
+= 1956 He's my boyfriend.
+tl: Boyfriend/3 ; ko/2 ; siya./0,1
+= 1957 You surprised me.
+tl: Nagulat/1 ; ako/2 ; sa iyo./0
+= 1958 You're the first person who speaks Spanish since we arrived in China.
+tl: Ikaw/0,1 ; ang unang/2 ; taong nagsasalita ng Espanyol/3 ; mula nang/5 ; dumating kami sa China./4
+= 1959 I was born in Argentina, but now I live in Spain.
+tl: Ipinanganak ako/0,1 ; sa Argentina,/2 ; pero/3 ; ngayon/4 ; nakatira ako/5 ; sa Spain./6
+= 1960 How did you two meet?
+tl: Paano/1 ; kayo nagkakilala?/0,2
+= 1961 We're going to see the city.
+tl: Lilibutin/1,2 ; namin/0 ; ang lungsod./3
+= 1962 High five!
+tl: Apir!/0

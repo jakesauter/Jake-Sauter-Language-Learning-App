@@ -1,0 +1,109 @@
+@ Spanish Tourists in China | How do you know Spanish?
+g: you / how come / can speak / Spanish
+y: 你/nei5/0 ; 點解/dim2 gaai2/1 ; 識講/sik1 gong2/2 ; 西班牙文？/sai1 baan1 ngaa4 man2/3
+m: 你/nǐ/0 ; 怎么/zěnme/1 ; 会说/huì shuō/2 ; 西班牙语？/Xībānyáyǔ/3
+t: 你/ni33/0 ; 几何/ŋi55 hɔu215/1? ; 识讲/sɛt55 gɔŋ55/2 ; 西班牙话？/ɬai33 ban33 ŋa22 va325/3
+s: ¿Cómo/1 ; sabes/0,2 ; español?/3
+f: Comment/1 ; tu connais/0,2 ; l'espagnol ?/3
+d: Woher/1 ; kannst du/0,2 ; Spanisch?/3
+n: From a reel where Darcy, a girl in China, surprises two Spanish-speaking tourists by chatting with them in Spanish. In Spanish, saber un idioma "to know a language" means you can speak it.
+nt: 识讲 sɛt55 gɔŋ55 "can speak" and 西班牙 ɬai33 ban33 ŋa22 are in Stephen Li's dictionary.
+
+@ Spanish Tourists in China | I learned it on the computer.
+g: I / learned it / on the computer
+y: 我/ngo5/0 ; 喺電腦/hai2 din6 nou5/2 ; 學嘅。/hok6 ge3/1
+m: 我/wǒ/0 ; 在电脑上/zài diànnǎo shang/2 ; 学的。/xué de/1
+t: 我/ŋɔi33/0 ; 喺电脑/hai55 ein32 nɔu55/2 ; 学嘅。/hɔk32 kɛ33/1?
+s: Lo aprendí/0,1 ; con la computadora./2
+f: Je l'ai appris/0,1 ; sur l'ordinateur./2
+d: Ich habe es/0 ; am Computer/2 ; gelernt./1
+n: Darcy answers simply "Con la computadora." Spain says el ordenador; Latin America says la computadora.
+nt: 电脑 ein32 nɔu55 "computer" and 学 hɔk32 "to learn" are in Stephen Li's dictionary.
+
+@ Spanish Tourists in China | Did you learn it by yourself?
+g: you / by yourself / learned it
+y: 你/nei5/0 ; 自己/zi6 gei2/1 ; 學嘅？/hok6 ge3/2
+m: 你/nǐ/0 ; 自己/zìjǐ/1 ; 学的？/xué de/2
+t: 你/ni33/0 ; 自己/du32 gi55/1 ; 学嘅？/hɔk32 kɛ33/2?
+s: ¿Lo aprendiste/0,2 ; sola?/1
+f: Tu l'as appris/0,2 ; toute seule ?/1
+d: Hast du es/0 ; allein/1 ; gelernt?/2
+n: Sola is "alone" for a girl or woman; for a boy it's solo. The tourist adds ¿No en la escuela? "Not at school?"
+nt: 自己 du32 gi55 "self" is in Stephen Li's dictionary.
+
+@ Spanish Tourists in China | He's my boyfriend.
+g: he / is / my / boyfriend
+y: 佢/keoi5/0 ; 係/hai6/1 ; 我/ngo5/2 ; 男朋友。/naam4 pang4 jau5/3
+m: 他/tā/0 ; 是/shì/1 ; 我/wǒ/2 ; 男朋友。/nánpéngyou/3
+t: 佢/kui33/0 ; 系/hai32/1 ; 我/ŋɔi33/2 ; 男朋友。/nam22 paŋ22 yiu21/3?
+s: Es/0,1 ; mi/2 ; novio./3
+f: C'est/0,1 ; mon/2 ; copain./3
+d: Er ist/0,1 ; mein/2 ; Freund./3
+n: She first says "es mi marido" (my husband), then corrects herself: mi novio, "my boyfriend". Cantonese and Mandarin can drop 我 + 嘅/的 before family words.
+nt: 朋友 paŋ22 yiu21 is from earlier cards; 男 nam22 is a guess.
+
+@ Spanish Tourists in China | You surprised me.
+g: you / surprised / me
+y: 你/nei5/0 ; 令我/ling6 ngo5/2 ; 好驚喜。/hou2 ging1 hei2/1
+m: 你/nǐ/0 ; 让我/ràng wǒ/2 ; 好惊喜。/hǎo jīngxǐ/1
+t: 你/ni33/0 ; 令我/lein32 ŋɔi33/2? ; 好惊喜。/hɔu55 gein33 hi55/1?
+s: Me/2 ; sorprendiste./0,1
+f: Tu/0 ; m'as/2 ; surprise./1
+d: Du hast/0 ; mich/2 ; überrascht./1
+n: 驚喜 "a happy surprise" (驚 shock + 喜 joy). For a bad surprise, Cantonese says 嚇親我 haak3 can1 ngo5 "you scared me".
+nt: Not in Stephen Li's dictionary; readings are guesses.
+
+@ Spanish Tourists in China | You're the first person who speaks Spanish since we arrived in China.
+g: you / are / the first / person who speaks Spanish / we arrived in China / since
+y: 你/nei5/0 ; 係/hai6/1 ; 我哋嚟到中國/ngo5 dei6 lai4 dou3 Zung1 gwok3/4 ; 之後/zi1 hau6/5 ; 第一個/dai6 jat1 go3/2 ; 識講西班牙文嘅人。/sik1 gong2 sai1 baan1 ngaa4 man2 ge3 jan4/3
+m: 你/nǐ/0 ; 是/shì/1 ; 我们来到中国/wǒmen láidào Zhōngguó/4 ; 以后/yǐhòu/5 ; 第一个/dì yī gè/2 ; 会说西班牙语的人。/huì shuō Xībānyáyǔ de rén/3
+t: 你/ni33/0 ; 系/hai32/1 ; 我地来到中国/ŋɔi33 ei32 lɔi22 au33 dzəŋ33 gɔk55/4 ; 之后/dzi33 hɛu32/5? ; 第一个/ai32 yit55 gɔi33/2 ; 识讲西班牙话嘅人。/sɛt55 gɔŋ55 ɬai33 ban33 ŋa22 va325 kɛ33 ŋin22/3?
+s: Eres/0,1 ; la primera/2 ; persona que habla español/3 ; desde que/5 ; llegamos a China./4
+f: Tu es/0,1 ; la première/2 ; personne qui parle espagnol/3 ; depuis que/5 ; nous sommes arrivés en Chine./4
+d: Du bist/0,1 ; die erste/2 ; Person, die Spanisch spricht,/3 ; seit/5 ; wir in China sind./4
+n: In the reel she says "Sos la primera persona": sos is the Argentine "you are" (vos sos = tú eres). Chinese puts the time clause first: "since we came to China, the first person…".
+nt: 来 lɔi22, 到 au33 and 中国 dzəŋ33 gɔk55 are in Stephen Li's dictionary; 之后 is a guess.
+
+@ Spanish Tourists in China | I was born in Argentina, but now I live in Spain.
+g: I / was born / in Argentina / but / now / live in / Spain
+y: 我/ngo5/0 ; 喺阿根廷/hai2 aa3 gan1 ting4/2 ; 出世，/ceot1 sai3/1 ; 但係/daan6 hai6/3 ; 而家/ji4 gaa1/4 ; 住喺/zyu6 hai2/5 ; 西班牙。/sai1 baan1 ngaa4/6
+m: 我/wǒ/0 ; 在阿根廷/zài Āgēntíng/2 ; 出生，/chūshēng/1 ; 但是/dànshì/3 ; 现在/xiànzài/4 ; 住在/zhù zài/5 ; 西班牙。/Xībānyá/6
+t: 我/ŋɔi33/0 ; 喺阿根廷/hai55 a33 gin33 hein22/2? ; 出世，/tsut55 sai21/1 ; 但系/an32 hai32/3 ; 而家/yi22 ga33/4 ; 住喺/dzi32 hai55/5 ; 西班牙。/ɬai33 ban33 ŋa22/6
+s: Nací/0,1 ; en Argentina,/2 ; pero/3 ; ahora/4 ; vivo en/5 ; España./6
+f: Je suis née/0,1 ; en Argentine,/2 ; mais/3 ; maintenant/4 ; j'habite en/5 ; Espagne./6
+d: Ich bin/0 ; in Argentinien/2 ; geboren,/1 ; aber/3 ; jetzt/4 ; wohne ich in/5 ; Spanien./6
+n: Cantonese 出世 ceot1 sai3 "come into the world" = be born; Mandarin says 出生 chūshēng.
+nt: 出世 tsut55 sai21, 住 dzi32 and 但系 an32 hai32 are in Stephen Li's dictionary; 阿根廷 is a guess.
+
+@ Spanish Tourists in China | How did you two meet?
+g: you two / how / met
+y: 你哋/nei5 dei6/0 ; 點樣/dim2 joeng2/1 ; 識嘅？/sik1 ge3/2
+m: 你们/nǐmen/0 ; 怎么/zěnme/1 ; 认识的？/rènshi de/2
+t: 你地/ni33 ei32/0 ; 几何/ŋi55 hɔu215/1? ; 识嘅？/sɛt55 kɛ33/2?
+s: ¿Cómo/1 ; se conocieron?/0,2
+f: Comment/1 ; vous vous êtes rencontrés ?/0,2
+d: Wie/1 ; habt ihr euch/0 ; kennengelernt?/2
+n: Their answer: En el hotel, trabajando "At the hotel, working." In Cantonese 識 sik1 means both "to know" and "to get to know someone".
+nt: 识 sɛt55 "to know" is in Stephen Li's dictionary.
+
+@ Spanish Tourists in China | We're going to see the city.
+g: we / are going to / see / the city
+y: 我哋/ngo5 dei6/0 ; 去/heoi3/1 ; 睇吓/tai2 haa5/2 ; 個城市。/go3 sing4 si5/3
+m: 我们/wǒmen/0 ; 去/qù/1 ; 看看/kànkan/2 ; 这个城市。/zhège chéngshì/3
+t: 我地/ŋɔi33 ei32/0 ; 去/hui33/1 ; 睇/hai55/2 ; 城市。/sein33 si215/3
+s: Vamos a/0,1 ; conocer/2 ; la ciudad./3
+f: On va/0,1 ; découvrir/2 ; la ville./3
+d: Wir/0 ; schauen uns/1,2 ; die Stadt an./3
+n: Spanish conocer is "to get to know": a person, or a place you visit. 睇吓 tai2 haa5 "have a look" softens the verb.
+nt: 去 hui33, 睇 hai55 "to see" and 城市 sein33 si215 are in Stephen Li's dictionary.
+
+@ Spanish Tourists in China | High five!
+g: high five
+y: 擊個掌！/gik1 go3 zoeng2/0
+m: 击个掌！/jī ge zhǎng/0
+t: 拍手！/pak33 siu55/0?
+s: ¡Chócala!/0
+f: Tope là !/0
+d: Gib mir fünf!/0
+n: ¡Chócala! is literally "bump it" (la mano, the hand). Darcy and the tourists high-five before saying goodbye.
+nt: 拍 pak33 "to pat" and 手 siu55 "hand" are in Stephen Li's dictionary; using them for "high five" is a guess.

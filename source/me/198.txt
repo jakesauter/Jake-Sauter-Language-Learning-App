@@ -1,0 +1,90 @@
+= 1953 How do you know Spanish?
+pt: Como/1 ; você sabe/0,2 ; espanhol?/3
+fa: چطوری{chetori}/1 ; اسپانیایی{espāniyāyi}/3 ; بلدی؟{baladi}/0,2
+fw: چطوری اسپانیایی بلدی؟ || chetori espāniyāyi baladi?
+la: كيف{kayfa}/1 ; تعرف{taʿrif}/0,2 ; الإسبانية؟{al-isbāniyya}/3
+eg: إزاي بتعرفي إسباني؟ || izzāy btiʿrafi isbāni?
+ms: كيف بتعرفي إسباني؟ || kīf btaʿrfi isbāni?
+he: איך{eikh}/1 ; את יודעת{at yodaat}/0,2 ; ספרדית?{sfaradit}/3
+tr: İspanyolcayı/3 ; nasıl/1 ; biliyorsun?/0,2
+= 1954 I learned it on the computer.
+pt: Aprendi/0,1 ; no computador./2
+fa: با کامپیوتر{bā kāmpyuter}/2 ; یاد گرفتم.{yād gereftam}/0,1
+fw: با کامپیوتر یاد گرفتم. || bā kāmpyuter yād gereftam.
+la: تعلمتها{taʿallamtuhā}/0,1 ; على الكمبيوتر.{ʿalā al-kumbyūtar}/2
+eg: اتعلمتها على الكمبيوتر. || itʿallimtaha ʿala l-kombyūtar.
+ms: تعلمتها عالكمبيوتر. || tʿallamta ʿal-kombyūtar.
+he: למדתי{lamadeti}/0,1 ; במחשב.{ba-makhshev}/2
+tr: Bilgisayarda/2 ; öğrendim./0,1
+= 1955 Did you learn it by yourself?
+pt: Você aprendeu/0,2 ; sozinha?/1
+fa: خودت{khodet}/1 ; یاد گرفتی؟{yād gerefti}/0,2
+fw: خودت یاد گرفتی؟ || khodet yād gerefti?
+la: هل تعلمتِها{hal taʿallamtihā}/0,2 ; وحدك؟{waḥdaki}/1
+eg: اتعلمتيها لوحدك؟ || itʿallimtīha liwaḥdik?
+ms: تعلمتيها لحالك؟ || tʿallamtīha la-ḥālek?
+he: למדת{lamadt}/0,2 ; לבד?{levad}/1
+tr: Kendi kendine/1 ; mi öğrendin?/0,2
+= 1956 He's my boyfriend.
+pt: Ele é/0,1 ; meu/2 ; namorado./3
+fa: اون{un}/0 ; دوست‌پسرمه.{dust-pesarame}/1,2,3
+fw: اون دوست‌پسرمه. || un dust-pesarame.
+la: هو{huwa}/0 ; صديقي.{ṣadīqī}/1,2,3
+eg: ده خطيبي. || da khaṭībi.
+ms: هيدا حبيبي. || haida ḥabībi.
+he: הוא{hu}/0,1 ; החבר שלי.{ha-khaver sheli}/2,3
+tr: O/0 ; benim/2 ; erkek arkadaşım./1,3
+= 1957 You surprised me.
+pt: Você/0 ; me/2 ; surpreendeu./1
+fa: منو{mano}/2 ; غافلگیر کردی.{ghāfelgir kardi}/0,1
+fw: منو غافلگیر کردی. || mano ghāfelgir kardi.
+la: لقد فاجأتني.{laqad fājaʾtanī}/0,1,2
+eg: فاجئتيني. || fagaʾtīni.
+ms: فاجأتيني. || fājaʾtīni.
+he: הפתעת{hiftat}/0,1 ; אותי.{oti}/2
+tr: Beni/2 ; şaşırttın./0,1
+= 1958 You're the first person who speaks Spanish since we arrived in China.
+pt: Você é/0,1 ; a primeira/2 ; pessoa que fala espanhol/3 ; desde que/5 ; chegamos à China./4
+fa: از وقتی{az vaqti}/5 ; اومدیم چین،{umadim chin}/4 ; تو{to}/0 ; اولین{avvalin}/2 ; کسی هستی که اسپانیایی حرف می‌زنه.{kasi hasti ke espāniyāyi harf mizane}/1,3
+fw: از وقتی اومدیم چین، تو اولین کسی هستی که اسپانیایی حرف می‌زنه. || az vaqti umadim chin, to avvalin kasi hasti ke espāniyāyi harf mizane.
+la: أنتِ{anti}/0,1 ; أول{awwal}/2 ; شخص يتكلم الإسبانية{shakhṣ yatakallam al-isbāniyya}/3 ; منذ أن{mundhu an}/5 ; وصلنا إلى الصين.{waṣalnā ilā aṣ-ṣīn}/4
+eg: إنتي أول واحدة تتكلم إسباني من ساعة ما وصلنا الصين. || inti awwil waḥda titkallim isbāni min sāʿit ma wṣilna ṣ-ṣīn.
+ms: إنتي أول وحدة بتحكي إسباني من وقت ما وصلنا عالصين. || inti awwal waḥde btiḥki isbāni min waʾt ma wṣelna ʿaṣ-ṣīn.
+he: את{at}/0,1 ; האדם הראשון{ha-adam ha-rishon}/2 ; שמדבר ספרדית{she-medaber sfaradit}/3 ; מאז ש{meaz she}/5 ; הגענו לסין.{higanu le-sin}/4
+tr: Çin'e geldiğimizden/4 ; beri/5 ; İspanyolca konuşan/3 ; ilk kişi/2 ; sensin./0,1
+= 1959 I was born in Argentina, but now I live in Spain.
+pt: Nasci/0,1 ; na Argentina,/2 ; mas/3 ; agora/4 ; moro na/5 ; Espanha./6
+fa: من{man}/0 ; تو آرژانتین{tu ārzhāntin}/2 ; به دنیا اومدم،{be donyā umadam}/1 ; ولی{vali}/3 ; الان{alān}/4 ; تو اسپانیا{tu espāniyā}/6 ; زندگی می‌کنم.{zendegi mikonam}/5
+fw: من تو آرژانتین به دنیا اومدم، ولی الان تو اسپانیا زندگی می‌کنم. || man tu ārzhāntin be donyā umadam, vali alān tu espāniyā zendegi mikonam.
+la: وُلدت{wulidtu}/0,1 ; في الأرجنتين،{fī al-arjantīn}/2 ; لكن{lākin}/3 ; الآن{al-ān}/4 ; أعيش في{aʿīsh fī}/5 ; إسبانيا.{isbānyā}/6
+eg: أنا اتولدت في الأرجنتين، بس دلوقتي عايشة في إسبانيا. || ana itwaladt fil-arjantīn, bass dilwaʾti ʿayša fi isbanya.
+ms: أنا خلقت بالأرجنتين، بس هلق عايشة بإسبانيا. || ana khleʾt bil-arjantīn, bass halaʾ ʿāyshe b-isbānya.
+he: נולדתי{noladeti}/0,1 ; בארגנטינה,{be-argentina}/2 ; אבל{aval}/3 ; עכשיו{akhshav}/4 ; אני גרה ב{ani gara be}/5 ; ספרד.{sfarad}/6
+tr: Arjantin'de/2 ; doğdum,/0,1 ; ama/3 ; şimdi/4 ; İspanya'da/6 ; yaşıyorum./5
+= 1960 How did you two meet?
+pt: Como/1 ; vocês se conheceram?/0,2
+fa: شما دو تا{shomā do tā}/0 ; چطوری{chetori}/1 ; با هم آشنا شدین؟{bā ham āshnā shodin}/2
+fw: شما دو تا چطوری با هم آشنا شدین؟ || shomā do tā chetori bā ham āshnā shodin?
+la: كيف{kayfa}/1 ; تعارفتما؟{taʿāraftumā}/0,2
+eg: إنتو اتعرفتوا على بعض إزاي؟ || intu itʿaraftu ʿala baʿḍ izzāy?
+ms: كيف تعرفتو على بعض؟ || kīf tʿarraftu ʿala baʿḍ?
+he: איך{eikh}/1 ; הכרתם?{hikartem}/0,2
+tr: Siz/0 ; nasıl/1 ; tanıştınız?/2
+= 1961 We're going to see the city.
+pt: Vamos/0,1 ; conhecer/2 ; a cidade./3
+fa: ما{mā}/0 ; می‌ریم{mirim}/1 ; شهر رو{shahr ro}/3 ; ببینیم.{bebinim}/2
+fw: ما می‌ریم شهر رو ببینیم. || mā mirim shahr ro bebinim.
+la: سنذهب{sa-nadhhab}/0,1 ; لنتعرف على{li-nataʿarraf ʿalā}/2 ; المدينة.{al-madīna}/3
+eg: إحنا رايحين نتفرج على البلد. || iḥna rayḥīn nitfarrag ʿala l-balad.
+ms: نحنا رايحين نشوف المدينة. || niḥna rāyḥīn nshūf il-madīne.
+he: אנחנו{anakhnu}/0 ; הולכים{holkhim}/1 ; לראות{lirot}/2 ; את העיר.{et ha-ir}/3
+tr: Şehri/3 ; gezmeye/2 ; gidiyoruz./0,1
+= 1962 High five!
+pt: Bate/0 ; aqui!/0
+fa: بزن{bezan}/0 ; قدش!{qadesh}/0
+fw: بزن قدش! || bezan qadesh!
+la: كفك!{kaffak}/0
+eg: هات كفك! || hāt kaffak!
+ms: عطيني كفّك! || ʿṭīni kaffak!
+he: כיף!{kif}/0
+tr: Çak/0 ; bir beşlik!/0
