@@ -1,0 +1,63 @@
+= 1940 I'm by your side.
+pt: Estou/0,1 ; ao seu lado./2
+fa: من{man}/0 ; کنارتم.{kenāretam}/1,2
+fw: من کنارتم. || man kenāretam.
+la: أنا{anā}/0 ; بجانبك.{bi-jānibak}/1,2
+eg: أنا جنبك. || ana gambak.
+ms: أنا حدّك. || ana ḥaddak.
+he: אני{ani}/0 ; לצידך.{le-tsidkha}/1,2
+tr: Ben/0 ; yanındayım./1,2
+= 1941 I'll stay with you.
+pt: Vou ficar/0,1,2 ; com você./3
+fa: پیشت{pishet}/2,3 ; می‌مونم.{mimunam}/0,1
+fw: پیشت می‌مونم. || pishet mimunam.
+la: سأبقى{sa-abqā}/0,1,2 ; معك.{maʿak}/3
+eg: هفضل معاك. || haffaḍḍal maʿāk.
+ms: رح ضلّ معك. || raḥ ḍall maʿak.
+he: אני אשאר{ani eshaer}/0,1,2 ; איתך.{itkha}/3
+tr: Seninle/3 ; kalacağım./0,1,2
+= 1942 No matter what happens, I'll support you.
+pt: Aconteça o que acontecer,/0,1,2 ; vou/3,4 ; te/6 ; apoiar./5
+fa: هر اتفاقی{har ettefāqi}/0,2 ; بیفته،{biofte}/1 ; من{man}/3 ; ازت{azat}/6 ; حمایت می‌کنم.{hemāyat mikonam}/4,5
+fw: هر اتفاقی بیفته، من ازت حمایت می‌کنم. || har ettefāqi biofte, man azat hemāyat mikonam.
+la: مهما{mahmā}/0 ; حدث،{ḥadath}/1,2 ; سأدعمك.{sa-adʿamuk}/3,4,5,6
+eg: مهما حصل، هقف معاك. || mahma ḥaṣal, haʾaf maʿāk.
+ms: شو ما صار، رح أدعمك. || shu ma ṣār, raḥ adʿamak.
+he: לא משנה{lo meshane}/0 ; מה{ma}/2 ; יקרה,{yikre}/1 ; אני{ani}/3 ; אתמוך בך.{etmokh bekha}/4,5,6
+tr: Ne olursa olsun,/0,1,2 ; seni/6 ; destekleyeceğim./3,4,5
+= 1943 If you need me, I'm always there.
+pt: Se/0 ; você/1 ; precisar/2 ; de mim,/3 ; eu/4 ; sempre/5 ; vou estar lá./6
+fa: اگه{age}/0 ; بهم{behem}/3 ; نیاز داشتی،{niyāz dāshti}/1,2 ; من{man}/4 ; همیشه{hamishe}/5 ; هستم.{hastam}/6
+fw: اگه بهم نیاز داشتی، من همیشه هستم. || age behem niyāz dāshti, man hamishe hastam.
+la: إذا{idhā}/0 ; احتجتني،{iḥtajtanī}/1,2,3 ; فأنا{fa-anā}/4 ; دائمًا{dāʾiman}/5 ; هنا.{hunā}/6
+eg: لو احتجتني، أنا دايمًا موجود. || law iḥtagtni, ana dayman mawgūd.
+ms: إذا احتجتني، أنا دايمًا موجود. || iza ḥtajtni, ana dayman mawjūd.
+he: אם{im}/0 ; אתה צריך{ata tsarikh}/1,2 ; אותי,{oti}/3 ; אני{ani}/4 ; תמיד{tamid}/5 ; כאן.{kan}/6
+tr: Bana/3 ; ihtiyacın olursa,/0,1,2 ; ben/4 ; her zaman/5 ; buradayım./6
+= 1944 No matter what problems you face, you can count on me.
+pt: Sejam quais forem/0,2 ; os problemas/3 ; que você enfrentar,/1,4 ; pode/5 ; contar comigo./6,7
+fa: هر مشکلی{har moshkeli}/0,2,3 ; داشته باشی،{dāshte bāshi}/1,4 ; می‌تونی{mituni}/5 ; روم{rum}/7 ; حساب کنی.{hesāb koni}/6
+fw: هر مشکلی داشته باشی، می‌تونی روم حساب کنی. || har moshkeli dāshte bāshi, mituni rum hesāb koni.
+la: مهما{mahmā}/0,2 ; واجهت{wājahta}/1,4 ; من صعوبات،{min ṣuʿūbāt}/3 ; يمكنك{yumkinuka}/5 ; الاعتماد عليّ.{al-iʿtimād ʿalayya}/6,7
+eg: مهما قابلت مشاكل، تقدر تعتمد عليّا. || mahma ʾābilt mashākil, tiʾdar tiʿtimid ʿalayya.
+ms: شو ما واجهت مشاكل، فيك تعتمد عليّ. || shu ma wājahet mashākel, fīk tiʿtimed ʿalayy.
+he: לא משנה{lo meshane}/0 ; איזה{eize}/2 ; קשיים{kshayim}/3 ; תפגוש,{tifgosh}/1,4 ; אתה יכול{ata yakhol}/5 ; לסמוך עליי.{lismokh alay}/6,7
+tr: Hangi/2 ; sorunla/3 ; karşılaşırsan karşılaş,/0,1,4 ; bana/7 ; güvenebilirsin./5,6
+= 1945 Whatever life throws at you, I'll stand firmly by your side.
+pt: Seja qual for/0,3 ; o desafio/4 ; da vida,/1,2 ; vou ficar/5,6,8 ; firme/7 ; ao seu lado./9
+fa: زندگی{zendegi}/1 ; هر چالشی{har chāleshi}/0,3,4 ; جلوت بذاره،{jelot bezāre}/2 ; من{man}/5 ; محکم{mohkam}/7 ; کنارت می‌ایستم.{kenāret miistam}/6,8,9
+fw: زندگی هر چالشی جلوت بذاره، من محکم کنارت می‌ایستم. || zendegi har chāleshi jelot bezāre, man mohkam kenāret miistam.
+la: مهما{mahmā}/0 ; واجهت{wājahta}/2 ; من تحديات{min taḥaddiyāt}/3,4 ; في الحياة،{fī al-ḥayāh}/1 ; سأقف{sa-aqif}/5,6,8 ; بثبات{bi-thabāt}/7 ; إلى جانبك.{ilā jānibik}/9
+eg: مهما الدنيا عملت فيك، هفضل واقف جنبك. || mahma id-dunya ʿamalit fīk, haffaḍḍal wāʾif gambak.
+ms: شو ما صار بالحياة، رح ضلّ واقف حدّك. || shu ma ṣār bil-ḥayāt, raḥ ḍall wāʾef ḥaddak.
+he: לא משנה{lo meshane}/0 ; מה{ma}/3 ; החיים{ha-khayim}/1 ; יביאו לך,{yaviu lekha}/2,4 ; אני{ani}/5 ; אעמוד{eemod}/6,8 ; בתקיפות{bi-tkifut}/7 ; לצידך.{le-tsidkha}/9
+tr: Hayat/1 ; karşına/2 ; ne çıkarırsa çıkarsın,/0,3,4 ; ben/5 ; kararlılıkla/7 ; yanında duracağım./6,8,9
+= 1946 I'll give you support and encouragement.
+pt: Vou/0,1 ; te/3 ; dar/2 ; apoio/4 ; e/5 ; incentivo./6
+fa: من{man}/0 ; بهت{behet}/3 ; حمایت{hemāyat}/4 ; و{o}/5 ; دلگرمی{delgarmi}/6 ; می‌دم.{midam}/1,2
+fw: من بهت حمایت و دلگرمی می‌دم. || man behet hemāyat o delgarmi midam.
+la: سأمنحك{sa-amnaḥuk}/0,1,2,3 ; الدعم{ad-daʿm}/4 ; والتشجيع.{wa-t-tashjīʿ}/5,6
+eg: هديك دعم وتشجيع. || haddīk daʿm w-tashgīʿ.
+ms: رح أعطيك دعم وتشجيع. || raḥ aʿṭīk daʿm w-tashjīʿ.
+he: אני{ani}/0 ; אתן לך{eten lekha}/1,2,3 ; תמיכה{tmikha}/4 ; ועידוד.{ve-idud}/5,6
+tr: Sana/3 ; destek/4 ; ve/5 ; cesaret/6 ; vereceğim./0,1,2

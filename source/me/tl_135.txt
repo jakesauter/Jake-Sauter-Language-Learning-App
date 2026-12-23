@@ -1,0 +1,14 @@
+= 1940 I'm by your side.
+tl: Nandito ako/0,1 ; sa tabi mo./2
+= 1941 I'll stay with you.
+tl: Sasamahan/1,2 ; kita./0,3
+= 1942 No matter what happens, I'll support you.
+tl: Anuman/0,2 ; ang mangyari,/1 ; susuportahan/4,5 ; kita./3,6
+= 1943 If you need me, I'm always there.
+tl: Kung/0 ; kailangan/2 ; mo/1 ; ako,/3 ; lagi/5 ; akong nandito./4,6
+= 1944 No matter what problems you face, you can count on me.
+tl: Anumang/0,2 ; problema/3 ; ang harapin mo,/1,4 ; maaasahan/5,6 ; mo ako./7
+= 1945 Whatever life throws at you, I'll stand firmly by your side.
+tl: Anumang/0,3 ; hamon/4 ; ng buhay/1 ; ang dumating,/2 ; matatag/7 ; akong/5,6 ; tatayo/8 ; sa tabi mo./9
+= 1946 I'll give you support and encouragement.
+tl: Bibigyan/1,2 ; kita/0,3 ; ng suporta/4 ; at/5 ; lakas ng loob./6

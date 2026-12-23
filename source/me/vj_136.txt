@@ -1,0 +1,21 @@
+= 1940 I'm by your side.
+vi: Tôi/0 ; ở/1 ; bên cạnh bạn./2
+ja: 私は{watashi wa}/0 ; あなたのそばに{anata no soba ni}/2 ; いるよ。{iru yo}/1
+= 1941 I'll stay with you.
+vi: Tôi/0 ; sẽ/1 ; ở bên/2 ; bạn./3
+ja: あなたと{anata to}/3 ; 一緒に{issho ni}/2 ; いるよ。{iru yo}/0,1
+= 1942 No matter what happens, I'll support you.
+vi: Dù/0 ; có chuyện gì/2 ; xảy ra,/1 ; tôi/3 ; vẫn sẽ/4 ; ủng hộ/5 ; bạn./6
+ja: 何が{nani ga}/2 ; 起きても、{okite mo}/0,1 ; 私は{watashi wa}/3 ; あなたを{anata o}/6 ; 応援するよ。{ōen suru yo}/4,5
+= 1943 If you need me, I'm always there.
+vi: Nếu/0 ; bạn/1 ; cần/2 ; tôi,/3 ; tôi/4 ; luôn/5 ; ở đây./6
+ja: 私が{watashi ga}/3 ; 必要なら、{hitsuyō nara}/0,1,2 ; いつでも{itsu demo}/5 ; そばにいるよ。{soba ni iru yo}/4,6
+= 1944 No matter what problems you face, you can count on me.
+vi: Dù/0 ; gặp/1 ; khó khăn/3 ; gì,/2 ; bạn/4 ; vẫn có thể/5 ; dựa vào/6 ; tôi./7
+ja: どんな{donna}/2 ; 困難に{konnan ni}/3 ; 出会っても、{deatte mo}/0,1,4 ; 私を{watashi o}/7 ; 頼っていいよ。{tayotte ii yo}/5,6
+= 1945 Whatever life throws at you, I'll stand firmly by your side.
+vi: Dù/0 ; cuộc sống/1 ; gặp/2 ; thử thách/4 ; gì,/3 ; tôi/5 ; vẫn sẽ/6 ; vững vàng/7 ; đứng/8 ; bên bạn./9
+ja: 人生で{jinsei de}/1 ; どんな{donna}/3 ; 試練に{shiren ni}/4 ; 出会っても、{deatte mo}/0,2 ; 私は{watashi wa}/5 ; しっかり{shikkari}/7 ; あなたの味方でいるよ。{anata no mikata de iru yo}/6,8,9
+= 1946 I'll give you support and encouragement.
+vi: Tôi/0 ; sẽ/1 ; dành cho/2 ; bạn/3 ; sự ủng hộ/4 ; và/5 ; động viên./6
+ja: あなたを{anata o}/3 ; 支えて{sasaete}/2,4 ; 励ますよ。{hagemasu yo}/0,1,5,6

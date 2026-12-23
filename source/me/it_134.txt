@@ -1,0 +1,14 @@
+= 1940 I'm by your side.
+it: Sono/0,1 ; al tuo fianco./2
+= 1941 I'll stay with you.
+it: Resterò/0,1,2 ; con te./3
+= 1942 No matter what happens, I'll support you.
+it: Qualunque cosa/0,2 ; succeda,/1 ; ti/6 ; sosterrò./3,4,5
+= 1943 If you need me, I'm always there.
+it: Se/0 ; hai bisogno/1,2 ; di me,/3 ; io/4 ; ci sono/6 ; sempre./5
+= 1944 No matter what problems you face, you can count on me.
+it: Qualunque/0,2 ; problema/3 ; tu abbia,/1,4 ; puoi/5 ; contare su di me./6,7
+= 1945 Whatever life throws at you, I'll stand firmly by your side.
+it: Qualunque/0,3 ; sfida/4 ; ti porti/2 ; la vita,/1 ; starò/5,6,8 ; saldamente/7 ; al tuo fianco./9
+= 1946 I'll give you support and encouragement.
+it: Ti/3 ; darò/0,1,2 ; sostegno/4 ; e/5 ; incoraggiamento./6

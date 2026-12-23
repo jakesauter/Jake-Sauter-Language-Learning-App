@@ -1,0 +1,76 @@
+@ I'm There for You | I'm by your side.
+g: I / am at / your side
+y: 我/ngo5/0 ; 喺/hai2/1 ; 你身邊。/nei5 san1 bin1/2
+m: 我/wǒ/0 ; 在/zài/1 ; 你身边。/nǐ shēnbiān/2
+t: 我/ŋɔi33/0 ; 喺/hai55/1 ; 你身边。/ni33 sin33 bein335/2
+s: Estoy/0,1 ; a tu lado./2
+f: Je suis/0,1 ; à tes côtés./2
+d: Ich bin/0,1 ; an deiner Seite./2
+n: From a Mandarin Minds post: "I'm there for you" at all six HSK levels, from simple to fancy. This is the HSK 1 version. Mandarin uses 在 zài "to be at"; Cantonese and Taishanese use 喺.
+nt: 身边 sin33 bein335 "by one's side": 身 as in 身体 sin33 hai55 "body" and 边 bein335 "side" are in Stephen Li's dictionary.
+
+@ I'm There for You | I'll stay with you.
+g: I / will / keep company / you
+y: 我/ngo5/0 ; 會/wui5/1 ; 陪住/pui4 zyu6/2 ; 你。/nei5/3
+m: 我/wǒ/0 ; 会/huì/1 ; 陪着/péizhe/2 ; 你。/nǐ/3
+t: 我/ŋɔi33/0 ; 会/vɔi21/1 ; 陪/pɔi22/2 ; 你。/ni33/3
+s: Me quedaré/0,1,2 ; contigo./3
+f: Je resterai/0,1,2 ; avec toi./3
+d: Ich bleibe/0,1,2 ; bei dir./3
+n: HSK 2. 陪 means "to keep someone company". Mandarin adds 着 -zhe and Cantonese adds 住 -zyu6 for "keep on doing it", like English -ing.
+nt: 陪 pɔi22 "to accompany" and 会 vɔi21 "will" are in Stephen Li's dictionary.
+
+@ I'm There for You | No matter what happens, I'll support you.
+g: no matter / happens / what / I / will still / support / you
+y: 無論/mou4 leon6/0 ; 發生/faat3 sang1/1 ; 乜嘢事，/mat1 je5 si6/2 ; 我/ngo5/3 ; 都會/dou1 wui5/4 ; 支持/zi1 ci4/5 ; 你。/nei5/6
+m: 无论/wúlùn/0 ; 发生/fāshēng/1 ; 什么事，/shénme shì/2 ; 我/wǒ/3 ; 都会/dōu huì/4 ; 支持/zhīchí/5 ; 你。/nǐ/6
+t: 无论/mu22 lun32/0 ; 发生/fat55 saŋ33/1 ; 乜嘢，/mɔt55 yia33/2 ; 我/ŋɔi33/3 ; 都会/u33 vɔi21/4 ; 支持/dzi33 tsi22/5? ; 你。/ni33/6
+s: Pase lo que pase,/0,1,2 ; te/6 ; apoyaré./3,4,5
+f: Quoi qu'il arrive,/0,1,2 ; je/3 ; te/6 ; soutiendrai./4,5
+d: Egal, was passiert,/0,1,2 ; ich/3 ; werde/4 ; dich/6 ; unterstützen./5
+n: HSK 3. The pattern 無論…都… "no matter… still…" is one to learn: 無論 opens the condition and 都 lands the result.
+nt: 无论 mu22 lun32 is from 无论如何 in Stephen Li's dictionary; 发生 fat55 saŋ33 is listed. 支持 is not, so its reading is a guess.
+
+@ I'm There for You | If you need me, I'm always there.
+g: if / you / need / me / I / anytime / am there
+y: 如果/jyu4 gwo2/0 ; 你/nei5/1 ; 需要/seoi1 jiu3/2 ; 我，/ngo5/3 ; 我/ngo5/4 ; 隨時/ceoi4 si4/5 ; 都喺度。/dou1 hai2 dou6/6
+m: 如果/rúguǒ/0 ; 你/nǐ/1 ; 需要/xūyào/2 ; 我，/wǒ/3 ; 我/wǒ/4 ; 随时/suíshí/5 ; 都在。/dōu zài/6
+t: 如果/ŋui22 gɔ55/0 ; 你/ni33/1 ; 需要/ɬui33 yiau33/2 ; 我，/ŋɔi33/3 ; 我/ŋɔi33/4 ; 随时/tui22 si22/5 ; 都喺。/u33 hai55/6
+s: Si/0 ; me/3 ; necesitas,/1,2 ; siempre/5 ; estaré ahí./4,6
+f: Si/0 ; tu/1 ; as besoin/2 ; de moi,/3 ; je serai/4 ; toujours/5 ; là./6
+d: Wenn/0 ; du/1 ; mich/3 ; brauchst,/2 ; bin ich/4 ; immer/5 ; da./6
+n: HSK 4. 隨時 "any time, whenever" + 都 "always". Cantonese says 喺度 hai2 dou6 "here, around" where Mandarin just says 在.
+nt: 如果 ŋui22 gɔ55, 需要 ɬui33 yiau33 and 随时 tui22 si22 are all in Stephen Li's dictionary.
+
+@ I'm There for You | No matter what problems you face, you can count on me.
+g: no matter / run into / what / difficulty / you / can still / rely on / me
+y: 無論/mou4 leon6/0 ; 遇到/jyu6 dou3/1 ; 乜嘢/mat1 je5/2 ; 困難，/kwan3 naan4/3 ; 你/nei5/4 ; 都可以/dou1 ho2 ji5/5 ; 靠/kaau3/6 ; 我。/ngo5/7
+m: 无论/wúlùn/0 ; 遇到/yùdào/1 ; 什么/shénme/2 ; 困难，/kùnnan/3 ; 你/nǐ/4 ; 都可以/dōu kěyǐ/5 ; 依靠/yīkào/6 ; 我。/wǒ/7
+t: 无论/mu22 lun32/0 ; 遇到/ŋui32 ɔu55/1? ; 乜嘢/mɔt55 yia33/2 ; 困难，/kun33 nan22/3 ; 你/ni33/4 ; 都可以/u33 hɔ55 yi21/5 ; 靠/kəu33/6 ; 我。/ŋɔi33/7
+s: Sean cuales sean/0,2 ; los problemas/3 ; que tengas,/1,4 ; puedes/5 ; contar conmigo./6,7
+f: Quels que soient/0,2 ; les problèmes/3 ; que tu rencontres,/4,1 ; tu peux/5 ; compter sur moi./6,7
+d: Egal, welche/0,2 ; Probleme/3 ; du hast,/4,1 ; du kannst/5 ; auf mich/7 ; zählen./6
+n: HSK 5. 困難 "difficulty" and 靠 "to lean on, count on". Mandarin's 依靠 yīkào is a bit more formal; spoken Cantonese just says 靠.
+nt: 困难 kun33 nan22 and 靠 kəu33 "to rely on" are in Stephen Li's dictionary. 遇 is not, so 遇到 is a guess.
+
+@ I'm There for You | Whatever life throws at you, I'll stand firmly by your side.
+g: no matter / in life / run into / what / challenge / I / will still / firmly / stand / by your side
+y: 無論/mou4 leon6/0 ; 生活中/sang1 wut6 zung1/1 ; 遇到/jyu6 dou3/2 ; 乜嘢/mat1 je5/3 ; 挑戰，/tiu1 zin3/4 ; 我/ngo5/5 ; 都會/dou1 wui5/6 ; 堅定噉/gin1 ding6 gam2/7 ; 企喺/kei5 hai2/8 ; 你身邊。/nei5 san1 bin1/9
+m: 无论/wúlùn/0 ; 生活中/shēnghuó zhōng/1 ; 遇到/yùdào/2 ; 什么/shénme/3 ; 挑战，/tiǎozhàn/4 ; 我/wǒ/5 ; 都会/dōu huì/6 ; 坚定地/jiāndìng de/7 ; 站在/zhàn zài/8 ; 你身边。/nǐ shēnbiān/9
+t: 无论/mu22 lun32/0 ; 生活中/saŋ33 vɔt32 dzəŋ33/1 ; 遇到/ŋui32 ɔu55/2? ; 乜嘢/mɔt55 yia33/3 ; 挑战，/hiau33 dzian33/4 ; 我/ŋɔi33/5 ; 都会/u33 vɔi21/6 ; 坚定/gein33 ein32/7 ; 企喺/ki33 hai55/8 ; 你身边。/ni33 sin33 bein335/9
+s: Pase lo que pase/0,2,3,4 ; en la vida,/1 ; estaré/5,6 ; firme/7 ; a tu lado./8,9
+f: Quoi que la vie/0,1,3 ; te réserve,/2,4 ; je resterai/5,6,8 ; fermement/7 ; à tes côtés./9
+d: Egal, was das Leben/0,1,3 ; dir bringt,/2,4 ; ich werde/5,6 ; fest/7 ; an deiner Seite stehen./8,9
+n: HSK 6, first half. 生活 "life", 挑戰 "challenge", 堅定 "firm, steady". Mandarin says 站 zhàn "stand"; Cantonese and Taishanese say 企.
+nt: 生活 saŋ33 vɔt32, 挑战 hiau33 dzian33, 坚定 gein33 ein32 and 企 ki33 "to stand" are all in Stephen Li's dictionary.
+
+@ I'm There for You | I'll give you support and encouragement.
+g: I / will / give / you / support / and / encouragement
+y: 我/ngo5/0 ; 會/wui5/1 ; 畀/bei2/2 ; 你/nei5/3 ; 支持/zi1 ci4/4 ; 同/tung4/5 ; 鼓勵。/gu2 lai6/6
+m: 我/wǒ/0 ; 会/huì/1 ; 给予/jǐyǔ/2 ; 你/nǐ/3 ; 支持/zhīchí/4 ; 和/hé/5 ; 鼓励。/gǔlì/6
+t: 我/ŋɔi33/0 ; 会/vɔi21/1 ; 畀/i55/2 ; 你/ni33/3 ; 支持/dzi33 tsi22/4? ; 同/həŋ22/5 ; 鼓励。/gu55 lai32/6
+s: Te/3 ; daré/0,1,2 ; apoyo/4 ; y/5 ; ánimo./6
+f: Je/0 ; te/3 ; donnerai/1,2 ; du soutien/4 ; et/5 ; des encouragements./6
+d: Ich/0 ; werde/1 ; dir/3 ; Halt/4 ; und/5 ; Mut/6 ; geben./2
+n: HSK 6, second half. 給予 jǐyǔ is formal "to give"; in speech Mandarin says 给 gěi and Cantonese 畀 bei2.
+nt: 畀 i55 "to give", 鼓励 gu55 lai32 and 同 həŋ22 "and" are from Stephen Li's dictionary and earlier cards.
