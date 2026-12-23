@@ -1,0 +1,18 @@
+= 1902 It's been raining these days. So cold!
+it: In questi giorni/0 ; piove./1 ; Che freddo!/2
+= 1903 I went to a hobby class.
+it: Sono andata/0,1 ; a un corso di bricolage./2
+= 1904 It was my first time making one.
+it: Era la mia/0 ; prima volta/1 ; che ne facevo una./2
+= 1905 The teacher was very patient.
+it: L'insegnante/0 ; aveva tanta/1 ; pazienza./2
+= 1906 I made a blue one.
+it: Ne ho fatta/0,1 ; una blu./2
+= 1907 I'm quite happy with it.
+it: Sono/0 ; abbastanza/1 ; soddisfatta./2
+= 1908 I think I made it really pretty.
+it: Penso/0 ; di averla fatta/1 ; molto bella./2
+= 1909 After class, I went home for hotpot.
+it: Dopo il corso/0 ; sono tornata a casa/1 ; a mangiare l'hot pot./2
+= 1910 My cat turned into a ball too.
+it: Anche/1 ; il mio gatto/0 ; è diventato una palla./2

@@ -1,0 +1,18 @@
+= 1902 It's been raining these days. So cold!
+tl: Nitong mga araw,/0 ; umuulan./1 ; Ang lamig!/2
+= 1903 I went to a hobby class.
+tl: Pumunta ako/0,1 ; sa isang hobby class./2
+= 1904 It was my first time making one.
+tl: Unang beses/1 ; kong/0 ; gumawa nito./2
+= 1905 The teacher was very patient.
+tl: Napakahaba ng/1 ; pasensya/2 ; ng guro./0
+= 1906 I made a blue one.
+tl: Gumawa/1 ; ako/0 ; ng asul./2
+= 1907 I'm quite happy with it.
+tl: Medyo/1 ; kuntento/2 ; ako./0
+= 1908 I think I made it really pretty.
+tl: Sa tingin ko,/0 ; ang ganda/2 ; ng pagkakagawa ko./1
+= 1909 After class, I went home for hotpot.
+tl: Pagkatapos ng klase,/0 ; umuwi ako/1 ; para mag-hotpot./2
+= 1910 My cat turned into a ball too.
+tl: Pati/1 ; ang pusa ko/0 ; naging bola./2

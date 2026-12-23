@@ -1,0 +1,81 @@
+= 1902 It's been raining these days. So cold!
+pt: Esses dias/0 ; tem chovido./1 ; Que frio!/2
+fa: این چند روز{in chand ruz}/0 ; بارون میاد.{barun miyad}/1 ; خیلی سرده!{kheyli sarde}/2
+fw: این چند روز بارون میاد. خیلی سرده! || in chand ruz bārun miyād. kheyli sarde!
+la: في هذه الأيام{fī hādhihi al-ayyām}/0 ; تمطر.{tumṭir}/1 ; الجو بارد جدًا!{al-jaww bārid jiddan}/2
+eg: الأيام دي بتمطر. الدنيا ساقعة أوي! || il-ayyām di bitmaṭṭar. id-dunya sʾʿa awi!
+ms: هالأيام عم تشتي. كتير برد! || hal-ayyām ʿam tishti. ktīr bard!
+he: בימים האחרונים{ba-yamim ha-akharonim}/0 ; יורד גשם.{yored geshem}/1 ; כל כך קר!{kol kakh kar}/2
+tr: Bu günlerde/0 ; yağmur yağıyor./1 ; Çok soğuk!/2
+= 1903 I went to a hobby class.
+pt: Eu fui/0,1 ; a uma aula de artesanato./2
+fa: رفتم{raftam}/0,1 ; کلاس هنری.{kelas-e honari}/2
+fw: رفتم کلاس هنری || raftam kelās-e honari
+la: ذهبتُ{dhahabtu}/0,1 ; إلى درس هواية.{ilā dars hiwāya}/2
+eg: رحت درس أشغال يدوية || ruḥt dars ashghāl yadawiyya
+ms: رحت ع صف أشغال يدوية || riḥt ʿa ṣaff ashghāl yadawiyye
+he: הלכתי{halakhti}/0,1 ; לחוג יצירה.{le-khug yetsira}/2
+tr: Bir hobi kursuna/2 ; gittim./0,1
+= 1904 It was my first time making one.
+pt: Era a minha/0 ; primeira vez/1 ; fazendo um./2
+fa: اولین بار بود{avvalin bar bud}/1 ; که درست می‌کردم.{ke dorost mikardam}/0,2
+fw: اولین بار بود که درست می‌کردم || avvalin bār bud ke dorost mikardam
+la: كانت أول مرة{kānat awwal marra}/1 ; أصنع واحدة.{aṣnaʿu wāḥida}/0,2
+eg: دي أول مرة أعمل واحدة || di awwil marra aʿmil wāḥda
+ms: هيدي أول مرة بعمل وحدة || hayde awwal marra baʿmil waḥde
+he: זו הייתה הפעם הראשונה{zo hayta ha-paam ha-rishona}/1 ; שהכנתי אחד.{she-hekhanti ekhad}/0,2
+tr: İlk defa/1 ; yapıyordum./0,2
+= 1905 The teacher was very patient.
+pt: A professora/0 ; tinha muita/1 ; paciência./2
+fa: معلم{moallem}/0 ; خیلی{kheyli}/1 ; صبور بود.{sabur bud}/2
+fw: معلم خیلی صبور بود || mo'allem kheyli sabur bud
+la: كانت المعلمة{kānat al-muʿallima}/0 ; صبورة{ṣabūra}/2 ; جدًا.{jiddan}/1
+eg: المدرّسة كانت صبورة أوي || il-mudarrisa kānit ṣabūra awi
+ms: المعلمة كانت كتير صبورة || il-mʿallme kānet ktīr ṣabūra
+he: המורה{ha-mora}/0 ; הייתה מאוד{hayta meod}/1 ; סבלנית.{savlanit}/2
+tr: Öğretmen/0 ; çok/1 ; sabırlıydı./2
+= 1906 I made a blue one.
+pt: Eu fiz/0,1 ; uma azul./2
+fa: من{man}/0 ; یه آبی‌شو{ye abi-sho}/2 ; درست کردم.{dorost kardam}/1
+fw: من یه آبی‌شو درست کردم || man ye ābi-sho dorost kardam
+la: صنعتُ{ṣanaʿtu}/0,1 ; واحدة زرقاء.{wāḥida zarqāʾ}/2
+eg: عملت واحدة زرقا || ʿamalt wāḥda zarʾa
+ms: عملت وحدة زرقا || ʿmilt waḥde zarʾa
+he: הכנתי{hekhanti}/0,1 ; אחד כחול.{ekhad kakhol}/2
+tr: Mavi bir tane/2 ; yaptım./0,1
+= 1907 I'm quite happy with it.
+pt: Eu fiquei/0 ; bem/1 ; satisfeita./2
+fa: من{man}/0 ; نسبتاً{nesbatan}/1 ; راضی‌ام.{razi-am}/2
+fw: من نسبتاً راضی‌ام || man nesbatan rāzi-am
+la: أنا{anā}/0 ; راضية{rāḍiya}/2 ; إلى حد كبير.{ilā ḥaddin kabīr}/1
+eg: أنا مبسوطة منها أوي || ana mabsūṭa minha awi
+ms: أنا كتير مبسوطة فيها || ana ktīr mabsūṭa fiya
+he: אני{ani}/0 ; די{dai}/1 ; מרוצה.{merutsa}/2
+tr: Oldukça/1 ; memnunum./0,2
+= 1908 I think I made it really pretty.
+pt: Acho que/0 ; ficou/1 ; muito bonita./2
+fa: فکر کنم{fekr konam}/0 ; خیلی قشنگ{kheyli ghashang}/2 ; درستش کردم.{dorostesh kardam}/1
+fw: فکر کنم خیلی قشنگ درستش کردم || fekr konam kheyli ghashang dorostesh kardam
+la: أظن أنني{aẓunnu annanī}/0 ; صنعتها{ṣanaʿtuhā}/1 ; جميلة جدًا.{jamīla jiddan}/2
+eg: أعتقد إني عملتها حلوة أوي || aʿtaʾid inni ʿamaltaha ḥilwa awi
+ms: بفتكر عملتها كتير حلوة || bftikir ʿmiltā ktīr ḥilwe
+he: אני חושבת{ani khoshevet}/0 ; שהכנתי אותה{she-hekhanti ota}/1 ; ממש יפה.{mamash yafe}/2
+tr: Bence/0 ; çok güzel/2 ; yaptım./1
+= 1909 After class, I went home for hotpot.
+pt: Depois da aula,/0 ; voltei para casa/1 ; para comer hot pot./2
+fa: بعد از کلاس{ba'd az kelas}/0 ; رفتم خونه{raftam khune}/1 ; هات‌پات خوردیم.{hat-pat khordim}/2
+fw: بعد از کلاس رفتم خونه هات‌پات خوردیم || ba'd az kelās raftam khune hāt-pāt khordim
+la: بعد الدرس{baʿda ad-dars}/0 ; عدتُ إلى البيت{ʿudtu ilā al-bayt}/1 ; لنأكل الهوت بوت.{li-naʾkula al-hūt būt}/2
+eg: بعد الدرس روّحت وكلنا هوت بوت || baʿd id-dars rawwaḥt w-kalna hot pot
+ms: بعد الصف رجعت ع البيت وأكلنا هوت بوت || baʿd iṣ-ṣaff rjiʿt ʿal-bēt w-akalna hot pot
+he: אחרי השיעור{akhrei ha-shiur}/0 ; חזרתי הביתה{khazarti ha-bayta}/1 ; לאכול הוט פוט.{le-ekhol hot pot}/2
+tr: Dersten sonra/0 ; eve dönüp/1 ; hot pot yedik./2
+= 1910 My cat turned into a ball too.
+pt: Meu gato/0 ; também/1 ; virou uma bolinha./2
+fa: گربه‌م{gorbam}/0 ; هم{ham}/1 ; گلوله شد.{gelule shod}/2
+fw: گربه‌م هم گلوله شد || gorbam ham gelule shod
+la: قطتي{qiṭṭatī}/0 ; أيضًا{ayḍan}/1 ; صارت كرة.{ṣārat kura}/2
+eg: قطتي كمان بقت كورة || ʾuṭṭiti kamān baʾit kōra
+ms: بسينتي كمان صارت طابة || bsēnti kamān ṣārit ṭābe
+he: החתול שלי{ha-khatul sheli}/0 ; גם{gam}/1 ; הפך לכדור.{hafakh le-kadur}/2
+tr: Kedim/0 ; de/1 ; top gibi oldu./2

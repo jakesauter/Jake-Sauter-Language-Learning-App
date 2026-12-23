@@ -1,0 +1,27 @@
+= 1902 It's been raining these days. So cold!
+vi: Mấy hôm nay/0 ; trời mưa./1 ; Lạnh quá!/2
+ja: ここ数日{koko sūjitsu}/0 ; 雨が降っていて{ame ga futte ite}/1 ; すごく寒い！{sugoku samui}/2
+= 1903 I went to a hobby class.
+vi: Tôi/0 ; đã đi học/1 ; một lớp thủ công./2
+ja: 私は{watashi wa}/0 ; 趣味の教室に{shumi no kyōshitsu ni}/2 ; 行った。{itta}/1
+= 1904 It was my first time making one.
+vi: Đây là lần đầu tiên/1 ; tôi/0 ; làm./2
+ja: 作るのは{tsukuru no wa}/2 ; 初めてだった。{hajimete datta}/0,1
+= 1905 The teacher was very patient.
+vi: Cô giáo/0 ; rất/1 ; kiên nhẫn./2
+ja: 先生は{sensei wa}/0 ; とても{totemo}/1 ; 根気強かった。{konkizuyokatta}/2
+= 1906 I made a blue one.
+vi: Tôi/0 ; làm/1 ; một quả màu xanh dương./2
+ja: 青いのを{aoi no o}/2 ; 作った。{tsukutta}/0,1
+= 1907 I'm quite happy with it.
+vi: Tôi/0 ; khá/1 ; hài lòng./2
+ja: なかなか{nakanaka}/1 ; 満足している。{manzoku shite iru}/0,2
+= 1908 I think I made it really pretty.
+vi: Tôi thấy/0 ; mình làm/1 ; đẹp lắm./2
+ja: すごく綺麗に{sugoku kirei ni}/2 ; 作れたと{tsukureta to}/1 ; 思う。{omou}/0
+= 1909 After class, I went home for hotpot.
+vi: Học xong,/0 ; tôi về nhà/1 ; ăn lẩu./2
+ja: 授業の後、{jugyō no ato}/0 ; 家に帰って{ie ni kaette}/1 ; 鍋を食べた。{nabe o tabeta}/2
+= 1910 My cat turned into a ball too.
+vi: Con mèo của tôi/0 ; cũng/1 ; cuộn tròn thành quả bóng./2
+ja: うちの猫も{uchi no neko mo}/0,1 ; 丸くなった。{maruku natta}/2

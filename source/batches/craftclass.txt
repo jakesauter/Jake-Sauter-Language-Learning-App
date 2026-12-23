@@ -1,0 +1,98 @@
+@ Cold Day Craft Class | It's been raining these days. So cold!
+g: these days / it's been raining / so cold
+y: 呢幾日/ni1 gei2 jat6/0 ; 落雨/lok6 jyu5/1 ; 好凍/hou2 dung3/2
+m: 这几天/zhè jǐ tiān/0 ; 下雨/xià yǔ/1 ; 好冷/hǎo lěng/2
+t: 该几日/kɔi21 gi55 ŋit32/0? ; 落水/lɔk32 sui55/1 ; 好冷/hɔu55 laŋ33/2
+s: Estos días/0 ; ha estado lloviendo./1 ; ¡Qué frío!/2
+f: Ces jours-ci,/0 ; il pleut./1 ; Il fait si froid !/2
+d: In den letzten Tagen/0 ; hat es geregnet./1 ; So kalt!/2
+n: From "Slow Cantonese Vlog 03". 凍 dung3 is Cantonese for cold weather and cold things; Mandarin says 冷 lěng for weather.
+nt: Taishanese says 落水 lɔk32 sui55 "falling water" for rain and 冷 laŋ33 for cold weather (Stephen Li's dictionary).
+
+@ Cold Day Craft Class | I went to a hobby class.
+g: I / went to (attend) / a hobby class
+y: 我/ngo5/0 ; 去咗上/heoi3 zo2 soeng5/1 ; 興趣班/hing3 ceoi3 baan1/2
+m: 我/wǒ/0 ; 去上了/qù shàng le/1 ; 兴趣班/xìngqù bān/2
+t: 我/ŋɔi33/0 ; 去上/hui33 siaŋ33/1? ; 兴趣班/hein33 tui33 ban335/2
+s: Fui/0,1 ; a una clase de manualidades./2
+f: J'ai suivi/0,1 ; un cours de loisirs créatifs./2
+d: Ich war/0,1 ; in einem Bastelkurs./2
+n: 興趣 hing3 ceoi3 = interest, hobby; 班 baan1 = class. 上 soeng5 "go up" also means to attend a class: 上堂, 上課.
+nt: 兴趣 hein33 tui33 and 班 ban335 "class" are in Stephen Li's dictionary.
+
+@ Cold Day Craft Class | It was my first time making one.
+g: I / first time / make
+y: 我/ngo5/0 ; 第一次/dai6 jat1 ci3/1 ; 整/zing2/2
+m: 我/wǒ/0 ; 第一次/dì yī cì/1 ; 做/zuò/2
+t: 我/ŋɔi33/0 ; 第一次/ai32 yit55 ɬu33/1 ; 整/dzein55/2
+s: Era mi/0 ; primera vez/1 ; haciendo una./2
+f: C'était ma/0 ; première fois/1 ; que j'en faisais une./2
+d: Ich habe/0 ; zum ersten Mal/1 ; eine gemacht./2
+n: The first class was 手鞠球 sau2 guk1 kau4, a thread-wrapped "hand ball" (temari). 整 zing2 = make or fix, the everyday Cantonese verb for making things.
+nt: 第一次 ai32 yit55 ɬu33 and 整 dzein55 are in Stephen Li's dictionary.
+
+@ Cold Day Craft Class | The teacher was very patient.
+g: the teacher / very has / patience
+y: 老師/lou5 si1/0 ; 好有/hou2 jau5/1 ; 耐心/noi6 sam1/2
+m: 老师/lǎoshī/0 ; 很有/hěn yǒu/1 ; 耐心/nàixīn/2
+t: 老师/lɔu55 ɬu33/0 ; 好/hɔu55/1 ; 心机/ɬim33 gi33/2
+s: La profesora/0 ; tenía mucha/1 ; paciencia./2
+f: La prof/0 ; avait beaucoup de/1 ; patience./2
+d: Die Lehrerin/0 ; hatte viel/1 ; Geduld./2
+n: 耐心 noi6 sam1 "enduring heart" = patience. Just before, she says she was a bit lea2 hae3 (clumsy, all thumbs).
+nt: Taishanese says 好心机 hɔu55 ɬim33 gi33 "good heart-machine" for patient (Stephen Li's dictionary).
+
+@ Cold Day Craft Class | I made a blue one.
+g: I / made / a blue one
+y: 我/ngo5/0 ; 整咗/zing2 zo2/1 ; 個藍色嘅/go3 laam4 sik1 ge3/2
+m: 我/wǒ/0 ; 做了/zuò le/1 ; 一个蓝色的/yí gè lánsè de/2
+t: 我/ŋɔi33/0 ; 整了/dzein55 liau55/1? ; 个蓝色嘅/kɔi33 lam22 sek55 kɔi33/2?
+s: Hice/0,1 ; una azul./2
+f: J'en ai fait/0,1 ; une bleue./2
+d: Ich habe/0 ; eine blaue/2 ; gemacht./1
+n: 嘅 ge3 after a color makes "a blue one", like 's or "one". 個 go3 here stands for 一個 "a".
+nt: 蓝 lam22 "blue" is in Stephen Li's dictionary; the rest of the sentence is not confirmed.
+
+@ Cold Day Craft Class | I'm quite happy with it.
+g: I'm / quite / satisfied
+y: 我都/ngo5 dou1/0 ; 幾/gei2/1 ; 滿意/mun5 ji3/2
+m: 我/wǒ/0 ; 挺/tǐng/1 ; 满意的/mǎnyì de/2
+t: 我都/ŋɔi33 du55/0 ; 几/gi55/1 ; 满意/mɔn55 yi33/2?
+s: Quedé/0 ; bastante/1 ; satisfecha./2
+f: J'en suis/0 ; plutôt/1 ; contente./2
+d: Ich bin/0 ; ziemlich/1 ; zufrieden./2
+n: 幾 gei2 before an adjective = "quite, fairly": 幾好 "pretty good", 幾凍 "quite cold". 都 dou1 softens it, like "actually".
+nt: 几 gi55 "quite" is in Stephen Li's dictionary; 满意 is not confirmed.
+
+@ Cold Day Craft Class | I think I made it really pretty.
+g: I think / I made it / really pretty
+y: 我覺得/ngo5 gok3 dak1/0 ; 我整得/ngo5 zing2 dak1/1 ; 好靚/hou2 leng3/2
+m: 我觉得/wǒ juéde/0 ; 我做得/wǒ zuò de/1 ; 很漂亮/hěn piàoliang/2
+t: 我谂/ŋɔi33 nam55/0 ; 我整得/ŋɔi33 dzein55 ak55/1? ; 好靓/hɔu55 liaŋ33/2?
+s: Creo que/0 ; me quedó/1 ; muy bonita./2
+f: Je trouve que/0 ; je l'ai faite/1 ; très jolie./2
+d: Ich finde,/0 ; ich habe sie/1 ; sehr schön gemacht./2
+n: The second class was 壓花枱燈 aat3 faa1 toi4 dang1, a lamp with pressed flowers. 得 dak1 after a verb tells how it turned out: 整得好靚 "made it very pretty".
+nt: Taishanese 谂 nam55 "think" is in Stephen Li's dictionary; 靓 liaŋ33 is from 靓女 "pretty girl".
+
+@ Cold Day Craft Class | After class, I went home for hotpot.
+g: after class / went home / had hotpot
+y: 上完課/soeng5 jyun4 fo3/0 ; 翻屋企/faan1 uk1 kei2/1 ; 打邊爐/daa2 bin1 lou4/2
+m: 上完课/shàng wán kè/0 ; 回家/huí jiā/1 ; 吃火锅/chī huǒguō/2
+t: 上完课/siaŋ33 yɔn22 fɔ33/0? ; 返屋企/fan33 ək55 ki55/1 ; 打边炉/a55 bein33 lu22/2
+s: Después de clase/0 ; volví a casa/1 ; a comer hot pot./2
+f: Après le cours,/0 ; je suis rentrée/1 ; manger une fondue chinoise./2
+d: Nach dem Kurs/0 ; ging ich nach Hause/1 ; zum Hotpot./2
+n: 打邊爐 daa2 bin1 lou4 "hit the side of the stove" = hotpot in Cantonese; Mandarin says 火锅 huǒguō "fire pot". The caption writes 翻 for 返 faan1 "go back".
+nt: 返屋企 fan33 ək55 ki55 and 打边炉 a55 bein33 lu22 are both in Stephen Li's dictionary.
+
+@ Cold Day Craft Class | My cat turned into a ball too.
+g: my cat / too / turned into a ball
+y: 我隻貓/ngo5 zek3 maau1/0 ; 都/dou1/1 ; 變成咗一個球/bin3 sing4 zo2 jat1 go3 kau4/2
+m: 我的猫/wǒ de māo/0 ; 也/yě/1 ; 变成了一个球/biànchéng le yí gè qiú/2
+t: 我只猫/ŋɔi33 dziak33 miu55/0? ; 都/du55/1 ; 变成个波/bein33 sein22 kɔi33 bɔ335/2?
+s: Mi gato/0 ; también/1 ; se hizo una bola./2
+f: Mon chat/0 ; aussi/1 ; s'est roulé en boule./2
+d: Meine Katze/0 ; hat sich auch/1 ; zur Kugel gerollt./2
+n: 真係好凍 "it's really so cold", so the cat curled up. 隻 zek3 is the measure word for animals; 我隻貓 = "my cat".
+nt: 猫 miu55 and 波 bɔ335 "ball" are in Stephen Li's dictionary; the sentence is not confirmed.

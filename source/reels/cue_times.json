@@ -66,5 +66,43 @@
       9.6,
       12.0
     ]
+  },
+  "DhPU_t_q1zC": {
+    "It's been raining these days. So cold!": [
+      1.5,
+      8.0
+    ],
+    "I went to a hobby class.": [
+      8.0,
+      12.0
+    ],
+    "It was my first time making one.": [
+      16.0,
+      20.0
+    ],
+    "The teacher was very patient.": [
+      22.0,
+      24.0
+    ],
+    "I made a blue one.": [
+      24.0,
+      28.5
+    ],
+    "I'm quite happy with it.": [
+      29.8,
+      31.1
+    ],
+    "I think I made it really pretty.": [
+      42.0,
+      46.3
+    ],
+    "After class, I went home for hotpot.": [
+      46.3,
+      50.9
+    ],
+    "My cat turned into a ball too.": [
+      53.1,
+      57.9
+    ]
   }
 }
