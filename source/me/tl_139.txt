@@ -1,0 +1,10 @@
+= 1969 Hello, dear passengers.
+tl: Magandang araw,/2 ; mahal naming/0 ; mga pasahero./1
+= 1970 Welcome aboard the Taiwan High Speed Rail.
+tl: Maligayang pagsakay/0,1 ; sa Taiwan High Speed Rail./2
+= 1971 This train is bound for Zuoying.
+tl: Ang tren na ito/0 ; ay papuntang/1 ; Zuoying./2
+= 1972 Have a pleasant trip.
+tl: Maligayang/0,2 ; paglalakbay./1
+= 1973 When getting off, please mind the gap between the train and the platform.
+tl: Sa pagbaba,/0,1 ; pakiingatan/2,3 ; ang puwang/6 ; sa pagitan ng/5 ; tren at plataporma./4

@@ -296,5 +296,27 @@
    27.0,
    28.2
   ]
+ },
+ "DhVFPl3NYOu": {
+  "Hello, dear passengers.": [
+   4.2,
+   5.8
+  ],
+  "Welcome aboard the Taiwan High Speed Rail.": [
+   5.8,
+   8.1
+  ],
+  "This train is bound for Zuoying.": [
+   8.1,
+   10.5
+  ],
+  "Have a pleasant trip.": [
+   23.5,
+   25.8
+  ],
+  "When getting off, please mind the gap between the train and the platform.": [
+   27.1,
+   31.4
+  ]
  }
 }

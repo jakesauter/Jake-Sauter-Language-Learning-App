@@ -1,0 +1,10 @@
+= 1969 Hello, dear passengers.
+it: Buongiorno,/2 ; gentili/0 ; passeggeri./1
+= 1970 Welcome aboard the Taiwan High Speed Rail.
+it: Benvenuti/0 ; a bordo del/1 ; treno ad alta velocità di Taiwan./2
+= 1971 This train is bound for Zuoying.
+it: Questo treno/0 ; è diretto a/1 ; Zuoying./2
+= 1972 Have a pleasant trip.
+it: Vi auguriamo/0 ; buon/2 ; viaggio./1
+= 1973 When getting off, please mind the gap between the train and the platform.
+it: Scendendo,/0,1 ; per favore/2 ; fate attenzione/3 ; allo spazio/6 ; tra/5 ; il treno e la banchina./4

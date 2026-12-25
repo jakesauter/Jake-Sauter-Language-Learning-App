@@ -1,0 +1,15 @@
+= 1969 Hello, dear passengers.
+vi: Xin chào/2 ; quý/0 ; hành khách./1
+ja: 乗客の{jōkyaku no}/1 ; 皆様、{minasama}/0 ; こんにちは。{konnichiwa}/2
+= 1970 Welcome aboard the Taiwan High Speed Rail.
+vi: Chào mừng/0 ; quý khách đến với/1 ; Đường sắt cao tốc Đài Loan./2
+ja: 台湾高速鉄道に{taiwan kōsoku tetsudō ni}/2 ; ご乗車{gojōsha}/1 ; ありがとうございます。{arigatō gozaimasu}/0
+= 1971 This train is bound for Zuoying.
+vi: Chuyến tàu này/0 ; đi/1 ; Tả Doanh./2
+ja: この列車は{kono ressha wa}/0 ; 左営{saei}/2 ; 行きです。{yuki desu}/1
+= 1972 Have a pleasant trip.
+vi: Chúc quý khách/0 ; một chuyến đi/1 ; vui vẻ./2
+ja: 快適な{kaiteki na}/2 ; 旅を{tabi o}/1 ; お楽しみください。{otanoshimi kudasai}/0
+= 1973 When getting off, please mind the gap between the train and the platform.
+vi: Khi xuống tàu,/0,1 ; xin/2 ; chú ý/3 ; khoảng trống/6 ; giữa/5 ; tàu và sân ga./4
+ja: お降りの際は、{oori no sai wa}/0,1 ; 電車とホームの{densha to hōmu no}/4 ; 間の{aida no}/5 ; 隙間に{sukima ni}/6 ; ご注意ください。{gochūi kudasai}/2,3

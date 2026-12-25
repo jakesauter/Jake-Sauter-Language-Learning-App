@@ -1,0 +1,54 @@
+@ Taiwan Train Announcement | Hello, dear passengers.
+g: every / passenger / hello
+y: 各位/gok3 wai2/0 ; 乘客，/sing4 haak3/1 ; 你好。/nei5 hou2/2
+m: 各位/gèwèi/0 ; 旅客，/lǚkè/1 ; 您好。/nín hǎo/2
+t: 各位/gɔk33 vi325/0? ; 乘客，/sein22 hak33/1? ; 你好。/ni33 hɔu55/2
+s: Hola,/2 ; estimados/0 ; pasajeros./1
+f: Bonjour,/2 ; chers/0 ; passagers./1
+d: Hallo,/2 ; liebe/0 ; Fahrgäste./1
+n: From a reel where an Australian learner recites the Taiwan High Speed Rail announcement from memory. 各位 "everyone" opens every formal announcement. Taiwan writes traditional characters: 各位旅客您好.
+nt: 你好 ni33 hɔu55 is from earlier cards; 各位 and 乘客 are guesses.
+
+@ Taiwan Train Announcement | Welcome aboard the Taiwan High Speed Rail.
+g: welcome / to ride / Taiwan High Speed Rail
+y: 歡迎/fun1 jing4/0 ; 乘搭/sing4 daap3/1 ; 台灣高鐵。/toi4 waan1 gou1 tit3/2
+m: 欢迎/huānyíng/0 ; 搭乘/dāchéng/1 ; 台湾高铁。/Táiwān gāotiě/2
+t: 欢迎/fɔn33 ŋein22/0 ; 搭/ap33/1? ; 台湾高铁。/hɔi22 van33 gɔu33 hɛt33/2?
+s: Bienvenidos/0 ; a bordo del/1 ; tren de alta velocidad de Taiwán./2
+f: Bienvenue/0 ; à bord du/1 ; train à grande vitesse de Taïwan./2
+d: Willkommen/0 ; an Bord der/1 ; Taiwan-Schnellbahn./2
+n: 高鐵 "high iron" = high-speed rail. 搭 means to ride any transport: 搭車, 搭飛機, 搭船.
+nt: 欢迎 fɔn33 ŋein22 "to welcome" is in Stephen Li's dictionary.
+
+@ Taiwan Train Announcement | This train is bound for Zuoying.
+g: this train / is bound for / Zuoying
+y: 本班列車/bun2 baan1 lit6 ce1/0 ; 開往/hoi1 wong5/1 ; 左營。/zo2 jing4/2
+m: 本列车/běn lièchē/0 ; 开往/kāiwǎng/1 ; 左营。/Zuǒyíng/2
+t: 该班火车/kɔi21 ban33 fɔ55 tsia33/0 ; 开去/hɔi33 hui33/1 ; 左营。/dɔ55 yein22/2?
+s: Este tren/0 ; va a/1 ; Zuoying./2
+f: Ce train/0 ; est à destination de/1 ; Zuoying./2
+d: Dieser Zug/0 ; fährt nach/1 ; Zuoying./2
+n: Zuoying is the southern end of the line, in Kaohsiung. 開往 "drive toward" is the formal "bound for"; in speech: 去左營.
+nt: 火车 fɔ55 tsia33 "train", 开 hɔi33, 去 hui33 and 班 ban33 are in Stephen Li's dictionary.
+
+@ Taiwan Train Announcement | Have a pleasant trip.
+g: wish you / trip / pleasant
+y: 祝你/zuk1 nei5/0 ; 旅途/leoi5 tou4/1 ; 愉快。/jyu4 faai3/2
+m: 祝您/zhù nín/0 ; 旅途/lǚtú/1 ; 愉快。/yúkuài/2
+t: 祝你/dzək55 ni33/0 ; 旅途/lui55 hu22/1? ; 愉快。/yi22 fai33/2?
+s: Les deseamos/0 ; un buen/2 ; viaje./1
+f: Nous vous souhaitons/0 ; un bon/2 ; voyage./1
+d: Wir wünschen Ihnen/0 ; eine angenehme/2 ; Reise./1
+n: 祝 "to wish" + a wish is a pattern you can reuse: 祝你生日快樂 "happy birthday", 祝你好運 "good luck".
+nt: 祝 dzək55 "to wish" is in Stephen Li's dictionary.
+
+@ Taiwan Train Announcement | When getting off, please mind the gap between the train and the platform.
+g: getting off / when / please / mind / platform and train / between / gap
+y: 落車/lok6 ce1/0 ; 嘅時候，/ge3 si4 hau6/1 ; 請/ceng2/2 ; 小心/siu2 sam1/3 ; 月台同車廂/jyut6 toi4 tung4 ce1 soeng1/4 ; 之間嘅/zi1 gaan1 ge3/5 ; 空隙。/hung1 kwik1/6
+m: 下车/xià chē/0 ; 时/shí/1 ; 请/qǐng/2 ; 注意/zhùyì/3 ; 月台与车厢/yuètái yǔ chēxiāng/4 ; 间的/jiān de/5 ; 缝隙。/fèngxì/6
+t: 落车/lɔk32 tsia33/0 ; 嘅时候，/kɛ33 si22 hɛu32/1? ; 请/tiaŋ55/2? ; 小心/ɬiau55 ɬim335/3 ; 月台同车厢/ŋut32 hɔi22 həŋ22 tsia33 ɬiaŋ33/4? ; 中间嘅/dzəŋ33 gan33 kɛ33/5 ; 罅。/liap21/6
+s: Al bajar,/0,1 ; por favor,/2 ; tengan cuidado con/3 ; el espacio/6 ; entre/5 ; el tren y el andén./4
+f: En descendant,/0,1 ; veuillez/2 ; faire attention à/3 ; l'espace/6 ; entre/5 ; le train et le quai./4
+d: Beim Aussteigen/0,1 ; achten Sie/2 ; bitte auf/3 ; den Spalt/6 ; zwischen/5 ; Zug und Bahnsteig./4
+n: Taiwan's version of "mind the gap". Mainland China says 下车 too; Cantonese says 落車 "go down from the car".
+nt: 落 lɔk32, 车 tsia33, 小心 ɬiau55 ɬim335, 中间 dzəŋ33 gan33 and 罅 liap21 "crack, gap" are in Stephen Li's dictionary.

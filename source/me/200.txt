@@ -1,0 +1,45 @@
+= 1969 Hello, dear passengers.
+pt: Olá,/2 ; caros/0 ; passageiros./1
+fa: مسافران{mosāferān-e}/1 ; گرامی،{gerāmi}/0 ; سلام.{salām}/2
+fw: مسافران گرامی، سلام. || mosāferān-e gerāmi, salām.
+la: السادة{as-sāda}/0 ; الركاب،{ar-rukkāb}/1 ; مرحبًا.{marḥaban}/2
+eg: أهلاً يا حضرات الركاب. || ahlan ya ḥaḍarāt ir-rukkāb.
+ms: مرحبا حضرات الركاب. || marḥaba ḥaḍarāt ir-rukkāb.
+he: שלום{shalom}/2 ; נוסעים{nosim}/1 ; יקרים.{yekarim}/0
+tr: Merhaba/2 ; değerli/0 ; yolcular./1
+= 1970 Welcome aboard the Taiwan High Speed Rail.
+pt: Bem-vindos/0 ; a bordo do/1 ; trem-bala de Taiwan./2
+fa: به قطار سریع‌السیر تایوان{be qatār-e sari'-ol-seyr-e tāyvān}/1,2 ; خوش آمدید.{khosh āmadid}/0
+fw: به قطار سریع‌السیر تایوان خوش اومدین. || be qatār-e sariʿ-os-seyr-e tāyvān khosh umadin.
+la: مرحبًا بكم{marḥaban bikum}/0 ; على متن{ʿalā matn}/1 ; قطار تايوان السريع.{qiṭār tāywān as-sarīʿ}/2
+eg: أهلاً بيكم في قطر تايوان السريع. || ahlan bīkum fi ʾaṭr tāywān is-sarīʿ.
+ms: أهلا فيكن عالقطار السريع بتايوان. || ahla fīkon ʿal-ʾiṭār is-sarīʿ b-tāywān.
+he: ברוכים הבאים{brukhim ha-baim}/0 ; לרכבת המהירה{la-rakevet ha-mehira}/1,2 ; של טייוואן.{shel taivan}/2
+tr: Tayvan Hızlı Treni'ne/1,2 ; hoş geldiniz./0
+= 1971 This train is bound for Zuoying.
+pt: Este trem/0 ; vai para/1 ; Zuoying./2
+fa: این قطار{in qatār}/0 ; به مقصد{be maqsad-e}/1 ; زوئینگ است.{zuoying ast}/2
+fw: این قطار به مقصد زوئینگه. || in qatār be maqsad-e zuoyinge.
+la: هذا القطار{hādhā al-qiṭār}/0 ; متجه إلى{muttajih ilā}/1 ; زوينغ.{zuwīngh}/2
+eg: القطر ده رايح زوينج. || il-ʾaṭr da rāyiḥ zuwing.
+ms: هالقطار رايح عزوينغ. || hal-ʾiṭār rāyeḥ ʿa-zuwing.
+he: הרכבת הזו{ha-rakevet ha-zo}/0 ; נוסעת ל{nosaat le}/1 ; צואויינג.{tsuoying}/2
+tr: Bu tren/0 ; Zuoying'e/2 ; gidiyor./1
+= 1972 Have a pleasant trip.
+pt: Desejamos/0 ; uma boa/2 ; viagem./1
+fa: سفر{safar-e}/1 ; خوبی{khubi}/2 ; داشته باشید.{dāshte bāshid}/0
+fw: سفر خوبی داشته باشید. || safar-e khubi dāshte bāshid.
+la: نتمنى لكم{natamannā lakum}/0 ; رحلة{riḥla}/1 ; سعيدة.{saʿīda}/2
+eg: رحلة سعيدة. || riḥla saʿīda.
+ms: رحلة سعيدة. || riḥle saʿīde.
+he: נסיעה{nesia}/1 ; נעימה!{neima}/0,2
+tr: İyi/2 ; yolculuklar/1 ; dileriz./0
+= 1973 When getting off, please mind the gap between the train and the platform.
+pt: Ao descer,/0,1 ; por favor,/2 ; cuidado com/3 ; o vão/6 ; entre/5 ; o trem e a plataforma./4
+fa: موقع پیاده شدن،{mowqe'-e piyāde shodan}/0,1 ; لطفاً{lotfan}/2 ; مراقب{morāqeb-e}/3 ; فاصله{fāsele-ye}/6 ; بین{beyn-e}/5 ; قطار و سکو باشید.{qatār o sakku bāshid}/4
+fw: موقع پیاده شدن، لطفاً مراقب فاصله بین قطار و سکو باشید. || mowqeʿ-e piyāde shodan, lotfan morāqeb-e fāsele-ye beyn-e qatār o sakku bāshid.
+la: عند النزول،{ʿinda an-nuzūl}/0,1 ; يرجى{yurjā}/2 ; الانتباه إلى{al-intibāh ilā}/3 ; الفجوة{al-fajwa}/6 ; بين{bayna}/5 ; القطار والرصيف.{al-qiṭār wa-r-raṣīf}/4
+eg: وإنت نازل، خلي بالك من الفتحة اللي بين القطر والرصيف. || w-inta nāzil, khalli bālak min il-fatḥa illi bēn il-ʾaṭr wir-raṣīf.
+ms: وإنت نازل، انتبه عالفتحة بين القطار والرصيف. || w-inta nāzel, ntebeh ʿal-fatḥa bēn il-ʾiṭār wir-raṣīf.
+he: בירידה,{bi-yerida}/0,1 ; נא{na}/2 ; להיזהר{lehizaher}/3 ; מהרווח{me-ha-revakh}/6 ; בין{bein}/5 ; הרכבת לרציף.{ha-rakevet la-ratsif}/4
+tr: İnerken/0,1 ; lütfen/2 ; tren ile peron/4 ; arasındaki/5 ; boşluğa/6 ; dikkat edin./3
