@@ -1,0 +1,99 @@
+= 2039 What should I call you?
+pt: Como/0 ; devo/1 ; te chamar?/1,2
+fa: چی{chi}/0 ; صدات کنم؟{sedāt konam}/1,2
+fw: چی صدات کنم؟ || chi sedāt konam?
+la: بماذا{bimādhā}/0 ; أناديك؟{unādīk}/1,2
+eg: أناديك بإيه؟ || anadīk bi-ēh?
+ms: شو بناديلك؟ || shu bnādīlak?
+he: איך{eikh}/0 ; לקרוא לך?{likro lekha}/1,2
+tr: Size/2 ; nasıl/0 ; hitap edeyim?/1
+= 2040 Call me Master Zhou.
+pt: Me chame de/0 ; mestre/2 ; Zhou./1
+fa: بهم بگو{behem begu}/0 ; استاد{ostād}/2 ; ژو.{zhou}/1
+fw: بهم بگو استاد ژو. || behem begu ostād zhou.
+la: ناديني{nādinī}/0 ; المعلم{al-muʿallim}/2 ; تشو.{tshū}/1
+eg: قولّي يا أسطى چو. || ʾulli ya ʾusṭa jo.
+ms: قلّي معلّم تشو. || ʾelli mʿallem tshu.
+he: תקרא לי{tikra li}/0 ; המאסטר{ha-master}/2 ; ג'ואו.{jou}/1
+tr: Bana/0 ; Usta/2 ; Zhou de./1
+= 2041 How are you so amazing?
+pt: Como você é/0 ; tão/1 ; incrível?/2
+fa: چطور{chetor}/0 ; اینقدر{inqadr}/1 ; فوق‌العاده‌ای؟{fowq-ol-ʿāde-i}/2
+fw: چطور اینقدر خفنی؟ || chetor inqadr khafani?
+la: كيف أنت{kayfa anta}/0 ; رائع{rāʾiʿ}/2 ; هكذا؟{hākadhā}/1
+eg: إزاي إنت جامد كده؟ || izzāy inta gāmid kida?
+ms: كيف إنت هيك قوي؟ || kīf inte hēk ʾawi?
+he: איך אתה{eikh ata}/0 ; כל כך{kol kakh}/1 ; מדהים?{madhim}/2
+tr: Nasıl/0 ; bu kadar/1 ; harikasın?/2
+= 2042 Do you work on the Great Wall every day?
+pt: Você trabalha/0,3 ; na Grande Muralha/2 ; todo dia?/1
+fa: هر روز{har ruz}/1 ; روی دیوار چین{ru-ye divār-e chin}/2 ; کار می‌کنی؟{kār mikoni}/0,3
+fw: هر روز رو دیوار چین کار می‌کنی؟ || har ruz ru divār-e chin kār mikoni?
+la: هل تعمل{hal taʿmal}/0,3 ; على سور الصين العظيم{ʿalā sūr aṣ-ṣīn al-ʿaẓīm}/2 ; كل يوم؟{kulla yawm}/1
+eg: إنت بتشتغل على سور الصين كل يوم؟ || inta btishtaghal ʿala sūr iṣ-ṣīn kull yōm?
+ms: إنت بتشتغل عسور الصين كل يوم؟ || inte btishtighel ʿa-sūr iṣ-ṣīn kell yōm?
+he: אתה עובד{ata oved}/0,3 ; על החומה הסינית{al ha-khoma ha-sinit}/2 ; כל יום?{kol yom}/1
+tr: Her gün/1 ; Çin Seddi'nde/2 ; mi çalışıyorsun?/0,3
+= 2043 Yup, every day, right here.
+pt: Sim,/0 ; todo dia,/1 ; bem aqui./2
+fa: آره،{āre}/0 ; هر روز،{har ruz}/1 ; همین‌جا.{hamin-jā}/2
+fw: آره، هر روز، همین‌جا. || āre, har ruz, hamin-jā.
+la: نعم،{naʿam}/0 ; كل يوم،{kulla yawm}/1 ; هنا بالضبط.{hunā biḍ-ḍabṭ}/2
+eg: أيوه، كل يوم، هنا. || aywa, kull yōm, hina.
+ms: إي، كل يوم، هون. || ē, kell yōm, hōn.
+he: כן,{ken}/0 ; כל יום,{kol yom}/1 ; בדיוק כאן.{bediyuk kan}/2
+tr: Evet,/0 ; her gün,/1 ; tam burada./2
+= 2044 Only halfway?
+pt: Só/0 ; na metade?/1
+fa: تازه{tāze}/0 ; نصفشه؟{nesfeshe}/1
+fw: تازه نصفشه؟ || tāze nesfeshe?
+la: فقط{faqaṭ}/0 ; في المنتصف؟{fī al-muntaṣaf}/1
+eg: لسه في النص؟ || lissa fi in-noṣṣ?
+ms: بعدنا بالنص؟ || baʿedna bin-noṣṣ?
+he: רק{rak}/0 ; באמצע?{ba-emtsa}/1
+tr: Daha/0 ; yarısında mıyız?/1
+= 2045 Sorry to trouble you.
+pt: Desculpa/0 ; o incômodo./1,2
+fa: واقعاً{vāqeʿan}/0 ; ببخشید{bebakhshid}/2 ; زحمت دادم.{zahmat dādam}/1
+fw: ببخشید زحمت دادم. || bebakhshid zahmat dādam.
+la: آسف حقًا{āsif ḥaqqan}/0 ; على الإزعاج.{ʿalā al-izʿāj}/1,2
+eg: آسف إني تعبتك. || āsif inni taʿʿabtak.
+ms: عذّبتك معي. || ʿazzabtak maʿi.
+he: באמת{beemet}/0 ; סליחה{slikha}/2 ; על הטרחה.{al ha-tirkha}/1
+tr: Seni/2 ; gerçekten/0 ; zahmete soktum./1
+= 2046 Not at all.
+pt: Imagina./0
+fa: خواهش می‌کنم.{khāhesh mikonam}/0
+fw: خواهش می‌کنم. || khāhesh mikonam.
+la: لا شكر على واجب.{lā shukra ʿalā wājib}/0
+eg: ولا يهمك. || wala yhimmak.
+ms: ولو. || walaw.
+he: אין בעד מה.{ein bead ma}/0
+tr: Rica ederim./0
+= 2047 Give me a high five!
+pt: Bate/1 ; aqui!/0
+fa: بزن{bezan}/1 ; قدش!{qadesh}/0
+fw: بزن قدش! || bezan qadesh!
+la: صفّق{ṣaffiq}/1 ; معي!{maʿī}/0
+eg: هات كفّك! || hāt kaffak!
+ms: كفّك! || kaffak!
+he: תן לי{ten li}/0 ; כיף!{kif}/1
+tr: Çak/1 ; bir beşlik!/0
+= 2048 It's not that crowded here.
+pt: Aqui/0 ; não tem/1 ; tanta/2 ; gente./3
+fa: اینجا{injā}/0 ; اونقدر{unqadr}/2 ; آدم{ādam}/3 ; نیست.{nist}/1
+fw: اینجا اونقدر شلوغ نیست. || injā unqadr sholugh nist.
+la: هنا{hunā}/0 ; لا يوجد{lā yūjad}/1 ; الكثير من{al-kathīr min}/2 ; الناس.{an-nās}/3
+eg: هنا مفيش ناس كتير. || hina mafīsh nās kitīr.
+ms: هون ما في كتير ناس. || hōn ma fī ktīr nās.
+he: כאן{kan}/0 ; אין{ein}/1 ; כל כך הרבה{kol kakh harbe}/2 ; אנשים.{anashim}/3
+tr: Burada/0 ; o kadar/2 ; insan/3 ; yok./1
+= 2049 This is so beautiful.
+pt: Isso/0 ; é tão/1 ; lindo./2
+fa: این{in}/0 ; خیلی{kheyli}/1 ; قشنگه.{qashange}/2
+fw: این خیلی قشنگه. || in kheyli qashange.
+la: هذا{hādhā}/0 ; جميل{jamīl}/2 ; جدًا.{jiddan}/1
+eg: ده حلو أوي. || da ḥilw awi.
+ms: هيدا كتير حلو. || hayda ktīr ḥelu.
+he: זה{ze}/0 ; כל כך{kol kakh}/1 ; יפה.{yafe}/2
+tr: Bu/0 ; çok/1 ; güzel./2

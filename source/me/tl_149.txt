@@ -1,0 +1,22 @@
+= 2039 What should I call you?
+tl: Ano/0 ; ang itatawag/1 ; ko sa iyo?/2
+= 2040 Call me Master Zhou.
+tl: Tawagin mo akong/0 ; Master/2 ; Zhou./1
+= 2041 How are you so amazing?
+tl: Paano ka/0 ; naging ganyan/1 ; kagaling?/2
+= 2042 Do you work on the Great Wall every day?
+tl: Nagtatrabaho ka ba/0,3 ; sa Great Wall/2 ; araw-araw?/1
+= 2043 Yup, every day, right here.
+tl: Oo,/0 ; araw-araw,/1 ; dito mismo./2
+= 2044 Only halfway?
+tl: Kalahati/1 ; pa lang?/0
+= 2045 Sorry to trouble you.
+tl: Pasensya na talaga/0 ; sa abala./1,2
+= 2046 Not at all.
+tl: Walang anuman./0
+= 2047 Give me a high five!
+tl: Apir/1 ; tayo!/0
+= 2048 It's not that crowded here.
+tl: Dito,/0 ; hindi/1 ; ganoon karami/2 ; ang tao./3
+= 2049 This is so beautiful.
+tl: Ang ganda/1,2 ; nito./0

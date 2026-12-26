@@ -442,5 +442,51 @@
    23.8,
    25.2
   ]
+ },
+ "DeUjSK3J1Nc": {
+  "What should I call you?": [
+   18.2,
+   19.4
+  ],
+  "Call me Master Zhou.": [
+   19.4,
+   21.2
+  ],
+  "How are you so amazing?": [
+   21.2,
+   22.4
+  ],
+  "Do you work on the Great Wall every day?": [
+   30.4,
+   32.5
+  ],
+  "Yup, every day, right here.": [
+   32.6,
+   33.7
+  ],
+  "Only halfway?": [
+   33.7,
+   34.6
+  ],
+  "Sorry to trouble you.": [
+   38.5,
+   39.8
+  ],
+  "Not at all.": [
+   44.8,
+   45.5
+  ],
+  "Give me a high five!": [
+   45.7,
+   46.6
+  ],
+  "It's not that crowded here.": [
+   52.8,
+   54.0
+  ],
+  "This is so beautiful.": [
+   59.3,
+   60.4
+  ]
  }
 }

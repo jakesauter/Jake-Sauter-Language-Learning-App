@@ -1,0 +1,120 @@
+@ Great Wall Guide | What should I call you?
+g: how / to address / you
+y: 點/dim2/0 ; 稱呼/cing1 fu1/1 ; 你呀？/nei5 aa3/2
+m: 怎么/zěnme/0 ; 称呼/chēnghu/1 ; 你呢？/nǐ ne/2
+t: 点/iam55/0? ; 称呼/tsein33 fu33/1? ; 你啊？/ni33 a33/2
+s: ¿Cómo/0 ; te llamo?/1,2
+f: Comment/0 ; je t'appelle ?/1,2
+d: Wie/0 ; soll ich dich/2 ; nennen?/1
+n: From a reel of a hiker led along the unrestored Great Wall by a local guide. 怎么称呼你 is the polite way to ask someone's name: "how should I address you?"
+nt: 点 iam55 is in Stephen Li's dictionary; 称呼 is a guess.
+
+@ Great Wall Guide | Call me Master Zhou.
+g: call me / Zhou / master
+y: 叫我/giu3 ngo5/0 ; 周/zau1/1 ; 師傅。/si1 fu2/2
+m: 我叫/wǒ jiào/0 ; 周/Zhōu/1 ; 师傅。/shīfu/2
+t: 叫我/diu33 ŋɔi33/0 ; 周/dziu33/1 ; 师傅。/ɬu33 fu325/2
+s: Llámame/0 ; maestro/2 ; Zhou./1
+f: Appelle-moi/0 ; maître/2 ; Zhou./1
+d: Nenn mich/0 ; Meister/2 ; Zhou./1
+n: 師傅 "master" is a respectful title for a skilled worker: drivers, cooks, guides. Surname comes first: 周師傅.
+nt: 叫 diu33, 周 dziu33 and 师傅 ɬu33 fu325 are in Stephen Li's dictionary.
+
+@ Great Wall Guide | How are you so amazing?
+g: how are you / so / amazing
+y: 你點解/nei5 dim2 gaai2/0 ; 咁/gam3/1 ; 犀利㗎？/sai1 lei6 gaa3/2
+m: 你怎么/nǐ zěnme/0 ; 那么/nàme/1 ; 厉害？/lìhai/2
+t: 你点解/ni33 iam55 gai55/0? ; 咁/gam33/1 ; 犀利啊？/sai33 li325 a33/2
+s: ¿Cómo eres/0 ; tan/1 ; increíble?/2
+f: Comment tu es/0 ; si/1 ; incroyable ?/2
+d: Wie bist du/0 ; so/1 ; krass?/2
+n: The guide is in his sixties, hiking fast with a drink in hand. 厲害 / 犀利 = impressive, amazing.
+nt: 犀利 sai33 li325 "terrific, amazing" is in Stephen Li's dictionary.
+
+@ Great Wall Guide | Do you work on the Great Wall every day?
+g: you / every day / on the Great Wall / work
+y: 你係唔係/nei5 hai6 m4 hai6/0 ; 日日/jat6 jat6/1 ; 喺長城/hai2 coeng4 sing4/2 ; 做嘢？/zou6 je5/3
+m: 你是/nǐ shì/0 ; 天天都/tiāntiān dōu/1 ; 在长城上面/zài Chángchéng shàngmiàn/2 ; 工作吗？/gōngzuò ma/3
+t: 你系唔系/ni33 hai32 m22 hai32/0 ; 日日/ŋit33 ŋit21/1 ; 喺长城/hai55 tsiaŋ22 sein22/2? ; 做嘢？/du33 yia33/3
+s: ¿Trabajas/0,3 ; en la Gran Muralla/2 ; todos los días?/1
+f: Tu travailles/0,3 ; sur la Grande Muraille/2 ; tous les jours ?/1
+d: Arbeitest du/0,3 ; jeden Tag/1 ; auf der Großen Mauer?/2
+n: 長城 "long wall" = the Great Wall. 天天 / 日日 "day day" = every day.
+nt: 日日 ŋit33 ŋit21 "every day" is in Stephen Li's dictionary; 长城 is a guess.
+
+@ Great Wall Guide | Yup, every day, right here.
+g: yes / every day / right here
+y: 係呀，/hai6 aa3/0 ; 日日/jat6 jat6/1 ; 都喺度。/dou1 hai2 dou6/2
+m: 对啊，/duì a/0 ; 天天/tiāntiān/1 ; 就在这里。/jiù zài zhèlǐ/2
+t: 系啊，/hai32 a33/0 ; 日日/ŋit33 ŋit21/1 ; 都喺该处。/u33 hai55 kɔi21 tsi33/2?
+s: Sí,/0 ; todos los días,/1 ; aquí mismo./2
+f: Oui,/0 ; tous les jours,/1 ; juste ici./2
+d: Ja,/0 ; jeden Tag,/1 ; genau hier./2
+n: 對啊 "right" is a casual yes in Mandarin.
+nt: 日日 and 喺 hai55 are from earlier cards.
+
+@ Great Wall Guide | Only halfway?
+g: only / half
+y: 先/sin1/0 ; 一半咋？/jat1 bun3 zaa3/1
+m: 才/cái/0 ; 一半嘛？/yíbàn ma/1
+t: 正/dziaŋ33/0? ; 一半啊？/yit55 bɔn21 a33/1
+s: ¿Solo/0 ; la mitad?/1
+f: Seulement/0 ; la moitié ?/1
+d: Erst/0 ; die Hälfte?/1
+n: 才 / 先 "only (so far)": less than you expected.
+nt: 一半 yit55 bɔn21 "half" is in Stephen Li's dictionary; 正 for "only" is a guess.
+
+@ Great Wall Guide | Sorry to trouble you.
+g: really / trouble / you
+y: 真係/zan1 hai6/0 ; 麻煩/maa4 faan4/1 ; 晒你。/saai3 nei5/2
+m: 真的/zhēn de/0 ; 麻烦/máfan/1 ; 你了。/nǐ le/2
+t: 真系/dzin33 hai32/0 ; 麻烦/ma22 fan22/1? ; 你。/ni33/2
+s: Perdona/0 ; las molestias/1 ; que te causo./2
+f: Désolé/0 ; de te/2 ; déranger./1
+d: Tut mir echt leid,/0 ; dass ich dir/2 ; Umstände mache./1
+n: The guide carries the hiker's heavy bag. 麻煩你 "trouble you" works as both "sorry for the bother" and "please".
+nt: 真系 dzin33 hai32 "really" is in Stephen Li's dictionary.
+
+@ Great Wall Guide | Not at all.
+g: not at all
+y: 唔使客氣。/m4 sai2 haak3 hei3/0
+m: 哪里哪里。/nǎli nǎli/0
+t: 唔使客气。/m22 sɔi55 hak33 hi33/0?
+s: No es nada./0
+f: Pas de quoi./0
+d: Keine Ursache./0
+n: The modest reply to "thank you": Mandarin 哪里 "where?" (as in "where did I do anything?"); Cantonese 唔使客氣 "no need to be polite".
+nt: 唔使 m22 sɔi55 "need not" is in Stephen Li's dictionary.
+
+@ Great Wall Guide | Give me a high five!
+g: give me / high five
+y: 同我/tung4 ngo5/0 ; 擊掌！/gik1 zoeng2/1
+m: 给我/gěi wǒ/0 ; 击掌！/jīzhǎng/1
+t: 同我/həŋ22 ŋɔi33/0 ; 击掌！/gɛk55 dziaŋ55/1?
+s: ¡Choca/1 ; esos cinco!/0
+f: Tope/1 ; là !/0
+d: Gib mir/0 ; fünf!/1
+n: 擊掌 "strike palms" = high five.
+nt: 同我 həŋ22 ŋɔi33 is from earlier cards; 击掌 is a guess.
+
+@ Great Wall Guide | It's not that crowded here.
+g: here / there aren't / that many / people
+y: 呢度/ni1 dou6/0 ; 冇/mou5/1 ; 咁多/gam3 do1/2 ; 人。/jan4/3
+m: 这里/zhèlǐ/0 ; 没有/méiyǒu/1 ; 那么多/nàme duō/2 ; 人。/rén/3
+t: 该处/kɔi21 tsi33/0 ; 冇/mɔu33/1 ; 咁多/gam33 ɔ33/2? ; 人。/ŋin22/3
+s: Aquí/0 ; no hay/1 ; tanta/2 ; gente./3
+f: Ici,/0 ; il n'y a pas/1 ; autant de/2 ; monde./3
+d: Hier/0 ; sind nicht/1 ; so viele/2 ; Leute./3
+n: The unrestored wall is much quieter than the tourist sections. 冇咁多 "not that many".
+nt: 冇 mɔu33 is in Stephen Li's dictionary; 该处 "here" is from earlier cards.
+
+@ Great Wall Guide | This is so beautiful.
+g: this / so / beautiful
+y: 呢個/ni1 go3/0 ; 好/hou2/1 ; 靚。/leng3/2
+m: 这个/zhège/0 ; 好/hǎo/1 ; 漂亮。/piàoliang/2
+t: 尼个/nai55 gɔi33/0 ; 好/hɔu55/1 ; 靓。/liaŋ33/2
+s: Esto/0 ; es tan/1 ; bonito./2
+f: C'est/0 ; tellement/1 ; beau./2
+d: Das ist/0 ; so/1 ; schön./2
+n: Mandarin 漂亮 piàoliang; Cantonese 靚 leng3, as in 靚仔 "handsome guy".
+nt: 靓 liaŋ33 is from earlier cards.

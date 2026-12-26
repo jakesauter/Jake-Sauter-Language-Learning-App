@@ -1,0 +1,33 @@
+= 2039 What should I call you?
+vi: Tôi nên/0 ; gọi/1 ; anh là gì?/2
+ja: 何と{nan to}/0 ; お呼びすれば{oyobi sureba}/1,2 ; いいですか？{ii desu ka}/0
+= 2040 Call me Master Zhou.
+vi: Cứ gọi tôi là/0 ; thầy/2 ; Châu./1
+ja: 周{shū}/1 ; 師匠と{shishō to}/2 ; 呼んで。{yonde}/0
+= 2041 How are you so amazing?
+vi: Sao anh/0 ; giỏi/2 ; thế?/1
+ja: どうして{dōshite}/0 ; そんなに{sonna ni}/1 ; すごいの？{sugoi no}/2
+= 2042 Do you work on the Great Wall every day?
+vi: Anh làm việc/0,3 ; trên Vạn Lý Trường Thành/2 ; mỗi ngày à?/1
+ja: 毎日{mainichi}/1 ; 万里の長城で{banri no chōjō de}/2 ; 働いているの？{hataraite iru no}/0,3
+= 2043 Yup, every day, right here.
+vi: Ừ,/0 ; ngày nào cũng/1 ; ở đây./2
+ja: うん、{un}/0 ; 毎日{mainichi}/1 ; ここだよ。{koko da yo}/2
+= 2044 Only halfway?
+vi: Mới/0 ; được một nửa thôi à?/1
+ja: まだ{mada}/0 ; 半分？{hanbun}/1
+= 2045 Sorry to trouble you.
+vi: Thật/0 ; phiền/1 ; anh quá./2
+ja: 本当に{hontō ni}/0 ; ご迷惑を{gomeiwaku o}/1 ; おかけしました。{okake shimashita}/2
+= 2046 Not at all.
+vi: Không có gì./0
+ja: いえいえ。{ieie}/0
+= 2047 Give me a high five!
+vi: Đập tay/1 ; nào!/0
+ja: ハイタッチ{haitatchi}/1 ; しよう！{shiyō}/0
+= 2048 It's not that crowded here.
+vi: Ở đây/0 ; không/1 ; đông/2,3 ; lắm./2
+ja: ここは{koko wa}/0 ; そんなに{sonna ni}/2 ; 人が{hito ga}/3 ; 多くない。{ōkunai}/1
+= 2049 This is so beautiful.
+vi: Cái này/0 ; đẹp/2 ; quá./1
+ja: これ、{kore}/0 ; すごく{sugoku}/1 ; きれい。{kirei}/2

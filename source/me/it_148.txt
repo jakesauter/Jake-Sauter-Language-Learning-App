@@ -1,0 +1,22 @@
+= 2039 What should I call you?
+it: Come/0 ; ti chiamo?/1,2
+= 2040 Call me Master Zhou.
+it: Chiamami/0 ; maestro/2 ; Zhou./1
+= 2041 How are you so amazing?
+it: Come fai a essere/0 ; così/1 ; incredibile?/2
+= 2042 Do you work on the Great Wall every day?
+it: Lavori/0,3 ; sulla Grande Muraglia/2 ; ogni giorno?/1
+= 2043 Yup, every day, right here.
+it: Sì,/0 ; ogni giorno,/1 ; proprio qui./2
+= 2044 Only halfway?
+it: Solo/0 ; a metà?/1
+= 2045 Sorry to trouble you.
+it: Scusa davvero/0 ; il disturbo./1,2
+= 2046 Not at all.
+it: Figurati./0
+= 2047 Give me a high five!
+it: Dammi/0 ; il cinque!/1
+= 2048 It's not that crowded here.
+it: Qui/0 ; non c'è/1 ; così tanta/2 ; gente./3
+= 2049 This is so beautiful.
+it: Questo/0 ; è così/1 ; bello./2
