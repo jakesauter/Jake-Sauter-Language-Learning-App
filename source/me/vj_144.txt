@@ -1,0 +1,18 @@
+= 1994 The plate is spotless.
+vi: Cái đĩa/0 ; sạch bóng./1
+ja: お皿は{osara wa}/0 ; ピカピカ。{pikapika}/1
+= 1995 The plate is clean.
+vi: Cái đĩa/0 ; sạch./1,2
+ja: お皿は{osara wa}/0 ; きれい。{kirei}/1,2
+= 1996 The plate is a little dirty.
+vi: Cái đĩa/0 ; hơi/1 ; bẩn./2
+ja: お皿は{osara wa}/0 ; ちょっと{chotto}/1 ; 汚い。{kitanai}/2
+= 1997 The plate is quite dirty.
+vi: Cái đĩa/0 ; khá/1 ; bẩn./2
+ja: お皿は{osara wa}/0 ; かなり{kanari}/1 ; 汚い。{kitanai}/2
+= 1998 The plate is extremely dirty.
+vi: Cái đĩa/0 ; bẩn kinh khủng./1
+ja: お皿は{osara wa}/0 ; めちゃくちゃ汚い。{mechakucha kitanai}/1
+= 1999 The plate is filthy.
+vi: Cái đĩa/0 ; bẩn thỉu./1
+ja: お皿は{osara wa}/0 ; ドロドロ。{dorodoro}/1

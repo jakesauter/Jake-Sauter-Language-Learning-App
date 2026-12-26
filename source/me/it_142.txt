@@ -1,0 +1,12 @@
+= 1994 The plate is spotless.
+it: Il piatto/0 ; è impeccabile./1
+= 1995 The plate is clean.
+it: Il piatto/0 ; è/1 ; pulito./2
+= 1996 The plate is a little dirty.
+it: Il piatto/0 ; è un po'/1 ; sporco./2
+= 1997 The plate is quite dirty.
+it: Il piatto/0 ; è piuttosto/1 ; sporco./2
+= 1998 The plate is extremely dirty.
+it: Il piatto/0 ; è sporchissimo./1
+= 1999 The plate is filthy.
+it: Il piatto/0 ; fa schifo./1

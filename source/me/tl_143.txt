@@ -1,0 +1,12 @@
+= 1994 The plate is spotless.
+tl: Kumikinang sa linis/1 ; ang plato./0
+= 1995 The plate is clean.
+tl: Malinis/1,2 ; ang plato./0
+= 1996 The plate is a little dirty.
+tl: Medyo/1 ; marumi/2 ; ang plato./0
+= 1997 The plate is quite dirty.
+tl: Talagang/1 ; marumi/2 ; ang plato./0
+= 1998 The plate is extremely dirty.
+tl: Napakarumi/1 ; ng plato./0
+= 1999 The plate is filthy.
+tl: Ang dumi-dumi/1 ; ng plato./0

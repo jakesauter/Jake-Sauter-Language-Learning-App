@@ -1,0 +1,54 @@
+= 1994 The plate is spotless.
+pt: O prato/0 ; está impecável./1
+fa: بشقاب{boshqāb}/0 ; برق می‌زند.{barq mizanad}/1
+fw: بشقاب برق می‌زنه. || boshqāb barq mizane.
+la: الصحن{aṣ-ṣaḥn}/0 ; نظيف تمامًا.{naẓīf tamāman}/1
+eg: الطبق بيلمع. || iṭ-ṭabaʾ biylammaʿ.
+ms: الصحن بيلمع. || iṣ-ṣaḥn biylammeʿ.
+he: הצלחת{ha-tsalakhat}/0 ; נקייה לגמרי.{nekiya legamrei}/1
+tr: Tabak/0 ; tertemiz./1
+= 1995 The plate is clean.
+pt: O prato/0 ; está/1 ; limpo./2
+fa: بشقاب{boshqāb}/0 ; تمیز{tamiz}/2 ; است.{ast}/1
+fw: بشقاب تمیزه. || boshqāb tamize.
+la: الصحن{aṣ-ṣaḥn}/0 ; نظيف.{naẓīf}/1,2
+eg: الطبق نضيف. || iṭ-ṭabaʾ naḍīf.
+ms: الصحن نضيف. || iṣ-ṣaḥn nḍīf.
+he: הצלחת{ha-tsalakhat}/0 ; נקייה.{nekiya}/1,2
+tr: Tabak/0 ; temiz./1,2
+= 1996 The plate is a little dirty.
+pt: O prato/0 ; está um pouco/1 ; sujo./2
+fa: بشقاب{boshqāb}/0 ; یه کم{ye kam}/1 ; کثیفه.{kasife}/2
+fw: بشقاب یه کم کثیفه. || boshqāb ye kam kasife.
+la: الصحن{aṣ-ṣaḥn}/0 ; متسخ{mutasakh}/2 ; قليلًا.{qalīlan}/1
+eg: الطبق وسخ شوية. || iṭ-ṭabaʾ wisikh shwayya.
+ms: الصحن وسخ شوي. || iṣ-ṣaḥn wseikh shway.
+he: הצלחת{ha-tsalakhat}/0 ; קצת{ktsat}/1 ; מלוכלכת.{melukhlekhet}/2
+tr: Tabak/0 ; biraz/1 ; kirli./2
+= 1997 The plate is quite dirty.
+pt: O prato/0 ; está bem/1 ; sujo./2
+fa: بشقاب{boshqāb}/0 ; نسبتاً{nesbatan}/1 ; کثیفه.{kasife}/2
+fw: بشقاب نسبتاً کثیفه. || boshqāb nesbatan kasife.
+la: الصحن{aṣ-ṣaḥn}/0 ; متسخ{mutasakh}/2 ; إلى حد ما.{ilā ḥaddin mā}/1
+eg: الطبق وسخ قوي. || iṭ-ṭabaʾ wisikh ʾawi.
+ms: الصحن وسخ كتير. || iṣ-ṣaḥn wseikh ktīr.
+he: הצלחת{ha-tsalakhat}/0 ; די{dei}/1 ; מלוכלכת.{melukhlekhet}/2
+tr: Tabak/0 ; epey/1 ; kirli./2
+= 1998 The plate is extremely dirty.
+pt: O prato/0 ; está sujíssimo./1
+fa: بشقاب{boshqāb}/0 ; خیلی کثیفه.{kheyli kasife}/1
+fw: بشقاب خیلی کثیفه. || boshqāb kheyli kasife.
+la: الصحن{aṣ-ṣaḥn}/0 ; متسخ جدًا.{mutasakh jiddan}/1
+eg: الطبق وسخ جدًا. || iṭ-ṭabaʾ wisikh giddan.
+ms: الصحن وسخ كتير كتير. || iṣ-ṣaḥn wseikh ktīr ktīr.
+he: הצלחת{ha-tsalakhat}/0 ; מלוכלכת מאוד.{melukhlekhet meod}/1
+tr: Tabak/0 ; çok kirli./1
+= 1999 The plate is filthy.
+pt: O prato/0 ; está nojento./1
+fa: بشقاب{boshqāb}/0 ; چندش‌آوره.{chandesh-āvare}/1
+fw: بشقاب حال‌به‌هم‌زنه. || boshqāb hāl-be-ham-zane.
+la: الصحن{aṣ-ṣaḥn}/0 ; قذر.{qadhir}/1
+eg: الطبق مقرف. || iṭ-ṭabaʾ muʾrif.
+ms: الصحن بيقرّف. || iṣ-ṣaḥn biʾarref.
+he: הצלחת{ha-tsalakhat}/0 ; מגעילה.{magila}/1
+tr: Tabak/0 ; iğrenç./1

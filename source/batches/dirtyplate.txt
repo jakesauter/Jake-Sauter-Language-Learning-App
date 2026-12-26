@@ -1,0 +1,65 @@
+@ How Dirty Is It? | The plate is spotless.
+g: the plate / is spotless
+y: 隻碟/zek3 dip2/0 ; 乾乾淨淨。/gon1 gon1 zeng6 zeng6/1
+m: 盘子/pánzi/0 ; 干干净净的。/gāngān jìngjìng de/1
+t: 只碟/dziak33 iap325/0 ; 干干净净。/gɔn33 gɔn33 diaŋ32 diaŋ32/1?
+s: El plato/0 ; está impecable./1
+f: L'assiette/0 ; est impeccable./1
+d: Der Teller/0 ; ist blitzsauber./1
+n: From a Spanish post ranking a plate from impecable to hecho un asco. Doubling an adjective (乾乾淨淨) makes it vivid: "squeaky clean".
+nt: 只 dziak33, 碟 iap325 and 干净 gɔn33 diaŋ32 are in Stephen Li's dictionary; the doubled form is a guess.
+
+@ How Dirty Is It? | The plate is clean.
+g: the plate / is / clean
+y: 隻碟/zek3 dip2/0 ; 好/hou2/1 ; 乾淨。/gon1 zeng6/2
+m: 盘子/pánzi/0 ; 很/hěn/1 ; 干净。/gānjìng/2
+t: 只碟/dziak33 iap325/0 ; 好/hɔu55/1 ; 干净。/gɔn33 diaŋ32/2
+s: El plato/0 ; está/1 ; limpio./2
+f: L'assiette/0 ; est/1 ; propre./2
+d: Der Teller/0 ; ist/1 ; sauber./2
+n: Chinese adjectives need a word like 好/很 before them where English uses "is". Spanish uses estar for states: está limpio.
+nt: 干净 gɔn33 diaŋ32 "clean" is in Stephen Li's dictionary.
+
+@ How Dirty Is It? | The plate is a little dirty.
+g: the plate / is a little / dirty
+y: 隻碟/zek3 dip2/0 ; 有啲/jau5 di1/1 ; 污糟。/wu1 zou1/2
+m: 盘子/pánzi/0 ; 有点/yǒudiǎn/1 ; 脏。/zāng/2
+t: 只碟/dziak33 iap325/0 ; 有啲/yiu33 nit55/1? ; 邋遢。/lat32 tat33/2
+s: El plato/0 ; está un poco/1 ; sucio./2
+f: L'assiette/0 ; est un peu/1 ; sale./2
+d: Der Teller/0 ; ist ein bisschen/1 ; schmutzig./2
+n: 有啲 / 有点 "a bit" is for things you don't like: 有点脏, 有点贵. Cantonese dirty is 污糟; Taishanese uses 邋遢.
+nt: 邋遢 lat32 tat33 "dirty" is in Stephen Li's dictionary; 有啲 is from earlier cards.
+
+@ How Dirty Is It? | The plate is quite dirty.
+g: the plate / is quite / dirty
+y: 隻碟/zek3 dip2/0 ; 幾/gei2/1 ; 污糟。/wu1 zou1/2
+m: 盘子/pánzi/0 ; 挺/tǐng/1 ; 脏的。/zāng de/2
+t: 只碟/dziak33 iap325/0 ; 几/gi55/1 ; 邋遢。/lat32 tat33/2
+s: El plato/0 ; está bastante/1 ; sucio./2
+f: L'assiette/0 ; est assez/1 ; sale./2
+d: Der Teller/0 ; ist ziemlich/1 ; schmutzig./2
+n: 幾 / 几 before an adjective = "quite": 幾好 "pretty good".
+nt: 几 gi55 "quite, somewhat" is in Stephen Li's dictionary.
+
+@ How Dirty Is It? | The plate is extremely dirty.
+g: the plate / is extremely dirty
+y: 隻碟/zek3 dip2/0 ; 污糟到死。/wu1 zou1 dou3 sei2/1
+m: 盘子/pánzi/0 ; 脏死了。/zāng sǐ le/1
+t: 只碟/dziak33 iap325/0 ; 邋遢到死。/lat32 tat33 ɔu33 ɬi55/1?
+s: El plato/0 ; está sucísimo./1
+f: L'assiette/0 ; est super sale./1
+d: Der Teller/0 ; ist total dreckig./1
+n: Spanish -ísimo = "extremely": sucísimo, buenísimo. Chinese uses 死 "to death" the same way: 脏死了.
+nt: 死 ɬi55 is in Stephen Li's dictionary; 到死 "extremely" is a guess from Cantonese.
+
+@ How Dirty Is It? | The plate is filthy.
+g: the plate / is filthy
+y: 隻碟/zek3 dip2/0 ; 污糟邋遢。/wu1 zou1 laat6 taat3/1
+m: 盘子/pánzi/0 ; 脏得一塌糊涂。/zāng de yìtāhútú/1
+t: 只碟/dziak33 iap325/0 ; 揦鲊。/la21 dza55/1
+s: El plato/0 ; está hecho un asco./1
+f: L'assiette/0 ; est dégoûtante./1
+d: Der Teller/0 ; ist ekelhaft dreckig./1
+n: Spanish hecho un asco "turned into a disgust". Cantonese stacks two words for dirty: 污糟邋遢. Mandarin 一塌糊涂 "a complete mess".
+nt: 揦鲊 la21 dza55 "dirty" is in Stephen Li's dictionary.
