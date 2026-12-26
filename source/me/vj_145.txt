@@ -1,0 +1,21 @@
+= 2000 Computer
+vi: Máy tính/0,1
+ja: パソコン{pasokon}/0,1
+= 2001 TV
+vi: Ti vi/0,1
+ja: テレビ{terebi}/0,1
+= 2002 Elevator
+vi: Thang máy/0,1
+ja: エレベーター{erebētā}/0,1
+= 2003 Movie
+vi: Phim/0,1
+ja: 映画{eiga}/0,1
+= 2004 Electric toothbrush
+vi: Bàn chải đánh răng/1 ; điện/0
+ja: 電動{dendō}/0 ; 歯ブラシ{haburashi}/1
+= 2005 Electric curtains
+vi: Rèm cửa/1 ; điện/0
+ja: 電動{dendō}/0 ; カーテン{kāten}/1
+= 2006 Electric sofa
+vi: Ghế sofa/1 ; điện/0
+ja: 電動{dendō}/0 ; ソファ{sofa}/1

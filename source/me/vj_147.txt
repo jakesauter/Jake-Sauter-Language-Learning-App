@@ -1,0 +1,24 @@
+= 2016 Uncooked rice
+vi: Gạo/0,1
+ja: お米{okome}/0,1
+= 2017 Cooked rice
+vi: Cơm/0,1
+ja: ご飯{gohan}/0,1
+= 2018 Rice noodles
+vi: Bún/0,1
+ja: ビーフン{bīfun}/0,1
+= 2019 Rice porridge
+vi: Cháo/0,1
+ja: お粥{okayu}/0,1
+= 2020 Sticky rice
+vi: Gạo nếp/0,1
+ja: もち米{mochigome}/0,1
+= 2021 Corn
+vi: Ngô/0,1
+ja: とうもろこし{tōmorokoshi}/0,1
+= 2022 Millet
+vi: Kê/0,1
+ja: 粟{awa}/0,1
+= 2023 Rice ball
+vi: Cơm nắm/0,1
+ja: おにぎり{onigiri}/0,1

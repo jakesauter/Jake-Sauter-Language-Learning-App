@@ -1,0 +1,76 @@
+@ Electric Words | Computer
+g: electric / brain
+y: 電/din6/0 ; 腦/nou5/1
+m: 电/diàn/0 ; 脑/nǎo/1
+t: 电/ein32/0 ; 脑/nɔu55/1
+s: La computadora/0,1
+f: L'ordinateur/0,1
+d: Der Computer/0,1
+n: From an HSK teaching reel: learn 電 "electric" once and build words. 電 + 腦 "brain" = computer.
+nt: 电脑 ein32 nɔu55 "computer" is in Stephen Li's dictionary.
+
+@ Electric Words | TV
+g: electric / vision
+y: 電/din6/0 ; 視/si6/1
+m: 电/diàn/0 ; 视/shì/1
+t: 电/ein32/0 ; 视/si32/1
+s: La tele/0,1
+f: La télé/0,1
+d: Der Fernseher/0,1
+n: 電 + 視 "look, vision" = television. Watch TV: 睇電視 tai2 din6 si6 / 看电视 kàn diànshì.
+nt: 电视 ein32 si32 "television" is in Stephen Li's dictionary.
+
+@ Electric Words | Elevator
+g: electric / stairs
+y: 電/din6/0 ; 梯/tai1/1
+m: 电/diàn/0 ; 梯/tī/1
+t: 电/ein32/0 ; 梯/hai33/1?
+s: El ascensor/0,1
+f: L'ascenseur/0,1
+d: Der Aufzug/0,1
+n: 電 + 梯 "ladder, stairs" = elevator. In Hong Kong people usually say 𨋢 lip1, from English "lift".
+nt: 电 ein32 is in Stephen Li's dictionary; 梯 hai33 is a guess.
+
+@ Electric Words | Movie
+g: electric / shadow
+y: 電/din6/0 ; 影/jing2/1
+m: 电/diàn/0 ; 影/yǐng/1
+t: 电/ein32/0 ; 影/yein55/1
+s: La película/0,1
+f: Le film/0,1
+d: Der Film/0,1
+n: 電 + 影 "shadow" = movie: moving shadows made by electricity. Watch a movie: 睇戲 tai2 hei3 in Cantonese, 看电影 kàn diànyǐng in Mandarin.
+nt: 影 yein55 "shadow" is in Stephen Li's dictionary.
+
+@ Electric Words | Electric toothbrush
+g: electric / toothbrush
+y: 電動/din6 dung6/0 ; 牙刷/ngaa4 caat2/1
+m: 电动/diàndòng/0 ; 牙刷/yáshuā/1
+t: 电动/ein32 əŋ32/0 ; 牙刷/ŋa22 tsat215/1
+s: El cepillo de dientes/1 ; eléctrico/0
+f: La brosse à dents/1 ; électrique/0
+d: Die elektrische/0 ; Zahnbürste/1
+n: Not 電牙刷! For gadgets that move by electricity use 電動 "electric-powered". Most words after 電動 are two characters.
+nt: 牙刷 ŋa22 tsat215 "toothbrush" is in Stephen Li's dictionary; 动 əŋ32 is from 自动/运动.
+
+@ Electric Words | Electric curtains
+g: electric / curtains
+y: 電動/din6 dung6/0 ; 窗簾/coeng1 lim2/1
+m: 电动/diàndòng/0 ; 窗帘/chuānglián/1
+t: 电动/ein32 əŋ32/0 ; 窗帘/tɔŋ33 liam225/1
+s: Las cortinas/1 ; eléctricas/0
+f: Les rideaux/1 ; électriques/0
+d: Elektrische/0 ; Vorhänge/1
+n: 窗 window + 簾 screen = curtain.
+nt: 窗帘 tɔŋ33 liam225 "window curtain" is in Stephen Li's dictionary.
+
+@ Electric Words | Electric sofa
+g: electric / sofa
+y: 電動/din6 dung6/0 ; 梳化/so1 faa2/1
+m: 电动/diàndòng/0 ; 沙发/shāfā/1
+t: 电动/ein32 əŋ32/0 ; 梳化/sɔ55 fa215/1
+s: El sofá/1 ; eléctrico/0
+f: Le canapé/1 ; électrique/0
+d: Das elektrische/0 ; Sofa/1
+n: Both words for sofa are borrowed from English: Mandarin 沙发 shāfā, Cantonese and Taishanese 梳化 so1 faa2.
+nt: 梳化 sɔ55 fa215 "sofa" is in Stephen Li's dictionary.

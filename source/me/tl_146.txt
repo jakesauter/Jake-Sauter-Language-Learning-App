@@ -1,0 +1,16 @@
+= 2016 Uncooked rice
+tl: Bigas/0,1
+= 2017 Cooked rice
+tl: Kanin/0,1
+= 2018 Rice noodles
+tl: Bihon/0,1
+= 2019 Rice porridge
+tl: Lugaw/0,1
+= 2020 Sticky rice
+tl: Malagkit/0,1
+= 2021 Corn
+tl: Mais/0,1
+= 2022 Millet
+tl: Dawa/0,1
+= 2023 Rice ball
+tl: Bola/1 ; ng kanin/0

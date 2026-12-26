@@ -1,0 +1,18 @@
+= 2007 What would you like?
+it: Cosa/2 ; prendi?/0,1
+= 2008 Let me take a look.
+it: Fammi/0 ; dare un'occhiata./1
+= 2009 Excuse me, quick question.
+it: Scusi,/0 ; una/1 ; domanda./2
+= 2010 It's my first time eating here.
+it: È/0 ; la mia prima volta/1 ; che mangio/3 ; qui./2
+= 2011 Wow, your Chinese is so good!
+it: Wow,/0 ; il tuo cinese/1 ; è così buono!/2
+= 2012 Do you have any recommendations?
+it: Ha/0 ; qualcosa/1 ; di buono/2 ; da consigliare/3 ; da mangiare?/4
+= 2013 Your Chinese is better than my son's.
+it: Il tuo cinese/0 ; è migliore di/1 ; quello di mio figlio./2
+= 2014 French toast and Hong Kong milk tea.
+it: French toast/0 ; e/1 ; tè al latte di Hong Kong./2
+= 2015 So yummy!
+it: Che/0 ; buono!/1

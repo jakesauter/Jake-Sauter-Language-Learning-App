@@ -1,0 +1,72 @@
+= 2016 Uncooked rice
+pt: Arroz/1 ; cru/0
+fa: برنج{berenj-e}/1 ; خام{khām}/0
+fw: برنج خام || berenj-e khām
+la: الأرز{al-aruzz}/1 ; النيء{an-nayʾ}/0
+eg: رز ني || ruzz nayy
+ms: رز ني || rizz nayy
+he: אורז{orez}/1 ; לא מבושל{lo mevushal}/0
+tr: Çiğ/0 ; pirinç/1
+= 2017 Cooked rice
+pt: Arroz/0 ; cozido/1
+fa: برنج{berenj-e}/0 ; پخته{pokhte}/1
+fw: برنج پخته || berenj-e pokhte
+la: الأرز{al-aruzz}/0 ; المطبوخ{al-maṭbūkh}/1
+eg: رز مطبوخ || ruzz maṭbūkh
+ms: رز مطبوخ || rizz maṭbūkh
+he: אורז{orez}/0 ; מבושל{mevushal}/1
+tr: Pişmiş/1 ; pilav/0
+= 2018 Rice noodles
+pt: Macarrão/1 ; de arroz/0
+fa: نودل{nudel-e}/1 ; برنج{berenj}/0
+fw: نودل برنج || nudel-e berenj
+la: نودلز{nūdilz}/1 ; الأرز{al-aruzz}/0
+eg: نودلز رز || nudelz ruzz
+ms: نودلز رز || nudelz rizz
+he: אטריות{itriyot}/1 ; אורז{orez}/0
+tr: Pirinç/0 ; eriştesi/1
+= 2019 Rice porridge
+pt: Mingau/1 ; de arroz/0
+fa: فرنی{ferni-ye}/1 ; برنج{berenj}/0
+fw: شیربرنج || shirberenj
+la: عصيدة{ʿaṣīdat}/1 ; الأرز{al-aruzz}/0
+eg: بليلة رز || belīlit ruzz
+ms: مغلي رز || maghli rizz
+he: דייסת{daysat}/1 ; אורז{orez}/0
+tr: Pirinç/0 ; lapası/1
+= 2020 Sticky rice
+pt: Arroz/1 ; glutinoso/0
+fa: برنج{berenj-e}/1 ; چسبناک{chasbnāk}/0
+fw: برنج چسبناک || berenj-e chasbnāk
+la: الأرز{al-aruzz}/1 ; الدبق{ad-dabiq}/0
+eg: رز لزج || ruzz lizig
+ms: رز دبق || rizz dabeʾ
+he: אורז{orez}/1 ; דביק{davik}/0
+tr: Yapışkan/0 ; pirinç/1
+= 2021 Corn
+pt: Milho/0,1
+fa: ذرت{zorrat}/0,1
+fw: ذرت || zorrat
+la: الذرة{adh-dhura}/0,1
+eg: درة || dura
+ms: ذرة || dura
+he: תירס{tiras}/0,1
+tr: Mısır/0,1
+= 2022 Millet
+pt: Painço/0,1
+fa: ارزن{arzan}/0,1
+fw: ارزن || arzan
+la: الدخن{ad-dukhn}/0,1
+eg: دخن || dukhn
+ms: دخن || dukhn
+he: דוחן{dokhan}/0,1
+tr: Darı/0,1
+= 2023 Rice ball
+pt: Bolinho/1 ; de arroz/0
+fa: توپ{tup-e}/1 ; برنجی{berenji}/0
+fw: گلوله برنجی || golule-ye berenji
+la: كرة{kurat}/1 ; الأرز{al-aruzz}/0
+eg: كورة رز || kōrit ruzz
+ms: طابة رز || ṭābit rizz
+he: כדור{kadur}/1 ; אורז{orez}/0
+tr: Pirinç/0 ; topu/1

@@ -1,0 +1,98 @@
+@ Thursday Special | What would you like?
+g: you / want / what
+y: 你/nei5/0 ; 要/jiu3/1 ; 啲咩？/di1 me1/2
+m: 你/nǐ/0 ; 要/yào/1 ; 什么？/shénme/2
+t: 你/ni33/0 ; 要/yiau33/1 ; 乜嘢？/mɔt55 yia33/2
+s: ¿Qué/2 ; quieres/0,1 ; pedir?/1
+f: Qu'est-ce que/2 ; tu/0 ; veux ?/1
+d: Was/2 ; möchtest/1 ; du?/0
+n: From a reel of a learner ordering in Cantonese at a Hong Kong-style café in Chinatown. The server's first question: 你要啲咩？ 啲 "some" softens it.
+nt: 你 ni33, 要 yiau33 and 乜嘢 mɔt55 yia33 are from earlier cards.
+
+@ Thursday Special | Let me take a look.
+g: I need to / look a bit
+y: 我要/ngo5 jiu3/0 ; 睇下。/tai2 haa5/1
+m: 我要/wǒ yào/0 ; 看一下。/kàn yíxià/1
+t: 我要/ŋɔi33 yiau33/0 ; 睇下。/hai55 ha21/1
+s: Déjame/0 ; ver./1
+f: Laisse-moi/0 ; regarder./1
+d: Ich muss/0 ; mal schauen./1
+n: 睇下 "look a bit": 下 after a verb makes it quick and casual. Mandarin says 看一下.
+nt: 睇 hai55 "to see" is in Stephen Li's dictionary; 睇下 is from earlier cards.
+
+@ Thursday Special | Excuse me, quick question.
+g: excuse me / one / question
+y: 唔好意思，/m4 hou2 ji3 si3/0 ; 一個/jat1 go3/1 ; 問題。/man6 tai4/2
+m: 不好意思，/bù hǎoyìsi/0 ; 一个/yí ge/1 ; 问题。/wèntí/2
+t: 唔好意思，/m22 hɔu55 yi33 ɬu33/0 ; 一个/yit55 gɔi33/1? ; 问题。/mun32 hai22/2
+s: Perdona,/0 ; una/1 ; pregunta./2
+f: Excusez-moi,/0 ; une petite/1 ; question./2
+d: Entschuldigung,/0 ; eine kurze/1 ; Frage./2
+n: 唔好意思 "excuse me" gets attention politely, then 一個問題 "one question".
+nt: 唔好意思 and 问题 mun32 hai22 are from earlier cards / Stephen Li's dictionary.
+
+@ Thursday Special | It's my first time eating here.
+g: it's / my first time / here / eating
+y: 係/hai6/0 ; 我第一次/ngo5 dai6 jat1 ci3/1 ; 喺呢度/hai2 ni1 dou6/2 ; 食飯。/sik6 faan6/3
+m: 是/shì/0 ; 我第一次/wǒ dì yī cì/1 ; 在这里/zài zhèlǐ/2 ; 吃饭。/chī fàn/3
+t: 系/hai32/0 ; 我第一次/ŋɔi33 ai32 yit55 ɬu33/1 ; 喺该处/hai55 kɔi21 tsi33/2? ; 吃饭。/hiak33 fan32/3
+s: Es/0 ; mi primera vez/1 ; comiendo/3 ; aquí./2
+f: C'est/0 ; ma première fois/1 ; que je mange/3 ; ici./2
+d: Es ist/0 ; mein erstes Mal,/1 ; dass ich hier/2 ; esse./3
+n: 第一次 "the first time": 第 makes ordinal numbers (第一 first, 第二 second). 食飯 "eat rice" = eat a meal.
+nt: 第一次 ai32 yit55 ɬu33 "the first time" is in Stephen Li's dictionary.
+
+@ Thursday Special | Wow, your Chinese is so good!
+g: wow / Chinese / so good
+y: 嘩，/waa3/0 ; 中文/zung1 man2/1 ; 咁叻！/gam3 lek1/2
+m: 哇，/wa/0 ; 中文/Zhōngwén/1 ; 这么厉害！/zhème lìhai/2
+t: 哇，/va33/0? ; 中文/dzəŋ33 mun22/1 ; 咁叻！/gam33 liak55/2?
+s: ¡Vaya,/0 ; tu chino/1 ; es tan bueno!/2
+f: Waouh,/0 ; ton chinois/1 ; est si bon !/2
+d: Wow,/0 ; dein Chinesisch/1 ; ist so gut!/2
+n: 叻 lek1 "clever, skilled" is very Cantonese: 好叻 "great job!" Mandarin uses 厉害 lìhai.
+nt: 叻 liak55 "smart" is in Stephen Li's dictionary; 中文 dzəŋ33 mun22 is from earlier cards.
+
+@ Thursday Special | Do you have any recommendations?
+g: do you have / anything / good / to recommend / to eat
+y: 有冇/jau5 mou5/0 ; 咩/me1/1 ; 好/hou2/2 ; 介紹/gaai3 siu6/3 ; 食？/sik6/4
+m: 有没有/yǒu méiyǒu/0 ; 什么/shénme/1 ; 好/hǎo/2 ; 推荐/tuījiàn/3 ; 吃的？/chī de/4
+t: 有冇/yiu33 mɔu55/0 ; 乜嘢/mɔt55 yia33/1 ; 好/hɔu55/2 ; 介绍/gai33 siau32/3 ; 吃？/hiak33/4
+s: ¿Tienes/0 ; algo/1 ; bueno/2 ; que recomendar/3 ; para comer?/4
+f: Vous avez/0 ; quelque chose/1 ; de bon/2 ; à recommander/3 ; à manger ?/4
+d: Haben Sie/0 ; etwas/1 ; Gutes/2 ; zu empfehlen/3 ; zum Essen?/4
+n: 有冇…？ "is there…?" is the Cantonese yes/no question. 介紹 "introduce" = recommend. The answer here: 星期四特價 "Thursday special".
+nt: 有冇 yiu33 mɔu55 and 介绍 gai33 siau32 are in Stephen Li's dictionary.
+
+@ Thursday Special | Your Chinese is better than my son's.
+g: your Chinese / is better than / my son
+y: 你中文/nei5 zung1 man2/0 ; 好過/hou2 gwo3/1 ; 我個仔。/ngo5 go3 zai2/2
+m: 你中文/nǐ Zhōngwén/0 ; 比我儿子/bǐ wǒ érzi/1,2 ; 好。/hǎo/1
+t: 你中文/ni33 dzəŋ33 mun22/0 ; 好过/hɔu55 gɔ33/1 ; 我个仔。/ŋɔi33 gɔi33 dɔi55/2
+s: Tu chino/0 ; es mejor que/1 ; el de mi hijo./2
+f: Ton chinois/0 ; est meilleur que/1 ; celui de mon fils./2
+d: Dein Chinesisch/0 ; ist besser als/1 ; das meines Sohnes./2
+n: Cantonese compares with adjective + 過: 好過 "better than", 高過 "taller than". Mandarin uses 比: 比我儿子好.
+nt: 过 gɔ33 (comparative) and 仔 dɔi55 "son" are in Stephen Li's dictionary.
+
+@ Thursday Special | French toast and Hong Kong milk tea.
+g: French toast / and / Hong Kong-style milk tea
+y: 西多士/sai1 do1 si2/0 ; 同/tung4/1 ; 港式奶茶。/gong2 sik1 naai5 caa4/2
+m: 西多士/xīduōshì/0 ; 和/hé/1 ; 港式奶茶。/gǎngshì nǎichá/2
+t: 西多士/ɬai33 ɔ33 si55/0? ; 同/həŋ22/1 ; 港式奶茶。/gɔŋ55 sɛk55 nai33 tsa22/2?
+s: Tostada francesa/0 ; y/1 ; té con leche de Hong Kong./2
+f: Du pain perdu/0 ; et/1 ; du thé au lait de Hong Kong./2
+d: French Toast/0 ; und/1 ; Hongkong-Milchtee./2
+n: The café classics. 西多士 is "West + toast": 多士 is a sound loan of "toast".
+nt: 同 həŋ22 is from earlier cards; 西多士 and 港式奶茶 are guesses.
+
+@ Thursday Special | So yummy!
+g: so / yummy
+y: 好/hou2/0 ; 食！/sik6/1
+m: 好/hǎo/0 ; 吃！/chī/1
+t: 好/hɔu55/0 ; 吃！/hiak33/1
+s: ¡Qué/0 ; rico!/1
+f: Trop/0 ; bon !/1
+d: So/0 ; lecker!/1
+n: 好 + verb = "good to…": 好食 good to eat, 好睇 good to watch, 好聽 nice to hear.
+nt: 好吃 hɔu55 hiak33 "tasty" is in Stephen Li's dictionary.

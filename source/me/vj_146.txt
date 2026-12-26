@@ -1,0 +1,27 @@
+= 2007 What would you like?
+vi: Bạn/0 ; muốn/1 ; gọi gì?/2
+ja: 何に{nani ni}/2 ; しますか？{shimasu ka}/0,1
+= 2008 Let me take a look.
+vi: Để tôi/0 ; xem đã./1
+ja: ちょっと{chotto}/1 ; 見てみます。{mite mimasu}/0,1
+= 2009 Excuse me, quick question.
+vi: Xin lỗi,/0 ; cho hỏi/2 ; một câu./1
+ja: すみません、{sumimasen}/0 ; 一つ{hitotsu}/1 ; 質問です。{shitsumon desu}/2
+= 2010 It's my first time eating here.
+vi: Đây là/0 ; lần đầu tôi/1 ; ăn/3 ; ở đây./2
+ja: ここで{koko de}/2 ; 食べるのは{taberu no wa}/3 ; 初めてです。{hajimete desu}/0,1
+= 2011 Wow, your Chinese is so good!
+vi: Wow,/0 ; tiếng Trung của bạn/1 ; giỏi quá!/2
+ja: わあ、{wā}/0 ; 中国語{chūgokugo}/1 ; 上手ですね！{jōzu desu ne}/2
+= 2012 Do you have any recommendations?
+vi: Có/0 ; món/1,4 ; gì ngon/2 ; giới thiệu không?/3
+ja: 何か{nanika}/1 ; おすすめの{osusume no}/2,3 ; 料理は{ryōri wa}/4 ; ありますか？{arimasu ka}/0
+= 2013 Your Chinese is better than my son's.
+vi: Tiếng Trung của bạn/0 ; giỏi hơn/1 ; con trai tôi./2
+ja: うちの息子より{uchi no musuko yori}/2 ; 中国語が{chūgokugo ga}/0 ; 上手だね。{jōzu da ne}/1
+= 2014 French toast and Hong Kong milk tea.
+vi: Bánh mì nướng kiểu Pháp/0 ; và/1 ; trà sữa Hồng Kông./2
+ja: フレンチトースト{furenchi tōsuto}/0 ; と{to}/1 ; 香港ミルクティー。{honkon miruku tī}/2
+= 2015 So yummy!
+vi: Ngon/1 ; quá!/0
+ja: すごく{sugoku}/0 ; おいしい！{oishii}/1

@@ -1,0 +1,63 @@
+= 2000 Computer
+pt: O computador/0,1
+fa: کامپیوتر{kāmpyuter}/0,1
+fw: کامپیوتر || kāmpyuter
+la: الحاسوب{al-ḥāsūb}/0,1
+eg: الكمبيوتر || il-kumbyūtar
+ms: الكمبيوتر || il-kombyūter
+he: מחשב{makhshev}/0,1
+tr: Bilgisayar/0,1
+= 2001 TV
+pt: A TV/0,1
+fa: تلویزیون{televiziyon}/0,1
+fw: تلویزیون || televiziyon
+la: التلفاز{at-tilfāz}/0,1
+eg: التليفزيون || it-tilifizyōn
+ms: التلفزيون || it-talfizyōn
+he: טלוויזיה{televizya}/0,1
+tr: Televizyon/0,1
+= 2002 Elevator
+pt: O elevador/0,1
+fa: آسانسور{āsānsor}/0,1
+fw: آسانسور || āsānsor
+la: المصعد{al-miṣʿad}/0,1
+eg: الأسانسير || il-asansēr
+ms: المصعد || il-maṣʿad
+he: מעלית{maalit}/0,1
+tr: Asansör/0,1
+= 2003 Movie
+pt: O filme/0,1
+fa: فیلم{film}/0,1
+fw: فیلم || film
+la: الفيلم{al-fīlm}/0,1
+eg: الفيلم || il-film
+ms: الفيلم || il-film
+he: סרט{seret}/0,1
+tr: Film/0,1
+= 2004 Electric toothbrush
+pt: A escova de dentes/1 ; elétrica/0
+fa: مسواک{mesvāk-e}/1 ; برقی{barqi}/0
+fw: مسواک برقی || mesvāk-e barqi
+la: فرشاة الأسنان{furshāt al-asnān}/1 ; الكهربائية{al-kahrabāʾiyya}/0
+eg: فرشة سنان كهربا || forshit snān kahraba
+ms: فرشاية سنان كهربا || forshāyit snān kahraba
+he: מברשת שיניים{mivreshet shinayim}/1 ; חשמלית{khashmalit}/0
+tr: Elektrikli/0 ; diş fırçası/1
+= 2005 Electric curtains
+pt: As cortinas/1 ; elétricas/0
+fa: پرده{parde-ye}/1 ; برقی{barqi}/0
+fw: پرده برقی || parde-ye barqi
+la: الستائر{as-satāʾir}/1 ; الكهربائية{al-kahrabāʾiyya}/0
+eg: ستاير كهربا || satāyir kahraba
+ms: برادي كهربا || barādi kahraba
+he: וילונות{vilonot}/1 ; חשמליים{khashmaliyim}/0
+tr: Elektrikli/0 ; perdeler/1
+= 2006 Electric sofa
+pt: O sofá/1 ; elétrico/0
+fa: مبل{mobl-e}/1 ; برقی{barqi}/0
+fw: مبل برقی || mobl-e barqi
+la: الأريكة{al-arīka}/1 ; الكهربائية{al-kahrabāʾiyya}/0
+eg: كنبة كهربا || kanaba kahraba
+ms: كنباية كهربا || kanabāye kahraba
+he: ספה{sapa}/1 ; חשמלית{khashmalit}/0
+tr: Elektrikli/0 ; kanepe/1

@@ -1,0 +1,18 @@
+= 2007 What would you like?
+tl: Ano/2 ; ang gusto/1 ; mo?/0
+= 2008 Let me take a look.
+tl: Titingin/1 ; muna ako./0
+= 2009 Excuse me, quick question.
+tl: Excuse me,/0 ; isang/1 ; tanong./2
+= 2010 It's my first time eating here.
+tl: Unang beses/0,1 ; kong kumain/3 ; dito./2
+= 2011 Wow, your Chinese is so good!
+tl: Wow,/0 ; ang galing/2 ; ng Chinese mo!/1
+= 2012 Do you have any recommendations?
+tl: May/0 ; mairerekomenda/3 ; ka bang/0 ; masarap/2 ; na pagkain?/1,4
+= 2013 Your Chinese is better than my son's.
+tl: Mas magaling/1 ; ang Chinese mo/0 ; kaysa sa anak ko./2
+= 2014 French toast and Hong Kong milk tea.
+tl: French toast/0 ; at/1 ; Hong Kong milk tea./2
+= 2015 So yummy!
+tl: Ang/0 ; sarap!/1

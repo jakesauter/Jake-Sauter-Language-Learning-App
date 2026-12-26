@@ -318,5 +318,73 @@
    27.1,
    31.4
   ]
+ },
+ "De1eGyRxjUr": {
+  "Computer": [
+   6.9,
+   7.3
+  ],
+  "TV": [
+   17.3,
+   17.7
+  ],
+  "Elevator": [
+   17.7,
+   18.8
+  ],
+  "Movie": [
+   18.8,
+   19.6
+  ],
+  "Electric toothbrush": [
+   27.1,
+   28.9
+  ],
+  "Electric curtains": [
+   33.7,
+   35.0
+  ],
+  "Electric sofa": [
+   35.0,
+   36.1
+  ]
+ },
+ "DhYU7yhhhR0": {
+  "What would you like?": [
+   5,
+   6.5
+  ],
+  "Let me take a look.": [
+   6,
+   7.5
+  ],
+  "Excuse me, quick question.": [
+   8,
+   10
+  ],
+  "It's my first time eating here.": [
+   11,
+   12.5
+  ],
+  "Wow, your Chinese is so good!": [
+   12,
+   13.5
+  ],
+  "Do you have any recommendations?": [
+   15,
+   17
+  ],
+  "Your Chinese is better than my son's.": [
+   23,
+   26
+  ],
+  "French toast and Hong Kong milk tea.": [
+   28,
+   30
+  ],
+  "So yummy!": [
+   30,
+   32
+  ]
  }
 }

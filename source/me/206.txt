@@ -1,0 +1,81 @@
+= 2007 What would you like?
+pt: O que/2 ; você/0 ; vai querer?/1
+fa: چی{chi}/2 ; میل{meyl}/1 ; دارید؟{dārid}/0
+fw: چی میل دارین؟ || chi meyl dārin?
+la: ماذا{mādhā}/2 ; تريد{turīd}/0,1 ; أن تطلب؟{an taṭlub}/1
+eg: تحب تاخد إيه؟ || tiḥibb tākhud ēh?
+ms: شو بدك؟ || shu baddak?
+he: מה{ma}/2 ; תרצה{tirtse}/0,1 ; להזמין?{lehazmin}/1
+tr: Ne/2 ; alırsınız?/0,1
+= 2008 Let me take a look.
+pt: Deixa eu/0 ; dar uma olhada./1
+fa: بذار{bezār}/0 ; یه نگاه بندازم.{ye negāh bendāzam}/1
+fw: بذار یه نگاه بندازم. || bezār ye negāh bendāzam.
+la: دعني{daʿnī}/0 ; ألقي نظرة.{ulqī naẓra}/1
+eg: خليني أبص. || khallīni abuṣṣ.
+ms: خليني شوف. || khallīni shūf.
+he: תן לי{ten li}/0 ; להסתכל.{lehistakel}/1
+tr: Bir/0 ; bakayım./1
+= 2009 Excuse me, quick question.
+pt: Com licença,/0 ; uma/1 ; pergunta./2
+fa: ببخشید،{bebakhshid}/0 ; یه{ye}/1 ; سؤال.{so'āl}/2
+fw: ببخشید، یه سؤال. || bebakhshid, ye soʾāl.
+la: عفوًا،{ʿafwan}/0 ; سؤال{suʾāl}/2 ; واحد.{wāḥid}/1
+eg: لو سمحت، سؤال واحد. || law samaḥt, suʾāl wāḥid.
+ms: عفوًا، سؤال صغير. || ʿafwan, suʾāl zghīr.
+he: סליחה,{slikha}/0 ; שאלה{sheela}/2 ; אחת.{akhat}/1
+tr: Pardon,/0 ; bir/1 ; soru./2
+= 2010 It's my first time eating here.
+pt: É/0 ; a minha primeira vez/1 ; comendo/3 ; aqui./2
+fa: اولین باره{avvalin bāre}/0,1 ; اینجا{injā}/2 ; غذا می‌خورم.{ghazā mikhoram}/3
+fw: اولین باره اینجا غذا می‌خورم. || avvalin bāre injā ghazā mikhoram.
+la: هذه{hādhihi}/0 ; أول مرة{awwal marra}/1 ; آكل{ākul}/3 ; هنا.{hunā}/2
+eg: دي أول مرة آكل هنا. || di awwil marra ākul hina.
+ms: هاي أول مرة باكل هون. || hāy awwal marra bākol hōn.
+he: זו{zo}/0 ; הפעם הראשונה שלי{ha-paam ha-rishona sheli}/1 ; שאני אוכל{she-ani okhel}/3 ; כאן.{kan}/2
+tr: Burada/2 ; ilk kez/0,1 ; yemek yiyorum./3
+= 2011 Wow, your Chinese is so good!
+pt: Nossa,/0 ; o seu chinês/1 ; é tão bom!/2
+fa: وای،{vāy}/0 ; چینی‌ات{chini-at}/1 ; چقدر خوبه!{cheqadr khube}/2
+fw: وای، چینیت چقدر خوبه! || vāy, chinit cheqadr khube!
+la: واو،{wāw}/0 ; لغتك الصينية{lughatuka aṣ-ṣīniyya}/1 ; رائعة!{rāʾiʿa}/2
+eg: واو، الصيني بتاعك حلو أوي! || wāw, iṣ-ṣīni btāʿak ḥilw awi!
+ms: واو، صينيتك كتير منيحة! || wāw, ṣīnītak ktīr mnīḥa!
+he: וואו,{wow}/0 ; הסינית שלך{ha-sinit shelkha}/1 ; כל כך טובה!{kol kakh tova}/2
+tr: Vay,/0 ; Çincen/1 ; çok iyi!/2
+= 2012 Do you have any recommendations?
+pt: Você tem/0 ; algo/1 ; bom/2 ; para recomendar/3 ; para comer?/4
+fa: چیز{chiz-e}/1 ; خوبی{khubi}/2 ; برای خوردن{barāye khordan}/4 ; پیشنهاد{pishnahād}/3 ; دارید؟{dārid}/0
+fw: چیز خوبی برای خوردن پیشنهاد دارین؟ || chiz-e khubi barāye khordan pishnahād dārin?
+la: هل لديك{hal ladayka}/0 ; شيء{shayʾ}/1 ; جيد{jayyid}/2 ; تنصح به{tanṣaḥ bihi}/3 ; للأكل؟{lil-akl}/4
+eg: عندك حاجة حلوة تنصحني آكلها؟ || ʿandak ḥāga ḥilwa tinṣaḥni akulha?
+ms: عندك شي طيب بتنصحني فيه؟ || ʿandak shi ṭayyeb btinṣaḥni fī?
+he: יש לך{yesh lekha}/0 ; משהו{mashehu}/1 ; טוב{tov}/2 ; להמליץ{lehamlits}/3 ; לאכול?{le'ekhol}/4
+tr: Yemek için/4 ; iyi/2 ; bir şey/1 ; önerebilir/3 ; misiniz?/0
+= 2013 Your Chinese is better than my son's.
+pt: Seu chinês/0 ; é melhor que/1 ; o do meu filho./2
+fa: چینی تو{chini-ye to}/0 ; از پسرم{az pesaram}/2 ; بهتره.{behtare}/1
+fw: چینیت از پسرم بهتره. || chinit az pesaram behtare.
+la: لغتك الصينية{lughatuka aṣ-ṣīniyya}/0 ; أفضل من{afḍal min}/1 ; ابني.{ibnī}/2
+eg: الصيني بتاعك أحسن من ابني. || iṣ-ṣīni btāʿak aḥsan min ibni.
+ms: صينيتك أحسن من صيني ابني. || ṣīnītak aḥsan min ṣīni ibni.
+he: הסינית שלך{ha-sinit shelkha}/0 ; יותר טובה משל{yoter tova mi-shel}/1 ; הבן שלי.{ha-ben sheli}/2
+tr: Çincen/0 ; oğlumunkinden/2 ; daha iyi./1
+= 2014 French toast and Hong Kong milk tea.
+pt: Rabanada/0 ; e/1 ; chá com leite de Hong Kong./2
+fa: نان تست فرانسوی{nān tost-e farānsavi}/0 ; و{va}/1 ; چای شیر هنگ‌کنگی.{chāy shir-e hong-kongi}/2
+fw: نون تست فرانسوی و چای شیر هنگ‌کنگی. || nun tost-e farānsavi o chāy shir-e hong-kongi.
+la: خبز فرنسي محمص{khubz faransī muḥammaṣ}/0 ; و{wa}/1 ; شاي بالحليب على طريقة هونغ كونغ.{shāy bil-ḥalīb ʿalā ṭarīqat hūng kūng}/2
+eg: فرنش توست وشاي بلبن هونج كونج. || french tost w-shāy bi-laban hong kong.
+ms: فرنش توست وشاي بحليب هونغ كونغ. || french tost w-shāy b-ḥalīb hong kong.
+he: פרנץ' טוסט{french tost}/0 ; ו{ve}/1 ; תה חלב הונג קונגי.{te halav hong kongi}/2
+tr: Fransız tostu/0 ; ve/1 ; Hong Kong sütlü çayı./2
+= 2015 So yummy!
+pt: Que/0 ; gostoso!/1
+fa: چه{che}/0 ; خوشمزه!{khoshmaze}/1
+fw: چه خوشمزه! || che khoshmaze!
+la: لذيذ{ladhīdh}/1 ; جدًا!{jiddan}/0
+eg: حلو أوي! || ḥilw awi!
+ms: كتير طيب! || ktīr ṭayyeb!
+he: כל כך{kol kakh}/0 ; טעים!{taim}/1
+tr: Çok/0 ; lezzetli!/1

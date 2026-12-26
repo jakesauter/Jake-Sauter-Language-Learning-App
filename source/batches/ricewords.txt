@@ -1,0 +1,87 @@
+@ Rice Words | Uncooked rice
+g: big / rice
+y: 米/mai5/0,1
+m: 大/dà/0 ; 米/mǐ/1
+t: 米/mai55/0,1
+s: El arroz/1 ; crudo/0
+f: Le riz/1 ; cru/0
+d: Der rohe/0 ; Reis/1
+n: From a "character of the day" post on 米 mǐ (rice). Mandarin 大米 for raw rice grains; Cantonese just 米. 米 also means "meter".
+nt: 米 mai55 "raw (uncooked) rice" is in Stephen Li's dictionary.
+
+@ Rice Words | Cooked rice
+g: rice / meal
+y: 白/baak6/0 ; 飯/faan6/1
+m: 米/mǐ/0 ; 饭/fàn/1
+t: 白/bak32/0 ; 饭/fan32/1
+s: El arroz/0 ; cocido/1
+f: Le riz/0 ; cuit/1
+d: Gekochter/1 ; Reis/0
+n: Mandarin 米饭; Cantonese says 白飯 "white rice" or just 飯. Once it's cooked it's 飯, not 米.
+nt: 饭 fan32 "(cooked) rice" is in Stephen Li's dictionary; 白 bak32 is from 白粥.
+
+@ Rice Words | Rice noodles
+g: rice / flour
+y: 米/mai5/0 ; 粉/fan2/1
+m: 米/mǐ/0 ; 粉/fěn/1
+t: 米/mai55/0 ; 粉/fun55/1
+s: Los fideos/1 ; de arroz/0
+f: Les nouilles/1 ; de riz/0
+d: Die Reis/0 ; nudeln/1
+n: 粉 "powder, flour" also names rice noodles: 河粉 flat rice noodles, 米粉 thin rice vermicelli.
+nt: 米粉 mai55 fun55 "rice noodle" is in Stephen Li's dictionary.
+
+@ Rice Words | Rice porridge
+g: white / congee
+y: 白/baak6/0 ; 粥/zuk1/1
+m: 米/mǐ/0 ; 粥/zhōu/1
+t: 白/bak32/0 ; 粥/tsək55/1
+s: La papilla/1 ; de arroz/0
+f: La bouillie/1 ; de riz/0
+d: Der Reis/0 ; brei/1
+n: Congee. Cantonese 白粥 is plain congee; 皮蛋瘦肉粥 is century egg and pork congee.
+nt: 白粥 bak32 tsək55 "plain rice porridge" is in Stephen Li's dictionary.
+
+@ Rice Words | Sticky rice
+g: glutinous / rice
+y: 糯/no6/0 ; 米/mai5/1
+m: 糯/nuò/0 ; 米/mǐ/1
+t: 糯/nɔ32/0 ; 米/mai55/1
+s: El arroz/1 ; glutinoso/0
+f: Le riz/1 ; gluant/0
+d: Der Kleb/0 ; reis/1
+n: 糯米 sticky rice, as in 糯米雞 lo mai gai, sticky rice wrapped in lotus leaf at dim sum.
+nt: 糯米 nɔ32 mai55 "sticky rice" is in Stephen Li's dictionary.
+
+@ Rice Words | Corn
+g: millet / rice
+y: 粟/suk1/0 ; 米/mai5/1
+m: 玉/yù/0 ; 米/mǐ/1
+t: 粟/ɬək55/0 ; 米/mai55/1
+s: El maíz/0,1
+f: Le maïs/0,1
+d: Der Mais/0,1
+n: Mandarin 玉米 "jade rice"; Cantonese and Taishanese 粟米 "grain rice". Corn soup: 粟米羹.
+nt: 粟米 ɬək55 mai55 "corn" is in Stephen Li's dictionary.
+
+@ Rice Words | Millet
+g: small / rice
+y: 小/siu2/0 ; 米/mai5/1
+m: 小/xiǎo/0 ; 米/mǐ/1
+t: 小/ɬiau55/0 ; 米/mai55/1?
+s: El mijo/0,1
+f: Le millet/0,1
+d: Die Hirse/0,1
+n: 小米 "small rice" = millet, a northern Chinese staple (小米粥 millet porridge). Also the name of the phone brand Xiaomi.
+nt: 小 ɬiau55 is from 小心; 小米 as one word is a guess.
+
+@ Rice Words | Rice ball
+g: rice / ball
+y: 飯/faan6/0 ; 糰/tyun4/1
+m: 饭/fàn/0 ; 团/tuán/1
+t: 饭/fan32/0 ; 团/hɔn22/1?
+s: La bola/1 ; de arroz/0
+f: La boule/1 ; de riz/0
+d: Der Reis/0 ; ball/1
+n: The post says 米球 mǐqiú "rice ball", but the usual word is 飯糰 / 饭团 fàntuán, like Japanese onigiri.
+nt: 饭 fan32 is in Stephen Li's dictionary; 团 hɔn22 is a guess.

@@ -1,0 +1,16 @@
+= 2016 Uncooked rice
+it: Riso/1 ; crudo/0
+= 2017 Cooked rice
+it: Riso/0 ; cotto/1
+= 2018 Rice noodles
+it: Spaghetti/1 ; di riso/0
+= 2019 Rice porridge
+it: Pappa/1 ; di riso/0
+= 2020 Sticky rice
+it: Riso/1 ; glutinoso/0
+= 2021 Corn
+it: Mais/0,1
+= 2022 Millet
+it: Miglio/0,1
+= 2023 Rice ball
+it: Polpetta/1 ; di riso/0
