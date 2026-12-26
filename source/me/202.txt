@@ -1,0 +1,90 @@
+= 1979 Boil some water.
+pt: Ferva/0 ; água./1
+fa: آب{āb}/1 ; جوش بیار.{jush biyār}/0
+fw: آب جوش بیار. || āb jush biyār.
+la: اغلِ{ighli}/0 ; الماء.{al-māʾ}/1
+eg: غلّي مية. || ghalli mayya.
+ms: غلّي مي. || ghalli mayy.
+he: תרתיח{tartiakh}/0 ; מים.{mayim}/1
+tr: Su/1 ; kaynat./0
+= 1980 Make some tea.
+pt: Faça/0 ; um chá./1
+fa: چای{chāy}/1 ; دم کن.{dam kon}/0
+fw: چای دم کن. || chāy dam kon.
+la: حضّر{ḥaḍḍir}/0 ; الشاي.{ash-shāy}/1
+eg: اعمل شاي. || iʿmil shāy.
+ms: اعمل شاي. || iʿmal shāy.
+he: תכין{takhin}/0 ; תה.{te}/1
+tr: Çay/1 ; demle./0
+= 1981 Pour the tea.
+pt: Sirva/0 ; o chá./1
+fa: چای{chāy}/1 ; بریز.{beriz}/0
+fw: چای بریز. || chāy beriz.
+la: صبّ{ṣubb}/0 ; الشاي.{ash-shāy}/1
+eg: صبّ الشاي. || ṣobb ish-shāy.
+ms: صبّ الشاي. || ṣobb ish-shāy.
+he: תמזוג{timzog}/0 ; את התה.{et ha-te}/1
+tr: Çayı/1 ; doldur./0
+= 1982 Cut the vegetables.
+pt: Corte/0 ; os legumes./1
+fa: سبزی‌ها را{sabzihā rā}/1 ; خرد کن.{khord kon}/0
+fw: سبزیا رو خرد کن. || sabziyā ro khord kon.
+la: قطّع{qaṭṭiʿ}/0 ; الخضار.{al-khuḍār}/1
+eg: قطّع الخضار. || ʾaṭṭaʿ il-khuḍār.
+ms: قطّع الخضرة. || ʾaṭṭeʿ il-khuḍra.
+he: תחתוך{takhtokh}/0 ; את הירקות.{et ha-yerakot}/1
+tr: Sebzeleri/1 ; doğra./0
+= 1983 Stir-fry the vegetables.
+pt: Refogue/0 ; os legumes./1
+fa: سبزی‌ها را{sabzihā rā}/1 ; تفت بده.{taft bede}/0
+fw: سبزیا رو تفت بده. || sabziyā ro taft bede.
+la: اقلِ{iqli}/0 ; الخضار.{al-khuḍār}/1
+eg: شوّح الخضار. || shawwaḥ il-khuḍār.
+ms: قلّي الخضرة. || ʾalli il-khuḍra.
+he: תקפיץ{takpits}/0 ; את הירקות.{et ha-yerakot}/1
+tr: Sebzeleri/1 ; sotele./0
+= 1984 Simmer some soup.
+pt: Cozinhe em fogo baixo/0 ; uma sopa./1
+fa: یه سوپ{ye sup}/1 ; بار بذار.{bār bezār}/0
+fw: یه سوپ بار بذار. || ye sup bār bezār.
+la: اطبخ على نار هادئة{uṭbukh ʿalā nār hādiʾa}/0 ; شوربة.{shurba}/1
+eg: اعمل شوربة على نار هادية. || iʿmil shorba ʿala nār hadya.
+ms: اطبخ شوربة على نار خفيفة. || ṭbokh shōrba ʿala nār khafīfe.
+he: תבשל{tevashel}/0 ; מרק.{marak}/1
+tr: Çorbayı/1 ; kısık ateşte pişir./0
+= 1985 Steam the fish.
+pt: Cozinhe no vapor/0 ; o peixe./1
+fa: ماهی را{māhi rā}/1 ; بخارپز کن.{bokhārpaz kon}/0
+fw: ماهی رو بخارپز کن. || māhi ro bokhārpaz kon.
+la: اطهُ على البخار{uṭhu ʿalā al-bukhār}/0 ; السمك.{as-samak}/1
+eg: اعمل السمك على البخار. || iʿmil is-samak ʿala il-bukhār.
+ms: اطبخ السمك عالبخار. || ṭbokh is-samak ʿal-bukhār.
+he: תאדה{te'ade}/0 ; את הדג.{et ha-dag}/1
+tr: Balığı/1 ; buharda pişir./0
+= 1986 Taste it first.
+pt: Prove/0 ; primeiro./1
+fa: اول{avval}/1 ; مزه‌ش کن.{mazash kon}/0
+fw: اول مزه‌ش کن. || avval mazash kon.
+la: تذوّقه{tadhawwaqhu}/0 ; أولًا.{awwalan}/1
+eg: دوقه الأول. || dūʾu il-awwil.
+ms: دوقه أول. || dūʾo awwal.
+he: תטעם{titam}/0 ; קודם.{kodem}/1
+tr: Önce/1 ; tadına bak./0
+= 1987 Pork, beef or chicken?
+pt: Porco,/0 ; carne de vaca/1 ; ou/2 ; frango?/3
+fa: گوشت خوک،{gusht-e khuk}/0 ; گوشت گاو{gusht-e gāv}/1 ; یا{yā}/2 ; مرغ؟{morgh}/3
+fw: گوشت خوک، گوشت گاو یا مرغ؟ || gusht-e khuk, gusht-e gāv yā morgh?
+la: لحم خنزير،{laḥm khinzīr}/0 ; لحم بقر{laḥm baqar}/1 ; أم{am}/2 ; دجاج؟{dajāj}/3
+eg: لحمة خنزير، لحمة بقري ولا فراخ؟ || laḥmit khanzīr, laḥma baʾari walla firākh?
+ms: لحم خنزير، لحم بقر ولا جاج؟ || laḥm khanzīr, laḥm baʾar walla jāj?
+he: חזיר,{khazir}/0 ; בקר{bakar}/1 ; או{o}/2 ; עוף?{of}/3
+tr: Domuz,/0 ; dana/1 ; yoksa/2 ; tavuk mu?/3
+= 1988 Peel the banana.
+pt: Descasque/0 ; a banana./1
+fa: موز را{moz rā}/1 ; پوست بکن.{pust bekan}/0
+fw: موز رو پوست بکن. || moz ro pust bekan.
+la: قشّر{qashshir}/0 ; الموزة.{al-mawza}/1
+eg: قشّر الموزة. || ʾashshar il-mōza.
+ms: قشّر الموزة. || ʾashsher il-mōze.
+he: תקלף{tekalef}/0 ; את הבננה.{et ha-banana}/1
+tr: Muzu/1 ; soy./0

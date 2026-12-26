@@ -1,0 +1,20 @@
+= 1979 Boil some water.
+it: Fai bollire/0 ; l'acqua./1
+= 1980 Make some tea.
+it: Fai/0 ; un tè./1
+= 1981 Pour the tea.
+it: Versa/0 ; il tè./1
+= 1982 Cut the vegetables.
+it: Taglia/0 ; le verdure./1
+= 1983 Stir-fry the vegetables.
+it: Salta in padella/0 ; le verdure./1
+= 1984 Simmer some soup.
+it: Cuoci a fuoco lento/0 ; una zuppa./1
+= 1985 Steam the fish.
+it: Cuoci al vapore/0 ; il pesce./1
+= 1986 Taste it first.
+it: Assaggialo/0 ; prima./1
+= 1987 Pork, beef or chicken?
+it: Maiale,/0 ; manzo/1 ; o/2 ; pollo?/3
+= 1988 Peel the banana.
+it: Sbuccia/0 ; la banana./1

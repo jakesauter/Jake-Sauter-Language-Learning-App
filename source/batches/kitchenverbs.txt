@@ -1,0 +1,109 @@
+@ Kitchen Verbs | Boil some water.
+g: boil / water
+y: 煲/bou1/0 ; 水。/seoi2/1
+m: 烧/shāo/0 ; 水。/shuǐ/1
+t: 煲/bɔu33/0 ; 水。/sui55/1
+s: Hierve/0 ; agua./1
+f: Fais bouillir/0 ; de l'eau./1
+d: Koch/0 ; Wasser./1
+n: From a vocab post of kitchen words. Mandarin 烧水 "burn water"; Cantonese 煲水 uses 煲, the same word as a pot or kettle.
+nt: 煲 bɔu33 "to boil" and 水 sui55 are in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Make some tea.
+g: make / tea
+y: 沖/cung1/0 ; 茶。/caa4/1
+m: 泡/pào/0 ; 茶。/chá/1
+t: 冲/tsəŋ33/0 ; 茶。/tsa22/1
+s: Haz/0 ; té./1
+f: Fais/0 ; du thé./1
+d: Mach/0 ; Tee./1
+n: Mandarin 泡茶 "soak tea"; Cantonese 沖茶 "rinse/pour water over tea".
+nt: 冲茶 tsəŋ33 tsa22 "to infuse tea" is in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Pour the tea.
+g: pour / tea
+y: 斟/zam1/0 ; 茶。/caa4/1
+m: 倒/dào/0 ; 茶。/chá/1
+t: 斟/dzim33/0 ; 茶。/tsa22/1
+s: Sirve/0 ; el té./1
+f: Sers/0 ; le thé./1
+d: Gieß/0 ; den Tee ein./1
+n: Mandarin 倒茶; Cantonese 斟茶 is the polite "pour for someone". Tap two fingers on the table to say thanks when someone pours for you.
+nt: 斟茶 dzim33 tsa22 "to pour tea" is in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Cut the vegetables.
+g: cut / vegetables
+y: 切/cit3/0 ; 菜。/coi3/1
+m: 切/qiē/0 ; 菜。/cài/1
+t: 切/tɛt33/0 ; 菜。/tɔi33/1
+s: Corta/0 ; las verduras./1
+f: Coupe/0 ; les légumes./1
+d: Schneid/0 ; das Gemüse./1
+n: 菜 means vegetables, and also "a dish" in general: 點菜 order dishes.
+nt: 切 tɛt33 and 菜 tɔi33 are in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Stir-fry the vegetables.
+g: stir-fry / vegetables
+y: 炒/caau2/0 ; 菜。/coi3/1
+m: 炒/chǎo/0 ; 菜。/cài/1
+t: 炒/tsɔu55/0 ; 菜。/tɔi33/1
+s: Saltea/0 ; las verduras./1
+f: Fais sauter/0 ; les légumes./1
+d: Brat/0 ; das Gemüse an./1
+n: 炒 stir-fry, as in 炒飯 fried rice and 炒鱿鱼 "get fired".
+nt: 炒 tsɔu55 "to stir fry" is in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Simmer some soup.
+g: simmer / soup
+y: 煲/bou1/0 ; 湯。/tong1/1
+m: 煲/bāo/0 ; 汤。/tāng/1
+t: 煲/bɔu33/0 ; 汤。/hɔŋ33/1
+s: Cuece a fuego lento/0 ; una sopa./1
+f: Fais mijoter/0 ; une soupe./1
+d: Koch/0 ; eine Suppe./1
+n: 煲湯 is a Cantonese home classic: soup simmered for hours. Mandarin borrowed 煲汤 from Cantonese.
+nt: 煲 bɔu33 "to simmer" is in Stephen Li's dictionary; 汤 hɔŋ33 is from 汤水 "soup".
+
+@ Kitchen Verbs | Steam the fish.
+g: steam / fish
+y: 蒸/zing1/0 ; 魚。/jyu2/1
+m: 蒸/zhēng/0 ; 鱼。/yú/1
+t: 蒸/dzein33/0 ; 鱼。/ŋui215/1
+s: Cocina al vapor/0 ; el pescado./1
+f: Fais cuire à la vapeur/0 ; le poisson./1
+d: Dämpf/0 ; den Fisch./1
+n: Steamed whole fish with ginger and scallion is the Cantonese way to cook fresh fish.
+nt: 蒸 dzein33 "to steam" and 鱼 ŋui215 "fish" are in Stephen Li's dictionary.
+
+@ Kitchen Verbs | Taste it first.
+g: taste / first
+y: 試吓/si3 haa5/0 ; 先。/sin1/1
+m: 先/xiān/1 ; 尝一下。/cháng yíxià/0
+t: 试下/si33 ha21/0 ; 先。/ɬein33/1
+s: Pruébalo/0 ; primero./1
+f: Goûte/0 ; d'abord./1
+d: Probier/0 ; erst mal./1
+n: Cantonese and Taishanese put 先 "first" at the end; Mandarin puts it before the verb.
+nt: 试下 si33 ha21 and 先 ɬein33 are from earlier cards.
+
+@ Kitchen Verbs | Pork, beef or chicken?
+g: pork / beef / or / chicken
+y: 豬肉、/zyu1 juk6/0 ; 牛肉/ngau4 juk6/1 ; 定係/ding6 hai6/2 ; 雞肉？/gai1 juk6/3
+m: 猪肉、/zhūròu/0 ; 牛肉/niúròu/1 ; 还是/háishi/2 ; 鸡肉？/jīròu/3
+t: 猪肉、/dzi33 ŋək32/0 ; 牛肉/ŋəu22 ŋək32/1 ; 定系/ein32 hai32/2 ; 鸡肉？/gai33 ŋək32/3?
+s: ¿Cerdo,/0 ; res/1 ; o/2 ; pollo?/3
+f: Porc,/0 ; bœuf/1 ; ou/2 ; poulet ?/3
+d: Schwein,/0 ; Rind/1 ; oder/2 ; Hähnchen?/3
+n: Animal + 肉 "meat": 豬 pig, 牛 cow, 雞 chicken, 羊 sheep, 鴨 duck, 魚 fish. 定係/还是 is "or" in questions.
+nt: 猪肉 dzi33 ŋək32 and 牛肉 ŋəu22 ŋək32 are in Stephen Li's dictionary; 鸡肉 is built from 鸡 gai33.
+
+@ Kitchen Verbs | Peel the banana.
+g: peel / banana
+y: 剝/mok1/0 ; 香蕉。/hoeng1 ziu1/1
+m: 剥/bāo/0 ; 香蕉。/xiāngjiāo/1
+t: 剥/mɔk33/0 ; 香蕉。/hiaŋ33 diau21/1
+s: Pela/0 ; el plátano./1
+f: Épluche/0 ; la banane./1
+d: Schäl/0 ; die Banane./1
+n: Cantonese says 剝 mok1 for peeling; Mandarin bāo.
+nt: 剥 mɔk33 "to peel off" and 香蕉 hiaŋ33 diau21 are in Stephen Li's dictionary.

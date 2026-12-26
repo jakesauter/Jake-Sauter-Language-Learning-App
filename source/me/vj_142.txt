@@ -1,0 +1,30 @@
+= 1979 Boil some water.
+vi: Đun/0 ; nước./1
+ja: お湯を{oyu o}/1 ; 沸かして。{wakashite}/0
+= 1980 Make some tea.
+vi: Pha/0 ; trà./1
+ja: お茶を{ocha o}/1 ; 入れて。{irete}/0
+= 1981 Pour the tea.
+vi: Rót/0 ; trà./1
+ja: お茶を{ocha o}/1 ; 注いで。{tsuide}/0
+= 1982 Cut the vegetables.
+vi: Thái/0 ; rau./1
+ja: 野菜を{yasai o}/1 ; 切って。{kitte}/0
+= 1983 Stir-fry the vegetables.
+vi: Xào/0 ; rau./1
+ja: 野菜を{yasai o}/1 ; 炒めて。{itamete}/0
+= 1984 Simmer some soup.
+vi: Hầm/0 ; canh./1
+ja: スープを{sūpu o}/1 ; 煮込んで。{nikonde}/0
+= 1985 Steam the fish.
+vi: Hấp/0 ; cá./1
+ja: 魚を{sakana o}/1 ; 蒸して。{mushite}/0
+= 1986 Taste it first.
+vi: Nếm thử/0 ; trước đã./1
+ja: まず{mazu}/1 ; 味見して。{ajimi shite}/0
+= 1987 Pork, beef or chicken?
+vi: Thịt heo,/0 ; thịt bò/1 ; hay/2 ; thịt gà?/3
+ja: 豚肉、{butaniku}/0 ; 牛肉、{gyūniku}/1 ; それとも{soretomo}/2 ; 鶏肉？{toriniku}/3
+= 1988 Peel the banana.
+vi: Bóc vỏ/0 ; chuối./1
+ja: バナナの{banana no}/1 ; 皮をむいて。{kawa o muite}/0

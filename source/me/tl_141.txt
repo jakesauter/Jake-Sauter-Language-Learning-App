@@ -1,0 +1,20 @@
+= 1979 Boil some water.
+tl: Magpakulo/0 ; ng tubig./1
+= 1980 Make some tea.
+tl: Magtimpla/0 ; ng tsaa./1
+= 1981 Pour the tea.
+tl: Ibuhos/0 ; ang tsaa./1
+= 1982 Cut the vegetables.
+tl: Hiwain/0 ; ang gulay./1
+= 1983 Stir-fry the vegetables.
+tl: Igisa/0 ; ang gulay./1
+= 1984 Simmer some soup.
+tl: Pakuluan nang mahina/0 ; ang sabaw./1
+= 1985 Steam the fish.
+tl: Pasingawan/0 ; ang isda./1
+= 1986 Taste it first.
+tl: Tikman mo/0 ; muna./1
+= 1987 Pork, beef or chicken?
+tl: Baboy,/0 ; baka/1 ; o/2 ; manok?/3
+= 1988 Peel the banana.
+tl: Balatan/0 ; ang saging./1
