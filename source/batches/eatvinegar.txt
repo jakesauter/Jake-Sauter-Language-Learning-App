@@ -1,0 +1,54 @@
+@ Eat Vinegar | Are you jealous?
+g: you / jealous
+y: 你/nei5/0 ; 呷醋呀？/haap3 cou3 aa4/1
+m: 你/nǐ/0 ; 吃醋了吗？/chī cù le ma/1
+t: 你/ni33/0 ; 呷醋啊？/hap33 tu33 a33/1
+s: ¿Estás/0 ; celoso?/1
+f: Tu es/0 ; jaloux ?/1
+d: Bist du/0 ; eifersüchtig?/1
+n: From a Gravity slang post. 吃醋 "eat vinegar" = be jealous: love tastes sour. Cantonese says 呷醋 "sip vinegar". Japanese has its own food idiom: やきもち "grilled rice cake".
+nt: 呷醋 hap33 tu33 "to be jealous" is in Stephen Li's dictionary.
+
+@ Eat Vinegar | He stood me up.
+g: he / stood up / me
+y: 佢/keoi5/0 ; 放/fong3/1 ; 我/ngo5/2 ; 飛機。/fei1 gei1/1
+m: 他/tā/0 ; 放/fàng/1 ; 我/wǒ/2 ; 鸽子。/gēzi/1
+t: 佢/kui33/0 ; 放/fɔŋ33/1 ; 我/ŋɔi33/2 ; 飞机。/fi33 gi33/1?
+s: Me/2 ; dejó plantado./0,1
+f: Il/0 ; m'a/2 ; posé un lapin./1
+d: Er/0 ; hat mich/2 ; versetzt./1
+n: Mandarin 放鸽子 "release the pigeons"; Cantonese 放飛機 "release the airplane". Same idea: you're left waiting for something that flew away. French says "put down a rabbit".
+nt: 放 fɔŋ33 and 飞机 fi33 gi33 are in Stephen Li's dictionary; using 放飞机 for "stand up" in Taishanese is a guess from Cantonese.
+
+@ Eat Vinegar | Stop sucking up to the boss.
+g: don't / suck up to / the boss
+y: 唔好/m4 hou2/0 ; 擦/caat3/1 ; 老細/lou5 sai3/2 ; 鞋啦。/haai4 laa1/1
+m: 别/bié/0 ; 拍/pāi/1 ; 老板/lǎobǎn/2 ; 马屁了。/mǎpì le/1
+t: 唔好/mɔu55/0 ; 擦/tsat33/1? ; 老细/lɔu55 ɬai21/2 ; 鞋啦。/hai22 la55/1?
+s: Deja de/0 ; hacerle la pelota/1 ; al jefe./2
+f: Arrête de/0 ; lécher les bottes/1 ; du patron./2
+d: Hör auf,/0 ; dich beim Chef/2 ; einzuschleimen./1
+n: Mandarin 拍马屁 "pat the horse's rear": praising someone's horse to get on their good side. Cantonese says 擦鞋 "polish shoes" instead.
+nt: 老细 lɔu55 ɬai21 "boss" is in Stephen Li's dictionary; 擦鞋 is a guess from Cantonese.
+
+@ Eat Vinegar | He got fired.
+g: he / got / fired
+y: 佢/keoi5/0 ; 俾人/bei2 jan4/1 ; 炒咗魷魚。/caau2 zo2 jau4 jyu2/2
+m: 他/tā/0 ; 被/bèi/1 ; 炒鱿鱼了。/chǎo yóuyú le/2
+t: 佢/kui33/0 ; 畀人/i55 ŋin22/1? ; 炒鱿鱼。/tsau55 yiu22 ŋui335/2
+s: Lo/0 ; despidieron./1,2
+f: Il/0 ; s'est fait/1 ; virer./2
+d: Er/0 ; wurde/1 ; gefeuert./2
+n: 炒鱿鱼 "stir-fry squid" = fire someone: squid curls up when fried, like a fired worker rolling up their bedding to leave. It started in Cantonese. 被/俾人 makes it passive: "got fired".
+nt: 炒鱿鱼 tsau55 yiu22 ŋui335 "to fire" and 畀 i55 (passive helper) are in Stephen Li's dictionary.
+
+@ Eat Vinegar | Stop bragging.
+g: stop / bragging
+y: 唔好/m4 hou2/0 ; 車大炮啦。/ce1 daai6 paau3 laa1/1
+m: 别/bié/0 ; 吹牛了。/chuī niú le/1
+t: 唔好/mɔu55/0 ; 吹牛啦。/tsui33 ŋəu22 la55/1
+s: Deja de/0 ; presumir./1
+f: Arrête de/0 ; te vanter./1
+d: Hör auf/0 ; anzugeben./1
+n: Mandarin and Taishanese 吹牛 "blow the cow" = brag. Cantonese prefers 車大炮 "pull the big cannon". Japanese ほらを吹く "blow the conch" is the same picture.
+nt: 吹牛 tsui33 ŋəu22 "to brag" is in Stephen Li's dictionary.

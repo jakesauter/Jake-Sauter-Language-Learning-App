@@ -1,0 +1,15 @@
+= 1974 Are you jealous?
+vi: Bạn/0 ; ghen à?/1
+ja: やきもちを{yakimochi o}/1 ; 焼いてるの？{yaiteru no}/0,1
+= 1975 He stood me up.
+vi: Anh ấy/0 ; cho tôi/2 ; leo cây./1
+ja: 彼に{kare ni}/0 ; すっぽかされた。{suppokasareta}/1,2
+= 1976 Stop sucking up to the boss.
+vi: Đừng/0 ; nịnh/1 ; sếp nữa./2
+ja: 上司に{jōshi ni}/2 ; ごまをするのは{goma o suru no wa}/1 ; やめて。{yamete}/0
+= 1977 He got fired.
+vi: Anh ấy/0 ; bị/1 ; đuổi việc./2
+ja: 彼は{kare wa}/0 ; クビに{kubi ni}/2 ; なった。{natta}/1
+= 1978 Stop bragging.
+vi: Đừng/0 ; khoác lác nữa./1
+ja: ほらを吹くのは{hora o fuku no wa}/1 ; やめて。{yamete}/0

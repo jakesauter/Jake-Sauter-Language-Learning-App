@@ -1,0 +1,10 @@
+= 1974 Are you jealous?
+tl: Nagseselos/1 ; ka ba?/0
+= 1975 He stood me up.
+tl: Inindiyan/1 ; niya/0 ; ako./2
+= 1976 Stop sucking up to the boss.
+tl: Tigilan mo/0 ; ang pagsipsip/1 ; sa boss./2
+= 1977 He got fired.
+tl: Natanggal/1,2 ; siya/0 ; sa trabaho./2
+= 1978 Stop bragging.
+tl: Tigilan mo/0 ; ang pagyayabang./1

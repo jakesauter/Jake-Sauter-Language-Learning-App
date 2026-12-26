@@ -1,0 +1,45 @@
+= 1974 Are you jealous?
+pt: Você está/0 ; com ciúmes?/1
+fa: حسودی{hasudi}/1 ; می‌کنی؟{mikoni}/0
+fw: حسودیت شده؟ || hasudit shode?
+la: هل أنت{hal anta}/0 ; غيران؟{ghayrān}/1
+eg: إنت غيران؟ || inta ghayrān?
+ms: إنت غيران؟ || inte ghayrān?
+he: אתה{ata}/0 ; מקנא?{mekane}/1
+tr: Kıskanıyor/1 ; musun?/0
+= 1975 He stood me up.
+pt: Ele/0 ; me/2 ; deu um bolo./1
+fa: اون{un}/0 ; منو{mano}/2 ; قال گذاشت.{qāl gozāsht}/1
+fw: منو قال گذاشت. || mano qāl gozāsht.
+la: هو{huwa}/0 ; أخلف موعده{akhlafa mawʿidahu}/1 ; معي.{maʿī}/2
+eg: سابني مستني ومجاش. || sābni mistanni w-magāsh.
+ms: تركني ناطر وما إجا. || tarakni nāṭer w-ma ʾija.
+he: הוא{hu}/0 ; הבריז{hivriz}/1 ; לי.{li}/2
+tr: Beni/2 ; ekti./0,1
+= 1976 Stop sucking up to the boss.
+pt: Para de/0 ; bajular/1 ; o chefe./2
+fa: اینقدر{inqadr}/0 ; برای رئیس{barāye ra'is}/2 ; خودشیرینی نکن.{khodshirini nakon}/1
+fw: اینقدر برای رئیس خودشیرینی نکن. || inqadr barāye raʾis khodshirini nakon.
+la: توقف عن{tawaqqaf ʿan}/0 ; التملق{at-tamalluq}/1 ; للمدير.{lil-mudīr}/2
+eg: بطّل تطبّل للمدير. || baṭṭal teṭabbal lil-mudīr.
+ms: بطّل تتملّق للمدير. || baṭṭel tetmallaʾ lal-mudīr.
+he: תפסיק{tafsik}/0 ; ללקק{lelakek}/1 ; לבוס.{la-bos}/2
+tr: Patrona/2 ; yağ çekmeyi/1 ; bırak./0
+= 1977 He got fired.
+pt: Ele/0 ; foi/1 ; demitido./2
+fa: اون{un}/0 ; اخراج{ekhrāj}/2 ; شد.{shod}/1
+fw: اخراجش کردن. || ekhrājesh kardan.
+la: لقد{laqad}/1 ; طُرد{ṭurida}/0,2 ; من عمله.{min ʿamalihi}/2
+eg: اترفد. || itrafad.
+ms: انطرد من الشغل. || inṭarad min ish-shoghl.
+he: הוא{hu}/0 ; פוטר.{puttar}/1,2
+tr: Kovuldu./0,1,2
+= 1978 Stop bragging.
+pt: Para de/0 ; se gabar./1
+fa: اینقدر{inqadr}/0 ; لاف نزن.{lāf nazan}/1
+fw: اینقدر لاف نزن. || inqadr lāf nazan.
+la: توقف عن{tawaqqaf ʿan}/0 ; التفاخر.{at-tafākhur}/1
+eg: بطّل فشخرة. || baṭṭal fashkhara.
+ms: بطّل تتفشخر. || baṭṭel tetfashkhar.
+he: תפסיק{tafsik}/0 ; להשוויץ.{lehashvits}/1
+tr: Böbürlenmeyi/1 ; bırak./0

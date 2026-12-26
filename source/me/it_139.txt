@@ -1,0 +1,10 @@
+= 1974 Are you jealous?
+it: Sei/0 ; geloso?/1
+= 1975 He stood me up.
+it: Mi/2 ; ha dato buca./0,1
+= 1976 Stop sucking up to the boss.
+it: Smettila di/0 ; fare il leccapiedi/1 ; con il capo./2
+= 1977 He got fired.
+it: È stato/0,1 ; licenziato./2
+= 1978 Stop bragging.
+it: Smettila di/0 ; vantarti./1
