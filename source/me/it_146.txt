@@ -1,0 +1,20 @@
+= 2024 Tennis
+it: Tennis/0,1
+= 2025 Racket
+it: Racchetta/0,1
+= 2026 Overgrip
+it: Overgrip/0,1
+= 2027 Forehand
+it: Dritto/0,1
+= 2028 Backhand
+it: Rovescio/0,1
+= 2029 Serve
+it: Servizio/0,1
+= 2030 Smash
+it: Smash/0,1
+= 2031 Moonball
+it: Pallonetto/0,1
+= 2032 It went into the net.
+it: È finita in rete./0,1
+= 2033 An easy sitter!
+it: Palla facile!/0

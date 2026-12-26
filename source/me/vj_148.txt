@@ -1,0 +1,30 @@
+= 2024 Tennis
+vi: Quần vợt/0,1
+ja: テニス{tenisu}/0,1
+= 2025 Racket
+vi: Vợt/0,1
+ja: ラケット{raketto}/0,1
+= 2026 Overgrip
+vi: Cuốn cán vợt/0,1
+ja: グリップテープ{gurippu tēpu}/0,1
+= 2027 Forehand
+vi: Thuận tay/0,1
+ja: フォアハンド{foahando}/0,1
+= 2028 Backhand
+vi: Trái tay/0,1
+ja: バックハンド{bakkuhando}/0,1
+= 2029 Serve
+vi: Giao bóng/0,1
+ja: サーブ{sābu}/0,1
+= 2030 Smash
+vi: Đập bóng/0,1
+ja: スマッシュ{sumasshu}/0,1
+= 2031 Moonball
+vi: Bóng bổng/0,1
+ja: ムーンボール{mūnbōru}/0,1
+= 2032 It went into the net.
+vi: Bóng chạm lưới./0,1
+ja: ネットにかかった。{netto ni kakatta}/0,1
+= 2033 An easy sitter!
+vi: Bóng dễ!/0
+ja: チャンスボール！{chansu bōru}/0

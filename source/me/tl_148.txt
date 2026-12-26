@@ -1,0 +1,10 @@
+= 2034 I have the flu.
+tl: May trangkaso/1 ; ako./0
+= 2035 Let's start.
+tl: Simulan/1 ; na natin./0
+= 2036 Hold your nose.
+tl: Takpan mo/0 ; ang ilong mo./1
+= 2037 Keep this.
+tl: Itago mo/0 ; ito./1
+= 2038 Tell me later.
+tl: Sabihin mo sa akin/0 ; mamaya./1

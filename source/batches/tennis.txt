@@ -1,0 +1,109 @@
+@ Tennis in Cantonese | Tennis
+g: net / ball
+y: 網/mong5/0 ; 球/kau4/1
+m: 网/wǎng/0 ; 球/qiú/1
+t: 网/mɔŋ55/0 ; 球/kiu22/1?
+s: El tenis/0,1
+f: Le tennis/0,1
+d: Tennis/0,1
+n: From a reel where Hong Kong coach Herry teaches Cantonese tennis words. 網球 "net ball" = tennis.
+nt: 网 mɔŋ55 "net" is in Stephen Li's dictionary; 球 kiu22 is a guess.
+
+@ Tennis in Cantonese | Racket
+g: ball / board
+y: 球/kau4/0 ; 板/baan2/1
+m: 球/qiú/0 ; 拍/pāi/1
+t: 球/kiu22/0? ; 板/ban55/1?
+s: La raqueta/0,1
+f: La raquette/0,1
+d: Der Schläger/0,1
+n: Hong Kong says 球板 "ball board"; Mandarin says 球拍 "ball paddle".
+nt: Both readings are guesses.
+
+@ Tennis in Cantonese | Overgrip
+g: hand / tape
+y: 手/sau2/0 ; 膠/gaau1/1
+m: 手/shǒu/0 ; 胶/jiāo/1
+t: 手/siu55/0 ; 胶/gɔu33/1
+s: El overgrip/0,1
+f: Le surgrip/0,1
+d: Das Griffband/0,1
+n: 手膠 "hand rubber". Herry changes his about once a week.
+nt: 手 siu55 and 胶 gɔu33 "rubber" are in Stephen Li's dictionary.
+
+@ Tennis in Cantonese | Forehand
+g: front / hand
+y: 正/zing3/0 ; 手/sau2/1
+m: 正/zhèng/0 ; 手/shǒu/1
+t: 正/dzein33/0 ; 手/siu55/1
+s: La derecha/0,1
+f: Le coup droit/0,1
+d: Die Vorhand/0,1
+n: 正手 "upright hand" = forehand.
+nt: 正 dzein33 and 手 siu55 are in Stephen Li's dictionary.
+
+@ Tennis in Cantonese | Backhand
+g: reverse / hand
+y: 反/faan2/0 ; 手/sau2/1
+m: 反/fǎn/0 ; 手/shǒu/1
+t: 反/fan55/0? ; 手/siu55/1
+s: El revés/0,1
+f: Le revers/0,1
+d: Die Rückhand/0,1
+n: 反手 "reverse hand". Two-handed: 雙手反手; one-handed: 單手反手.
+nt: 反 fan55 is a guess.
+
+@ Tennis in Cantonese | Serve
+g: open / ball
+y: 開/hoi1/0 ; 波/bo1/1
+m: 发/fā/0 ; 球/qiú/1
+t: 开/hɔi33/0 ; 波/bɔ335/1
+s: El saque/0,1
+f: Le service/0,1
+d: Der Aufschlag/0,1
+n: Hong Kong 開波 "open the ball"; 波 bo1 comes from English "ball". Return of serve: 接波.
+nt: 开 hɔi33 and 波 bɔ335 "ball" are in Stephen Li's dictionary.
+
+@ Tennis in Cantonese | Smash
+g: kill / ball
+y: 殺/saat3/0 ; 波/bo1/1
+m: 杀/shā/0 ; 球/qiú/1
+t: 杀/sat33/0? ; 波/bɔ335/1
+s: El remate/0,1
+f: Le smash/0,1
+d: Der Schmetterball/0,1
+n: 殺波 "kill the ball" = smash.
+nt: 杀 sat33 is a guess.
+
+@ Tennis in Cantonese | Moonball
+g: moon / ball
+y: 月亮/jyut6 loeng6/0 ; 球/kau4/1
+m: 月亮/yuèliang/0 ; 球/qiú/1
+t: 月亮/ŋut32 liaŋ32/0? ; 球/kiu22/1?
+s: El globo alto/0,1
+f: La chandelle/0,1
+d: Der Moonball/0,1
+n: 月亮球 "moon ball": a high, loopy shot.
+nt: Both readings are guesses.
+
+@ Tennis in Cantonese | It went into the net.
+g: went down / the net
+y: 落/lok6/0 ; 網。/mong5/1
+m: 下/xià/0 ; 网。/wǎng/1
+t: 落/lɔk32/0 ; 网。/mɔŋ55/1
+s: Se fue a la red./0,1
+f: C'est dans le filet./0,1
+d: Ins Netz./0,1
+n: Cantonese 落網 "down into the net". Careful: in Mandarin 落网 means a criminal got caught! Mandarin tennis says 下网.
+nt: 落 lɔk32 and 网 mɔŋ55 are in Stephen Li's dictionary.
+
+@ Tennis in Cantonese | An easy sitter!
+g: barbecue pork
+y: 叉燒！/caa1 siu1/0
+m: 机会球！/jīhuì qiú/0
+t: 叉烧！/tsa33 siau335/0
+s: ¡Pelota fácil!/0
+f: Balle facile !/0
+d: Ein leichter Ball!/0
+n: Hong Kong tennis slang: 叉燒 "barbecued pork" is an easy ball you should put away. Mandarin says 机会球 "chance ball". Two players hitting each other: 撞車 "car crash".
+nt: 叉烧 tsa33 siau335 "BBQ pork" is in Stephen Li's dictionary.

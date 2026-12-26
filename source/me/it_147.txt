@@ -1,0 +1,10 @@
+= 2034 I have the flu.
+it: Ho/0 ; l'influenza./1
+= 2035 Let's start.
+it: Cominciamo./0,1
+= 2036 Hold your nose.
+it: Tappati/0 ; il naso./1
+= 2037 Keep this.
+it: Tieni/0 ; questo./1
+= 2038 Tell me later.
+it: Dimmelo/0 ; dopo./1

@@ -1,0 +1,54 @@
+@ Pharmacy in Vietnam | I have the flu.
+g: I / have the flu
+y: 我/ngo5/0 ; 感冒咗。/gam2 mou6 zo2/1
+m: 我/wǒ/0 ; 感冒了。/gǎnmào le/1
+t: 我/ŋɔi33/0 ; 感冒啊。/gam55 mɔu32 ə33/1?
+s: Tengo/0 ; gripe./1
+f: J'ai/0 ; la grippe./1
+d: Ich habe/0 ; die Grippe./1
+n: From a reel of a tourist with the flu at a pharmacy in Vietnam; the pharmacist sprays her nose himself. Vietnamese: Tôi bị cúm. 感冒 covers colds and the flu in everyday speech.
+nt: 感冒 gam55 mɔu32 "to catch cold" is in Stephen Li's dictionary.
+
+@ Pharmacy in Vietnam | Let's start.
+g: let's / start
+y: 開始/hoi1 ci2/1 ; 喇。/laa3/0
+m: 开始/kāishǐ/1 ; 吧。/ba/0
+t: 开始/hɔi33 tsi55/1 ; 啦。/la55/0
+s: ¡Empecemos!/0,1
+f: On/0 ; commence !/1
+d: Lass uns/0 ; anfangen./1
+n: The pharmacist's first words: Bắt đầu "start". Ending particles 喇 / 吧 make it "let's".
+nt: 开始 hɔi33 tsi55 "to start" is in Stephen Li's dictionary.
+
+@ Pharmacy in Vietnam | Hold your nose.
+g: hold / your nose
+y: 揸住/zaa1 zyu6/0 ; 個鼻。/go3 bei6/1
+m: 捏住/niēzhù/0 ; 鼻子。/bízi/1
+t: 揸住/dza33 dzi32/0? ; 个鼻。/gɔi33 bi32/1
+s: Tápate/0 ; la nariz./1
+f: Bouche-toi/0 ; le nez./1
+d: Halt dir/0 ; die Nase zu./1
+n: After the spray: Vietnamese bịt mũi lại "hold your nose shut". 住 after a verb means "keep holding".
+nt: 揸 dza33 "to hold" and 鼻 bi32 "nose" are in Stephen Li's dictionary.
+
+@ Pharmacy in Vietnam | Keep this.
+g: keep / this
+y: 攞住/lo2 zyu6/0 ; 呢個。/ni1 go3/1
+m: 拿着/názhe/0 ; 这个。/zhège/1
+t: 攞住/lɔ55 dzi32/0? ; 尼个。/nai55 gɔi33/1
+s: Quédate/0 ; con esto./1
+f: Garde/0 ; ça./1
+d: Behalt/0 ; das./1
+n: He hands her the spray to take with her: Vietnamese giữ cái này.
+nt: 尼个 nai55 gɔi33 "this" is from earlier cards; 攞住 is a guess.
+
+@ Pharmacy in Vietnam | Tell me later.
+g: tell me / later
+y: 遲啲/ci4 di1/1 ; 話我知。/waa6 ngo5 zi1/0
+m: 晚点/wǎn diǎn/1 ; 告诉我。/gàosu wǒ/0
+t: 后尾/həu32 mi55/1 ; 话我知。/va32 ŋɔi33 di33/0
+s: Dímelo/0 ; luego./1
+f: Dis-le-moi/0 ; plus tard./1
+d: Sag es mir/0 ; später./1
+n: 話我知 "tell me" (literally "say so I know"). Time words like 遲啲 "later" go before the verb in Chinese.
+nt: 后尾 həu32 mi55 "later" is in Stephen Li's dictionary; 话我知 is from earlier cards.

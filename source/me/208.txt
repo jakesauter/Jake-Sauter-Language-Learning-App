@@ -1,0 +1,90 @@
+= 2024 Tennis
+pt: Tênis/0,1
+fa: تنیس{tenis}/0,1
+fw: تنیس || tenis
+la: التنس{at-tinis}/0,1
+eg: تنس || tenis
+ms: تنس || tenis
+he: טניס{tenis}/0,1
+tr: Tenis/0,1
+= 2025 Racket
+pt: Raquete/0,1
+fa: راکت{rāket}/0,1
+fw: راکت || rāket
+la: المضرب{al-miḍrab}/0,1
+eg: مضرب || maḍrab
+ms: مضرب || maḍrab
+he: מחבט{makhbet}/0,1
+tr: Raket/0,1
+= 2026 Overgrip
+pt: Overgrip/0,1
+fa: اورگریپ{overgrip}/0,1
+fw: اورگریپ || overgrip
+la: شريط المقبض{sharīṭ al-maqbaḍ}/0,1
+eg: جريب || grip
+ms: غريب || grip
+he: גריפ{grip}/0,1
+tr: Grip bandı/0,1
+= 2027 Forehand
+pt: Forehand/0,1
+fa: فورهند{forhand}/0,1
+fw: فورهند || forhand
+la: الضربة الأمامية{aḍ-ḍarba al-amāmiyya}/0,1
+eg: فورهاند || forhand
+ms: فورهاند || forhand
+he: פורהנד{forhend}/0,1
+tr: Forehand/0,1
+= 2028 Backhand
+pt: Revés/0,1
+fa: بک‌هند{bakhand}/0,1
+fw: بک‌هند || bakhand
+la: الضربة الخلفية{aḍ-ḍarba al-khalfiyya}/0,1
+eg: باكهاند || bakhand
+ms: باكهاند || bakhand
+he: בקהנד{bekhend}/0,1
+tr: Backhand/0,1
+= 2029 Serve
+pt: Saque/0,1
+fa: سرویس{servis}/0,1
+fw: سرویس || servis
+la: الإرسال{al-irsāl}/0,1
+eg: إرسال || irsāl
+ms: إرسال || irsāl
+he: הגשה{hagasha}/0,1
+tr: Servis/0,1
+= 2030 Smash
+pt: Smash/0,1
+fa: اسمش{esmash}/0,1
+fw: اسمش || esmash
+la: الضربة الساحقة{aḍ-ḍarba as-sāḥiqa}/0,1
+eg: سماش || smash
+ms: سماش || smash
+he: סמאש{smash}/0,1
+tr: Smaç/0,1
+= 2031 Moonball
+pt: Balão/0,1
+fa: توپ بلند{tup-e boland}/0,1
+fw: توپ بلند || tup-e boland
+la: الكرة العالية{al-kura al-ʿāliya}/0,1
+eg: كورة عالية || kōra ʿalya
+ms: طابة عالية || ṭābe ʿālye
+he: כדור גבוה{kadur gavoha}/0,1
+tr: Yüksek top/0,1
+= 2032 It went into the net.
+pt: Foi na rede./0,1
+fa: خورد به تور.{khord be tur}/0,1
+fw: خورد به تور. || khord be tur
+la: دخلت الشبكة.{dakhalat ash-shabaka}/0,1
+eg: دخلت في الشبكة. || dakhalit fi ish-shabaka
+ms: فاتت بالشبكة. || fātet bish-shabake
+he: ברשת.{ba-reshet}/0,1
+tr: Fileye takıldı./0,1
+= 2033 An easy sitter!
+pt: Bola fácil!/0
+fa: توپ آسون!{tup-e āsun}/0
+fw: توپ آسون! || tup-e āsun
+la: كرة سهلة!{kura sahla}/0
+eg: كورة سهلة! || kōra sahla
+ms: طابة سهلة! || ṭābe sahle
+he: כדור קל!{kadur kal}/0
+tr: Kolay top!/0

@@ -386,5 +386,61 @@
    30,
    32
   ]
+ },
+ "DhXfFhnxGPZ": {
+  "Tennis": [
+   9.5,
+   10.9
+  ],
+  "Racket": [
+   15.5,
+   16.6
+  ],
+  "Overgrip": [
+   18.6,
+   19.7
+  ],
+  "Forehand": [
+   27.1,
+   28.0
+  ],
+  "Backhand": [
+   28.3,
+   29.2
+  ],
+  "Serve": [
+   35.5,
+   36.5
+  ],
+  "Smash": [
+   39.8,
+   41.0
+  ],
+  "Moonball": [
+   43.3,
+   45.3
+  ],
+  "It went into the net.": [
+   51.2,
+   51.9
+  ]
+ },
+ "DhDSrykRO7p": {
+  "Let's start.": [
+   0,
+   1.5
+  ],
+  "Hold your nose.": [
+   9.0,
+   10.7
+  ],
+  "Keep this.": [
+   20.0,
+   21.2
+  ],
+  "Tell me later.": [
+   23.8,
+   25.2
+  ]
  }
 }

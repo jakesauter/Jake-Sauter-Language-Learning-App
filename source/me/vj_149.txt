@@ -1,0 +1,15 @@
+= 2034 I have the flu.
+vi: Tôi/0 ; bị cúm./1
+ja: インフルエンザに{infuruenza ni}/1 ; かかりました。{kakarimashita}/0,1
+= 2035 Let's start.
+vi: Bắt đầu/1 ; nhé./0
+ja: 始めましょう。{hajimemashō}/0,1
+= 2036 Hold your nose.
+vi: Bịt/0 ; mũi lại./1
+ja: 鼻を{hana o}/1 ; つまんで。{tsumande}/0
+= 2037 Keep this.
+vi: Giữ/0 ; cái này./1
+ja: これ、{kore}/1 ; 持っていて。{motte ite}/0
+= 2038 Tell me later.
+vi: Nói với tôi/0 ; sau nhé./1
+ja: あとで{atode}/1 ; 教えて。{oshiete}/0

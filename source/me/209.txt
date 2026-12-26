@@ -1,0 +1,45 @@
+= 2034 I have the flu.
+pt: Estou/0 ; com gripe./1
+fa: من{man}/0 ; آنفولانزا گرفتم.{ānfulānzā gereftam}/1
+fw: آنفولانزا گرفتم. || ānfulānzā gereftam.
+la: أنا{anā}/0 ; مصاب بالإنفلونزا.{muṣāb bil-influwanzā}/1
+eg: أنا عندي برد. || ana ʿandi bard.
+ms: معي رشح. || maʿi rasheḥ.
+he: יש לי{yesh li}/0 ; שפעת.{shapaat}/1
+tr: Ben/0 ; gribim./1
+= 2035 Let's start.
+pt: Vamos/0 ; começar./1
+fa: بیا{biyā}/0 ; شروع کنیم.{shoru' konim}/1
+fw: بیا شروع کنیم. || biyā shoruʿ konim.
+la: لنبدأ.{linabdaʾ}/0,1
+eg: يلا نبدأ. || yalla nibdaʾ.
+ms: يلا نبلّش. || yalla nballesh.
+he: בוא{bo}/0 ; נתחיל.{natkhil}/1
+tr: Hadi/0 ; başlayalım./1
+= 2036 Hold your nose.
+pt: Segure/0 ; o nariz./1
+fa: دماغت رو{damāghet ro}/1 ; بگیر.{begir}/0
+fw: دماغتو بگیر. || damāghet o begir.
+la: أمسك{amsik}/0 ; أنفك.{anfak}/1
+eg: امسك مناخيرك. || imsik manakhīrak.
+ms: سكّر مناخيرك. || sakker manākhīrak.
+he: תחזיק{takhzik}/0 ; את האף.{et ha-af}/1
+tr: Burnunu/1 ; tut./0
+= 2037 Keep this.
+pt: Fique/0 ; com isto./1
+fa: اینو{ino}/1 ; نگه دار.{negah dār}/0
+fw: اینو نگه دار. || ino negah dār.
+la: احتفظ{iḥtafiẓ}/0 ; بهذا.{bihādhā}/1
+eg: خلّي ده معاك. || khalli da maʿāk.
+ms: خلّي هيدا معك. || khalli hayda maʿak.
+he: תשמור{tishmor}/0 ; את זה.{et ze}/1
+tr: Bunu/1 ; sakla./0
+= 2038 Tell me later.
+pt: Me conta/0 ; depois./1
+fa: بعداً{baʿdan}/1 ; بهم بگو.{behem begu}/0
+fw: بعداً بهم بگو. || baʿdan behem begu.
+la: أخبرني{akhbirnī}/0 ; لاحقًا.{lāḥiqan}/1
+eg: قولّي بعدين. || ʾulli baʿdēn.
+ms: خبّرني بعدين. || khabberni baʿdēn.
+he: תגיד לי{tagid li}/0 ; אחר כך.{akhar kakh}/1
+tr: Sonra/1 ; söyle./0
