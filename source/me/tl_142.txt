@@ -1,0 +1,10 @@
+= 1989 I'm starving!
+tl: Gutom na gutom/1 ; na ako!/0
+= 1990 Who knows?
+tl: Sino/0 ; ang nakakaalam?/1
+= 1991 Not bad!
+tl: Hindi/0 ; masama!/1
+= 1992 Fair enough.
+tl: Walang/0 ; problema./1
+= 1993 Not great.
+tl: Hindi/0 ; masyadong maganda./1

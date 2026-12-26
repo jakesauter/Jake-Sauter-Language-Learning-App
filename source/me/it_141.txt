@@ -1,0 +1,10 @@
+= 1989 I'm starving!
+it: Sto/0 ; morendo di fame!/1
+= 1990 Who knows?
+it: Chi/0 ; lo sa?/1
+= 1991 Not bad!
+it: Non/0 ; male!/1
+= 1992 Fair enough.
+it: Nessun/0 ; problema./1
+= 1993 Not great.
+it: Non/0 ; un granché./1

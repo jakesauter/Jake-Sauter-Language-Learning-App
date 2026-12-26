@@ -1,0 +1,54 @@
+@ Beginner vs. Fluent | I'm starving!
+g: I'm / starving
+y: 我/ngo5/0 ; 餓死喇！/ngo6 sei2 laa3/1
+m: 我/wǒ/0 ; 饿死了！/è sǐ le/1
+t: 我/ŋɔi33/0 ; 肚饥死啦！/u55 gi33 ɬi55 la55/1?
+s: ¡Me muero/0 ; de hambre!/1
+f: Je meurs/0 ; de faim !/1
+d: Ich sterbe/0 ; vor Hunger!/1
+n: From a Gravity post, "beginner says / fluent says". Beginner: 我饿了 wǒ è le "I'm hungry". Fluent: 饿死了 è sǐ le, literally "hungry to death". 死 after an adjective = "extremely": 热死了 "so hot", 累死了 "so tired".
+nt: 肚饥 u55 gi33 "hungry" and 死 ɬi55 "to die" are in Stephen Li's dictionary; putting them together is a guess.
+
+@ Beginner vs. Fluent | Who knows?
+g: who / knows
+y: 邊個/bin1 go3/0 ; 知呀？/zi1 aa3/1
+m: 谁/shéi/0 ; 知道呢？/zhīdào ne/1
+t: 谁/sui55/0 ; 知啊？/di33 a33/1?
+s: ¿Quién/0 ; sabe?/1
+f: Qui/0 ; sait ?/1
+d: Wer/0 ; weiß?/1
+n: Beginner: 我不知道 wǒ bù zhīdào "I don't know". Fluent: 谁知道呢 shéi zhīdào ne, a shrug: "who knows?"
+nt: 谁 sui55 "who" is in Stephen Li's dictionary; 知 di33 is from earlier cards.
+
+@ Beginner vs. Fluent | Not bad!
+g: not / bad
+y: 唔/m4/0 ; 錯喎！/co3 wo3/1
+m: 不/bú/0 ; 错嘛！/cuò ma/1
+t: 唔/m22/0 ; 错啊！/tɔ33 a33/1?
+s: ¡No está/0 ; mal!/1
+f: Pas/0 ; mal !/1
+d: Nicht/0 ; schlecht!/1
+n: Beginner: 很好 hěn hǎo "very good". Fluent: 不错嘛 búcuò ma, literally "not wrong". 不 changes to bú before a fourth tone (cuò).
+nt: 错 tɔ33 "wrong" is in Stephen Li's dictionary.
+
+@ Beginner vs. Fluent | Fair enough.
+g: no / problem
+y: 冇/mou5/0 ; 問題。/man6 tai4/1
+m: 没/méi/0 ; 毛病。/máobìng/1
+t: 冇/mɔu33/0 ; 问题。/mun32 hai22/1
+s: Sin/0 ; problema./1
+f: Pas de/0 ; souci./1
+d: Kein/0 ; Problem./1
+n: Beginner: 我同意 wǒ tóngyì "I agree". Fluent: 没毛病 méi máobìng, literally "no flaws": internet slang for "fair enough, nothing wrong with that". Cantonese says 冇問題 "no problem".
+nt: 冇 mɔu33 and 问题 mun32 hai22 are in Stephen Li's dictionary.
+
+@ Beginner vs. Fluent | Not great.
+g: not very / good
+y: 唔係/m4 hai6/0 ; 幾好。/gei2 hou2/1
+m: 不太/bú tài/0 ; 行。/xíng/1
+t: 唔系/m22 hai32/0 ; 几好。/gi55 hɔu55/1
+s: No/0 ; muy bien./1
+f: Pas/0 ; terrible./1
+d: Nicht/0 ; so toll./1
+n: Beginner: 我不喜欢 wǒ bù xǐhuan "I don't like it". Fluent: 不太行 bú tài xíng "not really OK", softer and more natural.
+nt: 几好 gi55 hɔu55 "pretty good" is in Stephen Li's dictionary; 唔系 m22 hai32 is from earlier cards.

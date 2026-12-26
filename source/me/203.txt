@@ -1,0 +1,45 @@
+= 1989 I'm starving!
+pt: Estou/0 ; morrendo de fome!/1
+fa: دارم{dāram}/0 ; از گشنگی می‌میرم!{az goshnegi mimiram}/1
+fw: دارم از گشنگی می‌میرم! || dāram az goshnegi mimiram!
+la: أنا{anā}/0 ; أتضوّر جوعًا!{ataḍawwar jūʿan}/1
+eg: أنا هموت من الجوع! || ana hamūt min il-gūʿ!
+ms: أنا رح موت من الجوع! || ana raḥ mūt min il-jūʿ!
+he: אני{ani}/0 ; מת מרעב!{met me-raav}/1
+tr: Açlıktan/1 ; ölüyorum!/0,1
+= 1990 Who knows?
+pt: Quem/0 ; sabe?/1
+fa: کی{ki}/0 ; می‌دونه؟{midune}/1
+fw: کی می‌دونه؟ || ki midune?
+la: من{man}/0 ; يدري؟{yadrī}/1
+eg: مين يعرف؟ || mīn yiʿraf?
+ms: مين بيعرف؟ || mīn byeʿref?
+he: מי{mi}/0 ; יודע?{yodea}/1
+tr: Kim/0 ; bilir?/1
+= 1991 Not bad!
+pt: Nada/0 ; mal!/1
+fa: بد{bad}/1 ; نیست!{nist}/0
+fw: بد نیست! || bad nist!
+la: ليس{laysa}/0 ; سيئًا!{sayyiʾan}/1
+eg: مش وحش! || mish wiḥish!
+ms: مش عاطل! || mish ʿāṭel!
+he: לא{lo}/0 ; רע!{ra}/1
+tr: Fena/1 ; değil!/0
+= 1992 Fair enough.
+pt: Sem/0 ; problema./1
+fa: مشکلی{moshkeli}/1 ; نیست.{nist}/0
+fw: مشکلی نیست. || moshkeli nist.
+la: لا{lā}/0 ; مشكلة.{mushkila}/1
+eg: مفيش مشكلة. || mafīsh mushkila.
+ms: ما في مشكلة. || ma fī mushkle.
+he: אין{ein}/0 ; בעיה.{beaya}/1
+tr: Sorun/1 ; yok./0
+= 1993 Not great.
+pt: Não/0 ; muito bom./1
+fa: خیلی{kheyli}/0 ; خوب نیست.{khub nist}/0,1
+fw: خیلی خوب نیست. || kheyli khub nist.
+la: ليس{laysa}/0 ; جيدًا جدًا.{jayyidan jiddan}/1
+eg: مش أوي. || mish awi.
+ms: مش كتير منيح. || mish ktīr mnīḥ.
+he: לא{lo}/0 ; משהו.{mashehu}/1
+tr: Pek/0 ; iyi değil./1

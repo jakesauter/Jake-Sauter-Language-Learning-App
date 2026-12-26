@@ -1,0 +1,15 @@
+= 1989 I'm starving!
+vi: Tôi/0 ; đói chết mất!/1
+ja: お腹が空いて{onaka ga suite}/1 ; 死にそう！{shinisō}/0,1
+= 1990 Who knows?
+vi: Ai/0 ; biết được?/1
+ja: 誰が{dare ga}/0 ; 知るか。{shiru ka}/1
+= 1991 Not bad!
+vi: Không/0 ; tệ!/1
+ja: 悪く{waruku}/1 ; ないね！{nai ne}/0
+= 1992 Fair enough.
+vi: Không/0 ; vấn đề gì./1
+ja: 問題{mondai}/1 ; ないね。{nai ne}/0
+= 1993 Not great.
+vi: Không/0 ; tốt lắm./1
+ja: あんまり{anmari}/0 ; よくない。{yokunai}/1
