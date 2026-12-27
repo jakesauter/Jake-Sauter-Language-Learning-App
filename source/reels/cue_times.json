@@ -488,5 +488,43 @@
    59.3,
    60.4
   ]
+ },
+ "De-uGqUuhZ8": {
+  "Are you going to the plaza?": [
+   1.3,
+   3.4
+  ],
+  "I'll give you a ride.": [
+   4.9,
+   5.8
+  ],
+  "With pleasure.": [
+   10.9,
+   14.0
+  ],
+  "There you go, all set.": [
+   17.9,
+   19.8
+  ],
+  "Let's go!": [
+   21.8,
+   22.6
+  ],
+  "Are you from here?": [
+   29.9,
+   31.2
+  ],
+  "Very pretty, but very cold.": [
+   35.3,
+   38.1
+  ],
+  "Do you walk this every day?": [
+   65.0,
+   66.7
+  ],
+  "You walk fast!": [
+   69.0,
+   70.3
+  ]
  }
 }

@@ -1,0 +1,18 @@
+= 2050 Are you going to the plaza?
+tl: Papunta po ba kayo/0,1 ; sa plaza?/2
+= 2051 I'll give you a ride.
+tl: Isasakay/1 ; ko/0 ; kayo./2
+= 2052 With pleasure.
+tl: Walang/0 ; problema./1
+= 2053 There you go, all set.
+tl: Ayan,/0 ; ayos na./1
+= 2054 Let's go!
+tl: Tara na!/0
+= 2055 Are you from here?
+tl: Taga-rito/1,2 ; po ba kayo?/0
+= 2056 Very pretty, but very cold.
+tl: Napakaganda,/0 ; pero/1 ; napakalamig./2
+= 2057 Do you walk this every day?
+tl: Nilalakad/2 ; n'yo po ba/0 ; ito/3 ; araw-araw?/1
+= 2058 You walk fast!
+tl: Ang bilis/2 ; n'yo/0 ; maglakad!/1

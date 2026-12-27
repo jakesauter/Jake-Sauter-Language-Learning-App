@@ -1,0 +1,27 @@
+= 2050 Are you going to the plaza?
+vi: Bác có đi/0 ; ra/1 ; quảng trường không?/2
+ja: 広場に{hiroba ni}/1,2 ; 行きますか？{ikimasu ka}/0
+= 2051 I'll give you a ride.
+vi: Tôi/0 ; chở/1 ; bác đi./2
+ja: 私が{watashi ga}/0 ; 乗せて{nosete}/1 ; いきますよ。{ikimasu yo}/2
+= 2052 With pleasure.
+vi: Rất/0 ; sẵn lòng./1
+ja: 喜んで。{yorokonde}/0,1
+= 2053 There you go, all set.
+vi: Đây rồi,/0 ; xong./1
+ja: はい、{hai}/0 ; できました。{dekimashita}/1
+= 2054 Let's go!
+vi: Đi thôi!/0
+ja: 行きましょう！{ikimashō}/0
+= 2055 Are you from here?
+vi: Bác/0 ; là người/1 ; ở đây à?/2
+ja: こちらの{kochira no}/2 ; 方{kata}/1 ; ですか？{desu ka}/0
+= 2056 Very pretty, but very cold.
+vi: Rất đẹp,/0 ; nhưng/1 ; rất lạnh./2
+ja: とてもきれい。{totemo kirei}/0 ; でも{demo}/1 ; とても寒い。{totemo samui}/2
+= 2057 Do you walk this every day?
+vi: Bác/0 ; đi bộ/2 ; đoạn này/3 ; mỗi ngày à?/1
+ja: 毎日{mainichi}/1 ; この道を{kono michi o}/3 ; 歩くんですか？{aruku n desu ka}/0,2
+= 2058 You walk fast!
+vi: Bác/0 ; đi/1 ; nhanh quá!/2
+ja: 歩くのが{aruku no ga}/0,1 ; 速いですね！{hayai desu ne}/2

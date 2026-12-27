@@ -1,0 +1,98 @@
+@ A Ride in Peru | Are you going to the plaza?
+g: are you going / to / the plaza
+y: 你係咪/nei5 hai6 mai6/0 ; 去/heoi3/1 ; 廣場呀？/gwong2 coeng4 aa3/2
+m: 你是不是/nǐ shì bu shì/0 ; 去/qù/1 ; 广场？/guǎngchǎng/2
+t: 你系唔系/ni33 hai32 m22 hai32/0 ; 去/hui33/1 ; 广场啊？/gɔŋ55 tsiaŋ22 a33/2
+s: ¿Va/0 ; para/1 ; la plaza?/2
+f: Vous allez/0 ; à/1 ; la place ?/2
+d: Gehen Sie/0 ; zum/1 ; Platz?/2
+n: From a reel of a traveler in the Peruvian highlands offering a local woman a ride. Va para la plaza: in Latin America "para" often replaces "a" for "to" a place.
+nt: 广场 gɔŋ55 tsiaŋ22 "square" is in Stephen Li's dictionary.
+
+@ A Ride in Peru | I'll give you a ride.
+g: I / drive / you
+y: 我/ngo5/0 ; 車/ce1/1 ; 你去。/nei5 heoi3/2
+m: 我/wǒ/0 ; 载/zài/1 ; 你去。/nǐ qù/2
+t: 我/ŋɔi33/0 ; 车/tsia33/1? ; 你去。/ni33 hui33/2
+s: Yo/0 ; la/2 ; llevo./1
+f: Je/0 ; vous/2 ; emmène./1
+d: Ich/0 ; nehme Sie/1,2 ; mit./1
+n: La llevo "I carry you (formal, female)". Cantonese uses 車 "car" as a verb: 車你去 "drive you there".
+nt: 车 tsia33 "car" is in Stephen Li's dictionary; using it as a verb is a guess from Cantonese.
+
+@ A Ride in Peru | With pleasure.
+g: with / pleasure
+y: 好/hou2/0 ; 樂意。/lok6 ji3/1
+m: 很/hěn/0 ; 乐意。/lèyì/1
+t: 好/hɔu55/0 ; 乐意。/lɔk32 yi33/1?
+s: Con/0 ; mucho gusto./1
+f: Avec/0 ; plaisir./1
+d: Mit/0 ; Vergnügen./1
+n: He says con mucho gusto, then even con el mayor de los gustos "with the greatest of pleasures".
+nt: 乐意 is a guess.
+
+@ A Ride in Peru | There you go, all set.
+g: there you go / all set
+y: 好喇，/hou2 laa3/0 ; 搞掂。/gaau2 dim6/1
+m: 好了，/hǎo le/0 ; 搞定。/gǎodìng/1
+t: 好啦，/hɔu55 la55/0 ; 搞掂。/gau55 iam32/1?
+s: Ahí está,/0 ; listo./1
+f: Voilà,/0 ; c'est bon./1
+d: So,/0 ; fertig./1
+n: Listo "ready" is the all-purpose "done, all set" in Spanish. Cantonese 搞掂 "sorted!"
+nt: 搞掂 is a guess.
+
+@ A Ride in Peru | Let's go!
+g: let's go
+y: 走喇！/zau2 laa3/0
+m: 走吧！/zǒu ba/0
+t: 走啦！/dəu55 la55/0
+s: ¡Vámonos!/0
+f: On y va !/0
+d: Los geht's!/0
+n: Vámonos = vamos "we go" + nos, "let's get going".
+nt: 走 dəu55 "to leave" is in Stephen Li's dictionary.
+
+@ A Ride in Peru | Are you from here?
+g: you / are from / here
+y: 你/nei5/0 ; 係/hai6/1 ; 呢度人嚟㗎？/ni1 dou6 jan4 lai4 gaa3/2
+m: 你/nǐ/0 ; 是/shì/1 ; 这里人吗？/zhèlǐ rén ma/2
+t: 你/ni33/0 ; 系/hai32/1 ; 该处人啊？/kɔi21 tsi33 ŋin22 a33/2?
+s: ¿Usted/0 ; es de/1 ; aquí?/2
+f: Vous/0 ; êtes d'/1 ; ici ?/2
+d: Sind Sie/0,1 ; von hier?/2
+n: Usted is the polite "you" for an older stranger. Chinese asks "are you a here-person?"
+nt: 该处 "here" is from earlier cards.
+
+@ A Ride in Peru | Very pretty, but very cold.
+g: very pretty / but / very cold
+y: 好靚，/hou2 leng3/0 ; 但係/daan6 hai6/1 ; 好凍。/hou2 dung3/2
+m: 很漂亮，/hěn piàoliang/0 ; 但是/dànshì/1 ; 很冷。/hěn lěng/2
+t: 好靓，/hɔu55 liaŋ33/0 ; 但系/an32 hai32/1 ; 好冷。/hɔu55 laŋ33/2
+s: Muy bonito,/0 ; pero/1 ; muy frío./2
+f: Très joli,/0 ; mais/1 ; très froid./2
+d: Sehr schön,/0 ; aber/1 ; sehr kalt./2
+n: About her village high on the altiplano. Cantonese says 凍 dung3 "cold"; Taishanese uses 冷 laŋ33 for cold weather.
+nt: 但系 an32 hai32 "but" and 冷 laŋ33 "cold (weather)" are in Stephen Li's dictionary.
+
+@ A Ride in Peru | Do you walk this every day?
+g: you / every day / walk / this road
+y: 你/nei5/0 ; 日日/jat6 jat6/1 ; 都行/dou1 haang4/2 ; 呢段路？/ni1 dyun6 lou6/3
+m: 你/nǐ/0 ; 每天/měitiān/1 ; 都走/dōu zǒu/2 ; 这段路吗？/zhè duàn lù ma/3
+t: 你/ni33/0 ; 日日/ŋit33 ŋit21/1 ; 都行/u33 haŋ22/2 ; 尼段路啊？/nai55 ɔn32 lu32 a33/3?
+s: ¿Usted/0 ; camina/2 ; esto/3 ; todos los días?/1
+f: Vous/0 ; marchez/2 ; ça/3 ; tous les jours ?/1
+d: Gehen Sie/0,2 ; das/3 ; jeden Tag?/1
+n: Walk: Cantonese and Taishanese 行; Mandarin 走 (in Cantonese 走 means "run away / leave").
+nt: 行 haŋ22 "to walk" and 路 lu32 "road" are in Stephen Li's dictionary.
+
+@ A Ride in Peru | You walk fast!
+g: you / walk / fast
+y: 你/nei5/0 ; 行得/haang4 dak1/1 ; 好快喎！/hou2 faai3 wo3/2
+m: 你/nǐ/0 ; 走得/zǒu de/1 ; 很快啊！/hěn kuài a/2
+t: 你/ni33/0 ; 行得/haŋ22 ak33/1 ; 好快啊！/hɔu55 fai33 a33/2
+s: ¡Tiene/0 ; buen/2 ; paso!/1
+f: Vous marchez/0,1 ; vite !/2
+d: Sie gehen/0,1 ; schnell!/2
+n: Tiene buen paso "you have a good pace". Verb + 得 + how: 行得好快 "walk fast", 講得好好 "speak well".
+nt: 快 fai33 "fast" is in Stephen Li's dictionary.

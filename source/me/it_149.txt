@@ -1,0 +1,18 @@
+= 2050 Are you going to the plaza?
+it: Va/0 ; in/1 ; piazza?/2
+= 2051 I'll give you a ride.
+it: La/2 ; porto/1 ; io./0
+= 2052 With pleasure.
+it: Con/0 ; piacere./1
+= 2053 There you go, all set.
+it: Ecco,/0 ; fatto./1
+= 2054 Let's go!
+it: Andiamo!/0
+= 2055 Are you from here?
+it: Lei/0 ; è di/1 ; qui?/2
+= 2056 Very pretty, but very cold.
+it: Molto bello,/0 ; ma/1 ; molto freddo./2
+= 2057 Do you walk this every day?
+it: Lei/0 ; fa/2 ; questa strada/3 ; a piedi ogni giorno?/1,2
+= 2058 You walk fast!
+it: Lei/0 ; cammina/1 ; veloce!/2

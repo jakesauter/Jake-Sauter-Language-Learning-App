@@ -1,0 +1,81 @@
+= 2050 Are you going to the plaza?
+pt: A senhora vai/0 ; para/1 ; a praça?/2
+fa: می‌رید{mirid}/0 ; به{be}/1 ; میدون؟{meydun}/2
+fw: میدون می‌رید؟ || meydun mirid?
+la: هل تذهبين{hal tadhhabīn}/0 ; إلى{ilā}/1 ; الساحة؟{as-sāḥa}/2
+eg: رايحة الميدان؟ || rayḥa il-midān?
+ms: رايحة عالساحة؟ || rāyḥa ʿas-sāḥa?
+he: את הולכת{at holekhet}/0 ; ל{le}/1 ; כיכר?{kikar}/2
+tr: Meydana/1,2 ; mı gidiyorsunuz?/0
+= 2051 I'll give you a ride.
+pt: Eu/0 ; levo/1 ; a senhora./2
+fa: من{man}/0 ; می‌رسونمت.{mirasunamet}/1,2
+fw: من می‌رسونمت. || man mirasunamet.
+la: أنا{anā}/0 ; سأوصلك.{saʾuwaṣṣiluki}/1,2
+eg: أنا هوصّلك. || ana hawaṣṣalik.
+ms: أنا بوصّلك. || ana bwaṣṣlik.
+he: אני{ani}/0 ; אקח{ekakh}/1 ; אותך.{otakh}/2
+tr: Ben/0 ; sizi/2 ; bırakırım./1
+= 2052 With pleasure.
+pt: Com/0 ; muito prazer./1
+fa: با{bā}/0 ; کمال میل.{kamāl-e meyl}/1
+fw: با کمال میل. || bā kamāl-e meyl.
+la: بكل{bi-kulli}/0 ; سرور.{surūr}/1
+eg: بكل سرور. || bi-kull surūr.
+ms: من كل قلبي. || min kell ʾalbi.
+he: ב{be}/0 ; כיף.{kef}/1
+tr: Memnuniyetle./0,1
+= 2053 There you go, all set.
+pt: Pronto,/0 ; tudo certo./1
+fa: بفرما،{befarmā}/0 ; آماده‌ست.{āmāde-st}/1
+fw: بفرما، آماده‌ست. || befarmā, āmāde-st.
+la: تفضلي،{tafaḍḍalī}/0 ; جاهز.{jāhiz}/1
+eg: اتفضلي، خلاص. || itfaḍḍali, khalāṣ.
+ms: تفضلي، خلص. || tfaḍḍali, khalaṣ.
+he: הנה,{hine}/0 ; מוכן.{mukhan}/1
+tr: İşte,/0 ; tamam./1
+= 2054 Let's go!
+pt: Vamos!/0
+fa: بریم!{berim}/0
+fw: بریم! || berim!
+la: هيا بنا!{hayyā binā}/0
+eg: يلا بينا! || yalla bīna!
+ms: يلا! || yalla!
+he: יאללה!{yalla}/0
+tr: Hadi gidelim!/0
+= 2055 Are you from here?
+pt: A senhora/0 ; é/1 ; daqui?/2
+fa: شما{shomā}/0 ; اهل اینجا{ahl-e injā}/2 ; هستید؟{hastid}/1
+fw: شما اهل اینجایید؟ || shomā ahl-e injāyid?
+la: هل أنتِ{hal anti}/0 ; من{min}/1 ; هنا؟{hunā}/2
+eg: إنتي من هنا؟ || inti min hina?
+ms: إنتي من هون؟ || inti min hōn?
+he: את{at}/0 ; מ{mi}/1 ; כאן?{kan}/2
+tr: Buralı/1,2 ; mısınız?/0
+= 2056 Very pretty, but very cold.
+pt: Muito bonito,/0 ; mas/1 ; muito frio./2
+fa: خیلی قشنگه،{kheyli qashange}/0 ; ولی{vali}/1 ; خیلی سرده.{kheyli sarde}/2
+fw: خیلی قشنگه، ولی خیلی سرده. || kheyli qashange, vali kheyli sarde.
+la: جميل جدًا،{jamīl jiddan}/0 ; لكن{lākin}/1 ; بارد جدًا.{bārid jiddan}/2
+eg: حلو أوي، بس برد أوي. || ḥilw awi, bass bard awi.
+ms: كتير حلو، بس كتير برد. || ktīr ḥelu, bass ktīr bard.
+he: מאוד יפה,{meod yafe}/0 ; אבל{aval}/1 ; מאוד קר.{meod kar}/2
+tr: Çok güzel,/0 ; ama/1 ; çok soğuk./2
+= 2057 Do you walk this every day?
+pt: A senhora/0 ; caminha/2 ; isso/3 ; todo dia?/1
+fa: شما{shomā}/0 ; هر روز{har ruz}/1 ; این راه رو{in rāh ro}/3 ; پیاده می‌رید؟{piyāde mirid}/2
+fw: هر روز این راهو پیاده می‌رین؟ || har ruz in rāh o piyāde mirin?
+la: هل تمشين{hal tamshīn}/0,2 ; هذا الطريق{hādhā aṭ-ṭarīq}/3 ; كل يوم؟{kulla yawm}/1
+eg: إنتي بتمشي ده كل يوم؟ || inti bitimshi da kull yōm?
+ms: إنتي بتمشي هالطريق كل يوم؟ || inti btimshi haṭ-ṭarīʾ kell yōm?
+he: את{at}/0 ; הולכת{holekhet}/2 ; את זה{et ze}/3 ; כל יום?{kol yom}/1
+tr: Burayı/3 ; her gün/1 ; yürüyor/2 ; musunuz?/0
+= 2058 You walk fast!
+pt: A senhora/0 ; anda/1 ; rápido!/2
+fa: شما{shomā}/0 ; تند{tond}/2 ; راه می‌رید!{rāh mirid}/1
+fw: چه تند راه می‌رین! || che tond rāh mirin!
+la: أنتِ{anti}/0 ; تمشين{tamshīn}/1 ; بسرعة!{bisurʿa}/2
+eg: إنتي ماشية بسرعة! || inti mashya bsurʿa!
+ms: إنتي بتمشي بسرعة! || inti btimshi b-sorʿa!
+he: את{at}/0 ; הולכת{holekhet}/1 ; מהר!{maher}/2
+tr: Hızlı/2 ; yürüyorsunuz!/0,1
