@@ -19,7 +19,7 @@ email_settings_file=/home/coderx/.config/polylang/email.json
 [ -f "$email_settings_file" ] && mounts+=(--bind "$email_settings_file":/run/secrets/email.json:ro)
 [ "${POLYLANG_DEV:-0}" = 1 ] && mounts+=(--bind "$PWD":/app:ro)   # run the working copy without rebuilding
 exec apptainer run --nv --containall --no-home --cleanenv --writable-tmpfs "${mounts[@]}" \
-    --env POLYLANG_ORIGINS="${POLYLANG_ORIGINS:-https://jakesauter.github.io,https://coderx-legion-t730-28ico.tailf42501.ts.net}" \
+    --env POLYLANG_ORIGINS="${POLYLANG_ORIGINS:-https://jakesauter.github.io,https://jakesauter.com,https://coderx-legion-t730-28ico.taild9fa9f.ts.net}" \
     --env POLYLANG_PORT="${POLYLANG_PORT:-8000}" \
     --env POLYLANG_PRELOAD="${POLYLANG_PRELOAD:-sensevoice,sensevoice_yue,firered,punctuation}" \
     --env POLYLANG_MODEL="${POLYLANG_MODEL:-large-v3}" \

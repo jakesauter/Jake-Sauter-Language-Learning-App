@@ -62,4 +62,4 @@ def report(events):
 
 if __name__ == "__main__":
     url = sys.argv[2] if len(sys.argv) > 2 else "ws://127.0.0.1:8000/live?lang=yue&target=en"
-    report(asyncio.run(stream(sys.argv[1], url, "https://coderx-legion-t730-28ico.tailf42501.ts.net")))
+    report(asyncio.run(stream(sys.argv[1], url, "https://coderx-legion-t730-28ico.taild9fa9f.ts.net")))

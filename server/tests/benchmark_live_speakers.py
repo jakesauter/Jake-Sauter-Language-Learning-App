@@ -6,7 +6,7 @@ sys.path.insert(0, "tests")
 import live_stream_client as client
 
 audio_path, rttm_path = sys.argv[1], sys.argv[2]
-events = asyncio.run(client.stream(audio_path, "ws://127.0.0.1:8000/live?languages=en&target=en&save=0", "https://coderx-legion-t730-28ico.tailf42501.ts.net"))
+events = asyncio.run(client.stream(audio_path, "ws://127.0.0.1:8000/live?languages=en&target=en&save=0", "https://coderx-legion-t730-28ico.taild9fa9f.ts.net"))
 finals = {e["id"]: e for e in events if e["type"] == "final"}
 first_labels = {line_id: final.get("speaker") for line_id, final in finals.items()}
 latest = dict(first_labels)
