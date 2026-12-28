@@ -1,0 +1,27 @@
+= 2059 You can't do this.
+vi: Anh/0 ; không làm được/1 ; cái này đâu./2
+ja: あなたには{anata ni wa}/0 ; これは{kore wa}/2 ; できません。{dekimasen}/1
+= 2060 Only central Vietnamese can.
+vi: Chỉ có/0 ; người miền Trung/1 ; mới làm được./2
+ja: 中部のベトナム人{chūbu no betonamujin}/1 ; だけが{dake ga}/0 ; できます。{dekimasu}/2
+= 2061 They can switch accents.
+vi: Họ/0 ; đổi được/1 ; giọng./2
+ja: 彼らは{karera wa}/0 ; なまりを{namari o}/2 ; 切り替えられます。{kirikaeraremasu}/1
+= 2062 How could you understand it?
+vi: Sao mà/0 ; anh/1 ; hiểu được?/2
+ja: どうして{dōshite}/0 ; あなたに{anata ni}/1 ; わかるの？{wakaru no}/2
+= 2063 So are you moving to Saigon or to Hue?
+vi: Vậy là/0 ; anh tính chuyển/1 ; vô Sài Gòn/2 ; hay là/3 ; chuyển zô Huế?/4
+ja: じゃあ{jā}/0 ; サイゴンに{saigon ni}/2 ; 引っ越すの、{hikkosu no}/1 ; それとも{soretomo}/3 ; フエに？{fue ni}/4
+= 2064 My accent is from Hanoi.
+vi: Không, em nói/0 ; tiếng/1 ; Hà Nội./2
+ja: 私のなまりは{watashi no namari wa}/0 ; ハノイ{hanoi}/2 ; のです。{no desu}/1
+= 2065 I lived in Hanoi for 13 years.
+vi: Em/0 ; ở/1 ; Hà Nội/2 ; mười ba năm./3
+ja: ハノイに{hanoi ni}/2 ; 十三年{jūsan-nen}/3 ; 住んでいました。{sunde imashita}/0,1
+= 2066 The southern accent is like music.
+vi: Giọng miền Nam/0 ; như là/1 ; âm nhạc./2
+ja: 南部のなまりは{nanbu no namari wa}/0 ; 音楽{ongaku}/2 ; みたいです。{mitai desu}/1
+= 2067 The northern accent is very elegant.
+vi: Giọng miền Bắc/0 ; rất/1 ; thanh lịch./2
+ja: 北部のなまりは{hokubu no namari wa}/0 ; とても{totemo}/1 ; 上品です。{jōhin desu}/2

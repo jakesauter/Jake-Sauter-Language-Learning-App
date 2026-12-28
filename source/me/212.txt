@@ -1,0 +1,81 @@
+= 2059 You can't do this.
+pt: Você/0 ; não consegue fazer/1 ; isso./2
+fa: تو{to}/0 ; این کار رو{in kār ro}/2 ; نمی‌تونی بکنی.{nemituni bokoni}/1
+fw: تو این کار رو نمی‌تونی بکنی. || to in kār ro nemituni bokoni.
+la: أنت{anta}/0 ; لا تستطيع فعل{lā tastaṭīʿ fiʿl}/1 ; هذا.{hādhā}/2
+eg: إنت مش هتعرف تعمل ده. || inta mish hatiʿraf tiʿmil da.
+ms: إنت ما بتقدر تعمل هيك. || inta mā btiʾdar taʿmel hēk.
+he: אתה{ata}/0 ; לא יכול לעשות{lo yakhol laʿasot}/1 ; את זה.{et ze}/2
+tr: Sen/0 ; bunu/2 ; yapamazsın./1
+= 2060 Only central Vietnamese can.
+pt: Só/0 ; os vietnamitas do centro/1 ; conseguem./2
+fa: فقط{faqat}/0 ; ویتنامی‌های مرکزی{viyetnāmi-hā-ye markazi}/1 ; می‌تونن.{mitunan}/2
+fw: فقط ویتنامی‌های مرکزی می‌تونن. || faqat viyetnāmi-hā-ye markazi mitunan.
+la: فقط{faqaṭ}/0 ; الفيتناميون من الوسط{al-fītnāmiyyūn min al-wasaṭ}/1 ; يستطيعون.{yastaṭīʿūn}/2
+eg: بس الفيتناميين اللي من الوسط يقدروا. || bass il-vietnamiyyīn illi min il-wisṭ yiʾdaru.
+ms: بس الفيتناميين من الوسط بيقدروا. || bass il-vietnāmiyyīn min il-wasaṭ biʾdaru.
+he: רק{rak}/0 ; וייטנאמים מהמרכז{vietnamim me-ha-merkaz}/1 ; יכולים.{yekholim}/2
+tr: Sadece/0 ; Orta Vietnamlılar/1 ; yapabilir./2
+= 2061 They can switch accents.
+pt: Eles/0 ; conseguem trocar/1 ; de sotaque./2
+fa: اونا{unā}/0 ; لهجه‌شون رو{lahje-shun ro}/2 ; عوض می‌کنن.{avaz mikonan}/1
+fw: اونا لهجه‌شون رو عوض می‌کنن. || unā lahje-shun ro avaz mikonan.
+la: هم{hum}/0 ; يستطيعون تغيير{yastaṭīʿūn taghyīr}/1 ; اللهجة.{al-lahja}/2
+eg: هما يقدروا يغيّروا اللهجة. || humma yiʾdaru yighayyaru il-lahga.
+ms: هنّي بيقدروا يغيّروا اللهجة. || hinne biʾdaru yghayyru il-lahje.
+he: הם{hem}/0 ; יכולים להחליף{yekholim lehakhlif}/1 ; מבטא.{mivta}/2
+tr: Onlar/0 ; aksan/2 ; değiştirebilir./1
+= 2062 How could you understand it?
+pt: Como/0 ; você ia/1 ; entender?/2
+fa: چطور{chetor}/0 ; تو{to}/1 ; می‌تونی بفهمی؟{mituni befahmi}/2
+fw: تو چطور می‌تونی بفهمی؟ || to chetor mituni befahmi?
+la: كيف{kayfa}/0 ; يمكنك{yumkinuka}/1 ; أن تفهمه؟{an tafhamahu}/2
+eg: إزاي إنت هتفهمه؟ || izzāy inta hatifhamu?
+ms: كيف بدّك تفهمه؟ || kīf baddak tifhamo?
+he: איך{ekh}/0 ; אתה{ata}/1 ; תבין את זה?{tavin et ze}/2
+tr: Sen/1 ; bunu nasıl/0 ; anlayabilirsin?/2
+= 2063 So are you moving to Saigon or to Hue?
+pt: Então/0 ; você vai se mudar/1 ; para Saigon/2 ; ou/3 ; para Hue?/4
+fa: خب{khob}/0 ; می‌ری{miri}/1 ; سایگون{sāygon}/2 ; یا{yā}/3 ; هوئه؟{hue}/4
+fw: خب، اسباب‌کشی می‌کنی سایگون یا هوئه؟ || khob, asbāb-keshi mikoni sāygon yā hue?
+la: إذن{idhan}/0 ; هل ستنتقل{hal satantaqil}/1 ; إلى سايغون{ilā sāyghūn}/2 ; أم{am}/3 ; إلى هوي؟{ilā huwē}/4
+eg: يعني هتنقل سايجون ولا هوي؟ || yaʿni hatitnaʾil sayjūn walla hwe?
+ms: يعني رح تنتقل عسايغون ولا عهوي؟ || yaʿni raḥ tintiʾel ʿa-sāygon walla ʿa-hwe?
+he: אז{az}/0 ; אתה עובר{ata over}/1 ; לסייגון{le-saygon}/2 ; או{o}/3 ; להואה?{le-hue}/4
+tr: Peki/0 ; Saygon'a/2 ; mı/1 ; yoksa/3 ; Hue'ye mi taşınıyorsun?/4,1
+= 2064 My accent is from Hanoi.
+pt: Meu sotaque/0 ; é de/1 ; Hanói./2
+fa: لهجه‌ی من{lahje-ye man}/0 ; مال{māl-e}/1 ; هانویه.{hānoy-e}/2
+fw: لهجه‌ی من مال هانویه. || lahje-ye man māl-e hānoy-e.
+la: لهجتي{lahjatī}/0 ; من{min}/1 ; هانوي.{hānōy}/2
+eg: لهجتي من هانوي. || lahgiti min hanoi.
+ms: لهجتي من هانوي. || lahjti min hānoy.
+he: המבטא שלי{ha-mivta sheli}/0 ; מ{mi}/1 ; האנוי.{hanoy}/2
+tr: Aksanım/0 ; Hanoi/2 ; aksanı./1
+= 2065 I lived in Hanoi for 13 years.
+pt: Eu/0 ; morei/1 ; em Hanói/2 ; treze anos./3
+fa: من{man}/0 ; سیزده سال{sizdah sāl}/3 ; هانوی{hānoy}/2 ; زندگی کردم.{zendegi kardam}/1
+fw: من سیزده سال هانوی زندگی کردم. || man sizdah sāl hānoy zendegi kardam.
+la: عشتُ{ʿishtu}/0,1 ; في هانوي{fī hānōy}/2 ; ثلاث عشرة سنة.{thalāth ʿashrata sana}/3
+eg: أنا عشت في هانوي ١٣ سنة. || ana ʿisht fi hanoi talattāshar sana.
+ms: أنا عشت بهانوي ١٣ سنة. || ana ʿisht b-hānoy tlettaʿsh sene.
+he: גרתי{garti}/0,1 ; בהאנוי{be-hanoy}/2 ; שלוש עשרה שנה.{shlosh esre shana}/3
+tr: Hanoi'de/2 ; on üç yıl/3 ; yaşadım./0,1
+= 2066 The southern accent is like music.
+pt: O sotaque do sul/0 ; é como/1 ; música./2
+fa: لهجه‌ی جنوبی{lahje-ye jonubi}/0 ; مثل{mesl-e}/1 ; موسیقیه.{musiqi-ye}/2
+fw: لهجه‌ی جنوبی مثل موسیقیه. || lahje-ye jonubi mesl-e musiqi-ye.
+la: اللهجة الجنوبية{al-lahja al-janūbiyya}/0 ; مثل{mithl}/1 ; الموسيقى.{al-mūsīqā}/2
+eg: اللهجة الجنوبية زي المزيكا. || il-lahga il-ganubiyya zayy il-mazzīka.
+ms: اللهجة الجنوبية متل الموسيقى. || il-lahje il-janūbiyye metl il-mūsīʾa.
+he: המבטא הדרומי{ha-mivta ha-dromi}/0 ; כמו{kmo}/1 ; מוזיקה.{muzika}/2
+tr: Güney aksanı/0 ; müzik/2 ; gibi./1
+= 2067 The northern accent is very elegant.
+pt: O sotaque do norte/0 ; é muito/1 ; elegante./2
+fa: لهجه‌ی شمالی{lahje-ye shomāli}/0 ; خیلی{kheyli}/1 ; شیکه.{shik-e}/2
+fw: لهجه‌ی شمالی خیلی شیکه. || lahje-ye shomāli kheyli shik-e.
+la: اللهجة الشمالية{al-lahja ash-shamāliyya}/0 ; أنيقة جداً.{anīqa jiddan}/2,1
+eg: اللهجة الشمالية شيك قوي. || il-lahga ish-shamaliyya shīk ʾawi.
+ms: اللهجة الشمالية كتير أنيقة. || il-lahje ish-shmāliyye ktīr anīʾa.
+he: המבטא הצפוני{ha-mivta ha-tsfoni}/0 ; מאוד{meod}/1 ; אלגנטי.{elegant}/2
+tr: Kuzey aksanı/0 ; çok/1 ; zarif./2

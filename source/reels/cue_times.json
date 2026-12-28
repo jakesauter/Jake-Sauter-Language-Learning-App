@@ -526,5 +526,43 @@
    69.0,
    70.3
   ]
+ },
+ "Desmk_vjxCW": {
+  "You can't do this.": [
+   0,
+   2.5
+  ],
+  "Only central Vietnamese can.": [
+   2.5,
+   4.5
+  ],
+  "They can switch accents.": [
+   4.8,
+   6.5
+  ],
+  "How could you understand it?": [
+   8.2,
+   11
+  ],
+  "So are you moving to Saigon or to Hue?": [
+   11,
+   14.5
+  ],
+  "My accent is from Hanoi.": [
+   32.6,
+   34.5
+  ],
+  "I lived in Hanoi for 13 years.": [
+   34.5,
+   36.5
+  ],
+  "The southern accent is like music.": [
+   38.2,
+   41.4
+  ],
+  "The northern accent is very elegant.": [
+   41.4,
+   44
+  ]
  }
 }

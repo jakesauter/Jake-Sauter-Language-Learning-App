@@ -1,0 +1,18 @@
+= 2059 You can't do this.
+it: Tu/0 ; non puoi fare/1 ; questo./2
+= 2060 Only central Vietnamese can.
+it: Solo/0 ; i vietnamiti del centro/1 ; possono./2
+= 2061 They can switch accents.
+it: Loro/0 ; possono cambiare/1 ; accento./2
+= 2062 How could you understand it?
+it: Come/0 ; potresti/1 ; capirlo?/2
+= 2063 So are you moving to Saigon or to Hue?
+it: Allora/0 ; ti trasferisci/1 ; a Saigon/2 ; o/3 ; a Hue?/4
+= 2064 My accent is from Hanoi.
+it: Il mio accento/0 ; è di/1 ; Hanoi./2
+= 2065 I lived in Hanoi for 13 years.
+it: Ho vissuto/0,1 ; a Hanoi/2 ; per tredici anni./3
+= 2066 The southern accent is like music.
+it: L'accento del sud/0 ; è come/1 ; musica./2
+= 2067 The northern accent is very elegant.
+it: L'accento del nord/0 ; è molto/1 ; elegante./2

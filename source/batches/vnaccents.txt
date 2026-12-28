@@ -1,0 +1,97 @@
+@ Vietnamese Accents | You can't do this.
+g: you / can't do / this
+y: 你/nei5/0 ; 做唔到/zou6 m4 dou2/1 ; 呢樣嘢。/ni1 joeng6 je5/2
+m: 你/nǐ/0 ; 做不到/zuò bu dào/1 ; 这个。/zhège/2
+t: 你/ni33/0 ; 做唔到/du33 m22 ɔu33/1? ; 尼个。/nai55 gɔi33/2
+s: Tú/0 ; no puedes hacer/1 ; esto./2
+f: Tu/0 ; ne peux pas faire/1 ; ça./2
+d: Du/0 ; kannst/1 ; das/2 ; nicht./1
+n: From a reel at a bánh mì stall in Saigon, where a Vietnamese woman teases the chef about regional accents: people from central Vietnam can switch between northern and southern accents.
+nt: 做 du33 and 到 ɔu33 follow earlier cards; 做唔到 as one phrase is a guess from Cantonese.
+
+@ Vietnamese Accents | Only central Vietnamese can.
+g: only / central Vietnamese / can
+y: 淨係/zing6 hai6/0 ; 中部嘅越南人/zung1 bou6 ge3 jyut6 naam4 jan4/1 ; 先做到。/sin1 zou6 dou2/2
+m: 只有/zhǐyǒu/0 ; 中部的越南人/zhōngbù de Yuènán rén/1 ; 才做得到。/cái zuò de dào/2
+t: 净系/dein32 hai32/0 ; 中部嘅越南人/dzəŋ33 bu32 kɛ33 yɔt32 nam22 ŋin22/1? ; 先做到。/ɬein33 du33 ɔu33/2?
+s: Solo/0 ; los vietnamitas del centro/1 ; pueden./2
+f: Seuls/0 ; les Vietnamiens du Centre/1 ; peuvent./2
+d: Nur/0 ; Zentralvietnamesen/1 ; können das./2
+n: Central Vietnam (Huế, Đà Nẵng) has its own accent, and many people there can also slip into northern or southern speech.
+nt: 中部 dzəŋ33 bu32 "central" is in Stephen Li's dictionary.
+
+@ Vietnamese Accents | They can switch accents.
+g: they / can switch / accents
+y: 佢哋/keoi5 dei6/0 ; 識轉/sik1 zyun3/1 ; 口音。/hau2 jam1/2
+m: 他们/tāmen/0 ; 会换/huì huàn/1 ; 口音。/kǒuyīn/2
+t: 佢地/kui33 ei32/0 ; 识换/sɛt55 vɔn32/1 ; 口音。/həu55 yim335/2
+s: Ellos/0 ; pueden cambiar/1 ; de acento./2
+f: Ils/0 ; peuvent changer/1 ; d'accent./2
+d: Sie/0 ; können/1 ; den Akzent/2 ; wechseln./1
+n: 識 "know how to" is the usual Cantonese "can" for a skill; Mandarin uses 会 the same way.
+nt: 口音 həu55 yim335 "accent" and 换 vɔn32 "change" are in Stephen Li's dictionary.
+
+@ Vietnamese Accents | How could you understand it?
+g: how could / you / understand it
+y: 你/nei5/1 ; 點會/dim2 wui5/0 ; 明㗎？/ming4 gaa3/2
+m: 你/nǐ/1 ; 怎么会/zěnme huì/0 ; 听得懂？/tīng de dǒng/2
+t: 你/ni33/1 ; 点会/iam55 vui32/0? ; 明啊？/mein22 a33/2
+s: ¿Cómo/0 ; lo vas a/1 ; entender?/2
+f: Comment/0 ; tu pourrais/1 ; comprendre ?/2
+d: Wie/0 ; sollst du/1 ; das verstehen?/2
+n: Vietnamese: Sao mà anh hiểu được? "How could you (older man) understand?" In Cantonese 明 "bright" also means "understand".
+nt: 明 mein22 "to understand" is in Stephen Li's dictionary.
+
+@ Vietnamese Accents | So are you moving to Saigon or to Hue?
+g: so / are you moving / to Saigon / or / to Hue
+y: 噉/gam2/0 ; 你係咪搬/nei5 hai6 mai6 bun1/1 ; 去西貢/heoi3 sai1 gung3/2 ; 定係/ding6 hai6/3 ; 去順化呀？/heoi3 seon6 faa3 aa3/4
+m: 那/nà/0 ; 你是要搬/nǐ shì yào bān/1 ; 去西贡/qù Xīgòng/2 ; 还是/háishi/3 ; 去顺化？/qù Shùnhuà/4
+t: 噉/gam55/0 ; 你系唔系搬/ni33 hai32 m22 hai32 bɔn33/1 ; 去西贡/hui33 ɬai33 kəŋ33/2? ; 定系/ein32 hai32/3 ; 去顺化啊？/hui33 sun32 fa33 a33/4?
+s: Entonces,/0 ; ¿te mudas/1 ; a Saigón/2 ; o/3 ; a Hue?/4
+f: Alors,/0 ; tu déménages/1 ; à Saïgon/2 ; ou/3 ; à Hué ?/4
+d: Also,/0 ; ziehst du/1 ; nach Saigon/2 ; oder/3 ; nach Hue?/4
+n: Vietnamese: Vậy là anh tính chuyển vô Sài Gòn hay là chuyển zô Huế? She says "vô" (southern) for Saigon and "zô" (central) for Huế, switching accents mid-sentence. Saigon is the everyday name for Ho Chi Minh City.
+nt: 搬 bɔn33 "to move" is in Stephen Li's dictionary; the city names are guesses.
+
+@ Vietnamese Accents | My accent is from Hanoi.
+g: my accent / is from / Hanoi
+y: 我嘅口音/ngo5 ge3 hau2 jam1/0 ; 係/hai6/1 ; 河內嘅。/ho4 noi6 ge3/2
+m: 我的口音/wǒ de kǒuyīn/0 ; 是/shì/1 ; 河内的。/Hénèi de/2
+t: 我嘅口音/ŋɔi33 kɛ33 həu55 yim335/0 ; 系/hai32/1 ; 河内嘅。/hɔ22 nui32 kɛ33/2?
+s: Mi acento/0 ; es de/1 ; Hanói./2
+f: Mon accent/0 ; vient de/1 ; Hanoï./2
+d: Mein Akzent/0 ; kommt aus/1 ; Hanoi./2
+n: Vietnamese: Không, em nói tiếng Hà Nội "No, I speak Hanoi speech". Hanoi is in the north, so hers is a northern accent.
+
+@ Vietnamese Accents | I lived in Hanoi for 13 years.
+g: I / lived / in Hanoi / for 13 years
+y: 我/ngo5/0 ; 喺河內/hai2 ho4 noi6/2 ; 住咗/zyu6 zo2/1 ; 十三年。/sap6 saam1 nin4/3
+m: 我/wǒ/0 ; 在河内/zài Hénèi/2 ; 住了/zhù le/1 ; 十三年。/shísān nián/3
+t: 我/ŋɔi33/0 ; 喺河内/hai55 hɔ22 nui32/2? ; 住咗/dzi32 dɔ55/1 ; 十三年。/sap32 ɬam33 nein22/3
+s: Viví/0,1 ; en Hanói/2 ; trece años./3
+f: J'ai vécu/0,1 ; à Hanoï/2 ; pendant treize ans./3
+d: Ich habe/0 ; dreizehn Jahre/3 ; in Hanoi/2 ; gelebt./1
+n: Vietnamese: vì em ở Hà Nội 13 năm "because I lived in Hanoi 13 years". Vietnamese needs no past tense: ở "live, stay" plus the time says it.
+nt: 年 nein22 "year" is in Stephen Li's dictionary.
+
+@ Vietnamese Accents | The southern accent is like music.
+g: the southern accent / is like / music
+y: 南部口音/naam4 bou6 hau2 jam1/0 ; 好似/hou2 ci5/1 ; 音樂噉。/jam1 ngok6 gam2/2
+m: 南部口音/nánbù kǒuyīn/0 ; 好像/hǎoxiàng/1 ; 音乐一样。/yīnyuè yíyàng/2
+t: 南部口音/nam22 bu32 həu55 yim335/0? ; 好似/hɔu55 ti215/1 ; 音乐。/yim33 ŋɔk32/2
+s: El acento del sur/0 ; es como/1 ; música./2
+f: L'accent du Sud/0 ; c'est comme/1 ; de la musique./2
+d: Der südliche Akzent/0 ; ist wie/1 ; Musik./2
+n: The chef says the southern (Saigon) accent is "like music in your ear"; it is the one he is practicing.
+nt: 音乐 yim33 ŋɔk32 "music" and 好似 hɔu55 ti215 "just like" are in Stephen Li's dictionary.
+
+@ Vietnamese Accents | The northern accent is very elegant.
+g: the northern accent / is very / elegant
+y: 北部口音/bak1 bou6 hau2 jam1/0 ; 好/hou2/1 ; 優雅。/jau1 ngaa5/2
+m: 北部口音/běibù kǒuyīn/0 ; 很/hěn/1 ; 优雅。/yōuyǎ/2
+t: 北部口音/bak55 bu32 həu55 yim335/0? ; 好/hɔu55/1 ; 优雅。/yiu33 ŋa21/2
+s: El acento del norte/0 ; es muy/1 ; elegante./2
+f: L'accent du Nord/0 ; est très/1 ; élégant./2
+d: Der nördliche Akzent/0 ; ist sehr/1 ; elegant./2
+n: The Hanoi accent is the standard for news and textbooks, and people call it elegant (and, jokingly, a bit snobby).
+nt: 优雅 yiu33 ŋa21 "elegant" is in Stephen Li's dictionary.

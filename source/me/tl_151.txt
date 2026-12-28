@@ -1,0 +1,18 @@
+= 2059 You can't do this.
+tl: Hindi mo/0,1 ; kaya/1 ; ito./2
+= 2060 Only central Vietnamese can.
+tl: Mga taga-gitnang Vietnam/1 ; lang/0 ; ang kaya./2
+= 2061 They can switch accents.
+tl: Kaya/1 ; nilang/0 ; magpalit ng punto./1,2
+= 2062 How could you understand it?
+tl: Paano mo/0,1 ; maiintindihan?/2
+= 2063 So are you moving to Saigon or to Hue?
+tl: E di/0 ; lilipat ka ba/1 ; sa Saigon/2 ; o/3 ; sa Hue?/4
+= 2064 My accent is from Hanoi.
+tl: Taga-Hanoi/1,2 ; ang punto ko./0
+= 2065 I lived in Hanoi for 13 years.
+tl: Labintatlong taon/3 ; akong/0 ; tumira/1 ; sa Hanoi./2
+= 2066 The southern accent is like music.
+tl: Ang punto sa timog/0 ; ay parang/1 ; musika./2
+= 2067 The northern accent is very elegant.
+tl: Ang punto sa hilaga/0 ; ay napaka-/1 ; elegante./2
