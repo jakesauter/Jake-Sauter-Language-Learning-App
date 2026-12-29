@@ -217,3 +217,66 @@ ja: すごく{sugoku}/0 ; おいしい！{oishii}/1,2
 = 2140 I want more!
 vi: Con/0 ; muốn/2 ; nữa!/1
 ja: もっと{motto}/1 ; ほしい！{hoshii}/0,2
+= 2141 Very well, thank you. And you?
+vi: Rất khỏe,/0 ; cảm ơn anh./1 ; Còn anh ạ?/2
+ja: とても元気です、{totemo genki desu}/0 ; ありがとうございます。{arigatō gozaimasu}/1 ; そちらは？{sochira wa}/2
+= 2142 She's too polite.
+vi: Cô ấy/0 ; lịch sự/2 ; quá./1
+ja: 彼女は{kanojo wa}/0 ; 丁寧{teinei}/2 ; すぎる。{sugiru}/1
+= 2143 They broke into my house to steal.
+vi: Có người/0 ; đột nhập/1 ; nhà tôi/2 ; để ăn trộm./3
+ja: うちに{uchi ni}/2 ; 泥棒が{dorobō ga}/0,3 ; 入った。{haitta}/1
+= 2144 What did they steal?
+vi: Họ lấy trộm/1 ; cái gì?/0
+ja: 何を{nani o}/0 ; 盗まれたの？{nusumareta no}/1
+= 2145 A computer, cell phones, money.
+vi: Máy tính,/0 ; điện thoại,/1 ; tiền./2
+ja: パソコン、{pasokon}/0 ; 携帯、{keitai}/1 ; お金。{okane}/2
+= 2146 I was very worried about you.
+vi: Tôi/0 ; rất/1 ; lo/2 ; cho chị./3
+ja: あなたのことを{anata no koto o}/3 ; とても{totemo}/1 ; 心配して{shinpai shite}/2 ; いました。{imashita}/0
+= 2147 Who else was in the house?
+vi: Còn/1 ; ai/0 ; ở trong nhà?/2
+ja: 他に{hoka ni}/1 ; 誰が{dare ga}/0 ; 家にいたの？{ie ni ita no}/2
+= 2148 I fell asleep.
+vi: Tôi/0 ; ngủ quên mất./1
+ja: 私、{watashi}/0 ; 寝ちゃった。{nechatta}/1
+= 2149 Did they fire you from your job?
+vi: Em bị/0 ; đuổi/1 ; việc à?/2
+ja: 仕事を{shigoto o}/2 ; クビに{kubi ni}/1 ; されたの？{sareta no}/0
+= 2150 Do you all still have stuffed animals?
+vi: Mọi người/0 ; vẫn còn/1 ; có/2 ; thú bông à?/3
+ja: みんな{minna}/0 ; まだ{mada}/1 ; ぬいぐるみ{nuigurumi}/3 ; 持ってる？{motteru}/2
+= 2151 My boyfriend gave me the bear.
+vi: Con gấu/2 ; là bạn trai em/0 ; tặng em./1
+ja: そのクマは{sono kuma wa}/2 ; 彼氏が{kareshi ga}/0 ; くれたの。{kureta no}/1
+= 2152 You two don't live together yet.
+vi: Hai người/0 ; chưa/1 ; sống/2 ; cùng nhau./3
+ja: 二人は{futari wa}/0 ; まだ{mada}/1 ; 一緒に{issho ni}/3 ; 住んでないんだ。{sunde nai n da}/2
+= 2153 We'll add an H, but never pronounce it.
+vi: Mình sẽ thêm/0 ; chữ H,/1 ; nhưng/2 ; không bao giờ/3 ; đọc nó./4
+ja: Hを{H o}/1 ; 足すけど、{tasu kedo}/0,2 ; 絶対に{zettai ni}/3 ; 発音しない。{hatsuon shinai}/4
+= 2154 What is it for?
+vi: Để/1 ; làm gì?/0
+ja: 何の{nan no}/0 ; ため？{tame}/1
+= 2155 Nothing. It just exists.
+vi: Không để làm gì./0 ; Nó chỉ/1 ; tồn tại thôi./2
+ja: 別に。{betsu ni}/0 ; ただ{tada}/1 ; あるだけ。{aru dake}/2
+= 2156 There are two verbs for "to be".
+vi: Có/0 ; hai/1 ; động từ/2 ; cho «to be»./3
+ja: 「to be」には{to be ni wa}/3 ; 動詞が{dōshi ga}/2 ; 二つ{futatsu}/1 ; ある。{aru}/0
+= 2157 "Ser" is what you are.
+vi: «Ser»/0 ; là/1 ; bạn là gì./2
+ja: 「ser」は{ser wa}/0 ; あなたが何者か{anata ga nanimono ka}/2 ; だ。{da}/1
+= 2158 "Estar" is how you are right now.
+vi: «Estar»/0 ; là/1 ; bạn đang thế nào/2 ; ngay lúc này./3
+ja: 「estar」は{estar wa}/0 ; 今{ima}/3 ; どんな状態か{donna jōtai ka}/2 ; だ。{da}/1
+= 2159 He is dead.
+vi: Anh ấy/0 ; chết rồi./1
+ja: 彼は{kare wa}/0 ; 死んでいる。{shinde iru}/1
+= 2160 Is death temporary?
+vi: Cái chết/1 ; là/0 ; tạm thời à?/2
+ja: 死は{shi wa}/1 ; 一時的なもの{ichijiteki na mono}/2 ; なの？{na no}/0
+= 2161 What do we say when we're angry?
+vi: Khi/2 ; tức giận,/3 ; mình nói/1 ; gì?/0
+ja: 怒った{okotta}/3 ; 時は{toki wa}/2 ; 何て{nan te}/0 ; 言う？{iu}/1

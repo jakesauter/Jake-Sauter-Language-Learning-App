@@ -144,3 +144,45 @@ it: È buono!/0
 it: È/1 ; troppo/0 ; buono!/1,2
 = 2140 I want more!
 it: Ne voglio/0,2 ; ancora!/1
+= 2141 Very well, thank you. And you?
+it: Molto bene,/0 ; grazie./1 ; E Lei?/2
+= 2142 She's too polite.
+it: È/2 ; troppo/1 ; educata,/2 ; lei./0
+= 2143 They broke into my house to steal.
+it: Sono entrati/0,1 ; in casa mia/2 ; per rubare./3
+= 2144 What did they steal?
+it: Che cosa/0 ; hanno rubato?/1
+= 2145 A computer, cell phones, money.
+it: Un computer,/0 ; cellulari,/1 ; soldi./2
+= 2146 I was very worried about you.
+it: Ero/0 ; molto/1 ; preoccupato/2 ; per Lei./3
+= 2147 Who else was in the house?
+it: Chi/0 ; altro/1 ; c'era in casa?/2
+= 2148 I fell asleep.
+it: Mi/0 ; sono addormentata./1
+= 2149 Did they fire you from your job?
+it: Ti hanno/0 ; licenziata/1 ; dal lavoro?/2
+= 2150 Do you all still have stuffed animals?
+it: Avete/0,2 ; ancora/1 ; dei peluche?/3
+= 2151 My boyfriend gave me the bear.
+it: L'orso/2 ; me l'ha regalato/1 ; il mio ragazzo./0
+= 2152 You two don't live together yet.
+it: Non vivete/0,2 ; ancora/1 ; insieme./3
+= 2153 We'll add an H, but never pronounce it.
+it: Aggiungeremo/0 ; un'acca,/1 ; ma/2 ; non la pronunceremo/4 ; mai./3
+= 2154 What is it for?
+it: A cosa/0 ; serve?/1
+= 2155 Nothing. It just exists.
+it: A niente./0 ; Esiste/2 ; e basta./1
+= 2156 There are two verbs for "to be".
+it: Ci sono/0 ; due/1 ; verbi/2 ; per «essere»./3
+= 2157 "Ser" is what you are.
+it: «Ser»/0 ; è/1 ; quello che sei./2
+= 2158 "Estar" is how you are right now.
+it: «Estar»/0 ; è/1 ; come stai/2 ; adesso./3
+= 2159 He is dead.
+it: Lui/0 ; è morto./1
+= 2160 Is death temporary?
+it: La morte/1 ; è/0 ; temporanea?/2
+= 2161 What do we say when we're angry?
+it: Cosa/0 ; diciamo/1 ; quando/2 ; siamo arrabbiati?/3

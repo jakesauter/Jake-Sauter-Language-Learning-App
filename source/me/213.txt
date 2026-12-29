@@ -655,3 +655,192 @@ eg: عايز تاني! || ʿāyez tāni!
 ms: بدّي كمان! || baddi kamān!
 he: אני רוצה{ani rotse}/0,2 ; עוד!{od}/1
 tr: Daha/1 ; istiyorum!/0,2
+= 2141 Very well, thank you. And you?
+pt: Muito bem,/0 ; obrigada./1 ; E o senhor?/2
+fa: خیلی خوبم،{kheyli khubam}/0 ; ممنون.{mamnun}/1 ; شما چطورید؟{shomā chetorid}/2
+fw: خیلی خوبم، ممنون. شما چطورین؟ || kheyli khubam, mamnun. shomā chetorin?
+la: بخير جداً،{bi-khayr jiddan}/0 ; شكراً.{shukran}/1 ; وحضرتك؟{wa-ḥaḍratuk}/2
+eg: كويسة أوي، شكراً. وحضرتك؟ || kwayyisa awi, shukran. wi ḥaḍritak?
+ms: كتير منيحة، شكراً. وحضرتك؟ || ktīr mnīḥa, shukran. w ḥaḍirtak?
+he: טוב מאוד,{tov meod}/0 ; תודה.{toda}/1 ; ואתה?{ve-ata}/2
+tr: Çok iyiyim,/0 ; teşekkür ederim./1 ; Ya siz?/2
+= 2142 She's too polite.
+pt: Ela é/0 ; educada/2 ; demais./1
+fa: او{u}/0 ; زیادی{ziyādi}/1 ; مؤدب است.{moʾaddab ast}/2
+fw: زیادی مؤدبه. || ziyādi moʾaddabe.
+la: هي{hiya}/0 ; مهذبة{muhadhdhaba}/2 ; أكثر من اللازم.{akthar min al-lāzim}/1
+eg: دي مؤدبة زيادة عن اللزوم. || di muʾaddaba ziyāda ʿan il-luzūm.
+ms: هي مهذبة زيادة عن اللزوم. || hiyye mhazzabe zyēde ʿan il-lzūm.
+he: היא{hi}/0 ; מנומסת{menumeset}/2 ; מדי.{midai}/1
+tr: O/0 ; fazla/1 ; kibar./2
+= 2143 They broke into my house to steal.
+pt: Entraram/0,1 ; na minha casa/2 ; para roubar./3
+fa: برای دزدی{barā-ye dozdi}/3 ; وارد{vāred-e}/1 ; خانه‌ام{khāne-am}/2 ; شدند.{shodand}/0,1
+fw: برای دزدی اومدن تو خونه‌م. || barā-ye dozdi umadan tu khunam.
+la: اقتحموا{iqtaḥamū}/0,1 ; بيتي{baytī}/2 ; ليسرقوا.{li-yasriqū}/3
+eg: دخلوا بيتي يسرقوا. || dakhalu bēti yisraʾu.
+ms: فاتوا على بيتي ليسرقوا. || fētu ʿala bayti la-yisriʾu.
+he: פרצו{partsu}/0,1 ; לי הביתה{li habayta}/2 ; כדי לגנוב.{kdei lignov}/3
+tr: Hırsızlık için/3 ; evime/2 ; girdiler./0,1
+= 2144 What did they steal?
+pt: O que/0 ; roubaram?/1
+fa: چی{chi}/0 ; دزدیدند؟{dozdidand}/1
+fw: چی دزدیدن؟ || chi dozdidan?
+la: ماذا{mādhā}/0 ; سرقوا؟{saraqū}/1
+eg: سرقوا إيه؟ || saraʾu ēh?
+ms: شو سرقوا؟ || shu saraʾu?
+he: מה{ma}/0 ; גנבו?{ganvu}/1
+tr: Ne/0 ; çaldılar?/1
+= 2145 A computer, cell phones, money.
+pt: Um computador,/0 ; celulares,/1 ; dinheiro./2
+fa: کامپیوتر،{kāmpyuter}/0 ; موبایل،{mobāyl}/1 ; پول.{pul}/2
+fw: کامپیوتر، موبایل، پول. || kāmpyuter, mobāyl, pul.
+la: حاسوباً،{ḥāsūban}/0 ; وهواتف،{wa-hawātif}/1 ; ومالاً.{wa-mālan}/2
+eg: كمبيوتر، وموبايلات، وفلوس. || kombyūtar, wi mobaylāt, wi filūs.
+ms: كمبيوتر، وموبايلات، ومصاري. || kombyūtar, w mobaylēt, w maṣāri.
+he: מחשב,{makhshev}/0 ; טלפונים,{telefonim}/1 ; כסף.{kesef}/2
+tr: Bilgisayar,/0 ; cep telefonları,/1 ; para./2
+= 2146 I was very worried about you.
+pt: Eu estava/0 ; muito/1 ; preocupado/2 ; com a senhora./3
+fa: من{man}/0 ; خیلی{kheyli}/1 ; نگران{negarān-e}/2 ; شما بودم.{shomā budam}/3
+fw: خیلی نگرانتون بودم. || kheyli negarān-etun budam.
+la: كنتُ{kuntu}/0 ; قلقاً{qaliqan}/2 ; جداً{jiddan}/1 ; عليكِ.{ʿalayki}/3
+eg: كنت قلقان أوي على حضرتك. || kunt ʾalʾān awi ʿala ḥaḍritik.
+ms: كنت كتير قلقان على حضرتك. || kint ktīr ʾalʾān ʿala ḥaḍirtik.
+he: הייתי{hayiti}/0 ; מאוד{meod}/1 ; מודאג{mudʾag}/2 ; בקשר אלייך.{bekesher elayikh}/3
+tr: Sizin için/3 ; çok/1 ; endişelendim./0,2
+= 2147 Who else was in the house?
+pt: Quem/0 ; mais/1 ; estava na casa?/2
+fa: دیگه{dige}/1 ; کی{ki}/0 ; توی خونه بود؟{tu-ye khune bud}/2
+fw: دیگه کی خونه بود؟ || dige ki khune bud?
+la: مَن{man}/0 ; أيضاً{ayḍan}/1 ; كان في البيت؟{kāna fī l-bayt}/2
+eg: مين تاني كان في البيت؟ || mīn tāni kān fil-bēt?
+ms: مين كمان كان بالبيت؟ || mīn kamān kēn bil-bayt?
+he: מי{mi}/0 ; עוד{od}/1 ; היה בבית?{haya babayit}/2
+tr: Evde/2 ; başka/1 ; kim vardı?/0,2
+= 2148 I fell asleep.
+pt: Eu/0 ; peguei no sono./1
+fa: من{man}/0 ; خوابم برد.{khāb-am bord}/1
+fw: خوابم برد. || khābam bord.
+la: لقد{laqad}/0 ; غفوتُ.{ghafawtu}/1
+eg: أنا نمت. || ana nimt.
+ms: أنا غفيت. || ana ghfīt.
+he: אני{ani}/0 ; נרדמתי.{nirdamti}/1
+tr: Ben/0 ; uyuyakaldım./1
+= 2149 Did they fire you from your job?
+pt: Te/0 ; demitiram/1 ; do trabalho?/2
+fa: از کارت{az kār-et}/2 ; اخراجت{ekhrāj-et}/1 ; کردند؟{kardand}/0
+fw: از کارت اخراجت کردن؟ || az kār-et ekhrāj-et kardan?
+la: هل{hal}/0 ; طردوكِ{ṭaradūki}/1 ; من العمل؟{min al-ʿamal}/2
+eg: طردوكي من الشغل؟ || ṭaradūki min ish-shughl?
+ms: طردوكي من الشغل؟ || ṭaradūki min ish-shighl?
+he: פיטרו{pitru}/0,1 ; אותך{otakh}/1 ; מהעבודה?{mehaavoda}/2
+tr: Seni/0 ; işten/2 ; kovdular mı?/1
+= 2150 Do you all still have stuffed animals?
+pt: Vocês/0 ; ainda/1 ; têm/2 ; bichos de pelúcia?/3
+fa: شما{shomā}/0 ; هنوز{hanuz}/1 ; عروسک{arusak}/3 ; دارید؟{dārid}/2
+fw: شما هنوز عروسک دارین؟ || shomā hanuz arusak dārin?
+la: أما زالت{a-mā zālat}/1 ; لديكم{ladaykum}/0,2 ; دمى محشوة؟{dumā maḥshuwwa}/3
+eg: لسه عندكم دباديب؟ || lissa ʿandukum dabadīb?
+ms: لسا عندكن دباديب؟ || lissa ʿandkun dabadīb?
+he: עדיין{adayin}/1 ; יש לכם{yesh lakhem}/0,2 ; בובות פרווה?{bubot parva}/3
+tr: Hâlâ/1 ; peluş oyuncağınız/0,3 ; var mı?/2
+= 2151 My boyfriend gave me the bear.
+pt: O urso,/2 ; foi meu namorado/0 ; que me deu./1
+fa: خرس را{khers rā}/2 ; دوست‌پسرم{dust-pesar-am}/0 ; به من داد.{be man dād}/1
+fw: خرسه رو دوست‌پسرم بهم داد. || kherse ro dust-pesaram behem dād.
+la: الدب{ad-dubb}/2 ; أهداني إياه{ahdānī iyyāh}/1 ; حبيبي.{ḥabībī}/0
+eg: الدبدوب جابهولي حبيبي. || id-dabdūb gabhūli ḥabībi.
+ms: الدبدوب جابلي ياه حبيبي. || id-dabdūb jēbli yēh ḥabībi.
+he: את הדובי{et hadubi}/2 ; נתן לי{natan li}/1 ; החבר שלי.{hakhaver sheli}/0
+tr: Ayıcığı/2 ; bana/1 ; erkek arkadaşım/0 ; verdi./1
+= 2152 You two don't live together yet.
+pt: Vocês/0 ; ainda não/1 ; moram/2 ; juntos./3
+fa: شما{shomā}/0 ; هنوز{hanuz}/1 ; با هم{bā ham}/3 ; زندگی نمی‌کنید.{zendegi nemikonid}/2
+fw: شما هنوز با هم زندگی نمی‌کنین. || shomā hanuz bā ham zendegi nemikonin.
+la: أنتما{antumā}/0 ; لا تعيشان{lā taʿīshān}/2 ; معاً{maʿan}/3 ; بعد.{baʿd}/1
+eg: لسه مش عايشين مع بعض. || lissa mish ʿayshīn maʿa baʿḍ.
+ms: لسا مش عايشين مع بعض. || lissa mish ʿayshīn maʿ baʿḍ.
+he: אתם{atem}/0 ; עדיין לא{adayin lo}/1 ; גרים{garim}/2 ; ביחד.{beyakhad}/3
+tr: Siz/0 ; henüz/1 ; birlikte/3 ; yaşamıyorsunuz./2
+= 2153 We'll add an H, but never pronounce it.
+pt: Vamos pôr/0 ; um H,/1 ; mas/2 ; nunca/3 ; vamos pronunciá-lo./4
+fa: یک H{yek H}/1 ; اضافه می‌کنیم،{ezāfe mikonim}/0 ; ولی{vali}/2 ; هیچ‌وقت{hichvaght}/3 ; تلفظش نمی‌کنیم.{talaffoz-esh nemikonim}/4
+fw: یه H اضافه می‌کنیم، ولی هیچ‌وقت تلفظش نمی‌کنیم. || ye H ezāfe mikonim, vali hichvaght talaffozesh nemikonim.
+la: سنضيف{sa-nuḍīf}/0 ; حرف H،{ḥarf H}/1 ; لكن{lākin}/2 ; لن ننطقه{lan nanṭuqah}/4 ; أبداً.{abadan}/3
+eg: هنضيف حرف H، بس عمرنا ما هننطقه. || hanḍīf ḥarf H, bass ʿumrina ma hanunṭuʾu.
+ms: رح نزيد حرف H، بس أبداً ما رح نلفظه. || raḥ nzīd ḥarf H, bass abadan ma raḥ nilfuẓo.
+he: נוסיף{nosif}/0 ; H,{H}/1 ; אבל{aval}/2 ; אף פעם לא{af paam lo}/3 ; נבטא אותה.{nevate ota}/4
+tr: Bir H/1 ; ekleyeceğiz/0 ; ama/2 ; hiç/3 ; okumayacağız./4
+= 2154 What is it for?
+pt: Para que/0 ; serve?/1
+fa: به چه درد{be che dard}/0 ; می‌خورد؟{mikhorad}/1
+fw: به چه درد می‌خوره؟ || be che dard mikhore?
+la: ما{mā}/0 ; فائدته؟{fāʾidatuh}/1
+eg: لازمته إيه؟ || lazmitu ēh?
+ms: شو فايدته؟ || shu fāydto?
+he: בשביל מה{bishvil ma}/0 ; זה?{ze}/1
+tr: Ne/0 ; işe yarıyor?/1
+= 2155 Nothing. It just exists.
+pt: Para nada./0 ; Só/1 ; existe./2
+fa: هیچی.{hichi}/0 ; فقط{faghat}/1 ; هست.{hast}/2
+fw: هیچی. فقط هست. || hichi. faghat hast.
+la: لا شيء.{lā shayʾ}/0 ; إنه فقط{innahu faqaṭ}/1 ; موجود.{mawjūd}/2
+eg: ولا حاجة. هو موجود وخلاص. || wala ḥāga. huwwa mawgūd wi khalāṣ.
+ms: ولا شي. هو موجود وبس. || wala shi. huwwe mawjūd w bass.
+he: כלום.{klum}/0 ; היא פשוט{hi pashut}/1 ; קיימת.{kayemet}/2
+tr: Hiçbir işe./0 ; Sadece/1 ; var./2
+= 2156 There are two verbs for "to be".
+pt: Há/0 ; dois/1 ; verbos/2 ; para «to be»./3
+fa: برای «بودن»{barā-ye «budan»}/3 ; دو{do}/1 ; فعل{feʿl}/2 ; هست.{hast}/0
+fw: برای «بودن» دو تا فعل هست. || barā-ye «budan» do tā feʿl hast.
+la: هناك{hunāka}/0 ; فعلان{fiʿlān}/1,2 ; لمعنى «يكون».{li-maʿnā «yakūn»}/3
+eg: فيه فعلين لمعنى «يكون». || fī feʿlēn li-maʿna «yikūn».
+ms: في فعلين لمعنى «يكون». || fī fiʿlēn la-maʿna «ykūn».
+he: יש{yesh}/0 ; שני{shnei}/1 ; פעלים{pealim}/2 ; ל"להיות".{le-"lihyot"}/3
+tr: "Olmak" için/3 ; iki/1 ; fiil/2 ; var./0
+= 2157 "Ser" is what you are.
+pt: «Ser»/0 ; é/1 ; o que você é./2
+fa: «Ser»{ser}/0 ; یعنی{yaʿni}/1 ; چی هستی.{chi hasti}/2
+fw: «Ser» یعنی چی هستی. || «ser» yaʿni chi hasti.
+la: «Ser»{ser}/0 ; هو{huwa}/1 ; ما أنت عليه.{mā anta ʿalayh}/2
+eg: «Ser» يعني إنت إيه. || «ser» yaʿni inta ēh.
+ms: «Ser» يعني شو إنت. || «ser» yaʿni shu inta.
+he: "Ser"{ser}/0 ; זה{ze}/1 ; מה שאתה.{ma she-ata}/2
+tr: "Ser"/0 ; ne olduğundur./1,2
+= 2158 "Estar" is how you are right now.
+pt: «Estar»/0 ; é/1 ; como você está/2 ; agora./3
+fa: «Estar»{estar}/0 ; یعنی{yaʿni}/1 ; الان{alān}/3 ; چطوری.{chetori}/2
+fw: «Estar» یعنی الان چطوری. || «estar» yaʿni alān chetori.
+la: «Estar»{estar}/0 ; هو{huwa}/1 ; كيف حالك{kayfa ḥāluk}/2 ; الآن.{al-ān}/3
+eg: «Estar» يعني إنت عامل إيه دلوقتي. || «estar» yaʿni inta ʿāmil ēh dilwaʾti.
+ms: «Estar» يعني كيفك هلّأ. || «estar» yaʿni kīfak hallaʾ.
+he: "Estar"{estar}/0 ; זה{ze}/1 ; איך אתה{eikh ata}/2 ; עכשיו.{akhshav}/3
+tr: "Estar"/0 ; şu anda/3 ; nasıl olduğundur./1,2
+= 2159 He is dead.
+pt: Ele/0 ; está morto./1
+fa: او{u}/0 ; مرده است.{morde ast}/1
+fw: مُرده. || morde.
+la: هو{huwa}/0 ; ميت.{mayyit}/1
+eg: هو ميت. || huwwa mayyit.
+ms: هو ميّت. || huwwe mayyet.
+he: הוא{hu}/0 ; מת.{met}/1
+tr: O/0 ; ölü./1
+= 2160 Is death temporary?
+pt: A morte/1 ; é/0 ; temporária?/2
+fa: مرگ{marg}/1 ; موقتی{movaghati}/2 ; است؟{ast}/0
+fw: مرگ موقتیه؟ || marg movaghatiye?
+la: هل{hal}/0 ; الموت{al-mawt}/1 ; مؤقت؟{muʾaqqat}/2
+eg: هو الموت مؤقت؟ || huwwa il-mōt muʾaqqat?
+ms: الموت مؤقت؟ || il-mōt mʾaʾʾat?
+he: המוות{hamavet}/1 ; הוא{hu}/0 ; זמני?{zmani}/2
+tr: Ölüm/1 ; geçici/2 ; mi?/0
+= 2161 What do we say when we're angry?
+pt: O que/0 ; a gente diz/1 ; quando/2 ; está com raiva?/3
+fa: وقتی{vaghti}/2 ; عصبانی هستیم{asabāni hastim}/3 ; چی{chi}/0 ; می‌گیم؟{migim}/1
+fw: وقتی عصبانی‌ایم چی می‌گیم؟ || vaghti asabāni-im chi migim?
+la: ماذا{mādhā}/0 ; نقول{naqūl}/1 ; عندما{ʿindamā}/2 ; نغضب؟{naghḍab}/3
+eg: بنقول إيه لما نكون متضايقين؟ || binʾūl ēh lamma nkūn middayʾīn?
+ms: شو منقول لما نكون معصبين؟ || shu mnʾūl lamma nkūn mʿaṣṣbīn?
+he: מה{ma}/0 ; אומרים{omrim}/1 ; כש{kshe}/2 ; כועסים?{koasim}/3
+tr: Kızgın/3 ; olunca/2 ; ne/0 ; deriz?/1

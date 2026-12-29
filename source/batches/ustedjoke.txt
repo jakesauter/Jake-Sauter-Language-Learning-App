@@ -1,0 +1,122 @@
+@ Too Polite: Usted | Very well, thank you. And you?
+g: very well / thank you / and you
+y: 幾好，/gei2 hou2/0 ; 多謝。/do1 ze6/1 ; 你呢？/nei5 ne1/2
+m: 很好，/hěn hǎo/0 ; 谢谢。/xiè xie/1 ; 您呢？/nín ne/2
+t: 几好，/gi55 hɔu55/0 ; 多谢。/ɔ33 dia32/1 ; 你呢？/ni33 ni55/2
+s: Muy bien,/0 ; gracias./1 ; ¿Y usted?/2
+f: Très bien,/0 ; merci./1 ; Et vous ?/2
+d: Sehr gut,/0 ; danke./1 ; Und Ihnen?/2
+n: From a Spanish comedy show in Querétaro, Mexico. She answers with the formal usted instead of tú, and the comedian teases her for it all night. Mandarin has the same pair: 您 nín is the polite 你 nǐ.
+
+@ Too Polite: Usted | She's too polite.
+g: she / too / polite
+y: 佢/keoi5/0 ; 太/taai3/1 ; 有禮貌/jau5 lai5 maau6/2 ; 喇。/laa3/-
+m: 她/tā/0 ; 太/tài/1 ; 有礼貌/yǒu lǐmào/2 ; 了。/le/-
+t: 佢/kui33/0 ; 太/hai33/1 ; 有礼貌/yiu33 lai21 mau32/2? ; 啦。/la55/-
+s: Es/2 ; demasiado/1 ; educada,/2 ; ella./0
+f: Elle est/0 ; trop/1 ; polie./2
+d: Sie ist/0 ; zu/1 ; höflich./2
+n: Careful: Spanish educado / educada usually means "polite, well brought up", not "educated".
+nt: 礼貌 lai21 mau32 is in Stephen Li's dictionary.
+
+@ Too Polite: Usted | They broke into my house to steal.
+g: they / broke into / my house / to steal
+y: 有人/jau5 jan4/0 ; 入咗/jap6 zo2/1 ; 我屋企/ngo5 uk1 kei2/2 ; 偷嘢。/tau1 je5/3
+m: 有人/yǒu rén/0 ; 进了/jìn le/1 ; 我家/wǒ jiā/2 ; 偷东西。/tōu dōngxi/3
+t: 有人/yiu33 ŋin22/0 ; 入咗/yip32 dɔ55/1? ; 我屋企/ŋɔi33 ək55 ki55/2 ; 偷嘢。/həu33 yia33/3?
+s: Se metieron/0,1 ; a robar/3 ; a mi casa./2
+f: Ils sont entrés/0,1 ; chez moi/2 ; pour voler./3
+d: Sie sind/0 ; bei mir zu Hause/2 ; eingebrochen,/1 ; um zu stehlen./3
+n: Her story for the "group therapy" show. Spanish uses a bare "they" (se metieron) when nobody knows who did it; Chinese says 有人, "there is someone who…".
+nt: 偷 həu33 is in Stephen Li's dictionary.
+
+@ Too Polite: Usted | What did they steal?
+g: what / did they steal
+y: 偷咗/tau1 zo2/1 ; 啲乜嘢？/di1 mat1 je5/0
+m: 偷了/tōu le/1 ; 什么？/shénme/0
+t: 偷咗/həu33 dɔ55/1? ; 乜嘢？/mɔt55 yia33/0
+s: ¿Qué/0 ; se robaron?/1
+f: Qu'est-ce qu'/0 ; ils ont volé ?/1
+d: Was/0 ; haben sie gestohlen?/1
+
+@ Too Polite: Usted | A computer, cell phones, money.
+g: a computer / cell phones / money
+y: 電腦、/din6 nou5/0 ; 手機、/sau2 gei1/1 ; 錢。/cin2/2
+m: 电脑、/diànnǎo/0 ; 手机、/shǒujī/1 ; 钱。/qián/2
+t: 电脑、/ein32 nɔu55/0 ; 手机、/siu55 gi33/1 ; 钱。/tein225/2
+s: Una computadora,/0 ; celulares,/1 ; dinero./2
+f: Un ordinateur,/0 ; des portables,/1 ; de l'argent./2
+d: Einen Computer,/0 ; Handys,/1 ; Geld./2
+n: Computadora and celular are the Latin American words; Spain says ordenador and móvil. 电脑 diànnǎo is literally "electric brain".
+
+@ Too Polite: Usted | I was very worried about you.
+g: I / very / worried / about you
+y: 我/ngo5/0 ; 好/hou2/1 ; 擔心/daam1 sam1/2 ; 你。/nei5/3
+m: 我/wǒ/0 ; 很/hěn/1 ; 担心/dānxīn/2 ; 您。/nín/3
+t: 我/ŋɔi33/0 ; 好/hɔu55/1 ; 担心/am33 ɬim33/2 ; 你。/ni33/3
+s: Estaba/0 ; muy/1 ; preocupado/2 ; por usted./3
+f: J'étais/0 ; très/1 ; inquiet/2 ; pour vous./3
+d: Ich habe mir/0 ; große/1 ; Sorgen/2 ; um Sie gemacht./3
+n: Now he uses usted too. A man says preocupado, a woman preocupada.
+
+@ Too Polite: Usted | Who else was in the house?
+g: who / else / was in the house
+y: 仲有/zung6 jau5/1 ; 邊個/bin1 go3/0 ; 喺屋企？/hai2 uk1 kei2/2
+m: 还有/hái yǒu/1 ; 谁/shéi/0 ; 在家？/zài jiā/2
+t: 还有/van21 yiu33/1 ; 边个/bein33 gɔi33/0 ; 喺屋企？/hai55 ək55 ki55/2?
+s: ¿Quién/0 ; más/1 ; estaba en la casa?/2
+f: Qui/0 ; d'autre/1 ; était dans la maison ?/2
+d: Wer/0 ; war/2 ; sonst noch/1 ; im Haus?/2
+n: Más is "more", so quién más is "who more" = who else. Chinese does the same: 还有谁, "still have who".
+
+@ Too Polite: Usted | I fell asleep.
+g: I / fell asleep
+y: 我/ngo5/0 ; 瞓著咗。/fan3 zoek6 zo2/1
+m: 我/wǒ/0 ; 睡着了。/shuìzháo le/1
+t: 我/ŋɔi33/0 ; 瞓着咗。/fun33 dziak32 dɔ55/1?
+s: Me/0 ; quedé dormida./1
+f: Je me suis/0 ; endormie./1
+d: Ich bin/0 ; eingeschlafen./1
+n: A woman says dormida, a man dormido. In 睡着 the 着 is read zháo, not zhe.
+
+@ Too Polite: Usted | Did they fire you from your job?
+g: did they / fire you / from your job
+y: 你份工/nei5 fan6 gung1/2 ; 畀人/bei2 jan4/0 ; 炒咗呀？/caau2 zo2 aa4/1
+m: 你的工作，/nǐ de gōngzuò/2 ; 被/bèi/0 ; 炒了吗？/chǎo le ma/1
+t: 你份工/ni33 fun32 gəŋ33/2 ; 畀人/i55 ŋin22/0 ; 炒咗啊？/tsɔu55 dɔ55 a33/1?
+s: ¿Te despidieron/0,1 ; del trabajo?/2
+f: Ils t'ont/0 ; virée/1 ; de ton travail ?/2
+d: Haben sie dich/0 ; gefeuert,/1 ; von der Arbeit?/2
+n: In Chinese, being fired is being "stir-fried" (炒 chǎo, Cantonese caau2), short for 炒魷魚 "fry squid": the squid curls up like a bedroll being packed.
+nt: 炒 tsɔu55 "stir-fry" is in Stephen Li's dictionary.
+
+@ Too Polite: Usted | Do you all still have stuffed animals?
+g: you all / still / have / stuffed animals
+y: 你哋/nei5 dei6/0 ; 仲/zung6/1 ; 有/jau5/2 ; 公仔呀？/gung1 zai2 aa4/3
+m: 你们/nǐmen/0 ; 还/hái/1 ; 有/yǒu/2 ; 毛绒玩具吗？/máoróng wánjù ma/3
+t: 偌/niak21/0? ; 还/van21/1 ; 有/yiu33/2 ; 公仔啊？/gəŋ21 dɔi55 a33/3
+s: ¿Tienen/0,2 ; peluches/3 ; todavía?/1
+f: Vous avez/0,2 ; encore/1 ; des peluches ?/3
+d: Habt ihr/0,2 ; noch/1 ; Kuscheltiere?/3
+n: He asks the whole audience, so tienen (you all), and everyone shouts ¡Sí! Cantonese 公仔 gung1 zai2 covers dolls and stuffed animals.
+
+@ Too Polite: Usted | My boyfriend gave me the bear.
+g: my boyfriend / gave me / the bear
+y: 隻熊/zek3 hung4/2 ; 係/hai6/- ; 我男朋友/ngo5 naam4 pang4 jau5/0 ; 送畀我嘅。/sung3 bei2 ngo5 ge3/1
+m: 这只熊/zhè zhī xióng/2 ; 是/shì/- ; 我男朋友/wǒ nán péngyou/0 ; 送给我的。/sòng gěi wǒ de/1
+t: 只熊/dziak33 həŋ22/2? ; 系/hai32/- ; 我男朋友/ŋɔi33 nam22 paŋ22 yiu21/0 ; 送畀我嘅。/ɬəŋ33 i55 ŋɔi33 kɛ33/1?
+s: El oso/2 ; me lo regaló/1 ; mi novio./0
+f: L'ours,/2 ; c'est mon copain/0 ; qui me l'a offert./1
+d: Den Bären/2 ; hat mir/1 ; mein Freund/0 ; geschenkt./1
+n: Spanish regalar is "to give as a present", from regalo, "gift". All three put the bear first, as in the reel: "the bear, my boyfriend gave it to me".
+nt: 熊 həŋ22 comes from 人熊 ŋin22 həŋ22 "bear" in Stephen Li's dictionary.
+
+@ Too Polite: Usted | You two don't live together yet.
+g: you two / not yet / live / together
+y: 你哋/nei5 dei6/0 ; 仲未/zung6 mei6/1 ; 一齊/jat1 cai4/3 ; 住。/zyu6/2
+m: 你们/nǐmen/0 ; 还没/hái méi/1 ; 一起/yìqǐ/3 ; 住。/zhù/2
+t: 偌/niak21/0? ; 还未/van21 mi32/1? ; 一齐/yit55 tai22/3 ; 住。/dzi32/2
+s: Aún no/1 ; viven/0,2 ; juntos./3
+f: Vous ne vivez/0,2 ; pas encore/1 ; ensemble./3
+d: Ihr wohnt/0,2 ; noch nicht/1 ; zusammen./3
+n: Aún no = "not yet", the same as todavía no.

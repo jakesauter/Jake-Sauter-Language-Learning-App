@@ -1,0 +1,90 @@
+@ Who Invented Spanish? | We'll add an H, but never pronounce it.
+g: we'll add / an H / but / never / pronounce it
+y: 我哋加個/ngo5 dei6 gaa1 go3/0 ; H，/H/1 ; 但係/daan6 hai6/2 ; 永遠唔/wing5 jyun5 m4/3 ; 讀出嚟。/duk6 ceot1 lai4/4
+m: 我们加个/wǒmen jiā ge/0 ; H，/H/1 ; 但是/dànshì/2 ; 永远不/yǒngyuǎn bù/3 ; 读出来。/dú chūlái/4
+t: 我地加个/ŋɔi33 ei32 ga33 gɔi33/0? ; H，/H/1 ; 但系/an32 hai32/2 ; 永远唔/vein21 yɔn55 m22/3 ; 读。/ək32/4
+s: Añadiremos/0 ; una hache,/1 ; pero/2 ; nunca/3 ; la pronunciaremos./4
+f: On va ajouter/0 ; un H,/1 ; mais/2 ; on ne va jamais/3 ; le prononcer./4
+d: Wir fügen/0 ; ein H/1 ; hinzu,/0 ; aber/2 ; sprechen es/4 ; nie/3 ; aus./4
+n: From a cartoon about the "inventors" of Spanish. H is always silent: hola sounds like "OH-la", hermano like "er-MAH-no".
+
+@ Who Invented Spanish? | What is it for?
+g: what / is it for
+y: 有咩/jau5 me1/0 ; 用㗎？/jung6 gaa3/1
+m: 有什么/yǒu shénme/0 ; 用？/yòng/1
+t: 有乜/yiu33 mɔt55/0 ; 用啊？/yəŋ32 a33/1
+s: ¿Para qué/0 ; sirve?/1
+f: Ça sert/1 ; à quoi ?/0
+d: Wofür/0 ; ist das?/1
+n: Servir para = "to be useful for". Chinese asks "has what use?".
+
+@ Who Invented Spanish? | Nothing. It just exists.
+g: nothing / it just / exists
+y: 冇用。/mou5 jung6/0 ; 佢就係/keoi5 zau6 hai6/1 ; 存在。/cyun4 zoi6/2
+m: 没用。/méi yòng/0 ; 它就是/tā jiùshì/1 ; 存在。/cúnzài/2
+t: 冇用。/mɔu33 yəŋ32/0 ; 佢就系/kui33 diu32 hai32/1 ; 喺度。/hai55 u32/2?
+s: Para nada./0 ; Solo/1 ; existe./2
+f: À rien./0 ; Il/1 ; existe,/2 ; c'est tout./1
+d: Für nichts./0 ; Es ist/2 ; einfach/1 ; da./2
+nt: 喺度 hai55 u32 is literally "is here"; the bookish word 存在 isn't in Stephen Li's dictionary.
+
+@ Who Invented Spanish? | There are two verbs for "to be".
+g: there are / two / verbs / for "to be"
+y: 「係」/hai6/3 ; 有/jau5/0 ; 兩個/loeng5 go3/1 ; 動詞。/dung6 ci4/2
+m: "是"/shì/3 ; 有/yǒu/0 ; 两个/liǎng ge/1 ; 动词。/dòngcí/2
+t: "系"/hai32/3 ; 有/yiu33/0 ; 两个/liaŋ55 gɔi33/1 ; 动词。/əŋ32 ɬu22/2
+s: Hay/0 ; dos/1 ; verbos/2 ; para «to be»./3
+f: Il y a/0 ; deux/1 ; verbes/2 ; pour « être »./3
+d: Es gibt/0 ; zwei/1 ; Verben/2 ; für „sein"./3
+n: The two are ser and estar. Portuguese and Catalan split "to be" the same way.
+nt: 动词 əŋ32 ɬu22 "verb" is in Stephen Li's dictionary.
+
+@ Who Invented Spanish? | "Ser" is what you are.
+g: "ser" / is / what you are
+y: 「Ser」/ser/0 ; 係/hai6/1 ; 你係乜嘢。/nei5 hai6 mat1 je5/2
+m: "Ser"/ser/0 ; 是/shì/1 ; 你是什么。/nǐ shì shénme/2
+t: "Ser"/ser/0 ; 系/hai32/1 ; 你系乜嘢。/ni33 hai32 mɔt55 yia33/2
+s: «Ser»/0 ; es/1 ; lo que eres./2
+f: « Ser »,/0 ; c'est/1 ; ce que tu es./2
+d: „Ser"/0 ; ist,/1 ; was du bist./2
+n: Ser is for identity: soy Ana (I'm Ana), soy de México (I'm from Mexico), soy alto (I'm tall).
+
+@ Who Invented Spanish? | "Estar" is how you are right now.
+g: "estar" / is / how you are / right now
+y: 「Estar」/estar/0 ; 係/hai6/1 ; 你而家/nei5 ji4 gaa1/3 ; 點樣。/dim2 joeng2/2
+m: "Estar"/estar/0 ; 是/shì/1 ; 你现在/nǐ xiànzài/3 ; 怎么样。/zěnmeyàng/2
+t: "Estar"/estar/0 ; 系/hai32/1 ; 你而家/ni33 yi22 ga33/3 ; 点样。/iam55 yiaŋ325/2?
+s: «Estar»/0 ; es/1 ; cómo estás/2 ; ahora mismo./3
+f: « Estar »,/0 ; c'est/1 ; comment tu es/2 ; en ce moment./3
+d: „Estar"/0 ; ist,/1 ; wie es dir/2 ; gerade/3 ; geht./2
+n: Estar is for states and places: estoy cansado (I'm tired), estoy en casa (I'm at home). That's why "how are you?" is ¿cómo estás?
+
+@ Who Invented Spanish? | He is dead.
+g: he / is dead
+y: 佢/keoi5/0 ; 死咗。/sei2 zo2/1
+m: 他/tā/0 ; 死了。/sǐ le/1
+t: 佢/kui33/0 ; 死咗。/ɬi55 dɔ55/1?
+s: Está muerto./0,1
+f: Il/0 ; est mort./1
+d: Er/0 ; ist tot./1
+n: The joke: death sounds permanent, but Spanish uses estar, because being dead is a state that resulted from something. Memorize it as the famous exception.
+
+@ Who Invented Spanish? | Is death temporary?
+g: is / death / temporary
+y: 死/sei2/1 ; 係/hai6/0 ; 暫時嘅咩？/zaam6 si4 ge3 me1/2
+m: 死/sǐ/1 ; 是/shì/0 ; 暂时的吗？/zànshí de ma/2
+t: 死/ɬi55/1 ; 系/hai32/0 ; 暂时嘅啊？/dam32 si22 kɛ33 a33/2?
+s: ¿La muerte/1 ; es/0 ; temporal?/2
+f: La mort,/1 ; c'est/0 ; temporaire ?/2
+d: Ist/0 ; der Tod/1 ; vorübergehend?/2
+n: The answer in the cartoon: "Haven't you ever heard of Jesus?"
+
+@ Who Invented Spanish? | What do we say when we're angry?
+g: what / do we say / when / we're angry
+y: 我哋/ngo5 dei6/1 ; 嬲/nau1/3 ; 嘅時候/ge3 si4 hau6/2 ; 講/gong2/1 ; 乜嘢？/mat1 je5/0
+m: 我们/wǒmen/1 ; 生气/shēngqì/3 ; 的时候/de shíhou/2 ; 说/shuō/1 ; 什么？/shénme/0
+t: 我地/ŋɔi33 ei32/1 ; 嬲/nəu33/3 ; 嘅时候/kɛ33 si22 hɛu32/2 ; 讲/gɔŋ55/1 ; 乜嘢？/mɔt55 yia33/0
+s: ¿Qué/0 ; decimos/1 ; cuando/2 ; estamos enfadados?/3
+f: Qu'est-ce qu'/0 ; on dit/1 ; quand/2 ; on est en colère ?/3
+d: Was/0 ; sagen wir,/1 ; wenn/2 ; wir wütend sind?/3
+n: Angry is a passing state, so it takes estar: estamos enfadados (Latin America: enojados). The cartoon's answer, "me cago en la leche", is a crude curse about milk. The clean version people say around kids is ¡mecachis!, "darn it!".

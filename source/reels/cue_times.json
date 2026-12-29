@@ -880,5 +880,93 @@
    5.4,
    8.4
   ]
+ },
+ "DeHhLgbuPxM": {
+  "Very well, thank you. And you?": [
+   0.9,
+   2.9
+  ],
+  "She's too polite.": [
+   7.5,
+   9.4
+  ],
+  "They broke into my house to steal.": [
+   15.4,
+   17.5
+  ],
+  "What did they steal?": [
+   32.0,
+   33.3
+  ],
+  "A computer, cell phones, money.": [
+   33.3,
+   36.2
+  ],
+  "I was very worried about you.": [
+   40.8,
+   42.8
+  ],
+  "Who else was in the house?": [
+   45.9,
+   47.6
+  ],
+  "I fell asleep.": [
+   72.1,
+   73.5
+  ],
+  "Did they fire you from your job?": [
+   75.3,
+   77.6
+  ],
+  "Do you all still have stuffed animals?": [
+   115.6,
+   117.3
+  ],
+  "My boyfriend gave me the bear.": [
+   119.4,
+   121.7
+  ],
+  "You two don't live together yet.": [
+   130.2,
+   131.3
+  ]
+ },
+ "DhimVJTNOrA": {
+  "We'll add an H, but never pronounce it.": [
+   0.0,
+   3.0
+  ],
+  "What is it for?": [
+   3.0,
+   4.6
+  ],
+  "Nothing. It just exists.": [
+   4.6,
+   6.3
+  ],
+  "There are two verbs for \"to be\".": [
+   7.9,
+   9.5
+  ],
+  "\"Ser\" is what you are.": [
+   9.5,
+   10.9
+  ],
+  "\"Estar\" is how you are right now.": [
+   10.9,
+   12.8
+  ],
+  "He is dead.": [
+   16.9,
+   18.0
+  ],
+  "Is death temporary?": [
+   18.1,
+   19.5
+  ],
+  "What do we say when we're angry?": [
+   22.3,
+   24.3
+  ]
  }
 }

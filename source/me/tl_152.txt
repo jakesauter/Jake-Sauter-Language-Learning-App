@@ -144,3 +144,45 @@ tl: Masarap!/0
 tl: Ang/0 ; sarap/1 ; talaga!/2
 = 2140 I want more!
 tl: Gusto ko/0,2 ; pa!/1
+= 2141 Very well, thank you. And you?
+tl: Mabuti po,/0 ; salamat po./1 ; Kayo po?/2
+= 2142 She's too polite.
+tl: Masyado/1 ; siyang/0 ; magalang./2
+= 2143 They broke into my house to steal.
+tl: Pinasok nila/0,1 ; ang bahay ko/2 ; para magnakaw./3
+= 2144 What did they steal?
+tl: Ano/0 ; ang ninakaw nila?/1
+= 2145 A computer, cell phones, money.
+tl: Computer,/0 ; mga cellphone,/1 ; pera./2
+= 2146 I was very worried about you.
+tl: Alalang-alala/1,2 ; po ako/0 ; sa inyo./3
+= 2147 Who else was in the house?
+tl: Sino/0 ; pa/1 ; ang nasa bahay?/2
+= 2148 I fell asleep.
+tl: Nakatulog/1 ; ako./0
+= 2149 Did they fire you from your job?
+tl: Tinanggal/1 ; ka ba nila/0 ; sa trabaho?/2
+= 2150 Do you all still have stuffed animals?
+tl: May/2 ; mga stuffed toy/3 ; pa ba/1 ; kayo?/0
+= 2151 My boyfriend gave me the bear.
+tl: Bigay sa akin/1 ; ng boyfriend ko/0 ; ang oso./2
+= 2152 You two don't live together yet.
+tl: Hindi pa/1 ; kayo/0 ; nakatira/2 ; nang magkasama./3
+= 2153 We'll add an H, but never pronounce it.
+tl: Magdadagdag tayo/0 ; ng H,/1 ; pero/2 ; hinding-hindi/3 ; bibigkasin./4
+= 2154 What is it for?
+tl: Para saan/0 ; iyon?/1
+= 2155 Nothing. It just exists.
+tl: Wala./0 ; Basta/1 ; nandiyan lang./2
+= 2156 There are two verbs for "to be".
+tl: May/0 ; dalawang/1 ; pandiwa/2 ; para sa "to be"./3
+= 2157 "Ser" is what you are.
+tl: Ang "ser"/0 ; ay/1 ; kung ano ka./2
+= 2158 "Estar" is how you are right now.
+tl: Ang "estar"/0 ; ay/1 ; kung kumusta ka/2 ; ngayon./3
+= 2159 He is dead.
+tl: Patay na/1 ; siya./0
+= 2160 Is death temporary?
+tl: Pansamantala/2 ; ba/0 ; ang kamatayan?/1
+= 2161 What do we say when we're angry?
+tl: Ano/0 ; ang sinasabi natin/1 ; kapag/2 ; galit tayo?/3
