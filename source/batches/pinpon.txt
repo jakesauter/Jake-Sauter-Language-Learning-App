@@ -1,0 +1,31 @@
+@ Pin Pon | Do you know Pin Pon?
+g: do you know / Pin Pon
+y: 你識唔識/nei5 sik1 m4 sik1/0 ; Pin Pon呀？/Pin Pon aa3/1
+m: 你认识/nǐ rènshi/0 ; Pin Pon吗？/Pin Pon ma/1
+t: 你识唔识/ni33 sɛt55 m22 sɛt55/0 ; Pin Pon啊？/Pin Pon a33/1
+s: ¿Tú conoces/0 ; a Pin Pon?/1
+f: Tu connais/0 ; Pin Pon ?/1
+d: Kennst du/0 ; Pin Pon?/1
+n: Pin Pon is a classic Spanish-language children's song about a cardboard doll; this reel sets it to a scene from a cartoon. Spanish puts "a" before a person you know: conoces a Pin Pon.
+
+@ Pin Pon | He's a very handsome doll made of cardboard.
+g: he is / a doll / very handsome / and made of cardboard
+y: 佢係/keoi5 hai6/0 ; 一個好靚仔/jat1 go3 hou2 leng3 zai2/2 ; 嘅紙皮/ge3 zi2 pei4/3 ; 公仔。/gung1 zai2/1
+m: 他是/tā shì/0 ; 一个很帅/yí gè hěn shuài/2 ; 的纸板/de zhǐbǎn/3 ; 娃娃。/wáwa/1
+t: 佢系/kui33 hai32/0 ; 一个好靓仔/yit55 gɔi33 hɔu55 liaŋ33 dɔi55/2 ; 嘅纸皮/kɛ33 dzi55 pi22/3? ; 公仔。/gəŋ21 dɔi55/1
+s: Es/0 ; un muñeco/1 ; muy guapo/2 ; y de cartón./3
+f: C'est/0 ; une poupée/1 ; très jolie/2 ; et en carton./3
+d: Er ist/0 ; eine Puppe/1 ; sehr hübsch/2 ; und aus Pappe./3
+n: Cantonese 公仔 gung1 zai2 is any doll or toy figure; 紙皮 "paper skin" is cardboard.
+nt: 公仔 gəŋ21 dɔi55 is in Stephen Li's dictionary.
+
+@ Pin Pon | He washes his face with soap and water.
+g: he washes / his face / with water / and soap
+y: 佢/keoi5/0 ; 用水同番梘/jung6 seoi2 tung4 faan1 gaan2/2,3 ; 洗面。/sai2 min6/0,1
+m: 他/tā/0 ; 用水和肥皂/yòng shuǐ hé féizào/2,3 ; 洗脸。/xǐ liǎn/0,1
+t: 佢/kui33/0 ; 用水同番枧/yəŋ32 sui55 həŋ22 fan33 gan55/2,3 ; 洗面。/ɬai55 mein32/0,1
+s: Se lava/0 ; la carita/1 ; con agua/2 ; y con jabón./3
+f: Il se lave/0 ; le visage/1 ; avec de l'eau/2 ; et du savon./3
+d: Er wäscht sich/0 ; das Gesicht/1 ; mit Wasser/2 ; und Seife./3
+n: Carita is "little face" (cara + -ita). Cantonese 番梘 faan1 gaan2 "foreign soap" is soap.
+nt: 洗面 ɬai55 mein32 and 番枧 fan33 gan55 "soap" are in Stephen Li's dictionary.

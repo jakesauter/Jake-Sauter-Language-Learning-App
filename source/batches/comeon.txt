@@ -1,0 +1,50 @@
+@ Come On or Cảm Ơn? | Can you take any longer?
+g: can you / be any slower
+y: 你可唔可以/nei5 ho2 m4 ho2 ji5/0 ; 再慢啲呀？/zoi3 maan6 di1 aa3/1
+m: 你能不能/nǐ néng bu néng/0 ; 再慢一点？/zài màn yìdiǎn/1
+t: 你可唔可以/ni33 hɔ55 m22 hɔ55 yi21/0 ; 再慢啲啊？/dɔi33 man32 nit55 a33/1
+s: ¿Puedes/0 ; tardar más?/1
+f: Tu peux/0 ; être encore plus lent ?/1
+d: Kannst du/0 ; noch langsamer sein?/1
+n: From a reel joke: "Come on!" sounds like Vietnamese cảm ơn "thank you", so the slow friend answers "You're welcome."
+
+@ Come On or Cảm Ơn? | Come on!
+g: come on
+y: 快啲啦！/faai3 di1 laa1/0
+m: 快点！/kuài diǎn/0
+t: 快啲啦！/fai33 nit55 la55/0
+s: ¡Vamos!/0
+f: Allez !/0
+d: Komm schon!/0
+n: Chinese hurries people with 快 "fast": 快啲 faai3 di1, 快点 kuài diǎn "a bit faster".
+
+@ Come On or Cảm Ơn? | I'm taking my time.
+g: I / take my time
+y: 我/ngo5/0 ; 慢慢嚟。/maan6 maan2 lei4/1
+m: 我/wǒ/0 ; 慢慢来。/mànmàn lái/1
+t: 我/ŋɔi33/0 ; 慢慢来。/man32 man32 lɔi22/1?
+s: Me tomo/0 ; mi tiempo./1
+f: Je/0 ; prends mon temps./1
+d: Ich/0 ; lasse mir Zeit./1
+n: 慢慢嚟 "slowly come" also means "no rush" when you say it to someone else.
+
+@ Come On or Cảm Ơn? | Thank you.
+g: thank you
+y: 唔該。/m4 goi1/0
+m: 谢谢。/xièxie/0
+t: 唔该。/m22 gɔi33/0
+s: Gracias./0
+f: Merci./0
+d: Danke./0
+n: Vietnamese cảm ơn "feel grace" uses the same Chinese roots as 感恩 gam2 jan1 "grateful". Cantonese thanks for a service with 唔該 and for a gift with 多謝 do1 ze6.
+
+@ Come On or Cảm Ơn? | You're welcome.
+g: you're welcome
+y: 唔使客氣。/m4 sai2 haak3 hei3/0
+m: 不客气。/bú kèqi/0
+t: 唔使客气。/m22 sɔi55 hak33 hi33/0
+s: De nada./0
+f: De rien./0
+d: Gern geschehen./0
+n: Vietnamese: không có gì "it's nothing", like Spanish de nada and French de rien.
+nt: 唔使客气 m22 sɔi55 hak33 hi33 is in Stephen Li's dictionary.

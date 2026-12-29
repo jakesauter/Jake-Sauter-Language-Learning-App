@@ -1,0 +1,140 @@
+= 2068 Hello everyone.
+it: Ciao a tutti!/0
+= 2069 Today is the day after Christmas.
+it: Oggi/0 ; è/1 ; il giorno dopo Natale./2
+= 2070 What are we doing here?
+it: Cosa/2 ; facciamo/0,2 ; qui?/1
+= 2071 We're hiking today.
+it: Oggi/1 ; facciamo/0 ; un'escursione./2
+= 2072 Where are we hiking?
+it: Dove/1 ; facciamo l'escursione?/0,2
+= 2073 Neither of us has to work today.
+it: Oggi/0 ; nessuno dei due/1 ; deve/2 ; lavorare./3
+= 2074 How's the weather today?
+it: Com'è/2 ; il tempo/1 ; oggi?/0
+= 2075 At least it's not raining.
+it: Almeno/0 ; non/1 ; piove./2
+= 2076 It's a bit cold and a bit windy.
+it: Fa un po' freddo/0 ; e/1 ; c'è un po' di vento./2
+= 2077 The scenery is beautiful too.
+it: E poi/0 ; il paesaggio/1 ; è bellissimo./2
+= 2078 Do you like hiking in Hong Kong?
+it: Vi piace/0,1 ; fare escursioni/3 ; a Hong Kong?/2
+= 2079 Leave a comment and tell us.
+it: Lasciate un commento/0 ; e diteci./1
+= 2080 Baby, I miss you.
+it: Amore,/0 ; mi/1 ; manchi./2
+= 2081 Suddenly I miss you so much.
+it: All'improvviso/0 ; mi manchi tantissimo./1
+= 2082 Where will you be?
+it: Dove/2 ; sarai?/0,1
+= 2083 We are Mayday!
+it: Siamo/0,1 ; i Mayday!/2
+= 2084 Eat a meal.
+it: Mangiare/0 ; un pasto./1
+= 2085 Photogenic.
+it: Fotogenico./0
+= 2086 Cheat.
+it: Barare./0
+= 2087 Be in sync.
+it: Essere in sintonia./0
+= 2088 How you dress.
+it: Come ti vesti./0
+= 2089 Get lucky.
+it: Avere fortuna./0
+= 2090 Outdo someone.
+it: Superare qualcuno./0
+= 2091 Pineapple.
+it: Ananas./0
+= 2092 Melon.
+it: Melone./0
+= 2093 Grape.
+it: Uva./0
+= 2094 Bye bye!
+it: Ciao ciao!/0
+= 2095 Can you take any longer?
+it: Puoi/0 ; metterci ancora di più?/1
+= 2096 Come on!
+it: Dai!/0
+= 2097 I'm taking my time.
+it: Me la prendo/0,1 ; con calma./1
+= 2098 Thank you.
+it: Grazie./0
+= 2099 You're welcome.
+it: Prego./0
+= 2100 Do you know Pin Pon?
+it: Conosci/0 ; Pin Pon?/1
+= 2101 He's a very handsome doll made of cardboard.
+it: È/0 ; un pupazzo/1 ; molto bello/2 ; e di cartone./3
+= 2102 He washes his face with soap and water.
+it: Si lava/0 ; la faccina/1 ; con acqua/2 ; e sapone./3
+= 2103 Where is my friend?
+it: Dov'è/1,2 ; il mio amico?/0
+= 2104 Winter melon, watermelon, Hami melon.
+it: Zucca d'inverno,/0 ; anguria,/1 ; melone Hami./2
+= 2105 You're my silly goose.
+it: Sei/0 ; la mia/1 ; stupidina./2
+= 2106 I'm a guy, you're a girl.
+it: Io sono/0 ; un ragazzo,/1 ; tu sei/2 ; una ragazza./3
+= 2107 We're all friends.
+it: Siamo/1 ; tutti/0 ; amici./2
+= 2108 So can I say you're my girlfriend?
+it: Allora/0 ; posso/1 ; dire/2 ; che sei la mia ragazza?/3
+= 2109 Would you mind helping me with a calculation?
+it: Ti dispiacerebbe/0 ; aiutarmi/1 ; con un calcolo?/2
+= 2110 I don't know how to do it.
+it: Non so/0,1 ; farlo./2
+= 2111 I'll tell you what to type.
+it: Io/0 ; ti dico/1 ; cosa scrivere./2
+= 2112 Multiplied by two.
+it: Moltiplicato per/0 ; due./1
+= 2113 The result is my phone number.
+it: Il risultato/0 ; è/1 ; il mio numero di telefono./2
+= 2114 You plus me equals forever.
+it: Tu più io/0 ; uguale/1 ; per sempre./2
+= 2115 Can I change your life in two minutes?
+it: Posso/0 ; cambiarti la vita/1 ; in due minuti?/2
+= 2116 Can you speak Spanish?
+it: Sai/0 ; parlare/1 ; spagnolo?/2
+= 2117 Afterwards, you tell me if it was worth it.
+it: Dopo/0 ; mi dici/1 ; se ne è valsa la pena./2
+= 2118 Welcome to the museum.
+it: Benvenuto/0 ; al museo./1
+= 2119 Here is where I learned to surf.
+it: È qui che/0 ; ho imparato/1,2 ; a fare surf./2
+= 2120 Now you have a second chance.
+it: Ora/0 ; hai/1 ; una seconda possibilità./2
+= 2121 What's missing in your museum?
+it: Cosa/2 ; manca/1 ; nel tuo museo?/0
+= 2122 Was it worth it?
+it: Ne è valsa la pena?/0
+= 2123 Do you remember?
+it: Ti ricordi?/0
+= 2124 Ten, twenty, thirty, forty.
+it: Dieci,/0 ; venti,/1 ; trenta,/2 ; quaranta./3
+= 2125 Head, shoulders, bottom!
+it: Testa,/0 ; spalle,/1 ; sedere!/2
+= 2126 Three times.
+it: Tre volte./0
+= 2127 Hey, what are you up to?
+it: Pronto,/0 ; che fai?/1
+= 2128 Not much. What's up?
+it: Niente,/0 ; che c'è?/1
+= 2129 Parents.
+it: Genitori./0
+= 2130 Siblings.
+it: Fratelli./0
+= 2131 Children.
+it: Figli./0
+= 2132 We chat every day.
+it: Chattiamo/0,2 ; ogni giorno./1
+= 2133 We say goodnight every night.
+it: Ogni sera/0 ; ci diamo/1 ; la buonanotte./2
+= 2134 What do you think we are?
+it: Secondo te/0 ; cosa/2 ; siamo?/1
+= 2135 Uh... best friends?
+it: Ehm…/0 ; migliori amici?/1
+= 2136 I thought we were a couple.
+it: Pensavo/0 ; che fossimo/1 ; una coppia./2
+= 2137 Jerk!
+it: Cretino!/0

@@ -1,0 +1,630 @@
+= 2068 Hello everyone.
+pt: Olá a todos!/0
+fa: سلام به همه!{salām be hame}/0
+fw: سلام به همه! || salām be hame!
+la: مرحباً بالجميع!{marḥaban bil-jamīʿ}/0
+eg: أهلاً يا جماعة! || ahlan ya gamāʿa!
+ms: مرحبا يا جماعة! || marḥaba ya jamāʿa!
+he: שלום לכולם!{shalom le-khulam}/0
+tr: Herkese merhaba!/0
+= 2069 Today is the day after Christmas.
+pt: Hoje/0 ; é/1 ; o dia depois do Natal./2
+fa: امروز{emruz}/0 ; روز بعد از کریسمسه.{ruz-e baʿd az kerismas-e}/1,2
+fw: امروز روز بعد از کریسمسه. || emruz ruz-e baʿd az kerismas-e.
+la: اليوم{al-yawm}/0 ; هو{huwa}/1 ; اليوم التالي لعيد الميلاد.{al-yawm at-tālī li-ʿīd al-mīlād}/2
+eg: النهارده تاني يوم الكريسماس. || innahārda tāni yōm il-krismas.
+ms: اليوم تاني يوم بعد الميلاد. || il-yōm tāni yōm baʿd il-mīlād.
+he: היום{ha-yom}/0 ; זה{ze}/1 ; היום שאחרי חג המולד.{ha-yom she-akharei khag ha-molad}/2
+tr: Bugün/0 ; Noel'den sonraki/2 ; gün./1,2
+= 2070 What are we doing here?
+pt: O que/2 ; estamos fazendo/0,2 ; aqui?/1
+fa: ما{mā}/0 ; اینجا{injā}/1 ; چیکار می‌کنیم؟{chikār mikonim}/2
+fw: ما اینجا چیکار می‌کنیم؟ || mā injā chikār mikonim?
+la: ماذا{mādhā}/2 ; نفعل{nafʿal}/0,2 ; هنا؟{hunā}/1
+eg: إحنا بنعمل إيه هنا؟ || iḥna binʿamil ēh hina?
+ms: شو عم نعمل هون؟ || shu ʿam naʿmel hōn?
+he: מה{ma}/2 ; אנחנו עושים{anakhnu osim}/0,2 ; כאן?{kan}/1
+tr: Biz/0 ; burada/1 ; ne yapıyoruz?/2
+= 2071 We're hiking today.
+pt: Hoje/1 ; nós/0 ; vamos fazer trilha./2
+fa: ما{mā}/0 ; امروز{emruz}/1 ; کوه‌نوردی می‌کنیم.{kuh-navardi mikonim}/2
+fw: امروز کوه‌نوردی می‌کنیم. || emruz kuh-navardi mikonim.
+la: نحن{naḥnu}/0 ; اليوم{al-yawm}/1 ; نتنزه في الجبال.{natanazzah fil-jibāl}/2
+eg: إحنا النهارده طالعين هايكنج. || iḥna innahārda ṭalʿīn hayking.
+ms: نحنا اليوم رايحين مشوار عالجبل. || niḥna il-yōm rāyḥīn mishwār ʿal-jabal.
+he: היום{ha-yom}/1 ; אנחנו{anakhnu}/0 ; בטיול.{be-tiyul}/2
+tr: Bugün/1 ; doğa yürüyüşüne/2 ; çıkıyoruz./0,2
+= 2072 Where are we hiking?
+pt: Onde/1 ; vamos/0 ; fazer trilha?/2
+fa: کجا{kojā}/1 ; کوه‌نوردی می‌کنیم؟{kuh-navardi mikonim}/0,2
+fw: کجا کوه‌نوردی می‌کنیم؟ || kojā kuh-navardi mikonim?
+la: أين{ayna}/1 ; نتنزه؟{natanazzah}/0,2
+eg: إحنا ماشيين فين؟ || iḥna mashyīn fēn?
+ms: وين عم نمشي؟ || wēn ʿam nimshi?
+he: איפה{eifo}/1 ; אנחנו מטיילים?{anakhnu metaylim}/0,2
+tr: Nerede/1 ; yürüyoruz?/0,2
+= 2073 Neither of us has to work today.
+pt: Hoje/0 ; nenhum de nós dois/1 ; precisa/2 ; trabalhar./3
+fa: امروز{emruz}/0 ; هیچ‌کدوممون{hich-kodum-emun}/1 ; لازم نیست{lāzem nist}/2 ; بریم سر کار.{berim sar-e kār}/3
+fw: امروز هیچ‌کدوممون لازم نیست بریم سر کار. || emruz hich-kodum-emun lāzem nist berim sar-e kār.
+la: اليوم{al-yawm}/0 ; لا يحتاج أيٌّ منا{lā yaḥtāj ayyun minnā}/1,2 ; إلى العمل.{ilā al-ʿamal}/3
+eg: النهارده ولا واحد فينا عنده شغل. || innahārda wala wāḥid fīna ʿandu shughl.
+ms: اليوم ولا واحد منّا عنده شغل. || il-yōm wala wāḥad minna ʿando shighel.
+he: היום{ha-yom}/0 ; אף אחד מאיתנו{af ekhad me-itanu}/1 ; לא צריך{lo tsarikh}/2 ; לעבוד.{laʿavod}/3
+tr: Bugün/0 ; ikimiz de/1 ; çalışmak/3 ; zorunda değiliz./2
+= 2074 How's the weather today?
+pt: Como está/2 ; o tempo/1 ; hoje?/0
+fa: هوای{havā-ye}/1 ; امروز{emruz}/0 ; چطوره؟{chetor-e}/2
+fw: هوای امروز چطوره؟ || havā-ye emruz chetor-e?
+la: كيف{kayfa}/2 ; الطقس{aṭ-ṭaqs}/1 ; اليوم؟{al-yawm}/0
+eg: الجو عامل إيه النهارده؟ || il-gaww ʿāmil ēh innahārda?
+ms: كيف الطقس اليوم؟ || kīf iṭ-ṭaʾs il-yōm?
+he: איך{ekh}/2 ; מזג האוויר{mezeg ha-avir}/1 ; היום?{ha-yom}/0
+tr: Bugün/0 ; hava/1 ; nasıl?/2
+= 2075 At least it's not raining.
+pt: Pelo menos/0 ; não/1 ; está chovendo./2
+fa: حداقل{hadde-aqal}/0 ; بارون{bārun}/2 ; نمیاد.{nemiyād}/1,2
+fw: حداقل بارون نمیاد. || hadde-aqal bārun nemiyād.
+la: على الأقل{ʿalā al-aqall}/0 ; لا{lā}/1 ; تمطر.{tumṭir}/2
+eg: على الأقل مش بتمطر. || ʿala l-aʾall mish bitmaṭṭar.
+ms: عالقليلة ما عم تشتي. || ʿal-ʾalīle mā ʿam tishti.
+he: לפחות{lefakhot}/0 ; לא{lo}/1 ; יורד גשם.{yored geshem}/2
+tr: En azından/0 ; yağmur/2 ; yağmıyor./1,2
+= 2076 It's a bit cold and a bit windy.
+pt: Está um pouco frio/0 ; e/1 ; um pouco de vento./2
+fa: یه کم سرده{ye kam sard-e}/0 ; و{va}/1 ; یه کم باد میاد.{ye kam bād miyād}/2
+fw: یه کم سرده و یه کم باد میاد. || ye kam sard-e va ye kam bād miyād.
+la: الجو بارد قليلاً{al-jaww bārid qalīlan}/0 ; و{wa}/1 ; فيه بعض الرياح.{fīhi baʿḍ ar-riyāḥ}/2
+eg: الجو برد شوية وفيه هوا شوية. || il-gaww bard shwayya wi fīh hawa shwayya.
+ms: في شوية برد وشوية هوا. || fī shwayyet bard w shwayyet hawa.
+he: קצת קר{ktsat kar}/0 ; ו{ve}/1 ; קצת רוח.{ktsat ruakh}/2
+tr: Biraz soğuk/0 ; ve/1 ; biraz rüzgârlı./2
+= 2077 The scenery is beautiful too.
+pt: E também/0 ; a paisagem/1 ; é linda./2
+fa: منظره{manzare}/1 ; هم{ham}/0 ; خیلی قشنگه.{kheyli qashang-e}/2
+fw: منظره هم خیلی قشنگه. || manzare ham kheyli qashang-e.
+la: والمنظر{wal-manẓar}/0,1 ; جميل أيضاً.{jamīl ayḍan}/2,0
+eg: والمنظر كمان حلو قوي. || wil-manẓar kamān ḥilw ʾawi.
+ms: والمنظر كمان كتير حلو. || wil-manẓar kamān ktīr ḥilu.
+he: וגם{ve-gam}/0 ; הנוף{ha-nof}/1 ; יפה.{yafe}/2
+tr: Ayrıca/0 ; manzara da/1 ; çok güzel./2
+= 2078 Do you like hiking in Hong Kong?
+pt: Vocês gostam/0,1 ; de fazer trilha/3 ; em Hong Kong?/2
+fa: شما{shomā}/0 ; کوه‌نوردی{kuh-navardi}/3 ; توی هنگ‌کنگ{tu-ye hong-kong}/2 ; دوست دارین؟{dust dārin}/1
+fw: شما کوه‌نوردی توی هنگ‌کنگ رو دوست دارین؟ || shomā kuh-navardi tu-ye hong-kong ro dust dārin?
+la: هل تحبون{hal tuḥibbūn}/0,1 ; التنزه{at-tanazzuh}/3 ; في هونغ كونغ؟{fī hūnghūng}/2
+eg: بتحبوا الهايكنج في هونج كونج؟ || bitḥibbu il-hayking fi hong kong?
+ms: بتحبّوا المشي عالجبال بهونغ كونغ؟ || bitḥebbu il-mashi ʿal-jbēl b-hong kong?
+he: אתם אוהבים{atem ohavim}/0,1 ; לטייל{letayel}/3 ; בהונג קונג?{be-hong kong}/2
+tr: Hong Kong'da/2 ; doğa yürüyüşünü/3 ; seviyor musunuz?/0,1
+= 2079 Leave a comment and tell us.
+pt: Deixem um comentário/0 ; e contem pra gente./1
+fa: کامنت بذارین{kāment bezārin}/0 ; و بهمون بگین.{va behemun begin}/1
+fw: کامنت بذارین و بهمون بگین. || kāment bezārin va behemun begin.
+la: اتركوا تعليقاً{utrukū taʿlīqan}/0 ; وأخبرونا.{wa akhbirūnā}/1
+eg: سيبوا كومنت وقولولنا. || sību koment wi ʾulūlna.
+ms: اتركوا تعليق وخبّرونا. || itruku taʿlīʾ w khabbrūna.
+he: תשאירו תגובה{tashʾiru tguva}/0 ; ותגידו לנו.{ve-tagidu lanu}/1
+tr: Yorum bırakın/0 ; ve bize söyleyin./1
+= 2080 Baby, I miss you.
+pt: Amor,/0 ; estou com saudade/1,2 ; de você./2
+fa: عزیزم،{azizam}/0 ; دلم{delam}/1 ; برات تنگ شده.{barāt tang shode}/2
+fw: عزیزم، دلم برات تنگ شده. || azizam, delam barāt tang shode.
+la: حبيبي،{ḥabībī}/0 ; اشتقتُ{ishtaqtu}/1,2 ; إليك.{ilayk}/2
+eg: يا حبيبي، وحشتني. || ya ḥabībi, waḥashtini.
+ms: حبيبي، اشتقتلك. || ḥabībi, shtaʾtillak.
+he: מותק,{motek}/0 ; אני{ani}/1 ; מתגעגע אליך.{mitgaʿgeʿa elekha}/2
+tr: Bebeğim,/0 ; seni/2 ; özledim./1,2
+= 2081 Suddenly I miss you so much.
+pt: De repente/0 ; sinto tanta saudade de você./1
+fa: یهو{yehu}/0 ; خیلی دلم برات تنگ شده.{kheyli delam barāt tang shode}/1
+fw: یهو خیلی دلم برات تنگ شده. || yehu kheyli delam barāt tang shode.
+la: فجأةً{faj'atan}/0 ; اشتقتُ إليك كثيراً.{ishtaqtu ilayka kathīran}/1
+eg: فجأة وحشتني قوي. || fagʾa waḥashtini ʾawi.
+ms: فجأة كتير اشتقتلك. || fajʾa ktīr shtaʾtillak.
+he: פתאום{pitʾom}/0 ; אני מתגעגע אליך כל כך.{ani mitgaʿgeʿa elekha kol kakh}/1
+tr: Birden/0 ; seni çok özledim./1
+= 2082 Where will you be?
+pt: Onde/2 ; você vai estar?/0,1
+fa: تو{to}/0 ; کجا{kojā}/2 ; خواهی بود؟{khāhi bud}/1
+fw: تو کجا خواهی بود؟ || to kojā khāhi bud?
+la: أين{ayna}/2 ; ستكون؟{satakūn}/0,1
+eg: هتكون فين؟ || hatkūn fēn?
+ms: وين رح تكون؟ || wēn raḥ tkūn?
+he: איפה{eifo}/2 ; תהיה?{tihye}/0,1
+tr: Sen/0 ; nerede/2 ; olacaksın?/1
+= 2083 We are Mayday!
+pt: Nós somos/0,1 ; Mayday!/2
+fa: ما{mā}/0 ; مِی‌دی{mey-dey}/2 ; هستیم!{hastim}/1
+fw: ما مِی‌دی هستیم! || mā mey-dey hastim!
+la: نحن{naḥnu}/0,1 ; مايداي!{māydāy}/2
+eg: إحنا مايداي! || iḥna mayday!
+ms: نحنا مايداي! || niḥna mayday!
+he: אנחנו{anakhnu}/0,1 ; מיידיי!{meidei}/2
+tr: Biz/0 ; Mayday'iz!/1,2
+= 2084 Eat a meal.
+pt: Fazer/0 ; uma refeição./1
+fa: غذا{ghazā}/1 ; خوردن.{khordan}/0
+fw: غذا خوردن. || ghazā khordan.
+la: تناول{tanāwul}/0 ; وجبة.{wajba}/1
+eg: ناكل أكل. || nākul akl.
+ms: ناكل أكلة. || nākol akle.
+he: לאכול{leʾekhol}/0 ; ארוחה.{arukha}/1
+tr: Yemek/1 ; yemek./0
+= 2085 Photogenic.
+pt: Fotogênico./0
+fa: خوش‌عکس.{khosh-aks}/0
+fw: خوش‌عکس. || khosh-aks.
+la: فوتوجينيك.{fūtūjīnīk}/0
+eg: بيطلع حلو في الصور. || biyiṭlaʿ ḥilw fi ṣ-ṣuwar.
+ms: بيطلع حلو بالصور. || byiṭlaʿ ḥilu biṣ-ṣuwar.
+he: פוטוגני.{fotogeni}/0
+tr: Fotojenik./0
+= 2086 Cheat.
+pt: Trapacear./0
+fa: تقلب کردن.{taqallob kardan}/0
+fw: تقلب کردن. || taqallob kardan.
+la: الغش.{al-ghashsh}/0
+eg: يغش. || yighish.
+ms: يغشّ. || yghishsh.
+he: לרמות.{leramot}/0
+tr: Hile yapmak./0
+= 2087 Be in sync.
+pt: Estar em sintonia./0
+fa: هم‌فکر بودن.{ham-fekr budan}/0
+fw: هم‌فکر بودن. || ham-fekr budan.
+la: التفاهم التام.{at-tafāhum at-tāmm}/0
+eg: متفاهمين على طول. || mitfahmīn ʿala ṭūl.
+ms: متفاهمين كتير. || mitfahmīn ktīr.
+he: להיות על אותו גל.{lihyot al oto gal}/0
+tr: Aynı frekansta olmak./0
+= 2088 How you dress.
+pt: Como você se veste./0
+fa: طرز لباس پوشیدنت.{tarz-e lebās pushidanet}/0
+fw: طرز لباس پوشیدنت. || tarz-e lebās pushidanet.
+la: طريقة لبسك.{ṭarīqat libsik}/0
+eg: طريقة لبسك. || ṭarīʾit libsak.
+ms: طريقة لبسك. || ṭarīʾit lebsak.
+he: איך שאתה מתלבש.{ekh she-ata mitlabesh}/0
+tr: Nasıl giyindiğin./0
+= 2089 Get lucky.
+pt: Ter sorte./0
+fa: شانس آوردن.{shāns āvordan}/0
+fw: شانس آوردن. || shāns āvordan.
+la: الحظ الجيد.{al-ḥaẓẓ al-jayyid}/0
+eg: يطلع محظوظ. || yiṭlaʿ maḥẓūẓ.
+ms: يكون محظوظ. || ykūn maḥẓūẓ.
+he: להיות בר מזל.{lihyot bar mazal}/0
+tr: Şans yaver gitmek./0
+= 2090 Outdo someone.
+pt: Superar alguém./0
+fa: از کسی جلو زدن.{az kasi jelo zadan}/0
+fw: از کسی جلو زدن. || az kasi jelo zadan.
+la: التفوق على أحد.{at-tafawwuq ʿalā aḥad}/0
+eg: يغلب حد بمراحل. || yighlib ḥadd bi-marāḥil.
+ms: يغلب حدا بكتير. || yighlob ḥada b-ktīr.
+he: לעקוף מישהו.{laʿakof mishehu}/0
+tr: Birini geride bırakmak./0
+= 2091 Pineapple.
+pt: Abacaxi./0
+fa: آناناس.{ānānās}/0
+fw: آناناس. || ānānās.
+la: أناناس.{anānās}/0
+eg: أناناس. || ananās.
+ms: أناناس. || ananās.
+he: אננס.{ananas}/0
+tr: Ananas./0
+= 2092 Melon.
+pt: Melão./0
+fa: خربزه.{kharboze}/0
+fw: خربزه. || kharboze.
+la: شمّام.{shammām}/0
+eg: كنتالوب. || kantalūb.
+ms: بطيخ أصفر. || baṭṭīkh aṣfar.
+he: מלון.{melon}/0
+tr: Kavun./0
+= 2093 Grape.
+pt: Uva./0
+fa: انگور.{angur}/0
+fw: انگور. || angur.
+la: عنب.{ʿinab}/0
+eg: عنب. || ʿinab.
+ms: عنب. || ʿenab.
+he: ענב.{enav}/0
+tr: Üzüm./0
+= 2094 Bye bye!
+pt: Tchau!/0
+fa: بای بای!{bāy bāy}/0
+fw: بای بای! || bāy bāy!
+la: إلى اللقاء!{ilā al-liqāʾ}/0
+eg: باي باي! || bāy bāy!
+ms: باي! || bāy!
+he: ביי ביי!{bai bai}/0
+tr: Bay bay!/0
+= 2095 Can you take any longer?
+pt: Dá pra/0 ; demorar mais?/1
+fa: می‌تونی{mituni}/0 ; یواش‌تر هم بکنی؟{yavāsh-tar ham bokoni}/1
+fw: می‌تونی یواش‌تر هم بکنی؟ || mituni yavāsh-tar ham bokoni?
+la: هل يمكنك{hal yumkinuka}/0 ; أن تتأخر أكثر؟{an tataʾakhkhar akthar}/1
+eg: ممكن تتأخر أكتر من كده؟ || mumkin titʾakhkhar aktar min kida?
+ms: فيك تتأخر أكتر؟ || fīk titʾakhkhar aktar?
+he: אתה יכול{ata yakhol}/0 ; להתעכב עוד יותר?{lehitʿakev od yoter}/1
+tr: Daha da/1 ; yavaş olabilir misin?/0,1
+= 2096 Come on!
+pt: Vamos!/0
+fa: زود باش!{zud bāsh}/0
+fw: زود باش! || zud bāsh!
+la: هيا!{hayyā}/0
+eg: يلا! || yalla!
+ms: يلا! || yalla!
+he: נו, יאללה!{nu, yalla}/0
+tr: Hadi!/0
+= 2097 I'm taking my time.
+pt: Estou/0 ; sem pressa./1
+fa: من{man}/0 ; عجله ندارم.{ajale nadāram}/1
+fw: من عجله ندارم. || man ajale nadāram.
+la: أنا{anā}/0 ; آخذ وقتي.{ākhudhu waqtī}/1
+eg: أنا واخد وقتي. || ana wākhid waʾti.
+ms: أنا آخد وقتي. || ana ākhed waʾti.
+he: אני{ani}/0 ; לא ממהר.{lo memaher}/1
+tr: Ben/0 ; acele etmiyorum./1
+= 2098 Thank you.
+pt: Obrigado./0
+fa: مرسی.{mersi}/0
+fw: مرسی. || mersi.
+la: شكراً.{shukran}/0
+eg: شكراً. || shukran.
+ms: شكراً. || shukran.
+he: תודה.{toda}/0
+tr: Teşekkürler./0
+= 2099 You're welcome.
+pt: De nada./0
+fa: خواهش می‌کنم.{khāhesh mikonam}/0
+fw: خواهش می‌کنم. || khāhesh mikonam.
+la: عفواً.{ʿafwan}/0
+eg: العفو. || il-ʿafw.
+ms: ولو. || walaw.
+he: בבקשה.{bevakasha}/0
+tr: Rica ederim./0
+= 2100 Do you know Pin Pon?
+pt: Você conhece/0 ; o Pin Pon?/1
+fa: پین‌پون رو{pin-pon ro}/1 ; می‌شناسی؟{mishnāsi}/0
+fw: پین‌پون رو می‌شناسی؟ || pin-pon ro mishnāsi?
+la: هل تعرف{hal taʿrif}/0 ; بين بون؟{pin pon}/1
+eg: إنت تعرف بين بون؟ || inta tiʿraf pin pon?
+ms: بتعرف بين بون؟ || btaʿref pin pon?
+he: אתה מכיר{ata makir}/0 ; את פין פון?{et pin pon}/1
+tr: Pin Pon'u/1 ; tanıyor musun?/0
+= 2101 He's a very handsome doll made of cardboard.
+pt: É/0 ; um boneco/1 ; muito bonito/2 ; e de papelão./3
+fa: یه عروسک{ye arusak}/1 ; خیلی خوشگل{kheyli khoshgel}/2 ; و مقوایی{va moqavvāyi}/3 ; ـه.{-e}/0
+fw: یه عروسک خیلی خوشگل و مقواییه. || ye arusak-e kheyli khoshgel va moqavvāyi-e.
+la: هو{huwa}/0 ; دمية{dumya}/1 ; جميلة جداً{jamīla jiddan}/2 ; ومن الكرتون.{wa min al-kartūn}/3
+eg: ده عروسة حلوة قوي ومعمولة من الكرتون. || da ʿarūsa ḥilwa ʾawi wi maʿmūla min il-kartōn.
+ms: هو لعبة كتير حلوة ومن الكرتون. || huwwe leʿbe ktīr ḥilwe w min il-kartōn.
+he: הוא{hu}/0 ; בובה{buba}/1 ; יפה מאוד{yafa meod}/2 ; ועשויה מקרטון.{ve-asuya mi-karton}/3
+tr: O/0 ; çok yakışıklı/2 ; kartondan/3 ; bir bebek./1
+= 2102 He washes his face with soap and water.
+pt: Ele lava/0 ; o rostinho/1 ; com água/2 ; e sabão./3
+fa: صورتش رو{surat-esh ro}/1 ; با آب{bā āb}/2 ; و صابون{va sābun}/3 ; می‌شوره.{mishure}/0
+fw: صورتش رو با آب و صابون می‌شوره. || surat-esh ro bā āb va sābun mishure.
+la: يغسل{yaghsil}/0 ; وجهه{wajhahu}/1 ; بالماء{bil-māʾ}/2 ; والصابون.{waṣ-ṣābūn}/3
+eg: بيغسل وشه بالمية والصابون. || biyighsil wiššu bil-mayya wiṣ-ṣabūn.
+ms: بيغسل وجّه بالمي والصابون. || byighsel wejjo bil-mayy wiṣ-ṣābūn.
+he: הוא שוטף{hu shotef}/0 ; את הפנים{et ha-panim}/1 ; במים{be-mayim}/2 ; ובסבון.{u-ve-sabon}/3
+tr: Yüzünü/1 ; su/2 ; ve sabunla/3 ; yıkar./0
+= 2103 Where is my friend?
+pt: Onde/2 ; está/1 ; meu amigo?/0
+fa: دوستم{dust-am}/0 ; کجا{kojā}/2 ; ست؟{-st}/1
+fw: دوستم کجاست؟ || dust-am kojā-st?
+la: أين{ayna}/1,2 ; صديقي؟{ṣadīqī}/0
+eg: صاحبي فين؟ || ṣāḥbi fēn?
+ms: وين رفيقي؟ || wēn rfīʾi?
+he: איפה{eifo}/1,2 ; החבר שלי?{ha-khaver sheli}/0
+tr: Arkadaşım/0 ; nerede?/1,2
+= 2104 Winter melon, watermelon, Hami melon.
+pt: Abóbora-branca,/0 ; melancia,/1 ; melão Hami./2
+fa: کدوی زمستانی،{kadu-ye zemestāni}/0 ; هندوانه،{hendevāne}/1 ; خربزه‌ی هامی.{kharboze-ye hāmi}/2
+fw: کدوی زمستانی، هندوانه، خربزه‌ی هامی. || kadu-ye zemestāni, hendevāne, kharboze-ye hāmi.
+la: القرع الشتوي،{al-qarʿ ash-shitwī}/0 ; البطيخ،{al-biṭṭīkh}/1 ; شمام هامي.{shammām hāmī}/2
+eg: قرع شتوي، بطيخ، كنتالوب هامي. || ʾarʿ shatawi, baṭṭīkh, kantalūb hāmi.
+ms: قرع شتوي، بطيخ، شمّام هامي. || ʾaraʿ shitwi, baṭṭīkh, shammām hāmi.
+he: דלעת חורף,{dlaʿat khoref}/0 ; אבטיח,{avatiakh}/1 ; מלון חאמי.{melon khami}/2
+tr: Kış kabağı,/0 ; karpuz,/1 ; Hami kavunu./2
+= 2105 You're my silly goose.
+pt: Você é/0 ; o meu/1 ; bobinho./2
+fa: تو{to}/0 ; خُلِ{khol-e}/2 ; منی.{man-i}/1
+fw: تو خُلِ منی. || to khol-e man-i.
+la: أنت{anti}/0 ; سخيفتي{sakhīfatī}/1,2 ; الصغيرة.{aṣ-ṣaghīra}/2
+eg: إنتي العبيطة بتاعتي. || inti il-ʿabīṭa bitāʿti.
+ms: إنتي الهبلة تبعي. || inti il-hable tabaʿi.
+he: את{at}/0 ; הטיפשונת{ha-tipshonet}/2 ; שלי.{sheli}/1
+tr: Sen/0 ; benim/1 ; tatlı salağımsın./2
+= 2106 I'm a guy, you're a girl.
+pt: Eu sou/0 ; menino,/1 ; você é/2 ; menina./3
+fa: من{man}/0 ; پسرم،{pesar-am}/1 ; تو{to}/2 ; دختری.{dokhtar-i}/3
+fw: من پسرم، تو دختری. || man pesar-am, to dokhtar-i.
+la: أنا{anā}/0 ; ولد،{walad}/1 ; وأنتِ{wa anti}/2 ; بنت.{bint}/3
+eg: أنا ولد، وإنتي بنت. || ana walad, w inti bint.
+ms: أنا شب، وإنتي بنت. || ana shabb, w inti bint.
+he: אני{ani}/0 ; בן,{ben}/1 ; את{at}/2 ; בת.{bat}/3
+tr: Ben/0 ; erkeğim,/1 ; sen/2 ; kızsın./3
+= 2107 We're all friends.
+pt: Somos/1 ; todos/0 ; amigos./2
+fa: همه‌مون{hame-mun}/0 ; دوستیم.{dust-im}/1,2
+fw: همه‌مون دوستیم. || hame-mun dust-im.
+la: كلنا{kullunā}/0,1 ; أصدقاء.{aṣdiqāʾ}/2
+eg: إحنا كلنا صحاب. || iḥna kullina ṣḥāb.
+ms: كلنا رفقات. || kellna rfʾāt.
+he: כולנו{kulanu}/0,1 ; חברים.{khaverim}/2
+tr: Hepimiz/0 ; arkadaşız./1,2
+= 2108 So can I say you're my girlfriend?
+pt: Então,/0 ; posso/1 ; dizer/2 ; que você é minha namorada?/3
+fa: پس{pas}/0 ; می‌تونم{mitunam}/1 ; بگم{begam}/2 ; تو دوست‌دختر منی؟{to dust-dokhtar-e man-i}/3
+fw: پس می‌تونم بگم تو دوست‌دختر منی؟ || pas mitunam begam to dust-dokhtar-e man-i?
+la: إذن{idhan}/0 ; هل يمكنني{hal yumkinunī}/1 ; أن أقول{an aqūl}/2 ; إنك حبيبتي؟{innaki ḥabībatī}/3
+eg: يبقى ينفع أقول إنك حبيبتي؟ || yibʾa yinfaʿ aʾūl innik ḥabibti?
+ms: يعني فيني قول إنك حبيبتي؟ || yaʿni fiyyi ʾūl innik ḥabībti?
+he: אז{az}/0 ; אפשר{efshar}/1 ; להגיד{lehagid}/2 ; שאת החברה שלי?{she-at ha-khavera sheli}/3
+tr: O zaman/0 ; sana/3 ; sevgilim/3 ; diyebilir miyim?/1,2
+= 2109 Would you mind helping me with a calculation?
+pt: Você se importaria/0 ; de me ajudar/1 ; com uma conta?/2
+fa: اشکال نداره{eshkāl nadāre}/0 ; تو یه حساب{tu ye hesāb}/2 ; کمکم کنی؟{komakam koni}/1
+fw: اشکال نداره تو یه حساب کمکم کنی؟ || eshkāl nadāre tu ye hesāb komakam koni?
+la: هل تمانع{hal tumāniʿ}/0 ; أن تساعدني{an tusāʿidanī}/1 ; في عملية حسابية؟{fī ʿamaliyya ḥisābiyya}/2
+eg: ممكن تساعدني في حسبة؟ || mumkin tisāʿidni fi ḥisba?
+ms: بتمانع تساعدني بحسبة؟ || btmāneʿ tsāʿidni b-ḥisbe?
+he: אכפת לך{ikhpat lekha}/0 ; לעזור לי{laʿazor li}/1 ; עם חישוב?{im khishuv}/2
+tr: Bir hesapta/2 ; bana yardım etmenin/1 ; sakıncası var mı?/0
+= 2110 I don't know how to do it.
+pt: Eu/0 ; não sei/1 ; fazer./2
+fa: من{man}/0 ; بلد نیستم{balad nistam}/1 ; انجامش بدم.{anjām-esh bedam}/2
+fw: من بلد نیستم انجامش بدم. || man balad nistam anjām-esh bedam.
+la: أنا{anā}/0 ; لا أعرف{lā aʿrif}/1 ; كيف أفعلها.{kayfa afʿaluhā}/2
+eg: أنا مش عارف أعملها. || ana mish ʿārif aʿmilha.
+ms: أنا ما بعرف اعملها. || ana mā baʿref iʿmela.
+he: אני{ani}/0 ; לא יודע{lo yodeʿa}/1 ; איך לעשות את זה.{ekh laʿasot et ze}/2
+tr: Ben/0 ; nasıl yapılacağını/2 ; bilmiyorum./1
+= 2111 I'll tell you what to type.
+pt: Eu/0 ; te digo/1 ; o que digitar./2
+fa: من{man}/0 ; بهت می‌گم{behet migam}/1 ; چی بزنی.{chi bezani}/2
+fw: من بهت می‌گم چی بزنی. || man behet migam chi bezani.
+la: أنا{anā}/0 ; سأقول لك{saʾaqūlu laka}/1 ; ماذا تكتب.{mādhā taktub}/2
+eg: أنا هقولك تكتب إيه. || ana haʾullak tiktib ēh.
+ms: أنا بقلك شو تكتب. || ana baʾellak shu tiktob.
+he: אני{ani}/0 ; אגיד לך{agid lekha}/1 ; מה להקליד.{ma lehaklid}/2
+tr: Ben/0 ; sana/1 ; ne yazacağını/2 ; söyleyeyim./1
+= 2112 Multiplied by two.
+pt: Multiplicado por/0 ; dois./1
+fa: ضرب در{zarb dar}/0 ; دو.{do}/1
+fw: ضرب در دو. || zarb dar do.
+la: مضروباً في{maḍrūban fī}/0 ; اثنين.{ithnayn}/1
+eg: مضروب في اتنين. || maḍrūb fi itnēn.
+ms: ضرب تنين. || ḍarb tnēn.
+he: כפול{kaful}/0 ; שתיים.{shtayim}/1
+tr: İki/1 ; ile çarpı./0
+= 2113 The result is my phone number.
+pt: O resultado/0 ; é/1 ; meu número de telefone./2
+fa: جوابش{javāb-esh}/0 ; شماره‌ی تلفن منه.{shomāre-ye telefon-e man-e}/1,2
+fw: جوابش شماره‌ی تلفن منه. || javāb-esh shomāre-ye telefon-e man-e.
+la: النتيجة{an-natīja}/0,1 ; رقم هاتفي.{raqm hātifī}/2
+eg: النتيجة هي رقم تليفوني. || in-natīga hiyya raʾam tilifōni.
+ms: النتيجة هي رقم تلفوني. || in-natīje hiyye raʾm telefōni.
+he: התוצאה{ha-totsaa}/0 ; היא{hi}/1 ; מספר הטלפון שלי.{mispar ha-telefon sheli}/2
+tr: Sonuç/0 ; benim telefon numaram./1,2
+= 2114 You plus me equals forever.
+pt: Você mais eu/0 ; é igual a/1 ; para sempre./2
+fa: تو به‌علاوه‌ی من{to be-alāve-ye man}/0 ; مساویه با{mosāvi-ye bā}/1 ; همیشه.{hamishe}/2
+fw: تو به‌علاوه‌ی من مساویه با همیشه. || to be-alāve-ye man mosāvi-ye bā hamishe.
+la: أنت زائد أنا{anta zāʾid anā}/0 ; يساوي{yusāwī}/1 ; إلى الأبد.{ilā al-abad}/2
+eg: إنتي زائد أنا يساوي للأبد. || inti zāʾid ana yisāwi lil-abad.
+ms: إنتي زائد أنا بيساوي للأبد. || inti zāʾid ana bisāwi lal-abad.
+he: את ועוד אני{at ve-od ani}/0 ; שווה{shave}/1 ; לנצח.{la-netsakh}/2
+tr: Sen artı ben/0 ; eşittir/1 ; sonsuza dek./2
+= 2115 Can I change your life in two minutes?
+pt: Posso/0 ; mudar sua vida/1 ; em dois minutos?/2
+fa: می‌تونم{mitunam}/0 ; تو دو دقیقه{tu do daqiqe}/2 ; زندگیت رو عوض کنم؟{zendegit ro avaz konam}/1
+fw: می‌تونم تو دو دقیقه زندگیت رو عوض کنم؟ || mitunam tu do daqiqe zendegit ro avaz konam?
+la: هل يمكنني{hal yumkinunī}/0 ; أن أغير حياتك{an ughayyira ḥayātak}/1 ; في دقيقتين؟{fī daqīqatayn}/2
+eg: ممكن أغيّر حياتك في دقيقتين؟ || mumkin aghayyar ḥayātak fi diʾiʾtēn?
+ms: فيني غيّر حياتك بدقيقتين؟ || fiyyi ghayyer ḥayātak b-daʾīʾtēn?
+he: אפשר{efshar}/0 ; לשנות לך את החיים{leshanot lekha et ha-khayim}/1 ; בשתי דקות?{bi-shtei dakot}/2
+tr: İki dakikada/2 ; hayatını/1 ; değiştirebilir miyim?/0,1
+= 2116 Can you speak Spanish?
+pt: Você sabe/0 ; falar/1 ; espanhol?/2
+fa: می‌تونی{mituni}/0 ; اسپانیایی{espāniyāyi}/2 ; حرف بزنی؟{harf bezani}/1
+fw: می‌تونی اسپانیایی حرف بزنی؟ || mituni espāniyāyi harf bezani?
+la: هل يمكنك{hal yumkinuka}/0 ; التحدث{at-taḥadduth}/1 ; بالإسبانية؟{bil-isbāniyya}/2
+eg: بتعرف تتكلم إسباني؟ || btiʿraf titkallim isbāni?
+ms: بتعرف تحكي إسباني؟ || btaʿref tiḥki isbāni?
+he: אתה יכול{ata yakhol}/0 ; לדבר{ledaber}/1 ; ספרדית?{sfaradit}/2
+tr: İspanyolca/2 ; konuşabilir misin?/0,1
+= 2117 Afterwards, you tell me if it was worth it.
+pt: Depois,/0 ; você me diz/1 ; se valeu a pena./2
+fa: بعدش{baʿd-esh}/0 ; بهم بگو{behem begu}/1 ; ارزشش رو داشت یا نه.{arzesh-esh ro dāsht yā na}/2
+fw: بعدش بهم بگو ارزشش رو داشت یا نه. || baʿd-esh behem begu arzesh-esh ro dāsht yā na.
+la: بعد ذلك{baʿda dhālik}/0 ; تخبرني{tukhbirunī}/1 ; إن كان يستحق.{in kāna yastaḥiqq}/2
+eg: بعدين تقولي كان يستاهل ولا لأ. || baʿdēn tiʾulli kān yistāhil walla laʾ.
+ms: بعدين بتقلي إذا كان بيستاهل. || baʿdēn bitʾilli iza kān byistāhel.
+he: אחר כך{akhar kakh}/0 ; תגיד לי{tagid li}/1 ; אם זה היה שווה.{im ze haya shave}/2
+tr: Sonra/0 ; buna değip değmediğini/2 ; bana söylersin./1
+= 2118 Welcome to the museum.
+pt: Bem-vindo/0 ; ao museu./1
+fa: به موزه{be muze}/1 ; خوش اومدی.{khosh umadi}/0
+fw: به موزه خوش اومدی. || be muze khosh umadi.
+la: أهلاً بك{ahlan bik}/0 ; في المتحف.{fil-matḥaf}/1
+eg: أهلاً بيك في المتحف. || ahlan bīk fil-matḥaf.
+ms: أهلا فيك بالمتحف. || ahla fīk bil-matḥaf.
+he: ברוך הבא{barukh ha-ba}/0 ; למוזיאון.{la-muzeʾon}/1
+tr: Müzeye/1 ; hoş geldin./0
+= 2119 Here is where I learned to surf.
+pt: Foi aqui que/0 ; eu/1 ; aprendi a surfar./2
+fa: اینجا{injā}/0 ; من{man}/1 ; موج‌سواری یاد گرفتم.{moj-savāri yād gereftam}/2
+fw: اینجا من موج‌سواری یاد گرفتم. || injā man moj-savāri yād gereftam.
+la: هنا{hunā}/0 ; تعلمتُ{taʿallamtu}/1,2 ; ركوب الأمواج.{rukūb al-amwāj}/2
+eg: هنا أنا اتعلمت السيرف. || hina ana itʿallimt is-sirf.
+ms: هون أنا تعلمت السيرف. || hōn ana tʿallamt is-serf.
+he: כאן{kan}/0 ; למדתי{lamadeti}/1,2 ; לגלוש.{liglosh}/2
+tr: Burada/0 ; sörf yapmayı/2 ; öğrendim./1,2
+= 2120 Now you have a second chance.
+pt: Agora/0 ; você tem/1 ; uma segunda chance./2
+fa: حالا{hālā}/0 ; یه فرصت دوباره{ye forsat-e dobāre}/2 ; داری.{dāri}/1
+fw: حالا یه فرصت دوباره داری. || hālā ye forsat-e dobāre dāri.
+la: الآن{al-ān}/0 ; لديك{ladayka}/1 ; فرصة ثانية.{furṣa thāniya}/2
+eg: دلوقتي عندك فرصة تانية. || dilwaʾti ʿandak furṣa tanya.
+ms: هلّق عندك فرصة تانية. || halla ʿandak furṣa tānye.
+he: עכשיו{akhshav}/0 ; יש לך{yesh lekha}/1 ; הזדמנות שנייה.{hizdamnut shniya}/2
+tr: Şimdi/0 ; ikinci bir şansın/2 ; var./1
+= 2121 What's missing in your museum?
+pt: O que/2 ; está faltando/1 ; no seu museu?/0
+fa: توی موزه‌ت{tu-ye muze-at}/0 ; چی{chi}/2 ; کمه؟{kam-e}/1
+fw: توی موزه‌ت چی کمه؟ || tu-ye muze-at chi kam-e?
+la: ماذا{mādhā}/2 ; ينقص{yanquṣ}/1 ; متحفك؟{matḥafak}/0
+eg: إيه اللي ناقص في متحفك؟ || ēh illi nāʾiṣ fi matḥafak?
+ms: شو ناقص بمتحفك؟ || shu nāʾeṣ b-matḥafak?
+he: מה{ma}/2 ; חסר{khaser}/1 ; במוזיאון שלך?{ba-muzeʾon shelkha}/0
+tr: Müzende/0 ; ne/2 ; eksik?/1
+= 2122 Was it worth it?
+pt: Valeu a pena?/0
+fa: ارزشش رو داشت؟{arzesh-esh ro dāsht}/0
+fw: ارزشش رو داشت؟ || arzesh-esh ro dāsht?
+la: هل كان يستحق؟{hal kāna yastaḥiqq}/0
+eg: كان يستاهل؟ || kān yistāhil?
+ms: كان بيستاهل؟ || kān byistāhel?
+he: זה היה שווה?{ze haya shave}/0
+tr: Değdi mi?/0
+= 2123 Do you remember?
+pt: Você lembra?/0
+fa: یادته؟{yādete}/0
+fw: یادته؟ || yādete?
+la: هل تتذكر؟{hal tatadhakkar}/0
+eg: فاكر؟ || fākir?
+ms: متذكّر؟ || mitzakker?
+he: אתה זוכר?{ata zokher}/0
+tr: Hatırlıyor musun?/0
+= 2124 Ten, twenty, thirty, forty.
+pt: Dez,/0 ; vinte,/1 ; trinta,/2 ; quarenta./3
+fa: ده،{dah}/0 ; بیست،{bist}/1 ; سی،{si}/2 ; چهل.{chehel}/3
+fw: ده، بیست، سی، چهل. || dah, bist, si, chehel.
+la: عشرة،{ʿashara}/0 ; عشرون،{ʿishrūn}/1 ; ثلاثون،{thalāthūn}/2 ; أربعون.{arbaʿūn}/3
+eg: عشرة، عشرين، تلاتين، أربعين. || ʿashara, ʿishrīn, talatīn, arbiʿīn.
+ms: عشرة، عشرين، تلاتين، أربعين. || ʿashra, ʿishrīn, tlētīn, arbʿīn.
+he: עשר,{eser}/0 ; עשרים,{esrim}/1 ; שלושים,{shloshim}/2 ; ארבעים.{arbaʿim}/3
+tr: On,/0 ; yirmi,/1 ; otuz,/2 ; kırk./3
+= 2125 Head, shoulders, bottom!
+pt: Cabeça,/0 ; ombros,/1 ; bumbum!/2
+fa: سر،{sar}/0 ; شونه،{shune}/1 ; باسن!{bāsan}/2
+fw: سر، شونه، باسن! || sar, shune, bāsan!
+la: رأس،{raʾs}/0 ; أكتاف،{aktāf}/1 ; مؤخرة!{muʾakhkhira}/2
+eg: راس، كتاف، مؤخرة! || rās, ktāf, muʾakhkhara!
+ms: راس، كتاف، قفا! || rās, ktēf, ʾafa!
+he: ראש,{rosh}/0 ; כתפיים,{ktefayim}/1 ; טוסיק!{tusik}/2
+tr: Baş,/0 ; omuzlar,/1 ; popo!/2
+= 2126 Three times.
+pt: Três vezes./0
+fa: سه بار.{se bār}/0
+fw: سه بار. || se bār.
+la: ثلاث مرات.{thalāth marrāt}/0
+eg: تلات مرات. || talat marrāt.
+ms: تلات مرات. || tlēt marrāt.
+he: שלוש פעמים.{shalosh peʿamim}/0
+tr: Üç kere./0
+= 2127 Hey, what are you up to?
+pt: Oi,/0 ; o que você está fazendo?/1
+fa: الو،{alo}/0 ; چیکار می‌کنی؟{chikār mikoni}/1
+fw: الو، چیکار می‌کنی؟ || alo, chikār mikoni?
+la: مرحباً،{marḥaban}/0 ; ماذا تفعل؟{mādhā tafʿal}/1
+eg: ألو، بتعمل إيه؟ || alō, btiʿmil ēh?
+ms: ألو، شو عم تعمل؟ || alo, shu ʿam taʿmel?
+he: הלו,{halo}/0 ; מה אתה עושה?{ma ata ose}/1
+tr: Alo,/0 ; ne yapıyorsun?/1
+= 2128 Not much. What's up?
+pt: Nada demais,/0 ; o que foi?/1
+fa: هیچی،{hichi}/0 ; چی شده؟{chi shode}/1
+fw: هیچی، چی شده؟ || hichi, chi shode?
+la: لا شيء،{lā shayʾ}/0 ; ماذا هناك؟{mādhā hunāk}/1
+eg: ولا حاجة، في إيه؟ || wala ḥāga, fī ēh?
+ms: ولا شي، شو في؟ || wala shi, shu fī?
+he: כלום,{klum}/0 ; מה קרה?{ma kara}/1
+tr: Hiç,/0 ; ne oldu?/1
+= 2129 Parents.
+pt: Pais./0
+fa: پدر و مادر.{pedar o mādar}/0
+fw: پدر و مادر. || pedar o mādar.
+la: الوالدان.{al-wālidān}/0
+eg: الأهل. || il-ahl.
+ms: الأهل. || il-ahl.
+he: הורים.{horim}/0
+tr: Anne baba./0
+= 2130 Siblings.
+pt: Irmãos./0
+fa: خواهر و برادر.{khāhar o barādar}/0
+fw: خواهر و برادر. || khāhar o barādar.
+la: الإخوة.{al-ikhwa}/0
+eg: إخوات. || ikhwāt.
+ms: إخوة. || ikhwe.
+he: אחים.{akhim}/0
+tr: Kardeşler./0
+= 2131 Children.
+pt: Filhos./0
+fa: بچه‌ها.{bachche-hā}/0
+fw: بچه‌ها. || bachche-hā.
+la: الأولاد.{al-awlād}/0
+eg: العيال. || il-ʿiyāl.
+ms: الولاد. || il-wlēd.
+he: ילדים.{yeladim}/0
+tr: Çocuklar./0
+= 2132 We chat every day.
+pt: A gente conversa/0,2 ; todo dia./1
+fa: ما{mā}/0 ; هر روز{har ruz}/1 ; حرف می‌زنیم.{harf mizanim}/2
+fw: ما هر روز حرف می‌زنیم. || mā har ruz harf mizanim.
+la: نحن{naḥnu}/0 ; نتحدث{nataḥaddath}/2 ; كل يوم.{kull yawm}/1
+eg: إحنا بنتكلم كل يوم. || iḥna binitkallim kull yōm.
+ms: نحنا منحكي كل يوم. || niḥna mniḥki kell yōm.
+he: אנחנו{anakhnu}/0 ; מדברים{medabrim}/2 ; כל יום.{kol yom}/1
+tr: Her gün/1 ; konuşuyoruz./0,2
+= 2133 We say goodnight every night.
+pt: Toda noite/0 ; a gente se dá/1 ; boa noite./2
+fa: هر شب{har shab}/0 ; به هم{be ham}/1 ; شب‌بخیر می‌گیم.{shab-bekheyr migim}/2,1
+fw: هر شب به هم شب‌بخیر می‌گیم. || har shab be ham shab-bekheyr migim.
+la: كل ليلة{kull layla}/0 ; نقول{naqūl}/1 ; تصبح على خير.{tuṣbiḥ ʿalā khayr}/2
+eg: كل ليلة بنقول تصبح على خير. || kull lēla binʾūl tiṣbaḥ ʿala khēr.
+ms: كل ليلة منقول تصبح على خير. || kell lēle mnʾūl tiṣbaḥ ʿala khēr.
+he: כל ערב{kol erev}/0 ; אנחנו אומרים{anakhnu omrim}/1 ; לילה טוב.{layla tov}/2
+tr: Her gece/0 ; iyi geceler/2 ; diyoruz./1
+= 2134 What do you think we are?
+pt: O que/2 ; você acha/0 ; que a gente é?/1
+fa: به نظرت{be nazar-et}/0 ; ما{mā}/1 ; چی هستیم؟{chi hastim}/2,1
+fw: به نظرت ما چی هستیم؟ || be nazar-et mā chi hastim?
+la: برأيك{bi-raʾyik}/0 ; ما{mā}/2 ; علاقتنا؟{ʿalāqatunā}/1,2
+eg: إنت شايف إحنا إيه لبعض؟ || inta shāyif iḥna ēh li-baʿḍ?
+ms: شو بتفكر نحنا لبعض؟ || shu btfakker niḥna la-baʿḍ?
+he: מה{ma}/2 ; אתה חושב{ata khoshev}/0 ; שאנחנו?{she-anakhnu}/1
+tr: Sence/0 ; biz/1 ; neyiz?/2
+= 2135 Uh... best friends?
+pt: É…/0 ; melhores amigos?/1
+fa: اِم…{em}/0 ; بهترین دوست؟{behtarin dust}/1
+fw: اِم… بهترین دوست؟ || em… behtarin dust?
+la: أمم…{umm}/0 ; أعز الأصدقاء؟{aʿazz al-aṣdiqāʾ}/1
+eg: إمم… أعز صحاب؟ || imm… aʿazz ṣḥāb?
+ms: إمم… أعز رفقات؟ || imm… aʿazz rfʾāt?
+he: אממ…{emm}/0 ; חברים הכי טובים?{khaverim hakhi tovim}/1
+tr: Şey…/0 ; en iyi arkadaş?/1
+= 2136 I thought we were a couple.
+pt: Eu achava/0 ; que a gente era/1 ; um casal./2
+fa: فکر می‌کردم{fekr mikardam}/0 ; ما{mā}/1 ; با همیم.{bā ham-im}/2,1
+fw: فکر می‌کردم ما با همیم. || fekr mikardam mā bā ham-im.
+la: ظننتُ{ẓanantu}/0 ; أننا{annanā}/1 ; حبيبان.{ḥabībān}/2
+eg: أنا كنت فاكرة إننا مرتبطين. || ana kunt fakra innina mirtabṭīn.
+ms: أنا كنت مفكّرة إنّا مع بعض. || ana kint mfakkra inna maʿ baʿḍ.
+he: חשבתי{khashavti}/0 ; שאנחנו{she-anakhnu}/1 ; זוג.{zug}/2
+tr: Biz/1 ; sevgili/2 ; sanıyordum./0,1
+= 2137 Jerk!
+pt: Babaca!/0
+fa: نامرد!{nāmard}/0
+fw: نامرد! || nāmard!
+la: يا لئيم!{yā laʾīm}/0
+eg: يا ندل! || ya nadl!
+ms: يا نذل! || ya nazl!
+he: אידיוט!{idiyot}/0
+tr: Pislik!/0

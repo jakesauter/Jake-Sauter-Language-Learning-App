@@ -1,0 +1,42 @@
+@ Fruit in Vietnam | Pineapple.
+g: pineapple
+y: 菠蘿。/bo1 lo4/0
+m: 菠萝。/bōluó/0
+t: 菠萝。/bɔ33 lɔ225/0
+s: Piña./0
+f: Ananas./0
+d: Ananas./0
+n: From a reel of a little girl at fruit stalls in Vietnam. Southern Vietnamese says thơm "fragrant" for pineapple; the north says dứa.
+nt: 菠萝 bɔ33 lɔ225 is in Stephen Li's dictionary.
+
+@ Fruit in Vietnam | Melon.
+g: melon
+y: 蜜瓜。/mat6 gwaa1/0
+m: 甜瓜。/tiánguā/0
+t: 瓜。/ga335/0
+s: Melón./0
+f: Melon./0
+d: Melone./0
+n: Vietnamese dưa covers the melon family (dưa hấu watermelon), like Chinese 瓜.
+nt: 瓜 ga335 is in Stephen Li's dictionary.
+
+@ Fruit in Vietnam | Grape.
+g: grape
+y: 提子。/tai4 zi2/0
+m: 葡萄。/pútao/0
+t: 提子。/hai22 dzi55/0?
+s: Uva./0
+f: Raisin./0
+d: Traube./0
+n: Vietnamese nho. Cantonese calls table grapes 提子 tai4 zi2 and keeps 葡萄 for words like 葡萄酒 "wine". French raisin is a grape; a dried one is raisin sec.
+
+@ Fruit in Vietnam | Bye bye!
+g: bye bye
+y: 拜拜！/baai1 baai3/0
+m: 拜拜！/báibái/0
+t: 拜拜！/bai55 bai33/0
+s: ¡Chao!/0
+f: Salut !/0
+d: Tschüss!/0
+n: Borrowed from English in Cantonese, Mandarin and Vietnamese (bai bai).
+nt: 拜拜 bai55 bai33 is in Stephen Li's dictionary.

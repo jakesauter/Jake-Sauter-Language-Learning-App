@@ -1,0 +1,108 @@
+@ The Red Flag Phone Call | Hey, what are you up to?
+g: hey / what are you up to
+y: 喂，/wai2/0 ; 做緊咩呀？/zou6 gan2 me1 aa3/1
+m: 喂，/wéi/0 ; 在干嘛？/zài gànmá/1
+t: 喂，/vai55/0? ; 做紧乜嘢啊？/du33 gin55 mɔt55 yia33 a33/1
+s: Oye,/0 ; ¿qué haces?/1
+f: Allô,/0 ; tu fais quoi ?/1
+d: Hey,/0 ; was machst du?/1
+n: From a Mandarin reel of a phone call that turns into a quiz on family and relationship words. 喂 wéi (Cantonese wai2) is how you answer the phone.
+nt: 做紧 du33 gin55 "doing right now" follows earlier cards.
+
+@ The Red Flag Phone Call | Not much. What's up?
+g: not much / what's up
+y: 冇做咩，/mou5 zou6 me1/0 ; 乜事呀？/mat1 si6 aa3/1
+m: 没干嘛，/méi gànmá/0 ; 怎么了？/zěnme le/1
+t: 冇做乜，/mɔu33 du33 mɔt55/0 ; 乜事啊？/mɔt55 si32 a33/1?
+s: Nada,/0 ; ¿qué pasa?/1
+f: Pas grand-chose,/0 ; qu'est-ce qu'il y a ?/1
+d: Nichts Besonderes,/0 ; was ist los?/1
+
+@ The Red Flag Phone Call | Parents.
+g: parents
+y: 父母。/fu6 mou5/0
+m: 父母。/fùmǔ/0
+t: 父母。/fu32 mɔu55/0?
+s: Padres./0
+f: Parents./0
+d: Eltern./0
+n: She asks what Dad and Mom (爸爸 bàba, 妈妈 māma) are called together: 父母, "father mother". Chinese builds group words by pairing.
+
+@ The Red Flag Phone Call | Siblings.
+g: siblings
+y: 兄弟姊妹。/hing1 dai6 zi2 mui6/0
+m: 兄弟姐妹。/xiōngdì jiěmèi/0
+t: 兄弟姊妹。/hein33 ai32 dzi55 mui32/0?
+s: Hermanos./0
+f: Frères et sœurs./0
+d: Geschwister./0
+n: Older and younger brothers and sisters are four different words (哥哥 gēge, 弟弟 dìdi, 姐姐 jiějie, 妹妹 mèimei); together they are 兄弟姐妹.
+
+@ The Red Flag Phone Call | Children.
+g: children
+y: 子女。/zi2 neoi5/0
+m: 子女。/zǐnǚ/0
+t: 子女。/dzi55 nui55/0?
+s: Hijos./0
+f: Enfants./0
+d: Kinder./0
+n: Son 儿子 érzi plus daughter 女儿 nǚ'ér gives 子女 "sons and daughters".
+
+@ The Red Flag Phone Call | We chat every day.
+g: we / every day / chat
+y: 我哋/ngo5 dei6/0 ; 日日/jat6 jat6/1 ; 傾偈。/king1 gai2/2
+m: 我们/wǒmen/0 ; 每天/měitiān/1 ; 聊天。/liáotiān/2
+t: 我地/ŋɔi33 ei32/0 ; 日日/ŋit33 ŋit21/1 ; 倾偈。/keŋ33 gai55/2?
+s: Hablamos/0,2 ; todos los días./1
+f: On discute/0,2 ; tous les jours./1
+d: Wir quatschen/0,2 ; jeden Tag./1
+n: Cantonese 傾偈 king1 gai2 is "have a chat"; Mandarin 聊天 "chat the sky".
+
+@ The Red Flag Phone Call | We say goodnight every night.
+g: every night / say / goodnight
+y: 每晚/mui5 maan5/0 ; 講/gong2/1 ; 早唞。/zou2 tau2/2
+m: 每天晚上/měitiān wǎnshang/0 ; 说/shuō/1 ; 晚安。/wǎn'ān/2
+t: 每晚/mui55 man55/0? ; 讲/gɔŋ55/1 ; 早唞。/dɔu55 həu55/2?
+s: Cada noche/0 ; nos damos/1 ; las buenas noches./2
+f: Chaque soir,/0 ; on se dit/1 ; bonne nuit./2
+d: Jeden Abend/0 ; sagen wir/1 ; gute Nacht./2
+n: Cantonese goodnight is 早唞 zou2 tau2 "rest early"; 晚安 maan5 on1 is the written form.
+
+@ The Red Flag Phone Call | What do you think we are?
+g: you think / we are / what relationship
+y: 你覺得/nei5 gok3 dak1/0 ; 我哋係/ngo5 dei6 hai6/1 ; 咩關係？/me1 gwaan1 hai6/2
+m: 你觉得/nǐ juéde/0 ; 我们是/wǒmen shì/1 ; 什么关系？/shénme guānxi/2
+t: 你觉得/ni33 gɔk33 ak55/0 ; 我地系/ŋɔi33 ei32 hai32/1 ; 乜嘢关系？/mɔt55 yia33 gan33 hai32/2?
+s: ¿Qué/2 ; crees/0 ; que somos?/1
+f: À ton avis,/0 ; on est/1 ; quoi ?/2
+d: Was/2 ; glaubst du,/0 ; sind wir?/1
+n: 关系 guānxi "relation" is the word for what two people are to each other.
+
+@ The Red Flag Phone Call | Uh... best friends?
+g: uh / best friends
+y: 呃……/e6/0 ; 最好嘅朋友？/zeoi3 hou2 ge3 pang4 jau5/1
+m: 呃……/è/0 ; 最好的朋友？/zuì hǎo de péngyou/1
+t: 呃……/ɛ32/0? ; 最好嘅朋友？/dui33 hɔu55 kɛ33 paŋ22 yiu21/1?
+s: Eh...,/0 ; ¿mejores amigos?/1
+f: Euh…/0 ; meilleurs amis ?/1
+d: Äh …/0 ; beste Freunde?/1
+
+@ The Red Flag Phone Call | I thought we were a couple.
+g: I thought / we were / a couple
+y: 我以為/ngo5 ji5 wai4/0 ; 我哋係/ngo5 dei6 hai6/1 ; 一對。/jat1 deoi3/2
+m: 我以为/wǒ yǐwéi/0 ; 我们是/wǒmen shì/1 ; 情侣。/qínglǚ/2
+t: 我以为/ŋɔi33 yi21 vui22/0? ; 我地系/ŋɔi33 ei32 hai32/1 ; 一对。/yit55 ui33/2?
+s: Yo creía/0 ; que éramos/1 ; pareja./2
+f: Je croyais/0 ; qu'on était/1 ; en couple./2
+d: Ich dachte,/0 ; wir wären/1 ; ein Paar./2
+n: 以为 yǐwéi is "thought (wrongly)": it already tells you she was mistaken.
+
+@ The Red Flag Phone Call | Jerk!
+g: jerk
+y: 衰人！/seoi1 jan4/0
+m: 渣男！/zhānán/0
+t: 衰人！/sui33 ŋin22/0?
+s: ¡Idiota!/0
+f: Crétin !/0
+d: Mistkerl!/0
+n: 渣男 zhānán "dregs man" is internet slang for a guy who strings people along. Cantonese 衰人 seoi1 jan4 "bad person".

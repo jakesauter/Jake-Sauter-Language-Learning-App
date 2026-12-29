@@ -1,0 +1,59 @@
+@ The Phone Number Trick | Would you mind helping me with a calculation?
+g: would you mind / helping me / with a calculation
+y: 可唔可以/ho2 m4 ho2 ji5/0 ; 幫我/bong1 ngo5/1 ; 計條數呀？/gai3 tiu4 sou3 aa3/2
+m: 你介不介意/nǐ jiè bu jièyì/0 ; 帮我/bāng wǒ/1 ; 算一下？/suàn yíxià/2
+t: 可唔可以/hɔ55 m22 hɔ55 yi21/0 ; 帮我/bɔŋ33 ŋɔi33/1 ; 计数啊？/gai33 ɬu33 a33/2?
+s: ¿Te importaría/0 ; ayudarme/1 ; con un cálculo?/2
+f: Ça te dérangerait/0 ; de m'aider/1 ; avec un calcul ?/2
+d: Würdest du/0 ; mir/1 ; bei einer Rechnung helfen?/2,1
+n: From a Spanish reel: a stranger's "math problem" whose answer turns out to be his phone number.
+
+@ The Phone Number Trick | I don't know how to do it.
+g: I / don't know how / to do it
+y: 我/ngo5/0 ; 唔識/m4 sik1/1 ; 計。/gai3/2
+m: 我/wǒ/0 ; 不会/bú huì/1 ; 算。/suàn/2
+t: 我/ŋɔi33/0 ; 唔识/m22 sɛt55/1 ; 计。/gai33/2?
+s: No sé/0,1 ; hacerlo./2
+f: Je ne sais pas/0,1 ; le faire./2
+d: Ich weiß nicht,/0,1 ; wie das geht./2
+
+@ The Phone Number Trick | I'll tell you what to type.
+g: I / tell you / what to type
+y: 我/ngo5/0 ; 話你知/waa6 nei5 zi1/1 ; 打咩。/daa2 me1/2
+m: 我/wǒ/0 ; 告诉你/gàosu nǐ/1 ; 输入什么。/shūrù shénme/2
+t: 我/ŋɔi33/0 ; 话你知/va32 ni33 di33/1 ; 打乜嘢。/a55 mɔt55 yia33/2?
+s: Yo/0 ; te digo/1 ; lo que tienes que poner./2
+f: Je/0 ; te dis/1 ; quoi taper./2
+d: Ich/0 ; sage dir,/1 ; was du eintippen sollst./2
+n: 話你知 "speak so you know" is the Cantonese "tell you".
+
+@ The Phone Number Trick | Multiplied by two.
+g: multiplied by / two
+y: 乘/sing4/0 ; 二。/ji6/1
+m: 乘以/chéng yǐ/0 ; 二。/èr/1
+t: 乘/sein22/0 ; 二。/ŋi32/1
+s: Multiplicado por/0 ; dos./1
+f: Multiplié par/0 ; deux./1
+d: Mal/0 ; zwei./1
+n: In fast Spanish, -ado often softens to -ao: multiplicao.
+nt: 乘 sein22 "multiply" is in Stephen Li's dictionary.
+
+@ The Phone Number Trick | The result is my phone number.
+g: the result / is / my phone number
+y: 答案/daap3 on3/0 ; 係/hai6/1 ; 我嘅電話號碼。/ngo5 ge3 din6 waa2 hou6 maa5/2
+m: 结果/jiéguǒ/0 ; 是/shì/1 ; 我的电话号码。/wǒ de diànhuà hàomǎ/2
+t: 答案/ap33 ɔn33/0? ; 系/hai32/1 ; 我嘅电话号码。/ŋɔi33 kɛ33 ein32 va325 hɔu32 ma215/2
+s: El resultado/0 ; es/1 ; mi número de teléfono./2
+f: Le résultat,/0 ; c'est/1 ; mon numéro de téléphone./2
+d: Das Ergebnis/0 ; ist/1 ; meine Telefonnummer./2
+nt: 电话 ein32 va325 and 号码 hɔu32 ma215 are in Stephen Li's dictionary.
+
+@ The Phone Number Trick | You plus me equals forever.
+g: you plus me / equals / forever
+y: 你加我/nei5 gaa1 ngo5/0 ; 等於/dang2 jyu1/1 ; 永遠。/wing5 jyun5/2
+m: 你加我/nǐ jiā wǒ/0 ; 等于/děngyú/1 ; 永远。/yǒngyuǎn/2
+t: 你加我/ni33 ga33 ŋɔi33/0 ; 等于/aŋ55 yi22/1? ; 永远。/vein21 yɔn55/2
+s: Tú más yo/0 ; es igual a/1 ; para siempre./2
+f: Toi plus moi/0 ; égale/1 ; pour toujours./2
+d: Du plus ich/0 ; ergibt/1 ; für immer./2
+nt: 永远 vein21 yɔn55 "forever" is in Stephen Li's dictionary.

@@ -1,0 +1,123 @@
+@ Hiking Dragon's Back | Hello everyone.
+g: hello everyone
+y: 大家好。/daai6 gaa1 hou2/0
+m: 大家好。/dàjiā hǎo/0
+t: 大家好。/ai32 ga33 hɔu55/0
+s: ¡Hola a todos!/0
+f: Bonjour à tous !/0
+d: Hallo zusammen!/0
+n: From a Cantonese listening-challenge reel: a couple hiking Dragon's Back (龍脊 lung4 zek3) on Hong Kong Island on December 26.
+
+@ Hiking Dragon's Back | Today is the day after Christmas.
+g: today / is / the day after Christmas
+y: 今日/gam1 jat6/0 ; 係/hai6/1 ; 聖誕節之後嘅一日。/sing3 daan3 zit3 zi1 hau6 ge3 jat1 jat6/2
+m: 今天/jīntiān/0 ; 是/shì/1 ; 圣诞节之后的一天。/Shèngdànjié zhīhòu de yì tiān/2
+t: 今日/gim33 ŋit21/0 ; 系/hai32/1 ; 圣诞节之后嘅一日。/sein33 an33 dɛt55 dzi33 həu32 kɛ33 yit55 ŋit21/2?
+s: Hoy/0 ; es/1 ; el día después de Navidad./2
+f: Aujourd'hui,/0 ; c'est/1 ; le lendemain de Noël./2
+d: Heute/0 ; ist/1 ; der Tag nach Weihnachten./2
+n: 聖誕節 sing3 daan3 zit3 "holy birth festival" is Christmas. In Hong Kong December 26 is a public holiday too.
+nt: 圣诞节 sein33 an33 dɛt55 is in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | What are we doing here?
+g: we / here / are doing what
+y: 我哋/ngo5 dei6/0 ; 喺度/hai2 dou6/1 ; 做咩呀？/zou6 me1 aa3/2
+m: 我们/wǒmen/0 ; 在这里/zài zhèlǐ/1 ; 做什么？/zuò shénme/2
+t: 我地/ŋɔi33 ei32/0 ; 喺度/hai55 u32/1 ; 做乜嘢啊？/du33 mɔt55 yia33 a33/2
+s: ¿Qué/2 ; estamos haciendo/0,2 ; aquí?/1
+f: Qu'est-ce qu'on/0,2 ; fait/2 ; ici ?/1
+d: Was/2 ; machen wir/0,2 ; hier?/1
+
+@ Hiking Dragon's Back | We're hiking today.
+g: we / today / go hiking
+y: 我哋/ngo5 dei6/0 ; 今日/gam1 jat6/1 ; 行山。/haang4 saan1/2
+m: 我们/wǒmen/0 ; 今天/jīntiān/1 ; 去爬山。/qù páshān/2
+t: 我地/ŋɔi33 ei32/0 ; 今日/gim33 ŋit21/1 ; 行山。/haŋ22 san33/2
+s: Hoy/1 ; vamos/0 ; de excursión./2
+f: Aujourd'hui,/1 ; on/0 ; fait de la randonnée./2
+d: Heute/1 ; gehen wir/0 ; wandern./2
+n: 行山 haang4 saan1 "walk the mountain" is the everyday Cantonese word for hiking; Mandarin says 爬山 "climb the mountain".
+nt: 行山 haŋ22 san33 is in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | Where are we hiking?
+g: we / where / hiking
+y: 我哋/ngo5 dei6/0 ; 喺邊度/hai2 bin1 dou6/1 ; 行山呀？/haang4 saan1 aa3/2
+m: 我们/wǒmen/0 ; 在哪里/zài nǎlǐ/1 ; 爬山？/páshān/2
+t: 我地/ŋɔi33 ei32/0 ; 喺边埞/hai55 bein33 tiaŋ215/1 ; 行山啊？/haŋ22 san33 a33/2
+s: ¿Dónde/1 ; vamos/0 ; de excursión?/2
+f: On/0 ; randonne/2 ; où ?/1
+d: Wo/1 ; wandern wir?/0,2
+nt: Taishanese says 边埞 bein33 tiaŋ215 for "where", where Cantonese says 邊度.
+
+@ Hiking Dragon's Back | Neither of us has to work today.
+g: today / both of us / don't have to / go to work
+y: 今日/gam1 jat6/0 ; 我哋兩個都/ngo5 dei6 loeng5 go3 dou1/1 ; 唔使/m4 sai2/2 ; 返工。/faan1 gung1/3
+m: 今天/jīntiān/0 ; 我们两个都/wǒmen liǎng gè dōu/1 ; 不用/búyòng/2 ; 上班。/shàngbān/3
+t: 今日/gim33 ŋit21/0 ; 我地两个都/ŋɔi33 ei32 liaŋ55 gɔi33 u33/1? ; 唔使/m22 sɔi55/2 ; 返工。/fan33 gəŋ33/3
+s: Hoy/0 ; ninguno de los dos/1 ; tiene que/2 ; trabajar./3
+f: Aujourd'hui,/0 ; aucun de nous deux/1 ; ne travaille./2,3
+d: Heute/0 ; muss/2 ; keiner von uns/1 ; arbeiten./3
+n: Cantonese says "both of us don't have to" where English says "neither of us has to". 返工 faan1 gung1 "return to work" means go to work.
+nt: 返工 fan33 gəŋ33 and 唔使 m22 sɔi55 are in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | How's the weather today?
+g: today's / weather / how is it
+y: 今日嘅/gam1 jat6 ge3/0 ; 天氣/tin1 hei3/1 ; 點呀？/dim2 aa3/2
+m: 今天的/jīntiān de/0 ; 天气/tiānqì/1 ; 怎么样？/zěnmeyàng/2
+t: 今日嘅/gim33 ŋit21 kɛ33/0 ; 天气/hein33 hi33/1 ; 点啊？/iam55 a33/2?
+s: ¿Qué tal/2 ; el tiempo/1 ; hoy?/0
+f: Quel temps/1,2 ; fait-il/2 ; aujourd'hui ?/0
+d: Wie ist/2 ; das Wetter/1 ; heute?/0
+nt: 天气 hein33 hi33 "weather" is in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | At least it's not raining.
+g: at least / it's not / raining
+y: 起碼/hei2 maa5/0 ; 冇/mou5/1 ; 落雨。/lok6 jyu5/2
+m: 至少/zhìshǎo/0 ; 没/méi/1 ; 下雨。/xiàyǔ/2
+t: 起码/hi55 ma55/0? ; 冇/mɔu33/1 ; 落雨。/lɔk32 yi55/2?
+s: Al menos/0 ; no/1 ; llueve./2
+f: Au moins,/0 ; il ne pleut pas./1,2
+d: Wenigstens/0 ; regnet es/2 ; nicht./1
+n: Cantonese 落雨 "rain falls" and Mandarin 下雨 "rain comes down" both make rain something that drops.
+nt: 落 lɔk32 follows earlier cards; 雨 yi55 is a guess.
+
+@ Hiking Dragon's Back | It's a bit cold and a bit windy.
+g: a bit cold / and / a bit windy
+y: 有啲凍/jau5 di1 dung3/0 ; 同/tung4/1 ; 有啲大風。/jau5 di1 daai6 fung1/2
+m: 有点冷/yǒudiǎn lěng/0 ; 和/hé/1 ; 有点大风。/yǒudiǎn dàfēng/2
+t: 有啲冷/yiu33 nit55 laŋ33/0 ; 同/həŋ22/1 ; 有啲大风。/yiu33 nit55 ai32 fəŋ33/2
+s: Hace un poco de frío/0 ; y/1 ; un poco de viento./2
+f: Il fait un peu froid/0 ; et/1 ; il y a un peu de vent./2
+d: Es ist ein bisschen kalt/0 ; und/1 ; etwas windig./2
+n: Cantonese 凍 dung3 "cold" is for weather and drinks; 大風 "big wind" is windy.
+nt: Taishanese uses 冷 laŋ33 for cold weather; 大风 ai32 fəŋ33 is in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | The scenery is beautiful too.
+g: and also / the scenery / is beautiful
+y: 仲要/zung6 jiu3/0 ; 個景色/go3 ging2 sik1/1 ; 好靚。/hou2 leng3/2
+m: 而且/érqiě/0 ; 景色/jǐngsè/1 ; 很美。/hěn měi/2
+t: 仲有/dzəŋ32 yiu33/0? ; 景色/gein55 sɛt55/1? ; 好靓。/hɔu55 liaŋ33/2
+s: Y además/0 ; el paisaje/1 ; es precioso./2
+f: Et en plus,/0 ; le paysage/1 ; est magnifique./2
+d: Und/0 ; die Landschaft/1 ; ist auch wunderschön./2,0
+
+@ Hiking Dragon's Back | Do you like hiking in Hong Kong?
+g: you all / like it or not / in Hong Kong / hiking
+y: 你哋/nei5 dei6/0 ; 鍾唔鍾意/zung1 m4 zung1 ji3/1 ; 喺香港/hai2 hoeng1 gong2/2 ; 行山呀？/haang4 saan1 aa3/3
+m: 你们/nǐmen/0 ; 喜不喜欢/xǐ bu xǐhuan/1 ; 在香港/zài Xiānggǎng/2 ; 爬山？/páshān/3
+t: 你地/ni33 ei32/0 ; 钟唔钟意/dzəŋ33 m22 dzəŋ33 yi33/1 ; 喺香港/hai55 hiaŋ33 kɔŋ55/2 ; 行山啊？/haŋ22 san33 a33/3
+s: ¿Les gusta/0,1 ; hacer senderismo/3 ; en Hong Kong?/2
+f: Vous aimez/0,1 ; randonner/3 ; à Hong Kong ?/2
+d: Wandert ihr/0,3 ; gern/1 ; in Hongkong?/2
+n: 鍾唔鍾意 "like, not like" is the Cantonese yes/no question; answer 鍾意 zung1 ji3 "I like it".
+nt: 钟意 dzəŋ33 yi33 "like" is in Stephen Li's dictionary.
+
+@ Hiking Dragon's Back | Leave a comment and tell us.
+g: leave a comment / tell us
+y: 留言/lau4 jin4/0 ; 同我哋講啦。/tung4 ngo5 dei6 gong2 laa1/1
+m: 留言/liúyán/0 ; 跟我们说吧。/gēn wǒmen shuō ba/1
+t: 留言/liu22 yin22/0? ; 同我地讲啦。/həŋ22 ŋɔi33 ei32 gɔŋ55 la55/1
+s: Déjanos un comentario/0 ; y cuéntanos./1
+f: Laissez un commentaire/0 ; et dites-nous./1
+d: Schreibt einen Kommentar/0 ; und sagt es uns./1
+n: 同我哋講 "speak with us" is how Cantonese says "tell us".

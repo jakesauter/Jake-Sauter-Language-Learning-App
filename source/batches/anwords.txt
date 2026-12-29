@@ -1,0 +1,71 @@
+@ One Word: Ăn | Eat a meal.
+g: eat / a meal
+y: 食/sik6/0 ; 飯。/faan6/1
+m: 吃/chī/0 ; 饭。/fàn/1
+t: 吃/hiak33/0 ; 饭。/fan32/1
+s: Comer./0,1
+f: Prendre/0 ; un repas./1
+d: Eine Mahlzeit/1 ; essen./0
+n: From a reel on the Vietnamese verb ăn "eat", which builds many expressions. Ăn cơm "eat rice" means have a meal, just like Cantonese 食飯 sik6 faan6 and Mandarin 吃饭 chīfàn.
+nt: Taishanese uses 吃 hiak33 for "eat"; 饭 fan32 follows earlier cards.
+
+@ One Word: Ăn | Photogenic.
+g: photogenic
+y: 上鏡。/soeng5 geng3/0
+m: 上镜。/shàngjìng/0
+t: 上镜。/siaŋ55 giaŋ33/0?
+s: Fotogénico./0
+f: Photogénique./0
+d: Fotogen./0
+n: Vietnamese ăn ảnh "eat the photo": the camera loves you. Chinese 上鏡 "goes up on the lens" means the same.
+
+@ One Word: Ăn | Cheat.
+g: cheat
+y: 出貓。/ceot1 maau1/0
+m: 作弊。/zuòbì/0
+t: 作弊。/dɔk55 bai32/0?
+s: Hacer trampa./0
+f: Tricher./0
+d: Schummeln./0
+n: Vietnamese ăn gian "eat unfairly" is cheating at a game. Cantonese 出貓 ceot1 maau1 "let out the cat" is cheating on a test.
+
+@ One Word: Ăn | Be in sync.
+g: be in sync
+y: 好有默契。/hou2 jau5 mak6 kai3/0
+m: 很有默契。/hěn yǒu mòqì/0
+t: 好有默契。/hɔu55 yiu33 mak32 kai33/0?
+s: Estar en sintonía./0
+f: Être sur la même longueur d'onde./0
+d: Auf einer Wellenlänge sein./0
+n: Vietnamese ăn ý "eat the idea": two people who think alike. Chinese 默契 "silent agreement" is the same idea.
+
+@ One Word: Ăn | How you dress.
+g: how you dress
+y: 着衫。/zoek3 saam1/0
+m: 穿衣服。/chuān yīfu/0
+t: 着衫。/dziak33 sam33/0?
+s: Cómo te vistes./0
+f: Ta façon de t'habiller./0
+d: Wie du dich kleidest./0
+n: Vietnamese ăn mặc "eat and wear" means how someone dresses. Cantonese 着衫 zoek3 saam1 "wear a shirt" is getting dressed.
+
+@ One Word: Ăn | Get lucky.
+g: get lucky
+y: 好彩。/hou2 coi2/0
+m: 运气好。/yùnqì hǎo/0
+t: 好彩。/hɔu55 tɔi55/0
+s: Tener suerte./0
+f: Avoir de la chance./0
+d: Glück haben./0
+n: Vietnamese ăn may "eat luck". Cantonese 好彩 hou2 coi2 "good colors" means lucky.
+nt: 好彩 hɔu55 tɔi55 is in Stephen Li's dictionary.
+
+@ One Word: Ăn | Outdo someone.
+g: outdo someone
+y: 贏晒。/jeng4 saai3/0
+m: 完胜。/wánshèng/0
+t: 赢晒。/yiaŋ22 sai33/0?
+s: Superar a alguien./0
+f: Surpasser quelqu'un./0
+d: Jemanden übertreffen./0
+n: Vietnamese ăn đứt "eat clean through": beat someone by far. Cantonese 贏晒 "win it all".

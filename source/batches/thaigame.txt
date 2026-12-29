@@ -1,0 +1,42 @@
+@ A Thai Party Game | Do you remember?
+g: do you remember
+y: 你記唔記得呀？/nei5 gei3 m4 gei3 dak1 aa3/0
+m: 你还记得吗？/nǐ hái jìde ma/0
+t: 你记唔记得啊？/ni33 gi33 m22 gi33 ak33 a33/0
+s: ¿Te acuerdas?/0
+f: Tu te souviens ?/0
+d: Erinnerst du dich?/0
+n: From a reel of a Thai party game: count 10, 20, 30, 40 (sip, yi-sip, sam-sip, si-sip), then tap head, shoulders, bottom (hua, lai, tut) faster and faster.
+nt: 记得 gi33 ak33 "remember" is in Stephen Li's dictionary.
+
+@ A Thai Party Game | Ten, twenty, thirty, forty.
+g: ten / twenty / thirty / forty
+y: 十，/sap6/0 ; 二十，/ji6 sap6/1 ; 三十，/saam1 sap6/2 ; 四十。/sei3 sap6/3
+m: 十，/shí/0 ; 二十，/èrshí/1 ; 三十，/sānshí/2 ; 四十。/sìshí/3
+t: 十，/sip32/0 ; 二十，/ŋi32 sip32/1 ; 三十，/ɬam33 sip32/2 ; 四十。/ɬi33 sip32/3
+s: Diez,/0 ; veinte,/1 ; treinta,/2 ; cuarenta./3
+f: Dix,/0 ; vingt,/1 ; trente,/2 ; quarante./3
+d: Zehn,/0 ; zwanzig,/1 ; dreißig,/2 ; vierzig./3
+n: Thai counts tens just like Chinese: sip "ten", yi-sip "two-ten", sam-sip "three-ten". Thai sam and si are old borrowings of 三 and 四.
+nt: 十 sip32 and 二十 ŋi32 sip32 are in Stephen Li's dictionary.
+
+@ A Thai Party Game | Head, shoulders, bottom!
+g: head / shoulders / bottom
+y: 頭，/tau4/0 ; 膊頭，/bok3 tau4/1 ; 屁股！/pei3 gu2/2
+m: 头，/tóu/0 ; 肩膀，/jiānbǎng/1 ; 屁股！/pìgu/2
+t: 头，/həu22/0 ; 膊头，/bɔk55 həu22/1? ; 屁股！/pi33 ku55/2?
+s: ¡Cabeza,/0 ; hombros,/1 ; pompis!/2
+f: Tête,/0 ; épaules,/1 ; fesses !/2
+d: Kopf,/0 ; Schultern,/1 ; Po!/2
+n: Thai hua "head" (หัว), lai "shoulder" (ไหล่), tut "bottom" (ตูด): the game's silly last word gets the laugh.
+nt: 头 həu22 "head" is in Stephen Li's dictionary.
+
+@ A Thai Party Game | Three times.
+g: three times
+y: 三次。/saam1 ci3/0
+m: 三次。/sān cì/0
+t: 三次。/ɬam33 ɬu33/0
+s: Tres veces./0
+f: Trois fois./0
+d: Dreimal./0
+nt: 三次 ɬam33 ɬu33 is in Stephen Li's dictionary.

@@ -1,0 +1,38 @@
+@ Baby, I Miss You | Baby, I miss you.
+g: baby / I / miss you
+y: BB，/bi4 bi1/0 ; 我/ngo5/1 ; 掛住你。/gwaa3 zyu6 nei5/2
+m: 宝宝，/bǎobǎo/0 ; 我/wǒ/1 ; 想你了。/xiǎng nǐ le/2
+t: 宝宝，/bɔu55 bɔu55/0? ; 我/ŋɔi33/1 ; 想你。/ɬiaŋ55 ni33/2?
+s: Bebé,/0 ; te/2 ; extraño./1,2
+f: Bébé,/0 ; tu/2 ; me manques./1,2
+d: Baby,/0 ; ich/1 ; vermisse dich./2
+n: From a reel of fans singing a song by Mayday (五月天, a Taiwanese rock band) on a packed subway train. Mandarin 想 "think of" also means "miss"; Cantonese uses 掛住 gwaa3 zyu6 "hanging on (my mind)".
+
+@ Baby, I Miss You | Suddenly I miss you so much.
+g: suddenly / miss you so much
+y: 突然/dat6 jin4/0 ; 好掛住你。/hou2 gwaa3 zyu6 nei5/1
+m: 突然/tūrán/0 ; 好想你。/hǎo xiǎng nǐ/1
+t: 突然/dzɔk33 sat215/0? ; 好想你。/hɔu55 ɬiaŋ55 ni33/1
+s: De repente/0 ; te extraño muchísimo./1
+f: Tout à coup,/0 ; tu me manques tellement./1
+d: Plötzlich/0 ; vermisse ich dich so sehr./1
+n: Mandarin 好 hǎo before a feeling means "so": 好想你 "miss you so much", like Cantonese 好掛住你.
+
+@ Baby, I Miss You | Where will you be?
+g: you / will be / where
+y: 你/nei5/0 ; 會喺/wui5 hai2/1 ; 邊度？/bin1 dou6/2
+m: 你/nǐ/0 ; 会在/huì zài/1 ; 哪里？/nǎlǐ/2
+t: 你/ni33/0 ; 会喺/vui32 hai55/1? ; 边埞？/bein33 tiaŋ215/2
+s: ¿Dónde/2 ; estarás?/0,1
+f: Où/2 ; seras-tu ?/0,1
+d: Wo/2 ; wirst du/0,1 ; sein?/1
+
+@ Baby, I Miss You | We are Mayday!
+g: we / are / Mayday
+y: 我哋/ngo5 dei6/0 ; 係/hai6/1 ; 五月天！/ng5 jyut6 tin1/2
+m: 我们/wǒmen/0 ; 是/shì/1 ; 五月天！/Wǔyuètiān/2
+t: 我地/ŋɔi33 ei32/0 ; 系/hai32/1 ; 五月天！/m55 ŋut32 hein33/2?
+s: ¡Somos/0,1 ; Mayday!/2
+f: Nous sommes/0,1 ; Mayday !/2
+d: Wir sind/0,1 ; Mayday!/2
+n: 五月天 "May sky" is the band's Chinese name; fans shout it at concerts.

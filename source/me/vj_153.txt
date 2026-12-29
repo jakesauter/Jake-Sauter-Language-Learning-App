@@ -1,0 +1,210 @@
+= 2068 Hello everyone.
+vi: Xin chào mọi người!/0
+ja: みなさん、こんにちは。{minasan, konnichiwa}/0
+= 2069 Today is the day after Christmas.
+vi: Hôm nay/0 ; là/1 ; ngày sau Giáng sinh./2
+ja: 今日は{kyō wa}/0 ; クリスマスの次の日{kurisumasu no tsugi no hi}/2 ; です。{desu}/1
+= 2070 What are we doing here?
+vi: Chúng ta/0 ; đang làm gì/2 ; ở đây?/1
+ja: 私たちは{watashitachi wa}/0 ; ここで{koko de}/1 ; 何をしているの？{nani o shite iru no}/2
+= 2071 We're hiking today.
+vi: Hôm nay/1 ; chúng tôi/0 ; đi leo núi./2
+ja: 今日は{kyō wa}/1 ; 私たちは{watashitachi wa}/0 ; ハイキングです。{haikingu desu}/2
+= 2072 Where are we hiking?
+vi: Chúng ta/0 ; leo núi/2 ; ở đâu?/1
+ja: どこで{doko de}/1 ; ハイキングするの？{haikingu suru no}/0,2
+= 2073 Neither of us has to work today.
+vi: Hôm nay/0 ; cả hai chúng tôi/1 ; đều không phải/2 ; đi làm./3
+ja: 今日は{kyō wa}/0 ; 二人とも{futari tomo}/1 ; 仕事が{shigoto ga}/3 ; ないんです。{nai n desu}/2
+= 2074 How's the weather today?
+vi: Thời tiết/1 ; hôm nay/0 ; thế nào?/2
+ja: 今日の{kyō no}/0 ; 天気は{tenki wa}/1 ; どう？{dō}/2
+= 2075 At least it's not raining.
+vi: Ít ra/0 ; không/1 ; mưa./2
+ja: 少なくとも{sukunakutomo}/0 ; 雨は{ame wa}/2 ; 降っていない。{futte inai}/1,2
+= 2076 It's a bit cold and a bit windy.
+vi: Hơi lạnh/0 ; và/1 ; hơi gió./2
+ja: ちょっと寒くて{chotto samukute}/0,1 ; ちょっと風が強い。{chotto kaze ga tsuyoi}/2
+= 2077 The scenery is beautiful too.
+vi: Mà/0 ; phong cảnh/1 ; cũng đẹp lắm./2
+ja: それに{soreni}/0 ; 景色も{keshiki mo}/1 ; きれい。{kirei}/2
+= 2078 Do you like hiking in Hong Kong?
+vi: Các bạn/0 ; có thích/1 ; leo núi/3 ; ở Hồng Kông không?/2,1
+ja: みなさんは{minasan wa}/0 ; 香港で{honkon de}/2 ; ハイキングするのが{haikingu suru no ga}/3 ; 好き？{suki}/1
+= 2079 Leave a comment and tell us.
+vi: Bình luận/0 ; kể cho chúng tôi nghe nhé./1
+ja: コメントで{komento de}/0 ; 教えてね。{oshiete ne}/1
+= 2080 Baby, I miss you.
+vi: Em yêu,/0 ; anh/1 ; nhớ em./2
+ja: ベイビー、{beibī}/0 ; 会いたい。{aitai}/1,2
+= 2081 Suddenly I miss you so much.
+vi: Bỗng nhiên/0 ; nhớ em quá./1
+ja: 急に{kyū ni}/0 ; すごく会いたい。{sugoku aitai}/1
+= 2082 Where will you be?
+vi: Em/0 ; sẽ ở/1 ; đâu?/2
+ja: 君は{kimi wa}/0 ; どこに{doko ni}/2 ; いるの？{iru no}/1
+= 2083 We are Mayday!
+vi: Chúng tôi/0 ; là/1 ; Mayday!/2
+ja: 僕たちは{bokutachi wa}/0 ; メイデイ{meidei}/2 ; だ！{da}/1
+= 2084 Eat a meal.
+vi: Ăn/0 ; cơm./1
+ja: ご飯を{gohan o}/1 ; 食べる。{taberu}/0
+= 2085 Photogenic.
+vi: Ăn ảnh./0
+ja: 写真写りがいい。{shashin-utsuri ga ii}/0
+= 2086 Cheat.
+vi: Ăn gian./0
+ja: ずるをする。{zuru o suru}/0
+= 2087 Be in sync.
+vi: Ăn ý./0
+ja: 息が合う。{iki ga au}/0
+= 2088 How you dress.
+vi: Ăn mặc./0
+ja: 服装。{fukusō}/0
+= 2089 Get lucky.
+vi: Ăn may./0
+ja: 運がいい。{un ga ii}/0
+= 2090 Outdo someone.
+vi: Ăn đứt./0
+ja: 圧勝する。{asshō suru}/0
+= 2091 Pineapple.
+vi: Thơm./0
+ja: パイナップル。{painappuru}/0
+= 2092 Melon.
+vi: Dưa./0
+ja: メロン。{meron}/0
+= 2093 Grape.
+vi: Nho./0
+ja: ぶどう。{budō}/0
+= 2094 Bye bye!
+vi: Bai bai!/0
+ja: バイバイ！{baibai}/0
+= 2095 Can you take any longer?
+vi: Mày có thể/0 ; lâu hơn nữa không?/1
+ja: もっと{motto}/1 ; 遅くできる？{osoku dekiru}/0,1
+= 2096 Come on!
+vi: Nhanh lên!/0
+ja: 早く！{hayaku}/0
+= 2097 I'm taking my time.
+vi: Tao/0 ; cứ từ từ./1
+ja: 僕は{boku wa}/0 ; ゆっくりやってる。{yukkuri yatteru}/1
+= 2098 Thank you.
+vi: Cảm ơn./0
+ja: ありがとう。{arigatō}/0
+= 2099 You're welcome.
+vi: Không có gì./0
+ja: どういたしまして。{dō itashimashite}/0
+= 2100 Do you know Pin Pon?
+vi: Bạn có biết/0 ; Pin Pon không?/1,0
+ja: ピンポンを{pinpon o}/1 ; 知ってる？{shitteru}/0
+= 2101 He's a very handsome doll made of cardboard.
+vi: Đó là/0 ; một con búp bê/1 ; rất đẹp trai/2 ; làm bằng bìa cứng./3
+ja: とても{totemo}/2 ; ハンサムな{hansamu na}/2 ; 段ボールの{danbōru no}/3 ; 人形です。{ningyō desu}/0,1
+= 2102 He washes his face with soap and water.
+vi: Cậu ấy rửa/0 ; mặt/1 ; bằng nước/2 ; và xà phòng./3
+ja: 水と{mizu to}/2 ; せっけんで{sekken de}/3 ; 顔を{kao o}/1 ; 洗います。{araimasu}/0
+= 2103 Where is my friend?
+vi: Bạn tôi/0 ; ở/1 ; đâu?/2
+ja: 私の友達は{watashi no tomodachi wa}/0 ; どこに{doko ni}/2 ; いる？{iru}/1
+= 2104 Winter melon, watermelon, Hami melon.
+vi: Bí đao,/0 ; dưa hấu,/1 ; dưa Hami./2
+ja: 冬瓜、{tōgan}/0 ; スイカ、{suika}/1 ; ハミ瓜。{hamiuri}/2
+= 2105 You're my silly goose.
+vi: Em là/0 ; đồ ngốc nhỏ/2 ; của anh./1
+ja: 君は{kimi wa}/0 ; 僕の{boku no}/1 ; おばかさん。{obaka-san}/2
+= 2106 I'm a guy, you're a girl.
+vi: Anh là/0 ; con trai,/1 ; em là/2 ; con gái./3
+ja: 僕は{boku wa}/0 ; 男で、{otoko de}/1 ; 君は{kimi wa}/2 ; 女。{onna}/3
+= 2107 We're all friends.
+vi: Mọi người/0 ; đều là/1 ; bạn bè./2
+ja: みんな{minna}/0 ; 友達{tomodachi}/2 ; だよ。{da yo}/1
+= 2108 So can I say you're my girlfriend?
+vi: Vậy/0 ; anh có thể/1 ; nói/2 ; em là bạn gái anh không?/3,1
+ja: じゃあ{jā}/0 ; 君は僕の彼女だって{kimi wa boku no kanojo datte}/3 ; 言っても{ittemo}/2 ; いい？{ii}/1
+= 2109 Would you mind helping me with a calculation?
+vi: Bạn có phiền/0 ; giúp tôi/1 ; tính một phép tính không?/2,0
+ja: ちょっと計算を{chotto keisan o}/2 ; 手伝って{tetsudatte}/1 ; もらえますか？{moraemasu ka}/0
+= 2110 I don't know how to do it.
+vi: Tôi/0 ; không biết/1 ; làm./2
+ja: やり方が{yarikata ga}/2 ; わからないんです。{wakaranai n desu}/0,1
+= 2111 I'll tell you what to type.
+vi: Tôi/0 ; nói cho bạn/1 ; bấm gì./2
+ja: 何を打つか{nani o utsu ka}/2 ; 僕が{boku ga}/0 ; 言うね。{iu ne}/1
+= 2112 Multiplied by two.
+vi: Nhân/0 ; hai./1
+ja: 二を{ni o}/1 ; かける。{kakeru}/0
+= 2113 The result is my phone number.
+vi: Kết quả/0 ; là/1 ; số điện thoại của tôi./2
+ja: 答えは{kotae wa}/0 ; 僕の電話番号{boku no denwa bangō}/2 ; です。{desu}/1
+= 2114 You plus me equals forever.
+vi: Em cộng anh/0 ; bằng/1 ; mãi mãi./2
+ja: 君と僕を足すと{kimi to boku o tasu to}/0 ; 永遠{eien}/2 ; になる。{ni naru}/1
+= 2115 Can I change your life in two minutes?
+vi: Tôi có thể/0 ; thay đổi cuộc đời bạn/1 ; trong hai phút không?/2,0
+ja: 二分で{nifun de}/2 ; あなたの人生を変えても{anata no jinsei o kaetemo}/1 ; いいですか？{ii desu ka}/0
+= 2116 Can you speak Spanish?
+vi: Bạn có/0 ; nói/1 ; tiếng Tây Ban Nha không?/2,0
+ja: スペイン語{supeingo}/2 ; 話せますか？{hanasemasu ka}/0,1
+= 2117 Afterwards, you tell me if it was worth it.
+vi: Sau đó,/0 ; bạn nói tôi biết/1 ; có đáng không./2
+ja: あとで{ato de}/0 ; 価値があったか{kachi ga atta ka}/2 ; 教えてください。{oshiete kudasai}/1
+= 2118 Welcome to the museum.
+vi: Chào mừng/0 ; đến bảo tàng./1
+ja: 博物館へ{hakubutsukan e}/1 ; ようこそ。{yōkoso}/0
+= 2119 Here is where I learned to surf.
+vi: Đây là nơi/0 ; tôi/1 ; học lướt sóng./2
+ja: ここで{koko de}/0 ; 僕は{boku wa}/1 ; サーフィンを覚えました。{sāfin o oboemashita}/2
+= 2120 Now you have a second chance.
+vi: Bây giờ/0 ; bạn có/1 ; cơ hội thứ hai./2
+ja: 今、{ima}/0 ; 二度目のチャンスが{nidome no chansu ga}/2 ; あります。{arimasu}/1
+= 2121 What's missing in your museum?
+vi: Bảo tàng của bạn/0 ; còn thiếu/1 ; gì?/2
+ja: あなたの博物館に{anata no hakubutsukan ni}/0 ; 何が{nani ga}/2 ; 足りない？{tarinai}/1
+= 2122 Was it worth it?
+vi: Có đáng không?/0
+ja: 価値はあった？{kachi wa atta}/0
+= 2123 Do you remember?
+vi: Bạn còn nhớ không?/0
+ja: 覚えてる？{oboeteru}/0
+= 2124 Ten, twenty, thirty, forty.
+vi: Mười,/0 ; hai mươi,/1 ; ba mươi,/2 ; bốn mươi./3
+ja: 十、{jū}/0 ; 二十、{nijū}/1 ; 三十、{sanjū}/2 ; 四十。{yonjū}/3
+= 2125 Head, shoulders, bottom!
+vi: Đầu,/0 ; vai,/1 ; mông!/2
+ja: 頭、{atama}/0 ; 肩、{kata}/1 ; おしり！{oshiri}/2
+= 2126 Three times.
+vi: Ba lần./0
+ja: 三回。{sankai}/0
+= 2127 Hey, what are you up to?
+vi: Alô,/0 ; đang làm gì đấy?/1
+ja: もしもし、{moshi moshi}/0 ; 何してる？{nani shiteru}/1
+= 2128 Not much. What's up?
+vi: Không làm gì,/0 ; sao thế?/1
+ja: 別に、{betsu ni}/0 ; どうしたの？{dō shita no}/1
+= 2129 Parents.
+vi: Bố mẹ./0
+ja: 両親。{ryōshin}/0
+= 2130 Siblings.
+vi: Anh chị em./0
+ja: 兄弟姉妹。{kyōdai shimai}/0
+= 2131 Children.
+vi: Con cái./0
+ja: 子供たち。{kodomotachi}/0
+= 2132 We chat every day.
+vi: Chúng ta/0 ; ngày nào cũng/1 ; nói chuyện./2
+ja: 私たちは{watashitachi wa}/0 ; 毎日{mainichi}/1 ; おしゃべりしてる。{oshaberi shiteru}/2
+= 2133 We say goodnight every night.
+vi: Tối nào/0 ; cũng nói/1 ; chúc ngủ ngon./2
+ja: 毎晩{maiban}/0 ; おやすみって{oyasumi tte}/2 ; 言ってる。{itteru}/1
+= 2134 What do you think we are?
+vi: Anh nghĩ/0 ; chúng ta là/1 ; quan hệ gì?/2
+ja: 私たちって{watashitachi tte}/1 ; どういう関係だと{dō iu kankei da to}/2 ; 思う？{omou}/0
+= 2135 Uh... best friends?
+vi: Ờ…/0 ; bạn thân nhất?/1
+ja: えっと…{etto}/0 ; 親友？{shin'yū}/1
+= 2136 I thought we were a couple.
+vi: Em tưởng/0 ; chúng ta là/1 ; người yêu./2
+ja: 私たち{watashitachi}/1 ; 付き合ってると{tsukiatteru to}/2 ; 思ってた。{omotteta}/0
+= 2137 Jerk!
+vi: Đồ tồi!/0
+ja: 最低！{saitei}/0

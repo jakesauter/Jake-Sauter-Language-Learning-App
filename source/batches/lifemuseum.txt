@@ -1,0 +1,76 @@
+@ The Museum of Your Life | Can I change your life in two minutes?
+g: can I / change your life / in two minutes
+y: 我可唔可以/ngo5 ho2 m4 ho2 ji5/0 ; 喺兩分鐘之內/hai2 loeng5 fan1 zung1 zi1 noi6/2 ; 改變你嘅人生？/goi2 bin3 nei5 ge3 jan4 sang1/1
+m: 我可以/wǒ kěyǐ/0 ; 在两分钟内/zài liǎng fēnzhōng nèi/2 ; 改变你的人生吗？/gǎibiàn nǐ de rénshēng ma/1
+t: 我可唔可以/ŋɔi33 hɔ55 m22 hɔ55 yi21/0 ; 喺两分钟之内/hai55 liaŋ55 fun33 dzəŋ33 dzi33 nui32/2? ; 改变你嘅人生？/gɔi55 bein33 ni33 kɛ33 ŋin22 saŋ33/1?
+s: ¿Puedo/0 ; cambiar tu vida/1 ; en dos minutos?/2
+f: Je peux/0 ; changer ta vie/1 ; en deux minutes ?/2
+d: Kann ich/0 ; dein Leben/1 ; in zwei Minuten/2 ; verändern?/1
+n: From a Spanish street interview: a man from Panama is asked to imagine a museum of his life and pick one room to show.
+nt: 改变 gɔi55 bein33 "change" is in Stephen Li's dictionary.
+
+@ The Museum of Your Life | Can you speak Spanish?
+g: can you / speak / Spanish
+y: 你識唔識/nei5 sik1 m4 sik1/0 ; 講/gong2/1 ; 西班牙文呀？/sai1 baan1 ngaa4 man2 aa3/2
+m: 你会/nǐ huì/0 ; 说/shuō/1 ; 西班牙语吗？/Xībānyáyǔ ma/2
+t: 你识唔识/ni33 sɛt55 m22 sɛt55/0 ; 讲/gɔŋ55/1 ; 西班牙话啊？/ɬai33 ban33 ŋa22 va325 a33/2
+s: ¿Puedes/0 ; hablar/1 ; en español?/2
+f: Tu peux/0 ; parler/1 ; espagnol ?/2
+d: Kannst du/0 ; Spanisch/2 ; sprechen?/1
+
+@ The Museum of Your Life | Afterwards, you tell me if it was worth it.
+g: afterwards / you tell me / if it was worth it
+y: 之後/zi1 hau6/0 ; 你話我知/nei5 waa6 ngo5 zi1/1 ; 值唔值得。/zik6 m4 zik6 dak1/2
+m: 之后/zhīhòu/0 ; 你告诉我/nǐ gàosu wǒ/1 ; 值不值得。/zhí bu zhíde/2
+t: 之后/dzi33 həu32/0 ; 你话我知/ni33 va32 ŋɔi33 di33/1 ; 值唔值得。/tsek32 m22 tsek32 ak55/2?
+s: Después/0 ; me dices/1 ; si valió la pena./2
+f: Après,/0 ; tu me dis/1 ; si ça valait le coup./2
+d: Danach/0 ; sagst du mir,/1 ; ob es sich gelohnt hat./2
+n: Spanish valer la pena "be worth the pain" means be worth it.
+
+@ The Museum of Your Life | Welcome to the museum.
+g: welcome / to the museum
+y: 歡迎嚟到/fun1 jing4 lei4 dou3/0 ; 博物館。/bok3 mat6 gun2/1
+m: 欢迎来到/huānyíng lái dào/0 ; 博物馆。/bówùguǎn/1
+t: 欢迎来到/fɔn33 ŋein22 lɔi22 ɔu33/0 ; 博物馆。/bɔk55 mɛt32 gɔn55/1?
+s: Bienvenido/0 ; al museo./1
+f: Bienvenue/0 ; au musée./1
+d: Willkommen/0 ; im Museum./1
+
+@ The Museum of Your Life | Here is where I learned to surf.
+g: here / I / learned to surf
+y: 我/ngo5/1 ; 喺度/hai2 dou6/0 ; 學識咗滑浪。/hok6 sik1 zo2 waat6 long6/2
+m: 我/wǒ/1 ; 在这里/zài zhèlǐ/0 ; 学会了冲浪。/xuéhuì le chōnglàng/2
+t: 我/ŋɔi33/1 ; 喺度/hai55 u32/0 ; 学识滑浪。/hɔk32 sɛt55 vat32 lɔŋ32/2?
+s: Aquí/0 ; aprendí/1,2 ; a surfear./2
+f: C'est ici que/0 ; j'ai appris/1,2 ; à surfer./2
+d: Hier/0 ; habe ich/1 ; surfen gelernt./2
+n: Cantonese 滑浪 "slide the waves" is surfing; Mandarin says 冲浪 "rush the waves".
+
+@ The Museum of Your Life | Now you have a second chance.
+g: now / you have / a second chance
+y: 而家/ji4 gaa1/0 ; 你有/nei5 jau5/1 ; 第二次機會。/dai6 ji6 ci3 gei1 wui6/2
+m: 现在/xiànzài/0 ; 你有/nǐ yǒu/1 ; 第二次机会。/dì èr cì jīhuì/2
+t: 而家/yi22 ga33/0 ; 你有/ni33 yiu33/1 ; 第二次机会。/ai32 ŋi32 ɬu33 gi33 vɔi32/2
+s: Ahora/0 ; tienes/1 ; una segunda oportunidad./2
+f: Maintenant,/0 ; tu as/1 ; une deuxième chance./2
+d: Jetzt/0 ; hast du/1 ; eine zweite Chance./2
+nt: 机会 gi33 vɔi32 "chance" is in Stephen Li's dictionary.
+
+@ The Museum of Your Life | What's missing in your museum?
+g: your museum / is missing / what
+y: 你嘅博物館/nei5 ge3 bok3 mat6 gun2/0 ; 仲欠/zung6 him3/1 ; 啲咩？/di1 me1/2
+m: 你的博物馆/nǐ de bówùguǎn/0 ; 还缺/hái quē/1 ; 什么？/shénme/2
+t: 你嘅博物馆/ni33 kɛ33 bɔk55 mɛt32 gɔn55/0? ; 仲欠/dzəŋ32 him33/1? ; 乜嘢？/mɔt55 yia33/2
+s: ¿Qué/2 ; ha faltado/1 ; en tu museo?/0
+f: Qu'est-ce qui/2 ; manque/1 ; dans ton musée ?/0
+d: Was/2 ; fehlt/1 ; in deinem Museum?/0
+
+@ The Museum of Your Life | Was it worth it?
+g: was it worth it
+y: 值唔值得呀？/zik6 m4 zik6 dak1 aa3/0
+m: 值得吗？/zhíde ma/0
+t: 值唔值得啊？/tsek32 m22 tsek32 ak55 a33/0?
+s: ¿Valió la pena?/0
+f: Ça valait le coup ?/0
+d: Hat es sich gelohnt?/0

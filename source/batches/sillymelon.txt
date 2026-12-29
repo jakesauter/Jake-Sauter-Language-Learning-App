@@ -1,0 +1,60 @@
+@ Melons and Friends | Where is my friend?
+g: my friend / is / where
+y: 我嘅朋友/ngo5 ge3 pang4 jau5/0 ; 喺/hai2/1 ; 邊度？/bin1 dou6/2
+m: 我的朋友/wǒ de péngyou/0 ; 在/zài/1 ; 哪里？/nǎlǐ/2
+t: 我嘅朋友/ŋɔi33 kɛ33 paŋ22 yiu21/0 ; 喺/hai55/1 ; 边埞？/bein33 tiaŋ215/2
+s: ¿Dónde/2 ; está/1 ; mi amigo?/0
+f: Où/2 ; est/1 ; mon ami ?/0
+d: Wo/2 ; ist/1 ; mein Freund?/0
+n: From a Mandarin rhyme: count 一二三四五六七 yī èr sān sì wǔ liù qī, then play on 瓜 guā "melon" in 冬瓜, 西瓜, 哈密瓜 and 小傻瓜.
+nt: 朋友 paŋ22 yiu21 is in Stephen Li's dictionary.
+
+@ Melons and Friends | Winter melon, watermelon, Hami melon.
+g: winter melon / watermelon / Hami melon
+y: 冬瓜，/dung1 gwaa1/0 ; 西瓜，/sai1 gwaa1/1 ; 哈密瓜。/haa1 mat6 gwaa1/2
+m: 冬瓜，/dōngguā/0 ; 西瓜，/xīguā/1 ; 哈密瓜。/hāmìguā/2
+t: 冬瓜，/əŋ33 ga33/0 ; 西瓜，/ɬai33 ga33/1 ; 哈密瓜。/ha33 mat32 ga33/2?
+s: Calabaza blanca,/0 ; sandía,/1 ; melón Hami./2
+f: Courge cireuse,/0 ; pastèque,/1 ; melon Hami./2
+d: Wachskürbis,/0 ; Wassermelone,/1 ; Hami-Melone./2
+n: 西瓜 "western melon" came to China along the Silk Road; Hami is a city in Xinjiang famous for sweet melons.
+nt: 冬瓜 and 西瓜 ɬai33 ga33 are in Stephen Li's dictionary.
+
+@ Melons and Friends | You're my silly goose.
+g: you are / my / little silly melon
+y: 你係/nei5 hai6/0 ; 我嘅/ngo5 ge3/1 ; 傻瓜。/so4 gwaa1/2
+m: 你是/nǐ shì/0 ; 我的/wǒ de/1 ; 小傻瓜。/xiǎo shǎguā/2
+t: 你系/ni33 hai32/0 ; 我嘅/ŋɔi33 kɛ33/1 ; 傻瓜。/sɔ21 ga33/2?
+s: Eres/0 ; mi/1 ; tontito./2
+f: Tu es/0 ; mon/1 ; petit nigaud./2
+d: Du bist/0 ; mein/1 ; kleiner Dummkopf./2
+n: 傻瓜 shǎguā "silly melon" is a gentle, loving "silly"; 小 "little" makes it sweeter.
+
+@ Melons and Friends | I'm a guy, you're a girl.
+g: I am / a guy / you are / a girl
+y: 我係/ngo5 hai6/0 ; 男嘅，/naam4 ge3/1 ; 你係/nei5 hai6/2 ; 女嘅。/neoi5 ge3/3
+m: 我是/wǒ shì/0 ; 男的，/nán de/1 ; 你是/nǐ shì/2 ; 女的。/nǚ de/3
+t: 我系/ŋɔi33 hai32/0 ; 男嘅，/nam22 kɛ33/1 ; 你系/ni33 hai32/2 ; 女嘅。/nui55 kɛ33/3
+s: Yo soy/0 ; chico,/1 ; tú eres/2 ; chica./3
+f: Je suis/0 ; un garçon,/1 ; tu es/2 ; une fille./3
+d: Ich bin/0 ; ein Junge,/1 ; du bist/2 ; ein Mädchen./3
+
+@ Melons and Friends | We're all friends.
+g: everyone / is / friends
+y: 大家/daai6 gaa1/0 ; 都係/dou1 hai6/1 ; 朋友。/pang4 jau5/2
+m: 大家/dàjiā/0 ; 都是/dōu shì/1 ; 朋友。/péngyou/2
+t: 大家/ai32 ga33/0 ; 都系/u33 hai32/1 ; 朋友。/paŋ22 yiu21/2
+s: Todos/0 ; somos/1 ; amigos./2
+f: On est/1 ; tous/0 ; amis./2
+d: Wir sind/1 ; alle/0 ; Freunde./2
+
+@ Melons and Friends | So can I say you're my girlfriend?
+g: so / can I / say / you're my girlfriend
+y: 噉/gam2/0 ; 我可唔可以/ngo5 ho2 m4 ho2 ji5/1 ; 講/gong2/2 ; 你係我女朋友呀？/nei5 hai6 ngo5 neoi5 pang4 jau5 aa3/3
+m: 那/nà/0 ; 我可以/wǒ kěyǐ/1 ; 说/shuō/2 ; 你是我的女朋友吗？/nǐ shì wǒ de nǚpéngyou ma/3
+t: 噉/gam55/0 ; 我可唔可以/ŋɔi33 hɔ55 m22 hɔ55 yi21/1 ; 讲/gɔŋ55/2 ; 你系我女朋友啊？/ni33 hai32 ŋɔi33 nui55 paŋ22 yiu21 a33/3
+s: Entonces,/0 ; ¿puedo/1 ; decir/2 ; que eres mi novia?/3
+f: Alors,/0 ; je peux/1 ; dire/2 ; que tu es ma copine ?/3
+d: Darf ich/1 ; dann/0 ; sagen,/2 ; dass du meine Freundin bist?/3
+n: 女朋友 "female friend" is girlfriend; 男朋友 is boyfriend.
+nt: 女朋友 nui55 paŋ22 yiu21 is in Stephen Li's dictionary.

@@ -1,0 +1,140 @@
+= 2068 Hello everyone.
+tl: Kumusta, lahat!/0
+= 2069 Today is the day after Christmas.
+tl: Ngayon/0 ; ay/1 ; ang araw pagkatapos ng Pasko./2
+= 2070 What are we doing here?
+tl: Ano ang/2 ; ginagawa natin/0,2 ; dito?/1
+= 2071 We're hiking today.
+tl: Magha-hiking/2 ; tayo/0 ; ngayon./1
+= 2072 Where are we hiking?
+tl: Saan/1 ; tayo/0 ; magha-hiking?/2
+= 2073 Neither of us has to work today.
+tl: Ngayon,/0 ; pareho kaming/1 ; hindi kailangang/2 ; pumasok sa trabaho./3
+= 2074 How's the weather today?
+tl: Kumusta/2 ; ang panahon/1 ; ngayon?/0
+= 2075 At least it's not raining.
+tl: Buti na lang/0 ; hindi/1 ; umuulan./2
+= 2076 It's a bit cold and a bit windy.
+tl: Medyo malamig/0 ; at/1 ; medyo mahangin./2
+= 2077 The scenery is beautiful too.
+tl: At saka/0 ; ang ganda/2 ; ng tanawin./1
+= 2078 Do you like hiking in Hong Kong?
+tl: Gusto ba ninyo/0,1 ; mag-hiking/3 ; sa Hong Kong?/2
+= 2079 Leave a comment and tell us.
+tl: Mag-comment kayo/0 ; at sabihin sa amin./1
+= 2080 Baby, I miss you.
+tl: Baby,/0 ; miss na kita./1,2
+= 2081 Suddenly I miss you so much.
+tl: Bigla/0 ; kitang na-miss nang sobra./1
+= 2082 Where will you be?
+tl: Nasaan/2 ; ka kaya?/0,1
+= 2083 We are Mayday!
+tl: Kami/0 ; ang/1 ; Mayday!/2
+= 2084 Eat a meal.
+tl: Kumain/0 ; ng pagkain./1
+= 2085 Photogenic.
+tl: Photogenic./0
+= 2086 Cheat.
+tl: Mandaya./0
+= 2087 Be in sync.
+tl: Magkasundo./0
+= 2088 How you dress.
+tl: Paano ka manamit./0
+= 2089 Get lucky.
+tl: Sinuwerte./0
+= 2090 Outdo someone.
+tl: Malamangan ang iba./0
+= 2091 Pineapple.
+tl: Pinya./0
+= 2092 Melon.
+tl: Melon./0
+= 2093 Grape.
+tl: Ubas./0
+= 2094 Bye bye!
+tl: Babay!/0
+= 2095 Can you take any longer?
+tl: Pwede mo pa bang/0 ; patagalin?/1
+= 2096 Come on!
+tl: Bilisan mo!/0
+= 2097 I'm taking my time.
+tl: Dahan-dahan/1 ; lang ako./0
+= 2098 Thank you.
+tl: Salamat./0
+= 2099 You're welcome.
+tl: Walang anuman./0
+= 2100 Do you know Pin Pon?
+tl: Kilala mo ba/0 ; si Pin Pon?/1
+= 2101 He's a very handsome doll made of cardboard.
+tl: Siya ay/0 ; isang manikang/1 ; napakaguwapo/2 ; at gawa sa karton./3
+= 2102 He washes his face with soap and water.
+tl: Hinuhugasan niya/0 ; ang mukha niya/1 ; ng tubig/2 ; at sabon./3
+= 2103 Where is my friend?
+tl: Nasaan/1,2 ; ang kaibigan ko?/0
+= 2104 Winter melon, watermelon, Hami melon.
+tl: Kondol,/0 ; pakwan,/1 ; Hami melon./2
+= 2105 You're my silly goose.
+tl: Ikaw/0 ; ang aking/1 ; munting tanga./2
+= 2106 I'm a guy, you're a girl.
+tl: Lalaki/1 ; ako,/0 ; babae/3 ; ka./2
+= 2107 We're all friends.
+tl: Magkakaibigan/2 ; tayong/1 ; lahat./0
+= 2108 So can I say you're my girlfriend?
+tl: E di/0 ; pwede ko bang/1 ; sabihin/2 ; na girlfriend kita?/3
+= 2109 Would you mind helping me with a calculation?
+tl: Okay lang ba/0 ; na tulungan mo ako/1 ; sa isang kalkulasyon?/2
+= 2110 I don't know how to do it.
+tl: Hindi ko/0,1 ; alam gawin./1,2
+= 2111 I'll tell you what to type.
+tl: Sasabihin/1 ; ko/0 ; sa iyo/1 ; kung ano ang ita-type./2
+= 2112 Multiplied by two.
+tl: I-multiply/0 ; sa dalawa./1
+= 2113 The result is my phone number.
+tl: Ang sagot/0 ; ay/1 ; ang numero ng telepono ko./2
+= 2114 You plus me equals forever.
+tl: Ikaw at ako/0 ; ay katumbas ng/1 ; habambuhay./2
+= 2115 Can I change your life in two minutes?
+tl: Pwede ko bang/0 ; baguhin ang buhay mo/1 ; sa loob ng dalawang minuto?/2
+= 2116 Can you speak Spanish?
+tl: Marunong ka bang/0 ; magsalita/1 ; ng Espanyol?/2
+= 2117 Afterwards, you tell me if it was worth it.
+tl: Pagkatapos,/0 ; sabihin mo sa akin/1 ; kung sulit./2
+= 2118 Welcome to the museum.
+tl: Maligayang pagdating/0 ; sa museo./1
+= 2119 Here is where I learned to surf.
+tl: Dito/0 ; ako/1 ; natutong mag-surf./2
+= 2120 Now you have a second chance.
+tl: Ngayon,/0 ; may/1 ; pangalawang pagkakataon ka./2,1
+= 2121 What's missing in your museum?
+tl: Ano ang/2 ; kulang/1 ; sa museo mo?/0
+= 2122 Was it worth it?
+tl: Sulit ba?/0
+= 2123 Do you remember?
+tl: Naaalala mo ba?/0
+= 2124 Ten, twenty, thirty, forty.
+tl: Sampu,/0 ; dalawampu,/1 ; tatlumpu,/2 ; apatnapu./3
+= 2125 Head, shoulders, bottom!
+tl: Ulo,/0 ; balikat,/1 ; puwet!/2
+= 2126 Three times.
+tl: Tatlong beses./0
+= 2127 Hey, what are you up to?
+tl: Hello,/0 ; anong ginagawa mo?/1
+= 2128 Not much. What's up?
+tl: Wala naman,/0 ; bakit?/1
+= 2129 Parents.
+tl: Magulang./0
+= 2130 Siblings.
+tl: Magkakapatid./0
+= 2131 Children.
+tl: Mga anak./0
+= 2132 We chat every day.
+tl: Nag-uusap tayo/0,2 ; araw-araw./1
+= 2133 We say goodnight every night.
+tl: Gabi-gabi/0 ; nagsasabihan tayo/1 ; ng good night./2
+= 2134 What do you think we are?
+tl: Ano/2 ; sa tingin mo/0 ; tayo?/1
+= 2135 Uh... best friends?
+tl: Ah…/0 ; best friends?/1
+= 2136 I thought we were a couple.
+tl: Akala ko/0 ; tayo na/1 ; magkasintahan./2
+= 2137 Jerk!
+tl: Walang hiya!/0
