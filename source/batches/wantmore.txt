@@ -1,0 +1,32 @@
+@ I Want More! | It's tasty!
+g: it's tasty
+y: 好食！/hou2 sik6/0
+m: 好吃！/hǎo chī/0
+t: 好食！/hɔu55 sɛk32/0
+s: ¡Está rico!/0
+f: C'est bon !/0
+d: Lecker!/0
+n: From a Mandarin reel of a boy at dinner. 好 "good" + 吃 "eat" = tasty. Cantonese and Taishanese say 食 for "eat" (sik6 / sɛk32).
+nt: 好食 hɔu55 sɛk32 follows earlier cards.
+
+@ I Want More! | It's so good!
+g: so / tasty / (emphasis)
+y: 太/taai3/0 ; 好食/hou2 sik6/1 ; 喇！/laa3/2
+m: 太/tài/0 ; 好吃/hǎo chī/1 ; 了！/le/2
+t: 太/hai33/0 ; 好食/hɔu55 sɛk32/1 ; 啦！/la55/2
+s: ¡Está/1 ; tan/0 ; rico!/1
+f: C'est/1 ; trop/0 ; bon !/1
+d: Das ist/1 ; so/0 ; lecker!/1
+n: 太…了 tài…le means "too…" but in praise it just means "so…!". The 了 le at the end adds the excitement.
+nt: 太 hai33 as in earlier 太多 hai33 ɔ33.
+
+@ I Want More! | I want more!
+g: I / still / want
+y: 我/ngo5/0 ; 仲/zung6/1 ; 想要！/soeng2 jiu3/2
+m: 我/wǒ/0 ; 还/hái/1 ; 想要！/xiǎng yào/2
+t: 我/ŋɔi33/0 ; 还/van21/1 ; 想要！/ɬiaŋ55 yiau33/2?
+s: ¡Quiero/0,2 ; más!/1
+f: J'en veux/0,2 ; encore !/1
+d: Ich will/0,2 ; mehr!/1
+n: Literally "I still want": 还 hái (Cantonese 仲 zung6) means "still / more". Say it while holding out your bowl.
+nt: 还 van21 and 想要 ɬiaŋ55 yiau33 follow earlier cards.

@@ -208,3 +208,12 @@ ja: 私たち{watashitachi}/1 ; 付き合ってると{tsukiatteru to}/2 ; 思っ
 = 2137 Jerk!
 vi: Đồ tồi!/0
 ja: 最低！{saitei}/0
+= 2138 It's tasty!
+vi: Ngon!/0
+ja: おいしい！{oishii}/0
+= 2139 It's so good!
+vi: Ngon/1 ; quá!/0,2
+ja: すごく{sugoku}/0 ; おいしい！{oishii}/1,2
+= 2140 I want more!
+vi: Con/0 ; muốn/2 ; nữa!/1
+ja: もっと{motto}/1 ; ほしい！{hoshii}/0,2

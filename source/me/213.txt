@@ -628,3 +628,30 @@ eg: يا ندل! || ya nadl!
 ms: يا نذل! || ya nazl!
 he: אידיוט!{idiyot}/0
 tr: Pislik!/0
+= 2138 It's tasty!
+pt: Está bom!/0
+fa: خوشمزه‌ست!{khoshmaze-st}/0
+fw: خوشمزه‌ست! || khoshmaze-st!
+la: لذيذ!{ladhīdh}/0
+eg: حلو أوي! || ḥelw awi!
+ms: طيّب! || ṭayyeb!
+he: טעים!{taim}/0
+tr: Lezzetli!/0
+= 2139 It's so good!
+pt: Está/1 ; tão/0 ; bom!/1,2
+fa: خیلی{kheyli}/0 ; خوشمزه‌ست!{khoshmaze-st}/1,2
+fw: خیلی خوشمزه‌ست! || kheyli khoshmaze-st!
+la: لذيذ{ladhīdh}/1 ; جداً!{jiddan}/0,2
+eg: جميل أوي أوي! || gamīl awi awi!
+ms: كتير طيّب! || ktīr ṭayyeb!
+he: טעים{taim}/1 ; ממש!{mamash}/0,2
+tr: Çok/0 ; lezzetli!/1,2
+= 2140 I want more!
+pt: Quero/0,2 ; mais!/1
+fa: باز{bāz}/1 ; می‌خوام!{mikhām}/0,2
+fw: باز می‌خوام! || bāz mikhām!
+la: أريد{urīd}/0,2 ; المزيد!{al-mazīd}/1
+eg: عايز تاني! || ʿāyez tāni!
+ms: بدّي كمان! || baddi kamān!
+he: אני רוצה{ani rotse}/0,2 ; עוד!{od}/1
+tr: Daha/1 ; istiyorum!/0,2

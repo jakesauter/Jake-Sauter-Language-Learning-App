@@ -138,3 +138,9 @@ tl: Ah…/0 ; best friends?/1
 tl: Akala ko/0 ; tayo na/1 ; magkasintahan./2
 = 2137 Jerk!
 tl: Walang hiya!/0
+= 2138 It's tasty!
+tl: Masarap!/0
+= 2139 It's so good!
+tl: Ang/0 ; sarap/1 ; talaga!/2
+= 2140 I want more!
+tl: Gusto ko/0,2 ; pa!/1

@@ -138,3 +138,9 @@ it: Ehm…/0 ; migliori amici?/1
 it: Pensavo/0 ; che fossimo/1 ; una coppia./2
 = 2137 Jerk!
 it: Cretino!/0
+= 2138 It's tasty!
+it: È buono!/0
+= 2139 It's so good!
+it: È/1 ; troppo/0 ; buono!/1,2
+= 2140 I want more!
+it: Ne voglio/0,2 ; ancora!/1
