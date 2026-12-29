@@ -186,3 +186,21 @@ it: Lui/0 ; è morto./1
 it: La morte/1 ; è/0 ; temporanea?/2
 = 2161 What do we say when we're angry?
 it: Cosa/0 ; diciamo/1 ; quando/2 ; siamo arrabbiati?/3
+= 2162 What are you eating that looks so delicious?
+it: Cosa/0 ; mangia/1 ; che sembra/2 ; così delizioso?/3
+= 2163 A ham and cheese empanada.
+it: Un'/0 ; empanada/3 ; prosciutto/1 ; e formaggio./2
+= 2164 The best of all!
+it: La migliore/0 ; di tutte!/1
+= 2165 Do you have a joke?
+it: Hai/0 ; una barzelletta?/1
+= 2166 A very silly one.
+it: Una/0 ; molto/1 ; sciocca./2
+= 2167 Silly doesn't matter.
+it: Sciocca,/0 ; non importa./1
+= 2168 A tiger ate a bar of soap.
+it: Una tigre/0 ; ha mangiato/1 ; una saponetta./2
+= 2169 And now it's a puma!
+it: E adesso/0 ; è/1 ; un puma!/2
+= 2170 What a genius!
+it: Che/0 ; genio!/1

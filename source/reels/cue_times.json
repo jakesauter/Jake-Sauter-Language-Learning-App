@@ -968,5 +968,43 @@
    22.3,
    24.3
   ]
+ },
+ "DggiWrkRN0o": {
+  "What are you eating that looks so delicious?": [
+   0.8,
+   2.7
+  ],
+  "A ham and cheese empanada.": [
+   3.0,
+   5.5
+  ],
+  "The best of all!": [
+   5.5,
+   7.4
+  ],
+  "Do you have a joke?": [
+   9.6,
+   10.9
+  ],
+  "A very silly one.": [
+   15.6,
+   16.8
+  ],
+  "Silly doesn't matter.": [
+   16.8,
+   17.9
+  ],
+  "A tiger ate a bar of soap.": [
+   18.6,
+   20.6
+  ],
+  "And now it's a puma!": [
+   21.2,
+   23.0
+  ],
+  "What a genius!": [
+   31.0,
+   32.5
+  ]
  }
 }

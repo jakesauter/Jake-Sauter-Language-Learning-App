@@ -280,3 +280,30 @@ ja: 死は{shi wa}/1 ; 一時的なもの{ichijiteki na mono}/2 ; なの？{na n
 = 2161 What do we say when we're angry?
 vi: Khi/2 ; tức giận,/3 ; mình nói/1 ; gì?/0
 ja: 怒った{okotta}/3 ; 時は{toki wa}/2 ; 何て{nan te}/0 ; 言う？{iu}/1
+= 2162 What are you eating that looks so delicious?
+vi: Anh đang ăn/1 ; gì/0 ; mà trông/2 ; ngon thế?/3
+ja: そんなに美味しそうな{sonna ni oishisō na}/2,3 ; 何を{nani o}/0 ; 食べてるんですか？{tabeteru n desu ka}/1
+= 2163 A ham and cheese empanada.
+vi: Một cái/0 ; bánh empanada/3 ; giăm bông/1 ; phô mai./2
+ja: ハムと{hamu to}/1 ; チーズの{chīzu no}/2 ; エンパナーダ{enpanāda}/3 ; 一つ。{hitotsu}/0
+= 2164 The best of all!
+vi: Ngon nhất/0 ; trong tất cả!/1
+ja: 全部の中で{zenbu no naka de}/1 ; 一番！{ichiban}/0
+= 2165 Do you have a joke?
+vi: Anh có/0 ; chuyện cười nào không?/1
+ja: 何か冗談{nanika jōdan}/1 ; ある？{aru}/0
+= 2166 A very silly one.
+vi: Một chuyện/0 ; rất/1 ; ngớ ngẩn./2
+ja: すごく{sugoku}/1 ; くだらない{kudaranai}/2 ; やつ。{yatsu}/0
+= 2167 Silly doesn't matter.
+vi: Ngớ ngẩn/0 ; cũng không sao./1
+ja: くだらなくても{kudaranakute mo}/0 ; 大丈夫。{daijōbu}/1
+= 2168 A tiger ate a bar of soap.
+vi: Một con hổ/0 ; đã ăn/1 ; một bánh xà phòng./2
+ja: トラが{tora ga}/0 ; 石けんを{sekken o}/2 ; 食べた。{tabeta}/1
+= 2169 And now it's a puma!
+vi: Và bây giờ/0 ; nó là/1 ; báo puma!/2
+ja: そして今は{soshite ima wa}/0 ; ピューマ{pyūma}/2 ; だ！{da}/1
+= 2170 What a genius!
+vi: Đúng là/0 ; thiên tài!/1
+ja: なんて{nante}/0 ; 天才！{tensai}/1

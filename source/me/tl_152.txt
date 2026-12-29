@@ -186,3 +186,21 @@ tl: Patay na/1 ; siya./0
 tl: Pansamantala/2 ; ba/0 ; ang kamatayan?/1
 = 2161 What do we say when we're angry?
 tl: Ano/0 ; ang sinasabi natin/1 ; kapag/2 ; galit tayo?/3
+= 2162 What are you eating that looks so delicious?
+tl: Ano po/0 ; ang kinakain ninyo/1 ; na mukhang/2 ; napakasarap?/3
+= 2163 A ham and cheese empanada.
+tl: Isang/0 ; empanada/3 ; na may ham/1 ; at keso./2
+= 2164 The best of all!
+tl: Ang pinakamasarap/0 ; sa lahat!/1
+= 2165 Do you have a joke?
+tl: May/0 ; joke ka ba?/1
+= 2166 A very silly one.
+tl: Isang/0 ; sobrang/1 ; korni./2
+= 2167 Silly doesn't matter.
+tl: Kahit korni,/0 ; ayos lang./1
+= 2168 A tiger ate a bar of soap.
+tl: Kumain/1 ; ang isang tigre/0 ; ng sabon./2
+= 2169 And now it's a puma!
+tl: At ngayon,/0 ; puma/2 ; na ito!/1
+= 2170 What a genius!
+tl: Ang/0 ; henyo!/1

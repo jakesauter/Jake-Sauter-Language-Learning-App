@@ -1,0 +1,89 @@
+@ The Tiger and the Soap | What are you eating that looks so delicious?
+g: what / are you eating / that looks / so delicious
+y: 你食緊/nei5 sik6 gan2/1 ; 乜嘢，/mat1 je5/0 ; 睇落/tai2 lok6/2 ; 咁好食？/gam3 hou2 sik6/3
+m: 你在吃/nǐ zài chī/1 ; 什么，/shénme/0 ; 看起来/kàn qǐlái/2 ; 这么好吃？/zhème hǎo chī/3
+t: 你吃紧/ni33 hiak33 gin55/1 ; 乜嘢，/mɔt55 yia33/0 ; 睇落/hai55 lɔk32/2? ; 咁好食？/gam33 hɔu55 sɛk32/3
+s: ¿Qué/0 ; come/1 ; que se ve/2 ; tan delicioso?/3
+f: Vous mangez/1 ; quoi/0 ; qui a l'air/2 ; si délicieux ?/3
+d: Was/0 ; essen Sie da,/1 ; das/2 ; so lecker/3 ; aussieht?/2
+n: From a street interview in Argentina. Se ve = "it looks". Come (not comes) is the polite usted form.
+
+@ The Tiger and the Soap | A ham and cheese empanada.
+g: a / ham / and cheese / empanada
+y: 一個/jat1 go3/0 ; 火腿/fo2 teoi2/1 ; 芝士/zi1 si2/2 ; 餡餃。/haam6 gaau2/3
+m: 一个/yí ge/0 ; 火腿/huǒtuǐ/1 ; 奶酪/nǎilào/2 ; 馅饼。/xiànbǐng/3
+t: 一个/yit55 gɔi33/0 ; 火腿/fɔ55 hui55/1 ; 芝士/dzi33 si32/2 ; 饺。/gau55/3?
+s: Una/0 ; empanada/3 ; de jamón/1 ; y queso./2
+f: Une/0 ; empanada/3 ; jambon-/1 ; fromage./2
+d: Eine/0 ; Empanada/3 ; mit Schinken/1 ; und Käse./2
+n: Empanadas are Argentina's favorite snack: baked or fried pastry pockets. Jamón y queso is the classic filling.
+nt: 火腿 fɔ55 hui55 "ham" is in Stephen Li's dictionary.
+
+@ The Tiger and the Soap | The best of all!
+g: the best / of all
+y: 全部之中/cyun4 bou6 zi1 zung1/1 ; 最好嘅！/zeoi3 hou2 ge3/0
+m: 全部里面/quánbù lǐmiàn/1 ; 最好的！/zuì hǎo de/0
+t: 全部/tun22 bu32/1? ; 最好嘅！/dui33 hɔu55 kɛ33/0
+s: ¡La mejor/0 ; de todas!/1
+f: La meilleure/0 ; de toutes !/1
+d: Die beste/0 ; von allen!/1
+
+@ The Tiger and the Soap | Do you have a joke?
+g: do you have / a joke
+y: 你有冇/nei5 jau5 mou5/0 ; 笑話？/siu3 waa2/1
+m: 你有没有/nǐ yǒu méiyǒu/0 ; 笑话？/xiàohua/1
+t: 你有冇/ni33 yiu33 mɔu33/0 ; 笑话？/ɬiau33 va325/1?
+s: ¿Tienes/0 ; algún chiste?/1
+f: Tu as/0 ; une blague ?/1
+d: Hast du/0 ; einen Witz?/1
+n: Chiste = joke. Chinese 笑话 xiàohua is "laugh words".
+
+@ The Tiger and the Soap | A very silly one.
+g: a / very / silly one
+y: 一個/jat1 go3/0 ; 好/hou2/1 ; 傻嘅。/so4 ge3/2
+m: 一个/yí ge/0 ; 很/hěn/1 ; 傻的。/shǎ de/2
+t: 一个/yit55 gɔi33/0 ; 好/hɔu55/1 ; 傻嘅。/sɔ21 kɛ33/2
+s: Uno/0 ; muy/1 ; bobo./2
+f: Une/0 ; très/1 ; bête./2
+d: Einen/0 ; sehr/1 ; albernen./2
+n: She answers bobísimo: -ísimo makes any adjective "super…" (buenísimo, riquísimo).
+
+@ The Tiger and the Soap | Silly doesn't matter.
+g: silly / doesn't matter
+y: 傻/so4/0 ; 唔緊要。/m4 gan2 jiu3/1
+m: 傻/shǎ/0 ; 不要紧。/bú yàojǐn/1
+t: 傻/sɔ21/0 ; 唔紧要。/m22 gin55 yiau33/1
+s: Bobo,/0 ; no importa./1
+f: Bête,/0 ; ce n'est pas grave./1
+d: Albern/0 ; macht nichts./1
+
+@ The Tiger and the Soap | A tiger ate a bar of soap.
+g: a tiger / ate / a bar of soap
+y: 一隻老虎/jat1 zek3 lou5 fu2/0 ; 食咗/sik6 zo2/1 ; 一嚿番梘。/jat1 gau6 faan1 gaan2/2
+m: 一只老虎/yì zhī lǎohǔ/0 ; 吃了/chī le/1 ; 一块肥皂。/yí kuài féizào/2
+t: 一只老虎/yit55 dziak33 lɔu33 fu55/0 ; 吃咗/hiak33 dɔ55/1? ; 番枧。/fan33 gan55/2
+s: Un tigre/0 ; se comió/1 ; un jabón./2
+f: Un tigre/0 ; a mangé/1 ; un savon./2
+d: Ein Tiger/0 ; hat/1 ; ein Stück Seife/2 ; gefressen./1
+n: Comerse (se comió) means "ate it all up", stronger than plain comió.
+nt: 老虎 lɔu33 fu55 and 番枧 fan33 gan55 are in Stephen Li's dictionary.
+
+@ The Tiger and the Soap | And now it's a puma!
+g: and now / it's / a puma
+y: 而家/ji4 gaa1/0 ; 佢係/keoi5 hai6/1 ; 美洲獅喇！/mei5 zau1 si1 laa3/2
+m: 现在/xiànzài/0 ; 它是/tā shì/1 ; 美洲狮了！/měizhōushī le/2
+t: 而家/yi22 ga33/0 ; 佢系/kui33 hai32/1 ; 美洲狮啦！/mi33 dziu33 ɬu33 la55/2?
+s: ¡Y ahora/0 ; es/1 ; puma!/2
+f: Et maintenant,/0 ; c'est/1 ; un puma !/2
+d: Und jetzt/0 ; ist er/1 ; ein Puma!/2
+n: The joke only works in Spanish: es puma ("it's a puma") sounds exactly like espuma ("foam"), which is what soap makes.
+
+@ The Tiger and the Soap | What a genius!
+g: what a / genius
+y: 真係/zan1 hai6/0 ; 天才！/tin1 coi4/1
+m: 真是个/zhēn shi ge/0 ; 天才！/tiāncái/1
+t: 真系/dzin33 hai32/0? ; 天才！/hein33 tɔi22/1?
+s: ¡Qué/0 ; genio!/1
+f: Quel/0 ; génie !/1
+d: Was für ein/0 ; Genie!/1
+n: Qué + noun = "what a …!": ¡qué genio!, ¡qué día!, ¡qué suerte!

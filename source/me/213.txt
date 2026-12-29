@@ -844,3 +844,84 @@ eg: بنقول إيه لما نكون متضايقين؟ || binʾūl ēh lamma n
 ms: شو منقول لما نكون معصبين؟ || shu mnʾūl lamma nkūn mʿaṣṣbīn?
 he: מה{ma}/0 ; אומרים{omrim}/1 ; כש{kshe}/2 ; כועסים?{koasim}/3
 tr: Kızgın/3 ; olunca/2 ; ne/0 ; deriz?/1
+= 2162 What are you eating that looks so delicious?
+pt: O que/0 ; está comendo/1 ; que parece/2 ; tão gostoso?/3
+fa: چی{chi}/0 ; می‌خورید{mikhorid}/1 ; که این‌قدر خوشمزه{ke inghadr khoshmaze}/3 ; به نظر می‌رسه؟{be nazar mirese}/2
+fw: چی می‌خورین که این‌قدر خوشمزه به نظر می‌رسه؟ || chi mikhorin ke inghadr khoshmaze be nazar mirese?
+la: ماذا{mādhā}/0 ; تأكل{taʾkul}/1 ; ويبدو{wa-yabdū}/2 ; لذيذاً هكذا؟{ladhīdhan hākadhā}/3
+eg: بتاكل إيه شكله حلو كده؟ || bitākul ēh shaklu ḥelw kida?
+ms: شو عم تاكل شكله هالقد طيّب؟ || shu ʿam tēkol shaklo halʾadd ṭayyeb?
+he: מה{ma}/0 ; אתה אוכל{ata okhel}/1 ; שנראה{she-nirʾe}/2 ; כל כך טעים?{kol kakh taim}/3
+tr: Bu kadar lezzetli/3 ; görünen/2 ; ne/0 ; yiyorsunuz?/1
+= 2163 A ham and cheese empanada.
+pt: Uma/0 ; empanada/3 ; de presunto/1 ; e queijo./2
+fa: یک{yek}/0 ; امپانادای{empānādā-ye}/3 ; ژامبون{zhāmbon}/1 ; و پنیر.{o panir}/2
+fw: یه امپانادای ژامبون و پنیر. || ye empānādā-ye zhāmbon o panir.
+la: فطيرة{faṭīra}/0,3 ; لحم{laḥm}/1 ; وجبن.{wa-jubn}/2
+eg: فطيرة لحمة وجبنة. || fiṭīrit laḥma w gibna.
+ms: فطيرة جانبون وجبنة. || fṭīret jambōn w jibne.
+he: אמפנדה{empanada}/0,3 ; עם נקניק{im naknik}/1 ; וגבינה.{ve-gvina}/2
+tr: Jambonlu/1 ; peynirli/2 ; bir/0 ; empanada./3
+= 2164 The best of all!
+pt: A melhor/0 ; de todas!/1
+fa: بهترینِ{behtarin-e}/0 ; همه!{hame}/1
+fw: از همه بهتره! || az hame behtare!
+la: الأفضل{al-afḍal}/0 ; على الإطلاق!{ʿalā l-iṭlāq}/1
+eg: أحلى واحدة فيهم! || aḥla waḥda fīhum!
+ms: أطيب وحدة فيهن! || aṭyab waḥde fīyun!
+he: הכי טובה{hakhi tova}/0 ; מכולן!{mikulan}/1
+tr: Hepsinin/1 ; en iyisi!/0
+= 2165 Do you have a joke?
+pt: Você tem/0 ; alguma piada?/1
+fa: جوکی{joki}/1 ; داری؟{dāri}/0
+fw: یه جوک داری؟ || ye jok dāri?
+la: هل عندك{hal ʿindak}/0 ; نكتة؟{nukta}/1
+eg: عندك نكتة؟ || ʿandak nukta?
+ms: عندك نكتة؟ || ʿandak nikte?
+he: יש לך{yesh lekha}/0 ; בדיחה?{bdikha}/1
+tr: Bir fıkran/1 ; var mı?/0
+= 2166 A very silly one.
+pt: Uma/0 ; muito/1 ; boba./2
+fa: یکیِ{yeki-ye}/0 ; خیلی{kheyli}/1 ; لوس.{lus}/2
+fw: یکیِ خیلی لوس. || yeki-ye kheyli lus.
+la: واحدة{wāḥida}/0 ; سخيفة{sakhīfa}/2 ; جداً.{jiddan}/1
+eg: واحدة هبلة أوي. || waḥda habla awi.
+ms: وحدة كتير سخيفة. || waḥde ktīr sakhīfe.
+he: אחת{akhat}/0 ; טיפשית{tipshit}/2 ; מאוד.{meod}/1
+tr: Çok/1 ; saçma/2 ; bir tane./0
+= 2167 Silly doesn't matter.
+pt: Boba,/0 ; não importa./1
+fa: لوس باشه{lus bāshe}/0 ; اشکالی نداره.{eshkāli nadāre}/1
+fw: لوس باشه، اشکالی نداره. || lus bāshe, eshkāli nadāre.
+la: سخيفة،{sakhīfa}/0 ; لا يهم.{lā yahumm}/1
+eg: هبلة، مش مهم. || habla, mish muhimm.
+ms: سخيفة، مش مهم. || sakhīfe, mish mhimm.
+he: טיפשית,{tipshit}/0 ; לא משנה.{lo meshane}/1
+tr: Saçma olsun,/0 ; fark etmez./1
+= 2168 A tiger ate a bar of soap.
+pt: Um tigre/0 ; comeu/1 ; um sabonete./2
+fa: یک ببر{yek babr}/0 ; یک صابون{yek sābun}/2 ; خورد.{khord}/1
+fw: یه ببر یه صابون خورد. || ye babr ye sābun khord.
+la: نمر{namir}/0 ; أكل{akala}/1 ; صابونة.{ṣābūna}/2
+eg: نمر أكل صابونة. || nimr akal ṣabūna.
+ms: نمر أكل صابونة. || nimr akal ṣābūne.
+he: טיגריס{tigris}/0 ; אכל{akhal}/1 ; סבון.{sabon}/2
+tr: Bir kaplan/0 ; bir kalıp sabun/2 ; yemiş./1
+= 2169 And now it's a puma!
+pt: E agora/0 ; é/1 ; um puma!/2
+fa: و حالا{va hālā}/0 ; پوما{pumā}/2 ; است!{ast}/1
+fw: و حالا پوماست! || va hālā pumāst!
+la: والآن{wa-l-ān}/0 ; هو{huwa}/1 ; بوما!{būmā}/2
+eg: ودلوقتي بقى بوما! || wi dilwaʾti baʾa būma!
+ms: وهلّأ صار بوما! || w hallaʾ ṣār būma!
+he: ועכשיו{ve-akhshav}/0 ; הוא{hu}/1 ; פומה!{puma}/2
+tr: Ve şimdi/0 ; bir puma/2 ; oldu!/1
+= 2170 What a genius!
+pt: Que/0 ; gênio!/1
+fa: چه{che}/0 ; نابغه‌ای!{nābeghe-i}/1
+fw: چه نابغه‌ای! || che nābeghe-i!
+la: يا له من{yā lahu min}/0 ; عبقري!{ʿabqarī}/1
+eg: إيه العبقري ده! || ēh il-ʿabqari da!
+ms: شو هالعبقري! || shu hal-ʿabqari!
+he: איזה{eize}/0 ; גאון!{gaon}/1
+tr: Ne/0 ; dâhi ama!/1
