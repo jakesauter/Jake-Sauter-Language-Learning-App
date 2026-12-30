@@ -204,3 +204,19 @@ tl: Kumain/1 ; ang isang tigre/0 ; ng sabon./2
 tl: At ngayon,/0 ; puma/2 ; na ito!/1
 = 2170 What a genius!
 tl: Ang/0 ; henyo!/1
+= 2171 One bowl of congee, please!
+tl: Isang mangkok ng/0 ; lugaw,/1 ; pakiusap!/2
+= 2172 Congee.
+tl: Lugaw./0
+= 2173 This is for you.
+tl: Ito/0 ; ay/1 ; para sa iyo./2
+= 2174 You should learn faster, not slower.
+tl: Dapat/1 ; mas mabilis/2 ; kang/0 ; matuto,/2 ; hindi mas mabagal./3
+= 2175 Hello!
+tl: Kumusta!/0
+= 2176 I'm leaving!
+tl: Aalis na ako!/0
+= 2177 You already recognize the words.
+tl: Nakikilala/2 ; mo/0 ; na/1 ; ang mga salita./3
+= 2178 I can understand it, but not speak it.
+tl: Naiintindihan ko,/0 ; pero hindi ko/1 ; kayang magsalita./2

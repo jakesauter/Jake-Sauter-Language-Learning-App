@@ -307,3 +307,27 @@ ja: そして今は{soshite ima wa}/0 ; ピューマ{pyūma}/2 ; だ！{da}/1
 = 2170 What a genius!
 vi: Đúng là/0 ; thiên tài!/1
 ja: なんて{nante}/0 ; 天才！{tensai}/1
+= 2171 One bowl of congee, please!
+vi: Cho tôi/2 ; một bát/0 ; cháo!/1
+ja: お粥{okayu}/1 ; 一杯{ippai}/0 ; お願いします！{onegai shimasu}/2
+= 2172 Congee.
+vi: Cháo./0
+ja: お粥。{okayu}/0
+= 2173 This is for you.
+vi: Cái này/0 ; là/1 ; cho bạn./2
+ja: これは{kore wa}/0 ; あなたのため{anata no tame}/2 ; です。{desu}/1
+= 2174 You should learn faster, not slower.
+vi: Bạn/0 ; nên/1 ; học nhanh hơn,/2 ; không phải chậm hơn./3
+ja: あなたは{anata wa}/0 ; もっと遅くではなく、{motto osoku de wa naku}/3 ; もっと速く学ぶ{motto hayaku manabu}/2 ; べきです。{beki desu}/1
+= 2175 Hello!
+vi: Xin chào!/0
+ja: こんにちは！{konnichiwa}/0
+= 2176 I'm leaving!
+vi: Tôi đi đây!/0
+ja: もう行くね！{mō iku ne}/0
+= 2177 You already recognize the words.
+vi: Bạn/0 ; đã/1 ; nhận ra/2 ; các từ rồi./3
+ja: あなたは{anata wa}/0 ; もう{mō}/1 ; 単語が{tango ga}/3 ; わかっています。{wakatte imasu}/2
+= 2178 I can understand it, but not speak it.
+vi: Tôi nghe hiểu,/0 ; nhưng không/1 ; nói được./2
+ja: 聞いてわかるけど、{kiite wakaru kedo}/0 ; 話せない。{hanasenai}/1,2

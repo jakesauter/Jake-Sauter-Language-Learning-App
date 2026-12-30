@@ -1,0 +1,81 @@
+@ Cantonese to Mandarin | One bowl of congee, please!
+g: one bowl of / congee, / please
+y: 一碗/jat1 wun2/0 ; 粥啊，/zuk1 aa3/1 ; 唔該！/m4 goi1/2
+m: 一碗/yì wǎn/0 ; 粥，/zhōu/1 ; 麻烦你！/máfan nǐ/2
+t: 一碗/yit55 vɔn55/0 ; 粥啊，/tsək55 a33/1 ; 唔该！/m22 gɔi33/2
+s: ¡Un tazón de/0 ; congee,/1 ; por favor!/2
+f: Un bol de/0 ; congee,/1 ; s'il vous plaît !/2
+d: Eine Schüssel/0 ; Congee,/1 ; bitte!/2
+n: Yes, it's an ad for a course, but the sound links are useful. The number and the measure word are the same: jat1 wun2 and yì wǎn. Only "please" changes: m4 goi1 becomes máfan nǐ.
+
+@ Cantonese to Mandarin | Congee.
+g: congee
+y: 粥。/zuk1/0
+m: 粥。/zhōu/0
+t: 粥。/tsək55/0
+s: Congee./0
+f: Du congee./0
+d: Congee./0
+n: zuk1 becomes zhōu. Mandarin lost the -p, -t and -k endings that Cantonese keeps, so the k disappears. The tone stays high in both.
+nt: 粥 tsək55 is in Stephen Li's dictionary. Taishanese keeps the final k too.
+
+@ Cantonese to Mandarin | This is for you.
+g: this / is / for you
+y: 呢個/ni1 go3/0 ; 係/hai6/1 ; 畀你嘅。/bei2 nei5 ge3/2
+m: 这个/zhège/0 ; 是/shì/1 ; 给你的。/gěi nǐ de/2
+t: 该个/kɔi21 gɔi33/0 ; 系/hai32/1 ; 畀你嘅。/i55 ni33 kɛ33/2
+s: Esto/0 ; es/1 ; para ti./2
+f: C'est/0,1 ; pour toi./2
+d: Das/0 ; ist/1 ; für dich./2
+n: The order is identical, word for word: ni1 go3 = zhège, hai6 = shì, bei2 nei5 ge3 = gěi nǐ de.
+
+@ Cantonese to Mandarin | You should learn faster, not slower.
+g: you / should / learn faster, / not slower
+y: 你/nei5/0 ; 應該/jing1 goi1/1 ; 學得更快，/hok6 dak1 gang3 faai3/2 ; 唔係更慢。/m4 hai6 gang3 maan6/3
+m: 你/nǐ/0 ; 应该/yīnggāi/1 ; 学得更快，/xué de gèng kuài/2 ; 不是更慢。/bú shì gèng màn/3
+t: 你/ni33/0 ; 应该/yein33 kɔi33/1? ; 学快滴，/hɔk32 fai33 nit55/2? ; 唔系慢滴。/m22 hai32 man32 nit55/3?
+s: Deberías/0,1 ; aprender más rápido,/2 ; no más despacio./3
+f: Tu/0 ; devrais/1 ; apprendre plus vite,/2 ; pas plus lentement./3
+d: Du/0 ; solltest/1 ; schneller lernen,/2 ; nicht langsamer./3
+n: jing1 goi1 and yīnggāi, gang3 and gèng, faai3 and kuài, maan6 and màn: once you hear the pairs, they are easy to guess.
+
+@ Cantonese to Mandarin | Hello!
+g: hello
+y: 你好！/nei5 hou2/0
+m: 你好！/nǐ hǎo/0
+t: 你好！/ni33 hɔu55/0
+s: ¡Hola!/0
+f: Bonjour !/0
+d: Hallo!/0
+n: The reel's first example: nei5 hou2 is nǐ hǎo.
+
+@ Cantonese to Mandarin | I'm leaving!
+g: I'm leaving
+y: 走喇！/zau2 laa3/0
+m: 走了！/zǒu le/0
+t: 走啦！/dəu55 la55/0
+s: ¡Me voy!/0
+f: Je m'en vais !/0
+d: Ich gehe jetzt!/0
+n: zau2 laa3 is zǒu le. Sentence-final laa3 and le both say "this is happening now". It can also mean "we're off".
+
+@ Cantonese to Mandarin | You already recognize the words.
+g: you / already / recognize / the words
+y: 你/nei5/0 ; 已經/ji5 ging1/1 ; 認得/jing6 dak1/2 ; 啲字。/di1 zi6/3
+m: 你/nǐ/0 ; 已经/yǐjīng/1 ; 认得/rènde/2 ; 这些字。/zhèxiē zì/3
+t: 你/ni33/0 ; 已经/yi21 gein33/1 ; 认得/ŋin32 ak33/2 ; 该尼字。/kɔi21 nai55 du32/3
+s: Ya/1 ; reconoces/0,2 ; las palabras./3
+f: Tu/0 ; reconnais/2 ; déjà/1 ; les mots./3
+d: Du/0 ; erkennst/2 ; die Wörter/3 ; schon./1
+n: ji5 ging1 is yǐjīng, jing6 dak1 is rènde. Cantonese g and k often turn into j before an i sound in Mandarin.
+nt: 认得 ŋin32 ak33 and 该尼 kɔi21 nai55 "these" are in Stephen Li's dictionary.
+
+@ Cantonese to Mandarin | I can understand it, but not speak it.
+g: I can understand it / but not / speak it
+y: 識聽，/sik1 teng1/0 ; 唔識/m4 sik1/1 ; 講。/gong2/2
+m: 会听，/huì tīng/0 ; 不会/bú huì/1 ; 说。/shuō/2
+t: 识听，/sɛt55 hiaŋ33/0? ; 唔识/m22 sɛt55/1 ; 讲。/gɔŋ55/2
+s: Lo entiendo,/0 ; pero no/1 ; lo hablo./2
+f: Je le comprends,/0 ; mais je ne sais pas/1 ; le parler./2
+d: Ich verstehe es,/0 ; aber ich kann es nicht/1 ; sprechen./2
+n: sik1 teng1, m4 sik1 gong2: "know how to listen, not know how to speak". It's how people describe kids who grew up hearing Cantonese at home.

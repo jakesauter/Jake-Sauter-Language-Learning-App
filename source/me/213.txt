@@ -925,3 +925,75 @@ eg: إيه العبقري ده! || ēh il-ʿabqari da!
 ms: شو هالعبقري! || shu hal-ʿabqari!
 he: איזה{eize}/0 ; גאון!{gaon}/1
 tr: Ne/0 ; dâhi ama!/1
+= 2171 One bowl of congee, please!
+pt: Uma tigela de/0 ; canja de arroz,/1 ; por favor!/2
+fa: یک کاسه{yek kāse}/0 ; کانجی،{kānji}/1 ; لطفاً!{lotfan}/2
+fw: یه کاسه کانجی، لطفاً! || ye kāse kānji, lotfan!
+la: وعاء من{wiʿāʾ min}/0 ; عصيدة الأرز،{ʿaṣīdat al-aruzz}/1 ; من فضلك!{min faḍlik}/2
+eg: طبق كونجي، لو سمحت! || ṭabaʾ kongi, law samaḥt!
+ms: صحن كونجي، إذا بتريد! || ṣaḥn konji, iza bitrīd!
+he: קערת{ke'arat}/0 ; קונג'י,{konji}/1 ; בבקשה!{bevakasha}/2
+tr: Bir kâse/0 ; pirinç lapası,/1 ; lütfen!/2
+= 2172 Congee.
+pt: Canja de arroz./0
+fa: کانجی.{kānji}/0
+fw: کانجی. || kānji.
+la: عصيدة الأرز.{ʿaṣīdat al-aruzz}/0
+eg: كونجي. || kongi.
+ms: كونجي. || konji.
+he: קונג'י.{konji}/0
+tr: Pirinç lapası./0
+= 2173 This is for you.
+pt: Isto/0 ; é/1 ; para você./2
+fa: این{in}/0 ; برای تو{barāye to}/2 ; است.{ast}/1
+fw: این برای توئه. || in barāye to-e.
+la: هذا{hādhā}/0,1 ; لك.{lak}/2
+eg: ده ليك. || da līk.
+ms: هيدا إلك. || hayda ʾilak.
+he: זה{ze}/0,1 ; בשבילך.{bishvilkha}/2
+tr: Bu/0 ; senin için./1,2
+= 2174 You should learn faster, not slower.
+pt: Você/0 ; deveria/1 ; aprender mais rápido,/2 ; não mais devagar./3
+fa: تو{to}/0 ; باید{bāyad}/1 ; سریع‌تر یاد بگیری،{sari'-tar yād begiri}/2 ; نه کندتر.{na kondtar}/3
+fw: باید سریع‌تر یاد بگیری، نه کندتر. || bāyad sari'-tar yād begiri, na kondtar.
+la: يجب أن{yajibu an}/1 ; تتعلم أسرع،{tataʿallama asraʿ}/0,2 ; لا أبطأ.{lā abṭaʾ}/3
+eg: المفروض تتعلم أسرع، مش أبطأ. || il-mafrūḍ titʿallim asraʿ, mish abṭaʾ.
+ms: لازم تتعلم أسرع، مش أبطأ. || lāzim titʿallam asraʿ, mish abṭaʾ.
+he: אתה{ata}/0 ; צריך{tsarikh}/1 ; ללמוד מהר יותר,{lilmod maher yoter}/2 ; לא לאט יותר.{lo le'at yoter}/3
+tr: Daha hızlı/2 ; öğrenmelisin,/0,1 ; daha yavaş değil./3
+= 2175 Hello!
+pt: Olá!/0
+fa: سلام!{salām}/0
+fw: سلام! || salām!
+la: مرحبًا!{marḥaban}/0
+eg: أهلاً! || ahlan!
+ms: مرحبا! || marḥaba!
+he: שלום!{shalom}/0
+tr: Merhaba!/0
+= 2176 I'm leaving!
+pt: Estou indo embora!/0
+fa: دارم می‌روم!{dāram miravam}/0
+fw: دارم می‌رم! || dāram miram!
+la: أنا ذاهب!{anā dhāhib}/0
+eg: أنا ماشي! || ana māshi!
+ms: أنا رايح! || ana rāyiḥ!
+he: אני הולך!{ani holekh}/0
+tr: Ben gidiyorum!/0
+= 2177 You already recognize the words.
+pt: Você/0 ; já/1 ; reconhece/2 ; as palavras./3
+fa: تو{to}/0 ; همین حالا هم{hamin hālā ham}/1 ; کلمات را{kalamāt rā}/3 ; می‌شناسی.{mishenāsi}/2
+fw: تو همین الانم کلمه‌ها رو می‌شناسی. || to hamin al'ānam kalame-hā ro mishnāsi.
+la: أنت{anta}/0 ; تعرف{taʿrifu}/2 ; الكلمات{al-kalimāt}/3 ; بالفعل.{bi-l-fiʿl}/1
+eg: إنت عارف الكلمات أصلاً. || inta ʿārif il-kalimāt aṣlan.
+ms: إنت بتعرف الكلمات أصلاً. || inta btaʿrif il-kalimāt aṣlan.
+he: אתה{ata}/0 ; כבר{kvar}/1 ; מזהה{mezahe}/2 ; את המילים.{et ha-milim}/3
+tr: Kelimeleri/3 ; zaten/1 ; tanıyorsun./0,2
+= 2178 I can understand it, but not speak it.
+pt: Eu entendo,/0 ; mas não/1 ; falo./2
+fa: می‌فهمم،{mifahmam}/0 ; ولی نمی‌توانم{vali nemitavānam}/1 ; حرف بزنم.{harf bezanam}/2
+fw: می‌فهمم، ولی نمی‌تونم حرف بزنم. || mifahmam, vali nemitunam harf bezanam.
+la: أفهمها،{afhamuhā}/0 ; لكن لا{lākin lā}/1 ; أتكلمها.{atakallamuhā}/2
+eg: بفهمها، بس مبتكلمهاش. || bafhamha, bass mabatkallimhāsh.
+ms: بفهمها، بس ما بحكيها. || bifhama, bass ma biḥkīha.
+he: אני מבין,{ani mevin}/0 ; אבל לא{aval lo}/1 ; מדבר.{medaber}/2
+tr: Anlıyorum,/0 ; ama/1 ; konuşamıyorum./1,2
