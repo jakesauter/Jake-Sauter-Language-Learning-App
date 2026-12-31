@@ -230,3 +230,23 @@ it: Lei è/0 ; la mia/1 ; dolce metà./2
 it: Sei/0 ; la mia/1 ; dolce metà./2
 = 2183 And you're mine.
 it: E/0 ; tu/1 ; la mia./2
+= 2184 I need to call my parents.
+it: Devo/0 ; chiamare/1 ; i miei genitori./2
+= 2185 I hug my cat.
+it: Abbraccio/0 ; il mio gatto./1
+= 2186 I saw my brother this weekend.
+it: Ho visto/0 ; mio fratello/1 ; questo fine settimana./2
+= 2187 She kissed her boyfriend.
+it: Lei/0 ; ha baciato/1 ; il suo ragazzo./2
+= 2188 I heard someone talking.
+it: Ho sentito/0 ; qualcuno/1 ; parlare./2
+= 2189 I can't find anybody who can help me.
+it: Non riesco a trovare/0 ; nessuno/1 ; che possa aiutarmi./2
+= 2190 Who did you call?
+it: Chi/0 ; hai chiamato?/1
+= 2191 Who did you invite to the party?
+it: Chi/0 ; hai invitato/1 ; alla festa?/2
+= 2192 I invited a lot of people.
+it: Ho invitato/0 ; molte persone./1
+= 2193 I love my dog.
+it: Amo/0 ; il mio cane./1

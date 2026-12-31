@@ -346,3 +346,33 @@ ja: あなたは{anata wa}/0 ; 私の{watashi no}/1 ; 運命の人です。{unme
 = 2183 And you're mine.
 vi: Và/0 ; anh là/1 ; của em./2
 ja: あなたも{anata mo}/0,1 ; 私の運命の人。{watashi no unmei no hito}/2
+= 2184 I need to call my parents.
+vi: Tôi cần/0 ; gọi điện cho/1 ; bố mẹ tôi./2
+ja: 両親に{ryōshin ni}/2 ; 電話し{denwa shi}/1 ; なきゃ。{nakya}/0
+= 2185 I hug my cat.
+vi: Tôi ôm/0 ; con mèo của tôi./1
+ja: 私は{watashi wa}/0 ; うちの猫を{uchi no neko o}/1 ; 抱きしめる。{dakishimeru}/0
+= 2186 I saw my brother this weekend.
+vi: Tôi đã gặp/0 ; anh trai tôi/1 ; cuối tuần này./2
+ja: この週末、{kono shūmatsu}/2 ; 兄に{ani ni}/1 ; 会った。{atta}/0
+= 2187 She kissed her boyfriend.
+vi: Cô ấy/0 ; đã hôn/1 ; bạn trai./2
+ja: 彼女は{kanojo wa}/0 ; 彼氏に{kareshi ni}/2 ; キスした。{kisu shita}/1
+= 2188 I heard someone talking.
+vi: Tôi nghe thấy/0 ; ai đó/1 ; đang nói chuyện./2
+ja: 誰かが{dareka ga}/1 ; 話しているのが{hanashite iru no ga}/2 ; 聞こえた。{kikoeta}/0
+= 2189 I can't find anybody who can help me.
+vi: Tôi không tìm được/0 ; ai/1 ; có thể giúp tôi./2
+ja: 手伝ってくれる{tetsudatte kureru}/2 ; 人が{hito ga}/1 ; 見つからない。{mitsukaranai}/0
+= 2190 Who did you call?
+vi: Bạn đã gọi cho/1 ; ai?/0
+ja: 誰に{dare ni}/0 ; 電話したの？{denwa shita no}/1
+= 2191 Who did you invite to the party?
+vi: Bạn đã mời/1 ; những ai/0 ; đến bữa tiệc?/2
+ja: パーティーに{pātī ni}/2 ; 誰を{dare o}/0 ; 招待したの？{shōtai shita no}/1
+= 2192 I invited a lot of people.
+vi: Tôi đã mời/0 ; rất nhiều người./1
+ja: たくさんの人を{takusan no hito o}/1 ; 招待した。{shōtai shita}/0
+= 2193 I love my dog.
+vi: Tôi yêu/0 ; con chó của tôi./1
+ja: うちの犬が{uchi no inu ga}/1 ; 大好き。{daisuki}/0

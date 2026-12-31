@@ -230,3 +230,23 @@ tl: Siya/0 ; ang/2 ; aking/1 ; kabiyak./2
 tl: Ikaw/0 ; ang/2 ; aking/1 ; kabiyak./2
 = 2183 And you're mine.
 tl: At/0 ; ikaw/1 ; ang akin./2
+= 2184 I need to call my parents.
+tl: Kailangan kong/0 ; tawagan/1 ; ang mga magulang ko./2
+= 2185 I hug my cat.
+tl: Niyayakap ko/0 ; ang pusa ko./1
+= 2186 I saw my brother this weekend.
+tl: Nakita ko/0 ; ang kapatid kong lalaki/1 ; nitong weekend./2
+= 2187 She kissed her boyfriend.
+tl: Hinalikan/1 ; niya/0 ; ang boyfriend niya./2
+= 2188 I heard someone talking.
+tl: Narinig kong/0 ; may/1 ; nagsasalita./2
+= 2189 I can't find anybody who can help me.
+tl: Wala akong mahanap na/0 ; sinuman/1 ; na makakatulong sa akin./2
+= 2190 Who did you call?
+tl: Sino/0 ; ang tinawagan mo?/1
+= 2191 Who did you invite to the party?
+tl: Sino-sino/0 ; ang inimbita mo/1 ; sa party?/2
+= 2192 I invited a lot of people.
+tl: Nag-imbita ako/0 ; ng maraming tao./1
+= 2193 I love my dog.
+tl: Mahal ko/0 ; ang aso ko./1

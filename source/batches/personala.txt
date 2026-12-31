@@ -1,0 +1,103 @@
+@ The Personal A | I need to call my parents.
+g: I need / to call / my parents
+y: 我要/ngo5 jiu3/0 ; 打電話畀/daa2 din6 waa2 bei2/1 ; 我爸爸媽媽。/ngo5 baa4 baa1 maa4 maa1/2
+m: 我要/wǒ yào/0 ; 打电话给/dǎ diànhuà gěi/1 ; 我爸爸妈妈。/wǒ bàba māma/2
+t: 我要/ŋɔi33 yiau33/0 ; 打电话畀/a55 ein32 va325 i55/1 ; 我父母。/ŋɔi33 fu32 mu21/2
+s: Necesito/0 ; llamar/1 ; a mis padres./2
+f: Je dois/0 ; appeler/1 ; mes parents./2
+d: Ich muss/0 ; meine Eltern/2 ; anrufen./1
+n: The personal a: when a person receives the action, Spanish puts a before them. Not "llamar mis padres" but llamar a mis padres. English has nothing like it.
+nt: 打电话 a55 ein32 va325 and 父母 fu32 mu21 are in Stephen Li's dictionary.
+
+@ The Personal A | I hug my cat.
+g: I hug / my cat
+y: 我攬住/ngo5 laam2 zyu6/0 ; 我隻貓。/ngo5 zek3 maau1/1
+m: 我抱着/wǒ bàozhe/0 ; 我的猫。/wǒ de māo/1
+t: 我揽/ŋɔi33 lam55/0 ; 我只猫。/ŋɔi33 dziak33 miu55/1
+s: Abrazo/0 ; a mi gato./1
+f: Je serre/0 ; mon chat dans mes bras./0,1
+d: Ich umarme/0 ; meine Katze./1
+n: Pets count as people: abrazo a mi gato. A thing gets no a: abrazo la almohada, "I hug the pillow".
+nt: 揽 lam55 "to hug" is in Stephen Li's dictionary.
+
+@ The Personal A | I saw my brother this weekend.
+g: I saw / my brother / this weekend
+y: 我/ngo5/0 ; 呢個週末/ni1 go3 zau1 mut6/2 ; 見到/gin3 dou2/0 ; 我哥哥。/ngo5 go4 go1/1
+m: 我/wǒ/0 ; 这个周末/zhège zhōumò/2 ; 见到了/jiàndào le/0 ; 我哥哥。/wǒ gēge/1
+t: 我/ŋɔi33/0 ; 今个周末/gim33 gɔi33 dziu33 mut32/2? ; 见到/gein33 au33/0 ; 我哥哥。/ŋɔi33 gɔ33 gɔ55/1?
+s: Yo vi/0 ; a mi hermano/1 ; este fin de semana./2
+f: J'ai vu/0 ; mon frère/1 ; ce week-end./2
+d: Ich habe/0 ; meinen Bruder/1 ; dieses Wochenende/2 ; gesehen./0
+n: Who is being seen? A person, so vi a mi hermano. Chinese has to say which brother: go4 go1 and gēge are an older one.
+
+@ The Personal A | She kissed her boyfriend.
+g: she / kissed / her boyfriend
+y: 佢/keoi5/0 ; 錫咗/sek3 zo2/1 ; 佢男朋友。/keoi5 naam4 pang4 jau5/2
+m: 她/tā/0 ; 亲了/qīn le/1 ; 她男朋友。/tā nánpéngyou/2
+t: 佢/kui33/0 ; 锡咗/ɬiak33 dɔ55/1? ; 佢男朋友。/kui33 nam22 paŋ22 yiu21/2
+s: Ella/0 ; besó/1 ; a su novio./2
+f: Elle/0 ; a embrassé/1 ; son copain./2
+d: Sie/0 ; hat/1 ; ihren Freund/2 ; geküsst./1
+n: sek3 is the everyday Cantonese word for "kiss"; it also means to dote on someone. Mandarin uses qīn.
+
+@ The Personal A | I heard someone talking.
+g: I heard / someone / talking
+y: 我聽到/ngo5 teng1 dou2/0 ; 有人/jau5 jan4/1 ; 講嘢。/gong2 je5/2
+m: 我听到/wǒ tīngdào/0 ; 有人/yǒu rén/1 ; 说话。/shuōhuà/2
+t: 我听到/ŋɔi33 hiaŋ33 au55/0 ; 有人/yiu33 ŋin22/1 ; 讲嘢。/gɔŋ55 yia33/2?
+s: Oí/0 ; a alguien/1 ; hablando./2
+f: J'ai entendu/0 ; quelqu'un/1 ; parler./2
+d: Ich habe/0 ; jemanden/1 ; sprechen/2 ; gehört./0
+n: It doesn't matter that we don't know who: alguien is still a person, so it gets the a.
+
+@ The Personal A | I can't find anybody who can help me.
+g: I can't find / anybody / who can help me
+y: 我搵唔到/ngo5 wan2 m4 dou2/0 ; 可以幫我嘅/ho2 ji5 bong1 ngo5 ge3/2 ; 人。/jan4/1
+m: 我找不到/wǒ zhǎo bu dào/0 ; 可以帮我的/kěyǐ bāng wǒ de/2 ; 人。/rén/1
+t: 我揾唔到/ŋɔi33 vun55 m22 ɔu55/0 ; 可以帮我嘅/hɔ55 yi21 bɔŋ33 ŋɔi33 kɛ33/2? ; 人。/ŋin22/1
+s: No puedo encontrar/0 ; a nadie/1 ; que me pueda ayudar./2
+f: Je ne trouve/0 ; personne/1 ; qui puisse m'aider./2
+d: Ich finde/0 ; niemanden,/1 ; der mir helfen kann./2
+n: Even "nobody" takes the a: a nadie. Spanish also doubles the negative: no puedo … a nadie.
+
+@ The Personal A | Who did you call?
+g: who / did you call
+y: 你打咗電話/nei5 daa2 zo2 din6 waa2/1 ; 畀邊個？/bei2 bin1 go3/0
+m: 你打电话/nǐ dǎ diànhuà/1 ; 给谁了？/gěi shéi le/0
+t: 你打电话/ni33 a55 ein32 va325/1 ; 畀阿谁？/i55 a33 sui215/0
+s: ¿A quién/0 ; llamaste?/1
+f: Qui/0 ; as-tu appelé ?/1
+d: Wen/0 ; hast du angerufen?/1
+n: The a moves to the front of the question, like old-fashioned "To whom did you call?". German does something similar: wen, not wer.
+nt: 阿谁 a33 sui215 "who" is in Stephen Li's dictionary.
+
+@ The Personal A | Who did you invite to the party?
+g: who / did you invite / to the party
+y: 你請咗/nei5 ceng2 zo2/1 ; 邊個/bin1 go3/0 ; 嚟派對？/lai4 paai3 deoi3/2
+m: 你请了/nǐ qǐng le/1 ; 谁/shéi/0 ; 来派对？/lái pàiduì/2
+t: 你请咗/ni33 tiaŋ55 dɔ55/1? ; 阿谁/a33 sui215/0 ; 来派对？/lɔi22 pai33 ui33/2?
+s: ¿A quiénes/0 ; invitaste/1 ; a la fiesta?/2
+f: Qui/0 ; as-tu invité/1 ; à la fête ?/2
+d: Wen/0 ; hast du/1 ; zur Party/2 ; eingeladen?/1
+n: Quiénes is the plural of quién, for when you expect several people. The second a (a la fiesta) is the ordinary "to".
+
+@ The Personal A | I invited a lot of people.
+g: I invited / a lot of people
+y: 我請咗/ngo5 ceng2 zo2/0 ; 好多人。/hou2 do1 jan4/1
+m: 我请了/wǒ qǐng le/0 ; 好多人。/hǎo duō rén/1
+t: 我请咗/ŋɔi33 tiaŋ55 dɔ55/0? ; 好多人。/hɔu55 ɔ335 ŋin22/1
+s: Invité/0 ; a muchas personas./1
+f: J'ai invité/0 ; beaucoup de gens./1
+d: Ich habe/0 ; viele Leute/1 ; eingeladen./0
+n: hou2 do1 jan4 and hǎo duō rén are the same three words.
+nt: 请 tiaŋ55 "invite" and 好多 hɔu55 ɔ335 "a lot" are in Stephen Li's dictionary.
+
+@ The Personal A | I love my dog.
+g: I love / my dog
+y: 我愛/ngo5 oi3/0 ; 我隻狗。/ngo5 zek3 gau2/1
+m: 我爱/wǒ ài/0 ; 我的狗。/wǒ de gǒu/1
+t: 我爱/ŋɔi33 ɔi33/0 ; 我只狗。/ŋɔi33 dziak33 gəu55/1
+s: Amo/0 ; a mi perro./1
+f: J'adore/0 ; mon chien./1
+d: Ich liebe/0 ; meinen Hund./1
+n: The recipe: subject + verb + a + person or pet. Hebrew has a small word like this too (et), and so does Persian (rā), but theirs work for things as well.

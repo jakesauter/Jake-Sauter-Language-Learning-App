@@ -1042,3 +1042,93 @@ eg: وإنتي نصي أنا. || w inti nuṣṣi ana.
 ms: وإنتي نصي أنا. || w inti nuṣṣi ana.
 he: ו{ve-}/0 ; את{at}/1 ; שלי.{sheli}/2
 tr: Sen de/0,1 ; benimsin./2
+= 2184 I need to call my parents.
+pt: Preciso/0 ; ligar/1 ; para os meus pais./2
+fa: باید{bāyad}/0 ; به پدر و مادرم{be pedar o mādaram}/2 ; زنگ بزنم.{zang bezanam}/1
+fw: باید به پدر و مادرم زنگ بزنم. || bāyad be pedar o mādaram zang bezanam.
+la: يجب أن{yajibu an}/0 ; أتصل{attaṣila}/1 ; بوالديّ.{bi-wālidayya}/2
+eg: لازم أكلم أهلي. || lāzim akallim ahli.
+ms: لازم إتصل بأهلي. || lāzim ittiṣil bi-ahli.
+he: אני צריך{ani tsarikh}/0 ; להתקשר{lehitkasher}/1 ; להורים שלי.{la-horim sheli}/2
+tr: Annemle babamı/2 ; aramam/1 ; lazım./0
+= 2185 I hug my cat.
+pt: Eu abraço/0 ; o meu gato./1
+fa: گربه‌ام را{gorbe-am rā}/1 ; بغل می‌کنم.{baghal mikonam}/0
+fw: گربه‌مو بغل می‌کنم. || gorbamo baghal mikonam.
+la: أعانق{uʿāniqu}/0 ; قطتي.{qiṭṭatī}/1
+eg: بحضن قطتي. || baḥḍun ʾuṭṭiti.
+ms: بغمر بسينتي. || bighmur bsaynti.
+he: אני מחבק{ani mekhabek}/0 ; את החתול שלי.{et he-khatul sheli}/1
+tr: Kedime/1 ; sarılıyorum./0
+= 2186 I saw my brother this weekend.
+pt: Eu vi/0 ; o meu irmão/1 ; neste fim de semana./2
+fa: این آخر هفته{in ākhar-e hafte}/2 ; برادرم را{barādaram rā}/1 ; دیدم.{didam}/0
+fw: این آخر هفته داداشمو دیدم. || in ākhar-e hafte dādāshamo didam.
+la: رأيت{raʾaytu}/0 ; أخي{akhī}/1 ; في عطلة نهاية الأسبوع.{fī ʿuṭlat nihāyat al-usbūʿ}/2
+eg: شفت أخويا الويك إند ده. || shuft akhūya l-wīk end da.
+ms: شفت أخي بهالويك إند. || shift akhi b-hal-wīk end.
+he: ראיתי{ra'iti}/0 ; את אח שלי{et akh sheli}/1 ; בסוף השבוע.{be-sof ha-shavua}/2
+tr: Bu hafta sonu/2 ; erkek kardeşimi/1 ; gördüm./0
+= 2187 She kissed her boyfriend.
+pt: Ela/0 ; beijou/1 ; o namorado./2
+fa: او{u}/0 ; دوست‌پسرش را{dust-pesarash rā}/2 ; بوسید.{busid}/1
+fw: اون دوست‌پسرشو بوسید. || un dust-pesaresho busid.
+la: هي{hiya}/0 ; قبّلت{qabbalat}/1 ; حبيبها.{ḥabībahā}/2
+eg: هي باست حبيبها. || hiyya bāsit ḥabibha.
+ms: هي باست حبيبها. || hiyye bāset ḥabība.
+he: היא{hi}/0 ; נישקה{nishka}/1 ; את החבר שלה.{et he-khaver shela}/2
+tr: O/0 ; erkek arkadaşını/2 ; öptü./1
+= 2188 I heard someone talking.
+pt: Ouvi/0 ; alguém/1 ; falando./2
+fa: شنیدم{shenidam}/0 ; کسی{kasi}/1 ; حرف می‌زد.{harf mizad}/2
+fw: شنیدم یکی حرف می‌زد. || shenidam yeki harf mizad.
+la: سمعت{samiʿtu}/0 ; شخصًا{shakhṣan}/1 ; يتكلم.{yatakallam}/2
+eg: سمعت حد بيتكلم. || simiʿt ḥadd biyitkallim.
+ms: سمعت حدا عم يحكي. || smiʿt ḥada ʿam yiḥki.
+he: שמעתי{shamati}/0 ; מישהו{mishehu}/1 ; מדבר.{medaber}/2
+tr: Birinin/1 ; konuştuğunu/2 ; duydum./0
+= 2189 I can't find anybody who can help me.
+pt: Não consigo encontrar/0 ; ninguém/1 ; que possa me ajudar./2
+fa: نمی‌توانم{nemitavānam}/0 ; کسی را{kasi rā}/1 ; پیدا کنم{peydā konam}/0 ; که بتواند کمکم کند.{ke betavānad komakam konad}/2
+fw: کسی رو پیدا نمی‌کنم که بتونه کمکم کنه. || kasi ro peydā nemikonam ke betune komakam kone.
+la: لا أجد{lā ajidu}/0 ; أحدًا{aḥadan}/1 ; يمكنه مساعدتي.{yumkinuhu musāʿadatī}/2
+eg: مش لاقي حد يقدر يساعدني. || mish lāʾi ḥadd yiʾdar yisāʿidni.
+ms: مش عم لاقي حدا يقدر يساعدني. || mish ʿam lāʾi ḥada yiʾdar ysāʿidni.
+he: אני לא מוצא{ani lo motse}/0 ; אף אחד{af ekhad}/1 ; שיכול לעזור לי.{she-yakhol la'azor li}/2
+tr: Bana yardım edebilecek/2 ; kimseyi/1 ; bulamıyorum./0
+= 2190 Who did you call?
+pt: Para quem/0 ; você ligou?/1
+fa: به کی{be ki}/0 ; زنگ زدی؟{zang zadi}/1
+fw: به کی زنگ زدی؟ || be ki zang zadi?
+la: بمن{bi-man}/0 ; اتصلت؟{ittaṣalta}/1
+eg: كلمت مين؟ || kallimt mīn?
+ms: بمين اتصلت؟ || b-mīn ittaṣalt?
+he: למי{le-mi}/0 ; התקשרת?{hitkasharta}/1
+tr: Kimi/0 ; aradın?/1
+= 2191 Who did you invite to the party?
+pt: Quem/0 ; você convidou/1 ; para a festa?/2
+fa: چه کسانی را{che kasāni rā}/0 ; به مهمانی{be mehmāni}/2 ; دعوت کردی؟{da'vat kardi}/1
+fw: کیا رو به مهمونی دعوت کردی؟ || kiyā ro be mehmuni da'vat kardi?
+la: من{man}/0 ; دعوت{daʿawta}/1 ; إلى الحفلة؟{ilā l-ḥafla}/2
+eg: عزمت مين على الحفلة؟ || ʿazamt mīn ʿala l-ḥafla?
+ms: مين عزمت عالحفلة؟ || mīn ʿazamt ʿa-l-ḥafle?
+he: את מי{et mi}/0 ; הזמנת{hizmanta}/1 ; למסיבה?{la-mesiba}/2
+tr: Partiye/2 ; kimleri/0 ; davet ettin?/1
+= 2192 I invited a lot of people.
+pt: Convidei/0 ; muitas pessoas./1
+fa: آدم‌های زیادی را{ādam-hā-ye ziyādi rā}/1 ; دعوت کردم.{da'vat kardam}/0
+fw: خیلیا رو دعوت کردم. || kheyliyā ro da'vat kardam.
+la: دعوت{daʿawtu}/0 ; أشخاصًا كثيرين.{ashkhāṣan kathīrīn}/1
+eg: عزمت ناس كتير. || ʿazamt nās kitīr.
+ms: عزمت كتير ناس. || ʿazamt ktīr nās.
+he: הזמנתי{hizmanti}/0 ; הרבה אנשים.{harbe anashim}/1
+tr: Bir sürü insan/1 ; davet ettim./0
+= 2193 I love my dog.
+pt: Eu amo/0 ; o meu cachorro./1
+fa: سگم را{sagam rā}/1 ; دوست دارم.{dust dāram}/0
+fw: سگمو دوست دارم. || sagamo dust dāram.
+la: أحب{uḥibbu}/0 ; كلبي.{kalbī}/1
+eg: بحب كلبي. || baḥibb kalbi.
+ms: بحب كلبي. || bḥibb kalbi.
+he: אני אוהב{ani ohev}/0 ; את הכלב שלי.{et ha-kelev sheli}/1
+tr: Köpeğimi/1 ; seviyorum./0

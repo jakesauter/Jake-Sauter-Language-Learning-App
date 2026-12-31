@@ -1064,5 +1064,57 @@
    11.9,
    "es"
   ]
+ },
+ "De4YiJHxR9v": {
+  "I need to call my parents.": [
+   40.8,
+   43.6,
+   "es"
+  ],
+  "I saw my brother this weekend.": [
+   66.2,
+   69.2,
+   "es"
+  ],
+  "She kissed her boyfriend.": [
+   82.4,
+   84.2,
+   "es"
+  ],
+  "I heard someone talking.": [
+   95.2,
+   97.2,
+   "es"
+  ],
+  "I can't find anybody who can help me.": [
+   99.3,
+   102.6,
+   "es"
+  ],
+  "Who did you call?": [
+   121.8,
+   123.3,
+   "es"
+  ],
+  "Who did you invite to the party?": [
+   128.1,
+   130.3,
+   "es"
+  ],
+  "I invited a lot of people.": [
+   137.3,
+   139.4,
+   "es"
+  ],
+  "I love my dog.": [
+   147.1,
+   149.0,
+   "es"
+  ],
+  "I hug my cat.": [
+   36,
+   40,
+   "es"
+  ]
  }
 }
