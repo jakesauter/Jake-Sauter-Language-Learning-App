@@ -997,3 +997,48 @@ eg: بفهمها، بس مبتكلمهاش. || bafhamha, bass mabatkallimhāsh.
 ms: بفهمها، بس ما بحكيها. || bifhama, bass ma biḥkīha.
 he: אני מבין,{ani mevin}/0 ; אבל לא{aval lo}/1 ; מדבר.{medaber}/2
 tr: Anlıyorum,/0 ; ama/1 ; konuşamıyorum./1,2
+= 2179 When you find your perfect match...
+pt: Quando/0 ; você encontra/1 ; seu par perfeito.../2
+fa: وقتی{vaghti}/0 ; نیمهٔ گمشده‌ات را{nime-ye gomshode-at rā}/2 ; پیدا می‌کنی...{peydā mikoni}/1
+fw: وقتی نیمهٔ گمشده‌تو پیدا می‌کنی... || vaghti nime-ye gomshodato peydā mikoni...
+la: عندما{ʿindamā}/0 ; تجد{tajidu}/1 ; شريكك المثالي...{sharīkaka al-mithālī}/2
+eg: لما تلاقي نصك التاني... || lamma tlāʾi nuṣṣak it-tāni...
+ms: لما تلاقي نصك التاني... || lamma tlāʾi nuṣṣak it-tāni...
+he: כש{kshe-}/0 ; אתה מוצא{ata motse}/1 ; את ההתאמה המושלמת...{et ha-hat'ama ha-mushlemet}/2
+tr: Ruh eşini/2 ; bulduğun/1 ; zaman.../0
+= 2180 She's my half orange.
+pt: Ela é/0 ; a minha/1 ; metade da laranja./2
+fa: او{u}/0 ; نصفه پرتقال{nesfe porteghāl-e}/2 ; من{man}/1 ; است.{ast}/0
+fw: اون نصفه پرتقال منه. || un nesfe porteghāl-e mane.
+la: هي{hiya}/0 ; نصف برتقالتي.{niṣfu burtuqālatī}/1,2
+eg: هي نص برتقانتي. || hiyya nuṣṣ burtuʾanti.
+ms: هي نص برتقانتي. || hiyye nuṣṣ burdʾānti.
+he: היא{hi}/0 ; חצי התפוז{khatsi ha-tapuz}/2 ; שלי.{sheli}/1
+tr: O/0 ; benim/1 ; yarım portakalım./2
+= 2181 She's my other half.
+pt: Ela é/0 ; a minha/1 ; cara-metade./2
+fa: او{u}/0 ; نیمهٔ گمشدهٔ{nime-ye gomshode-ye}/2 ; من{man}/1 ; است.{ast}/0
+fw: اون نیمهٔ گمشدهٔ منه. || un nime-ye gomshode-ye mane.
+la: هي{hiya}/0 ; نصفي{niṣfī}/1 ; الآخر.{al-ākhar}/2
+eg: هي نصي التاني. || hiyya nuṣṣi t-tāni.
+ms: هي نصي التاني. || hiyye nuṣṣi t-tāni.
+he: היא{hi}/0 ; החצי השני{ha-khetsi ha-sheni}/2 ; שלי.{sheli}/1
+tr: O/0 ; benim/1 ; diğer yarım./2
+= 2182 You're my other half.
+pt: Você é/0 ; a minha/1 ; cara-metade./2
+fa: تو{to}/0 ; نیمهٔ گمشدهٔ{nime-ye gomshode-ye}/2 ; من{man}/1 ; هستی.{hasti}/0
+fw: تو نیمهٔ گمشدهٔ منی. || to nime-ye gomshode-ye mani.
+la: أنت{anta}/0 ; نصفي{niṣfī}/1 ; الآخر.{al-ākhar}/2
+eg: إنت نصي التاني. || inta nuṣṣi t-tāni.
+ms: إنت نصي التاني. || inta nuṣṣi t-tāni.
+he: אתה{ata}/0 ; החצי השני{ha-khetsi ha-sheni}/2 ; שלי.{sheli}/1
+tr: Sen/0 ; benim/1 ; diğer yarımsın./2
+= 2183 And you're mine.
+pt: E/0 ; você é/1 ; a minha./2
+fa: و{va}/0 ; تو هم{to ham}/1 ; مال منی.{māl-e mani}/2
+fw: تو هم مال منی. || to ham māl-e mani.
+la: و{wa}/0 ; أنتِ{anti}/1 ; نصفي.{niṣfī}/2
+eg: وإنتي نصي أنا. || w inti nuṣṣi ana.
+ms: وإنتي نصي أنا. || w inti nuṣṣi ana.
+he: ו{ve-}/0 ; את{at}/1 ; שלי.{sheli}/2
+tr: Sen de/0,1 ; benimsin./2

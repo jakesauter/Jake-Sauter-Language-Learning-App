@@ -220,3 +220,13 @@ it: Me ne vado!/0
 it: Riconosci/0,2 ; già/1 ; le parole./3
 = 2178 I can understand it, but not speak it.
 it: Lo capisco,/0 ; ma non/1 ; lo parlo./2
+= 2179 When you find your perfect match...
+it: Quando/0 ; trovi/1 ; la tua anima gemella.../2
+= 2180 She's my half orange.
+it: Lei è/0 ; la mia/1 ; mezza arancia./2
+= 2181 She's my other half.
+it: Lei è/0 ; la mia/1 ; dolce metà./2
+= 2182 You're my other half.
+it: Sei/0 ; la mia/1 ; dolce metà./2
+= 2183 And you're mine.
+it: E/0 ; tu/1 ; la mia./2

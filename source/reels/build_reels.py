@@ -205,6 +205,7 @@ def rom_of(text, lang):
 
 
 # hand timings (from on-screen captions) for reels in a language the matcher can't hear: {reel: {english: [t0, t1]}}
+# a third item names the language spoken there ([t0, t1, "es"]) and makes the hand timing win over the matcher
 cue_times = json.load(open(os.path.join(HERE, "cue_times.json"), encoding = "utf-8")) if os.path.exists(os.path.join(HERE, "cue_times.json")) else {}
 line_en = json.load(open(os.path.join(HERE, "line_en.json"), encoding = "utf-8")) if os.path.exists(os.path.join(HERE, "line_en.json")) else {}
 by_topic = {}
@@ -225,6 +226,8 @@ for topic, link in TOPIC_VIDEO.items():
     cues, after = [], 0
     for i in cards:
         p = PHRASES[i]
+        if len(cue_times.get(reel_id, {}).get(p["en"], [])) > 2:
+            continue
         spot = place_card(p, seq, after, heard.get("lang"))
         if not spot:
             continue
@@ -243,8 +246,9 @@ for topic, link in TOPIC_VIDEO.items():
     for i in cards:
         t = cue_times.get(reel_id, {}).get(PHRASES[i]["en"])
         if t and i not in placed:
-            count = len(card_tokens(PHRASES[i], "yue"))
-            cues.append({"p": i, "t0": t[0], "t1": t[1], "q": 1.0, "lang": "yue", "chunks": fill_chunks(None, t[0], t[1], count)})
+            said = t[2] if len(t) > 2 else "yue"
+            count = len(card_tokens(PHRASES[i], said))
+            cues.append({"p": i, "t0": t[0], "t1": t[1], "q": 1.0, "lang": said, "chunks": fill_chunks(None, t[0], t[1], count)})
     cues.sort(key = lambda c: c["t0"])
     # the reel's Chinese: what Whisper heard, else whichever line matched more often, else Cantonese
     votes = [c["lang"] for c in cues if c["lang"] in ("yue", "cmn")]

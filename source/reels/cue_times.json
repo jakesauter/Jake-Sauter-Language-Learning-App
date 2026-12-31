@@ -1040,5 +1040,29 @@
    117.9,
    120.8
   ]
+ },
+ "DhGTUt6BLU0": {
+  "When you find your perfect match...": [
+   0.7,
+   2.4
+  ],
+  "She's my half orange.": [
+   4.4,
+   5.7
+  ],
+  "She's my other half.": [
+   6.8,
+   8.1
+  ],
+  "You're my other half.": [
+   8.3,
+   10.0,
+   "es"
+  ],
+  "And you're mine.": [
+   10.2,
+   11.9,
+   "es"
+  ]
  }
 }

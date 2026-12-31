@@ -331,3 +331,18 @@ ja: あなたは{anata wa}/0 ; もう{mō}/1 ; 単語が{tango ga}/3 ; わかっ
 = 2178 I can understand it, but not speak it.
 vi: Tôi nghe hiểu,/0 ; nhưng không/1 ; nói được./2
 ja: 聞いてわかるけど、{kiite wakaru kedo}/0 ; 話せない。{hanasenai}/1,2
+= 2179 When you find your perfect match...
+vi: Khi/0 ; bạn tìm được/1 ; một nửa hoàn hảo.../2
+ja: ぴったりの相手を{pittari no aite o}/2 ; 見つけた{mitsuketa}/1 ; 時……{toki}/0
+= 2180 She's my half orange.
+vi: Cô ấy là/0 ; nửa quả cam/2 ; của tôi./1
+ja: 彼女は{kanojo wa}/0 ; 私の{watashi no}/1 ; オレンジの片割れです。{orenji no kataware desu}/2
+= 2181 She's my other half.
+vi: Cô ấy là/0 ; một nửa/2 ; của tôi./1
+ja: 彼女は{kanojo wa}/0 ; 私の{watashi no}/1 ; 運命の人です。{unmei no hito desu}/2
+= 2182 You're my other half.
+vi: Em là/0 ; một nửa/2 ; của anh./1
+ja: あなたは{anata wa}/0 ; 私の{watashi no}/1 ; 運命の人です。{unmei no hito desu}/2
+= 2183 And you're mine.
+vi: Và/0 ; anh là/1 ; của em./2
+ja: あなたも{anata mo}/0,1 ; 私の運命の人。{watashi no unmei no hito}/2

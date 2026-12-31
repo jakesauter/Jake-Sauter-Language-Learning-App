@@ -1,0 +1,51 @@
+@ My Half Orange | When you find your perfect match...
+g: when / you find / your perfect match
+y: 當/dong1/0 ; 你搵到/nei5 wan2 dou2/1 ; 最啱你嗰個人……/zeoi3 ngaam1 nei5 go2 go3 jan4/2
+m: 当/dāng/0 ; 你找到/nǐ zhǎodào/1 ; 最适合你的那个人……/zuì shìhé nǐ de nàge rén/2
+t: 当/ɔŋ33/0? ; 你揾到/ni33 vun55 ɔu55/1 ; 最啱你个人……/dui33 ŋam55 ni33 gɔi33 ŋin22/2?
+s: Cuando/0 ; encuentras/1 ; a tu pareja perfecta.../2
+f: Quand/0 ; tu trouves/1 ; ta moitié parfaite.../2
+d: Wenn/0 ; du/1 ; deinen perfekten Partner/2 ; findest .../1
+n: From the drawing series "Spanish, literally". The half orange tries a watermelon and a lemon before it finds its match.
+
+@ My Half Orange | She's my half orange.
+g: she's / my / half orange
+y: 佢係/keoi5 hai6/0 ; 我嘅/ngo5 ge3/1 ; 半個橙。/bun3 go3 caang2/2
+m: 她是/tā shì/0 ; 我的/wǒ de/1 ; 半个橙子。/bàn ge chéngzi/2
+t: 佢系/kui33 hai32/0 ; 我个/ŋɔi33 gɔi33/1 ; 半个橙。/bɔn33 gɔi33 tsaŋ225/2?
+s: Ella es/0 ; mi/1 ; media naranja./2
+f: C'est/0 ; ma/1 ; demi-orange./2
+d: Sie ist/0 ; meine/1 ; halbe Orange./2
+n: Only Spanish and Portuguese use the orange (media naranja, metade da laranja). In the other languages this is word for word, so it sounds like a joke. The next card has what people really say.
+nt: 橙 tsaŋ225 "orange" is in Stephen Li's dictionary.
+
+@ My Half Orange | She's my other half.
+g: she's / my / other half
+y: 佢係/keoi5 hai6/0 ; 我嘅/ngo5 ge3/1 ; 另一半。/ling6 jat1 bun3/2
+m: 她是/tā shì/0 ; 我的/wǒ de/1 ; 另一半。/lìng yíbàn/2
+t: 佢系/kui33 hai32/0 ; 我个/ŋɔi33 gɔi33/1 ; 另一半。/lein32 yit55 bɔn21/2?
+s: Ella es/0 ; mi/1 ; media naranja./2
+f: C'est/0 ; ma/1 ; moitié./2
+d: Sie ist/0 ; meine/1 ; bessere Hälfte./2
+n: Chinese says "other half" just like English: ling6 jat1 bun3, lìng yíbàn. German says "better half".
+
+@ My Half Orange | You're my other half.
+g: you're / my / other half
+y: 你係/nei5 hai6/0 ; 我嘅/ngo5 ge3/1 ; 另一半。/ling6 jat1 bun3/2
+m: 你是/nǐ shì/0 ; 我的/wǒ de/1 ; 另一半。/lìng yíbàn/2
+t: 你系/ni33 hai32/0 ; 我个/ŋɔi33 gɔi33/1 ; 另一半。/lein32 yit55 bɔn21/2?
+s: Eres/0 ; mi/1 ; media naranja./2
+f: Tu es/0 ; ma/1 ; moitié./2
+d: Du bist/0 ; meine/1 ; bessere Hälfte./2
+n: Eres mi media naranja works for a man or a woman. It is always feminine (la media naranja) because naranja is.
+
+@ My Half Orange | And you're mine.
+g: and / you're / mine
+y: 你/nei5/1 ; 都係/dou1 hai6/0 ; 我嘅。/ngo5 ge3/2
+m: 你/nǐ/1 ; 也是/yě shì/0 ; 我的。/wǒ de/2
+t: 你/ni33/1 ; 都系/u33 hai32/0? ; 我个。/ŋɔi33 gɔi33/2
+s: Y/0 ; tú,/1 ; la mía./2
+f: Et/0 ; toi,/1 ; la mienne./2
+d: Und/0 ; du bist/1 ; meine./2
+n: The reply to the card before. Spanish drops the verb: "and you, mine". La mía matches la media naranja.
+nt: 我个 ŋɔi33 gɔi33 "mine" is in Stephen Li's dictionary.
