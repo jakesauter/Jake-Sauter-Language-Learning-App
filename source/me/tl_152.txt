@@ -250,3 +250,23 @@ tl: Sino-sino/0 ; ang inimbita mo/1 ; sa party?/2
 tl: Nag-imbita ako/0 ; ng maraming tao./1
 = 2193 I love my dog.
 tl: Mahal ko/0 ; ang aso ko./1
+= 2194 Put your hands up in the sky!
+tl: Itaas/0 ; ang mga kamay ninyo/1 ; sa langit!/2
+= 2195 One, two, three, four!
+tl: Isa,/0 ; dalawa,/1 ; tatlo,/2 ; apat!/3
+= 2196 Later, I slowly got better.
+tl: Pagkatapos,/0 ; unti-unti akong/1 ; humusay./2
+= 2197 I'm not done singing yet.
+tl: Hindi pa/2 ; ako/0 ; tapos kumanta./1
+= 2198 I'm not afraid of a challenge.
+tl: Hindi takot/1 ; ako/0 ; sa hamon./2
+= 2199 Study hard and improve every day!
+tl: Mag-aral nang mabuti/0 ; at humusay/1 ; araw-araw!/2
+= 2200 Like lamb skewers on the street.
+tl: Parang/0 ; inihaw na tupa sa tuhog/1 ; sa kalye./2
+= 2201 Let's dance like crazy!
+tl: Tara,/0 ; sumayaw tayo/1 ; na parang baliw!/2
+= 2202 Everybody, jump around together!
+tl: Lahat,/0 ; tumalon/1 ; nang sabay-sabay!/2
+= 2203 Happy New Year!
+tl: Manigong/0 ; Bagong Taon!/1

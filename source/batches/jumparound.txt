@@ -1,0 +1,102 @@
+@ Jump Around in Chinese | Put your hands up in the sky!
+g: put / your hands / up in the sky
+y: 將/zoeng1/0 ; 你哋嘅手/nei5 dei6 ge3 sau2/1 ; 舉上天！/geoi2 soeng5 tin1/2
+m: 把/bǎ/0 ; 你们的手/nǐmen de shǒu/1 ; 举到天上！/jǔ dào tiān shàng/2
+t: 举/gui55/0 ; 偌个手/niak21 gɔi33 siu55/1? ; 上天！/siaŋ33 hein33/2?
+s: ¡Pongan/0 ; las manos/1 ; en el cielo!/2
+f: Mettez/0 ; les mains/1 ; en l'air !/2
+d: Streckt/0 ; die Hände/1 ; in den Himmel!/2
+n: A New Year's show at the Comedy Cellar: a comedian raps "Jump Around" in Mandarin. bǎ moves the object before the verb: "take your hands, raise them to the sky".
+nt: 举 gui55 "raise one's hand" and 手 siu55 are in Stephen Li's dictionary.
+
+@ Jump Around in Chinese | One, two, three, four!
+g: one / two / three / four
+y: 一、/jat1/0 ; 二、/ji6/1 ; 三、/saam1/2 ; 四！/sei3/3
+m: 一、/yī/0 ; 二、/èr/1 ; 三、/sān/2 ; 四！/sì/3
+t: 一、/yit55/0 ; 二、/ŋi32/1 ; 三、/ɬam33/2 ; 四！/ɬi33/3
+s: ¡Uno,/0 ; dos,/1 ; tres,/2 ; cuatro!/3
+f: Un,/0 ; deux,/1 ; trois,/2 ; quatre !/3
+d: Eins,/0 ; zwei,/1 ; drei,/2 ; vier!/3
+nt: All four numbers are in Stephen Li's dictionary. Taishanese says 三 and 四 with ɬ, an airy "hl" sound that Cantonese and Mandarin don't have.
+
+@ Jump Around in Chinese | Later, I slowly got better.
+g: later / I slowly / got better
+y: 後來/hau6 loi4/0 ; 我慢慢/ngo5 maan6 maan2/1 ; 進步咗。/zeon3 bou6 zo2/2
+m: 后来/hòulái/0 ; 我慢慢/wǒ mànmàn/1 ; 提高了。/tígāo le/2
+t: 后来/həu32 lɔi22/0? ; 我慢慢/ŋɔi33 man32 man32/1 ; 进步咗。/din33 bu32 dɔ55/2?
+s: Después,/0 ; poco a poco/1 ; fui mejorando./2
+f: Ensuite,/0 ; petit à petit,/1 ; je me suis amélioré./2
+d: Später/0 ; wurde ich langsam/1 ; besser./2
+n: tígāo = "raise-high", to improve a skill. He's rapping about his own rhymes.
+
+@ Jump Around in Chinese | I'm not done singing yet.
+g: I / am not done singing / yet
+y: 我/ngo5/0 ; 仲未/zung6 mei6/2 ; 唱完。/coeng3 jyun4/1
+m: 我/wǒ/0 ; 还没/hái méi/2 ; 唱完。/chàng wán/1
+t: 我/ŋɔi33/0 ; 还未/van21 mi32/2 ; 唱完。/tsiaŋ33 yɔn22/1?
+s: Todavía/2 ; no he terminado/0,1 ; de cantar./1
+f: Je/0 ; n'ai pas encore/2 ; fini de chanter./1
+d: Ich bin/0 ; noch nicht/2 ; fertig mit Singen./1
+n: Verb + 完 = "finish doing": coeng3 jyun4 / chàng wán "sing-finish". Swap the verb: sik6 jyun4 / chī wán "finish eating".
+
+@ Jump Around in Chinese | I'm not afraid of a challenge.
+g: I'm / not afraid of / a challenge
+y: 我/ngo5/0 ; 唔怕/m4 paa3/1 ; 困難。/kwan3 naan4/2
+m: 我/wǒ/0 ; 不怕/bú pà/1 ; 困难。/kùnnan/2
+t: 我/ŋɔi33/0 ; 唔怕/m22 pa33/1 ; 困难。/kun33 nan22/2
+s: No me dan/0 ; miedo/1 ; los retos./2
+f: Je/0 ; n'ai pas peur/1 ; des défis./2
+d: Ich habe/0 ; keine Angst vor/1 ; Herausforderungen./2
+n: kwan3 naan4 and kùnnan mean "difficulty", the usual word in this phrase.
+
+@ Jump Around in Chinese | Study hard and improve every day!
+g: study hard / and improve / every day
+y: 好好學習，/hou2 hou2 hok6 zaap6/0 ; 天天/tin1 tin1/2 ; 向上！/hoeng3 soeng6/1
+m: 好好学习，/hǎohǎo xuéxí/0 ; 天天/tiāntiān/2 ; 向上！/xiàngshàng/1
+t: 好好学习，/hɔu55 hɔu55 hɔk32 dip32/0 ; 日日/ŋit33 ŋit21/2 ; 向上！/hiaŋ33 siaŋ33/1?
+s: ¡Estudia mucho/0 ; y mejora/1 ; cada día!/2
+f: Étudie bien/0 ; et progresse/1 ; chaque jour !/2
+d: Lerne fleißig/0 ; und werde/1 ; jeden Tag besser!/1,2
+n: A famous slogan from Mao Zedong that hangs in many Chinese schools. People jokingly translate it word for word as "Good good study, day day up!"
+
+@ Jump Around in Chinese | Like lamb skewers on the street.
+g: like / lamb skewers / on the street
+y: 好似/hou2 ci5/0 ; 街邊嘅/gaai1 bin1 ge3/2 ; 羊肉串。/joeng4 juk6 cyun3/1
+m: 像/xiàng/0 ; 路上的/lù shang de/2 ; 羊肉串。/yángròu chuàn/1
+t: 好似/hɔu55 ti21/0 ; 街边个/gai33 bein33 gɔi33/2? ; 羊肉串。/yiaŋ22 ŋuk32 tsɔn33/1?
+s: Como/0 ; las brochetas de cordero/1 ; de la calle./2
+f: Comme/0 ; les brochettes d'agneau/1 ; dans la rue./2
+d: Wie/0 ; Lammspieße/1 ; auf der Straße./2
+n: He brags that he's hot and spicy like this. Lamb skewers with chili and cumin are classic Beijing street food.
+
+@ Jump Around in Chinese | Let's dance like crazy!
+g: let's / dance / like crazy
+y: 我哋/ngo5 dei6/0 ; 瘋狂噉/fung1 kwong4 gam2/2 ; 跳舞啦！/tiu3 mou5 laa1/1
+m: 让我们/ràng wǒmen/0 ; 疯狂地/fēngkuáng de/2 ; 跳舞吧！/tiàowǔ ba/1
+t: 我地/ŋɔi33 ei32/0 ; 癫癫噉/ein33 ein33 gam55/2? ; 跳舞啦！/hiau33 mu55 la55/1
+s: ¡Bailemos/0,1 ; como locos!/2
+f: Dansons/0,1 ; comme des fous !/2
+d: Lasst uns/0 ; wie verrückt/2 ; tanzen!/1
+n: tiu3 and tiào mean "jump", and "dance" is "jump-dance": tiu3 mou5, tiàowǔ.
+nt: 跳舞 hiau33 mu55 is in Stephen Li's dictionary.
+
+@ Jump Around in Chinese | Everybody, jump around together!
+g: everybody / jump around / together
+y: 大家/daai6 gaa1/0 ; 一齊/jat1 cai4/2 ; 狂跳！/kwong4 tiu3/1
+m: 大家/dàjiā/0 ; 一起/yìqǐ/2 ; 狂跳！/kuáng tiào/1
+t: 大家/ai32 ga33/0 ; 一齐/yit55 tai22/2 ; 跳！/hiau33/1
+s: ¡Todos/0 ; a saltar/1 ; juntos!/2
+f: Tout le monde/0 ; saute/1 ; ensemble !/2
+d: Alle/0 ; springen/1 ; zusammen!/2
+n: This is the chorus. kuáng tiào is "wild-jump", his Chinese for "jump around".
+
+@ Jump Around in Chinese | Happy New Year!
+g: happy / New Year
+y: 新年/san1 nin4/1 ; 快樂！/faai3 lok6/0
+m: 新年/xīnnián/1 ; 快乐！/kuàilè/0
+t: 新年/ɬin33 nein225/1 ; 快乐！/fai33 lɔk32/0
+s: ¡Feliz/0 ; Año Nuevo!/1
+f: Bonne/0 ; année !/1
+d: Frohes/0 ; neues Jahr!/1
+n: This works for January 1 and for Lunar New Year.
+nt: 新年 ɬin33 nein225 is in Stephen Li's dictionary.

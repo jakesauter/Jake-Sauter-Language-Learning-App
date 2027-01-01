@@ -1116,5 +1116,57 @@
    40,
    "es"
   ]
+ },
+ "DhotsxuCEle": {
+  "Put your hands up in the sky!": [
+   5.5,
+   7.9,
+   "cmn"
+  ],
+  "One, two, three, four!": [
+   11.3,
+   13.4,
+   "cmn"
+  ],
+  "Later, I slowly got better.": [
+   14.4,
+   15.8,
+   "cmn"
+  ],
+  "I'm not done singing yet.": [
+   23.7,
+   25.0,
+   "cmn"
+  ],
+  "I'm not afraid of a challenge.": [
+   26.4,
+   27.3,
+   "cmn"
+  ],
+  "Study hard and improve every day!": [
+   27.3,
+   29.2,
+   "cmn"
+  ],
+  "Like lamb skewers on the street.": [
+   34.8,
+   36.0,
+   "cmn"
+  ],
+  "Let's dance like crazy!": [
+   36.0,
+   38.3,
+   "cmn"
+  ],
+  "Everybody, jump around together!": [
+   46.9,
+   49.0,
+   "cmn"
+  ],
+  "Happy New Year!": [
+   56.9,
+   58.3,
+   "cmn"
+  ]
  }
 }

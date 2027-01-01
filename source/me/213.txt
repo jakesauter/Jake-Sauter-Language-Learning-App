@@ -1132,3 +1132,93 @@ eg: بحب كلبي. || baḥibb kalbi.
 ms: بحب كلبي. || bḥibb kalbi.
 he: אני אוהב{ani ohev}/0 ; את הכלב שלי.{et ha-kelev sheli}/1
 tr: Köpeğimi/1 ; seviyorum./0
+= 2194 Put your hands up in the sky!
+pt: Ponham/0 ; as mãos/1 ; para o céu!/2
+fa: دست‌هایتان را{dast-hāyetān rā}/1 ; به آسمان{be āsemān}/2 ; ببرید!{bebarid}/0
+fw: دستاتونو ببرید بالا! || dastātuno bebarid bālā!
+la: ارفعوا{irfaʿū}/0 ; أيديكم{aydiyakum}/1 ; إلى السماء!{ilā s-samāʾ}/2
+eg: ارفعوا إيديكم لفوق! || irfaʿu idēku li-fōʾ!
+ms: ارفعوا إيديكن لفوق! || rfaʿu ideykun la-fōʾ!
+he: הרימו{harimu}/0 ; את הידיים{et ha-yadayim}/1 ; לשמיים!{la-shamayim}/2
+tr: Ellerinizi/1 ; göğe/2 ; kaldırın!/0
+= 2195 One, two, three, four!
+pt: Um,/0 ; dois,/1 ; três,/2 ; quatro!/3
+fa: یک،{yek}/0 ; دو،{do}/1 ; سه،{se}/2 ; چهار!{chahār}/3
+fw: یک، دو، سه، چهار! || yek, do, se, chāhār!
+la: واحد،{wāḥid}/0 ; اثنان،{ithnān}/1 ; ثلاثة،{thalātha}/2 ; أربعة!{arbaʿa}/3
+eg: واحد، اتنين، تلاتة، أربعة! || wāḥid, itnēn, talāta, arbaʿa!
+ms: واحد، تنين، تلاتة، أربعة! || wāḥad, tnēn, tlāte, arbaʿa!
+he: אחת,{akhat}/0 ; שתיים,{shtayim}/1 ; שלוש,{shalosh}/2 ; ארבע!{arba}/3
+tr: Bir,/0 ; iki,/1 ; üç,/2 ; dört!/3
+= 2196 Later, I slowly got better.
+pt: Depois,/0 ; aos poucos,/1 ; fui melhorando./2
+fa: بعداً{ba'dan}/0 ; کم‌کم{kam-kam}/1 ; بهتر شدم.{behtar shodam}/2
+fw: بعدش کم‌کم بهتر شدم. || ba'desh kam-kam behtar shodam.
+la: لاحقًا{lāḥiqan}/0 ; تحسنت{taḥassantu}/2 ; ببطء.{bi-buṭʾ}/1
+eg: بعدين اتحسنت شوية شوية. || baʿdēn itḥassint shwayya shwayya.
+ms: بعدين تحسنت شوي شوي. || baʿdēn tḥassanet shway shway.
+he: אחר כך{akhar kakh}/0 ; השתפרתי{hishtaparti}/2 ; לאט לאט.{le'at le'at}/1
+tr: Sonra/0 ; yavaş yavaş/1 ; geliştim./2
+= 2197 I'm not done singing yet.
+pt: Eu/0 ; ainda/2 ; não terminei de cantar./1
+fa: من{man}/0 ; هنوز{hanuz}/2 ; آوازم را تمام نکرده‌ام.{āvāzam rā tamām nakarde-am}/1
+fw: هنوز آوازم تموم نشده. || hanuz āvāzam tamum nashode.
+la: لم أنتهِ{lam antahi}/0 ; من الغناء{mina l-ghināʾ}/1 ; بعد.{baʿd}/2
+eg: لسه مخلصتش غنا. || lissa makhallaṣtish ghuna.
+ms: لسّا ما خلصت غنا. || lissa ma khallaṣet ghina.
+he: אני{ani}/0 ; עדיין{adayin}/2 ; לא סיימתי לשיר.{lo siyamti lashir}/1
+tr: Ben/0 ; şarkımı henüz/2 ; bitirmedim./1
+= 2198 I'm not afraid of a challenge.
+pt: Eu/0 ; não tenho medo/1 ; de desafios./2
+fa: من{man}/0 ; از چالش{az chālesh}/2 ; نمی‌ترسم.{nemitarsam}/1
+fw: من از چالش نمی‌ترسم. || man az chālesh nemitarsam.
+la: أنا{anā}/0 ; لا أخاف{lā akhāfu}/1 ; التحديات.{at-taḥaddiyāt}/2
+eg: أنا مبخافش من التحديات. || ana mabakhafsh min it-taḥaddiyāt.
+ms: أنا ما بخاف من التحديات. || ana ma bkhāf mn it-taḥaddiyāt.
+he: אני{ani}/0 ; לא מפחד{lo mefakhed}/1 ; מאתגרים.{me-etgarim}/2
+tr: Ben/0 ; zorluklardan/2 ; korkmam./1
+= 2199 Study hard and improve every day!
+pt: Estude muito/0 ; e melhore/1 ; a cada dia!/2
+fa: خوب درس بخوان{khub dars bekhān}/0 ; و هر روز{va har ruz}/2 ; بهتر شو!{behtar sho}/1
+fw: خوب درس بخون و هر روز بهتر شو! || khub dars bekhun o har ruz behtar sho!
+la: ادرس بجد{udrus bi-jidd}/0 ; وتحسّن{wa-taḥassan}/1 ; كل يوم!{kulla yawm}/2
+eg: ذاكر كويس واتحسن كل يوم! || zākir kwayyis w itḥassin kull yōm!
+ms: ادرس منيح وتحسّن كل يوم! || drōs mnīḥ w tḥassan kil yōm!
+he: תלמד קשה{tilmad kashe}/0 ; ותשתפר{ve-tishtaper}/1 ; כל יום!{kol yom}/2
+tr: Çok çalış/0 ; ve her gün/2 ; geliş!/1
+= 2200 Like lamb skewers on the street.
+pt: Como/0 ; espetinhos de cordeiro/1 ; na rua./2
+fa: مثل{mesl-e}/0 ; کباب برهٔ{kabāb-e barre-ye}/1 ; خیابانی.{khiyābāni}/2
+fw: مثل کباب برهٔ خیابونی. || mesl-e kabāb-e barre-ye khiyābuni.
+la: مثل{mithla}/0 ; أسياخ لحم الضأن{asyākh laḥm aḍ-ḍaʾn}/1 ; في الشارع.{fī sh-shāriʿ}/2
+eg: زي أسياخ لحمة الضاني في الشارع. || zayy asyākh laḥmit iḍ-ḍāni fi sh-shāriʿ.
+ms: متل أسياخ لحم الغنم بالشارع. || mitl asyākh laḥm il-ghanam bi-sh-shāriʿ.
+he: כמו{kmo}/0 ; שיפודי כבש{shipudei keves}/1 ; ברחוב.{ba-rekhov}/2
+tr: Sokaktaki/2 ; kuzu şişler/1 ; gibi./0
+= 2201 Let's dance like crazy!
+pt: Vamos/0 ; dançar/1 ; como loucos!/2
+fa: بیایید{biyāyid}/0 ; دیوانه‌وار{divāne-vār}/2 ; برقصیم!{beraghsim}/1
+fw: بیاین دیوونه‌وار برقصیم! || biyāyn divune-vār beraghsim!
+la: هيا{hayyā}/0 ; نرقص{narquṣ}/1 ; بجنون!{bi-junūn}/2
+eg: يلا نرقص زي المجانين! || yalla nurʾuṣ zayy il-maganīn!
+ms: يلا نرقص متل المجانين! || yalla nirʾuṣ mitl il-majanīn!
+he: בואו{bo'u}/0 ; נרקוד{nirkod}/1 ; כמו משוגעים!{kmo meshuga'im}/2
+tr: Hadi/0 ; çılgınca/2 ; dans edelim!/1
+= 2202 Everybody, jump around together!
+pt: Pessoal,/0 ; vamos pular/1 ; juntos!/2
+fa: همه{hame}/0 ; با هم{bā ham}/2 ; بپرید!{beparid}/1
+fw: همه با هم بپرین! || hame bā ham beparin!
+la: الجميع،{al-jamīʿ}/0 ; اقفزوا{iqfizū}/1 ; معًا!{maʿan}/2
+eg: كله ينط مع بعض! || kullu ynuṭṭ maʿa baʿḍ!
+ms: الكل ينط مع بعض! || il-kil ynuṭṭ maʿ baʿḍ!
+he: כולם{kulam}/0 ; קופצים{koftsim}/1 ; ביחד!{be-yakhad}/2
+tr: Herkes/0 ; birlikte/2 ; zıplasın!/1
+= 2203 Happy New Year!
+pt: Feliz/0 ; Ano Novo!/1
+fa: سال نو{sāl-e no}/1 ; مبارک!{mobārak}/0
+fw: سال نو مبارک! || sāl-e no mobārak!
+la: سنة جديدة{sana jadīda}/1 ; سعيدة!{saʿīda}/0
+eg: كل سنة وإنتم طيبين! || kull sana w intu ṭayyibīn!
+ms: كل سنة وإنتو سالمين! || kil sine w intu sālmīn!
+he: שנה חדשה{shana khadasha}/1 ; שמחה!{smekha}/0
+tr: Mutlu/0 ; yıllar!/1

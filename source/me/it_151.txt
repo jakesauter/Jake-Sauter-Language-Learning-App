@@ -250,3 +250,23 @@ it: Chi/0 ; hai invitato/1 ; alla festa?/2
 it: Ho invitato/0 ; molte persone./1
 = 2193 I love my dog.
 it: Amo/0 ; il mio cane./1
+= 2194 Put your hands up in the sky!
+it: Alzate/0 ; le mani/1 ; al cielo!/2
+= 2195 One, two, three, four!
+it: Uno,/0 ; due,/1 ; tre,/2 ; quattro!/3
+= 2196 Later, I slowly got better.
+it: Poi,/0 ; piano piano,/1 ; sono migliorato./2
+= 2197 I'm not done singing yet.
+it: Non ho/0 ; ancora/2 ; finito di cantare./1
+= 2198 I'm not afraid of a challenge.
+it: Io/0 ; non ho paura/1 ; delle sfide./2
+= 2199 Study hard and improve every day!
+it: Studia sodo/0 ; e migliora/1 ; ogni giorno!/2
+= 2200 Like lamb skewers on the street.
+it: Come/0 ; gli spiedini d'agnello/1 ; per strada./2
+= 2201 Let's dance like crazy!
+it: Balliamo/0,1 ; come matti!/2
+= 2202 Everybody, jump around together!
+it: Tutti/0 ; a saltare/1 ; insieme!/2
+= 2203 Happy New Year!
+it: Buon/0 ; anno!/1

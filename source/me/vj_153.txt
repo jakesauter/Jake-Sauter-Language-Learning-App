@@ -376,3 +376,33 @@ ja: たくさんの人を{takusan no hito o}/1 ; 招待した。{shōtai shita}/
 = 2193 I love my dog.
 vi: Tôi yêu/0 ; con chó của tôi./1
 ja: うちの犬が{uchi no inu ga}/1 ; 大好き。{daisuki}/0
+= 2194 Put your hands up in the sky!
+vi: Giơ/0 ; tay/1 ; lên trời nào!/2
+ja: みんなの手を{minna no te o}/1 ; 空に{sora ni}/2 ; 上げて！{agete}/0
+= 2195 One, two, three, four!
+vi: Một,/0 ; hai,/1 ; ba,/2 ; bốn!/3
+ja: 一、{ichi}/0 ; 二、{ni}/1 ; 三、{san}/2 ; 四！{shi}/3
+= 2196 Later, I slowly got better.
+vi: Sau đó,/0 ; tôi dần dần/1 ; tiến bộ./2
+ja: その後、{sono ato}/0 ; 少しずつ{sukoshi zutsu}/1 ; 上手くなった。{umaku natta}/2
+= 2197 I'm not done singing yet.
+vi: Tôi/0 ; vẫn chưa/2 ; hát xong./1
+ja: 俺は{ore wa}/0 ; まだ{mada}/2 ; 歌い終わってない。{utaiowatte nai}/1
+= 2198 I'm not afraid of a challenge.
+vi: Tôi/0 ; không sợ/1 ; thử thách./2
+ja: 俺は{ore wa}/0 ; 挑戦なんて{chōsen nante}/2 ; 怖くない。{kowaku nai}/1
+= 2199 Study hard and improve every day!
+vi: Học tập chăm chỉ,/0 ; tiến bộ/1 ; mỗi ngày!/2
+ja: よく勉強して、{yoku benkyō shite}/0 ; 毎日{mainichi}/2 ; 向上しよう！{kōjō shiyō}/1
+= 2200 Like lamb skewers on the street.
+vi: Như/0 ; thịt cừu xiên/1 ; ngoài đường./2
+ja: 道端の{michibata no}/2 ; ラム肉の串焼き{ramu niku no kushiyaki}/1 ; みたい。{mitai}/0
+= 2201 Let's dance like crazy!
+vi: Mình cùng/0 ; nhảy/1 ; điên cuồng nào!/2
+ja: さあ、{sā}/0 ; 狂ったように{kurutta yō ni}/2 ; 踊ろう！{odorō}/1
+= 2202 Everybody, jump around together!
+vi: Mọi người/0 ; cùng nhau/2 ; nhảy lên!/1
+ja: みんな{minna}/0 ; 一緒に{issho ni}/2 ; 跳びまくれ！{tobimakure}/1
+= 2203 Happy New Year!
+vi: Chúc mừng/0 ; năm mới!/1
+ja: 新年{shinnen}/1 ; おめでとう！{omedetō}/0
